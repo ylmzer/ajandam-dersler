@@ -1,0 +1,810 @@
+{
+  "schema": 1,
+  "version": 1,
+  "area": "Maden Teknolojisi",
+  "courses": [
+    {
+      "name": "GENEL JEOLOJİ 9",
+      "model": "maarif",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9/maden.rar",
+      "units": [
+        {
+          "theme": "Yer Kabuğunun Yapısı",
+          "hours": "8",
+          "D": "Yer kabuğunun (yerkürenin) yapısını ifade edebilme",
+          "E": "Jeolojinin inceleme alanı Jeolojik Zaman Kavramının Önemi Dünya’nın Bileşenleri Yerkürenin Yapısı ve Şekli Jeolojinin Dalları ve Çalışma Alanları"
+        },
+        {
+          "theme": "Mineraloji",
+          "hours": "10",
+          "D": "Minerolojiyi ifade edebilme",
+          "E": "Mineralojik Terimler ve Mineral Kavramı Minerallerin Kimyasal ve Kristal Yapısı"
+        },
+        {
+          "theme": "Magma ve Magmanın Oluşturduğu Kayaçlar",
+          "hours": "8",
+          "D": "Magma ve magmanın oluşturduğu kayaçları açıklayabilme",
+          "E": "Magma ve Özellikleri Plutonizma Volkanizma Metamorfizma"
+        },
+        {
+          "theme": "Petrografi",
+          "hours": "10",
+          "D": "Petrografiyi açıklayabilme",
+          "E": "Kayaçların Analiz Yöntemleri Kayaçların Oluşum Özellikleri"
+        },
+        {
+          "theme": "Yer Kabuğunun Hareketleri",
+          "hours": "8",
+          "D": "Yer kabuğunun hareketlerini ifade edebilme",
+          "E": "Yer Kabuğunun Yapısı Yer Kabuğunun Hareketleri Deprem"
+        },
+        {
+          "theme": "Hidrojeoloji",
+          "hours": "6",
+          "D": "Hidrojeolojiyi açıklayabilme",
+          "E": "Hidrojeoloji kavramı ve Özellikleri Akifer Sistemleri"
+        },
+        {
+          "theme": "Metalik ve Endüstriyel Madenler",
+          "hours": "10",
+          "D": "Metalik ve endüstriyel madenleri ayırt edebilme",
+          "E": "Metalik Madenlerin Oluşum Şekilleri ve Özellikleri Endüstriyel Ham Maddeler ve Özellikleri"
+        },
+        {
+          "theme": "Enerji Ham Maddeleri",
+          "hours": "12",
+          "D": "Enerji ham maddelerinin oluşumunu ifade edebilme",
+          "E": "Fosil Yakıtlar Jeotermal Enerji Radyoaktif Ham Maddeler"
+        }
+      ],
+      "hash": "76ca66fad4e5220efb529e914f5bf1bc976499a109fa4855a714a974203fc9c9",
+      "formDate": "07.09.2026",
+      "grade": "9",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "MADENCİLİĞE GİRİŞ VE ETİK 9",
+      "model": "maarif",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9/maden.rar",
+      "units": [
+        {
+          "theme": "Temel Madencilik Kavramları",
+          "hours": "30",
+          "D": "Temel madencilik kavramlarını açıklayabilme",
+          "E": "Maden Teknolo- jisinde Kullanılan Temel Terimler Madencilikte Kalite ve Standartların Önemi",
+          "steps": "Madencilik terimleri ve tanımlarını içeren kapsamlı bir sözlük oluşturmak Madencilik terimlerinin ve tanımlarının karışık olarak verildiği bir eşleştirme tablosu düzenlemek veya madencilik temalı bir kare/çengel bulmaca hazırlamak",
+          "literacy": "OB1, OB2"
+        },
+        {
+          "theme": "Madenlerin Sınıflandırılması ve Özellikleri",
+          "hours": "21",
+          "D": "Madenlerin sınıflandı- rılması ve özelliklerini ayırt edebilme",
+          "E": "Metalik Madenlerin Endüstriyel Özellikleri Endüstriyel Ham Maddelerin (Sanayi Madenleri) Kullanım Alanları Enerji Ham Maddelerinin Özellikleri Yapı Malzeme- lerinin ve Doğal Taşların Sınıflandı- rılması",
+          "steps": "Beyin fırtınası tekniği ile Maden Kanunu’nda maden gruplarının nasıl oluşturulduğu sorusuna cevap aramak Atölyedeki farklı maden numunelerinin fiziksel özelliklerini (metalik, endüstriyel vb.) büyüteç/lup ile inceleyerek benzerlik ve farklılıkları not etmek Maden Kanunu’nda yer alan I, II, III, IV ve V. grup madenleri görselleştiren ve örnekleyen bir “Maden Gruplama Posteri” hazırlamak Türkiye’de önemli maden yataklarının yerlerini gösteren detaylı bir maden haritası çizmek veya dilsiz harita üzerinde işaretlemek",
+          "skills": "SDB2.3",
+          "literacy": "OB1, OB4"
+        },
+        {
+          "theme": "Maden Arama Yöntemleri",
+          "hours": "21",
+          "D": "Maden arama yöntemlerini açıklayabilme",
+          "E": "Klasik ve Teknolojik Maden Arama Yöntemleri Sondajla Arama Yöntemleri Numune Alma Teknikleri Madencilikte Çevre Koruma ve Rehabili- tasyon",
+          "steps": "Doğru numune alma, etiketleme ve paketleme sürecini (zincirleme gözetim) uygulayarak göstermek; hatalı etiketlemenin sonuçları üzerine bir vaka analizi tartışmak Jeofizik yöntemlerin ve maden aramalarında insansız hava aracı (drone) kullanımının avantajlarını anlatan bir dijital sunum hazırlamak Okul bahçesinde küçük bir açık işletme örneği oluşturup işletme ömrü bitince rehabilitasyon için toprakla kapatma ve ağaçlandırma işlemleri yapmak",
+          "skills": "SDB2.2",
+          "values": "D6.2",
+          "literacy": "OB2"
+        },
+        {
+          "theme": "Türkiye'deki Stratejik Madenler",
+          "hours": "21",
+          "D": "Türkiye’deki stratejik maden çeşitlerini açıklayabilme",
+          "E": "Kömür Madeninin Oluşumu, Özellikleri ve Enerjideki Yeri Petrol ve Doğal Gaz Kaynaklarının Oluşumu ve Türkiye’deki Potansiyeli Mermer Özellikleri ve Çeşitliliği Ülkemizdeki Bor Madeninin Özellikleri ve Stratejik Önemi",
+          "steps": "Türkiye maden haritasında stratejik madenleri işaretlemek",
+          "skills": "SDB2.3",
+          "values": "D19.4",
+          "literacy": "OB4, OB7"
+        },
+        {
+          "theme": "Mesleki Sorumluluklar ve İSG",
+          "hours": "15",
+          "D": "Mesleki sorumluluklar ile iş sağlığı ve güvenliğini (İSG) açıklayabilme",
+          "E": "Maden Teknisyeninin Mesleki Sorumlu- lukları ve Etik İlkeler Maden Sahasında İş Sağlığı ve Güvenliği (İSG) Kültürü Acil Durum Yönetimi ve Arama-Kurtarma (Tahlisiye) Temelleri",
+          "steps": "Olası bir maden kazası (göçük veya yangın) senaryosu üzerinden acil toplanma, sayım ve ilk müdahale planlarını gerçekleştirmek",
+          "skills": "SDB3.3",
+          "values": "D6.2, D16.3"
+        }
+      ],
+      "hash": "5bb73706d2135b1ae62934c0ebb5d108bf6bd0d2e06d8cbc0163768d281142c3",
+      "formDate": "07.09.2026",
+      "grade": "9",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "MADENLERDE MEKANİK İŞLEMLER 9",
+      "model": "maarif",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9/maden.rar",
+      "units": [
+        {
+          "theme": "Atölye Kültürü ve İSG Kuralları",
+          "hours": "6",
+          "D": "Atölye kültürü ve İSG kurallarını açıklayabilme",
+          "E": "Maden Teknolojisi Atölyesindeki Çalışma Kuralları Maden Teknolojisi Atölyesinde Bulunan Kişisel Koruyucu Donanımlar Madenciliğe Özgü Ekipmanlar",
+          "steps": "İş eldivenlerinin, koruyucu gözlüklerin ve iş elbiselerinin standartlara uygunluğunu göstermek Kişisel koruyucu donanımların yıpranma durumları periyodik olarak kontrol edilerek eksikleri kaydetmek Kullanılmayan donanımların temizlenip dolaplarda saklanmasını uygulamalı göstermek Hatalı KKD kullanımı senaryolarını canlandırarak riskleri tespit etmek",
+          "skills": "SDB2.2",
+          "values": "D16.3",
+          "literacy": "OB1, OB4"
+        },
+        {
+          "theme": "Ölçme ve Kontrol",
+          "hours": "6",
+          "D": "Ölçme ve kontrol yapabilme",
+          "E": "Ölçü Sistemleri Uzunluk Ölçme Aletleri Makine Kontrol Mastarları ve Diş Ölçümü",
+          "steps": "Farklı çaplardaki millerin ve cıvataların önce cetvelle, sonra kumpasla, en son mikrometreyle ölçümünü yapmak Kumpas ile iç çap, dış çap ve derinlik ölçme antrenmanları yapmak Karışık cıvata kutusundan rastgele seçilen cıvataların diş tarağı ile adımlarını bulup (M12x1.75 gibi) etiketlemek \"Jeolog çekici\" yapımı için kullanılacak kütük demirin ölçülerini kumpas ile kontrol etmek",
+          "skills": "SDB2.2",
+          "values": "D3.1, D3",
+          "literacy": "OB1, OB4"
+        },
+        {
+          "theme": "Markalama ve Kesme",
+          "hours": "12",
+          "D": "Markalama ve kesme yapabilme",
+          "E": "Markalamaya Hazırlık ve Markalama Kesme İşlemleri",
+          "steps": "İs parçası için parçayı kütük demirden, pay bırakılarak el testeresi ile teknik resme uygun ve gönyesinde kesmek Mekanik temizleme yöntemleri ile malzeme yüzeylerini markalamaya hazır hâle getirmek Markalama boyasını malzeme yüzeyine uygulamak Markalama takımları ile imalat resmini verilen parça üzerine çizmek",
+          "skills": "SDB2.2",
+          "values": "D17.2, D3.4",
+          "literacy": "OB1, OB4"
+        },
+        {
+          "theme": "Doğrultma ve Düzeltme",
+          "hours": "9",
+          "D": "Doğrultma ve düzeltme yapabilme",
+          "E": "Şekil Değişikliğine Uğramış Boru Formundaki Malzemelerde Doğrultma Dolu Formdaki Malzemeleri Doğrultma",
+          "steps": "Şekil değişikliğine uğramış profil boru formundaki malzemelere doğrultma yapmak Dolu formdaki malzemelere doğrultma yapmak İnce sac malzemelere doğrultma yapmak Levha formundaki malzemelere doğrultma yapmak",
+          "skills": "SDB2.2",
+          "literacy": "OB1, OB4"
+        },
+        {
+          "theme": "Eğeleme ve Yüzey İşlemleri",
+          "hours": "15",
+          "D": "Eğeleme ve yüzey işlemlerini yapabilme",
+          "E": "Eğeleme ve Eğe Çeşitleri Eğeyle Düz Yüzeyler Elde Etme Eğeyle Silindirik Yüzeyler Elde Etme",
+          "steps": "Eğe çeşitlerinin özelliklerini sıralamak Eğe ile metal malzeme yüzeylerinden talaş kaldırarak düz yüzey elde etmek",
+          "values": "D3, D3.1"
+        },
+        {
+          "theme": "Delme ve Diş Açma",
+          "hours": "30",
+          "D": "Delme ve diş açma işlemlerini yapabilme",
+          "E": "Delme İşlemleri Diş Açma ve Kurtarma Operasyonları",
+          "skills": "SDB2.2",
+          "literacy": "OB1, OB4"
+        },
+        {
+          "theme": "Bağlantı Elemanları ve Özel Aletler",
+          "hours": "9",
+          "D": "Bağlantı elemanlarını ve özel aletleri kullanabilme",
+          "E": "Standart Bağlantı Elemanları ve Torklama Özel Alet ve Ekipmanlar",
+          "steps": "Matkap makineleri ile matkap uçlarının özelliklerini ve kullanım alanlarını açıklamak Matkap tezgâhında güvenli biçimde delme işlemi yapmak İş parçasının montaj deliğini sütunlu matkap tezgâhında kademeli olarak delmek ve deliğe havşa açmak Körelmiş ve bilenmeye uygun matkap ucunu bilemek Önceden uygun çapta delinmiş bir plaka üzerindeki deliğe kılavuzla iç vida dişi açmak Silindirik bir iş parçası üzerine uygun paftayla dış vida dişi açmak Bir plakada önceden kırılmış cıvatanın merkezini delerek cıvatayı ters kılavuzla çıkarmak",
+          "skills": "SDB2.2",
+          "values": "D3.1",
+          "literacy": "OB1, OB4"
+        },
+        {
+          "theme": "Isıl İşlemler",
+          "hours": "12",
+          "D": "Isıl işlemleri yapabilme",
+          "E": "Isıl İşlem Prensipleri ve Güvenlik Kontrolü Su Verme ve Sertlik Kontrolü",
+          "steps": "Parçayı pürmüz ile ısıtmak Yağa daldırma işlemini gerçekleştirmek",
+          "values": "D3.4"
+        },
+        {
+          "theme": "Temel Bakım ve Yağlama",
+          "hours": "9",
+          "D": "Temel bakım ve yağlama yapabilme",
+          "E": "Yağlama Prensipleri ve Ekipmanı Korozyon Önleme ve Genel Temizlik",
+          "steps": "El tipi gres pompası, gresörlük uçları, yağdanlıklar, pas sökücü spreyler gibi malzemelerle gerekli bakımları yapmak",
+          "values": "D3.4"
+        }
+      ],
+      "hash": "c28362a0066b0dc0e341c2ab64671ad5500ed891e92c6bda195e719dde8bf977",
+      "formDate": "07.09.2026",
+      "grade": "9",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "TEKNİK RESİM 9",
+      "model": "maarif",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9/maden.rar",
+      "units": [
+        {
+          "theme": "Teknik Resim Temel Kavramları",
+          "hours": "8",
+          "D": "Teknik resmin temel kavramlarını açıklayabilme",
+          "E": "Teknik Resim ve Önemi Teknik Resimde Kullanılan Kalem ve Silgiler Teknik Resimde Kullanılan Cetveller Teknik Resimde Kullanılan Gönyeler Teknik Resimde Kullanılan Pergel ve Şablonlar Teknik Resimde Kullanılan Resim Kâğıtları Teknik Resimde Kullanılan Çizim Araçlarının Saklanması",
+          "steps": "Teknik resmin tarihsel gelişimine yönelik pano hazırlamak. Teknik resimde var olan standartların listesini yapmak. Teknik resimde kullanılan kalemler, silgiler ve bunların kullanıldığı yerlerin listesini / tablosunu yapmak. Teknik resimde kullanılan cetvel ve gönyelerin listesini yapmak. Teknik resimde kullanılan pergel ve şablon listelerini yapmak. Kâğıt çeşitlerinin dosyalama uygulamalarını yapmak.",
+          "skills": "SDB3.1, SDB3.3",
+          "values": "D3.2, D17.2",
+          "literacy": "OB1, OB4"
+        },
+        {
+          "theme": "Geometrik Çizimler",
+          "hours": "10",
+          "D": "Geometrik çizimler Yapabilme",
+          "E": "Eğik ve Dik Standart Yazı",
+          "steps": "Eğik ve dik standart yazı ile alfabe uygulaması yapmak. Eğik ve dik standart yazı ile çeşitli metin uygulamaları yapmak . Serbest elle çizgi çizme uygulaması yapmak. Teknik resim çizim araçları ile çeşitli çizgiler çizmek. Paralel ve dik doğruların çizimini yapmak. Doğru parçalarının bölünmesine ilişkin uygulamalar yapmak. Daire içine çokgen çizmek. Teğet çizim uygulamaları yapmak.",
+          "skills": "SDB3.3",
+          "values": "D3.1",
+          "literacy": "OB4"
+        },
+        {
+          "theme": "Görünüş Çıkarma ve Kesit Görünüşler",
+          "hours": "30",
+          "D": "Görünüş çıkarma ve kesit işlemini yapabilme",
+          "E": "Görünüş Çıkarma Kesit Görünüşler",
+          "steps": "Noktanın izdüşümünü çizmek. Doğrunun izdüşümünü çizmek. Düzlemlerin izdüşümünü çizmek. Cisimlerin izdüşümünü çizmek. Serbest el Teknik resim çizim araçları kullanarak üç görünüş çizmek. Teknik resim çizim araçları kullanarak tek görünüşün yeterli olduğu çizim uygulaması yapmak. Teknik resim çizim araçları kullanarak iki veya daha fazla görünüş çizmek. Yardımcı, detay ve özel görünüş uygulamaları yapmak. Serbest el ve çizim takımlarıyla parçanın özelliğine uygun türde kesit alma uygulamaları yapmak.",
+          "skills": "SDB3.3",
+          "values": "D3.1",
+          "literacy": "OB4"
+        },
+        {
+          "theme": "Ölçülendirme, Yüzey İşlemleri ve Tolerans",
+          "hours": "14",
+          "D": "Ölçülendirme, Yüzey ve Tolerans İşlemlerini Yapabilme",
+          "E": "Ölçülendirme Yüzey İşlemleri Tolerans",
+          "steps": "Teknik resim kurallarına göre çizilen iş parçasının ölçülendirme uygulamalarını yapmak. Teknik resim kurallarına göre çizilen iş parçası resmi üzerine uygun yüzey işleme işaretleri çizmek.",
+          "skills": "SDB3.3",
+          "values": "D12.1",
+          "literacy": "OB4"
+        },
+        {
+          "theme": "Kroki, Perspektif ve Yapım Resmi",
+          "hours": "10",
+          "D": "Kroki, Perspektif ve Yapım Resmi Çizebilme",
+          "E": "Kroki Çizimi Perspektif Çizimi İmalat Resmi Çizimi",
+          "steps": "Kroki çizimi uygulamaları yapmak. Perspektif çizimi uygulamaları yapmak. Yapım resmi çizim uygulamaları yapmak.",
+          "skills": "SDB3.3",
+          "values": "D6.2, D16.1",
+          "literacy": "OB4"
+        }
+      ],
+      "hash": "32f4bdc57a957a71209e633e66b6ed42db490c21461ebf04050224a4be06a355",
+      "formDate": "07.09.2026",
+      "grade": "9",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/TEKNİK RESİM 9 ORTAK (MAKİNE VE TASARIM TEKNOLOJİSİ).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "2_YERALTI MADEN İŞLEMLERİ _DBF 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/maden.rar",
+      "units": [
+        {
+          "theme": "Hazırlık İşlemleri (Galeri/Tünel/Kuyu Açma)",
+          "hours": "30",
+          "E": "Yer altı madende delik delme\nYer altı madende ateşleme yapma\nYer altı madende bağ yapma\nYer altı madende damar içi hazırlıklar",
+          "D": "İş sağlığı ve güvenliği tedbirlerini alarak uygun yöntem, araç gereçle yer altı madeninde delme işlemini açıklar.\nİş sağlığı ve güvenliği tedbirlerini alarak uygun yöntem, araç gereçle yer altı madeninde ateşleme işlemini açıklar.\nİş sağlığı ve güvenliği tedbirlerini alarak uygun yöntem, araç gereçle yer altı madeninde bağ tahkimatı işlemini açıklar.\nİş sağlığı ve güvenliği tedbirlerini alarak uygun yöntem, araç gereçle yer altı madeninde damar içi hazırlıklarını açıklar."
+        },
+        {
+          "theme": "Galeri Açma Makinesi ile Galeri Açma",
+          "hours": "24",
+          "E": "Çalışma alanını kontrolü\nMakine ve donanımlarını kontrolü\nKazı yapma\nGaleri açma makinesinin periyodik kontrolü",
+          "D": "İş sağlığı ve güvenliği tedbirlerini alarak uygun yöntem ve araç gereçle yer altı çalışma alanının kontrol işlemlerini açıklar.\nİş sağlığı ve güvenliği tedbirlerini alarak uygun yöntem, araç gereçle yer altı makine ve donanımlarının kontrol işlemlerini açıklar.\nİş sağlığı ve güvenliği tedbirlerini alarak uygun yöntem ve araç gereçle yer altı kazı işlemlerini açıklar.\nİş sağlığı ve güvenliği tedbirlerini alarak uygun araç yöntem ve araç gereçle yer altı galeri açma makinesinin periyodik kontrol işlemlerini açıklar."
+        },
+        {
+          "theme": "Havalandırma İşleri",
+          "hours": "24",
+          "E": "Yer altı madende havalandırma sistemini kontrolü\nYer altı madende çalışma ortamının gaz ve toz ölçümlerinin kontrolü",
+          "D": "İş sağlığı ve güvenliği tedbirlerini alarak uygun yöntem ve araç gereçle yer altı madeninde havalandırma sisteminin kontrol işlemlerini açıklar.\nİş sağlığı ve güvenliği tedbirlerini alarak uygun yöntem ve araç gereçle yer altı madeninde çalışma ortamındaki gaz ve toz ölçümlerinin kontrol işlemlerini açıklar."
+        },
+        {
+          "theme": "Üretim İşlemleri",
+          "hours": "30",
+          "E": "Yer altı madende üretim yöntemleri\nYer altı madende üretim",
+          "D": "İş sağlığı ve güvenliği tedbirlerini alarak uygun yöntem ve araç gereçle yer altı madeninde kullanılan üretim yöntemlerini açıklar.\nİş sağlığı ve güvenliği tedbirlerini alarak uygun yöntem ve araç gereçle yer altı madeninde yapılan üretim işlemlerini açıklar."
+        },
+        {
+          "theme": "Su Atımı ve Taşıma",
+          "hours": "24",
+          "E": "Yer altı madende su atımı\nYer altı madende taşıma\nDüz galerilerde taşıma",
+          "D": "İş sağlığı ve güvenliği tedbirlerini alarak uygun yöntem ve araç gereçle yer altı madeninde su atımı işlemini açıklar.\nİş sağlığı ve güvenliği tedbirlerini alarak uygun yöntem ve araç gereçle yer altı madeninde taşıma işlemini açıklar.\nİş sağlığı ve güvenliği tedbirlerini alarak yer altı madeninde monoray ve kulikar ile taşıma işlemini açıklar."
+        },
+        {
+          "theme": "Kuyularda, Galerilerde Taşıma (Nakliye)",
+          "hours": "18",
+          "E": "Dik kuyularda taşıma yapma\nEğik kuyularda (varagel, desandre) taşıma yapma",
+          "D": "İş sağlığı ve güvenliği tedbirlerini alarak uygun yöntem ve araç gereçle yer altındaki dik kuyulardan taşıma işlemini açıklar.\nİş sağlığı ve güvenliği tedbirlerini alarak uygun yöntem ve araç gereçle yer altındaki eğik kuyulardan (varagel, desandre) taşıma işlemini açıklar."
+        },
+        {
+          "theme": "Tahkimat İşleri",
+          "hours": "30",
+          "E": "Yer altı madende üretim yöntemine göre tahkimat seçme\nYer altı madende ana galerilerde ve kuyularda tahkimat\nYer altı madende damar içerisinde tahkimat",
+          "D": "İş sağlığı ve güvenliği tedbirlerini alarak uygun yöntem ve araç gereçle yer altı madeninde üretim yöntemine göre tahkimat seçimini açıklar.\nİş sağlığı ve güvenliği tedbirlerini alarak uygun yöntem ve araç gereçle yer altındaki ana galeriler ve kuyularda tahkimat işlemini açıklar.\nİş sağlığı ve güvenliği tedbirlerini alarak uygun yöntem ve araç gereçle yer altı damar içerisinde tahkimat işlemini açıklar."
+        },
+        {
+          "theme": "Tamir / Tarama İşleri",
+          "hours": "18",
+          "E": "Yer altı madende tamir\nYer altı madende tarama",
+          "D": "İş sağlığı ve güvenliği tedbirlerini alarak uygun yöntem ve araç gereçle yer altındaki desandre, ana galerileri ve kuyularda tamirat işlemlerini açıklar.\nİş sağlığı ve güvenliği tedbirlerini alarak uygun yöntem ve araç gereçle yer altı madeninde tarama işlemlerini açıklar."
+        },
+        {
+          "theme": "Mekanizasyon İşleri",
+          "hours": "18",
+          "E": "Yer altı madende Makinelerin montaj (kurulum), demontaj (söküm) işlemleri\nYer altı madende bakım ve onarım işlemleri",
+          "D": "İş sağlığı ve güvenliği tedbirlerini alarak uygun yöntem, araç gereçle yer altında kullanılan makinelerin montaj (kurulum) ve demontaj (söküm) işlemlerini açıklar.\nİş sağlığı ve güvenliği tedbirlerini alarak uygun yöntem, araç gereçle yer altı madeninde bakım ve onarım işlemlerini açıklar."
+        }
+      ],
+      "hash": "044026fffd2bcd56c2e5e0d3032c51799f6e1a410a95f9335e8a912af358f085",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "3_MADEN TOPOĞRAFYASI_DBF 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/maden.rar",
+      "units": [
+        {
+          "theme": "Topoğrafik Ölçümler",
+          "hours": "54",
+          "E": "Topoğrafik Ölçümler",
+          "D": "Topoğrafik Ölçümler"
+        },
+        {
+          "theme": "Topoğrafik Ölçüm, Hesaplamalar ve Çizim",
+          "hours": "54",
+          "E": "Topoğrafik Ölçüm, Hesaplamalar ve Çizim",
+          "D": "Topoğrafik Ölçüm, Hesaplamalar ve Çizim"
+        }
+      ],
+      "hash": "5baca0520dd47520a600555f4ec1fab80c81d032e488684e6afa1b719ee90973",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "4_BİLGİSAYAR DESTEKLİ ÇİZİM_DBF 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/maden.rar",
+      "units": [
+        {
+          "theme": "İki Boyutlu Çizim",
+          "hours": "42",
+          "E": "Çizim öncesi ayarlar\nÇizim sayfası\nÇizim komutları\nDüzenleme komutları\nGörüntü kontrol komutları",
+          "D": "CAD programında çizim öncesi ayarları yapar.\nCAD programında çizim sayfası oluşturur.\nCAD programında çizim komutları ile İki boyutlu çizimler yapar.\nCAD programında düzenleme komutları ile iki boyutlu çizimleri düzenler.\nCAD programında görüntü kontrol komutlarını ile ekran görüntüsünü değiştirir."
+        },
+        {
+          "theme": "Özellik ve Tanımlama",
+          "hours": "42",
+          "E": "Resimlere yazı ekleme\nResimleri ölçülendirme\nÖzellik ve sorgulama komutları\nKatmanlar ,renkler ve çizgiler",
+          "D": "CAD programında yazı yazma komutlarını kullanarak çizime yazı ekler.\nCAD programında ölçülendirme komutları ile çizimi ölçülendirir.\nCAD programında özellik ve sorgulama komutlarını kullanır.\nCAD programında katmanlar, renkler ve çizgi tiplerini yönetir."
+        },
+        {
+          "theme": "Perspektif Çizimleri ve Kütüphane",
+          "hours": "24",
+          "E": "Çizim kütüphanesi oluşturma\nPerspektif çizme\nÇıktı alma",
+          "D": "CAD programında objeleri blok haline getirerek kütüphane oluşturur.\nCAD programında izometrik perspektifler çizer."
+        }
+      ],
+      "hash": "7986ea32c40a8242f9889c45dcdd6fca8700dbc8ea2e348415a2911853aa8b72",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "TEMEL MEKANİK İŞLEMLER_DBF_2024 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/maden.rar",
+      "units": [
+        {
+          "theme": "Ölçme ve Kontrol",
+          "hours": "10",
+          "E": "Uzunluk ölçme\nÇap ölçme\nYüzey ve açı kontrolü",
+          "D": "İş sağlığı ve güvenliği tedbirlerini alarak ölçme aletleri ile çeşitli gereçlerin uzunluklarını ölçer.\nİş sağlığı ve güvenliği tedbirlerini alarak ölçme aletleri ile çeşitli gereçlerin çaplarını ölçer.\nİş sağlığı ve güvenliği tedbirlerini alarak kontrol aletleri ile çeşitli gereçlerin yüzey ve açı ölçülerinin kontrolünü yapar."
+        },
+        {
+          "theme": "Markalama",
+          "hours": "8",
+          "E": "Yüzey işlemleri\nResmi iş parçası üzerine aktarma",
+          "D": "İş sağlığı ve güvenliği tedbirlerini alarak mekaniksel temizleme yöntemleri ile metal malzeme yüzeylerini markalamaya hazır hâle getirir.\nİş sağlığı ve güvenliği tedbirlerini alarak markalama takımları ile iş resimlerinin ölçülerini metal malzeme yüzeyleri üzerine çizer."
+        },
+        {
+          "theme": "Doğrultma",
+          "hours": "8",
+          "E": "Profilleri doğrultma\nSac malzemeleri doğrultma",
+          "D": "İş sağlığı ve güvenliği tedbirlerini alarak soğuk şekillendirme takımları ve uygun altlıklar ile profilleri doğrultur.\nİş sağlığı ve güvenliği tedbirlerini alarak soğuk şekillendirme takımları ile sac malzemeleri deformasyona uğratmadan doğrultur."
+        },
+        {
+          "theme": "Kesme",
+          "hours": "8",
+          "E": "El ile talaşlı kesme\nEl ile talaşsız kesme",
+          "D": "İş sağlığı ve güvenliği tedbirlerini alarak el testeresi ve el keskisi ile metal malzemelere talaşlı kesme yapar.\nİş sağlığı ve güvenliği tedbirlerini alarak el makası ve kollu makas ile metal malzemelere talaşsız kesme yapar."
+        },
+        {
+          "theme": "Eğeleme",
+          "hours": "8",
+          "E": "Düz yüzey elde etme\nSilindirik yüzey elde etme",
+          "D": "İş sağlığı ve güvenliği tedbirlerini alarak eğe ile metal malzeme yüzeylerinden talaş kaldırıp düz yüzey elde eder.\nİş sağlığı ve güvenliği tedbirlerini alarak eğe ile metal malzeme yüzeylerinden talaş kaldırıp iç ve dış silindirik yüzey elde eder."
+        },
+        {
+          "theme": "Eğme-Bükme",
+          "hours": "8",
+          "E": "El ile bükme\nMakine ile bükme",
+          "D": "İş sağlığı ve güvenliği tedbirlerini alarak soğuk şekillendirme el takımları ile metal malzemelere, doğru işlem sırasına göre eğme ve bükme yapar.\nİş sağlığı ve güvenliği tedbirlerini alarak soğuk şekillendirme makineleri ile metal malzemelere, doğru işlem sırasına göre eğme ve bükme yapar."
+        },
+        {
+          "theme": "Delme-Havşa açma",
+          "hours": "10",
+          "E": "Matkap ile delme\nMatkap ile havşa açma\nMatkap bileme",
+          "D": "İş sağlığı ve güvenliği tedbirlerini alarak metal malzemelerin markalanan yüzeylerine matkap ucu ile delik açar.\nİş sağlığı ve güvenliği tedbirlerini alarak metal malzemelerin delik yüzeylerine havşa açar.\nİş sağlığı ve güvenliği tedbirlerini alarak uç açıları bozulmuş veya kırılmış matkap uçlarını uygun açı değerinde biler."
+        },
+        {
+          "theme": "Diş Açma",
+          "hours": "8",
+          "E": "Kılavuzla diş açma\nPafta ile diş açma",
+          "D": "İş sağlığı ve güvenliği tedbirlerini alarak delik çapına uygun kılavuzlar ile delik içerisine diş açar.\nİş sağlığı ve güvenliği tedbirlerini alarak silindirik yüzey çapına uygun paftalar ile yüzey üzerine diş açar."
+        },
+        {
+          "theme": "Lehimleme",
+          "hours": "4",
+          "E": "Yumuşak lehimleme\nSert lehimleme",
+          "D": "İş sağlığı ve güvenliği tedbirlerini alarak havya ile metal malzemeleri ısıtıp yumuşak lehimleme yapar.\nİş sağlığı ve güvenliği tedbirlerini alarak oksi gaz alevi ile metal malzemeleri ısıtıp sert lehimleme yapar."
+        }
+      ],
+      "hash": "dfec8bb672ef7aade6d4154ee178aab550314eb26f558f03ba72b98612b81848",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "1_ YER ÜSTÜ MADEN İŞLEMLERİ_DBF 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/maden.rar",
+      "units": [
+        {
+          "theme": "Açık Ocakta Delme",
+          "hours": "36",
+          "E": "Açık ocakta delik delinecek noktaları işaretleme\nAçık ocakta delik delme makinasını kurma\nAçık ocakta delme işlemini yapma",
+          "D": "İş sağlığı ve güvenliği tedbirlerini alarak uygun yöntem ve araç gereçle açık ocakta delinecek noktaları işaretleme işlemini açıklar.\nİş sağlığı ve güvenliği tedbirlerini alarak uygun yöntem ve araç gereçle açık ocakta delme makinesini kurma işlemini açıklar.\nİş sağlığı ve güvenliği tedbirlerini alarak uygun yöntem ve araç gereçle açık ocakta delme işlemini açıklar."
+        },
+        {
+          "theme": "Açık Ocakta Patlatma",
+          "hours": "28",
+          "E": "Açık ocakta patlatmaya (ateşlemeye) hazırlık\nAçık ocakta patlatma işlemi",
+          "D": "İş sağlığı ve güvenliği tedbirlerini alarak uygun yöntem ve araç gereçle açık ocakta patlatmaya (ateşlemeye) hazırlık işlemini açıklar.\nİş sağlığı ve güvenliği tedbirlerini alarak uygun yöntem ve araç gereçle açık ocakta patlatma işlemini açıklar."
+        },
+        {
+          "theme": "Açık Ocakta Kazı/Yükleme/Nakliye",
+          "hours": "28",
+          "E": "Açık ocakta kazı ve yükleme işlemi\nAçık ocakta nakliye işlemi",
+          "D": "İş sağlığı ve güvenliği tedbirlerini alarak uygun yöntem, araç gereçle açık ocakta kazı ve yükleme işlemini açıklar.\nİş sağlığı ve güvenliği tedbirlerini alarak uygun yöntem, araç gereçle açık ocakta nakliye ve boşaltma işlemini açıklar."
+        },
+        {
+          "theme": "Açık Ocakta Drenaj (Su Atımı)",
+          "hours": "28",
+          "E": "Açık ocakta hazırlanan plana göre su pompasını kurma\nAçık ocakta suyu tahliye",
+          "D": "İş sağlığı ve güvenliği tedbirlerini alarak uygun yöntem ve araç gereçle açık ocakta su pompası kurma işlemini açıklar.\nİş sağlığı ve güvenliği tedbirlerini alarak uygun yöntem ve araç gereçle açık ocaktan suyu tahliye etme işlemini açıklar."
+        },
+        {
+          "theme": "Açık Ocakta İkmal, Bakım ve Onarım",
+          "hours": "24",
+          "E": "Açık ocakta kullanılan sarf malzemeleri\nAçık ocakta kullanılan araç gereçlerin bakım ve onarımı",
+          "D": "İş sağlığı ve güvenliği tedbirlerini alarak açık ocakta kullanılan sarf malzemeleri uygun yöntem ve araç gereçle çalışma alanına getirme işlemini açıklar.\nİş sağlığı ve güvenliği tedbirlerini alarak açık ocakta kullanılan araç gereç ve makinelerin bakım, onarım işlemlerini açıklar."
+        }
+      ],
+      "hash": "a586c99a4291dc3e9d4d7624f3b84871a1f30cc6c70ac9b26312f7dddc89c7db",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "2_SONDAJ_DBF 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/maden.rar",
+      "units": [
+        {
+          "theme": "Sondaj Makine ve Ekipmanları",
+          "hours": "15",
+          "E": "Sondaj makineleri ve ana bileşenleri\nBirimler ve standartlar\nTakım dizileri, Matkaplar, Muhafaza boruları\nTemel sondaj parametreleri",
+          "D": "İş sağlığı ve güvenliği tedbirlerini alarak sondaj makineleri ve ana bileşenleri açıklar.\nİş sağlığı ve güvenliği tedbirlerini alarak sondajcılıkta kullanılan birimler ve standartları açıklar.\nİş sağlığı ve güvenliği tedbirlerini alarak sondaj takım dizilerini, matkapları ve muhafaza borularını açıklar.\nİş sağlığı ve güvenliği tedbirlerini alarak temel sondaj parametrelerini açıklar."
+        },
+        {
+          "theme": "Sondaj Çamuru ve Pompaları",
+          "hours": "30",
+          "E": "Sondaj çamuru ve tipleri\nTemel basınç/debi hesaplamaları\nSondaj pompaları ve çeşitleri\nSondaj hidrolik hesaplamalar",
+          "D": "İş sağlığı ve güvenliği tedbirlerini alarak sondaj çamuru ve tiplerini açıklar.\nİş sağlığı ve güvenliği tedbirlerini alarak temel basınç ve debi hesaplamalarını açıklar.\nİş sağlığı ve güvenliği tedbirlerini alarak sondaj pompa ve çeşitlerini açıklar."
+        },
+        {
+          "theme": "Sondaj Teknikleri",
+          "hours": "33",
+          "E": "Karotlu sondaj tekniği\nRotari sondaj tekniği\nHavalı-köpüklü sondaj tekniği",
+          "D": "İş sağlığı ve güvenliği tedbirlerini alarak karotlu sondaj tekniğini açıklar.\nİş sağlığı ve güvenliği tedbirlerini alarak rotari sondaj tekniğini açıklar.\nİş sağlığı ve güvenliği tedbirlerini alarak havalı/köpüklü sondaj tekniğini açıklar."
+        },
+        {
+          "theme": "Sondajlarda Tahlisiye, Çimentolama",
+          "hours": "30",
+          "E": "Tahlisiye operasyonları\nPetrol-jeotermal-gaz sondajları\nÇimentolama operasyonları\nKuyu kontrolü",
+          "D": "İş sağlığı ve güvenliği tedbirlerini alarak kuyu problemleri ve sondajlarda tahlisiye operasyonlarını açıklar.\nİş sağlığı ve güvenliği tedbirlerini alarak petrol- jeotermal-gaz sondajları açıklar."
+        }
+      ],
+      "hash": "94cfeb02ed9d867351de09d4ea7ea88e0512fc307989dc2b62b44f3825ba946d",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "5-CEVHER ZENGİNLEŞTİRME_DBF 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/maden.rar",
+      "units": [
+        {
+          "theme": "Numune Alma",
+          "hours": "20",
+          "E": "Seçilen noktalardan numune alma\nNumune analizi",
+          "D": "İş sağlığı ve güvenliği tedbirlerini alarak uygun yöntem ve araç gereçle seçilen noktalardan numune alma işlemini açıklar.\nİş sağlığı ve güvenliği tedbirlerini alarak uygun araç yöntem ve araç gereçle numune analizi işlemini açıklar."
+        },
+        {
+          "theme": "Kırma/Eleme/ Sınıflandırma",
+          "hours": "60",
+          "E": "Kırma\nEleme\nSınıflandırma",
+          "D": "İş sağlığı ve güvenliği tedbirlerini alarak uygun yöntem ve araç gereçle çeşitli malzemelerin kırma işlemini açıklar.\nİş sağlığı ve güvenliği tedbirlerini alarak uygun yöntem ve araç gereçle çeşitli malzemelerin eleme işlemini açıklar.\nİş sağlığı ve güvenliği tedbirlerini alarak uygun yöntem ve araç gereçle çeşitli malzemeleri stoklama işlemini açıklar."
+        },
+        {
+          "theme": "Zenginleştirme İşlemleri",
+          "hours": "48",
+          "E": "Zenginleştirme\nZenginleştirme sonrası işlemler",
+          "D": "İş sağlığı ve güvenliği tedbirlerini alarak uygun yöntem ve araç gereçle cevher zenginleştirme işlemini açıklar.\nİş sağlığı ve güvenliği tedbirlerini alarak uygun yöntem ve araç gereçle cevher zenginleştirme sonrası numune alma ve stoklama işlemlerini açıklar."
+        },
+        {
+          "theme": "Paketleme/Yükleme/ Sevkiyat",
+          "hours": "16",
+          "E": "Paketleme\nYükleme/sevkiyat",
+          "D": "İş sağlığı ve güvenliği tedbirlerini alarak uygun yöntem ve araç gereçle ürün paketlenme işlemini açıklar.\nİş sağlığı ve güvenliği tedbirlerini alarak uygun yöntem ve araç gereçle ürün yüklenme ve sevkiyatı işlemlerini açıklar."
+        }
+      ],
+      "hash": "2f8c681ecd3c50df7250c89207081d957bd5a6c7527d545ae37dab06b6812a00",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "mekanik işlemler 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/maden.rar",
+      "units": [
+        {
+          "theme": "KaynakYapma",
+          "hours": "14",
+          "E": "Ark kaynağı yapma\nOksi asetilen kaynağı ile kesme yapma",
+          "D": "Basit parçaları ark kaynağı ile birleştirir\nOksi asetilen kaynağı ile kesme yapar."
+        },
+        {
+          "theme": "Delme ve Diş Açma",
+          "hours": "58",
+          "E": "Delme yapma\nKılavuz ile diş açma\nPafta ile diş açma",
+          "D": "Matkap tezgâhında belirlenen çapta delik deler.\nBelirlenen yere kılavuz ile diş açar.\nBelirlenen yere pafta ile diş açar."
+        }
+      ],
+      "hash": "ad7959c8490554e5c0187cc1913b647deb45d73b91256aff66e06976e0ac9cb2",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/TEMEL MEKANİK İŞLEMLER 10 (Maden Teknolojisi).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "1_GENEL JEOLOJİ 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/maden.rar",
+      "units": [
+        {
+          "theme": "Arz Kabuğunun (Yerkürenin) Yapısı",
+          "hours": "10",
+          "E": "Kayaçların yapısı\nTektonik deformasyonlar\nHarici kuvvetlerin etkileri\nHidrojeoloji",
+          "D": "Jeolojik zamanları ve kayaçların özelliklerini açıklar.\nTektonik hareketleri ve tektonizma sonucu oluşan yapıyı açıklar.\nHarici kuvvetleri ve oluşan yapıların etkilerini açıklar.\nHidrojeolojiyi ve hidrojeolojinin etkilerini açıklar."
+        },
+        {
+          "theme": "Magma ve Magmanın Oluşturduğu Kayaçlar",
+          "hours": "10",
+          "E": "Magmanın fiziksel ve kimyasal özellikleri\nPlutonizma, metamorfizma ve volkanizma kavramları",
+          "D": "Magmanın fiziksel ve kimyasal özelliklerini açıklar.\nPlutonizma, volkanizma ve metamorfizmanın özelliklerini ve oluşumunu açıklar.\nJeolojik zamanların bölümlerini ve kayaç oluşumundaki rolünü açıklar."
+        },
+        {
+          "theme": "Yerkabuğunun Hareketleri",
+          "hours": "8",
+          "E": "Depremler\nEpirojenik ve orojenik hareketler",
+          "D": "Depremlerin çeşitlerini ve etkilerini açıklar.\nEpirojenik ve orojenik hareketleri açıklar."
+        },
+        {
+          "theme": "Mineroloji",
+          "hours": "10",
+          "E": "Minerallerin cins ve türleri\nKayaçların asal elemanları",
+          "D": "Minerallerin cins ve türlerini açıklar.\nKayaçların asal elemanlarını açıklar."
+        },
+        {
+          "theme": "Petrografi",
+          "hours": "10",
+          "E": "Kayaçların analiz yöntemleri\nMetalik madenlerin petrografik özellikleri\nEndüstriyel hammadde kaynaklarının özellikleri",
+          "D": "Kayaçların analiz yöntemlerini açıklar.\nMetalik madenlerin oluşum şekillerini ve petrografik özelliklerini açıklar.\nEndüstriyel ham madde kaynaklarını ve özelliklerini açıklar."
+        },
+        {
+          "theme": "Enerji Ham Maddelerinin Oluşumu",
+          "hours": "10",
+          "E": "Fosil yakıtlar\nJeotermal enerji kaynakları\nRadyoaktif hammadde kaynakları",
+          "D": "Fosil yakıtların oluşumunu ve çeşitlerini açıklar.\nJeotermal enerji kaynaklarını ve kullanım alanlarını açıklar.\nRadyoaktif ham madde kaynaklarını ve radyoaktif etkilere karşı korunma önlemlerini açıklar."
+        },
+        {
+          "theme": "Petrol ve Doğalgazın Fiziksel ve Kimyasal Özellikleri",
+          "hours": "4",
+          "E": "Petrol ve doğalgaz tanımı\nPetrol ve doğalgazın fiziksel ve kimyasal özellikleri\nPetrol ve doğalgazın oluşum süreci",
+          "D": "Petrol ve doğalgazı açıklar.\nPetrol ve doğalgazın fiziksel ve kimyasal özelliklerini açıklar.\nPetrol ve doğalgazın oluşum sürecini açıklar."
+        },
+        {
+          "theme": "Petrol Sistemi ve Bu Sistemin Temel Bileşenleri",
+          "hours": "2",
+          "E": "Petrol sistemi\nPetrolün oluşum mekanizması\nKaynakkaya, rezervuar ve örtü kaya çeşitleri",
+          "D": "Bir petrol sistemini açıklar.\nPetrolün oluşum mekanizmasını ve türüm-göç ilişkisini açıklar.\nKaynakkaya, rezervuar, örtü kaya ve çeşitlerini açıklar."
+        },
+        {
+          "theme": "Petrol Havzaları ve Havza Çeşitleri",
+          "hours": "2",
+          "E": "Petrol havzaları, havza çeşitleri ve havza oluşumu\nPetrol oluşum mekanizması ve havza ilişkisi\nPetrol havzalarının dünya üzerindeki dağılımları ve çeşitleri",
+          "D": "Petrol havzaları, havza çeşitleri ile Havza oluşum mekanizmasını açıklar.\nPetrol oluşum mekanizması ve havza ilişkisini açıklar.\nPetrol havzalarının dünya üzerindeki dağılımları ve çeşitlerini açıklar."
+        },
+        {
+          "theme": "Petrol Kapanları ve Kapan Tipleri",
+          "hours": "2",
+          "E": "Petrol kapanı nedir, açıklar, kapan oluşum mekanizması\nPetrol kapan tiplerini\nÜlkemizde gözlenen petrol tipleri ve bulunduğu bölgeler",
+          "D": "Petrol kapanı ve kapan oluşum mekanizmasını açıklar.\nPetrol kapan tiplerini anlatır.\nÜlkemizdeki petrol tiplerini ve tiplerine göre bulunduğu bölgeleri açıklar."
+        },
+        {
+          "theme": "Petrol Arama Yöntemleri ve Diğer Petrol Türleri",
+          "hours": "4",
+          "E": "Petrol arama yöntemleri\nPetrol aramacılığı yöntemleri\nGaz hidratlar, oil-shale, tar-sand ve ülkemizde bulunabileceği yerler",
+          "D": "Petrol arama yöntemlerini açıklar.\nPetrol arama yöntemlerinin sıralama şekillerini açıklar.\nGaz hidratlar, oil-shale, tar-sand açıklayarak, ülkemizde bulunabileceği yerleri sıralar."
+        }
+      ],
+      "hash": "783f04e91e05a8ffb1bed49962ac809bff1286263a80f6ee57ada93fcb7e30c0",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "2_MAKİNE ELEMANLARI VE MADEN MAKİNELERİ Düzeltme 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/maden.rar",
+      "units": [
+        {
+          "theme": "Bağlantı Elemanları",
+          "hours": "18",
+          "E": "Sökülebilen bağlantı elemanları\nEmniyetli bağlantı elemanları\nSökülemeyen bağlantı elemanları",
+          "D": "İş sağlığı ve güvenliği tedbirlerini alarak vida, cıvata, saplama ve somun ile makine parçalarını birleştirir.\nİş sağlığı ve güvenliği tedbirlerini alarak emniyetli bağlantı elemanlarından pim, perno, kama ve segmanlar ile makine parçalarını birleştirir.\nİş sağlığı ve güvenliği tedbirlerini alarak perçin ve kaynak ile makine parçalarını birleştirir."
+        },
+        {
+          "theme": "Hareket Aktarma Elemanları",
+          "hours": "18",
+          "E": "Miller, muylular\nYataklar\nKavramalar\nKayış kasnak sistemleri\nDişli çarklar",
+          "D": "İş sağlığı ve güvenliği tedbirlerini alarak mil ve muylu ile makine parçalarının montajını yapar.\nKaymalı ve yuvarlanmalı yatak çeşitlerini ve kullanım yerlerini açıklar.\nSabit, kaymalı, hareketli ve esnek kavrama çeşitlerini ve kullanım yerlerini açıklar.\nİş sağlığı ve güvenliği tedbirlerini alarak tezgâhlarda kullanılan kam, kasnak ve kayışlar ile hareket aktarma işlemleri yapar.\nDişli çark çeşitlerini ve kullanım yerlerini açıklar."
+        },
+        {
+          "theme": "Yeraltı Maden Makineleri",
+          "hours": "18",
+          "E": "Yeraltı kazı makineleri\nYeraltı yükleme makineleri\nYeraltı nakliyat makineleri\nYeraltı maden ocaklarındaki kuyular, vinçler, varageller, kullanılan makine ve yardımcı donanımlar\nYeraltı sondaj makineleri",
+          "D": "İş sağlığı ve güvenliği tedbirlerini alarak yer altı kazı ve yükleme makinelerinin özellikleri ve çalışma prensiplerini açıklar.\nİş sağlığı ve güvenliği tedbirlerini alarak yer altı yükleme makinelerinin özellikleri ve çalışma prensiplerini açıklar.\nİş sağlığı ve güvenliği tedbirlerini alarak yer altı nakliyat makinelerinin özellikleri ve çalışma prensiplerini açıklar.\nİş sağlığı ve güvenliği tedbirlerini alarak yer altı maden ocaklarındaki kuyu, vinç, varageller ve kullanılan diğer makine ve"
+        },
+        {
+          "theme": "Yerüstü Maden Makineleri",
+          "hours": "18",
+          "E": "Sondaj makineleri\nYerüstü delik delme ve doldurma makineleri\nYer üstü kazı ve yükleme makineleri\nYerüstü kırma ve taşıma makineleri\nYerüstü madenlerde (mermer) kesme makineleri",
+          "D": "İş sağlığı ve güvenliği tedbirlerini alarak yer üstü sondaj işlemini ve sondaj makinelerinin özellikleri ile çalışma prensiplerini açıklar.\nİş sağlığı ve güvenliği tedbirlerini alarak yer üstü delik delme ve doldurma makinelerinin özellikleri ve çalışma prensiplerini açıklar.\nİş sağlığı ve güvenliği tedbirlerini alarak yer üstü kazı ve yükleme makinelerinin özellikleri ve çalışma prensiplerini açıklar.\nİş sağlığı ve güvenliği tedbirlerini alarak yer üstü kırma ve taşıma makinelerinin özellikleri ve çalışma prensiplerini açıklar.\nİş sağlığı ve güvenliği tedbirlerini alarak yer üstü madenlerde mermer kesme makinelerinin özellikleri ve çalışma prensiplerini açıklar."
+        }
+      ],
+      "hash": "3d2f2a942bc867bfd2f6cea132bc021d5bf0fc5d97c5ee4715a0e11722543de2",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "3_MADENCİLİĞE GİRİŞ 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/maden.rar",
+      "units": [
+        {
+          "theme": "Temel Maden Kavramları",
+          "hours": "12",
+          "E": "Maden ve üretimi\nMaden teknolojisinde kullanılan terimler",
+          "D": "Maden teknolojisinde kullanılan genel madencilikle ilgili temel terimleri açıklar.\nMaden çeşitleri ve maden kaynaklarını, maden üretim yöntemlerini ve ülkemizdeki maden kaynaklarının ekonomik ve jeopolitik yönden dünyadaki yeri ve önemini açıklar."
+        },
+        {
+          "theme": "Maden Çeşitleri",
+          "hours": "18",
+          "E": "Kömür madeni\nMermer madeni\nDiğer önemli madenler",
+          "D": "İş sağlığı ve güvenliği tedbirlerini alarak kömür madeninin oluşumu ve çeşitli yöntemlerle kömür üretimini açıklar.\nİş sağlığı ve güvenliği tedbirlerini alarak mermer madeninin oluşumu ve çeşitli yöntemlerle mermer üretimini açıklar.\nİş sağlığı ve güvenliği tedbirlerini alarak krom, bakır, çinko-kurşun, demir oluşumu ve çeşitli yöntemlerle bu madenlerin üretimini açıklar."
+        },
+        {
+          "theme": "Bor Madeni",
+          "hours": "24",
+          "E": "Bor madeni ve üretimi\nTürkiye’de ve dünyadaki önemi",
+          "D": "İş sağlığı ve güvenliği tedbirlerini alarak bor madeninin oluşumu, üretimi ve zenginleştirme yöntemlerini açıklar.\nİş sağlığı ve güvenliği tedbirlerini alarak bor madeninin ülkemiz ile dünya için önemi ve bor madeninden elde edilen ürünleri açıklar."
+        },
+        {
+          "theme": "Maden Arama Yöntemleri",
+          "hours": "8",
+          "E": "Sondaj ile arama\nUzaktan algılama yöntemi ile arama\nKlasik yöntem ile arama\nJeofizik-jeoelektrik ve jeomanyetik yöntem ile arama",
+          "D": "İş sağlığı ve güvenliği tedbirlerini alarak sondaj ile arama yöntemini açıklar.\nİş sağlığı ve güvenliği tedbirlerini alarak uzaktan algılama ile arama yöntemini açıklar.\nİş sağlığı ve güvenliği tedbirlerini alarak kasik arama yöntemini açıklar.\nİş sağlığı ve güvenliği tedbirlerini alarak jeofizik- jeoelektrik ve jeomanyetik arama yöntemlerini açıklar."
+        }
+      ],
+      "hash": "0f6a886001840373fd2c26ffcc74eb6b845e54d1b43fa3b8e4e45fe690e37aef",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "4_TEKNİK RESİM 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/maden.rar",
+      "units": [
+        {
+          "theme": "Geometrik Çizimler",
+          "hours": "27",
+          "E": "Eğik ve Dik Standart Yazı\nÇizgi Çalışmaları\nGeometrik Şekiller",
+          "D": "Teknik resim kurallarına (TS EN ISO standartlarına) uygun olarak eğik ve dik standart yazı yazar.\nTeknik resmin endüstrideki önemi üzerinde durulur.\nTeknik resim araç gereçleri ve çizim kâğıtları üzerinde durulur.\nStandart yazı ve norm yazı örnekleri verilir.\nNorm yazı temrinleri verilir.\nTeknik resim kurallarına uygun olarak serbest elle ve çizim takımlarıyla çizgi çalışmaları yapar\nÇizgi çeşitleri ve çizgi kalınlıkları üzerinde durulur.\nÇizgi çeşitlerinin kullanım alanları ile ilgili örnekler verilir.\nÇizgi çalışması temrinleri verilir.\nTeknik resim kurallarına uygun olarak geometrik şekiller çizer.\nTeknik resimde açı, paralellik ve diklik kavramları üzerinde durulur.\nÇember ve teğet doğrular üzerinde durulur.\nTeğet çizim örnekleri verilir.\nÇokgen çizim yöntemleri üzerinde durulur.\nAçılı çizimler, çember ve teğet çizimleri, çokgen çizim temrinleri verilir.\nÇokgen çizim örnekleri verilir.\nElips, oval, parabol, evolvent, spiral çizimlerine girilmez."
+        },
+        {
+          "theme": "Görünüş Çıkarma",
+          "hours": "27",
+          "E": "Teknik Resim Görünüşler\nKesit Görünüşler",
+          "D": "Teknik resim kurallarına uygun olarak serbest elle ve çizim takımlarıyla çeşitli iş parçalarına ait görünüşleri çizer.\nİzdüşüm ve görünüş çeşitleri üzerinde durulur.\nGörünüş sayısı, yardımcı, detay ve özel görünüş"
+        },
+        {
+          "theme": "Ölçülendirme Ve Yüzey İşlemleri",
+          "hours": "27",
+          "E": "Ölçülendirme\nYüzey Pürüzlülük İşlemleri\nTolerans İşlemleri",
+          "D": "Teknik resim kurallarına uygun olarak resmini çizdiği iş parçalarının ölçülendirme işlemini yapar\nÖlçülendirme işlemi, doğru ölçülendirmenin önemi üzerinde durulur.\nÖlçülendirme sistemleri, çeşitleri ve yöntemleri üzerinde durulur.\nÖlçek türleri ve ölçeklendirme oranlarına örnekler verilir.\nÖlçülendirme ve ölçeklendirme temrinleri verilir.\nTeknik resim kurallarına uygun olarak resmini çizdiği iş parçalarına ait yüzey pürüzlülük değerlerini uygun sembolleri kullanarak resim üzerinde gösterir.\nİmalatta yüzey pürüzlülüğü, yüzey kalite çeşitleri ve yüzey pürüzlülük değerinin ölçülme yöntemleri üzerinde durulur.\nYüzey kalite sembolündeki değer ve işaretler ile ilgili temrinler verilir.\nTeknik resim kurallarına uygun olarak resmini çizdiği iş parçalarına ait tolerans değerlerini uygun sembolleri kullanarak"
+        },
+        {
+          "theme": "Kroki, Perspektif Ve Yapım Resmi",
+          "hours": "27",
+          "E": "Kroki Çizimi\nPerspektif Çizimi\nİmalat Resmi Çizimi",
+          "D": "Teknik resim kurallarına uygun olarak standart resim kâğıtlarına çeşitli iş parçalarının kroki resimlerini çizer.\nİmalatta kroki resmi, kroki çizmenin önemi üzerinde durulur.\nKroki çiziminde işlem sırası üzerinde durulur.\nMakine parçalarında kroki çizme temrinleri verilir.\nTeknik resim kurallarına uygun olarak standart resim kâğıtlarına çeşitli iş parçalarının perspektif resimlerini çizer.\nPerspektif kavramı, perspektif çizmenin önemi üzerinde durulur.\nPerspektif resim türleri ve perspektif resim özellikleri üzerinde durulur.\nİzometrik, eğik ve merkezi perspektif üzerinde durulur.\nİmalatta kullanılan perspektif temrinleri verilir.\nTeknik resim kurallarına uygun olarak standart resim kâğıtlarına çeşitli iş parçalarının imalat resimlerini çizer.\nİmalat resmi, imalat resminin özellikleri üzerinde durulur.\nİmalat resim ölçeği, görünüş sayısı, kesit ve detaylarla ilgili örnekler verilir.\nİmalat resim temrinleri verilir."
+        }
+      ],
+      "hash": "f5507e73833be0ea25a46d97685eaacb4d7dc2b309d037251da2eba9441ca405",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    }
+  ]
+}

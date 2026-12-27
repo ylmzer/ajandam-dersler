@@ -1,0 +1,498 @@
+{
+  "schema": 1,
+  "version": 1,
+  "area": "Bilişim Teknolojileri",
+  "courses": [
+    {
+      "name": "BİLGİSAYARLI TASARIM UYGULAMALARI 9",
+      "model": "maarif",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9/bilisim.rar",
+      "units": [
+        {
+          "theme": "Temel Teknik Resim Uygulamaları",
+          "hours": "14",
+          "D": "Temel teknik resim uygulamaları yapabilme",
+          "E": "Çizgi Çalışması Norm Yazı Yazma Temel Geometrik Çizimler İzdüşüm Görünüşlerini Çizme İzdüşüm Görünüşlerini Ölçülendirme",
+          "steps": "Verilen çizgi çeşitlerini sürdürerek yapmak Verilen çizgi çeşitlerini ölçerek yeniden çizmek Verilen boşluklara harfleri dik yazı olarak yazmak Verilen boşluklara harfleri norm yazı olarak yazmak Verilen yazıyı yazı şablonu kullanarak yazmak Verilen temel geometrik çizimleri çizmek Verilen doğru parçalarını eşit parçalara bölmek Üçgen, dörtgen, beşgen ve altıgen çizmek Perspektifi verilen parçanın üç boyutlu görünüşünü çıkarmak Perspektifi verilen parçanın üç boyutlu görünüşünü ölçülerine uygun çıkarmak Üç boyutlu görünüşü verilen nesnenin ölçü değerlerini resmin üzerine yazmak",
+          "skills": "SDB3.2",
+          "values": "D3.2",
+          "literacy": "OB2"
+        },
+        {
+          "theme": "Üç Boyutlu Çizim Uygulamaları",
+          "hours": "36",
+          "D": "Üç boyutlu çizim uygulamaları yapabilme",
+          "E": "3B Nesne İşlemleri 3B Baskı İşlemleri Yapay Zekâ ile 3B Tasarım",
+          "steps": "Seri, paralel ve karışık devrelerde eş değer direnç hesaplamak ve ölçmek Seri ve paralel kondansatör bağlantılarında eş değer kapasiteyi hesaplamak ve ölçmek Seri ve paralel bobin bağlantılarında toplam endüktansı hesaplamak ve ölçmek Led diyot ile Kapasite desarj gösterge devresi yapmak 3B devre uygulamasında transistörlü trafik lambası simülasyonu devresi yapmak 3B devre uygulamasında led diyot üzerinden geçen akımı ölçmek ve renk parlaklığını karşılaştırmak Delikli plaket üzerinde flip-flop uygulaması yapmak",
+          "values": "D3.2"
+        },
+        {
+          "theme": "Temel Elektronik Uygulamaları",
+          "hours": "22",
+          "D": "Temel elektronik uygulamaları yapabilme",
+          "E": "Dirençler Kondansatörler Bobinler Diyotlar Transistörler Elektronik Devrelerde Akım ve Gerilim Ölçümü Lehimleme"
+        }
+      ],
+      "hash": "8ad784800e65ed1186b63f42c0a187d5b60638472c8ffee23e9bf522d1713bf0",
+      "formDate": "07.09.2026",
+      "grade": "9",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/BİLGİSAYARLI TASARIM UYGULAMALARI 9 (BİLİŞİM TEKNOLOJİLERİ).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "BİLİŞİM TEKNOLOJİLERİNİN TEMELLERİ 9",
+      "model": "maarif",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9/bilisim.rar",
+      "units": [
+        {
+          "theme": "Dijital Dönüşüm",
+          "hours": "24",
+          "D": "Dijital dünyadaki etik, güvenlik ve dönüşüm süreçlerini uygulayabilme",
+          "E": "Bilişim ve Yapay Zekâ Etiği Dijital Güvenlik Dijital Hijyen Dijital Dönüşüm ve Yeni Nesil Teknolojiler",
+          "steps": "Yapay zekâ tarafından üretilmiş bir görseli veya içeriği doğrulama araçlarını kullanarak analiz etmek Dijital bir içerik üretmek için dikkat edilmesi gereken “Etik Beyannamesi” hazırlamak Çevrimiçi araçlar ile parola güçlerini test ederek güvenli bir dijital hesap yapılandırması (parola + 2FA) yapmak Haftalık dijital denge ve hijyen planı hazırlamak Geleceğin akıllı şehri veya fabrikası için IoT ve bulut bilişim destekli bir zihin haritası oluşturmak",
+          "skills": "SDB1.1, SDB2.2",
+          "values": "D17.2",
+          "literacy": "OB1, OB2"
+        },
+        {
+          "theme": "Yapay Zekâ Teknolojileri",
+          "hours": "24",
+          "D": "Yapay zekâ teknolojilerini kullanabilme",
+          "E": "Yapay Zekâ Temel Kavramları Üretken Yapay Zekâ Araçları Yapay Zekâ Destekli Otomasyon Sistemleri",
+          "steps": "Klasik bir program ile bir yapay zekâ modelinin aynı problemi (hava durumu tahmini) çözme yöntemlerini kıyaslayan bir tablo hazırlamak Bir senaryo için metin, görsel ve ses tabanlı bir hikâye oluşturmak Temel bir chatbot senaryosu (karar ağacı/akış diyagramı) tasarlamak",
+          "values": "D3.3",
+          "literacy": "OB1, OB2"
+        },
+        {
+          "theme": "Donanım Birimleri",
+          "hours": "24",
+          "D": "Donanım birimleri uygulamalarını yapabilme",
+          "E": "Kasa İçi Donanımlar Dış Donanım Birimleri Elektronik Atık Yönetimi",
+          "steps": "Statik elektrik önlemlerini alarak kasanın hazırlığını yapmak Kasanın iç ve dış bağlantılarını yapmak Donanım elemanlarının testini yaparak kullanılabilir olanları ayırmak",
+          "skills": "SDB2.2",
+          "values": "D17.2"
+        },
+        {
+          "theme": "İşletim Sistemleri",
+          "hours": "28",
+          "D": "İşletim sistemlerini yapılandırabilme",
+          "E": "Sistem İlk Açılış Ayarları Kapalı Kaynak Kodlu İşletim Sistemi Açık Kaynak Kodlu İşletim Sistemi Donanım ve Yazılım Sorunları",
+          "steps": "Kurulum USB’si hazırlayarak sistem açılışını ayarlamak Kapalı kaynak kodlu işletim sistemini yapılandırmak Açık kaynak kodlu işletim sistemini yapılandırmak Donanım testleri gerçekleştirip teknik servis raporu hazırlamak",
+          "literacy": "OB2"
+        },
+        {
+          "theme": "Ağ Temelleri",
+          "hours": "20",
+          "D": "Ağ temelleri uygulamalarını yapabilme",
+          "E": "Ağ Sisteminin Fiziksel Bağlantı Tasarımı Ağ Cihazların Fiziksel Bağlantıları TCP/IP Adresi",
+          "steps": "Kat planı için ağ tasarım şeması hazırlamak T568B standardına uygun kablo hazırlayıp test etmek Statik IP adresi tanımlayıp erişim kontrolü yapmak",
+          "literacy": "OB2"
+        },
+        {
+          "theme": "Açık Kaynak Kodlu Ofis Programları",
+          "hours": "24",
+          "D": "Açık kaynak kodlu ofis programlarını kullanabilme",
+          "E": "Kelime İşlemci Programı Hesap Tablosu Programı Sunum Hazırlama Programı",
+          "steps": "Resmî dilekçe kurallarına uygun belge hazırlayıp PDF formatında dışarı aktarmak Formüller ve grafikler kullanarak hesap tablosu uygulamasında çalışma kitabı hazırlamak Sunu hazırlama uygulamasında hazırlanan çalışmayı sınıfta sunmak",
+          "skills": "SDB2.2",
+          "literacy": "OB1, OB2, OB7"
+        }
+      ],
+      "hash": "6dcbb26f8e60fea2b73c3197a700d74fa8a2dd9562f7e4bd69f05ff0696c8679",
+      "formDate": "07.09.2026",
+      "grade": "9",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/BİLİŞİM TEKNOLOJİLERİNİN TEMELLERİ 9 (BİLİŞİM TEKNOLOJİLERİ).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "PROGRAMLAMA TEMELLERİ 9",
+      "model": "maarif",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9/bilisim.rar",
+      "units": [
+        {
+          "theme": "Algoritmik Düşünme ve Tasarım",
+          "hours": "16",
+          "D": "Problemlere uygun algoritmik çözümler tasarlayabilme",
+          "E": "Problem analizi ve bileşenleri Akış şeması (Flowchart)",
+          "steps": "Bir otomat makinesinin çalışma mantığını girdi-işlem-çıktı tablosuyla analiz etmek. Analiz edilen otomat sürecini standart akış şeması sembolleriyle kağıt üzerinde çizmek.",
+          "values": "D3.3, D16.3, D19.2",
+          "literacy": "OB2"
+        },
+        {
+          "theme": "Temel Programlama Yapıları",
+          "hours": "24",
+          "D": "Temel programlama yapılarını kullanarak kullanıcı etkileşimli yazılımlar geliştirebilme",
+          "E": "Değişkenler, Sabitler ve Veri Türleri Kullanıcı Etkileşimi ve Tür Dönüşümü Operatörler ve İşlem Önceliği Yapay Zekâ Kod Denetimi",
+          "steps": "Kod-Asistan için \"Kullanıcı Kayıt Etiketleri\" (isim, yaş, boy) ve isimlendirme standartlarını oluşturmak. input() verilerini int/float tipine dönüştürerek \"Yaş Hesaplayıcı\" modülünü kodlamak. İşlem önceliğine dikkat ederek \"Vücut Kitle İndeksi\" hesaplama fonksiyonunu yazmak. Yapay zekâ tarafından üretilen hatalı bir kod bloğundaki \"tür hatasını\" bulup düzeltmek.",
+          "values": "D3.2, D3.3, D16.3",
+          "literacy": "OB2, OB7"
+        },
+        {
+          "theme": "Karar Yapıları ve Döngüler",
+          "hours": "32",
+          "D": "Kontrol yapılarını kullanarak program akışını yönetebilme",
+          "E": "Koşul Yapıları ve Mantıksal Operatörler Döngü Yapıları ve Liste İşlemleri Grafiksel Görselleştirme",
+          "steps": "Kullanıcı girişine göre farklı tepkiler veren \"Akıllı Menü Karar Yapısı\"nı oluşturmak. \"Günlük Görev Listesi\"ndeki elemanları for döngüsüyle numaralandırarak ekrana yazdırmak. Grafik kütüphanesi (Turtle vb.) ve döngüler kullanarak sarmal bir logo tasarımı yapmak.",
+          "skills": "SDB1.2",
+          "values": "D3.2, D16.3",
+          "literacy": "OB2, OB7"
+        },
+        {
+          "theme": "Modüler Programlama ve Fonksiyonlar",
+          "hours": "24",
+          "D": "Tekrar eden kodları fonksiyonlar kullanarak modüler ve sürdürülebilir yapılara dönüştürebilme",
+          "E": "Fonksiyon Tanımlama ve Veri Akışı Modüler Mimari ve Değişken Etki Alanı Kod Kalitesi ve Denetimi",
+          "steps": "Projedeki selamlama ve hesaplama adımlarını parametre alan ve return dönen fonksiyonlara taşımak. Kodları \"arayuz.py\" ve \"hesaplamalar.py\" şeklinde ayırıp import komutuyla birleştirmek. Fonksiyonlar için YZ desteğiyle Docstring dökümantasyonu yazma ve Issue takibi yapmak.",
+          "skills": "SDB3.1",
+          "values": "D3.2, D3.3",
+          "literacy": "OB2"
+        },
+        {
+          "theme": "Veri Yönetimi ve Kalıcı Program Yapıları",
+          "hours": "24",
+          "D": "Gelişmiş veri yapılarını ve dosya sistemlerini kullanarak verileri organize edebilme",
+          "E": "Gelişmiş Veri Yapıları (Dictionary) Dosya İşlemleri (I/O) Veri Formatları ve Denetim",
+          "steps": "Kullanıcı tercihlerini (tema, dil, ad) tutan iç içe geçmiş bir Profil Sözlüğü (dict) kurgulamak. Profil verilerini program kapandığında kaybolmaması için JSON dosyasına yazma ve okumak. YZ yardımıyla karmaşık veri setlerini JSON formatına dönüştürme ve .gitignore yapılandırmak.",
+          "values": "D3.2, D16.3",
+          "literacy": "OB7, OB2"
+        },
+        {
+          "theme": "Dayanıklılık, Etik ve Sunum",
+          "hours": "24",
+          "D": "İstisna yönetimi tekniklerini kullanarak program dayanıklılığını optimize edebilme",
+          "E": "İstisna Yönetimi ve Hata Ayıklama (Debugging) Bilişim Etiği ve Veri Güvenliği Dijital Portfolyo ve Proje Sunumu",
+          "steps": "Sayı beklendiği yere metin girilmesi gibi durumlara karşı try- except blokları eklemek. Kullanıcı verilerinin gizliliğini (GDPR/KVKK farkındalığı) sağlayan \"Veri Güvenliği Kontrolü\" yapmak. Tüm gelişim sürecini kapsayan v3.0 final sürümünü dijital portfolyo (GitHub) üzerinden savunmak.",
+          "skills": "SDB1.2",
+          "values": "D16.3, D6.2, D3.2",
+          "literacy": "OB2, OB1"
+        }
+      ],
+      "hash": "dccf27d6f913ca47df048558d294f1662338173926f053c6b151a9f65b45b317",
+      "formDate": "07.09.2026",
+      "grade": "9",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/PROGRAMLAMA TEMELLERİ 9 (BİLİŞİM TEKNOLOJİLERİ).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "Ağ Sistemleri ve Anahtarlama 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/bilisim.rar",
+      "units": [
+        {
+          "theme": "Ağlara Giriş",
+          "hours": "10",
+          "E": "Ağlara Giriş",
+          "D": "Ağlara Giriş"
+        },
+        {
+          "theme": "Yerel Ağ Sistemleri",
+          "hours": "20",
+          "E": "Yerel Ağ Sistemleri",
+          "D": "Yerel Ağ Sistemleri"
+        },
+        {
+          "theme": "Ağ Hizmetleri",
+          "hours": "20",
+          "E": "Ağ Hizmetleri",
+          "D": "Ağ Hizmetleri"
+        },
+        {
+          "theme": "Ağ Adresleme",
+          "hours": "30",
+          "E": "Ağ Adresleme",
+          "D": "Ağ Adresleme"
+        },
+        {
+          "theme": "Alt Ağlar",
+          "hours": "50",
+          "E": "Alt Ağlar",
+          "D": "Alt Ağlar"
+        },
+        {
+          "theme": "Anahtarlar",
+          "hours": "40",
+          "E": "Anahtarlar",
+          "D": "Anahtarlar"
+        },
+        {
+          "theme": "Sanal Yerel Alan Ağları (VLAN)",
+          "hours": "50",
+          "E": "Sanal Yerel Alan Ağları (VLAN)",
+          "D": "Sanal Yerel Alan Ağları (VLAN)"
+        },
+        {
+          "theme": "LAN Yedekliliği",
+          "hours": "40",
+          "E": "LAN Yedekliliği",
+          "D": "LAN Yedekliliği"
+        },
+        {
+          "theme": "Üçüncü Katman Anahtarlar",
+          "hours": "40",
+          "E": "Üçüncü Katman Anahtarlar",
+          "D": "Üçüncü Katman Anahtarlar"
+        },
+        {
+          "theme": "Anahtar Güvenliği",
+          "hours": "30",
+          "E": "Anahtar Güvenliği",
+          "D": "Anahtar Güvenliği"
+        },
+        {
+          "theme": "Geniş Alan Ağ Sistemleri",
+          "hours": "30",
+          "E": "Geniş Alan Ağ Sistemleri",
+          "D": "Geniş Alan Ağ Sistemleri"
+        }
+      ],
+      "hash": "f6c822a62292b61d522b7a8611429115483742359b2dec38356fafe9e546bf14",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/AĞ SİSTEMLERİ VE ANAHTARLAMA 10 (Bilişim Teknolojileri).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "Robotik ve Kodlama 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/bilisim.rar",
+      "units": [
+        {
+          "theme": "Robotik için Mikrodenetleyici kart",
+          "hours": "8",
+          "E": "Mikrodenetleyici Kart Yapısı ve Çeşitleri\nRobot Türleri ve Eğitsel Amaçlı Robotlar\nRobotta Mekanik/Elektromekanik Bileşenler\nRobotta Elektronik Bileşenler",
+          "D": "Mikrodenetleyici kart yapısı ve çeşitlerini açıklar.\nMikrodenetleyici kartın fiziksel yapısını açıklar.\nMikrodenetleyici kart çeşitlerini listeler.\nOnline çizim ve simülasyon programına giriş yapar.\nOnline çizim ve simülasyon programının menülerini kullanır.\nOnline çizim ve simülasyon programında Blink uygulamasını yapar.\nRobot türleri ve eğitsel amaçlı robotları açıklar.\nRobot kavramını açıklar.\nRobot çeşitlerini açıklar.\nEğitsel robotlarla ilgili kapsamlı bilgi verir.\nOnline çizim ve simülasyon programında düğme (button) uygulamasını yapar.\nRobotta mekanik/elektromekanik bileşenleri açıklar.\nOnline çizim ve simülasyon programında LED uygulamalarını yapar.\nRobotta elektronik bileşenleri açıklar."
+        },
+        {
+          "theme": "Mikrodenetleyici kart Uygulamaları",
+          "hours": "58",
+          "E": "Sistem Gereksinimlerine Uygun Mikrodenetleyici Kart\nMikrodenetleyici Kartın Bilgisayarla Bağlantısının Gerçekleştirilmesi\nGeliştirme Ortamının Kullanılması\nSeri İletişim Yöntemleri\nGeliştirme Ortamında Operatörlerin Kullanılması\nGeliştirme Ortamında Değişkenlerin Kullanılması\nGeliştirme Ortamında Fonksiyonların Kullanılması\nOrtam Kütüphaneleri",
+          "D": "Sistem gereksinimlerine uygun mikrodenetleyici kart yazılımı kurulumunu yapar.\nMikrodenetleyici kart yazılımını açıklar ve kurulumunu yapar.\nBilgisayarla mikrodenetleyici kart arasında uygun yöntemlerle bağlantı oluşturur.\nBilgisayar ile mikrodenetleyici arasında bağlantı oluşturmak için gerekli olan adımları anlatır.\nBlink örnek uygulamasının program kodlarını anlatır.\nMikrodenetleyici kart çeşitlerini ve bağlantı portunun seçilmesini anlatır.\nMikrodenetleyici karta programın yüklenmesini anlatır ve uygular.\nGeliştirme ortamı söz dizimi kurallarını programa uygun şekilde kullanır.\nLED yapısını anlatır.\nBreadboard kullanımını anlatır.\nMikrodenetleyici IDE programında söz dizim kurallarını anlatır.\nMikrodenetleyici kart ve Breadboard’a gerekli devre elemanlarının takılmasını gösterir.\nMikrodenetleyici kart ile 1 LED’li uygulamanın çalışma mantığını anlatır ve uygulamasını yapar.\nMikrodenetleyici kart ile 2, 5 ve 7 LED’li uygulamalarını yapar.\nMikrodenetleyici kart ile trafik lambası kontrolü uygulaması için devrenin elektriksel çizimini yapar ve programını yazar.\nMikrodenetleyici kartın dijital portlarının"
+        },
+        {
+          "theme": "Robot Uygulamaları",
+          "hours": "42",
+          "E": "Özgün Proje Çalışması\nProjenin Sunumu",
+          "D": "Bireysel veya toplumsal soruna çözüm üreten özgün bir proje geliştirir.\nEğitsel robot bileşenlerini anlatır ve gösterir.\nRobot gövdesini anlatır ve gösterir.\nMotorlar konusunu anlatır ve gösterir.\nTekerlekler konusunu anlatır ve gösterir.\nMotor Sürücüleri anlatır ve gösterir.\nMesafe sensörünü anlatır ve gösterir.\nÇizgi izleme sensörünü anlatır ve gösterir.\nIR alıcıları anlatır ve gösterir.\nEnerji kaynağı konusunu anlatır ve gösterir.\nEğitsel robotun devre şemasını anlatır.\nEğitsel robotun montajını anlatır ve uygulamasını yapar.\nEğitsel robotun programlanmasını anlatır ve uygulamasını yapar.\nProje sunumu yapar.\nEğitsel robotun uzaktan kumanda ile kontrolü uygulamasını yapar ve çalışmasını anlatır.\nEğitsel robot ile engelden kaçma uygulamasını yapar ve çalışmasını anlatır.\nEğitsel robot ile çizgi izleme uygulamasını yapar ve çalışmasını anlatır.\nEğitsel robotun Bluetooth ile kontrolü uygulamasını yapar ve çalışmasını anlatır."
+        }
+      ],
+      "hash": "7a9f0b86f88804b54b711240e3c529b4f7726a9202061b298263d2af400fd884",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/ROBOTİK VE KODLAMA 10 (Bilişim Teknolojileri).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "Nesne Tabanlı Programlama 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/bilisim.rar",
+      "units": [
+        {
+          "theme": "Çalışma Ortamı ve Temel İşlemler",
+          "hours": "30",
+          "E": "Çalışma Ortamı ve Temel İşlemler",
+          "D": "Çalışma Ortamı ve Temel İşlemler"
+        },
+        {
+          "theme": "Karar ve Döngü Yapıları",
+          "hours": "40",
+          "E": "Karar ve Döngü Yapıları",
+          "D": "Karar ve Döngü Yapıları"
+        },
+        {
+          "theme": "Sınıflar (Class)",
+          "hours": "80",
+          "E": "Sınıflar (Class)",
+          "D": "Sınıflar (Class)"
+        },
+        {
+          "theme": "Diziler (Arrays) ve Koleksiyonlar (Collections)",
+          "hours": "40",
+          "E": "Diziler (Arrays) ve Koleksiyonlar (Collections)",
+          "D": "Diziler (Arrays) ve Koleksiyonlar (Collections)"
+        },
+        {
+          "theme": "Form Uygulamaları",
+          "hours": "80",
+          "E": "Form Uygulamaları",
+          "D": "Form Uygulamaları"
+        },
+        {
+          "theme": "Veri Tabanı İşlemleri",
+          "hours": "90",
+          "E": "Veri Tabanı İşlemleri",
+          "D": "Veri Tabanı İşlemleri"
+        }
+      ],
+      "hash": "c8c012ced49785143197f976661d27ee754344f168fdf9bc2430f2d69c092c14",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/NESNE TABANLI PROGRAMLAMA 10 (Bilişim Teknolojileri).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "Bilişim Teknolojileri_Bilgisayarlı Tasarım Uygulamaları 9",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/bilisim.rar",
+      "units": [
+        {
+          "theme": "Temel Teknik Resim",
+          "hours": "18",
+          "E": "Temel Teknik Resim",
+          "D": "Temel Teknik Resim"
+        },
+        {
+          "theme": "Bilgisayarlı Çizim",
+          "hours": "18",
+          "E": "Bilgisayarlı Çizim",
+          "D": "Bilgisayarlı Çizim"
+        },
+        {
+          "theme": "Dijital Üretim",
+          "hours": "36",
+          "E": "Dijital Üretim",
+          "D": "Dijital Üretim"
+        }
+      ],
+      "hash": "3bb5ed50eb835b5918501e4bc7998e35dddfc043c7d9daecb6c9f0dd3353599d",
+      "formDate": "10.07.2025",
+      "grade": "9",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "Bilişim Teknolojileri_Bilişim Teknolojilerinin Temelleri 9",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/bilisim.rar",
+      "units": [
+        {
+          "theme": "Bilişim Etiği",
+          "hours": "6",
+          "E": "Etik ve bilişim etiği kavramları\nBilgi güvenliği yönetimi temel kavramları\nTemel Güvenlik Prensipleri\nFikri Mülkiyet",
+          "D": "Etik ve Bilişim Etiği kavramlarını açıklar.\nBilgi Güvenliği Yönetimi Temel kavramlarını açıklar\nTemel Güvenlik Prensiplerini açıklar.\nFikri Mülkiyet Hakkını açıklar"
+        },
+        {
+          "theme": "Dijital Dönüşüm",
+          "hours": "6",
+          "E": "Birinci Sanayi Devrimini açıklar\nİkinci Sanayi Devrimi açıklar\nÜçüncü Sanayi Devrimini açıklar\nDördüncü Sanayi Devrimini açıklar\nDijital dönüşüm kavramlarını açıklar\nBüyük veri teknolojilerini açıklar\nArttırılmış Gerçeklik ve Sanallaştırmayı açıklar\nSimülasyon Sistemlerini açıklar\nOtomasyon ve Sensör Teknolojilerini açıklar\nBulut Bilişim Sistemlerini açıklar",
+          "D": "Birinci Sanayi Devrimini açıklar\nİkinci Sanayi Devrimi açıklar"
+        },
+        {
+          "theme": "İç Donanım Birimleri",
+          "hours": "12",
+          "E": "İç Donanım Birimleri",
+          "D": "İç Donanım Birimleri"
+        },
+        {
+          "theme": "Dış Donanım Birimleri",
+          "hours": "9",
+          "E": "Dış Donanım Birimleri",
+          "D": "Dış Donanım Birimleri"
+        },
+        {
+          "theme": "İşletim Sistemleri ve Kurulumları",
+          "hours": "21",
+          "E": "İşletim Sistemleri ve Kurulumları",
+          "D": "İşletim Sistemleri ve Kurulumları"
+        },
+        {
+          "theme": "İşletim Sistemleri Temel Kullanımı",
+          "hours": "24",
+          "E": "İşletim Sistemleri Temel Kullanımı",
+          "D": "İşletim Sistemleri Temel Kullanımı"
+        },
+        {
+          "theme": "Ağ Temelleri",
+          "hours": "30",
+          "E": "Ağ Temelleri",
+          "D": "Ağ Temelleri"
+        }
+      ],
+      "hash": "f71169f87b7965d8332f706dd2ef455ac5ff7eb9377a8a3702b952a2d75adfce",
+      "formDate": "10.07.2025",
+      "grade": "9",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "Bilişim Teknolojileri_Programlama Temelleri 9",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/bilisim.rar",
+      "units": [
+        {
+          "theme": "Problem Çözme ve Algoritmalar",
+          "hours": "16",
+          "E": "Problem çözme ve temel kavramlar\nProblem Türleri\nProblem Çözmede Temel Işlemler\nAlgoritmalar\nAlgoritma Hataları\nAkış Diyagramları",
+          "D": "Problem çözme sürecindeki temel kavramları açıklar.\nProblem kavramı açıklanır.\nProblem çözme süreci açıklanır.\nProblem türlerini açıklar.\nGünlük hayatta karşılaşılabilecek problemler açıklanır.\nBilgisayarlar aracılığıyla çözülebilecek problemler açıklanır.\nVerilen problem için uygun teknikleri kullanarak çözüm bulur.\nProblem çözmek için kullanılabilecek bazı yöntemler açıklanır.\nProblem çözme adımlarını kullanarak bir problemin nasıl çözülebileceği açıklanır.\nVerilen problemi çözmek üzere farklı algoritmalar tasarlar.\nOperatörler açıklanır.\nİşlem önceliği açıklanır.\nAlgoritma kavramı açıklanır.\nFarklı algoritma örnekleri verilerek çözümün nasıl yapılacağı açıklanır.\nAlgoritmanın hatalarını giderir.\nProblem çözmede algoritma hataları ve hata giderme anlatılır.\nVerilen problemin çözümüne uygun akış şemaları oluşturur.\nFlowchart(akış diyagramı) programının masaüstü kurulumu gösterilir.\nFlowchart programının çevrimiçi kullanımı anlatılır.\nFlowchart programı kullanarak akış şemaları hazırlatılır.\nDoğrusal akış şemalarının nasıl hazırlanacağı örneklerle gösterilir.\nKarar ifadeleri içeren akış şemalarının nasıl hazırlanacağı örneklerle gösterilir.\nDöngü içeren akış şemalarının nasıl hazırlanacağı örneklerle gösterilir."
+        },
+        {
+          "theme": "Programlama Dili Temelleri",
+          "hours": "8",
+          "E": "Program ve Yazılım\nPython Kurulumu\nPython İçin Gerekli Araçlar",
+          "D": "Programlama dilinin özelliklerini ve diğer programlama dillerinden farklarını açıklar.\nPopüler programlama dilleri listelenir.\nPopüler programlama dillerinin benzerlikleri/farklılıkları açıklanır.\nKullanılacak olan programlama dilinin diğer dillerden farkları açıklanır.\nProgramlama dilini bilgisayarına kurar.\nProgramlama dilinin programının işletim sistemine uygun versiyonu bilgisayara kurulmasını açıklar.\nProgramlama dili kullanmak için gerekli araçları kurar.\nUygun bir editör seçilir ve bilgisayara kurulur.\nGerekli editör ayarlarını yaptırır.\nKütüphane kavramını açıklar ve gerekli kütüphanelerin kurulumunu yaptırır."
+        },
+        {
+          "theme": "Veri Yapıları",
+          "hours": "28",
+          "E": "Değişken, Sabit ve Operatörler\nVeri Tipleri\nVeri Tipi Dönüşümleri\nFarklı veri tipleri",
+          "D": "Programlama dilinde, değişken, sabit ve operatörleri kullanır.\nDeğişken ve sabit açıklanır.\nDeğişken isimlendirme kuralları açıklanır.\nOperatörler açıklanır.\nProgramlama dilinde veri tiplerini amacına uygun kullanır.\nKarakter türündeki veriler açıklanır.\nSayısal türündeki veriler açıklanır.\nProgramlama dilinde tanımladığı veriye ait temel fonksiyonların yer aldığı programları geliştirir.\nInput() fonksiyonu ile kullanıcıdan veri aldırır.\nTür dönüşümü yaptırır.\nBasit uygulamalar yaptırır.\nFarklı veri tiplerini (listeler, sözlükler vb.) kullanarak programlar geliştirir.\nListe veri tipi açıklanır.\nTuples veri tipi açıklanır.\nDictionary veri tipi açıklanır.\nSets veri tipi açıklanır."
+        },
+        {
+          "theme": "Karar Ve Döngü Yapıları",
+          "hours": "32",
+          "E": "Karar Yapıları\nDöngüler",
+          "D": "Kontrol yapılarını kullanarak programlar geliştirir.\nKarar kontrol deyimi açıklanır.\nKarar kontrol deyimlerini kullandırır.\nTekrarlı yapıları kullanarak programlar geliştirir.\nDöngü kavramı açıklanır.\nDöngüleri kullandırır."
+        },
+        {
+          "theme": "Fonksiyonlar",
+          "hours": "28",
+          "E": "Fonksiyonlar ve fonksiyon tanımlama işlemleri\nFonksiyon türleri",
+          "D": "Programlama dilinde fonksiyonları kullanır.\nFonksiyon kavramı açıklanır.\nFonksiyon kullandırır.\nFonksiyon kavramı açıklanır.\nFonksiyon kullandırır.\nKendi fonksiyonunu tanımla işlemi açıklanır.\nTanımladığı fonksiyonu tanımlar ve düzenletir.\nParametre kavramı açıklanır.\nFonksyionlarda parametreleri kullandırır.\nDeğer döndürme kavramı açıklanır.\nDeğer döndüren fonksiyon yaptırır.\nFonksiyon türlerine göre programlar geliştirir.\nLambda fonksiyon kavramı açıklanır.\nLambda fonksiyonu kullandırır.\nÖzyinelemeli fonksiyon açıklanır.\nÖzyinelemeli fonksiyon yazdırılır.\nFonksiyonların yerel ve genel değişkenler ile etkileşimi hakkında bilgi verir."
+        },
+        {
+          "theme": "Tarih Ve String Işlemleri",
+          "hours": "12",
+          "E": "Tarih Nesnesi\nTarih Bilgisinin Biçimlendirilmesi\nString (Metin) İşlemleri",
+          "D": "Tarih nesnesi oluşturur.\nTarih nesnesi kullanılır.\nTarih bilgisini biçimlendirir.\nTarih bilgisi biçimlendirme kriterleri açıklanır.\nMetin bilgisini biçimlendirir.\nMetin bilgisi biçimlendirme kriterleri açıklanır"
+        },
+        {
+          "theme": "Hata Yakalama İşlemleri",
+          "hours": "8",
+          "E": "Hata Yakalama İşlemleri",
+          "D": "Hata Yakalama İşlemleri"
+        },
+        {
+          "theme": "Dosya İşlemleri",
+          "hours": "12",
+          "E": "Dosya İşlemleri",
+          "D": "Dosya İşlemleri"
+        }
+      ],
+      "hash": "9d51f7122f59fa36c270a8e970eddefffc861fef8e2564ea25161026529ab27a",
+      "formDate": "10.07.2025",
+      "grade": "9",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    }
+  ]
+}

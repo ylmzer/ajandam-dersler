@@ -1,0 +1,389 @@
+{
+  "schema": 1,
+  "version": 1,
+  "area": "Tekstil Teknolojisi",
+  "courses": [
+    {
+      "name": "TEMEL TEKSTİL UYGULAMALARI 9",
+      "model": "maarif",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9/tekstil.rar",
+      "units": [
+        {
+          "theme": "Temel El Aletleri",
+          "hours": "10",
+          "D": "Temel el aletlerini kullanabilme",
+          "E": "Kontrol ve Vida Sıkma Aletleri Uzunluk Ölçümü Çap Ölçümü Bakım Anahtarları Diğer Ekipmanlar",
+          "steps": "Düz ve yıldız tornavida kullanarak farklı vida türlerinde sökme - takma işlemi yapmak Şerit ve katlanabilir metre ile verilen nesnelerin uzunluklarını ölçmek Aynı nesne üzerinde yapılan ölçümleri karşılaştırıp tablo hazırlamak Kumpas kullanarak farklı materyallerin çap ölçümlerini yapmak El aletlerini kullanım amaçlarına göre sınıflandırmak",
+          "values": "D3.2, D18.2"
+        },
+        {
+          "theme": "İplikçilik",
+          "hours": "18",
+          "D": "İplikçiliği açıklayabilme",
+          "E": "İplikçiliğin Temel Kavramları İplik Makineleri",
+          "steps": "Doğal, yapay ve geri dönüşüm liflerini özelliklerine göre sınıflandırmak Lif-iplik türlerini eşleştirme ve sınıflandırma tablosu yapmak İplik üretiminde kullanılan temel makinelerin işleyişini sınıfa sunmak",
+          "skills": "SDB2.1, SDB2.2"
+        },
+        {
+          "theme": "İplik Numaralandırma Sistemleri",
+          "hours": "16",
+          "D": "İplik numa- ralandırma sistemlerine göre numara tespiti yapa- bilme",
+          "E": "İplik Numaralandırma Ölçü Birimleri İplik Uzunluk Numaralandırma Sistemleri İplik Ağırlık Numara- landırma Sistemleri Şerit, Fitil, İplik Numara Tespiti",
+          "steps": "Numara metrik ve numara İngiliz sistemlerinde iplik numarası tespiti yapmak Teks ve denye sistemlerinde iplik numarası tespiti yapmak",
+          "skills": "SDB2.2"
+        },
+        {
+          "theme": "Ana Örgü Çeşitleri",
+          "hours": "24",
+          "D": "Ana örgü çeşitlerini çizebilme",
+          "E": "Bezayağı Örgüsü Dimi Örgüsü Saten Örgüsü",
+          "steps": "Bezayağı, dimi ve saten örgülerinin çizim adımlarını izleyerek örgü çizimlerini yapmak Bezayağı, dimi ve saten örgülerine ait tahar ve armür planlarını çizmek Bezayağı, dimi ve saten örgülerinin atkı ve çözgü kesitlerini oluşturmak Bezayağı, dimi ve saten örgülerini teknik özellikleri açısından karşılaştırmak",
+          "values": "D3.2",
+          "literacy": "OB1"
+        },
+        {
+          "theme": "Numune Kumaş Dokuma",
+          "hours": "36",
+          "D": "Numune kumaş dokuyabilme",
+          "E": "Numune Dokuma Tezgâhını/Makinesi Numune Dokuma Tezgâhında/ Makinesinde Kumaş Dokuma",
+          "steps": "Dokuma düğümlerini uygulamak Hazırlanan çözgüyü tezgâha almak Tahar planına uygun olarak çözgü ipliklerini gücü telleri ve tarak dişlerinden geçirmek Ağızlık açma, atkı atma ve tefeleme işlemlerini uygulamak Numune kumaş dokuma uygulaması yapmak Dokunan numune kumaşı sergilemek",
+          "skills": "SDB2.1, SDB2.2",
+          "values": "D3.2, D16.3, D18.2",
+          "literacy": "OB1"
+        },
+        {
+          "theme": "Temel Örme Sistemlerine Göre Örme Kumaşlar",
+          "hours": "16",
+          "D": "Temel örme sistemlerine göre örme kumaşlarını açıklayabilme",
+          "E": "Örme Sistemleri Örücü Elemanlar Örme Kumaşın Özellikleri",
+          "steps": "Örme makinelerinde makine inceliğini teknik özellikleri açısından karşılaştırmak Örme makinelerinde kullanılan örücü elemanları (iğne, platin vb.) ayırt etmek Örmecilikteki temel örgü hareketlerini ayırt etmek Düz ve yuvarlak örme kumaşları karşılaştırmak",
+          "skills": "SDB2.1"
+        },
+        {
+          "theme": "El Örme",
+          "hours": "32",
+          "D": "El örme yapabilme",
+          "E": "Düz El Örme Makinesi Düz El Örme Kumaş Üretimi Yuvarlak El Örme Makinesi Yuvarlak El Örme Kumaş Üretimi",
+          "steps": "Düz el örme makinelerinde üretilen temel örgü yapılarını ayırt etmek Düz el örme makinesinin kısımlarını ve görevlerini ayırt etmek Düz el örme makinesinde kumaş üretimi yapmak Yuvarlak el örme makinesinin kısımlarını ve görevlerini ayırt etmek Yuvarlak el örme makinesinde kumaş üretimi yapmak",
+          "skills": "SDB2.1, SDB2.2",
+          "values": "D16.3, D18.2"
+        },
+        {
+          "theme": "Dokusuz Yüzeyler",
+          "hours": "16",
+          "D": "Dokusuz yüzeyleri açıklayabilme",
+          "E": "Dokusuz Yüzeylerin Temel Özellikleri Dokusuz Yüzeyleri Elde Etme Yöntemleri",
+          "steps": "Lif türleri ile dokusuz yüzeylerin kullanım alanlarını eşleştirmek Dokusuz yüzeylerin üretim yöntemleri ve kullanım alanlarını içeren sınıflandırma tablosu oluşturmak",
+          "skills": "SDB2.1",
+          "values": "D18.3",
+          "literacy": "OB1"
+        },
+        {
+          "theme": "Boyama Laboratuvarı Araç Gereci",
+          "hours": "16",
+          "D": "Boyama laboratuvarı araç gerecini kullanabilme",
+          "E": "Kütle Ölçümü Hacim Ölçümü Kütle Hesabı Hacim Hesabı",
+          "steps": "Hassas ve elektronik terazilerle belirlenen miktarlardaki kimyasal maddeleri tartmak Manuel pipetleme işlemini uygulamak Otomatik pipet kullanarak uygulama yapmak Katı maddelerin kütle hesaplamalarını yapmak Sıvı maddelerin hacim hesaplamalarını yapmak Ölçüm işlemleri sonrasında kullanılan araç ve gereci uygun şekilde temizlemek",
+          "values": "D3.2, D16.3, D18.2"
+        },
+        {
+          "theme": "Temel Boyama",
+          "hours": "36",
+          "D": "Temel boyama uygulamalarını yapabilme",
+          "E": "Ön Terbiye İşlemleri Tekstil Mamulünü Boyama",
+          "steps": "Ön terbiye işlemlerini lif türlerine göre sınıflandırmak Selüloz esaslı mamule ağartma işlemi yapmak Verilen mamul ağırlığına göre boyama reçetesi bileşenlerini hesaplamak Pamuklu mamulün boyama işlemini adım adım gerçekleştirmek Pamuklu kumaş üzerine batik boyama uygulaması yapmak Yapılan boyama ve batik ürünlerini sergilemek",
+          "skills": "SDB2.1",
+          "values": "D3.2, D16.3"
+        },
+        {
+          "theme": "Temel Baskı",
+          "hours": "36",
+          "D": "Temel baskı uygulamalarını yapabilme",
+          "E": "Desen Çizimi Baskı İşlemi",
+          "steps": "Seçilen bir temaya uygun deseni kâğıda çizmek Çizilen deseni uygun teknikle renklendirmek Pigment baskı patını reçeteye uygun şekilde hazırlamak Hazır şablon kullanarak baskı işlemini uygulamak Hazırlanan baskı numunelerini sergilemek",
+          "skills": "SDB2.1",
+          "values": "D16.3, D18.2",
+          "literacy": "OB1"
+        },
+        {
+          "theme": "Temel Bitim İşlemleri",
+          "hours": "32",
+          "D": "Temel bitim işlemlerini yapabilme",
+          "E": "Mekanik Apre İşlemleri Kimyasal Apre İşlemleri",
+          "steps": "Selüloz esaslı kumaşlarda mekanik apre uygulamasını (örn. sanforize) yapmak Selüloz esaslı kumaşlar üzerinde kimyasal apre uygulamasını (örn. yumuşaklık apre) yapmak",
+          "values": "D3.4, D16.3, D18.2"
+        }
+      ],
+      "hash": "766c76a15d264b958857a00a3ab5eda317951024dd4805b757f132f9ea164969",
+      "formDate": "07.09.2026",
+      "grade": "9",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/TEMEL TEKSTİL UYGULAMALARI 9 (TEKSTİL TEKNOLOJİSİ).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "BASKI KİMYASI 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/tekstil.rar",
+      "units": [
+        {
+          "theme": "Laboratuvarda Çalışma Güvenliği",
+          "hours": "24",
+          "E": "Laboratuvarda Kişisel Hazırlıklar\nLaboratuvar Koşullarını Değerlendirmek\nYönetmelik ve Mevzuata Uygun Olarak Laboratuvarda Güvenlik Önlemleri\nLaboratuvar Kazalarında İlk Yardım",
+          "D": "Laboratuvarda kişisel hazırlıklar yapar.\nHijyen ve sanitasyonu açıklar\nKişisel temizlik kurallarını açıklar\nLaboratuvar Çalışma kurallarını açıklar.\nKişisel temizlik ve bakım yapar\nGerekli koruyucu malzemeleri kullanır.\nİş kıyafeti ve koruyucu malzemelerin bakım ve temizliğini yapar.\nLaboratuvar koşullarını değerlendirir.\nLaboratuvarın tanımı ve önemini açıklar.\nLaboratuvarın fiziki yapısını açıklar.\nLaboratuvar zemini ve tezgâhları kontrol eder.\nGaz ve su tesisatını kontrol eder.\nMalzeme dolaplarının kontrolünü yapar.\nÇalışma yerinin havalandırma kontrolünü yapar.\nÇeker ocakların kullanıma hazır olup olmadığını kontrol eder.\nIşıklandırma kontrolü yapar.\nAtıkların muhafaza edileceği yerleri kontrol eder.\nYönetmelik ve mevzuata uygun olarak laboratuvarda güvenlik önlemlerini alır.\nGenel güvenlik önlemlerini açıklar.\nKimyasalların sınıflandırılmasını, kimyasal maddelerle çalışma güvenliğini açıklar.\nKimyasal maddelerin etiketlenmesini açıklar.\nKimyasal maddelerin depolanmasını açıklar.\nKimyasal maddelerle güvenli çalışma kurallarını açılar.\nGenel güvenlik kontrollerini yapar.\nKimyasal maddelerle güvenli çalışma önlemlerini alır.\nKimyasal maddelerin etiketleme işlemini yapar.\nLaboratuvar kazalarında ilk yardım yapar.\nİlkyardım ve önemini açıklar.\nİlkyardım malzemelerini açıklar.\nLaboratuvarda oluşabilecek kesik ve yaralanmalarda ilk yardımı açıklar.\nLaboratuvarda oluşabilecek yanıklarda ilk yardımı açıklar.\nİlkyardım malzemelerini tanır.\nLaboratuvarda oluşabilecek kazalarda yapılması gereken ilkyardım uygulamalarını yapar."
+        },
+        {
+          "theme": "Kütle Ölçümü",
+          "hours": "14",
+          "E": "Hassas Terazide tartım\nNet kütle miktarı Hesabı",
+          "D": "Tekniğine uygun olarak hassas terazide tartım yapar.\nKütleyi ve ağırlığı açıklar.\nKütle birimlerini açıklar.\nKütle birimlerini birbirine dönüştürür.\nUluslararası birim sistemlerini açıklar.\nTartım ile ilgili bilgileri açıklar.\nTartım kaplarının özelliklerini sıralar.\nTartım cihazlarını açıklar."
+        },
+        {
+          "theme": "Hacim Ölçümü",
+          "hours": "14",
+          "E": "Sıvılarda hacim ölçümü\nKatılarda hacim ölçümü",
+          "D": "Tekniğine uygun olarak sıvılarda hacim ölçümü yapar.\nUluslar arası hacim birimlerini açıklar.\nUluslar arası hacim birimlerini birbirine dönüştürmeyi açıklar.\nPipet çeşitlerini açıklar.\nPipet ile hacim ölçmeyi açıklar.\nMezür ile hacim ölçmeyi açıklar.\nBüret ile hacim ölçmeyi açıklar.\nDispenser çeşitlerini açıklar.\nDispenser ile hacim ölçmeyi açıklar.\nPipet ile hacim ölçümü yapar.\nMezür ile hacim ölçümü yapar.\nBüret ile hacim ölçümü yapar.\nDispenser ile hacim ölçümü yapar.\nÖlçüm yaparken sıvının oluşturacağı iç bükeyin alt ve üst noktasını gözlemler.\nRaporunu hazırlar\nTekniğine uygun olarak katılarda hacim ölçümü yapar.\nBelirli bir geometrik şekli olan katıların hacim hesaplamalarını açıklar.\nBelirli bir geometrik şekli olmayan katıların hacim hesaplamalarını açıklar.\nKüp, dikdörtgen prizma, silindir, küre v.b cisimlerin boyutlarını ölçer\nKüp, dikdörtgen prizma, silindir, küre v.b cisimlerin hacimlerini hesaplar."
+        },
+        {
+          "theme": "Tekstilde Yoğunluk ve Viskozite Ölçümü",
+          "hours": "20",
+          "E": "Tekstilde Sıvıların Yoğunluğunu Ölçmek\nTekstilde Sıvıların Yüzey Gerilimini Ölçmek\nTekstilde Sıvıların Viskozitesini Ölçmek",
+          "D": "Tekstilde kullanılan sıvıların yoğunluğunu ölçer.\nDansimetre ile yoğunluk ölçmeyi açıklar.\nDansimetre ile sıvıların yoğunluğunu ölçer.\nBomemetre ile bome derecesini ölçmeyi açıklar.\nBomemetre ile sıvıların bome derecesini ölçer.\nAlkolimetre ile ölçmeyi açıklar.\nAlkolimetre ile alkol derecesini ölçer\nPiknometre ile sıvıların yoğunluğunu ölçmeyi açıklar.\nPiknometre çeşitlerini sıralar.\nPiknometre ile yoğunluk ölçer.\nHacim ölçümü ve hesaplamalarını açıklar.\nÖlçümlerle ilgili hesaplamaları yapar.\nTekstilde kullanılan sıvıların yüzey gerilimini ölçer.\nYüzey gerilimi kuvvetlerini açıklar.\nYüzey gerilim değişimini açıklar.\nÇözeltilerin yüzey gerilimini açıklar.\nYüzey gerilimini ölçme metotlarını sıralar.\nYüzde çözelti kavramlarını açıklar.\nKapilar yükselme metodunu açıklar.\nDamla ağırlığı metodunu açıklar.\nStalagmometreyi deneye hazır hale getirir.\nReferans numunesini stalagmometreden damlayan birim zamandaki damla sayısını kaydeder.\nÖlçümlerle ilgili hesaplamaları yapar.\nTekstilde kullanılan sıvıların viskozitesini ölçer.\nViskozite, akışkan ve akıcılık terimlerini tanımlar.\nViskozitenin birimini açıklar.\nViskoziteye etki eden faktörleri sıralar.\nStokes yasasını açıklar.\nKapiler akma yöntemini açıklar.\nViskozimetrelerin çalışma prensiplerini açıklar.\nHesaplamaları açıklar.\nViskozimetreyi dik olarak spora sabitler.\nViskozimetrenin A seviyesinin üstüne kadar puar yardımıyla referans sıvısını çeker.\nReferans sıvısı A seviyesinden geçerken kronometreyi çalıştırır.\nB seviyesine geldiğinde kronometreyi durdurur.\nAkış süresini kaydeder.\nAynı işlemi sıvı numunesi ile tekrar eder.\nHesaplamaları yapar.\nRaporunu hazırlar."
+        }
+      ],
+      "hash": "7e10ab92bd02685fc5d099a59a58486d9c5a28e170cb4a5afd99873eacf1a027",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "BOYA VE APRE VE LABORANTLIĞI TEK. BOYAMA VE APRE TEKNİKLERİ ATÖLYESİ DBF 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/tekstil.rar",
+      "units": [
+        {
+          "theme": "Selüloz Esaslı Materyali Boyama",
+          "hours": "55",
+          "E": "Direkt Boyar Maddelerle Boyama Yapmak\nReaktif Boyar Maddelerle Boyama Yapmak\nKüp Boyar Maddelerle Boyama Yapmak\nPigment Boyar Maddelerle Boyama Yapmak",
+          "D": "Direkt Boyar Maddelerle Boyama Yapar.\nDirekt boyar maddelerin yapısını ve özelliklerini açıklar\nSelüloz ile direkt boyar maddeler arasındaki bağları tanımlar\nDirekt boyar maddelerle çektirme yöntemine göre boyamayı açıklar.\nDirekt boyar maddelerle emdirme yöntemine göre boyamayı açıklar.\nHazır reçete kullanmayı kavratır.\nBoyama diyagramını kavratır.\nBanyonun pH’ını açıklar.\nKullanılan kimyasalları ve görevlerini ilişkilendirir.\nDirekt boyar maddeyi çözerek boya banyosunun hazırlanmasını açıklar\nBoyama banyosunu kontrol etmeyi ve numune almayı açıklar.\nBoyama sonrası yapılan ard işlemleri sıralar.\nBoyanacak selüloz materyali hazırlar\nBoyama için banyo hazırlar\nReçetedeki madde miktarlarını hesaplayarak tartar\nBoyama yöntemine göre işlemi uygular\nNumune alarak ara kontroller yapar\nBoyama sonrası ard işlemleri yapar\nReaktif Boyar Maddelerle Boyama Yapar.\nReaktif boyar maddelerin yapısını ve özelliklerini açıklar\nSelüloz ile reaktif boyar maddeler arasındaki bağları tanımlar.\nReaktif boyar maddelerle çektirme yöntemine göre boyamayı açıklar.\nReaktif boyar maddelerle emdirme yöntemine göre boyamayı açıklar.\nHazır reçete kullanmayı kavratır.\nBoyama diyagramını kavratır.\nBanyonun pH’ını açıklar.\nKullanılan kimyasalları ve görevlerini ilişkilendirir.\nReaktif boyar maddeyi çözerek boya banyosunun hazırlanmasını açıklar\nBoyama banyosunu kontrol etmeyi ve numune almayı kavratır.\nBoyama sonrası yapılan ard işlemleri sıralar\nBoyanacak selüloz materyali hazırlar\nBoyama için banyo hazırlar\nReçetedeki madde miktarlarını hesaplayarak tartar\nBoyama yöntemine göre işlemi uygular\nNumune alarak ara kontroller yapar\nBoyama sonrası ard işlemleri yapar"
+        },
+        {
+          "theme": "Protein Esaslı Materyali Boyama",
+          "hours": "44",
+          "E": "Asit Boyar Maddelerle Boyama Yapmak\nMetal Kompleks Boyar Maddelerle Boyama Yapmak\nKromlama Boyar Maddelerle Boyama Yapmak",
+          "D": "Asit Boyar Maddelerle Boyama Yapar.\nAsit boyar maddelerin yapısını, çeşitlerini ve özelliklerini açıklar\nYünün asit boyar maddeleri ile boyanmasını kavrar\nİpeğin asit boyar maddeleri ile boyanmasını kavrar\nHazır reçete kullanmayı kavratır.\nBoyama diyagramını çizer.\nBanyonun pH’ını açıklar.\nKullanılan kimyasalları ve görevlerini ilişkilendirir.\nAsit boyar maddeyi çözerek boya banyosunun hazırlanmasını açıklar\nBoyama banyosunu kontrol etmeyi ve numune almayı kavratır.\nBoyama sonrası yapılan ard işlemleri sıralar\nBoyanacak protein materyalleri hazırlar\nBoyama için banyo hazırlar\nReçetedeki madde miktarlarını hesaplayarak tartar\nBoyama yöntemine göre işlemi uygular\nNumune alarak ara kontroller yapar\nBoyama sonrası ard işlemleri yapar\nMetal Kompleks Boyar Maddelerle Boyama Yapar.\nMetal kompleks boyar maddelerin yapısını ve çeşitlerini açıklar\nYünün metal kompleks boyar maddeleri ile boyanmasını açıklar\nİpeğin metal boyar maddeleri ile boyanmasını açıklar\nHazır reçete kullanmayı kavratır.\nBoyama diyagramını kavratır.\nBanyonun pH’ını açıklar.\nKullanılan kimyasalları ve görevlerini ilişkilendirir.\nMetal kompleks boyar maddeyi çözerek boya banyosunun hazırlanmasını açıklar\nBoyama banyosunu kontrol etmeyi ve numune almayı kavratır.\nBoyama sonrası yapılan ard işlemleri sıralar.\nBoyanacak protein materyalleri hazırlar\nBoyama için banyo hazırlar\nReçetedeki madde miktarlarını hesaplayarak tartar\nBoyama yöntemine göre işlemi uygular\nNumune alarak ara kontroller yapar\nBoyama sonrası ard işlemleri yapar\nKromlama Boyar Maddelerle Boyama Yapar\nKromlama boyar maddelerin yapısını ve özelliklerini açıklar\nÖn kromlama metodu (krom-mordan) kavratır.\nSonradan kromlama metodu kavratır\nTek adımlı kromlama ( meta krom ) metodu kavratır\nHazır reçete kullanmayı kavratır.\nBoyama diyagramını kavratır."
+        },
+        {
+          "theme": "Sentetik Materyali Boyama",
+          "hours": "55",
+          "E": "Dispersiyon Boyar Maddeleri İle Polyesteri Boyamak\nKatyonik Boyar Maddelerle Poliakrilonitrili Boyamak\nAsit Boyar Maddelerle Poliamidi Boyamak\nMetal Kompleks Boyar Maddelerle Poliamidi Boyamak",
+          "D": "Dispersiyon Boyar Maddeleri İle Polyesteri Boyar\nDispersiyon boyar maddelerin yapısını ve özelliklerini açıklar\nDispersiyon boyar maddeleriyle polyesterin carrier / htyöntemi ile boyanmasını açıklar\nDispersiyon boyar maddeleriyle polyesterin HT yöntemi ile boyanmasını açıklar\nDispersiyon boyar maddeleriyle polyesterin termosol yöntemi ile boyanmasını açıklar.\nHazır reçete kullanmayı kavratır.\nBoyama diyagramını çizer.\nBanyonun pH’ını açıklar.\nKullanılan kimyasalları ve görevlerini ilişkilendirir.\nDispersiyon boyar madde ile boya banyosunun hazırlanmasını açıklar.\nBoyama banyosunu kontrol etmeyi ve numune almayı kavratır.\nBoyama sonrası yapılan ard işlemleri sıralar.\nBoyanacak polyester materyalleri hazırlar\nBoyama için banyo hazırlar\nReçetedeki madde miktarlarını hesaplayarak tartar\nBoyama yöntemine göre işlemi uygular\nNumune alarak ara kontroller yapar\nBoyama sonrası ard işlemleri yapar\nKatyonik Boyar Maddelerle Poliakrilonitrili Boyar\nKatyonik Boyar maddelerle Akriliklerin boyanmasında temel bilgileri açıklar.\nRetarder İle Poliakrilonitrilin boyanmasını açıklar\nHT boyama yöntemi ile boyanmasını açıklar\nKontinü boyama yöntemi ile boyanmasını açıklar\nHazır reçete kullanmayı kavratır.\nBoyama diyagramını kavrar\nBanyonun pH’ını açıklar.\nKullanılan kimyasalları ve görevlerini ilişkilendirir.\nKatyonik boyar madde ile boya banyosunun hazırlanmasını açıklar"
+        },
+        {
+          "theme": "Karışım Elyaf Boyama",
+          "hours": "66",
+          "E": "Lif Karışımlarını Boyamak\nPamuk/ Viskon Karışımlarını Boyamak\nPamuk / Polyester Karışımlarını Boyamak\nPolyester / Yün Karışımlarını Boyamak\nYün / poliakrilonitril karışımlarını boyamak\nYün / Poliamid Karışımlarını Boyamak",
+          "D": "Lif Karışımlarını Boyama Boyar\nGenel lif yapılarını sınıflandırır.\nElyaf karışımının amacını açıklar\nLif karışımlarının genel özelliklerini sıralar\nLif ( ikili ve üçlü ) karışımlarını açıklar\nLif karışımlarının boyanmasında elde edilen renk efektlerini açıklar\nBoyar madde seçimini kavratır.\nBoyama yöntemlerini listeler.\nPamuk/ Viskon Karışımlarını Boyar\nPamuk / viskon karışımlarının reaktif boyar maddelerle boyanmasını açıklar\nPamuk / viskon karışımlarının direkt boyar maddelerle boyanmasını açıklar\nPamuk / viskon karışımlarının boyanma yöntemlerini listeler.\nHazır reçete kullanmayı kavratır.\nBoyama diyagramını çizer.\nBanyonun pH’ını ayırt eder.\nKullanılan kimyasalları ve görevlerini ilişkilendirir.\nBoyar maddeyi çözerek boya banyosunun hazırlanmasını açıklar\nBoyama banyosunu kontrol etmeyi ve numune almayı kavratır.\nBoyama sonrası yapılan ard işlemleri sıralar.\nBoyanacak Pamuk/ Viskon karışımı materyalleri hazırlar\nBoyama için banyo hazırlar\nReçetedeki madde miktarlarını hesaplayarak tartar\nBoyama yöntemine göre işlemi uygular\nNumune alarak ara kontroller yapar\nBoyama sonrası ard işlemleri yapar\nPamuk / Polyester Karışımlarını Boyar\nPamuk / polyester karışım materyalleri boyayan boyar madde çeşitlerini sıralar\nEmdirme yöntemine göre boyamayı kavrar\nÇektirme yöntemine göre boyamayı kavrar\nHazır reçete kullanmayı kavratır.\nBoyama diyagramını çizer\nBanyonun pH’ını ayırt eder.\nKullanılan kimyasalları ve görevlerini ilişkilendirir.\nBoyar maddeyi çözerek boya banyosunun hazırlanmasını açıklar\nBoyama banyosunu kontrol etmeyi ve numune almayı kavratır.\nBoyama sonrası yapılan ard işlemleri sıralar\nBoyanacak pamuk/ polyester karışımı materyalleri hazırlar\nBoyama için banyo hazırlar"
+        },
+        {
+          "theme": "Proses Hazırlama",
+          "hours": "33",
+          "E": "Ön Terbiye Prosesi Hazırlamak\nBoyama Prosesi Hazırlamak\nHataları Düzeltme (Tamir) Prosesi Hazırlamak",
+          "D": "Ön Terbiye Prosesi Hazırlar\nEyaf özelliğine göre ön terbiye işlemlerini açıklar\nHedeflenen mamule göre uygulama yöntemlerini ve reçetelerini açıklar.\nÖn terbiye işleminden kaynaklanan hataları belirler.\nKumaşa uygun ön terbiye işlemlerini ayırt eder\nÖn terbiye yöntemini seçer\nHer işleme ait reçete düzenler\nReçete hesaplamasını yapar\nÖn terbiye sonrası ard işlemleri ayırt eder\nBoyama Prosesi Hazırlar\nRenk ve renk karışımı bilgilerini açıklar.\nBoyar madde üzerindeki etiketlerin nasıl okunacağını açıklar\nElyaf özelliğine göre boyayan boyar maddeler ve boyanma yöntemlerini açıklar\nBoyar maddelerin yapısını açıklar\nKombinasyon oluşturmada dikkat edilmesi gereken faktörleri açıklar\nBoyamada kullanılacak kimyasal maddeleri listeler\nBoyama ile ilgili reçeteleri kavratır.\nBoyama diyagramını çizer.\nBoyama sonrası işlemleri sıralar\nYeni renkler elde eder\nBoyar maddeleri birbirinden ayırt eder\nBoyama yöntemlerini uygular\nBoyama reçetesi tanzim eder\nBoyama diyagramını çizer"
+        },
+        {
+          "theme": "Hedef Rengi Bulma",
+          "hours": "44",
+          "E": "Hedef Renge Yakın Arşivdeki Çalışmaya Bakarak Tahmini Reçete Yazmak\nDeneme Boyamalar Yaparak Hedef Renk İçin Reçete Tanzim Etmek",
+          "D": "Hedef Renge Yakın Arşivdeki Çalışmaya Bakarak Tahmini Reçete Yazar\nHedef renge uygun boyar madde ve boyama yöntemini açıklar\nMüşteriden numune almayı kavratır.\nHedef rengin reçetesini tahmin eder\nArşivden renk araştırması yapmayı kavratır.\nSpektral fotometre ile reçete belirlemeyi kavratır.\nBoyar maddenin nasıl belirlendiğini açıklar.\nKimyasal maddelerin nasıl belirlendiğini açıklar.\nRenk arşivindeki reçetelerden hedef renge en yakın olanı seçer\nSpektral fotometreden örneğe en uygun renk formülasyonunu bulur\nBoyanacak kumaş türüne uygun boyarmadde grubunu belirler\nYardımcı kimyasalları belirler\nBoyama yöntemini belirler\nTahmini reçeteyi elde eder\nDeneme Boyamalar Yaparak Hedef Renk İçin Reçete Tanzim Eder\nTahmini reçeteye göre deneme boyamaların nasıl yapılacağını açıklar\nBoyama sonuçlarına göre yeni reçetelerin nasıl oluşturulacağını kavratır.\nSonuçların nasıl değerlendirileceğini açıklar\nSonuçları listeler, bildirir.\nTahmini reçeteye göre deneme boyamalar yapar\nBoyama sonuçlarına göre yeni reçeteler düzenler\nSonuçları değerlendirir\nSonuçları bildirir."
+        },
+        {
+          "theme": "Kimyasal Apre",
+          "hours": "33",
+          "E": "Yumuşatma Ve Sert Tutum Aprelerini Yapmak\nKayganlık Ve Dolgunluk Aprelerini Yapmak\nParlaklık Ve Kir İticilik Aprelerini Yapmak\nSu İticilik Ve Su Geçirmezlik Aprelerini Yapmak\nGüç Tutuşurluk Ve Buruşmazlık Aprelerini Yapmak\nKurutma Ve Egalize Makinelerinde İşlem Yapmak",
+          "D": "Yumuşatma Ve Sert Tutum Aprelerini Yapar.\nYumuşaklık veren apre işlemini açıklar\nYumuşaklık veren apre maddeleri ve özelliklerini açıklar\nSelülozik liflere yumuşaklık veren apre işlemini kavratır.\nProtein liflere yumuşaklık veren apre işlemini kavratır\nSentetik liflere yumuşaklık veren apre işlemini kavratır\nYumuşaklık apresinde kullanılan kimyasal maddeleri ve görevlerini açıklar"
+        },
+        {
+          "theme": "Mekanik Apre",
+          "hours": "22",
+          "E": "Triko ütü yapmak ve gramaj ayarlama yapmak\nMakinelerde Püskürtme Ve Kaplama Yöntemiyle Apre Yapmak\nŞardonlama Ve Zımparalama Makinelerinde İşlem Yapmak\nKalıcı Şekil ve Tumbler Makinelerinde İşlem Yapmak\nFırçalama ve Makaslama Yapmak",
+          "D": "Triko ütü yapmak ve gramaj ayarlama yapar.\nÖrme kumaş ütüsü ile boyutları sabit hale getirmeyi kavrar\nDekatürleme ile boyutları sabit hale getirmeyi kavrar\nÖrme kumaş ütü makinesi ile boyutları sabit hale getirmeyi kavrar\nEn, boy ve gramaj ölçmeyi kavrar\nRamözde en ve gramaj ayarı yapmayı kavrar\nÜtü dekatürde en ve gramaj ayarı yapmayı kavrar\nMakinanın ayarlarını yaparak makineyi çalışmaya hazır hale getirir\nMateryali triko ütü tekniğine uygun olarak hazırlar\nTriko ütü işlemini yapar\nMakine temizliği ve bakımını yapar\nEn, boy ve gramajı ölçer\nRamözde boyut ve gramaj ayarlar\nÜtü dekatür makinesinde boyut ve gramaj ayarlar\nMakinelerde Püskürtme Ve Kaplama Yöntemiyle Apre Yapar.\nPüskürtme makinesini açıklar\nPüskürtülecek çözeltinin hazırlanmasını kavrar\nPüskürtme işleminin yapılışını kavrar\nKurutma ve fikse işlemini kavrar\nÇektirme yöntemiyle yapılan kaplamayı kavrar\nSıvama yöntemiyle yapılan kaplamayı kavrar\nKaplama çözeltisinin hazırlanmasını açıklar\nKurutma ve fikse işlemini açıklar.\nMakinanın ayarlarını yaparak makineyi çalışmaya hazır hale getirir\nMateryali püskürtme tekniğine uygun olarak hazırlar\nPüskürtme yöntemi ile apre işlemini yapar\nKurutma ve fikse işlemini yapar\nMakine temizliği ve bakımını yapar\nMakinanın ayarlarını yaparak makineyi çalışmaya hazır hale getirir\nMateryali kaplama tekniğine uygun olarak hazırlar"
+        },
+        {
+          "theme": "Selüloza Özel Apreler",
+          "hours": "11",
+          "E": "Saydamlaştırma Ve Tutum Apre Kombinasyonunu Yapmak\nAntiseptik Ve Tutum Apre Kombinasyonunu Yapmak\nSanfor ve Kalandırlama Makinelerinde İşlem Yapmak",
+          "D": "Saydamlaştırma Ve Tutum Apre Kombinasyonunu Yapar.\nSaydamlaştırma apresi yapılan, çektirme yöntemi ile çalışan makineleri açıklar.\nSaydamlaştırma apresi yapılan, emdirme yöntemi ile çalışan makineleri açıklar.\nMakineye flotte almayı,kumaşı makineye yüklemeyi, makineye kimyasalları almayı kavratır.\nSaydamlaştırma apresi yapmayı açıklar.\nSaydamlaştırma apresinde yapılan son işlemleri kavratır.\nSaydamlaştırma yapılan mamule yumuşatma apresi uygulanmasını kavratır.\nSaydamlaştırma yapılan mamule su iticilik apresi uygulanmasını kavratır.\nSaydamlaştırma yapılan mamule sertlik veren apre uygulanmasını kavratır.\nReçete hesaplamaları yapar\nMakineyi programlar\nMakineye flotte alır\nKumaşı makineye alır\nKimyasalları makineye alır\nTekniğine uygun saydamlaştırma apresi yapar\nİşlem yapılmış kumaşı makineden çıkartır\nReçete hesaplamaları yapar\nMakineyi programlar\nMakineye flotte alır\nKumaşı makineye alır\nKimyasalları makineye alır\nSaydamlaştırma apresi yapılmış kumaşa tutum apresi yapar\nİşlem yapılmış kumaşı makineden çıkartır\nAntiseptik Ve Tutum Apre Kombinasyonunu Yapar.\nAntiseptik özellik veren apreyi açıklar.\nÇürümeye ve küflenmeye karşı dayanıklılık kazandıran apreyi açıklar.\nAnti mikrobik özellik kazandıran apreyi kavratır.\nKullanılan makineleri açıklar.\nMakineye flotte almayı, Kumaşı makineye yüklemeyi Makineye kimyasalları almayı kavratır.\nAntiseptik apresi yapmayı açıklar.\nAntiseptik aprede yapılan son işlemleri kavratır.\nKumaşa antiseptik özellik ve sert tutum veren apre kombinasyonunu kavratır.\nKumaşa çürüme , küflenmeye karşı dayanıklılık"
+        },
+        {
+          "theme": "Proteine Özel Apreler",
+          "hours": "22",
+          "E": "Keçeleşmezlik Ve Tutum Apre Kombinasyonunu Yapmak\nGüve Yemezlik Ve Tutum Apre Kombinasyonunu Yapmak\nİpeğin Ağırlaştırılmasını Yapmak\nKrablama Ve Dinkleme",
+          "D": "Keçeleşmezlik Ve Tutum Apre Kombinasyonunu Yapar.\nKeçeleşmezlik apresini açıklar\nKeçeleşmezlik apre yöntemlerini kavratır.\nÇektirme usulü çalışan makineler ile protein"
+        },
+        {
+          "theme": "Sentetiklere Özel Apreler",
+          "hours": "11",
+          "E": "Antistatik Apre Yapmak\nAntipilling Ve Avivaj Aprelerini Yapmak\nFikse ve Zımparalama Yapmak",
+          "D": "Antistatik Apre Yapar.\nAntistatik apre maddeleri ve özelliklerini açıklar.\nUygulama şekilleri ve reçeteleri kavratır.\nKullanılan makineleri açıklar\nStatik elektriklenmeyi açıklar\nStatik elektriklenmeye karşı tekstil mamullerinin tutumunu açıklar\nAntistatik apre yapılmış tekstil mamulünün statik elektrik karşısındaki tutumunu açıklar\nAntistatik apre yapılmış mamulün kontrol edilmesini kavratır."
+        }
+      ],
+      "hash": "f22785cd7f830d8daf50b8d5a0346d48b3f109c3f8869e0fe0fe1b93b184fae5",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "TERBİYE MAKİNELERİ 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/tekstil.rar",
+      "units": [
+        {
+          "theme": "Elyaf, Tops Ve İplik Boyama Makineleri",
+          "hours": "12",
+          "E": "Elyaf Boyama\nTops Ve Tow Boyama\nİplik Boyama",
+          "D": "Elyaf boyama makinelerini açıklar.\nTops ve Tow boyama makinelerini açıklar.\nİplik boyama makinelerini açıklar."
+        },
+        {
+          "theme": "Çektirme Yöntemine Göre Kumaş Boyama Makineleri",
+          "hours": "24",
+          "E": "Jet Boyama Makinesinde Boyama\nOver-Flow Boyama Makinesinde Boyama\nHT Haspel Boyama Makinesinde Boyama\nHT Jigger Boyama Makinesinde Boyama\nLevent Boyama Makinesinde Boyama\nAir- Flow Boyama Makinesinde Boyama\nBlow\nDye Boyama Makinesinde Tüp Kumaş Boyama",
+          "D": "Jet boyama makinesinde boyama yapmayı açıklar.\nOver-Flow boyama makinesinde boyama yapmayı açıklar.\nFlow boyama makinesinin çalışma prensibini açıklar.\nHT Haspel boyama makinesinde boyama yapmayı açıklar."
+        },
+        {
+          "theme": "Emdirme Yöntemine Göre Kumaş Boyama Makineleri",
+          "hours": "24",
+          "E": "Pad-Batch Yöntemi İle Boyama\nPad-Roll Yöntemi İle Boyama\nPad-Jig Yöntemi İle Boyama\nPad-Steam Yöntemi İle Boyama\nPad-Dry Yöntemi İle Boyama\nPad–Termosol Yöntemi ile Boyama",
+          "D": "Pad-batch boyama yöntemi ile boyama yapmayı açıklar.\nPad- roll boyama yöntemi ile boyama yapmayı açıklar."
+        },
+        {
+          "theme": "Parça Boyama",
+          "hours": "12",
+          "E": "Paket Boyama\nÇekmeceli Tip Çorap Boyama Aparatında Boyama\nKalıplı Çorap Boyama Aparatında Boyama",
+          "D": "Paket boyama makinesi ile boyama işlemini açıklar.\nÇekmeceli Tip Çorap Boyama Aparatı ile boyama yapmayı açıklar.\nKalıplı Çorap Boyama Aparatı ile boyama yapmayı açıklar."
+        }
+      ],
+      "hash": "650c15c59c18a519f0e54305897d20cc5968c01d5bc38989bab20ea99e7f58ed",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "TEMEL TEKSTİL UYGULAMALARI ATÖLYESİ 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/tekstil.rar",
+      "units": [
+        {
+          "theme": "Temel El Aletleri",
+          "hours": "9",
+          "E": "Kontrol ve vida sıkma aletleri\nBasit kesici ve şekillendirici aletler\nKesici ve delici aletler\nÖlçüm aletleri\nBakım onarım anahtarları\nDiğer faydalı ekipmanlar",
+          "D": "Kontrol ve vida sıkma aletleri hakkında bilgi verilerek, farklı tür ve büyüklüklerde vidaları söküp takar.\nBasit kesici ve şekillendirici aletleri kullanarak kesme, eğeleme işlemleri yapar.\nDelici aletler kullanılarak çeşitli ebatlarda delme işlemi ile vidalama işlemleri yapar.\nÖlçüm aletleri kullanılarak uzunluk ve çap ölçümleri yapar.\nMakinelerin bakım onarım anahtarları ile cıvata ve vida sökme, takma işlemleri yaptırır.\nDiğer faydalı ekipmanlar kullandırır."
+        },
+        {
+          "theme": "İplikçiliği sınıflandırmak",
+          "hours": "9",
+          "E": "İplikçiliği sınıflandırmak\nİplikçilikte kullanılan hammaddeler",
+          "D": "İplikçilik çeşitleri sınıflandırır.\nİplikçilikte kullanılan hammaddeleri ayırt eder."
+        },
+        {
+          "theme": "İplik hazırlama makineleri",
+          "hours": "27",
+          "E": "Harman hallaç makinesi\nTarak makinesi\nCer makinesi\nPenye makinesi",
+          "D": "Harman reçetesine göre makinelere beslenen pamuğu açarak temizleme ve harmanlama işlemleri yapar."
+        },
+        {
+          "theme": "İplik üretim makineleri",
+          "hours": "27",
+          "E": "Fitil makinesi\nRing iplik makinesi\nOpen-end makinesi\nBobin makinesi",
+          "D": "Fitil makinesine cer şeritleri besleyerek fitil üretir.\nRing iplik makinesine fitil besleyerek istenilen numarada iplik üretir.\nAçık Uç (Open–End) makinesine şerit besleyerek istenilen numarada iplik üretir.\nRing iplik makinesinden elde edilen kopsları bobin haline getirir."
+        },
+        {
+          "theme": "Numunelerin numara hesabı",
+          "hours": "9",
+          "E": "Numara ölçü birimleri\nNumunenin numara hesabı",
+          "D": "Numara Ölçü birimleri\nNumunenin numara hesabı"
+        },
+        {
+          "theme": "Ana örgüler",
+          "hours": "18",
+          "E": "Bezayağı örgüsü\nDimi örgüleri\nSaten örgüleri\nRenkli ipliklerin örgülere etkisi",
+          "D": "Bezayağı örgüsünün çizimini yapar\nDimi örgüsünün çizimini yapar.\nSaten örgüsünün çizimini yapar\nRenkli ipliklerin örgülere etkisini belirler"
+        },
+        {
+          "theme": "Ana örgülü numune kumaş dokuma",
+          "hours": "54",
+          "E": "Numune kumaş dokumaya hazırlık\nBezayağı örgülü numune kumaş dokuma\nDimi örgülü numune kumaş dokuma\nSaten örgülü numune kumaş dokuma",
+          "D": "Numune kumaş dokumaya hazırlık yapar\nBezayağı örgülü numune kumaş dokuma yapar.\nDimi örgülü numune kumaş dokuma yapar.\nSaten örgülü numune kumaş dokuma yapar."
+        },
+        {
+          "theme": "Temel Dokuma Sistemleri",
+          "hours": "9",
+          "E": "Çözgü ve atkı yönünde işlem akışı ve elemanlarını ayırt etmek.\nAğızlık açma sistemlerini ayırt etmek.\nAtkı atma sistemlerini ayırt etmek",
+          "D": "Çözgü ve atkı yönünde işlem akışı ve elemanlarını ayırt eder.\nAğızlık açma sistemlerini ayırt eder.\nAtkı atma sistemlerini ayırt eder."
+        },
+        {
+          "theme": "Temel örme sistemlerine göre örme kumaşlar",
+          "hours": "9",
+          "E": "Örme sistemleri\nÖrme elemanlarının görevleri\nÖrme kumaşların genel özellikleri",
+          "D": "Örme sistemlerini açıklar.\nMakinedeki örücü elemanların tanımını yapar ve görevlerini açıklar.\nÖrme kumaşın özellikleri açıklar."
+        },
+        {
+          "theme": "El örme makineleri",
+          "hours": "45",
+          "E": "Düz el örme makinelerini üretime hazırlama\nDüz el örme makinelerinde üretim\nYuvarlak el örme makinesini üretime hazırlama\nYuvarlak el örme makinelerinde üretim",
+          "D": "Düz el örme Makinelerini Üretime hazırlar.\nDüz el örme makinelerinde üretim yapar\nYuvarlak el örme makinesini üretime hazırlar.\nYuvarlak El Örme Makinelerinde üretim yapar."
+        },
+        {
+          "theme": "Endüstriyel Örme Sistemleri",
+          "hours": "18",
+          "E": "Düz Örme Makinelerinin Çalışma Sistemi\nYuvarlak Örme Makinelerinin Çalışma Sistemi\nÇorap Örme Makinelerinin Çalışma Sistemi\nÇözgülü Örme Makinelerinin Çalışma Sistemi",
+          "D": "Düz örme makinelerinin çalışma sistemini açıklar.\nYuvarlak örme makinelerinin çalışma sistemini açıklar.\nÇorap örme makinelerinin çalışma sistemini açıklar.\nÇözgülü örme makinelerinin çalışma sistemini açıklar\nÇözgülü örme makinelerinde çözgü levendinim görevi açıklattırılır."
+        },
+        {
+          "theme": "Temel Laboratuvar Uygulamaları yapmak",
+          "hours": "9",
+          "E": "Kumaş ve yardımcı malzeme tartımı\nPipetleme",
+          "D": "Kumaş ve yardımcı madde tartımını yapar.\nPipetleme işlemini yapar."
+        },
+        {
+          "theme": "Temel boyama işlemlerini yapmak",
+          "hours": "36",
+          "E": "Ön terbiye işlemleri\nPamuklu mamulü Hidrojen peroksit ile beyazlatma\nBoyar madde ve renk oluşumları\nPamuklu mamulü reaktif boyar maddelerle boyama",
+          "D": "Tekstil mamullerine ön terbiye yapar.\nPamuklu mamulü Hidrojen peroksit ile beyazlatır."
+        },
+        {
+          "theme": "Temel baskı işlemlerini yapmak",
+          "hours": "27",
+          "E": "Desen hazırlama\nHazır şablonla parça baskı\nBağlama batik",
+          "D": "Baskı yapmak için desen hazırlar\nHazır şablonla baskı yapar.\nBağlama batik yapar."
+        },
+        {
+          "theme": "Temel bitim işlemlerini (Apre ) yapmak",
+          "hours": "9",
+          "E": "Apre işlemleri\nYumuşaklık apresi\nSu iticilik apresi",
+          "D": "Apre işlemlerini açıklar\nTüm elyaf cinslerine yumuşaklık apresi yapar.\nSu iticilik apresi yapar."
+        },
+        {
+          "theme": "Temel Haslık testleri yapmak",
+          "hours": "9",
+          "E": "Yıkama haslığı testi\nSürtme haslığı testi",
+          "D": "Yıkama haslığı testini yapar.\nSürtme haslığı testini yapar"
+        }
+      ],
+      "hash": "0156032b50a8591884a0e4d0b6765980b09d8596a54908955d4eb9cce9945a7b",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    }
+  ]
+}

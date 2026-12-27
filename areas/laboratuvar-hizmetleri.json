@@ -1,0 +1,703 @@
+{
+  "schema": 1,
+  "version": 1,
+  "area": "Laboratuvar Hizmetleri",
+  "courses": [
+    {
+      "name": "LABORATUVAR GÜVENLİĞİ VE ANALİZLERE HAZIRLIK 9",
+      "model": "maarif",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9/laboratuvar.rar",
+      "units": [
+        {
+          "theme": "Laboratuvar Güvenliği",
+          "hours": "25",
+          "D": "Laboratuvar güvenlik önlemlerini alabilme",
+          "E": "Laboratuvar Çalışmaları İçin Kişisel Hazırlıklar Laboratuvar Koşulları Laboratuvar Güvenlik Önlemleri Laboratuvar Kazalarında İlk Yardım Uygulamaları",
+          "steps": "Laboratuvarda kişisel hazırlıklar yapmak Laboratuvarda güvenlik bakımından olması gereken özelliklerin yer aldığı kontrol listesi hazırlayıp okul laboratuvarlarını kontrol etmek Laboratuvarda güvenlik önlemlerini alarak güvenlik talimatlarına uygun şekilde uygulama yapmak Laboratuvar oluşabilecek kazalara karşı ilk yardım uygulamaları yapmak",
+          "skills": "SDB2.2",
+          "values": "D16.3, D20.2",
+          "literacy": "OB1"
+        },
+        {
+          "theme": "Laboratuvarda Temizlik",
+          "hours": "20",
+          "D": "Laboratuvarda temizlik yapabilme",
+          "E": "Laboratuvarın Genel Temizliğini Planlama Laboratuvarın Genel Temizliği Laboratuvar Araç Gereçlerinin Temizliği",
+          "steps": "Laboratuvar temizlik kontrol talimatları, kontrol formu ve laboratuvar genel temizlik planı hazırlamak Laboratuvarın zemin, tezgâh ve lavaboların temizliğini yapmak Temizlik çözeltileri hazırlayıp malzemelerin temizliğini yapmak",
+          "skills": "SDB2.2",
+          "values": "D16.3",
+          "literacy": "OB7"
+        },
+        {
+          "theme": "Analiz Öncesi ve Sonrası İşlemler",
+          "hours": "20",
+          "D": "Analiz öncesi ve sonrası işlemler yapabilme",
+          "E": "Analiz Öncesi İşlemler Analiz Sonrası İşlemler Analiz Hata Kaynakları",
+          "steps": "Laboratuvarda kullanılacak araç gereç ve kimyasalları hazırlamak Analiz sonrası araç gereçlerin temizliğini yaparak yerlerine kaldırmak Analizlerde hata kaynaklarını tespit etmek",
+          "skills": "SDB2.2",
+          "values": "D18.2",
+          "literacy": "OB1"
+        },
+        {
+          "theme": "Laboratuvarda Kalite Yönetimi",
+          "hours": "20",
+          "D": "Laboratuvarda kalite yönetimini uygulayabilme",
+          "E": "Kalite Yönetimi Numune Yönetimi Doküman Kontrolü ve Arşiv Yönetimi Kalite Yönetiminde Organizasyon",
+          "steps": "Laboratuvarda kalite yönetimi ile ilgili sunu hazırlamak Numune akış şeması ile ilgili poster hazırlamak Laboratuvar doküman ve kayıtlarını sınıflandırmak Laboratuvarda organizasyon şeması oluşturmak",
+          "skills": "SDB2.1",
+          "values": "D3.2, D16.3",
+          "literacy": "OB1, OB2, OB4"
+        },
+        {
+          "theme": "Çevre Sağlığı",
+          "hours": "20",
+          "D": "Çevre sağlığını koruyabilme",
+          "E": "Laboratuvar Çalışmalarının Çevre Sağlığı Üzerine Etkileri",
+          "steps": "Çevre sağlığını korumak için yapılması gerekenlerle ilgili sunu hazırlamak Laboratuvarda oluşan atıkları sınıflandırmak Çevre dostu laboratuvar modeli (sunum, maket veya çizim vb.) hazırlamak",
+          "skills": "SDB2.3",
+          "values": "D5.2",
+          "literacy": "OB1"
+        },
+        {
+          "theme": "Çözelti Hazırlama",
+          "hours": "55",
+          "D": "Çözelti hazırlayabilme",
+          "E": "Yüzde Derişim Çözelti Hesaplama ve Hazırlama İşlemleri Molar Derişim Çözelti Hesaplama ve Hazırlama İşlemleri Normal Derişim Çözelti Hesaplama ve Hazırlama İşlemleri ppm Derişim Çözelti Hesaplama ve Hazırlama İşlemleri Çözelti Seyreltme İşlemleri Çözelti Deriştirme İşlemleri Çözelti Ayarlama İşlemleri",
+          "steps": "Yüzde derişimde çözelti hazırlamak Molar derişimde çözelti hazırlamak Normal derişimde çözelti hazırlamak ppm derişimde çözelti hazırlamak Çözeltileri seyreltme işlemleri yapmak Çözelti deriştirme işlemleri yapmak Çözelti ayarlama işlemlerini yaparak çözeltilerin faktörünü hesaplamak",
+          "skills": "SDB1.2",
+          "values": "D3.2, D16.3",
+          "literacy": "OB1, OB7"
+        },
+        {
+          "theme": "Laboratuvar Cihazları",
+          "hours": "20",
+          "D": "Laboratuvar Cihazları",
+          "E": "Kullanım talimatlarına uygun olarak yağ tayin cihazının bölümlerini gösterir. Yağ tayin cihazının kullanım amacı açıklanır. Yağ tayin cihazının çalışma prensibi açıklanır. Yağ tayin cihazının bölümleri tanıtılır. Yağ tayin cihazının bölümlerinin gösterilmesi sağlanır. Kullanım talimatlarına uygun olarak alev fotometresinin bölümlerini gösterir. Alev fotometresinin kullanım amacı açıklanır. Alev fotometresinin çalışma prensibi açıklanır. Alev fotometresinin bölümleri tanıtılır. Alev fotometresinin bölümlerinin gösterilmesi sağlanır. Kullanım talimatlarına uygun olarak spektrofotometre cihazını analize hazırlar. Spektrofotometrenin tanımı yapılır. Spektrofotometrenin kullanım amacı açıklanır. Spektrofotometrenin çalışma prensibi açıklanır. Spektrofotometrenin analize hazırlanma işlemleri açıklanır. Spektrofotometrenin analize hazırlanması sağlanır.",
+          "steps": "Kullanım talimatlarına uygun olarak refraktometreyi analize hazırlamak Kullanım talimatlarına uygun olarak polarimetreyi analize hazırlamak Kullanım talimatlarına uygun olarak protein tayin cihazının bölümlerini göstermek",
+          "skills": "SDB1.2",
+          "values": "D3.4, D16.3",
+          "literacy": "OB1"
+        }
+      ],
+      "hash": "3f5d1ea237a1970b425dfc5561bce17f0d650c1508a2d3bd92509684200aa675",
+      "formDate": "07.09.2026",
+      "grade": "9",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/LABORATUVAR GÜVENLİĞİ VE ANALİZLERE HAZIRLIK 9 (LABORATUVAR HİZMETLERİ).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "LABORATUVAR TEMEL İŞLEMLERİ 9",
+      "model": "maarif",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9/laboratuvar.rar",
+      "units": [
+        {
+          "theme": "Katı ve Sıvılarda Ölçüm",
+          "hours": "30",
+          "D": "Katı ve sıvılarda ölçüm yapabilme",
+          "E": "İş Sağlığı ve Güvenliği Tedbirleri Kütle Ölçüm Araçları ve Ölçüm Yöntemleri Hacim Ölçüm Araçları ve Ölçüm Yöntemleri Yoğunluk Ölçüm Araçları ve Ölçüm Yöntemleri",
+          "steps": "Laboratuvar ortamında iş sağlığı ve güvenliği kurallarına uygun hazırlık yapmak",
+          "values": "D6.2"
+        },
+        {
+          "theme": "Karışımları Ayırma",
+          "hours": "50",
+          "D": "Karışımları ayırabilme",
+          "E": "Karışımları Süzme Yöntemiyle Ayırma İşlemi Karışımları Damıtma Yöntemiyle Ayırma İşlemi Karışımları Ayırma Hunisiyle Ayırma İşlemi Karışımları Ekstraksiyon Yöntemiyle Ayırma İşlemi Karışımları Kristallendirme Yöntemiyle Ayırma İşlemi Karışımları Santrifüjleme Yöntemiyle Ayırma İşlemi",
+          "skills": "SDB1.2, SDB2.2",
+          "values": "D16.1",
+          "literacy": "OB1, OB7"
+        },
+        {
+          "theme": "Volümetrik Analiz İşlemleri",
+          "hours": "30",
+          "D": "Volümetrik analiz işlemleri yapabilme",
+          "E": "Titrasyon Öncesi İşlemler Titrasyon İşlemi Titrasyon Sonrası İşlemler",
+          "steps": "Basit süzme düzeneği kurmak ve karışımları basit süzme ile ayırmak Vakumlu süzme düzeneği kurmak ve karışımları vakumlu süzme ile ayırmak Damıtma düzeneğini kurmak ve damıtma işlemini yapmak Ayırma hunisi düzeneğini kurmak ve ayırma hunisi ile ayırma işlemini yapmak Ayırma hunisi ile sıvı ekstraksiyonu işlemi için kullanacağı düzeneği kurmak ve sıvı ekstraksiyonu işlemlerini yapmak Katı ekstraksiyonu için Soxhalet düzeneğini kurmak ve katı ekstraksiyonu işlemlerini yapmak Kristallendirme ile ayırma işlemlerini yapmak Santrifüj ile ayırma işlemlerini yapmak",
+          "skills": "SDB1.2, SDB2.2",
+          "values": "D16.3",
+          "literacy": "OB4"
+        },
+        {
+          "theme": "Gravimetrik Analiz İşlemleri",
+          "hours": "35",
+          "D": "Gravimetrik analiz işlemlerini yapabilme",
+          "E": "Numuneyi Çöktürme ve Dinlendirme İşlemi Çökeleği Süzme ve Yıkama İşlemi Çökeleği Kurutarak Sabit Tartıma Getirme İşlemi Çökeleği Kül Ederek Sabit Tartıma Getirme İşlemi",
+          "steps": "Tekniğine uygun titrasyon öncesi hazırlıklar yapmak Tekniğine uygun titrasyon yapmak Tekniğine uygun titrasyon sonrası işlemler yapmak",
+          "skills": "SDB1.2, SDB3.3",
+          "values": "D3.2, D12.3, D16.3",
+          "literacy": "OB7"
+        },
+        {
+          "theme": "Kalibrasyon Eğrisi",
+          "hours": "35",
+          "D": "Kalibrasyon eğrisini kullanabilme",
+          "E": "Standart Çözelti Serileri Hazırlama İşlemi Spektrofotometre Kullanımı Kalibrasyon Eğrisi Çizme İşlemi Kalibrasyon Eğrisini Kullanarak Hesaplama İşlemi",
+          "steps": "Numuneyi çöktürmek ve dinlendirmek Çökeleği süzmek ve yıkamak Çökeleği kurutma işlemi yapmak Çökeleği yakmak ve kül etmek",
+          "skills": "SDB1.2",
+          "values": "D16.3, D17.2",
+          "literacy": "OB7"
+        }
+      ],
+      "hash": "44e0a6817d4dae7bbf62be2ae0cc63827fa01b892170f4ba90c160d993a6b6b1",
+      "formDate": "07.09.2026",
+      "grade": "9",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/LABORATUVAR TEMEL İŞLEMLERİ 9 (LABORATUVAR HİZMETLERİ).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "MİKROBİYOLOJİK ANALİZLER 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/laboratuvar.rar",
+      "units": [
+        {
+          "theme": "Mikroorganizmaların Özellikleri",
+          "hours": "14",
+          "E": "Bakteriler\nFunguslar\nVirüsler",
+          "D": "Bakterilerin özelliklerini açıklar.\nMikroorganizmaların önemi ve özellikleri açıklanır.\nMikroorganizmaların sınıflandırılması yaptırılır.\nMikroorganizmaların gelişimine etki eden faktörler açıklatılır.\nBakteriler morfoloji ve yapısı yönünden inceletilir.\nBakteri gruplarını araştırıp sunması sağlanır.\nHazır bakteri preparatları mikroskopta inceletilir.\nFungusların özelliklerini açıklar.\nMaya ve Küfler morfoloji ve yapısı yönünden inceletilir.\nGıda kaynaklı önemli küf ve maya cinsleri açıklatılır.\nHazır küf ve maya preparatları mikroskopta inceletilir.\nVirüslerin özelliklerini açıklar.\nVirüslerin genel ve morfolojik özellikleri açıklanır.\nSağlık açısından önemli virüsler hakkında araştırma yaptırılır."
+        },
+        {
+          "theme": "Sterilizasyon ve Dezenfeksiyon",
+          "hours": "21",
+          "E": "Aseptik Çalışma Tekniği\nSterilizasyon Ön Hazırlığı\nIşınla, Buharla ve Kuru Isıl İşlemle Sterilizasyon\nKimyasal Maddelerle Sterilizasyon ve Dezenfeksiyon\nMekanik Yöntemlerle Sterilizasyon",
+          "D": "Laboratuvar çalışmalarında kontaminasyona engel olacak şekilde aseptik tekniğini uygular.\nAseptik ortam oluşturması sağlanır.\nAseptik kurallara uygun olarak çalışma yapması sağlanır.\nAseptik kurallara uygun olarak pipet ve öze ile aktarma işlemleri yaptırılır.\nMalzemenin özelliğine ve kullanılacak yönteme uygun sterilizasyon ön hazırlığını yapar.\nMikrobiyoloji laboratuvarında kullanılan araç, gereç ve malzemeleri sıralaması ve kullanım amaçlarını açıklaması sağlanır.\nMalzemelerin (pipet, petri, numune kabı gibi) sterilizasyon hazırlığını yapması sağlanır.\nÇözeltilerin (besiyeri, dilüsyon sıvısı gibi) sterilizasyon hazırlığını yapması sağlanır.\nTekniğine ve cihaz kullanma talimatlarına uygun ışınla, buharla ve kuru ısıl işlemle sterilizasyon uygulamasını yapar.\nSterilize edilecek malzemelere uygun sterilizasyon yöntemi seçmesi sağlanır.\nKuru ısıl işlemle sterilizasyon işlemi yaptırılır."
+        },
+        {
+          "theme": "Besiyeri Hazırlama",
+          "hours": "21",
+          "E": "Besiyeri Hazırlama Ön İşlemleri\nBesiyeri Hazırlama İşlemleri\nBesiyerlerinde Sterilizasyon Sonrası İşlemler",
+          "D": "Kullanım amacına uygun besiyeri hazırlama ön işlemlerini yapar.\nAnalizin amacına uygun besiyeri çeşitlerini belirlemeleri sağlanır.\nHazırlanacak besiyeri şekli ve sayısını belirlemeleri sağlanır.\nHazırlanacak besiyeri hacmi hesaplatılır, kullanılacak araç gereçler hazırlatılır.\nHazırlanacak besiyerinin özelliğine ve kullanım amacına uygun besiyeri hazırlama işlemlerini yapar.\nTekniğine uygun olarak tartım işlemi yaptırılır.\nÇözündürme işlemi yaptırılır.\npH’ını ayarlanması sağlanır.\nSterilizasyon işlemi yaptırılır.\nKullanım amacına uygun besiyeri hazırlamada sterilizasyon sonrası işlemleri yapar.\nSterilizasyon kontrolü yaptırılır.\nSterilizasyon sonrası aseptik şartlarda gerek duyulursa katkı maddeleri ekletilir.\nSteril edilmiş besiyerlerini tekniğine uygun olarak petri kaplarına dağıtması sağlanır.\nBesiyerlerinde yüzey kurutma işlemi yaptırılır.\nHazırlanmış besiyerlerini uygun şartlarda muhafaza etmeleri sağlanır."
+        },
+        {
+          "theme": "Dilüsyon Hazırlama",
+          "hours": "21",
+          "E": "Dilüsyon Sıvısı (Seyreltme Çözeltisi) Hazırlama\nAnaliz Numunesi Hazırlama\nDilüsyon Serileri Hazırlama",
+          "D": "Numunenin özelliğine ve tekniğine uygun dilüsyon sıvısı hazırlar.\nDilüsyon oranı ve dilüsyon faktörü hesaplamaları yaptırılır.\nTartım işlemi yaptırılır.\nAktarma işlemi yaptırılır.\npH ayarlama işlemleri yaptırılır.\nSterilizasyon işlemi yaptırıldıktan sonra dilüsyon sıvısını muhafaza etmeleri sağlanır.\nMikrobiyolojik analizler için numunenin özelliğine uygun teknikleri kullanarak numune hazırlar.\nAnaliz için uygun numune alınmasında dikkat edilmesi gerekenler üzerinde durulur.\nNumunenin laboratuvara kayıt-kabul işlemleri yaptırılır.\nAseptik tekniğe uygun olarak tartım ve homojenizasyon işlemleri yaptırılır.\nManyetik ve tüp karıştırıcı cihazlar talimatlarına uygun olarak kullandırılır.\nDöner bıçaklı karıştırıcılar (Blender) talimatlarına uygun olarak kullandırılır.\nPeristaltik tip karıştırıcılar (Stomacher) talimatlarına uygun olarak kullandırılır.\nAnaliz numunesinden çalışma amacına uygun dilüsyon serileri hazırlar.\nAseptik çalışma ortamında sıvı numuneden desimal (ondalıklı) dilüsyon serileri hazırlatılır.\nAseptik çalışma ortamında sıvı numuneden iki katlı dilüsyon serileri hazırlatılır.\nAseptik çalışma ortamında katı numuneden desimal (ondalıklı) dilüsyon serileri hazırlatılır."
+        },
+        {
+          "theme": "Mikrobiyolojik Kültür",
+          "hours": "28",
+          "E": "Ekim İşlemi (İnokülasyon)\nİnkübasyon\nİnkübasyon Sonu Değerlendirme\nSaf Kültür Elde Etme ve Kültürlerin Muhafazası",
+          "D": "Çalışma amacına ve aseptik tekniğe uygun besiyerine ekim yapar.\nAseptik tekniğe uygun tüpteki sıvı besiyerine öze ve pipet ile ekim yapması sağlanır.\nAseptik tekniğe uygun petri kutusu ve tüplerdeki katı besiyerine ekim yöntemleri uygulatılır.\nYüzeylerden alınan örneklerin ekim işlemi yaptırılır.\nYumuşak dik agarlı besiyerinde hareket testi için saplama yöntemi ile ekim yaptırılır.\nÇalışma amacına uygun olarak belirlenen ısı ve sürede tekniğine uygun inkübasyon yapar.\nEtüv ve su banyosunda zaman ve sıcaklık ayarları yaptırılır.\nEtüv ve su banyosunu cihaz kullanma talimatlarına uygun olarak kullanması sağlanır."
+        },
+        {
+          "theme": "Boyama Yöntemleri",
+          "hours": "21",
+          "E": "Preparat Hazırlama\nDirekt Boyama Yöntemleri\nİndirekt Boyama Yöntemleri",
+          "D": "Çalışma amacına ve istenilen tekniğe uygun preparat hazırlar.\nAseptik tekniğine uygun olarak yaş preparat hazırlatılır.\nAseptik tekniğine uygun olarak kuru preparat hazırlatılır.\nÇalışma amacına ve istenilen tekniğe uygun direkt boyama yapar.\nBoya çözeltilerini hazırlanması sağlanır.\nBasit boyama, gram boyama, spor boyama, ARB boyama işlemleri yaptırılır.\nBoyanmış preparatları muhafaza etmesi sağlanır.\nÇalışma amacına ve istenilen tekniğe uygun indirekt boyama yapar.\nYayma yöntemi ile negatif boyama işlemleri yaptırılır.\nNegatif differensiyal boyama işlemleri yaptırılır."
+        },
+        {
+          "theme": "Mikroskobik İnceleme",
+          "hours": "21",
+          "E": "Preparat İncelemesi\nMikroskopla Ölçüm\nMikroorganizmalarda Hareket",
+          "D": "Cihaz kullanma talimatlarına uygun mikroskop ile preparat incelemesi yapar.\nMikroskobun temizliği ve bakımını yapması sağlanır.\nMikroskopta kuru objektif ve immersiyon objektifleriyle preparat incelemesi yaptırılır.\nCihaz kullanma talimatlarına uygun mikroskop ile uzunluk ölçümü yapar.\nOküler ve objektif mikrometre tanıtılır.\nOküler ve objektif mikrometreleri yerleştirip hizalaması sağlanır.\nOküler mikrometrenin çizgileri arası mesafe hesaplatılır."
+        },
+        {
+          "theme": "Kültürel Sayım",
+          "hours": "28",
+          "E": "Dökme Plak Yöntemiyle Sayım\nYüzeye Yayma yöntemiyle Sayım\nEMS Yöntemiyle Sayım",
+          "D": "Numunenin özelliğine ve tekniğine uygun dökme plak yöntemiyle mikroorganizma sayımı yapar.\nTekniğine uygun analiz numunesi ve dilüsyon serileri hazırlatılır.\nUygun dilüsyonlardan dökme plak yöntemine göre ekim işlemleri yaptırılır.\nTekniğine uygun olarak inkübasyon yapılması sağlanır.\nKoloni sayıcının tekniğine uygun olarak kullanılması sağlanır.\nNumunenin mikroorganizma yükü hesaplatılır.\nNumunenin özelliğine ve tekniğine uygun yüzeye yayma yöntemiyle mikroorganizma sayımı yapar.\nSteril besiyerinin uygun miktarlarda petri kutularına dağıtımı yaptırılıp ekim yapılacak petriler hazırlatılır.\nTekniğine uygun analiz numunesi ve dilüsyon serileri hazırlatılır.\nUygun dilüsyonlardan yüzeye yayma yöntemine göre ekim işlemleri yaptırılır.\nTekniğine uygun olarak inkübasyon yapılması sağlanır.\nKoloni sayıcının tekniğine uygun olarak kullanılması sağlanır.\nNumunenin mikroorganizma yükü hesaplatılır.\nNumunenin özelliğine ve tekniğine uygun EMS yöntemiyle mikroorganizma sayımı yapar.\nDurham tüplü sıvı besiyerleri hazırlatılır ve sterilize edilmesi sağlanır.\nTekniğine uygun analiz numunesi ve dilüsyon serileri hazırlatılır.\nEMS yöntemine göre uygun dilüsyonlardan tüplere ekim işlemleri yaptırılır.\nİnkübasyon yaptırılır.\nİnkübasyon sonucunda tüpleri pozitif-negatif olarak değerlendirmesi sağlanır.\nNumunenin mikroorganizma yükü EMS tablosu yardımıyla belirlenir."
+        },
+        {
+          "theme": "Mikroskobik Sayım",
+          "hours": "21",
+          "E": "Breed Yöntemi ile Bakteri Sayımı\nThoma Lamı ile Maya Sayımı\nHoward Lamı ile Küflü Saha Sayımı",
+          "D": "Tekniğine uygun mikroskopta breed yöntemi ile bakteri sayımı yapar.\nMikroskopta objektif mikrometre yardımıyla görüş alanı çapının ölçülmesi sağlanır.\nGörüş alanı ve mikroskop faktörü hesaplamaları yaptırılır.\nBreed yöntemine uygun preparat hazırlanması sağlanır.\nMikroskopta sayım yapılarak numunenin bakteri yükü hesaplatılır.\nTekniğine uygun mikroskopta thoma lamı ile maya sayımı yapar.\nThoma lamı öğrenciye tanıtılır.\nSayım için maya kültürü hazırlatılır.\nUygun çözeltiler ile kültürün dilüsyonları hazırlatılır.\nThoma lamı tekniğine uygun kullandırılarak preparat hazırlaması sağlanır.\nMikroskopta sayım yapılıp, numunenin maya yükü hesaplatılır.\nTekniğine uygun mikroskopta howard lamı ile küflü saha sayımı yapar.\nNumune kuru maddesinin refraktometre yardımıyla seyreltilmesi sağlanır.\nHoward lam ve lameli tekniğine uygun kullandırılarak preparat hazırlaması sağlanır.\nMikroskop yardımıyla pozitif alan sayısını belirmesi sağlanır.\nNumunenin küflü saha alanının yüzdesi hesaplatılır."
+        },
+        {
+          "theme": "İndikatör ve Patojen Mikroorganizma Sayımı",
+          "hours": "21",
+          "E": "İndikatör Mikroorganizma Sayımı\nPatojen Mikroorganizma Sayımı",
+          "D": "Mevzuatına ve analiz metoduna uygun olarak indikatör mikroorganizma sayımı yapar.\nİndikatör mikroorganizma, koliform, fekal koliform, fekal kontaminasyon indeksi kavramları açıklanır.\nKatı besiyerinde koliform, fekal koliform, Escherichia coli sayımı yaptırılır.\nEMS yöntemine göre koliform, fekal koliform, Escherichia coli sayımları yaptırılır.\nMevzuatına ve analiz metoduna uygun olarak patojen mikroorganizma sayımı yapar.\nAnaliz numunesi hazırlatılır.\nÖn zenginleştirme işlemleri yaptırılır.\nEsas zenginleştirme işlemleri yaptırılır.\nKatı selektif besiyerine öze ile ekim yaptırılır.\nMakroskobik olarak incelenip, tipik kolonilerin belirlenmesi sağlanır."
+        },
+        {
+          "theme": "Biyokimyasal Testler",
+          "hours": "14",
+          "E": "Renk Değişimine Bağlı Biyokimyasal Testler\nGaz ve Hava Kabarcığı Oluşumuna Bağlı Biyokimyasal Testler\nPıhtı Oluşumuna Bağlı Biyokimyasal Testler",
+          "D": "Çalışma amacına ve tekniğine uygun renk değişimine bağlı biyokimyasal testleri yapar.\nÇalışma amacına ve tekniğine uygun gaz veya hava kabarcığı oluşumuna bağlı biyokimyasal testleri yapar.\nÇalışma amacına ve tekniğine uygun pıhtı oluşumuna bağlı biyokimyasal testleri yapar."
+        },
+        {
+          "theme": "Antimikrobiyal Madde Testleri",
+          "hours": "21",
+          "E": "Disk Difüzyon (Antibiyogram) Testi\nTüp Dilüsyon (Etkinlik) Testi",
+          "D": "Tekniğine uygun disk difüzyon (antibiyogram) testi yapar.\nTipik kolonilerden sıvı besiyerine ekim yaptırılarak yeterli bulanıklık oluşuncaya kadar inkübasyonda bekletmesi sağlanır.\nSıvı kültürden yüzeye yayma yöntemine göre ekim yaptırılır.\nBelirlenen antibiyotik diskleri, pens ya da disk dağıtıcı yardımıyla petri kutusundaki agarlı besiyeri üzerine yerleştirmesi sağlanır.\nİnkübasyon işlemi yaptırılır.\nİnhibisyon alanlarının çapı ölçtürülür.\nTablo yardımıyla sonuçları değerlendirilmesi sağlanır.\nTekniğine uygun tüp dilüsyon (etkinlik) testi yapar.\nİncelenecek mikroorganizmadan sıvı kültür hazırlatılır.\nAntibiyotik veya dezenfektandan farklı konsantrasyonlarda solüsyonlar hazırlatılır.\nSıvı kültürler ile farklı konsantrasyonlardaki solüsyonlar karıştırılarak bekletilmesi sağlanır.\nKarışımlardan besiyerlerine ekim yaptırılır.\nİnkübasyon işlemi yaptırılır.\nMİK değerini belirlemesi sağlanır."
+        }
+      ],
+      "hash": "e906ce979e275d14edf107ceeecb943bb3b69ebf7c1d4b37ade9bdeee2be3493",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/MİKROBİYOLOJİK ANALİZLER 10 (Laboratuvar Hizmetleri).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "TARIM ANALİZLERİ 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/laboratuvar.rar",
+      "units": [
+        {
+          "theme": "Sularda Fiziksel Analizler",
+          "hours": "13",
+          "E": "Sularda Renk ve Bulanıklık Tayini\nSularda Buharlaştırma Kalıntısı\nSularda Elektriksel İletkenlik Tayini\nSularda pH Tayini",
+          "D": "Spektrofotometrik tekniğe uygun sularda renk tayini yapar. Suyun tanımı yaptırılır.\nSu analizlerinin önemi anlatılır.\nTekniğine uygun su numunesi aldırılır.\nSu numunesi alma yerleri belirletilir.\nEtiket hazırlatılır.\nSu numunesinde renk, tat ve koku testi yaptırılır.\nSularda renk tayininin yapılış amacı açıklatılır. Su\nnumunesi analize hazırlanırken bulanıklılık varsa santrifüjlenip süzdürülür.\nSüzülmüş saf su ile spektrofotometrede 0 ayarı santrifüj ve süzme işlemine tabi tutulmamış ham su ile 100 ayarı yaptırılır.\nNumune cihaza okutulup, değerler belirletilir.\nSpektrofotometrik tekniğe uygun sularda bulanıklık tayini yapar. Sularda bulanıklık tayinin önemi açıklatılır.\nKalibrasyon eğrisi çizdirilir.\nNumune küvete alınıp, spektrofotometrede okuma yaptırılır.\nKalibrasyon eğrisi kullanılarak bulanıklılık şiddeti bulunması sağlatılır.\nSularda buharlaştırma kalıntısı tayini yapar.\nSularda buharlaştırma kalıntısı tayininde kullanılan araç gereçler hazırlatılır.\nNumuneye su banyosunda buharlaştırma sağlatılır.\nNumune etüvde kuruttulur.\nNumunenin buharlaştırma kalıntı miktarı hesaplatılır.\nTalimatlarına uygun kondüktivimetre yardımıyla sularda elektriksel iletkenlik tayini yapar.\nSularda elektriksel iletkenlik tayininin yapılış amacı açıklatılır.\nElektriksel iletkenlik tayininde kullanılan araç gereçler hazırlatılır.\nKondüktivimetre ile ölçüm yaptırılır.\nTalimatlarına uygun pH metre yardımıyla sularda pH tayini yapar.\npH metrenin kalibrasyonu tampon çözeltilerle yaptırılır.\npH metre ile ölçüm yaptırılır."
+        },
+        {
+          "theme": "Sularda Katyon ve Anyon Analizler",
+          "hours": "32",
+          "E": "Sularda Sodyum ve Potasyum Tayini\nSularda Sertlik (Kalsiyum ve Magnezyum) Tayini\nSularda Karbonat ve Bikarbonat Tayini\nSularda Klorür Tayini\nSularda Sülfat Tayini",
+          "D": "Cihaz kullanma talimatlarına uygun alev fotometresi yardımıyla sularda sodyum ve potasyum tayini yapar.\nSularda anyon ve katyon analizlerinin yapılış amacı ve önemi açıklatılır.\nSularda sodyum ve potasyum tayininde kullanılan araç gereç ve kimyasallar hazırlatılır.\nSodyum ve potasyum çözeltisi serileri hazırlatılır.\nAlev fotometresinde talimatlara uygun ölçüm yaptırılır.\nKalibrasyon eğrisi çizdirilir.\nSu numunesinin sodyum ve potasyum miktarları hesaplatılır.\nEDTA titrasyon yöntemine uygun sularda kalsiyum ve magnezyum tayini yapar.\nSularda kalsiyum ve magnezyum tayinin amacı ve önemi açıklatılır.\nVolümetrik yöntemle kalsiyum ve magnezyum tayininde kullanılan araç gereç, kimyasal ve çözeltiler hazırlatılır.\nYeterli miktarda su numunesi alarak titrasyon yaptırılır.\nSularda kalsiyum tayini yaptırılır.\nSularda kalsiyum + magnezyum tayini yaptırılır.\nNumunenin kalsiyum ve magnezyum miktarları hesaplatılır.\nSularda Sodyum Adsorbsiyon Oranı ( SAR ) açıklatılır ve hesaplatılır.\nTitrasyon yöntemine uygun sularda karbonat ve bikarbonat tayini yapar.\nSularda karbonat ve bikarbonat tayininde kullanılan araç gereç, kimyasal ve çözeltiler hazırlatılır.\nYeterli miktarda su numunesi alarak titrasyon yaptırılır.\nNumunenin karbonat ve bikarbonat miktarları hesaplatılır.\nArtık Sodyum Karbonat açıklatılır.\nTitrasyon yöntemine uygun sularda klorür tayini yapar.\nSularda klorür tayinin amacı ve önemi açıklatılır.\nSularda klorür tayininde kullanılan araç gereç, kimyasal ve çözeltiler hazırlatılır.\nYeterli miktarda su numunesi alarak titrasyon yaptırılır.\nNumunenin klorür miktarı hesaplatılır.\nKolorimetrik yönteme uygun sularda sülfat tayini yapar.\nSularda sülfat tayinin amacı ve önemi açıklatılır.\nSularda sülfat tayininde kullanılan araç gereç, kimyasal ve çözeltiler hazırlatılır.\nSu numunesi analize hazırlatılır.\nSülfat çözeltisi serisi hazırlatılır.\nSpektrofotometrede talimatlara uygun ölçüm yaptırılır."
+        },
+        {
+          "theme": "Sularda Kirlilik Analizleri",
+          "hours": "15",
+          "E": "2.\nToprak Numunesi Alma Toprak Numunesini Analize Hazırlama Toprakta Saturasyon Macunu Hazırlama",
+          "D": "Tekniğine uygun toprak numunesi alır.\nToprağın tanımı ve oluşumu açıklatılır.\nToprağın yapısı ve bileşenleri açıklatılır.\nToprak horizonları açıklatılır.\nToprak analizlerinin amacı ve önemi açıklatılır.\nToprak numunesi alımında kullanılacak araç gereçler hazırlatılır\nNumune alma yerleri belirletilir.\nTekniğine uygun olarak bozulmuş ve bozulmamış toprak numunesi aldırılır.\nKurşun kalem ile etiket hazırlatılır.\nTekniğine uygun toprak numunesini analize hazırlar.\nLaboratuvara gelen toprak numunesinin gerekli kontrolleri ve kayıt işlemleri yaptırılır.\nToprak numunesi kurutturulur, öğüttürülür, uygun irilikte"
+        },
+        {
+          "theme": "Toprak Numunesini Analize Hazırlama",
+          "hours": "12",
+          "E": "2.\n4.\nToprakta Bünye Tayini Toprakta Özgül Ağırlık Tayini Toprakta Hacim Ağırlığı Tayini Toprakta Nem Tayini Toprakta Tarla Kapasitesi Tayini",
+          "D": "Bouyoucos hidrometre yöntemine uygun toprakta bünye tayini yapar.\nToprak taneleri sınıflandırılır.\nToprak bünye sınıfları açıklatılır.\nBouyoucos hidrometre metodu ile bünye tayininde kullanılan araç gereç ve çözeltiler hazırlatılır.\nNumuneye saf su ve sodyum hekzametafosfat ekleyip karıştırarak süspansiyon elde ettirilir.\nSüspansiyon sedimantasyon silindirine aktarılıp hidrometre ile ölçüm yaptırılır.\nToprak numunesinin etüv kurusu ağırlığı tarttırılır.\nToprak numunesinin % kil, kum ve silt miktarları hesaplatılır.\nToprak sınıflandırma (tekstür) üçgeninde bünye sınıfı buldurulur.\nPiknometre tekniğine uygun toprakta özgül ağırlık tayini yapar.\nToprakta özgül ağırlık tayininin amacı ve önemi açıklatılır.\nPiknometre metodu ile özgül ağırlık tayininde kullanılan araç gereçler hazırlatılır.\nPiknometre ve su banyosu kurallarına uygun şekilde kullandırılır.\nÖzgür ağırlık tayini tekniğine uygun olarak yaptırılır.\nToprak numunesinin özgül ağırlığı hesaplatılır.\nSilindir metoduna uygun toprakta hacim ağırlığı tayini yapar.\nToprakta hacim ağırlık tayinin önemi ve hacim ağırlık yöntemleri açıklatılır.\nToprakta gözenek hacminin önemi açıklatılır.\nSilindir metodu ile hacim ağırlık tayininde kullanılan araç gereçler hazırlatılır.\nEtüv, desikatör ve hassas terazi kurallarına uygun şekilde kullandırılır.\nHacim ağırlık tayini tekniğine uygun olarak yaptırılır.\nToprak numunesinin hacim ağırlığı hesaplatılır.\nToprak numunesinin gözenek hacmi (porozite) hesaplatılır.\nFırında kurutma yöntemine uygun toprakta nem tayini yapar.\nToprakta suyun önemi açıklatılır.\nToprak suyu sınıflandırılır.\nFırında kurutma yöntemi ile nem tayininde kullanılan araç gereçler hazırlatılır.\nEtüv, desikatör ve hassas terazi kurallarına uygun şekilde kullandırılır.\nNem tayini tekniğine uygun olarak yaptırılır.\nToprak numunesinin nem miktarı hesaplatılır."
+        },
+        {
+          "theme": "Toprakta Fiziksel Analizler",
+          "hours": "31",
+          "E": "2.\n4. Toprakta pH Tayini Toprakta Elektriksel İletkenlik ve Tuzluluk Tayini Toprakta Kireç Tayini Toprakta Organik Madde Tayini",
+          "D": "Cihaz kullanma talimatlarına uygun ph metre yardımıyla toprakta ph tayini yapar.\nToprak pH tayini yapmanın amacı ve önemi açıklatılır.\npH metrenin kalibrasyonu yaptırılır.\npH metre tekniğine uygun şekilde kullandırılır.\nSaturasyon macunu hazırlatılır.\npH metre ile ölçüm yaptırılır.\nCihaz kullanma talimatlarına uygun kondüktivimetre yardımıyla toprakta elektriksel iletkenlik ve tuzluluk tayini yapar.\nToprakta tuzluluk ve elektriksel iletkenlik açıklatılır.\nToprağın EC’ ye göre tuzluluk sınıflandırması yaptırılır.\nToprakta kondüktivimetre ile elektriksel iletkenlik ve tuzluluk tayininde kullanılan araç gereçler hazırlatılır.\nKondüktivimetre tekniğine uygun şekilde kullandırılır.\nSaturasyon macunu hazırlatılır.\nKondüktivimetre ile ölçüm yaptırılır.\nScheibler kalsimetresi tekniğine uygun toprakta kireç tayini yapar.\nToprakta kirecin önemi açıklatılır.\nToprakta kalsimetre ile kireç tayininde kullanılan araç gereç ve çözeltiler hazırlatılır.\nKalsimetre tekniğine uygun şekilde kullandırılır.\nKireç tayini tekniğine uygun olarak yaptırılır.\nToprak numunesinin kireç miktarı hesaplatılır.\nWalkey-black yöntemine uygun toprakta organik madde tayini yapar.\nToprakta organik maddenin önemi açıklatılır.\nWalkey-Black yöntemiyle organik madde tayininde kullanılan araç gereç ve kimyasallar hazırlatılır.\nNumune çözeltisi hazırlatılır.\nNumune çözeltisi titrasyon yaptırılır.\nToprak numunesinin organik madde miktarı hesaplatılır."
+        },
+        {
+          "theme": "Toprakta Verimlilik Analizler",
+          "hours": "29",
+          "E": "2.\nToprakta Azot Tayini\nToprakta Fosfor Tayini Toprakta Potasyum Tayini Toprakta Kalsiyum ve Magnezyum Tayini",
+          "D": "Kjeldahl tekniğine uygun toprakta azot tayini yapar.\nBitki besin elementleri anlattırılır.\nBitki besin elementlerinin önemi açıklatılır.\nAzotun bitkiler için önemi açıklatılır.\nToprakta azot tayininde kullanılacak araç gereçler ve kimyasallar hazırlatılır.\nToprak numunesini kjeldahl tüpüne aktarıp gerekli kimyasallar ekledikten sonra yakma ünitesine koydurulur.\nYaş yakma işlemi tekniğine uygun olarak yaptırılır."
+        },
+        {
+          "theme": "Toprakta Makro Besin Elementi Analizler",
+          "hours": "36",
+          "E": "Yaprak Numunesi Alma ve Analize Hazırlama\nYapraklarda Kuru Yakma\nYapraklarda Yaş Yakma",
+          "D": "Tekniğine uygun yaprak numunesi alır ve yaprak numunesini analize hazırlar. Yaprak analizlerinin\nYaprak numunesinin alınması ve alma zamanı açıklatılır.\nhazırlatılır. Tekniğine uygun olarak yaprak numunesi aldırılır. Laboratuvara gelen yaprak numunelerin kontrolleri ve kayıt işlemleri yaptırılır. Yaprak numunesini yıkatılır, kurutulur ve uygun irilikte öğüttürülür.\nÖğütülmüş yaprak numunesi analiz yapılıncaya kadar muhafaza ettirilir.\nCihaz kullanma talimatlarına uygun kül fırını yardımıyla yapraklarda kuru yakma yapar.\nYaprak numunesini kuru yakma işleminde kullanılacak"
+        },
+        {
+          "theme": "Yaprak Numunesini Analize Hazırlama",
+          "hours": "8",
+          "E": "Yapraklarda Azot Tayini\nYapraklarda Fosfor Tayini\nYapraklarda Potasyum Tayini",
+          "D": "Tekniğine uygun hazırlanan yaprak numunelerinde azot tayini yapar.\nAzotun bitkiler için önemi açıklatılır.\nYaprak numunesinin yaş yakmaya hazırlanıp, ön yakma\nve esas yakma işlemleri yaptırılır. Yaş yakma işlemi tamamlanmış numunenin damıtma\nişlemleri yaptırılır.\nDamıtma sonucu elde edilen destilatı titrasyon yaptırılır.\nYaprak numunesinin azot miktarı hesaplatılır.\nTekniğine uygun hazırlanan yaprak numunelerinde\nfosfor tayini yapar.\nFosforun bitkiler için önemi açıklatılır. Yapraklarda fosfor tayininde kullanılacak araç gereç ve\nkimyasallar hazırlatılır. Yaprak numunesini yakarak numune\nçözeltisi hazırlatılır.\nKalibrasyon eğrisi çizdirilir.\nYaprak numunesinin fosfor miktarı hesaplatılır.\nTekniğine uygun hazırlanan yaprak numunelerinde potasyum tayini yapar.\nPotasyumun bitkiler için önemi açıklatılır.\nYapraklarda potasyum tayininde kullanılacak araç gereç ve çözeltiler hazırlatılır.\nYaprak numunesini yakarak numune çözeltisi hazırlatılır.\nPotasyum çözeltisi serisi hazırlatılır.\nAlev fotometresi analize hazırlatılır.\nAlev fotometresinde ölçümler yaptırılır.\nKalibrasyon eğrisi çizdirilir.\nYaprak numunesinin potasyum miktarı hesaplatılır."
+        },
+        {
+          "theme": "Yaprak Analizleri",
+          "hours": "15",
+          "E": "Gübre Numunesi Alma ve Analize Hazırlama\nOrganik Gübre Numunelerini Yakma\nGübrelerde Kuru Madde Tayini\nOrganik Gübrelerde Yanma Kaybı Tayini\nTicari Gübrelerde Serbest Asitlik Tayini",
+          "D": "Tekniğine uygun gübre numunesi alır ve analize hazırlar.\nGübre ve gübrelemenin tanımı yaptırılır.\nGübreler sınıflandırılır.\nGübre numunesi alımında kullanılacak araç gereçler hazırlatılır.\nTekniğine uygun olarak organik ve kimyasal gübre numunesi aldırılır.\nLaboratuvara gelen gübre numunelerinin gerekli kontrolleri ve kayıt işlemleri yaptırılır.\nOrganik gübre numunesi tekniğine uygun olarak"
+        },
+        {
+          "theme": "Gübre Analizleri",
+          "hours": "25",
+          "E": "Gübre Analizleri",
+          "D": "Gübre Analizleri"
+        }
+      ],
+      "hash": "1c83409fde418d954550ea553b2130633af7a86c6d1c2a2f5dddb9d1d192c012",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/TARIM ANALİZLERİ 10 (Laboratuvar Hizmetleri).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "BİTKİ DOKU KÜLTÜRÜ İLE ÇOĞALTMA-SEÇMELİ 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/laboratuvar.rar",
+      "units": [
+        {
+          "theme": "Bitki Doku Kültürü",
+          "hours": "54",
+          "E": "Doku Kültürü ve Terimleri\nDoku Kültüründe Kullanılan Cihaz Alet ve Ekipmanlar\nBesin Ortamları\nDoku Kültüründe Kullanılan Bitki Kısımları\nYüzey Sterilizasyonu\nDokuları Kültüre Alma\nAlt Kültüre Alma\nBitkiyi Dış Koşullara Alıştırma",
+          "D": "Doku kültürü ve terimlerini açıklar.\nDoku kültüründe kullanılan cihaz, alet ve ekipmanları açıklar.\nBitki doku kültüründe kullanılan sıvı ve katı besin ortamları ile kimyasalları açıklar.\nDoku kültüründe kullanılacak bitki kısımlarını seçer.\nYüzey sterilizasyonunu yapar.\nDokuları kültüre alma işlemini açıklar.\nAlt kültürlerde amaca uygun kültür gelişimini açıklar.\nBitkiyi dış koşullara alıştırma işlemini gerçekleştirir."
+        },
+        {
+          "theme": "Bitki Doku Kültürü Teknikleri",
+          "hours": "54",
+          "E": "Doku Kültürü Teknikleri",
+          "D": "Doku kültürü tekniklerini açıklar."
+        }
+      ],
+      "hash": "db06cc83017ef26483711166c852bd90febf043b3b5abc55c451576d9d4f61ef",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "GIDA ANALİZLERİ-11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/laboratuvar.rar",
+      "units": [
+        {
+          "theme": "Meyve ve Sebze Analizleri",
+          "hours": "24",
+          "E": "En, Boy, Ağırlık Renk ve Meyve Eti Sertliği Tayinleri\nSuda Çözünen Katı Madde Tayini\nSu ve Posa Oranı Tayini\nNişasta Tayini\npH ve Asitlik Tayini",
+          "D": "Meyve ve sebzelerde tekniğine uygun ağırlık, en, boy, renk ve meyve eti sertliği tayinleri yapar.\nStandartlarına ve analiz metoduna uygun meyve ve sebzelerde suda çözünen kuru madde tayini yapar.\nTekniğine uygun meyve ve sebzelerde su ve posa oranı tayini yapar.\nTekniğine uygun meyve ve sebzelerde nişasta testi yapar.\nStandartlarına ve analiz metoduna uygun meyve ve sebzelerde pH ve asitlik tayini yapar."
+        },
+        {
+          "theme": "Meyve ve Sebze Ürün Analizleri",
+          "hours": "40",
+          "E": "Meyve Suyu Analizleri\nKurutulmuş Meyve ve Sebze Ürünleri Analizleri\nKonserve Meyve ve Sebze Ürünleri Analizleri\nDondurulmuş Meyve ve Sebze Analizleri\nSalça Analizleri",
+          "D": "Standartlarına ve analiz metoduna uygun meyve suyu analizleri yapar.\nStandartlarına ve analiz metoduna uygun kurutulmuş meyve ve sebze ürünleri analizleri yapar.\nStandartlarına ve analiz metoduna uygun konserve meyve ve sebze ürünleri analizleri yapar.\nStandartlarına ve analiz metoduna uygun dondurulmuş meyve ve sebze analizleri yapar.\nStandartlarına ve analiz metoduna uygun salça analizleri yapar."
+        },
+        {
+          "theme": "Tahıl Analizleri",
+          "hours": "32",
+          "E": "Tahıllarda Yabancı Madde Tayini\nTahıllarda Bin Dane ağırlığı, Hektolitre Ağırlığı ve Tane İriliği Tayini\nTahıllarda Tane Sertliği Tayini\nTahıllarda Nem Miktarı Tayini\nTahıllarda Gluten Tayini\nTahıllarda Sedimantasyon Tayini",
+          "D": "Tekniğine uygun tahıllarda yabancı madde tayini yapar.\nStandartlarına ve analiz metoduna uygun tahıllarda bin dane ağırlığı, hektolitre ağırlığı ve dane iriliği tayini yapar.\nTekniğine uygun tahıllarda dane sertliği tayini yapar.\nStandartlarına ve analiz metoduna uygun tahıllarda nem miktarı tayini yapar.\nStandartlarına ve analiz metoduna uygun tahıllarda gluten tayini yapar."
+        },
+        {
+          "theme": "Tahıl Ürünleri Analizleri",
+          "hours": "32",
+          "E": "Un Analizleri\nEkmek Analizleri\nMakarna Analizleri\nBulgur Analizleri",
+          "D": "Standartlarına ve analiz metoduna uygun un analizleri yapar.\nStandartlarına ve analiz metoduna uygun ekmek analizleri yapar.\nStandartlarına ve analiz metoduna uygun makarna analizleri yapar.\nStandartlarına ve analiz metoduna uygun bulgur analizleri yapar."
+        },
+        {
+          "theme": "Bitkisel Yağ Analizleri",
+          "hours": "24",
+          "E": "Kırılma İndisi Tayini\nÖzgül Ağırlık Tayini\nAsitlik Tayini\nSabunlaşma Sayısı Tayini\nPeroksit Sayısı Tayini\nİyot Sayısı Tayini",
+          "D": "Standartlarına ve analiz metoduna uygun bitkisel yağlarda kırılma indisi tayini yapar.\nStandartlarına ve analiz metoduna uygun bitkisel yağlarda özgül ağırlık tayini yapar.\nStandartlarına ve analiz metoduna uygun bitkisel yağlarda asitlik tayini yapar.\nStandartlarına ve analiz metoduna uygun bitkisel yağlarda sabunlaşma sayısı tayini yapar.\nStandartlarına ve analiz metoduna uygun bitkisel yağlarda peroksit sayısı tayini yapar.\nStandartlarına ve analiz metoduna uygun bitkisel yağlarda iyot sayısı tayini yapar."
+        },
+        {
+          "theme": "Süt ve Süt Ürünleri Analizleri",
+          "hours": "48",
+          "E": "Süt ve Süt Ürünlerinde Duyusal Kontroller\nSütte Özgül Ağırlık Tayini\nSütte Kirlilik Miktarını Belirleme\nSütte Konservatif Madde Tayini\nSütte Isıl İşlem Kontrolü\nSüt ve Süt Ürünlerinde Kuru Madde Tayini\nSüt ve Süt Ürünlerinde Asitlik Tayini\nSüt ve Süt Ürünlerinde Yağ Tayini\nPeynir ve Tereyağında Tuz Tayini\nSütte Protein Tayini",
+          "D": "Tekniğine uygun şekilde süt ve süt ürünlerinin duyusal kontrollerini yapar.\nLaktodansimetre tekniğine uygun sütte özgül ağırlık tayini yapar.\nTekniğine uygun şekilde sütte kirlilik miktarını belirler.\nStandartlara ve tekniğine uygun sütte konservatif madde tayini yapar.\nStandartlara ve Tekniğine uygun sütte ısıl işlem kontrolü yapar.\nStandartlarına ve analiz metoduna uygun süt ve süt ürünlerinde kuru madde tayini yapar.\nStandartlarına ve analiz metoduna uygun süt ve süt ürünlerinde asitlik tayini yapar."
+        },
+        {
+          "theme": "Et ve Et Ürünleri Analizleri",
+          "hours": "48",
+          "E": "Et ve Et Ürünlerinde pH Tayini\nEt ve Et Ürünlerinde Nem Tayini\nEt ve Et Ürünlerinde Yağ Tayini\nEt ve Et Ürünlerinde Tuz Tayini\nEt ve Et Ürünlerinde Protein Tayini\nEt ve Et Ürünlerinde Bağ Doku Tayini\nEt ve Et Ürünlerinde Boya Maddeleri Tayini\nEt ve Et Ürünlerinde Serolojik Muayene\nEt ve Et Ürünlerinde Kokuşma Testi\nEt ve Et Ürünlerinde Nitrat ve Nitrit Tayini\nEt ve Et Ürünlerinde Kanın İyi Akıtılıp Akıtılmadığının Tespiti\nEt ve Et Ürünlerinde Fosfor Tayini\nEt ve Et Ürünlerinde Kalsiyum Tayini\nEt ve Et Ürünlerinde Tür Tayini\nBalıklarda Tazelik Kontrolü",
+          "D": "Standartlarına ve analiz metoduna uygun et ve et ürünlerinde pH tayini yapar.\nStandartlarına ve analiz metoduna uygun et ve et ürünlerinde nem tayini yapar.\nStandartlarına ve analiz metoduna uygun et ve et ürünlerinde yağ tayini yapar.\nStandartlarına ve analiz metoduna uygun et ürünlerinde tuz tayini yapar.\nStandartlarına ve analiz metoduna uygun et ve et ürünlerinde protein tayini yapar."
+        },
+        {
+          "theme": "Bal Analizleri",
+          "hours": "40",
+          "E": "Balda Duyusal Kontroller\nBalda Nem Tayini\nBalda Suda Çözünmeyen Kuru Madde Tayini\nBalda Asitlik Tayini\nBalda Diastaz Sayısı Tayini\nBalda Hidroksimetil Furfurol (HMF)Tayini\nBalda Ticari Glikoz Tayini\nBalda Dekstrin Tayini\nBalda İnvert Şeker Tayini\nBalda Sakkaroz Tayini",
+          "D": "Balda tekniğine uygun duyusal kontroller yapar.\nBalda refraktometrik tekniğe uygun nem tayini yapar.\nBalda standartlarına ve analiz metoduna uygun suda çözünmeyen katı madde tayini yapar."
+        }
+      ],
+      "hash": "a0522d7dd3378b1919f8a403ffe5d273c8692d1e55e02bb62023c85185e3f590",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/GIDA ANALİZLERİ 11 (Laboratuvar Hizmetleri).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "HAYVAN SAĞ.LABORATUVARI-11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/laboratuvar.rar",
+      "units": [
+        {
+          "theme": "Kan Analizleri Öncesi Hazırlık",
+          "hours": "14",
+          "E": "Kapiller Kan Alma\nVenöz Kan Alma\nKan Serumu Elde Etme",
+          "D": "İş sağlığı ve güvenliği tedbirlerini alarak hayvanlardan tekniğine uygun kapiller kan alır.\nHayvanlardan enjektör veya vakumlu tüp tekniğine uygun venöz kan alır.\nKan örneğinden oda sıcaklığında bekletme veya santrifüj yöntemlerine uygun serum elde eder."
+        },
+        {
+          "theme": "Kanın Özellikleri",
+          "hours": "20",
+          "E": "Kan Hücreleri Sayımı\nKanda Hemoglobin Tayini\nKanda Hematokrit Değer Tayini\nKanda Sedimentasyon Tayini\nKan Sayım Cihazı İle Kan Sayımı",
+          "D": "Kan hücrelerinin sayımını Thoma Lamında (sayma lamı) mikroskop altında yapar.\nKullanma talimatlarına uygun olarak spektrofotometre ile kanda hemoglobin tayini yapar."
+        },
+        {
+          "theme": "Kanda Biyokimyasal Testler",
+          "hours": "20",
+          "E": "Kanda Glikoz, Lipit, Protein ve Toplam Bilirubin Tayini\nKanda Enzim Aktivitelerinin Ölçülmesi\nKanda Sodyum ve Potasyum Tayini\nKanda Kalsiyum ve Fosfor Tayini\nOtoanalizörle Biyokimyasal Testler",
+          "D": "Kullanma talimatlarına uygun olarak spektrofotometre ile kanda glikoz, lipit, protein ve toplam bilirubin tayini yapar.\nKullanma talimatlarına uygun olarak spektrofotometre ile kanda enzim aktivitelerini ölçer.\nKullanma talimatlarına uygun olarak flame fotometre ile kanda sodyum ve potasyum tayini yapar."
+        },
+        {
+          "theme": "İdrar ve Gaita Analizleri",
+          "hours": "20",
+          "E": "İdrarda Renk ve Bulanıklık Testleri\nİdrarda Mikroskobik İnceleme\nİdrarda Striple Yapılan Biyokimyasal Testler\nGaitada Gizli Kan Tayini\nGaitada Sterkobilinojen Tayini",
+          "D": "İdrarda renk ve bulanıklık testleri yapar ve renk değişimi ve bulanıklığa neden olan faktörleri belirler.\nİdrar sedimentinden hazırladığı preparatta mikroskobik inceleme yapar ve görülebilen hücresel yapıları tespit eder.\nStrip kâğıdı ile idrar örneğinde biyokimyasal analizler yapar.\nGaita örneğinde uygun çözeltilerle gizli kan tayini yapar.\nGaita örneğinden elde ettiği ekstrakt üzerine uygun reaktif uygulayarak sterkobilinojen tayini yapar."
+        },
+        {
+          "theme": "Histolojik İncelemeler İçin Hazırlık",
+          "hours": "24",
+          "E": "Doku Numunelerinin Tespiti\nKemiklerin Dekalsifikasyonu",
+          "D": "İş sağlığı ve güvenliği tedbirlerini alarak yumuşak özellikteki doku örneğinin otolize olmadan fiksatifler kullanarak tespitini yapar.\nKemikten alınan doku örneğini solüsyonlar kullanarak doku preparatı hazırlanması için uygun hâle getirir."
+        },
+        {
+          "theme": "Doku Preparatı",
+          "hours": "48",
+          "E": "Doku Numunelerinin Takibi\nDokuları Parafine Gömme\nDokulardan Kesit Alma\nDoku Preparatını Boyama",
+          "D": "Tekniğine uygun doku numunelerinin takip işlemini yapar.\nDokuları özel kalıplar içerisinde parafine gömer.\nDoku örneğinden mikrotomla istenilen kalınlıkta kesit alır."
+        },
+        {
+          "theme": "Gaitada Parazitolojik İnceleme",
+          "hours": "46",
+          "E": "Natif Metot ile Gaitada Parazit İnceleme\nYüzdürme Metodu ile Gaitada Parazit İncelemesi\nÇöktürme Metodu ile Gaitada Parazit İncelemesi\nGöç Ettirme Metodu ile Gaitada Parazit İncelemesi\nParazit Yumurtası Sayımı",
+          "D": "İş sağlığı ve güvenliği tedbirlerini alarak natif yöntemle gaitada parazit incelemesi yapar.\nYüzdürme yöntemi ile gaitada parazitolojik inceleme yapar.\nÇöktürme yöntemi ile gaitada parazitolojik inceleme yapar."
+        },
+        {
+          "theme": "Doku ve Organlarda Parazitolojik İnceleme",
+          "hours": "24",
+          "E": "Kanda Natif Metot ile Parazit Aranması\nKandan Giemsa Boyama Metodu ile Parazit Aranması\nDeri Kazıntısında Uyuz Etkeni Aranması\nKaraciğer, Akciğer ve Bağırsaklarda Parazit Aranması",
+          "D": "Kan dokusunda natif yöntemle kan parazitlerini arar.\nKan dokusundan giemsa boyama yöntemiyle hazırladığı preparatta parazitolojik inceleme yapar.\nDeri kazıntısından flotasyon, sedimentasyon ve vajda yöntemleriyle preparat hazırlayarak uyuz"
+        }
+      ],
+      "hash": "c5f6577df68ff56ccc219b5977d2ab29a4f4404cfbec002275ebfce1360b237d",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "İMMÜNOLOJİ VE SEROLOJİ-SEÇMELİ 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/laboratuvar.rar",
+      "units": [
+        {
+          "theme": "Bağışıklık",
+          "hours": "16",
+          "E": "İmmün Sistem\nAşılar ve İmmün Serumlar",
+          "D": "İş sağlığı ve güvenliği kurallarına uygun olarak immün sisteminin temel yapısını açıklar. ● Bağışıklık çeşitleri açıklanır. ● İmmün cevapta rol oynayan hücreleri tanıtılır. ● Antijenlerin özellikleri açıklanır. ● Antikorun yapısı ve çeşitleri açıklanır. ● Antijen antikor ilişkisi açıklanır. ● İmmün yanıt sistemi açıklanır.\nAşı ve İmmün Serumlarını açıklar. ● Aşı çeşitleri, aşı takvimi ve aşıların verilme yolları açıklanır. ● İmmün serumlar açıklanır. ● Aşılar ve bağışık serumlar arasındaki farklar açıklanır. ● Aşırı duyarlık reaksiyonları açıklanır."
+        },
+        {
+          "theme": "Enfeksiyon Hastalıkların Teşhisinde Kullanılan Serolojik Testler",
+          "hours": "56",
+          "E": "Aglütinasyon Testleri\nPresipitasyon testleri\nKompleman Birleşmesi ve Flokülasyon Deneyleri\nErken Tanıya Yönelik Serolojik Testler",
+          "D": "Tekniğine uygun olarak aglütinasyon testlerini uygular. ● Aglütinasyon açıklanır. ● Aglütinasyon test sonuçları değerlendirilirken dikkat edilecek hususlar açıklanır. ● Gruber\nVidal testini uygulanması sağlanır. ● Brusella tanısında aglütinasyon testlerini uygulanması sağlanır. ● ASO testini uygulanması sağlanır. ● CRP testini uygulanması sağlanır. ● Romatoid faktör (RF) testini uygulanması sağlanır. ● Hemaglütinasyon testlerini uygulanması sağlanır. ● Soğuk aglütinasyon testini uygulanması sağlanır.\nTekniğine uygun olarak presipitasyon testlerini uygular. ● Halkalı presipitasyon testini uygulanması sağlanır. ● Jel içinde yayılma presipitasyon testini uygulanması sağlanır.\nTekniğine uygun olarak kompleman birleşmesi flokülasyon deneylerini yapar. ● Kompleman birleşme deneyleri yaptırılır. ● Flokülasyon deneyleri yaptırılır. ● Nötralizasyon testlerini uygulanması sağlanır.\nTekniğine uygun olarak serolojik testleri uygular. ● Floresanlı antikor deneyleri yaptırılır. ● Elisa-Enzimli immün deney yaptırılır. ● RİA (Radioimmünoassay) testini uygulanması sağlanır. ● Bazı virütik hastalıkların seolojik tanı testlerini uygulanması sağlanır."
+        }
+      ],
+      "hash": "cc320da88862fa821232d679433eb3e96efad0eb7de29279a5a6ca009fc9cbec",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "KALINTI ANALİZLERİ-SEÇMELİ 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/laboratuvar.rar",
+      "units": [
+        {
+          "theme": "Pestisit Analizlerinde Örnek Hazırlama",
+          "hours": "28",
+          "E": "Pestisitler\nHomojenizasyon\nEkstraksiyon\nTemizleme (Clean-Up)",
+          "D": "Pestisitlerin özelliklerini açıklar.\nHomojenizasyon işlemlerini yapar.\nEkstraksiyon işlemlerini yapar.\nTemizleme (clean-up) işlemlerini yapar."
+        },
+        {
+          "theme": "İmmünolojik Yöntemlerle Pestisit Analizleri",
+          "hours": "28",
+          "E": "İmmünolojik testler\nİmmunsensörler (biyosensörler)\nİmmunokromatografi\nİmmun-işaretleme",
+          "D": "İmmünolojik testleri uygular. \nİmmunsensörler (biyosensörler) yardımıyla pestisit analizlerini yapar.\nİmmunokromatografi yöntemiyle pestisit analizlerini yapar.\nİmmun-işaretleme yöntemiyle pestisit analizlerini yapar."
+        },
+        {
+          "theme": "Spektrofotometrik Yöntemlerle Pestisit Analizleri",
+          "hours": "28",
+          "E": "Spektrofotometrik yöntemler\nSu, toprak gibi çevresel örneklerde karbamat pestisitlerin tayini\nSpektrofotometrik yöntemlerin tarama testi olarak kullanımı",
+          "D": "Spektrofotometrik yöntemler uygular.\nSu, toprak gibi çevresel örneklerde karbamat pestisitlerin tayini işlemlerini yapar.\nSpektrofotometrik yöntemleri tarama testi olarak kullanır."
+        },
+        {
+          "theme": "Kromatografik Yöntemlerle Pestisit Analizleri",
+          "hours": "60",
+          "E": "Kromatografik yöntemler\nİnce tabaka kromatografisi (TLC)\nGaz kromatografisi (GC)\nSıvı kromatografisi (SC)\nKütle spektrometri (MS)\nYüksek performanslı sıvı kromatografisi (HPLC)",
+          "D": "Kromatografik yöntemleri açıklar.\nİnce tabaka kromatografisi (TLC) uygulamaları yapar.\nGaz kromatografisi (GC) uygulamaları yapar.\nSıvı kromatografisi (SC) uygulamaları yapar.\nKütle spektrometri (MS) uygulamaları yapar."
+        }
+      ],
+      "hash": "499cb546c49a6bfb04f045aa2807d77bf73ca7a1fa000b9faeb300d8eabadb1f",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "KONTROLLÜ ÜRETİM UYGULAMALARI-SEÇMELİ 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/laboratuvar.rar",
+      "units": [
+        {
+          "theme": "GIDA ÜRETİMİNDE PROSES KONTROLÜ",
+          "hours": "67",
+          "E": "Süte Uygulanan Ön İşlemler ve Kontrolü\nYoğurt ve Kefir Üretimi ve Kontrolü\nBeyaz Peynir Üretimi ve Kontrolü\nEkmeklik Un ve Katkı Maddeleri\nEkmek Üretimi ve Kontrolü\nReçel/Marmelat Üretimi ve Kontrolü",
+          "D": "Süte uygulanan ön işlemlerini ve kontrolünü yapar.\nTürk Gıda Kodeksi’ne uygun yoğurt ve kefir üretimini ve kontrolünü yapar.\nTürk Gıda Kodeksi’ne uygun beyaz peynir üretimini ve kontrolünü yapar.\nTürk Gıda kodeksi’ne uygun ekmeklik un ve katkı maddelerini seçer.\nEkmek üretimi ve sürecinin kontrollerini yapar.\nTekniğine uygun meyvelerden reçel/marmelat üretimi ve sürecinin kontrollerini yapar."
+        },
+        {
+          "theme": "TARIMSAL ÜRETİMDE VERİMLİLİK ANALİZLERİNİN KONTROLÜ",
+          "hours": "77",
+          "E": "Yetiştiriciliği Yapılan Sebzenin Toprak ve Su Özellikleri\nÜretimi Yapılan Sebzenin Yetiştirme Teknikleri\nYetiştiriciliği Yapılan Sebzelerin Verimlilik Kontrolü\nKültür Mantarı Üretiminde Uygun Koşullar\nMantar Üretimi\nMantar Üretiminde Verimlilik Kontrolü\nTopraksız Tarımda Bitki Yetiştirme Ortamları\nTopraksız Tarımda Üretim Uygulamaları ve Kontrolü",
+          "D": "Yetiştirilecek sebzelerin ihtiyacına göre toprak ve su özelliklerini bilir.\nSebzelerin üretimiyle ilgili yetiştirme tekniklerini uygular.\nSebzelerin verimlilik kontrolünü yapar ve ürünleri karşılaştırır.\nYetiştireceği kültür mantarı türüne uygun gerekli koşulları sağlar.\nTekniğine uygun bir şekilde mantar üretimini gerçekleştirir.\nMantarın verimlilik kontrolünü yapar ve mantarları karşılaştırır.\nTopraksız tarımda bitki yetiştirme ortamları hazırlar.\nTopraksız tarımda üretim uygulamaları ve kontrolünü yapar."
+        }
+      ],
+      "hash": "9981305572ccb297546c8bbc021e08ccfd837f40adffca31d90673346b429816",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "LABORATUVAR ARAÇ GEREÇLERİ SATIŞ TANITIM-SEÇMELİ 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/laboratuvar.rar",
+      "units": [
+        {
+          "theme": "Ürün Tanıtım",
+          "hours": "50",
+          "E": "Laboratuvar Ekipmanları Genel Tanıtım\nFirmalarla İletişim\nMüşteri ile İletişim ve Müşteri Talepleri\nÜrün Tavsiyesi ve Satış Çabaları\nÜrün Özellikleri",
+          "D": "Kimyasal malzemeleri ve laboratuvar araç gereçlerini tanır.\nFirmalarla iletişim sağlar.\nMüşteriden ihtiyaç hakkında bilgi alır.\nMüşterinin ihtiyaçlarını karşılayacak ürünleri önerir.\nÜrüne ilişkin teknik özellikler hakkında bilgi verir.\nsatıcı rolüne girip soru- cevap tekniği ile ders aktif hale getirilir)."
+        },
+        {
+          "theme": "Satış işlemi",
+          "hours": "22",
+          "E": "Sipariş ve Ürün Takibi\nÜrün Kontrol ve Teslimatı",
+          "D": "Doğrudan satışlar için sipariş alır.\nÜrünün muayenesinin yapılarak teslim edilmesini sağlar."
+        }
+      ],
+      "hash": "acf921b0af098c860e3f16231182c3b8f7b29072cc136e7bfcd50d99b06b1918",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "LABORATUVAR KALİTE YÖNETİM SİSTEMİ ali tekin 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/laboratuvar.rar",
+      "units": [
+        {
+          "theme": "Kalite ve Güvenlik",
+          "hours": "28",
+          "E": "Laboratuvar Kalite Yönetimi\nLaboratuvar Tasarımı ve Güvenlik\nCihaz Bakımı ve Kullanımı\nLaboratuvarda Stok Yönetimi\nSarf malzemelerinin takibi",
+          "D": "Laboratuvar kalitesinin önemini kavrar.\nKalite ve Kalite yönetiminin tanımı ve gerekliliğini açıklaması sağlanır.\nAnalizlerde gereken doğruluk düzeyini ve hataların olumsuz sonuçlarını açıklaması sağlanır.\nLaboratuvar hatalarının en aza indirimesinin gerekliliğini açıklaması sağlanır.\nKalite yönetim sistemi süreçlerini açıklaması sağlanır.\nLaboratuar kalite yönetim modeli açıklanır.\nUluslar arası laboratuar standartları açıklanır.\nLaboratuvar tasarımını bilip, riskleri açıklar.\nLaboratuvar tasarımında dikkat edilecek hususları açıklaması sağlanır.\nEkipmanlar için mekansal düzenlemede dikkat edilecek hususları açıklaması sağlanır.\nStandart güvenlik uygulamaları açıklanır.\nLaboratuvar güvenlik programının oluşturulması sağlanır.\nGüvenlik uygulamalarının içermesi gereken hususları açıklaması sağlanır.\nAtık yönetiminde yapılması gerekenler açıklanır.\nUluslar arası güvenlik işaretleri açıklanır.\nLaboratuarda kullanılan kişisel koruyucu donanımlar açıklanır.\nLaboratuvarda oluşabilecek riskleri ve alınacak önlemleri açıklaması sağlanır.\nAcil durum yönetimi ve ilk yardım prosedürlerini açıklaması sağlanır.\nCihazları kullanıma hazır hale getirip, bakımını dökümante eder.\nLaboratuvara cihaz seçerken dikkat edilmesi gereken kriterleri açıklaması sağlanır.\nCihazın kullanıma hazır halde bulundurulması için yapılması gereken planlama ve prosedürleri açıklaması sağlanır.\nCihazların bakım programının oluşturulması ve uygulanması işlemlerini açıklar.\nCihazlarla ilgili sorunların giderilme prosedürlerini açıklar.\nCihazların bakım prosedürlerini açıklar.\nCihaz kullanım talimatı hazırlama prosedürü açıklanır.\nStok yönetim programını uygular.\nStok kontrol programı oluşturulmasında dikkatedilmesi gereken hususları açıklar.\nLaboratuvar ihtiyaçlarını belirleme ve satın alma"
+        },
+        {
+          "theme": "Süreç Kontrolü",
+          "hours": "33",
+          "E": "Numune Yönetimi\nKantitatif Testlerde Kalite Kontrolü\nLaboratuvarda Denetim ve Kalite Değerlendirme\nSertifika ve Akreditasyon Süreçleri\nPersonel ve Müşteri Hizmetleri Yönetimi\nSüreç İyileştirme ve Olay Yönetimi",
+          "D": "Numune yönetimini uygular.\nNumune yönetiminin bileşenlerini açıklar.\nNumune kayıt kabul prosedürlerini açıklar.\nNumune takip sistemini açıklar.\nNumunenin taşınması, depolanması, muhafazası ve bertaraf edilmesinde dikkat edilecek noktalar açıklanır.\nKantitatif testler için kalite kontrolü açıklar.\nTestlerde kullanılacak cihaz, araç gereç ve kimyasalların hazırlanmasında dikkat edilecek noktalar açıklanır.\nTestlerde kullanılacak cihazların kalibrasyonun önemi açıklanır.\nTest sonuçlarının değerlendirilmesi ve kayıt altına alınması açıklanır.\nDenetim ve kalite değerlendirmeyi açıklar.\nDenetimin tanımı ve önemi açıklanır.\nDeğerlendirmenin tanımı ve önemini açıklanır.\nLaboratuvar denetim süreci açıklanır.\nLaboratuvarlarda uygulanan iç ve dış denetimleri açıklar.\n4. Sertifika ve Akreditasyon süreci ve yararlarını açıklar.\nSertifika ve akreditasyonun tanımı yapılır.\nAkreditasyon süreci, unsurları ve yararları açıklanır.\nSertifika ve akreditasyon kuruluşlarını sıralar.\nAkreditasyon veya belgelendirmede yaygın olarak kullanılan standartlar açıklanır.\nPersonel ve müşteri hizmetleri yönetimini açıklar.\nKalite yönetiminde personelin işe alımı ve oryantasyonun önemi açıklanır.\nİşe alımda personel nitelikleri ve görev tanımlarının palımasının önemi açıklanır.\nYeterlik ve yetkinlik değerlendirmenin tanımı"
+        },
+        {
+          "theme": "Bilgi Yönetimi ve Organizasyon",
+          "hours": "11",
+          "E": "Doküman Kontrolü ve Arşiv Yönetimi\nKalite Yönetiminde Organizasyon",
+          "D": "Doküman kontrolünü ve kayıtları arşivlemeyi açıklar.\nDokümanın tanımı yapılarak iyi bir dokümanda olması gereken özellikler açıklanır.\nDoküman kontrolünün amacını ve sistemleştirilme çalışmalarını açıklar.\nLaboratuvarda tutulan kayıt türlerini açıklar.\nLaboratuvarda doküman ve kayıtların saklanmasının gerekliliği açıklanır .\nKalite yönetimi için organizasyon gereklerini açıklar.\nKalite yönetiminde organizasyonun önemi gerekleri açıklanır.\nOrganizasyonun yapısı ve görevleri açıklanır.\nOrganizasyonda yönetimin önemi açıklanır."
+        }
+      ],
+      "hash": "83e595a7d0d1babea4cbd86ab03355d7a6e030aec69ff3beae12942ae7fc7145",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "TOHUMLUK ANALİZLERİ-SEÇMELİ 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/laboratuvar.rar",
+      "units": [
+        {
+          "theme": "Tohumluğun Fiziksel Değeri",
+          "hours": "18",
+          "E": "Tohumluğun Tanımı\nSafiyet Analizi\nTohumluğun Fiziksel Özellikleri",
+          "D": "Tohumluğun tanımını yapar.\nSafiyet analizini yapar.\nTohumluğun fiziksel analizlerini yapar."
+        },
+        {
+          "theme": "Tohumluğun Biyolojik Değeri",
+          "hours": "54",
+          "E": "Çimlenme\nÇimlenme Testi",
+          "D": "Tohumluğun çimlenme çeşitlerini açıklar.\nTohumluğun çimlenme testini yapar."
+        }
+      ],
+      "hash": "175a3ff670cdb49fad6c2a837e2efcc0cb7d5b5be1570640f71b802faf0b6005",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "UÇUCU YAĞ ÜRETİMİ VE ANALİZLERİ-SEÇMELİ 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/laboratuvar.rar",
+      "units": [
+        {
+          "theme": "Tıbbi ve Aromatik Bitkilerin Genel Özellikleri",
+          "hours": "80",
+          "E": "Uçucu Yağ Üretimi Yapılan Bitkiler ve Genel Özellikleri\nDestilasyon Yöntemiyle Uçucu Yağ Elde Etme\nEkstraksiyon Yöntemiyle Uçucu Yağ Elde Etme\nMekanik Yöntem İle Uçucu Yağ Elde Etme",
+          "D": "Uçucu yağ üretimi yapılan bitkilerin genel özelliklerini açıklar.\nUçucu yağ elde edilen bitki çeşitleri açıklanır.\nUçucu yağlar ile sabit yağlar arasındaki fark açıklanır.\nTekniğine uygun olarak destilasyon yöntemiyle uçucu yağ elde eder.\nUçucu yağ eldesinde kullanılan destilasyon yöntemleri açıklanır.\nSu destilasyon yöntemiyle uçucu yağ eldesi sağlanır.\nBuhar destilasyon yöntemiyle uçucu yağ eldesi sağlanır.\nVakum destilasyon yöntemiyle uçucu yağ eldesi sağlanır.\nEkstraksiyon yöntemiyle uçucu yağ elde eder.\nÇözücü ekstraksiyon yöntemiyle uçucu yağ eldesi sağlanır.\nMaserasyon yöntemiyle uçucu yağ eldesi sağlanır.\nEnfloraj yöntemiyle uçucu yağ eldesi sağlanır.\nSıcak yağ ile ekstraksiyon yöntemiyle uçucu yağ eldesi sağlanır.\nMekanik Yöntem (Presleme) ile uçucu yağ elde eder.\nMekanik yöntemle uçucu yağ elde edilen bitkileri açıklar.\nSoğuk presten sonraki yağ-su karışımı santrifüj edilerek uçucu yağ elde edilmesi sağlanır."
+        },
+        {
+          "theme": "Uçucu Yağlarda Yapılan Kontrol Analizler",
+          "hours": "64",
+          "E": "Uçucu Yağ Miktar tayinleri\nAsitlik indisi tayini\nSabunlaşma indisi tayini\nFenolik madde miktar tayini\nÇözünürlük kontrolü\nBerraklık Analizleri\nYoğunluk Analizleri",
+          "D": "Tekniğine uygun olarak uçucu yağ miktar tayinlerini yapar.\nVolümetrik yöntemle yağ miktar tayini yaptırılır.\nGravimetrik yöntemle yağ miktar tayini yaptırılır.\nAsitlik indisi tayinini yapar.\nTekniğine uygun olarak 1g uçucu yağda bulunan serbest yağ asitleri nötralize edilir.\nSabunlaşma indisi tayinini yapar.\nTekniğine uygun olarak 1g uçucu yağda bulunan serbest ve bağlı yağ asitlerinin sabunlaşması sağlanır.\nFenolik madde miktar tayinini yapar.\nFenolik bileşikler sınıflandırır.\nEkstratların Toplam Fenolik madde içeriklerini spektrofotometre kullanarak belirler.\nÇözünürlük kontrolünü yapar.\nBerraklık analizlerini yapar.\nYoğunluk analizlerini yapar.\nPiknometre ile yoğunluk tayini yapması sağlanır."
+        }
+      ],
+      "hash": "e03f995768116e489e3beca90ac7ce7d884a77a7c1a7ac303d553e54e1bc09ff",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "YEM  ANALİZLERİ-11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/laboratuvar.rar",
+      "units": [
+        {
+          "theme": "Yem Numunesini Analize Hazırlama",
+          "hours": "8",
+          "E": "Yemlerden Numune Alma\nYem Numunesini Analize Hazırlama",
+          "D": "Karma yemlerden mevzuatına uygun yem numunesi alır.\nYem numunesini mevzuatına uygun olarak analize hazırlar."
+        },
+        {
+          "theme": "Yemlerde Kuru Madde ve",
+          "hours": "30",
+          "E": "Yemlerde Kuru Madde Tayini\nYemlerde Ham Kül Tayini\nYemlerde HCL’ de Çözünmeyen Kül Tayini",
+          "D": "Yem mevzuatına uygun, yemlerde kuru madde tayini yapar.\nYem mevzuatına uygun, yemlerde ham kül tayini yapar.\nYem mevzuatına uygun yemlerde HCI’te çözünmeyen kül tayini yapar."
+        },
+        {
+          "theme": "Yemlerde Protein Analizleri",
+          "hours": "24",
+          "E": "Yemlerde Protein Tayini İçin Yaş Yakma\nYemlerde Protein Tayini İçin Destilasyon ve Titrasyon\nYemlerde Üre Tayini\nYemlerde Üreaz Aktivitesi Tayini",
+          "D": "Yem mevzuatına uygun yemlerde protein tayini için yaş yakma yapar.\nYem mevzuatına uygun yemlerde protein tayini için destilasyon ve titrasyon yapar.\nYem mevzuatına uygun yemlerde üre tayini yapar.\nYem mevzuatına uygun yemlerde üreaz aktivitesi tayini yapar."
+        },
+        {
+          "theme": "Yemlerde Yağ ve Karbonhidrat Analizleri",
+          "hours": "28",
+          "E": "Yemlerde Ham Yağ Tayini\nYemlerde Ham Selüloz Tayini\nYemlerde Nişasta Tayini",
+          "D": "Yem mevzuatına uygun yemlerde ham yağ tayini yapar.\nYemlerde yağın önemi açıklatılır.\nYemlerde ham yağ tayininde kullanılacak araç gereçler hazırlatılır.\nYem numunesi kartuşa aktarıp Soxhalet cihazına yerleştirilir ve ekstraksiyon işlemi yaptırılır.\nEkstraksiyon kapları kurutup tarttırılır.\nYem numunesinin ham yağ miktarı hesaplatılır.\nYem mevzuatına uygun yemlerde ham selüloz tayini yapar.\nYemlerde ham selülozun önemi açıklatılır.\nYemlerde ham selüloz tayininde kullanılacak araç gereç ve çözeltiler hazırlatılır.\nYem numunesi gerekli kimyasallarla kaynattırılır.\nNumune çözeltisi vakumlu süzme düzeneğinde cam süzgeçten süzdürülür.\nCam süzgeci etüvde kurutup kül fırınında yakarak aradaki ağırlık kaybı hesaplatılır.\nYem numunesinin ham selüloz miktarı hesaplatılır.\nYem mevzuatına uygun yemlerde nişasta tayini yapar.\nYemlerde nişastanın önemi açıklatılır.\nYemlerde nişasta tayininde kullanılacak araç gereç ve çözeltiler hazırlatılır.\nToplam optik sapma için numune çözeltisi hazırlatılır.\nEtanol de çözünen maddelerin optik sapması için numune çözeltisi hazırlatılır.\nPolarimetre ile çözeltilerin optik sapmaları ölçtürülür.\nYem numunesinin nişasta miktarı hesaplatılır."
+        },
+        {
+          "theme": "Yemlerde Mineral Madde Analizleri",
+          "hours": "18",
+          "E": "Yemlerde Tuz Tayini\nYemlerde Fosfor Tayini\nYemlerde Kalsiyum Tayini",
+          "D": "Yem mevzuatına uygun yemlerde tuz tayini yapar.\nYemlerde tuzun önemi açıklatılır.\nYemlerde tuz tayininde kullanılacak araç gereç ve çözeltiler hazırlatılır.\nYem numunesi tartılarak numune çözeltisi hazırlatılıp, çözeltinin titrasyonu yaptırılır.\nYem numunesinin tuz miktarı hesaplatılır.\nYem mevzuatına uygun yemlerde fosfor tayini yapar.\nYemlerde fosforun önemi açıklatılır.\nYemlerde fosfor tayininde kullanılacak araç gereç ve çözeltiler hazırlatılır.\nYem numunesi kül fırınında yakarak kül eldesi sağlanır.\nKülden numune çözeltisi ve analiz çözeltisi hazırlatılır.\nFosfor çözelti serisi hazırlatılır.\nSpektrofotometrede ölçümler yapılıp, kalibrasyon eğrisi çizdirilir.\nYem numunesinin fosfor miktarı hesaplatılır.\nYem mevzuatına uygun yemlerde kalsiyum tayini yapar.\nYemlerde kalsiyumun önemi açıklatılır.\nYemlerde kalsiyum tayininde kullanılacak araç gereç ve çözeltiler hazırlatılır.\nYem numunesi kül fırınında yakılarak kül eldesi sağlanır.\nNumune çözeltisi ve kalsiyum çözelti serisi hazırlatılır.\nAlev fotometresinde ölçümler yaptırılıp, kalibrasyon eğrisi"
+        }
+      ],
+      "hash": "5195e386c69ad84f988916aa48f3a9a7ed713d195e3d6d81b0fa61a61b252a26",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/YEM ANALİZLERİ 11 (Laboratuvar Hizmetleri).pdf",
+      "bookDate": "14.09.2026"
+    }
+  ]
+}

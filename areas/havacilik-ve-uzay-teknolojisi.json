@@ -1,0 +1,329 @@
+{
+  "schema": 1,
+  "version": 1,
+  "area": "Havacılık ve Uzay Teknolojisi",
+  "courses": [
+    {
+      "name": "ELEKTRİK DEVRE ANALİZİ 9",
+      "model": "maarif",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9/havacilikveuzay.rar",
+      "units": [
+        {
+          "theme": "Farklı Yöntemlerle Elektrik Üretimi",
+          "hours": "16",
+          "D": "Farklı yöntemlerle üretilen elektriği test edebilme",
+          "E": "Emniyet Tedbirlerini Alma",
+          "steps": "Elektrik atölyesinde uyulması gereken emniyet tedbirlerini almak ve elektrik kazalarında ilk müdahale ve ilk yardım uygulamalarını yapmak Çeşitli iletken, yalıtkan ve yarı iletken maddelerin atom şemalarını çizmek Elektroskop kullanarak statik elektrik ölçümü yapmak Manyetik etki ile bobin kullanarak elektrik elde etmek Farklı pilleri seri-paralel bağlayarak eşdeğer iç direnci ve eşdeğer gerilimi ölçmek",
+          "skills": "SDB2.2",
+          "values": "D16.3",
+          "literacy": "OB4"
+        },
+        {
+          "theme": "Elektriksel Büyüklükler",
+          "hours": "16",
+          "D": "Elektriksel büyüklükleri ölçebilme",
+          "E": "Avometreyle Akım Ölçme",
+          "steps": "Avometreyi devreye bağlayarak akım ölçmek Avometreyi devreye bağlayarak gerilim ölçmek Direnç değerlerini avometre ile ölçmek Avometre ile akım-gerilim-direnç ölçmek İş, güç ve enerji ile ilgili hesaplama ve ölçümleri yapmak",
+          "values": "D3.3"
+        },
+        {
+          "theme": "Dirençli Devrelerde Elektrik Kanunları",
+          "hours": "24",
+          "D": "Dirençli devrelerde elektrik kanunlarını uygulayabilme",
+          "E": "Direnç Renk Kodlarıyla Direnç Değeri Okuma Dirençleri Bağlama Potansiyometre ve Reosta Bağlantılarını Yapma Wheatstone Köprüsü Bağlantısını Yapma",
+          "steps": "Renk kodu ile bulunan direnci, avometreyle de ölçerek karşılaştırmak Bağladığı dirençlerin avometre ile toplamını ölçerek hesap yoluyla bulduğu değer ile karşılaştırmak Potansiyometre ve reostadaki direnç değişimini sağlayarak akım-gerilimdeki değişikliği tespit etmek Wheatstone köprüsüne bilinmeyen direnci bağlayarak ölçme işlemini yapmak Ohm kanunu deneyini yapmak ve deney ölçümleri ile ohm kanunu hesaplamalarını karşılaştırmak Ohm ve Kirchhoff’un akım ve gerilim kanunlarına göre karışık bağlı devre kurmak, teorik hesaplamalar yapmak ve kurulan devrede akım ve gerilim ölçümleri gerçekleştirmek Deney sonuçları ile hesaplama sonuçlarını karşılaştırmak ve Ohm ile Kirchhoff kanunlarının doğruluğunu değerlendirmek",
+          "values": "D3.4",
+          "literacy": "OB2, OB4"
+        },
+        {
+          "theme": "Kondansatörler",
+          "hours": "12",
+          "D": "Kondansatörlerle ilgili işlemleri yapabilme",
+          "E": "Kondansatörün Yapısı ve Kapasitesi Kondansatör Seçme Kondansatör Renk ve Rakam Kodları",
+          "steps": "Kapasite, gerilim değeri ve çeşidine göre kondansatör kapasitesini etkileyen faktörleri listeleyerek devre özelliklerine uygun kondansatör seçmek Kondansatörlerin renk bantlarına ve yapısına göre kondansatör kapasitesini ve çalışma gerilimini tespit etmek",
+          "skills": "SDB2.2",
+          "values": "D3.3, D17.2",
+          "literacy": "OB4"
+        },
+        {
+          "theme": "Kablo ve Konnektörler",
+          "hours": "28",
+          "D": "Kablo ve konnektör ile ilgili işlemleri yapabilme",
+          "E": "Kablo Demetleme Sıkıştırılmış, Bükülmüş ve Demetlenmiş Kablo Testi Konnektörlere Pin Sökme- Takma Süreklilik, Yalıtım ve Bağlama (Bonding) Teknikleriyle Kablo Testi",
+          "steps": "Elektrik kabloları ve kablo değerlerini listeleyerek crimp aletlerini çeşitli kablo ve kablo demetlerinde kullanmak Uygun yöntemlerle kablo demetleme işlemi yapmak Sıkıştırılmış, bükülmüş ve demetlenmiş kablo ve konnektör örneklerini inceleyerek bunların süreklilik, izolasyon ve temas durumunu test etmek Pin takma ve sökme işlemlerini yapmak Test aletlerini kullanarak basit arıza tespit tekniklerinin uygulanmasıyla süreklilik, yalıtım, bonding işlem ve testlerini yapmak EWIS işlemlerini yapmak",
+          "skills": "SDB2.2"
+        },
+        {
+          "theme": "Aydınlatma Bağlantıları",
+          "hours": "16",
+          "D": "Aydınlatma bağlantılarını yapabilme",
+          "E": "Elektrikle Çalışan Ünite Sembolleri Elektrik Diyagramları Zayıf Akım Devreleri",
+          "steps": "Elektrikle çalışan ünite sembollerini listeleyerek tipik elektrik diyagramlarını ve sistem şemalarını yorumlamak Zayıf akım devrelerini çalıştırmak Aydınlatma devrelerini çalıştırmak Uçaktaki haricî ve dâhilî aydınlatmaları listeleyerek uçaktaki haricî ve dâhilî lamba bağlantılarını yapmak Lamba-flament değişimlerini yapmak",
+          "skills": "SDB2.2",
+          "values": "D3.2, D17.2",
+          "literacy": "OB2"
+        },
+        {
+          "theme": "Yarı İletkenler",
+          "hours": "16",
+          "D": "Yarı iletkenleri devreye bağlayabilme",
+          "E": "Yarı İletken Devre Elemanları Diyot Çeşitleri ve Karakteristikleri Diyotların Sağlamlık Kontrolü Diyotların Devreye Seri ve Paralel Bağlantısı Transistörlerin Sağlamlık Kontrolü Transistörleri Devreye Bağlama",
+          "steps": "Yarı iletken devre elemanlarının çalışma prensiplerini listeleyerek test edilen transistörleri devreye bağlamak Çeşitli entegre devreleri çalıştırmak Elektrik alanında kullanılan yarı iletkenlerin geri dönüşüm ve çevresel etkilerini de araştırarak tablo hazırlamak",
+          "skills": "SDB3.1",
+          "values": "D16.3"
+        },
+        {
+          "theme": "Nitelikli Baskı Devre",
+          "hours": "16",
+          "D": "Nitelikli baskı devre hazırlayabilme",
+          "E": "Lehim Teli Seçme Havya Çeşitleri ve Havya Uçları Lehimleme İşlemi Baskı Devre Çıkarma",
+          "steps": "Yapı ve çeşitlerine göre lehim teli seçimini yapmak İşe uygun havya ve havya ucunu seçmek Çeşitli malzemelerin lehimleme ve lehim sökme işlemini yapmak Tipik elektrik diyagramlarını ve sistem şemalarını yorumlayarak bunların baskı devrelerini yapmak",
+          "values": "D16.3"
+        }
+      ],
+      "hash": "73778253a4dde790bf297d98fa8cb797b7673c7e385c514909ab27cabe8e42ac",
+      "formDate": "07.09.2026",
+      "grade": "9",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/ELEKTRİK DEVRE ANALİZİ 9 (UÇAK BAKIM).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "MALZEME TEKNOLOJİSİ 9",
+      "model": "maarif",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9/havacilikveuzay.rar",
+      "units": [
+        {
+          "theme": "Malzeme Teknolojisi",
+          "hours": "20",
+          "D": "Havacılık ve uzay teknolojilerinde kullanılan malzemeleri açıklayabilme",
+          "E": "Malzeme Özellikleri Metalik Malzemeler",
+          "steps": "Havacılık ve uzay araçlarında kullanılan metalik malzemeleri listeleyip her malzemenin özelliklerin ve kullanım alanlarına göre poster hazırlamak. Havacılık ve uzay araçlarında kullanılan metalik olmayan malzeme özelliklerini ve kullanım amaçlarını kavram haritası hazırlamak. Havacılık ve uzay araçlarında kullanılan kompozit malzemelerinin uygulama örnekleri ile sunum hazırlamak",
+          "skills": "SDB2.2",
+          "values": "D3.3",
+          "literacy": "OB2"
+        },
+        {
+          "theme": "İleri (Gelişmiş) Malzemeler",
+          "hours": "20",
+          "D": "İleri (gelişmiş) malzemeleri açıklayabilme",
+          "E": "Temel İleri (Gelişmiş) Malzemeler Nano Malzemeler Elektronik Malzemeler",
+          "steps": "Havacılık ve uzay araçlarında kullanılan temel, ileri malzemelerin yapısal özellikleri ve teknolojisine sağladıkları katkıları gösteren poster hazırlamak. Havacılık ve uzay araçlarında kullanılan nano malzemelerin yapısal özellikleri ve teknolojisine sağladıkları katkıları gösteren poster hazırlamak.",
+          "skills": "SDB2.2",
+          "literacy": "OB2"
+        },
+        {
+          "theme": "İmalat Yöntemleri",
+          "hours": "16",
+          "D": "Havacılık ve uzay teknolojilerinde imalat yöntemlerini açıklayabilme",
+          "E": "Malzeme Seçim Ölçütleri İmalat ve Fabrikasyon Yöntemleri",
+          "steps": "Havacılık ve uzay teknolojilerinde malzeme seçim ölçütlerini listeleyip dijital sunum hazırlamak. Havacılık ve uzay teknolojilerinde kullanılan imalat ve fabrikasyon yöntemlerini kullanarak poster hazırlamak.",
+          "values": "D3.3",
+          "literacy": "OB2"
+        },
+        {
+          "theme": "Malzemeye Bağlı Prosesler",
+          "hours": "16",
+          "D": "Malzemeye bağlı prosesleri açıklayabilme",
+          "E": "Özel Proseslerin Malzeme Özellikleri",
+          "steps": "Özel proseslerin malzeme özelliklerine etkisini tanımlayıp sunum hazırlamak. Proseslerin seçim kriterleri ilişkisi poster hazırlamak. Hataların bulunmasına yönelik yöntemler ile ilgili poster hazırlamak.",
+          "skills": "SDB2.1",
+          "values": "D3.3",
+          "literacy": "OB2"
+        }
+      ],
+      "hash": "c613682da07bd4de824dbe15f92a5ef8c901ffedb2b184321df6bb7f2105e267",
+      "formDate": "07.09.2026",
+      "grade": "9",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/MALZEME TEKNOLOJİSİ ALANI 9 (HAVACILIK VE UZAY TEKNOLOJİSİ).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "MONTAJ, ENTEGRASYON VE KONTROL 9",
+      "model": "maarif",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9/havacilikveuzay.rar",
+      "units": [
+        {
+          "theme": "Birleştirme İşlemleri",
+          "hours": "24",
+          "D": "Birleştirme işlemlerini yapabilme",
+          "E": "Montaj ve Sökme Montaj ve Sökme Teknikleri",
+          "steps": "Montaj işlemlerinde kullanılacak uygun araç gereci seçmek Hava aracına ait basit montaj ve sökme işlemlerini yapmak",
+          "skills": "SDB2.2",
+          "values": "D3.4",
+          "literacy": "OB4"
+        },
+        {
+          "theme": "Sac Metal İşlemleri",
+          "hours": "48",
+          "D": "Sac metal işlemlerini yapabilme",
+          "E": "Sac Metal İşlemlerindeki El Aletleri Hassas Ölçü Aletleri Sac Metallerde Kesim Sac Metallerde Eğeleme",
+          "steps": "Sac metal işlemlerinde kullanılan el aletleri ile uygulama yapmak Sac metal parçalarının ölçü kontrolünü yapmak Sac metallerde kesme işlemini yapmak Sac metallerde eğeleme işlemini yapmak Sac metallerde markalama işlemini yapmak Sac metallerde delme işleminiyapmak Sac metallerde vidalama işlemini yapmak Sac metallerde eğme ve bükme işlemlerini yapmak Sac metal işlemlerini kontrol etmek",
+          "values": "D3.4, D17.2",
+          "literacy": "OB4"
+        },
+        {
+          "theme": "Sökülebilir Bağlantı İşlemleri",
+          "hours": "20",
+          "D": "Sökülebilir bağlantılarda kontrol işlemlerini yapabilme",
+          "E": "Hava/Uzay Aracı Vidalarının Kontrolü Cıvata ve Somunların Kontrolü",
+          "steps": "Vidaları standartları ve özelliklerine uygun olarak söküp kontrol etmek Cıvata ve somunları standartları ve özelliklerine uygun olarak söküp takmak Torkmetre kullanarak tork kontrolü yapmak Kilitleme tertibatı işlemini yapmak Kablonun konnektör bağlantılarını yapmak",
+          "skills": "SDB2.2",
+          "values": "D3.4, D17.2"
+        },
+        {
+          "theme": "Sökülemeyen Bağlantı İşlemleri",
+          "hours": "28",
+          "D": "Sökülemeyen bağlantı işlemlerini yapabilme",
+          "E": "Sert Lehimleme Kaynak İşlemleri Perçinleme İşlemi Yapıştırma İşlemleri Yabancı Madde Hasarı ve Dâhilî Madde Hasarının Kontrolü",
+          "steps": "Bir parça üzerinde lehimleme işlemini yapmak Kompozit yapıştırma yöntemini uygulamak Düz perçin, çekme perçin ve diğer perçinleri birbirinden ayırma, çeşitli perçinleme ekipmanlarını işe uygun seçme ve kullanma işlemlerini yapmak Alüminyum levha üzerinde perçinleme (başlı, havşalı vb.) işlemlerini yapmak Çeşitli el ya da güç aletleri kullanarak çalışılacak yüzeye ± 0,30 inç/0,75 mm hassasiyetinde perçin delikleri açma, sökülen perçin deliklerine bir üst büyüklükte (oversize) perçin atma işlemini yapmak Perçin hatalarını tespit etmek ve malzemeye hasar vermeden hatalı perçinleri çıkarmak Açılan perçin deliklerinin hizasının kaymaması için çeşitli fastenerekipmanlarını kullanmak",
+          "skills": "SDB2.2",
+          "values": "D3.4, D17.3",
+          "literacy": "OB4"
+        }
+      ],
+      "hash": "77f9469b1837696bfb0c30a266c9e93783f597f8fbdb9be8527ec97661272225",
+      "formDate": "07.09.2026",
+      "grade": "9",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/MONTAJ, ENTEGRASYON VE KONTROL 9 (HAVACILIK VE UZAY TEKNOLOJİSİ).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "MALZEME TEKNOLOJİLERİ _DBF 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/havacilikveuzay.rar",
+      "units": [
+        {
+          "theme": "Malzeme Bilimine Giriş",
+          "hours": "12",
+          "E": "Malzeme Tanıma\nMalzeme Çeşitleri ve özellikleri",
+          "D": "Malzeme ve malzeme çeşitlerini açıklar.\nMalzemeler tanıtılır.\nMalzeme çeşitleri açıklanır.\nMalzeme çeşitleri ve özelliklerini ayırt eder.\nMalzemeleri üretimde kullanılan alanlarına göre çeşitleri açıklanır.\nMalzemelerin özellikleri açıklanır."
+        },
+        {
+          "theme": "Hava ve Uzay Araçlarında Kullanılan Malzemeler",
+          "hours": "18",
+          "E": "Metalik malzemeler\nMetalik olmayan malzemeler\nKompozit malzemeler",
+          "D": "Metalik malzemeleri ayırt eder.\nMetalik malzemeler tanımlanır.\nMetalik malzeme çeşitleri örneklerle açıklanır.\nMetalik olmayan malzemeleri ayırt eder.\nMetalik olmayan malzemeler tanımlanır.\nSeramik malzemeler açıklanır.\nPolimerik malzemeler açıklanır.\nKompozit malzemeleri ayırt eder.\nKompozit malzemeler açıklanır.\nKompozit malzeme çeşitleri örneklerle açıklanır."
+        },
+        {
+          "theme": "İleri (Gelişmiş) Malzemeler",
+          "hours": "16",
+          "E": "Temel ileri malzemeler\nElektronik malzemeler\nNano malzemeler\nManyetik malzemeler",
+          "D": "Temel ileri malzemeleri (advanced materials) açıklar.\nAkıllı malzemeler açıklanır.\nŞekil bellekli alaşımlar açıklanır.\nYüksek entropi alaşımları vb. açıklanır.\nElektronik malzemeleri ayırt eder.\nElektronik malzemeler tanımlanır.\nElektronik malzemeler çeşitleri örneklerle açıklanır.\nNano malzemeleri ayırt eder.\nNano malzemeler tanımlanır.\nNano malzemeler çeşitleri örneklerle açıklanır.\nManyetik malzemeleri ayırt eder.\nManyetik malzemeler açıklanır.\nManyetik malzemeler çeşitleri örneklerle açıklanır."
+        },
+        {
+          "theme": "Havacılık ve Uzay Teknolojilerinin Malzeme Seçimi ve Tasarımı",
+          "hours": "12",
+          "E": "Seçim kriterleri\nİmalat ve fabrikasyon yöntemi",
+          "D": "Havacılık ve uzay teknolojilerindeki malzeme seçim kriterlerini açıklar.\nTasarım ve malzeme seçim ilişkisi açıklanır.\nDijital ortamda tasarım ve malzeme seçimi açıklanır.\nİmalat ve fabrikasyon yöntemlerini açıklar.\nGenel havacılık ve uzay malzemeleri açıklanır.\nHavacılık/uzay malzemelerinin tasarlanmasında kullanılan imalat ve fabrikasyon yöntemleri açıklanır."
+        },
+        {
+          "theme": "Malzeme ve Malzemeye Bağlı Proses Seçimi",
+          "hours": "14",
+          "E": "Özel prosesler\nSeçim kriterleri\nHataların bulunmasına yönelik yöntemler",
+          "D": "Özel proseslerin malzeme özelliklerine etkisini açıklar.\nÖzel proses kavramı açıklanır.\nÖzel proseslerin malzeme özelliklerine etkisini sıralar.\nProses seçim kriterlerini açıklar.\nServis şartlarına göre malzemeler için uygun yüzey işlemlerinin seçimi açıklanır.\nKaplamaların özellikleri ve seçim kriterleri açıklanır.\nHataların bulunmasına yönelik yöntemleri açıklar.\nTahribatlı ve tahribatsız muayene türlerinde hataların bulunması ile ilgili yöntemler açıklanır.\nHata türlerine göre uygun yöntemlerin belirlenmesi açıklanır."
+        }
+      ],
+      "hash": "ebb358f1db7edd005c143fa662fbfe81cbe866e1474ef7866c9bda543dec1c14",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "MONTAJ, ENTEGRASYON VE KONTROL_DBF 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/havacilikveuzay.rar",
+      "units": [
+        {
+          "theme": "Birleştirme ve Montaj Teknikleri",
+          "hours": "20",
+          "E": "Montaj işlemlerinde kullanılan araç gereçler\nBirleştirme ve montaj teknikleri",
+          "D": "Montaj işlemlerinde kullanılan araç ve gereçleri açıklar.\nEl aletleri (anahtar takımları, tork anahtarları, fleks, çekiç, tornavidalar, sıkma/sökme makineleri, pense, emniyet pensesi, kablo terminali sıkma pensesi vb.) açıklanır.\nHavalı el aletleri (perçin tabancası, aşındırıcı/zımpara ve benzeri) açıklanır.\nDelici aletler (matkap ve benzeri) açıklanır.\nKesici aletler (maket bıçağı, conta makası, keski, testere ve benzeri) açıklanır.\nÖlçme ve ölçüm aletleri (kumpas, mikrometre, indikatör, avometre, bonding metre, komparatör, çelik cetvel vb.) açıklanır.\nGeçici bağlantı elemanları açıklanır.\nLehim makinesi açıklanır.\nIsıtıcı açıklanır.\nCaraskal ve kriko açıklanır.\nTemizlik kimyasalları (MEK, aseton, solvent vb.) açıklanır.\nKayıt formları/işletme fişleri açıklanır.\nBirleştirme ve montaj tekniklerini açıklar.\nSökme ve montaj işlemlerinde uyulması gereken teknikler açıklanır.\nBağlantı işlemlerinde (mekanik, kör ve kör olmayan) kullanılan temel teknikler açıklanır.\nGeçici montaj işlemlerinde kullanılan araç gereçler (cleko, işkence vb.) açıklanır."
+        },
+        {
+          "theme": "Sac Metal İşlemleri",
+          "hours": "52",
+          "E": "Sac metal işlemlerindeki el aletlerinin kullanılması\nHassas ölçü aletleri ile ölçme\nSac metallerde kesme işlemi\nSac metallerde eğeleme işlemi\nSac metallerde markalama işlemi\nSac metallerde delme işlemi\nSac metallere kılavuz ve pafta çekme işlemi\nSac metallerde eğme ve bükme işlemi\nSac metal işlemlerinin kontrolü",
+          "D": "Sac metal işlemlerindeki el aletlerini açıklar.\nSac metal işlemlerinde kullanılan el aletleri açıklanır.\nEl aletlerinin güvenli kullanılması açıklanır.\nHassas ölçü aletlerini kullanarak ölçüm işlemleri yapar.\nHassas ölçü aletleri açıklanır.\nKumpaslar, mikrometreler, komparatörler, çelik cetveller ve gönyeler kullanılarak ölçüm yaptırılır.\nSac metallerde kesme işlemini yapar.\nSac metallerde kesme işlemi açıklanır.\nTestere ile kesme işlemi yaptırılır.\nKeski ve el makası çeşitleri sınıflandırılır.\nKol makası ile kesme işlemi yaptırılır.\nSac metallerde eğeleme işlemini yapar.\nEğeleme işlemi açıklanır.\nEğe çeşitleri sıralanır.\nEğeleme tekniği kullanılarak eğeleme işlemi yaptırılır.\nEğelerin bakımı açıklanır.\nSac metallerde markalama işlemini yapar.\nMarkalama işlemi açıklanır.\nMarkalama aletleri açıklanır.\nSac metallerde markalama işlemi yaptırılır.\nSac metallerde delme işlemini yapar."
+        },
+        {
+          "theme": "Sökülebilen Bağlantılar",
+          "hours": "24",
+          "E": "Hava /uzay aracı vidalarının kontrolü\nCıvata ve somunların kontrolü\nKilitleme tertibatlarının kontrolü\nKablo ve konnektör bağlantıları",
+          "D": "Hava/uzay aracı vidalarını sökerek kontrol etme işlemini yapar.\nVidalar ve kısımları açıklanır\nVida çeşitleri sınıflandırılır.\nVida dişlerinin ölçümleri için diş taraklarının kullanımı açıklanır.\nCıvata ve somunları kontrol etme işlemini yapar.\nCıvata ve somunlar tanımlanır.\nCıvata ve somunların özellikleri ve uluslararası standartlar açıklanır.\nHava/uzay aracı cıvatalarının standart gösterilişleri açıklanır.\nCıvata ve somunların kontrolü açıklanır.\nCıvata ve somunlarda kullanılan el aletleri tanımlanır.\nCıvata delikleri için matkap ölçülerini hesaplama açıklanır.\nUyum ve kleranslar için genel sistemi açıklanır.\nUyum ve klerans tablosu açıklanır.\nKilitleme tertibatlarını söküp kontrol etme işlemleri yapar.\nKilitleme tertipleri tanımlanır\nKulaklı, yaylı pullar açıklanır.\nKilitli plakaları, ayrık pimleri gupilyalar kontra somunları, tel emniyeti açıklanır.\nÇabuk sökülür bağlaçlar, emniyet segmanları ve kamalar açıklanır.\nKablo ve konnektör bağlantılarını yapar.\nKonnektör bağlantısı yapılacak cihaz bulunması halinde, talimatlara uygun şekilde bağlantının yapılması sağlanır.\nİş talimatına uygun şekilde konnektör korumaya alınır.\nİş talimatlarında bulunması halinde kablo devamlılık testi uygulanır.\nKonnektörler talimatlarda belirlenen şekilde cihaza bağlanır."
+        },
+        {
+          "theme": "Sökülemeyen Bağlantılar",
+          "hours": "24",
+          "E": "Lehimleme işlemleri\nKaynak işlemleri\nPerçinleme işlemleri\nYapıştırma yöntemiyle birleştirme",
+          "D": "Sert lehimleme işlemini yapar.\nLehimleme aletleri ve sert lehimleme işlemi açıklanır.\nLehimli bağlantıların kontrol işlemi açıklanır.\nSert lehim işlemi yaptırılır.\nKaynak işlemlerini açıklar.\nKaynak alet ve avadanlıkları açıklanır.\nTIG kaynağı açıklanır.\nKaynak ile yapılan bağlantıların kontrolü açıklanır.\nPerçinleme işlemlerini yapar.\nPerçin seçme işlemi yaptırılır.\nPerçinleri sökme ve takma işlemleri yaptırılır.\nPerçin bağlantılarının kontrolü yaptırılır.\nYapıştırma yöntemiyle birleştirme işlemini yapar.\nYapıştırma aletleri ve yapıştırma maddeleri"
+        },
+        {
+          "theme": "Hasar ve Süreksizlik Kontrol Yöntemleri",
+          "hours": "24",
+          "E": "Yabancı madde ve dahili madde hasarları\nTahribatlı ve tahribatsız muayene işlemleri\nMalzeme üzerindeki süreksizlikleri penetrant kontrolü ile tespit etme\nMalzeme üzerindeki süreksizlikleri manyetik parçacık kontrolü ile tespit etme\nMalzeme üzerindeki süreksizlikleri Eddy Current yöntemi ile tespit etme\nMalzeme üzerindeki süreksizlikleri ultrasonik kontrol ile tespit etme\nMalzeme üzerindeki süreksizlikleri radyoaktif kontrol ile tespit etme",
+          "D": "Yabancı madde ve dahili madde hasarlarını açıklar.\nYabancı madde hasarı (FOD) açıklanır.\nYabancı madde hasarlarını önlemek için alınması gereken tedbirler açıklanır.\nDahili madde hasarları (DAMAHA) açıklanır.\nDahili madde hasarlarını önlemek için alınması gereken tedbirler açıklanır.\nTahribatlı ve tahribatsız muayene işlemlerini açıklar.\nTahribatlı muayene yöntemleri açıklanır.\nTahribatsız muayene yöntemleri açıklanır.\nTahribatsız muayene işlemleri yaptırılır.\nYapılan kontroller değerlendirilir.\nMalzeme üzerindeki süreksizlikleri penetrant kontrolü ile tespit eder.\nPenetrant (sıvı girinim) kontrolü açıklanır.\nPenetrant tipleri açıklanır ve uygulanabileceği malzemeler açıklanır.\nPenetrant uygulaması açıklanır.\nMalzemenin yüzeyinin temizliği yaptırılır.\nPenetrant boya uygulaması yaptırılır.\nDeveloper hazırlama işlemi yaptırılır.\nÇatlak veya süreksizlikler kontrol ettirilir.\nMalzeme üzerindeki süreksizlikleri manyetik parçacık kontrolü ile tespit eder.\nManyetik parçacık kontrolü açıklanır.\nManyetik parçacık kontrolünün uygulanacağı malzemeler açıklanır.\nManyetizasyon teknikleri açıklanır.\nManyetik parçacık kontrolünün uygulanması açıklanır.\nDemanyetizasyon (mıknatıslığını giderme) İşlemi açıklanır.\nMalzemenin yüzey temizliği yaptırılır.\nHatanın yeri ve boyutu tespiti yaptırılır.\nMalzeme üzerinde manyetik alan kalmaması için demanyetizasyon işlemi yaptırılır.\nMalzeme üzerindeki süreksizlikleri eddy current yöntemi ile tespit eder.\nEddy current (girdap akımları) kontrolü açıklanır.\nEddy current kontrolünün uygulanabileceği malzemeler açıklanır.\nEddy current cihazı açıklanır.\nEddy current akımını etkileyen malzeme özellikleri açıklanır.\nEddy current kontrolü yaptırılır."
+        }
+      ],
+      "hash": "b135b1d0e9442ba295b271f61f3aad09c588c74a619519193d39b294005a6f67",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "SİSTEM TASARIM TEMELLERİ_DBF 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/havacilikveuzay.rar",
+      "units": [
+        {
+          "theme": "Sistem Yaklaşımı",
+          "hours": "27",
+          "E": "Sistem- alt sistem- bileşen ve sistemler sistemi,\nKarmaşık ve karışık sistemler,\nYeni ortaya çıkan davranışlar,\nÜrün ömür devri yaklaşımı\nGereksinim yönetimi\nKonfigürasyon yönetimi",
+          "D": "Sistem- alt sistem- bileşen ve sistemler sistemini ayırt eder.\nİnsan yapısı olan doğal ve toplumsal sistemlere örnekler verilir.\nBu örneklerde yer alan sistem, alt sistem ve bileşenler sıralanır.\nKarmaşık ve karışık sistemleri ayırt eder.\nKarmaşık sistem açıklanır.\nKarışık sistem açıklanır.\nÇok bileşenli ve çok etkileşimli sistemlere örnekler verir.\nSistem yaklaşımının karmaşık sistemlerin ele alınmasını kolaylaştırdığı açıklanır.\nYeni ortaya çıkan sistem davranışlarını açıklar.\nElektromanyetik etkileşimler örneklerle açıklanır.\nTermal ve mekanik etkileşimler örneklerle açıklanır.\nDeğişken ağırlık dengelemesi basit örneklerle açıklanır.\nBütün komponentlerin birbirleriyle etkileşimleri sonucunda ortaya çıkabilecek durumlar örneklerle açıklanır.\nÜrün/sistem ömür devri yaklaşımının sistem tasarımına etkilerini açıklar.\nGeliştirilen ve üretilen tüm sistemlerin tasarım, geliştirme, kullanım ve destekleme ile elden çıkarma aşamalarından geçmesinin ürün/sistem ömür devri olarak adlandırıldığı açıklanır.\nÜrün ömür devrinin sonraki aşamalarında ortaya çıkabilecek ihtiyaçların tasarım aşamasında öngörülmesi gereği vurgulanır.\nSistem tasarımının tüm öğelerini belirli ihtiyaç ve gereksinimlerle ilişkilendirir.\nSistem tasarımının öğeleri açıklanır.\nİhtiyaç ve gereksinimler açıklanır.\nSistem öğelerinin ihtiyaç ve gereksinimleri karşılayacak şekilde tasarlanması örneklerle açıklanır.\nTemel seviyede konfigürasyon yönetimini açıklar.\nKonfigürasyon yönetimi kavramı açıklanır.\nKonfigürasyon yönetimi örneklerle açıklanır\nOlası konfigürasyon sayısı örneklerle açıklanır."
+        },
+        {
+          "theme": "Hava ve Uzay Araçları Temel Bileşenleri",
+          "hours": "27",
+          "E": "Hava ve uzay aracı tasarımı\nUçuş mekaniği\nOtonom sistemler\nUçuş aerodinamiği ilkeleri ve uçuş kontrol yüzeyleri",
+          "D": "Hava ve uzay aracı tasarım basamaklarını açıklar.\nHava aracı çeşitleri ve kullanım amaçları açıklanır.\nUzay aracı çeşitleri ve kullanım amaçları açıklanır.\nTasarım sürecinin ana aşamaları olan kavramsal, ön, detay tasarım ve tasarım doğrulama süreçleri vb. açıklanır.\nTürkiye’deki havacılık projelerinden örneklerle açıklamalar somutlaştırılır."
+        },
+        {
+          "theme": "Sistem Geliştirme Süreci",
+          "hours": "18",
+          "E": "Sistem paydaşları\nİhtiyaç ve gereksinim analizi\nSistem analizi, tasarım ve simülasyon, test ve doğrulama süreci",
+          "D": "Bir sistemin ömür devri (yaşam döngüsü) boyunca sistemle ilgili tüm paydaşlarını tanımlar.\nBir sistemle ilgili operatör, müşteri, kullanıcı, bakım personeli, geliştirici, üretici gibi paydaşlar tanımlanır.\nSistem paydaşları ile ilgili örnekler verilerek ilgi seviyeleri, yetkileri ve ihtiyaçlarındaki farklılıklar karşılaştırılır.\nSistem tasarlanma sürecinde paydaş ihtiyaçlarını sistem gereksinimlerine dönüştürür.\nPaydaşların ihtiyaçlarının toplanma yöntemleri açıklanır.\nPaydaş ihtiyaçlarının öznel olabileceği ifade edilir.\nSistem gereksinimlerinin nesnel, ölçülebilir ve doğrulanabilir olması gerektiği örneklerle ifade edilir.\nTasarım süreci boyunca gereksinimlerin sistem analiz sonuçlarına göre değişebileceği açıklanır."
+        },
+        {
+          "theme": "Proje Yönetimi",
+          "hours": "21",
+          "E": "Proje kısıt üçgeni(kapsam, maliyet ve zaman)\nGetiri-götürü analizi (Ödünleşim)\nProje Planlama\nİş kırılım ağacı\nRisk yönetimi",
+          "D": "Her projenin kapsam maliyet ve zamandan oluşan kısıtlar (kısıt üçgeni) çerçevesinde gerçekleştirilmesi gerektiğini açıklar.\nProjenin kısıt üçgeninin unsurları açıklanır.\nİnsanlık tarihi boyunca gerçekleştirilen büyük projelere örnekler verilir.\nProjelerdeki aksaklıkların maliyet aşımı, proje tamamlanma süresinin uzaması veya proje sonucunun isteneni karşılamaması gibi olumsuz sonuçları olacağı açıklanır.\nProje kısıt üçgeninin bir unsurundaki değişmenin diğer unsurlara olan etkilerini açıklar.\nProje kısıt üçgenindeki unsurlardan birindeki değişimin, diğerlerini ve ya bütünü etkileyebileceği anlatılır.\nBu etkilerin getiri ve götürülerinin incelenmesi gerektiği örneklerle açıklanır.\nProjenin aşamalarını planlar.\nProjenin aşamalarının planlanmasının önemi açıklanır.\nProje aşamalarında karşılaşılacak sorunlar örneklerle açıklanır.\nProje aşamaları sıralanır.\nProje adımlarını iş kırılım ağacı şeklinde takvimlendirir.\nİş ve görev tanımlarının belirlenmesinin önemi açıklanır.\nİş kırılım ağacı örneklerle açıklanır.\nOluşabilecek risklerin proje kısıt üçgenine etkilerini açıklar.\nRisk yönetimi sürecinde riskler ve olası etkileri tanımlanır.\nSüreç içerisinde karşılaşılabilecek olası risklere karşı tedbirlerin alınması gerektiği açıklanır."
+        },
+        {
+          "theme": "Kalite Yönetim Sistemleri",
+          "hours": "15",
+          "E": "Kalite yönetimi\nDokümantasyon süreci",
+          "D": "Kalite yönetimi sürecini açıklar.\nKalite ve kalite yönetimi tanımlanır.\nKalite yönetimi ile ilgili kavramlar açıklanır.\nUlusal ve uluslararası kalite yönetim standartları açıklanır.\nDokümantasyon sürecini açıklar.\nKalite yönetiminin yapılabilmesi için verilerin toplanması ve kayıt altına alınması gerektiği açıklanır.\nDokümantasyon sürecinde kullanılan belge, kayıt ve raporlar örneklerle açıklanır."
+        }
+      ],
+      "hash": "3bcbe8ecfc02dddb76078267362ce4be3608e6739e4aa6736781bf54e5eaf7c4",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    }
+  ]
+}

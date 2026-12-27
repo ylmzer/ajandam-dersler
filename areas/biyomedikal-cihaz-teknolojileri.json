@@ -1,0 +1,1962 @@
+{
+  "schema": 1,
+  "version": 1,
+  "area": "Biyomedikal Cihaz Teknolojileri",
+  "courses": [
+    {
+      "name": "BİYO ÖLÇME 9",
+      "model": "maarif",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9/biyomedikal.rar",
+      "units": [
+        {
+          "theme": "İş Sağlığı ve Güvenliği Önlemleri",
+          "hours": "8",
+          "D": "İş sağlığı ve güvenliği önlemlerini uygulayabilme",
+          "E": "Genel İş Güvenliği Önlemleri Alana Özgü İş Güvenliği Önlemleri",
+          "steps": "Kişisel koruyucu donanımları kullanmak Atölye çalışma kurallarını belirlemek Elektrik kazalarına karşı uyarı işaretleri hazırlamak",
+          "skills": "SDB2.2",
+          "values": "D3.2",
+          "literacy": "OB2"
+        },
+        {
+          "theme": "Temel Biyomedikal Ölçümler",
+          "hours": "32",
+          "D": "Temel biyomedikal ölçümlerini yapabilme",
+          "E": "Ortamdaki FizikselBüyüklükler Biyomedikal Cihazlara Özgü Fiziksel Parametreler",
+          "steps": "Ortamın fiziksel büyüklüklerinin (sıcaklık, nem, titreşim, parçacık, ışık seviye, ses seviye, eğim) ölçümlerini yapmak İş, güç ve enerji, zaman, hız, devir ölçümü ve hesaplamaları yapmak Buhar, gaz basıncı ölçümü, renk yoğunluğu ölçmek Elektromanyetik alan ölçümü ve hesaplamaları yapmak",
+          "skills": "SDB2.2",
+          "values": "D3.4",
+          "literacy": "OB7"
+        },
+        {
+          "theme": "Biyomedikal Temel Elektrik",
+          "hours": "48",
+          "D": "Biyomedikal temel elektrik uygulamalarını yapabilme",
+          "E": "Elektrik Etkileriyle İlgili Temel Esaslar İletkenler ve Yalıtkanlar Biyomedikal Cihaz Topraklaması Temel Elektrik Uygulamalarında El Aletleri Zayıf Akım Tesisat Devreleri Kuvvetli Akım Tesisat Devreleri",
+          "steps": "İletkenlerde düz ek uygulamaları yapmak (düz ek ve çift düz ek işlemleri) İletkenlerde T ek uygulamaları yapmak (T ek ve çift T ek işlemleri) Uzatma kablosu uygulamaları yapmak (priz-fiş, üçlü priz-fiş uygulamaları) Priz topraklaması bağlantısını yapmak El aletleri ile çeşitli uygulamaları yapmak",
+          "skills": "SDB3.3",
+          "values": "D3.4",
+          "literacy": "OB1"
+        },
+        {
+          "theme": "Doğru Akım ve Alternatif Akım",
+          "hours": "64",
+          "D": "Doğru akım ve alternatif akım uygulamalarını yapabilme",
+          "E": "Doğru Akımın Özellikleri Yapılacak Ölçüme Uygun Ölçü Aleti Analog Devre Elemanları Alternatif Akım Mantığı Doğru Akım Devrelerinin Bağlantısı Ohm Kanunu Kirchhoff Kanunları",
+          "steps": "Direnç ölçümü yapmak LDR/NTC/PTC uygulamalarını yapmak Akım ve gerilim ölçümü yapmak Kapasitans ve endüktans ölçmek Osiloskop ile ölçüm yapmak Doğru akımda direnç, bobin ve kondansatör bağlayarak devre kontrolünü yapmak Ohm kanununun uygulamalarını yapmak Kirchhoff akım ve gerilim kanunlarının uygulamalarını yapmak",
+          "skills": "SDB2.2, SDB3.3",
+          "values": "D3.2",
+          "literacy": "OB7"
+        },
+        {
+          "theme": "Elektrik ve Elektronik Çizimler",
+          "hours": "8",
+          "D": "Elektrik ve elektronik çizimleri yapabilme",
+          "E": "Hastane Elektrik Tesisat Şemalarının Çizimleri Biyomedikal Elektronik Devre Şemalarının Çizimleri",
+          "steps": "Hastane elektrik tesisat elemanlarının sembollerini çizmek Basit biyomedikal elektrik devre şemalarını çizmek Biyomedikal elektronik devre elemanlarının sembollerini çizmek Basit biyomedikal elektronik devre şemaları çizmek",
+          "skills": "SDB3.3",
+          "values": "D3.2",
+          "literacy": "OB4"
+        },
+        {
+          "theme": "Bilgisayarda Devre Çizimleri",
+          "hours": "16",
+          "D": "Bilgisayarda devre çizimleri uygulamalarını yapabilme",
+          "E": "Bilgisayarda Elektrik-Elektronik Devre Şemalarının Analizi Bilgisayarda Elektrik- Elektronik Devre Şemaları Ölçümleri",
+          "steps": "Simülasyon programı menü işlemlerinin ve yardımcı elemanları uygulamalarını yapmak Simülasyon programında analog test cihazları ve devre elemanları kullanarak çizim yapmak Simülasyon programında kurulan bir devrenin ölçümünü yapmak",
+          "skills": "SDB3.3",
+          "values": "D3.4",
+          "literacy": "OB7"
+        },
+        {
+          "theme": "Biyomedikal Temel Elektronik",
+          "hours": "64",
+          "D": "Biyomedikal temel elektronik uygulamalarını yapabilme",
+          "E": "Baskı Devre Biyomedikal Sistemlerde Besleme Devresi Blokları Transistörlü Devreler Osilatör Uygulamaları",
+          "steps": "İletkenlerin lehimlenmesi uygulamalarını yapmak Artık elektronik devre elemanları ile serbest çalışma uygulaması yapmak Delikli plaket üzerine lehimleme uygulamaları ve söküm işlemleri yapmak Baskı devre ile uygulama yapmak Doğrultma devresi yapmak Pozitif gerilim regülatör devre uygulaması yapmak Simetrik ve ayarlı güç kaynağı uygulaması yapmak Transistörün diyot eş değerini oluşturmak Transistör sağlamlık kontrolü ve uç tespiti yapmak Transistör yükselteç devresi yapmak Transistör anahtarlama devresi yapmak Röle yardımıyla anahtarlama devresi yapmak LDR ile transistör kontrolü yapmak Osilatör devresi tasarımı yapmak",
+          "skills": "SDB3.3",
+          "values": "D17.1",
+          "literacy": "OB1, OB7"
+        },
+        {
+          "theme": "Biyomedikal Sayısal Elektronik",
+          "hours": "24",
+          "D": "Biyomedikal sayısal elektronik uygulamalarını yapabilme",
+          "E": "Temel Mantık Devreleri Lojik Kapılarla Tasarım",
+          "steps": "Sayı sistemlerinin birbirine dönüşümü ve ikili sayı sistemlerinde matematiksel işlemleri yapmak DEĞİL kapısı uygulaması yapmak VE kapısı uygulaması yapmak VEYA kapısı uygulaması yapmak Lojik kapılarla tasarım yapmak",
+          "skills": "SDB2.2",
+          "values": "D3.4",
+          "literacy": "OB1, OB7"
+        },
+        {
+          "theme": "Biyomedikal Temel Elektromekanik",
+          "hours": "24",
+          "D": "Biyomedikal temel elektromekanik uygulamalarını yapabilme",
+          "E": "Biyomedikal Sistemlerde Kullanılan Elektrik Motorları Hidrolik ve Pnömatik Devre Elemanları",
+          "steps": "Üç fazlı asenkron motorun çalıştırılması ve yön değiştirmesi uygulamalarını yapmak DC motor hız kontrol ve yön değiştirme devresini yapmak Step motor çalışmasını kontrol etmek Servo motor çalışmasını kontrol etmek Çı̇ft etkı̇lı̇ hı̇drolı̇k sı̇lı̇ndı̇rı̇n valf ı̇le kontrolü devresini yapmak Tek etkili pnömatik silindirin valf ile kontrolü devresini yapmak",
+          "skills": "SDB3.3",
+          "values": "D3.4",
+          "literacy": "OB1"
+        }
+      ],
+      "hash": "5b9fa030f55732032640f73e75e7f6e797bf949ab86b1fedb52265fea2b56189",
+      "formDate": "07.09.2026",
+      "grade": "9",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/BİYO ÖLÇME 9 (BİYOMEDİKAL CİHAZ TEKNOLOJİLERİ).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "TEKNİK RESİM 9",
+      "model": "maarif",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9/biyomedikal.rar",
+      "units": [
+        {
+          "theme": "Teknik Resim Temel Kavramları",
+          "hours": "8",
+          "D": "Teknik resmin temel kavramlarını açıklayabilme",
+          "E": "Teknik Resim ve Önemi Teknik Resimde Kullanılan Kalem ve Silgiler Teknik Resimde Kullanılan Cetveller Teknik Resimde Kullanılan Gönyeler Teknik Resimde Kullanılan Pergel ve Şablonlar Teknik Resimde Kullanılan Resim Kâğıtları Teknik Resimde Kullanılan Çizim Araçlarının Saklanması",
+          "steps": "Teknik resmin tarihsel gelişimine yönelik pano hazırlamak. Teknik resimde var olan standartların listesini yapmak. Teknik resimde kullanılan kalemler, silgiler ve bunların kullanıldığı yerlerin listesini / tablosunu yapmak. Teknik resimde kullanılan cetvel ve gönyelerin listesini yapmak. Teknik resimde kullanılan pergel ve şablon listelerini yapmak. Kâğıt çeşitlerinin dosyalama uygulamalarını yapmak.",
+          "skills": "SDB3.1, SDB3.3",
+          "values": "D3.2, D17.2",
+          "literacy": "OB1, OB4"
+        },
+        {
+          "theme": "Geometrik Çizimler",
+          "hours": "10",
+          "D": "Geometrik çizimler Yapabilme",
+          "E": "Eğik ve Dik Standart Yazı",
+          "steps": "Eğik ve dik standart yazı ile alfabe uygulaması yapmak. Eğik ve dik standart yazı ile çeşitli metin uygulamaları yapmak . Serbest elle çizgi çizme uygulaması yapmak. Teknik resim çizim araçları ile çeşitli çizgiler çizmek. Paralel ve dik doğruların çizimini yapmak. Doğru parçalarının bölünmesine ilişkin uygulamalar yapmak. Daire içine çokgen çizmek. Teğet çizim uygulamaları yapmak.",
+          "skills": "SDB3.3",
+          "values": "D3.1",
+          "literacy": "OB4"
+        },
+        {
+          "theme": "Görünüş Çıkarma ve Kesit Görünüşler",
+          "hours": "30",
+          "D": "Görünüş çıkarma ve kesit işlemini yapabilme",
+          "E": "Görünüş Çıkarma Kesit Görünüşler",
+          "steps": "Noktanın izdüşümünü çizmek. Doğrunun izdüşümünü çizmek. Düzlemlerin izdüşümünü çizmek. Cisimlerin izdüşümünü çizmek. Serbest el Teknik resim çizim araçları kullanarak üç görünüş çizmek. Teknik resim çizim araçları kullanarak tek görünüşün yeterli olduğu çizim uygulaması yapmak. Teknik resim çizim araçları kullanarak iki veya daha fazla görünüş çizmek. Yardımcı, detay ve özel görünüş uygulamaları yapmak. Serbest el ve çizim takımlarıyla parçanın özelliğine uygun türde kesit alma uygulamaları yapmak.",
+          "skills": "SDB3.3",
+          "values": "D3.1",
+          "literacy": "OB4"
+        },
+        {
+          "theme": "Ölçülendirme, Yüzey İşlemleri ve Tolerans",
+          "hours": "14",
+          "D": "Ölçülendirme, Yüzey ve Tolerans İşlemlerini Yapabilme",
+          "E": "Ölçülendirme Yüzey İşlemleri Tolerans",
+          "steps": "Teknik resim kurallarına göre çizilen iş parçasının ölçülendirme uygulamalarını yapmak. Teknik resim kurallarına göre çizilen iş parçası resmi üzerine uygun yüzey işleme işaretleri çizmek.",
+          "skills": "SDB3.3",
+          "values": "D12.1",
+          "literacy": "OB4"
+        },
+        {
+          "theme": "Kroki, Perspektif ve Yapım Resmi",
+          "hours": "10",
+          "D": "Kroki, Perspektif ve Yapım Resmi Çizebilme",
+          "E": "Kroki Çizimi Perspektif Çizimi İmalat Resmi Çizimi",
+          "steps": "Kroki çizimi uygulamaları yapmak. Perspektif çizimi uygulamaları yapmak. Yapım resmi çizim uygulamaları yapmak.",
+          "skills": "SDB3.3",
+          "values": "D6.2, D16.1",
+          "literacy": "OB4"
+        }
+      ],
+      "hash": "32f4bdc57a957a71209e633e66b6ed42db490c21461ebf04050224a4be06a355",
+      "formDate": "07.09.2026",
+      "grade": "9",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/TEKNİK RESİM 9 ORTAK (MAKİNE VE TASARIM TEKNOLOJİSİ).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "BİYO ENSTRÜMANTSYON ATÖLYESİ 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/biyomedikal.rar",
+      "units": [
+        {
+          "theme": "Biyomedikal Fiziksel Ölçümler ve Sinyal Analizi",
+          "hours": "30",
+          "E": "Ortamdaki fiziksel büyüklüklerin ölçümü\nAnalizör ve osiloskop ile ölçüm\nGürültü analizi\nModülasyonlu sinyallerin analizi",
+          "D": "Ortamdaki fiziksel büyüklükleri ölçer. ● Ortamın fiziksel büyüklükleri açıklanır. ● Ortamın fiziksel büyüklüklerini ölçmek için kullanılan cihazlar açıklanır. ● Ortamın fiziksel büyüklükleri için gerekli olan ölçüm teknikleri açıklanır. ● İş, güç, enerji kavramları, formülleri ve birimleri açıklanır. ● Enerji çeşitleri açıklanır. ● İş, güç ve enerji ölçüm cihazları açıklanır. ● Zaman, Hız ve Devir kavramları ve aletleri açıklanır. ● Elektromanyetik akı yoğunluğu kavramı açıklanır. ● Elektromanyetik alan kavramı ve ölçüm cihazları açıklanır. ● Buhar ve gaz basıncı kavramları ve ölçüm cihazları açıklanır. ● Renk yoğunluğu kavramı açıklanır. ● Renk yoğunluğu ölçümü açıklanır.\nAnalizör ve osiloskop ile ölçüm yapar. ● Spektrum analizörü açıklanır. ● Osiloskopun komütatör ve anahtarlarının görevleri açıklanır. ● Osilaskop ile ölçüm yapma açıklanır.\nGürültü analizi yapar. ● Biyomedikal cihazlarda gürültü kavramı açıklanır. ● Gürültü çeşitleri sıralanır. ● Gürültü ölçümü açıklanır. ● Gürültü önleme yöntemleri açıklanır.\nModülasyonlu sinyallerin analizini yapar. ● Sinyallerdeki parametreler tanımlanır. ● Modülasyon kavramı açıklanır. ● Modülasyon çeşitleri açıklanır."
+        },
+        {
+          "theme": "Biyomedikal Sistemlerde Kalibrasyon",
+          "hours": "50",
+          "E": "Biyomedikal cihazlarda elektriksel güvenlik testleri\nBiyomedikal cihaza uygun fonksiyon testleri\nBiyomedikal cihazlarda genel ayarlar\nBiyomedikal cihazlarda kalibrasyon yöntemleri",
+          "D": "Biyomedikal cihazlarda elektriksel güvenlik testlerini yapar. ● Elektriksel tehlikeler açıklanır. ● Elektriksel güvenlik elemanları açıklanır. ● Elektriksel güvenlik analizörünün görevleri açıklanır.\nBiyomedikal cihaza uygun fonksiyon testlerini yapar. ● Biyomedikal cihazları kullanım alanlarına göre sınıflandırılır. ● Tıbbi görüntüleme cihazları sıralanır ve açıklanır. ● Fizyolojik sinyal izleme teşhis ve kayıt cihazları sıralanır ve açıklanır ● Yaşam destek tedavi cihazları sıralanır ve açıklanır ● Tıbbi laboratuvar ve hasta dışı uygulama cihazları sıralanır ve açıklanır. ● Cihazlara özel fonksiyonel testler açıklanır.\nBiyomedikal cihazlarda genel ayarları yapar. ● Biyomedikal cihazla ilgili fizyolojik veriler açıklanır. ● Biyomedikal cihazla ilgili genel ayarlar açıklanır.\nBiyomedikal cihazlarda kalibrasyon yöntemlerini seçer. ● Kalibrasyon kavramı açıklanır. ● Kalibrasyon çeşitleri açıklanır. ● Kalibrasyonda dikkat edilmesi gereken hususlar açıklanır. ● Kalibrasyon sertifikası hakkında bilgiler verilir."
+        },
+        {
+          "theme": "Biyomedikal Algılayıcı, Dönüştürücü ve Elektrotlar",
+          "hours": "50",
+          "E": "Algılayıcı, dönüştürücü ve sensör kavramları\nIsı algılayıcı ve dönüştürücülerin analizi\nManyetik algılayıcı ve dönüştürücülerden alan etkililerinin analizi\nRezistif ve piezorezistifin algılayıcı/dönüştürücüleri n analizi\nIşık (optik) algılayıcı ve dönüştürücülerin analizi\nSes, konum algılayıcı ve dönüştürücülerin analizi\nSıvı-iyon algılayıcı ve dönüştürücülerin analizi\nRadyoaktivite algılayıcı, dönüştürücü ve sensörlerini ayırt ederek değiştirme\nMikroorganizma algılayıcı, dönüştürücü ve sensörlerini ayırt etme\nElektrotların sağlamlık kontrolü",
+          "D": "Algılayıcı, dönüştürücü ve sensörleri tarif eder. ● Algılayıcı, dönüştürücü ve sensörler kavramları açıklanır. ● Algılayıcı, dönüştürücü ve sensörlerin kullanım alanları açıklanır. ● Algılayıcı, dönüştürücü ve sensörleri, kullanıldığı enerji türüne ve algılayacağı enerji türüne göre sınıflandırır.\nIsı algılayıcı ve dönüştürücülerin analizini yapar. ● PTC’nin tanımı ve özellikleri açıklanır. ● NTC’nin tanımı ve özellikleri açıklanır. ● NTC ve PTC’nin kullanım alanları açıklanır. ● Termokupl’un yapısı ve çalışması açıklanır. ● Termostatın yapısı ve çalışması açıklanır.\nManyetik algılayıcı ve dönüştürücülerden alan etkililerinin analizini yapar. ● Alan etkili algılayıcı ve dönüştürücülerin çalışma prensipleri açıklanır. ● Alan etkili algılayıcı ve dönüştürücülerin kullanım alanları açıklanır. ● Alan etkili algılayıcı ve dönüştürücülerin sağlamlık testleri açıklanır."
+        },
+        {
+          "theme": "Biyopotansiyel Yükselteçler",
+          "hours": "50",
+          "E": "Biyopotansiyel yükselteçler\nBiyopotansiyel yükselteç devreleri",
+          "D": "Biyopotansiyel yükselteçleri seçer. ● Biyopotansiyel tanımı ve çeşitleri açıklanır. ● İşlemsel yükselteçlerin genel özellikleri açıklanır. ● İşlemsel yükseltecin yapısı açıklanır. ● İşlemsel yükseltecin kazanç hesaplamaları açıklanır. ● İşlemsel yükseltecin besleme şekilleri açıklanır.\nBiyopotansiyel yükselteç devreleri çalıştırır. ● Eviren yükselteç devresinin yapısı ve görevi açıklanır. ● Evirmeyen yükselteç devresinin yapısı ve görevi açıklanır. ● Gerilim izleyici devresinin görevi açıklanır. ● Fark yükselteç devresinin yapısı ve görevi açıklanır. ● Enstrümantasyon yükselteçleri tanımlanır. ● İzolasyon yükselteçleri tanımlanır. ● Karşılaştırıcı devrelerinin yapısı ve görevi açıklanır. ● Türev ve integral alıcı devrelerinin yapısı ve görevi açıklanır."
+        },
+        {
+          "theme": "Biyolojik İşaretlerin Analog ve Sayısal İşlemleri",
+          "hours": "50",
+          "E": "Biyolojik işaretleri analog işleyen devrelerin seçimi\nBiyolojik işaretleri analog işleyen devrelerin kurulumu\nAnalog sinyallerin sayısal çevrilmesi ile ilgili devre uygulaması\nSayısal sinyallerin analoga çevrilmesi ile ilgili devre uygulaması\nTümleşik devrelerle A/D ve D/A uygulama devrelerinin yapımı",
+          "D": "Biyolojik işaretleri analog işleyen devreleri kullanım amacına göre seçer. ● İnsan enstrümantasyon sisteminin blok diyagramı açıklanır. ● Biyolojik işaretlerde SNR (işaret gürültü oranı) açıklanır. ● Biyolojik işaretlerde gürültü azaltma yöntemleri açıklanır. ● Biyolojik işaretlerin analog ve dijital işlenme yöntemleri açıklanır. ● Genel ölçme ve tanılama sisteminin blok diyagramı açıklanır. ● Sinyal işleme sisteminin blok diyagramı, blokların ana görevleri açıklanır. ● Filtre ve dalga şekillendirici devre çeşitleri açıklanır."
+        },
+        {
+          "theme": "Elektronik Güç Devreleri",
+          "hours": "40",
+          "E": "Zamanlama devrelerinin kurulumu\nElektronik anahtarlama devreleri ile güç kaynaklarının kontrolü",
+          "D": "Zamanlama devrelerinin kurulumunu gerçekleştirir. ● Transistörlü zamanlama devreleri açıklanır. ● Zaman gecikmesi ile çalışan (turn on ) devreler açıklanır. ● Zaman gecikmesi ile devre enerjisini kesen ( turnoff) devreler açıklanır. ● Uzun zaman gecikmeli devreler açıklanır. ● Schimitt Trigger tipi zamanlayıcılar açıklanır. ● Arka arkaya çalışan zaman gecikmeli devreler açıklanır. ● Zamanlayıcı entegresi ve uygulamaları açıklanır. ● Multivibratörler açıklanır. ● Astable çalışması açıklanır. ● Monostable çalışması açıklanır. ● Bistable çalışması açıklanır.\nElektronik anahtarlama devreleri ile güç kaynaklarını kontrol eder. ● UJT, FET ve MOSFET in çalışması ve yapısı açıklanır. ● UJT, FET ve MOSFET in sağlamlık ölçümleri açıklanır. ● MOSFET in anahtarlama elemanı olarak kullanılması açıklanır. ● FET li anahtarlama devresi açıklanır. ● UJT li osilatör devresinin çalışması açıklanır. ● Tristörün çalışması ve yapısı açıklanır. ● Tristörün tetikleme yöntemleri açıklanır. ● Tristörün sağlamlık kontrolü ölçümleri açıklanır."
+        },
+        {
+          "theme": "Biyolojik Sistemlerde Arıza Yaklaşımı",
+          "hours": "20",
+          "E": "Biyomedikal cihazlarda elektrik-elektronik, bilgisayar ve mekanik ünitelerinin ayrımı\nBiyomedikal cihazlarda elektrik ve elektronik ünitelerin elektriksel ölçüm ve testleri\nBiyomedikal cihazlarda bilgisayar ve kumanda merkezi ölçüm ve testleri\nBiyomedikal cihazlarda mekanik ve birleşik ünitelerin ölçüm ve testleri\nBiyomedikal cihazlarda çıktı birimlerinin ayrımı ve arıza analizi",
+          "D": "Biyomedikal cihazlarda elektrik-elektronik, bilgisayar ve mekanik üniteleri tarif eder. ● Biyomedikal cihazlarda elektrik elektronik ünitelerinin ayrımı açıklanır. ● Biyomedikal cihazlarda bilgisayar ünitelerinin ayrımı açıklanır. ● Biyomedikal cihazlarda mekanik ünitelerinin ayrımı açıklanır.\nBiyomedikal cihazlarda elektrik ve elektronik ünitelerin elektriksel ölçüm ve testlerini yapar. ● Biyomedikal cihazlarda elektrik ünitelerinin ölçüm ve testleri açıklanır. ● Biyomedikal cihazlarda elektronik ünitelerinin ölçüm ve testleri açıklanır.\nBiyomedikal cihazlarda bilgisayar ve kumanda merkezi ölçüm ve testlerini yapar. ● Biyomedikal cihazlarda bilgisayar ve kumanda parçaları tanımlanır. ● Biyomedikal cihazlarda bilgisayar ve kumanda merkezi ölçüm ve testleri açıklanır.\nBiyomedikal cihazlarda mekanik ve birleşik ünitelerin ölçüm ve testlerini yapar. ● Biyomedikal cihazlarda mekanik ve birleşik ünitelerinin ölçümleri açıklanır. ● Biyomedikal cihazlarda mekanik ve birleşik ünitelerinin testleri açıklanır.\nBiyomedikal cihazlarda çıktı birimlerinin ayırımını ve arıza analizini yapar. ● Biyomedikal cihazlarda mekanik ve birleşik ünitelerinin ölçümleri açıklanır. ● Biyomedikal cihazlarda mekanik ve birleşik ünitelerinin testleri açıklanır. ● Biyomedikal cihazlarda çıktı birimleri açıklanır. ● Biyomedikal cihazlarda çıktı birimlerinin bağlantı noktaları açıklanır."
+        },
+        {
+          "theme": "Mikroişlemci ve Mikrodenetleyici Programlama",
+          "hours": "70",
+          "E": "Mikrodenetleyici programı ve temel yazılım bilgileri\nMikrodenetleyicide kullanılan genel komutlar\nMikrodenetleyici program menüleri\nMikrodenetleyici uygulamaları",
+          "D": "Mikrodenetleyici programı ve temel yazılım bilgilerini açıklar ● Mikrodenetleyici programını açıklanır. ● Mikrodenetleyici fonksiyon ve kod yapıları tanıtılır.\nMikrodenetleyicide kullanılan genel komutları açıklar. ● Mikrodenetleyici bağlantıları açıklanır. ● Mikrodenetleyici genel komutları açıklanır.\nMikrodenetleyici program menülerini açıklanır. ● Mikrodenetleyici programı menülerinin işlevleri açıklanır.\nMikrodenetleyici uygulamaları yapar. ● Mikrodenetleyiciler de Yanıp Sönen Led Yakma programı açıklanır ● Mikrodenetleyiciler ile yapılan Kara Şimşek Devre programı açıklanır ● Mikrodenetleyiciler ile Buton Kullanımı programı açıklanır ● Mikrodenetleyiciler ile analog veri okuma programı açıklanır ● Mikrodenetleyiciler ile potansiyometre kullanımı programı açıklanır ● Mikrodenetleyiciler ile LDR kullanımı programı açıklanır ● Mikrodenetleyiciler ile servo motor kullanım programı açıklanır ● Mikrodenetleyiciler de potansiyometre ile servo motor kontrol programı açıklanır ● Mikrodenetleyiciler ile sıcaklık ölçüm programı açıklanır ● Mikrodenetleyiciler ile mesafe sensörü programı açıklanır ● Mikrodenetleyiciler ile hareket sensörü programı açıklanır. ● Mikrodenetleyiciler ile LCD ekran kullanım programı açıklanır ● Mikrodenetleyiciler ile buzzer kullanım programı açıklanır ● Mikrodenetleyiciler ile Bluetooth modülü kullanım programı açıklanır."
+        }
+      ],
+      "hash": "cb57b4829434030955e516b330ad6a9923bdc359a78f58dcb4ea19d2f95848d9",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "BİYOMEDİKAL TEKNİK RESİM 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/biyomedikal.rar",
+      "units": [
+        {
+          "theme": "Temel Teknik Resim",
+          "hours": "32",
+          "E": "Norm yazı uygulamaları\nGeometrik şekillerin çizimi\nPerspektif görünüşlerinin çizimi ve ölçülendirilmesi",
+          "D": "Standartlara uygun norm yazı yazar. ● Teknik resmin gereği ve önemi açıklanır. ● Teknik resim araç, gereçleri ile bunların özellikleri açıklanır. ● Standart kâğıt ölçüleri açıklanır. ● Çizgi çeşitleri açıklanır. ● Norm yazı standart ve kuralları açıklanır. ● Yazı şablonu ile norm yazı yazma işleminde dikkat edilecek hususlar sıralanır.\nStandartlara uygun geometrik şekilleri çizer. ● Temel geometrik şekillerin çizim teknikleri açıklanır. ● Teknik resim araç-gereçleri ve çeşitleri açıklanır. ● Teknik resim araç-gereçlerinin kullanımları açıklanır.\nTeknik resim kurallarına uygun olarak perspektif görünüşlerini çizerek ölçülendirir. ● İzdüşümü açıklanır. ● İz düşüm çıkarma yöntemleri sıralanır. ● Görünüş çıkarma açıklanır. ● Görünüş çıkartma yöntem ve teknikleri açıklanır. ● Perspektif tanımlanır. ● Ölçülendirmenin önemi ve gerekliliği açılanır. ● Ölçülendirme yöntem ve teknikleri açıklanır."
+        },
+        {
+          "theme": "Biyomedikal Sistemlerle Mesleki Çizimler",
+          "hours": "40",
+          "E": "Hastane elektrik tesisat şemalarının çizimi\nBiyomedikal cihazlarının elektronik devre şemalarının çizimi\nHidrolik ve pnömatik devre şemalarının çizimi\nBiyomedikal cihazlar Montaj ve söküm resimlerinin çizimi\nHastane yapı projesi takibi",
+          "D": "Hastane elektrik tesisat şemalarının çizimini yapar. ● Hastane elektrik tesisat elemanlarının sembolleri açıklanır. ● Basit biyomedikal elektrik devre şemaları açıklanır.\nBiyomedikal elektronik devre şemalarının çizimini yapar. ● Biyomedikal elektronik devre elemanlarının sembolleri açıklanır. ● Basit biyomedikal elektronik devre şemaları açıklanır.\nHidrolik ve pnömatik devre şemalarının çizimini yapar. ● Hidrolik devre elemanlarının sembolleri açıklanır. ● Pnömatik devre elemanlarının sembolleri açıklanır.\nBiyomedikal cihazların montaj ve söküm resimlerinin çizimini yapar. ● Montaj şemaları tanımlanır. ● Montaj çizim teknikleri açıklanır.\nHastane yapı projesi takibini yapar. ● Hastane yapı projeleri tanımlanır. ● Proje çizim teknikleri açıklanır."
+        }
+      ],
+      "hash": "bd55c31125e71b3588126867bf55c84f82c02086094f016f94e4020c92f1cc90",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/BİYOMEDİKAL TEKNİK RESİM 10 (Biyomedikal Cihaz Teknolojileri).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "MESLEKİ FİZYOLOJİ VE TERMİNOLOJİ 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/biyomedikal.rar",
+      "units": [
+        {
+          "theme": "Biyomedikal Cihazlarla Güvenli Çalışma",
+          "hours": "12",
+          "E": "Ortamdan kaynaklanan tehlikelere karşı önlemler\nCihazdan kaynaklanan tehlikelere karşı önlemler",
+          "D": "Ortamdan kaynaklanan tehlikelere karşı önlem alır. ● Ortam koşulları açıklanır. ● Cihazların çalışma koşulları açıklanır. ● Cihaz tehlike statüleri sınıflandırılır. ● Korunma yöntemleri ve koruyucular üzerinde durulur.\nCihazdan kaynaklanan tehlikelere karşı önlem alır. ● Cihazdan kaynaklı mesleki tehlikeler açıklanır. ● Korunma yöntemleri ve koruyucular örnek verilerek açıklanır."
+        },
+        {
+          "theme": "Mikrobiyolojik Risk",
+          "hours": "12",
+          "E": "Hastalık risklerine karşı vücudu koruyucu tedbirler\nÇevreye verilebilecek olası risklere karşı tedbirler",
+          "D": "Hastalık risklerine karşı vücudu koruyucu tedbirleri alır. ● Hijyen tanımlanır. ● Bağışıklık sistemini güçlendirme hususu üzerinde durulur. ● Mikrobiyolojik risk etmenleri belirlenir ve açıklanır. ● Enfeksiyon oluşumu tarif edilir. ● Mikrobiyolojik ajanlardan korunma yolları açıklanır. ● Mikrobiyolojik ajan riskleri ile ilgili yasal zorunluluklar açıklanır.\nÇevreye verilebilecek olası risklere karşı tedbirleri alır. ● Hastane atıkları sınıflandırılır. ● Sterilizasyon yöntemleri sınıflandırılarak açıklanır. ● Dezenfeksiyon yöntemleri üzerinde durulur."
+        },
+        {
+          "theme": "Biyomedikalde Anatomi ve Fizyoloji",
+          "hours": "36",
+          "E": "İnsan vücudunun temel anatomik yapısı\nİnsan vücudunda fizyolojik sistemler ve parametreleri",
+          "D": "İnsan vücudunun temel anatomik yapısını açıklar. ● Tıbbi terimler açıklanır. ● Anatominin bölümleri açıklanır. ● Vücudun bölümleri açıklanır. ● Vücut boşlukları açıklanır. ● Anatomik düzlemler üzerinde durulur. ● Anatomik yönler açıklanır. ● İskelet sistemini açıklar.\nİnsan vücudundaki fizyolojik sistemleri ve parametreleri açıklar. ● Hücre yapısı ve fizyolojik parametreleri açıklanır. ● Kas ve fizyolojik parametreleri açıklanır. ● Kalp, kan, dolaşım sistemi ve fizyolojik parametreleri üzerinde durulur. ● Hücre, kas, kalp, dolaşım ve kan üzerine fizyolojik parametreleri ölçen ve tedavisinde kullanılan cihazlar açıklanır. ● Solunum sistemi ve fizyolojik parametreleri açıklanır. ● Sinir sistemi ve fizyolojik parametreleri açıklanır. ● Sindirim sistemi ve fizyolojik parametreleri açıklanır ● Metabolizma ve fizyolojik parametreleri açıklanır. ● Solunum, sinir, sindirim sistemleri ve metabolizma üzerine fizyolojik parametreleri ölçen ve tedavisinde kullanılan cihazlar açıklanır."
+        },
+        {
+          "theme": "Medikal İletişim",
+          "hours": "12",
+          "E": "Hastanelerde bulunan tıbbi cihazlar\nBiyomedikal cihazlar ile ilgili konularda yazılı ve sözlü tıbbi iletişim",
+          "D": "Tıbbi Cihaz Yönetmeliği’ne uygun olarak hastanelerde bulunan tıbbi cihazları açıklar. ● Biyomedikal cihazlarda sınıflandırma yöntemleri açıklanır. ● Tıbbi cihazlarda tehlike sınıfları listelenir. ● Tıbbi cihazlarda güvenli çalışma yöntemleri açıklanır.\nLatince dil bilgisine uygun olarak biyomedikal cihazlar ile ilgili konularda yazılı, sözlü tıbbi ve teknik iletişim kurar. ● Terimlerin temel yapıları açıklanır. ● Tıbbi terimlerde kök kavramı açıklanır. ● Tıbbi terimlerde ön ekler açıklanır. ● Tıbbi terimlerde son ekler açıklanır. ● Alanla ilgili tıbbi terimler tanımlanır. ● Yazılı iletişim yöntemleri açıklanır. ● Biçimsel iletişim araçları açıklanır. ● Görsel iletişim araçları açıklanır."
+        }
+      ],
+      "hash": "64c79c21dc967060131d0c0ed675f43edd9e193fb71d1a2002093589fdb2fdeb",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/MESLEKİ FİZYOLOJİ VE TERMİNOLOJİ 10 (Biyomedikal Cihaz Teknolojileri).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "BİYO SİNYAL İZLEME VE TAKİP CİHAZLARI ATÖLYESİ 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/biyomedikal.rar",
+      "units": [
+        {
+          "theme": "EEG Cihazı Kurulumu ve Kullanımı",
+          "hours": "12",
+          "E": "EEG Cihazı Kurulumu ve Kullanımı",
+          "D": "EEG Cihazı Kurulumu ve Kullanımı"
+        },
+        {
+          "theme": "EEG Cihazının Arızaları",
+          "hours": "24",
+          "E": "EEG Cihazının Arızaları",
+          "D": "EEG Cihazının Arızaları"
+        },
+        {
+          "theme": "Efor EKG Cihazı ve Arızaları",
+          "hours": "12",
+          "E": "Efor EKG Cihazı ve Arızaları",
+          "D": "Efor EKG Cihazı ve Arızaları"
+        },
+        {
+          "theme": "Holter Cihazı ve Arızaları",
+          "hours": "24",
+          "E": "Holter Cihazı ve Arızaları",
+          "D": "Holter Cihazı ve Arızaları"
+        },
+        {
+          "theme": "EMG-ENG Cihazı Kurulumu ve Kullanımı",
+          "hours": "24",
+          "E": "EMG-ENG Cihazı Kurulumu ve Kullanımı",
+          "D": "EMG-ENG Cihazı Kurulumu ve Kullanımı"
+        },
+        {
+          "theme": "EMG-ENG Cihazı Arızaları",
+          "hours": "24",
+          "E": "EMG-ENG Cihazı Arızaları",
+          "D": "EMG-ENG Cihazı Arızaları"
+        },
+        {
+          "theme": "EKT(Elektrokonvülsif) Cihazı Arızaları",
+          "hours": "12",
+          "E": "EKT(Elektrokonvülsif) Cihazı Arızaları",
+          "D": "EKT(Elektrokonvülsif) Cihazı Arızaları"
+        },
+        {
+          "theme": "Uyku Bozukluğu Teşhis Cihazları",
+          "hours": "24",
+          "E": "Uyku Bozukluğu Teşhis Cihazları",
+          "D": "Uyku Bozukluğu Teşhis Cihazları"
+        },
+        {
+          "theme": "Nörolojik-Psikolojik Bozuklukları Teşhis Cihazları",
+          "hours": "24",
+          "E": "Nörolojik-Psikolojik Bozuklukları Teşhis Cihazları",
+          "D": "Nörolojik-Psikolojik Bozuklukları Teşhis Cihazları"
+        },
+        {
+          "theme": "EKG Montajı",
+          "hours": "12",
+          "E": "EKG Montajı",
+          "D": "EKG Montajı"
+        },
+        {
+          "theme": "EKG’yi Kullanıma Hazırlama ve Kullanımı",
+          "hours": "12",
+          "E": "EKG’yi Kullanıma Hazırlama ve Kullanımı",
+          "D": "EKG’yi Kullanıma Hazırlama ve Kullanımı"
+        },
+        {
+          "theme": "EKG LCD Ekran, Elektrot ve Rastgele Arızaları",
+          "hours": "24",
+          "E": "EKG LCD Ekran, Elektrot ve Rastgele Arızaları",
+          "D": "EKG LCD Ekran, Elektrot ve Rastgele Arızaları"
+        },
+        {
+          "theme": "EKG Besleme, Sinyal İşleme ve Diğer Ünite Arızaları",
+          "hours": "12",
+          "E": "EKG Besleme, Sinyal İşleme ve Diğer Ünite Arızaları",
+          "D": "EKG Besleme, Sinyal İşleme ve Diğer Ünite Arızaları"
+        },
+        {
+          "theme": "EKG Bakımı ve Yazıcı Arızaları",
+          "hours": "24",
+          "E": "EKG Bakımı ve Yazıcı Arızaları",
+          "D": "EKG Bakımı ve Yazıcı Arızaları"
+        },
+        {
+          "theme": "EKG İşaretlerini Değerlendiren Diğer Düzenlerin Arızaları",
+          "hours": "24",
+          "E": "EKG İşaretlerini Değerlendiren Diğer Düzenlerin Arızaları",
+          "D": "EKG İşaretlerini Değerlendiren Diğer Düzenlerin Arızaları"
+        },
+        {
+          "theme": "HBM Kurulumu ve Kullanımı",
+          "hours": "24",
+          "E": "HBM Kurulumu ve Kullanımı",
+          "D": "HBM Kurulumu ve Kullanımı"
+        },
+        {
+          "theme": "HBM Giriş Çıkış Üniteleri Arızaları",
+          "hours": "36",
+          "E": "HBM Giriş Çıkış Üniteleri Arızaları",
+          "D": "HBM Giriş Çıkış Üniteleri Arızaları"
+        },
+        {
+          "theme": "HBM Bakımı ve Onarımı",
+          "hours": "24",
+          "E": "HBM Bakımı ve Onarımı",
+          "D": "HBM Bakımı ve Onarımı"
+        },
+        {
+          "theme": "Solunum Ölçüm Cihazları",
+          "hours": "24",
+          "E": "Solunum Ölçüm Cihazları",
+          "D": "Solunum Ölçüm Cihazları"
+        },
+        {
+          "theme": "Timpanometri Cihazı Arızaları",
+          "hours": "24",
+          "E": "Timpanometri Cihazı Arızaları",
+          "D": "Timpanometri Cihazı Arızaları"
+        },
+        {
+          "theme": "Odyometri Cihazlarının Bakımı ve Onarımı",
+          "hours": "12",
+          "E": "Odyometri Cihazlarının Bakımı ve Onarımı",
+          "D": "Odyometri Cihazlarının Bakımı ve Onarımı"
+        }
+      ],
+      "hash": "3ccbe70285746e0685b8c003f78d953f1cfd4133b60e14e1199ed8fe26534cec",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "ELEKTROFİZYOLOJİ CİHAZLARI 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/biyomedikal.rar",
+      "units": [
+        {
+          "theme": "EEG’nin Kurulumu",
+          "hours": "20",
+          "E": "EEG’nin Kurulumu",
+          "D": "EEG’nin Kurulumu"
+        },
+        {
+          "theme": "EMG-ENG Kurulumu",
+          "hours": "20",
+          "E": "EMG-ENG Kurulumu",
+          "D": "EMG-ENG Kurulumu"
+        },
+        {
+          "theme": "Uyku Bozuklukları Teşhis Cihazlarının Bakımı",
+          "hours": "16",
+          "E": "Uyku Bozuklukları Teşhis Cihazlarının Bakımı",
+          "D": "Uyku Bozuklukları Teşhis Cihazlarının Bakımı"
+        },
+        {
+          "theme": "Nörolojik- Psikolojik Bozuklukları Teşhis Cihazlarının Bakımı",
+          "hours": "16",
+          "E": "Nörolojik- Psikolojik Bozuklukları Teşhis Cihazlarının Bakımı",
+          "D": "Nörolojik- Psikolojik Bozuklukları Teşhis Cihazlarının Bakımı"
+        }
+      ],
+      "hash": "87725550324c76e3ba1a9a7f952c99e7be2fc4e53bda50a734e8ccfaba3cc779",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "TEŞHİS TAKİP VE KAYIT CİHAZLARI 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/biyomedikal.rar",
+      "units": [
+        {
+          "theme": "Efor EKG Cihazı",
+          "hours": "6",
+          "E": "Efor EKG cihazının ölçme sistemleri\nEfor EKG sistemi mekanik aksamları,çalışması, kontrolü\nBisikleti ve treadmili",
+          "D": "Efor EKG cihazının ölçme sistemlerini ayırt eder. ● Efor EKG cihazının çalışma prensibi ve kullanım alanları açıklanır.\nEfor EKG cihazı sisteminin mekanik aksamlarını, çalışmasını, kontrolünü açıklar. ● Efor EKG cihazının mekanik aksamları açıklanır. ● Efor EKG cihazının şekli ve yapısı anlatılır. ● Efor EKG cihazını yapısı çalışma prensibi anlatılır. ● Efor EKG cihazının mekanizmalarının bakımı açıklanır\nBisiklet ve treadmili açıklar. ● Bisikletin yapısı çalışması açıklanır. ● Treadmilin yapısı ve çalışması açıklanır."
+        },
+        {
+          "theme": "Holter Cihazı",
+          "hours": "3",
+          "E": "Holterin ölçme sistemleri\nHolterin bilgisayar kaydı",
+          "D": "Holter Cihazı sisteminin özelliklerini ve ölçme sistemlerini ayırt eder. ● Holter cihazının çalışma prensibi ve kullanım alanları açıklanır. ● Holter cihazının mekanik aksamları ve yapısı açıklanır. ● Holter cihazının mekanizmalarının bakımı açıklanır.\nHolter cihazının bilgisayar kaydını açıklar. ● Yazılım desteği aparatları açıklanır. ● Holter bilgisayar kaydı açıklanır"
+        },
+        {
+          "theme": "EKT(Elektrokonvülsif) cihazı",
+          "hours": "3",
+          "E": "EKT( Elektrokonvülsif) cihazı çalışma prensibini ve kurulumunu tarif etmek\nEKT (Elektrokonvülsif) cihazının kullanım alanları\nEKT( Elektrokonvülsif) cihazının aparatlarını ve bakımı",
+          "D": "EKT (Elektrokonvülsif) cihazının çalışma prensibini ve kurulumunu yapmayı tarif eder. ● EKT (Elektrokonvülsif) cihazının yapısı ve çalışma prensibi açıklanır. ● EKT (Elektrokonvülsif) cihazının kurulumunu açıklar.\nEKT(Elektrokonvülsif) cihazının kullanım alanlarını açıklar. ● EKT (Elektrokonvülsif) cihazının kullanım alanlarını açıklanır.\nEKT (Elektrokonvülsif) cihazının aparatlarını ve bakımını açıklar. ● EKT (Elektrokonvülsif) cihazının aparatlarını tanımak ve bakımı açıklanır."
+        },
+        {
+          "theme": "EKG Montajı ve Kullanıma Hazırlama",
+          "hours": "6",
+          "E": "EKG cihazının nakli ve kurulumu\nEKG cihazlarının elektriksel güvenlik testleri\nEKG yazıcısı",
+          "D": "EKG cihazının naklini ve kurulumunu yapmayı tarif eder. ● EKG cihazının görevini ve kullanım alanları açıklanır. ● EKG cihazının aparatları listelenir ● Servis el kitabında bulunan EKG kurulum ve kullanım yeri özellikleri listelenir. ● Fiziki ortamın EKG cihazlarına etkisini açıklanır. ● EKG cihazının bulunacağı ortam şartlarını listelenir. ● EKG cihazlarının kurulumunu tarif eder. ● Teslim tutanağında bulunması gereken bilgileri listelenir.\nEKG cihazlarının elektriksel güvenlik testlerini yaparak gerekli tedbirleri almayı açıklar. ● EKG cihazı enerji uygulama talimatlarını açıklanır. ● EKG cihazlarında akım kaçağı kontrol yöntemlerini açıklanır."
+        },
+        {
+          "theme": "EKG LCD Ekran, Elektrot Özellikleri",
+          "hours": "3",
+          "E": "EKG cihazı LCD ekran özellikleri\nEKG cihazı elektrot özellikleri",
+          "D": "EKG cihazının LCD ekran lead ve soket özelliklerini açıklar. ● EKG LCD ekranının yapısı ve çalışma prensibini açıklanır. ● LCD ekran sürücü devresinin çalışmasını tarif edilir. ● EKG lead ve soketleri tarif edilir.\nEKG cihazının elektrot özelliklerini açıklar. ● EKG elektrotlarının özellikleri sıralanır. ● EKG elektrot elektriksel devre modeli açıklanır. ● EKG cihazında kullanılan elektrotlar sıralanır. ● EKG cihazlarında kullanılan elektrot tutucuları açıklanır. ● EKG elektrot jelleri açıklanır. ● EKG ölçüm hatalarını sıralanır."
+        },
+        {
+          "theme": "EKG Besleme, Sinyal İşleme ve Diğer Ünite Özellikleri",
+          "hours": "6",
+          "E": "EKG cihazı AC ve DC besleme üniteleri\nKalp- dolaşım sistemi ve Elektrokardiyografi ölçüm düzenekleri\nEKG sinyal yükselteç katı özellikleri ve diğer ünite özellikleri",
+          "D": "EKG cihazının AC ve DC besleme ünitelerini açıklar. ● Güç ünitesinin birimleri açıklanır. ● Simetrik gerilim elde edilmesi açıklanır.\nKalp-dolaşım sisteminin özelliklerini ve elektrokardiyografi ölçüm düzeneklerini ayırt eder. ● Kalp ve dolaşım sistemi açıklanır. ● EKG işaretlerinin parametreleri açıklanır.\nEKG sinyal yükselteç katı ve diğer ünitelerini açıklar. ● EKG iç yapısını, blok diyagramını ve temel çalışma prensibi açıklanır. ● EKG cihazı yükselteç katının çalışması açıklanır. ● Sağ bacak sürücü devresi ve blok diyagramı açıklanır. ● Mikroişlemcili EKG düzeni açıklanır."
+        },
+        {
+          "theme": "EKG Bakımı ve Yazıcılar",
+          "hours": "3",
+          "E": "EKG bakımı\nEKG yazıcı çeşitleri",
+          "D": "EKG yazıcılarını tarif eder. ● EKG yazıcı çeşitleri sıralanır. ● EKG yazıcı mekaniğini ve çalışma yapısı tarif edilir. .\nEKG bakımını yapmayı tarif eder. ● EKG bakımında dikkat edilecek hususlar listelenir. ● EKG’nin temizliği için kullanılacak malzemeler sıralanır. ● Bakım çizelgesinde bulunması gereken bilgiler listelenir"
+        },
+        {
+          "theme": "EKG İşaretlerini Değerlendiren Diğer Düzenler",
+          "hours": "6",
+          "E": "Kardiyotakometre çalışma sistemi\nFetal ekg sistemi\nEfor ekg sistemi\nHolter sistemi",
+          "D": "Kardiyotakometre çalışma sistemini ayırt eder. ● Kardiyotakometrenin yapısını ve kullanım alanları açıklanır. ● Kardiyotakometre çeşitleri açıklanır.\nFetal EKG sistemini ayırt eder. ● Gebelikte dolaşım sistemi ve fetal monitör kullanım alanı açıklanır. ● Nonstres Test (NST) açıklanır. ● Fetal monitör kurulumunu tarif edilir. ● Fetal monitör elektriksel güvenliğini izah edilir. ● Fetal monitör blok yapısı tarif edilir. ● Kablolu fetal monitör transduserleri açıklanır. ● Kablosuz fetal transdüserleri açıklanır.\nEfor EKG sistemini ayırt eder. ● EFOR EKG kullanım alanı ve testleri açıklanır. ● Efor EKG sistemi mekanik aksamlar ve özellikleri izah edilir. ● Bisikleti ve treadmillin (yürüme bandı) açıklanır. ● Treadmillin (Koşu bandını) açıklanır. ● EFOR EKG çalışma mekanizmaları ve bakımı açıklanır. ● Elektronik kontrol ve konsolları tarif edilir.\nHolter sistemini ayırt eder. ● Holterin kullanım alanlarını ve çeşitlerini açıklanır. ● Holterin yapılarını ve ölçme özelliklerini açıklanır. ● Bilgisayar kaydı ve yazılım desteği aparatlarını açıklanır."
+        },
+        {
+          "theme": "HBM Cihazı",
+          "hours": "9",
+          "E": "HBM ile takip edilen parametreler ve özellikleri\nHBM ün yerleşim ve montajı\nHBM elektriksel güvenlik testleri\nHBM bağlantı, ayar ve sistem bütünlüğü kontrol ile fonksiyon testleri",
+          "D": "HBM ile takip edilen parametrelerini ve özelliklerini ayırt eder. ● HBM ile takip edilen parametreler listelenir. ● HBM ile takip edilen parametrelerin ölçüm yöntemleri açıklanır.\nHBM’nin yerleşim ve montajını yapmayı tarif eder. ● HBM’nin tanımı açıklanır. ● HBM’nin kullanım alanları açıklanır. ● HBM’n,n kurulacağı ortam şartlarını açıklanır. ● HBM’nin elektriksel özellikleri açıklanır. ● HBM’nin montajında dikkat edilecek hususlar açıklanır. ● HBM’nin aparatları listelenir.\nHBM elektriksel güvenlik testlerini yapmayı tarif ederek gerekli tedbirleri almayı ayırt eder. ● HBM’nin enerji uygulama talimatları açıklanır ● HBM akım kaçağı kontrol yöntemi açıklanır. ● Eş potansiyelli topraklama işlemi açıklanır.\nHBM bağlantı, ayar ve sistem bütünlüğü kontrolü ile fonksiyon testlerini yapmayı tarif eder. ● Hasta ve diğer kablo bağlantılarını tarif edilir. ● Monitör görünüm bilgileri izah edilir. ● HBM fonksiyon testi açıklanır."
+        },
+        {
+          "theme": "HBM Giriş Çıkış Üniteleri",
+          "hours": "6",
+          "E": "HBM besleme-güç ünitesi\nHBM ekran-görüntü özellikleri\nHBM yazıcı özellikleri\nHBM kayıt üniteleri",
+          "D": "HBM besleme-güç ünitesi özelliklerini ayırt eder. ● HBM’nin besleme ünitesinin devre şeması ve çalışma prensibi açıklanır.\nHBM ekran-görüntü özelliklerini ayırt eder. ● HBM ekranında kullanılan ışık kaynaklarının çeşitleri ve yapıları açıklanır. ● Ekran ve görüntü ayarları tarif edilir.\nHBM yazıcı özelliklerini ayırt eder. ● HBM ile uyumlu yazıcılar açıklanır. ● Cihazlara özel dâhili yazıcı üniteleri tarif edilir.\nHBM kayıt üniteleri özelliklerini ayırt eder. ● HBM kayıt ünitesinin parçalarını tarif edilir. ● HBM kayıt ünitesinin teknik özellikleri açıklanır."
+        },
+        {
+          "theme": "HBM Cihazı Bakımı ve Kalibrasyonu",
+          "hours": "6",
+          "E": "HBM sistem özellikleri\nHBM anahtar, soket ve sensör arızaları\nHBM bakım ve kalibrasyonu",
+          "D": "HBM sistem özelliklerini bilir. ● HBM blok diyagramı ve temel çalışma prensibi açıklanır. ● HBM’nin ünite ve birimleri açıklanır.\nHBM anahtar, soket ve sensör özelliklerini bilir. ● HBM’de kullanılan sensörleri listelenir. ● HBM’de kullanılan sensörlerin görev ve yapıları açıklanır. ● HBM’de kullanılan soketler sıralanır.\nHBM bakım ve kalibrasyonunu yapmayı tarif eder. ● Bakım talimatları açıklanır."
+        },
+        {
+          "theme": "Solunum Ölçüm Cihazlarının Bakımı ve Kalibrasyonu",
+          "hours": "9",
+          "E": "Solunum sistemi özellikleri ve ölçme sistemleri\nSpirometre kurulumu\nSpirometre bakım ve kalibrasyonu",
+          "D": "Solunum sistemi özellikleri ve ölçme sistemlerini ayırt eder. ● Solunum sistemi ve özellikleri açıklanır. ● Solunum ölçme yöntemleri açıklanır. ● Solunum ile ilgili tıbbi cihazları ve özellikleri açıklanır.\nSpirometre kurulumunu yapmayı tarif eder. ● Spirometrenin tanımı açıklanır. ● Spirometrenin kullanım alanı açıklanır. ● Spirometrenin kurulacağı ortam şartları açıklanır. ● Spirometrenin montajında dikkat edilecek hususlar açıklanır.\nSpirometre bakım ve kalibrasyonunu yapmayı tarif eder. ● Bakım talimatları açıklanır. ● Kalibrasyonun gerekliliği ve çeşitleri açıklanır. ● Fonksiyon testinin görevi ve uygulama yöntemi açıklanır. ● Kalibrasyonun önemi açıklanır."
+        },
+        {
+          "theme": "Timpanometri Cihazı",
+          "hours": "6",
+          "E": "İşitme sistemi özellikleri ve ölçme sistemleri.\nOdyometri kurulumu\nOdyometri cihazının bakım ve kalibrasyonu",
+          "D": "İşitme sistemi özelliklerini ve ölçme sistemlerini ayırt eder. ● İşitme sistem ve özellikleri açıklanır. ● Odyolojik inceleme yöntemleri listelenir. ● İşitme bozuklukları ve ölçme yöntemleri açıklanır ● Odyometrik muayene tanımlanır.\nOdyometri kurulumunu yapmayı tarif eder. ● Odyometri ekipmanları listelenir ve kurulum açıklanır. ● Odyometrik testlerin uygulanma yöntemleri açıklanır.\nOdyometri cihazının bakım ve kalibrasyonunu yapmayı tarif eder. ● Bakım talimatları açıklanır. ● Kalibrasyonun gerekliliği ve çeşitleri açıklanır."
+        },
+        {
+          "theme": "Odyometri Cihazları",
+          "hours": "6",
+          "E": "Göz sinyal izleyicileri ve ölçme sistemleri\nElektrorefraktometre cihazı yerleşim ve montajı Elektrorefraktometre cihazı sistem bütünlüğünün kontrolü ve fonksiyon testleri\nPerimetre cihazı yerleşim ve montajı, sistem bütünlüğü\nKeratometre cihazının yerleşim ve montajı, sistem bütünlüğü\nGöz tomografisi cihazı (oct) yerleşim ve montajı, sistem bütünlüğü kontrolünü ve fonksiyon testleri",
+          "D": "Göz sinyal izleyicilerini ve ölçme sistemlerini ayırt eder. ● Uyarılmış potansiyel ölçüm sistemi açıklanır. ● Görsel uyarılmış potansiyeller açıklanır. ● Uyarıcılar ile (Ganzfeld uyarıcı, Pattern uyarıcı ) göz aktivitelerinin ölçümü açıklanır.\nElektrorefraktometre cihazının yerleşimini, montajını sistem bütünlüğünün kontrolünü ve"
+        },
+        {
+          "theme": "Göz Sinyal İzleyicileri ve Özellikleri",
+          "hours": "12",
+          "E": "Elektrorefraktometre cihazı özellikleri\nPerimetre cihazı özellikleri\nKeratometre cihazı özellikleri\nGöz tomografisi cihazı (oct) özellikleri\nFFA (Göz anjiyografisi) cihazı özellikleri",
+          "D": "Elektrorefraktometre cihazının özelliklerini açıklar. ● Elektrorefraktometre cihazının üniteleri açıklanır. ● Elektrorefraktometre cihazının güç-besleme ünitesi özelliklerini açıklar. ● Fiziksel-elektriksel uyarıcı bağlantı özelliklerini açıklar.\nPerimetre cihazının özelliklerini açıklar. ● Perimetre cihazının üniteleri açıklanır"
+        },
+        {
+          "theme": "Göz Sinyal İzleyicilerin Özellikleri",
+          "hours": "9",
+          "E": "Cihaza özgü kart özellikleri\nPC dâhili donanım özellikleri\nPC harici donanım özellikleri",
+          "D": "PC tipi sinyal izleme cihazlarına özgü kart özelliklerini açıklar. ● Cihaza ait kartlar sıralanır. ● Cihazın blok diyagramı açıklanır. ● Cihazın çalışma mantığı açıklanır.\nPC dâhilî donanım özelliklerini açıklar. ● PC iç donanım özellikleri ve bağlantıları açıklanır."
+        },
+        {
+          "theme": "PC Tipi Sinyal İzleme Cihazlarının Özellikleri",
+          "hours": "3",
+          "E": "PC genel bakımı\nYazılım güncellemesi",
+          "D": "PC genel bakımını açıklar. ● PC iç donanım bakımı açıklanır. ● PC dış donanım bakımı açıklanır. ● Bakım çizelgesinde bulunması gereken bilgiler listelenir.\nYazılım güncellemesi açıklar. ● Yazılım çeşitleri ve yüklemesi versiyon farklılıkları ek fonksiyonlar açıklanır. ● Yeni teknolojiler sıralanır. ● Kablosuz sistemler açıklanır. ● Bilgisayar destekli akıllı algılayıcılar açıklanır. ● Kablosuz elektrotlar açıklanır. ● Uzaktan kontrol ve teşhis sistemleri (tele-tıp uygulamaları) açıklanır. ● Uzaktan kontrol ve teşhis sistemleri bilgisayar ve ağ desteği izah edilir. ● PC tipi sinyal izleme cihazlarının yazılımlarının güncellik kontrolü açıklanır."
+        },
+        {
+          "theme": "PC Tipi Sinyal İzleme Cihazlarının Bakımı ve Yazılım Güncellemesi",
+          "hours": "3",
+          "E": "PC Tipi Sinyal İzleme Cihazlarının Bakımı ve Yazılım Güncellemesi",
+          "D": "PC Tipi Sinyal İzleme Cihazlarının Bakımı ve Yazılım Güncellemesi"
+        }
+      ],
+      "hash": "18d9c371900206cead71b4a2d97da0a7f9771fde4fa51da6774b4ca818779b5b",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "3-D YAZICILAR 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/biyomedikal.rar",
+      "units": [
+        {
+          "theme": "A. 3D YAZICI DONANIMLARI",
+          "hours": "16",
+          "E": "3D Yazıcıların Özellikleri\n3D Yazıcıların Bileşenleri",
+          "D": "Kullanma kılavuzuna dikkat ederek 3D yazıcıların özelliklerini inceler.\n3D yazıcıların özellikleri açıklanır.\n3D yazıcıların tarihçesi açıklanır.\n3D yazıcıların işlevi açıklanır.\n3D yazıcıların çalışması açıklanır.\n3D yazıcıların kullanım alanları açıklanır.\n3D yazıcıların çeşitleri açıklanır.\n3D yazıcıların avantaj ve dezavantajları açıklanır.\n3D yazıcıların geleceği açıklanır.\nKullanma kılavuzuna dikkat ederek 3D yazıcıların bileşenlerini inceler.\n3D yazıcıların mekanik bileşenleri açıklanır.\n3D yazıcıların elektronik bileşenleri açıklanır.\n3D yazıcıların elektrik bileşenleri açıklanır.\n3D yazıcıların baskı uçları ve sıcak tablaları açıklanır.\n3D yazıcıların sarf malzemeleri ve filamentleri açıklanır.\n3D yazıcıların aksesuarları açıklanır.\n3D yazıcı tasarlama ve montajı açıklanır."
+        },
+        {
+          "theme": "B. 3D YAZICI YAZILIMLARI",
+          "hours": "20",
+          "E": "3D Yazıcıların Yazılımları\n3D Yazıcılarda Üretim Tasarlama İşlemleri\n3D Yazıcılarda Uygulama İşlemleri",
+          "D": "3D yazıcılarda kullanılan yazılımları kullanır.\n3D yazıcılarda kullanılan yazılımların özellikleri açıklanır.\n3D yazılımı özelliği ve kurulumu açıklanır.\n3D yazılım ekranı ve menüleri açıklanır.\n3D yazılımın baskı ayarları açıklanır.\n3D yazılımın filament ayarları açıklanır.\n3D yazılımın yazıcı ayarları açıklanır.\n3D yazılım güncellemeleri açıklanır.\nRepetier host baskı yazılım ayarları açıklanır.\nARDUINO IDE kurulumu ve firmware yüklemesi açıklanır.\n3D yazıcılarda üretim tasarımı yapar.\n3D yazıcı yazılımında 3D model üretme teknikleri açıklanır.\nFotoğraf tabanlı 3D scanning teknolojisi ile objelerin dijitalleşmesi açıklanır.\nModellerin yazıcılara göre optimizasyonları açıklanır.\nÖrnek tarama işlemi açıklanır.\n3D yazıcılarda üretim uygulaması yapar."
+        },
+        {
+          "theme": "C. PROTOTİP 3D YAZICILAR",
+          "hours": "36",
+          "E": "Prototip Kartezyen 3D Yazıcılar\nPrototip Delta 3D Yazıcılar\nFilament Yapma/Sarma Makineleri",
+          "D": "Prototip kartezyen 3D yazıcıları yapar.\nMalzemelerin temin edilmesi açıklanır.\nÜretim öncesi alınması gereken önlemler açıklanır.\nYazıcının yapılma aşamaları açıklanır.\nFirmware ayarlaması açıklanır.\nKalibrasyon ayarlaması açıklanır.\nYazıcı ile baskı alımı açıklanır.\nPrototip delta 3D yazıcıları yapar.\nMalzemelerin temin edilmesi açıklanır.\nÜretim öncesi alınması gereken önlemler açıklanır.\nYazıcının yapılma aşamaları açıklanır.\nFirmware ayarlaması açıklanır.\nKalibrasyon ayarlaması açıklanır.\nYazıcı ile baskı alımı açıklanır.\nFilament yapma/sarma makinesini yapar.\nMalzemelerin temin edilmesi açıklanır.\nÜretim öncesi alınması gereken önlemler açıklanır.\nFilament yapma makinesinin yapılma aşamaları açıklanır.\nFilament yapma makinesinin firmware ayarlaması açıklanır.\nFilament yapma makinesinin kalibrasyon ayarlaması açıklanır.\nFilament sarma makinesinin yapılma aşamaları açıklanır.\nFilament sarma makinesinin plastik parçaları açıklanır.\nFilament sarma makinesinin kurulumu açıklanır.\nFilament sarma makinesinin yapma makinesi ile konumlandırılması açıklanır.\nFilament yapma ve sarma makinelerinin çalıştırılması açıklanır."
+        }
+      ],
+      "hash": "f57302d871b15637ebcfe6bfe7d62bf1bd075a2b5b8e34f7883c11527fc87b2b",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "BİLGİSAYAR DESTEKLİ UYGULAMAR 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/biyomedikal.rar",
+      "units": [
+        {
+          "theme": "A. BİLGİSAYARLI DEVRE ÇİZİMİ VE SİMÜLASYONU",
+          "hours": "36",
+          "E": "Simülasyon Yazılımı ve Menüleri\nSimülasyon Yazılımı ile Genel İşlemler\nSimülasyon Yazılımı Komponentleri ve Ölçü Aletleri\nSimülasyon Yazılımı Uygulamaları",
+          "D": "Zararlı yazılımlara dikkat ederek elektrik elektronik devre simülasyon programını kullanır.\nSimülasyon yazılımının özellikleri açıklanır.\nSimülasyon yazılımının kurulum işlemleri açıklanır. Yazılım lisanslı veya demo sürümlü olmasına dikkat edilmelidir.\nSimülasyon yazılımının tüm menüleri açıklanır. Bu açıklamada detaylı ayrıntılara girilmeden birer örnekle gösterilmelidir.\nSimülasyon yazılımının araç çubukları açıklanır. Özellikle en çok kullanılan araç çubukları vurgulanır.\nZararlı yazılımlara dikkat ederek elektrik elektronik devre simülasyon programında genel işlemler yapar.\nTasarım alanının oluşturulması açıklanır. Tasarım alanının kullanımı gösterilir.\nTasarım alanına eleman çağrılma işlemini örneklerle açıklar.\nTasarım alanına eleman yerleştirilme işlemini örnekler ile açıklar.\nTasarım alanına yerleştirilen elemanın özelliklerinin değiştirilmesini bir örnek üzerinden açıklar.\nTasarım alanına besleme ve toprak elemanlarının yerleştirilmesini bir devre şeması üzerinden açıklar.\nTasarım alanında bir elemanın kopyalanma işlemini örnek üzerinden açıklar.\nTasarım alanında bir elemanın taşınma işlemini örnek üzerinden açıklar.\nTasarım alanında bir elemanın döndürülme işlemini örnek üzerinden açıklar.\nTasarım alanında bir elemanın ayna görüntüsünün alınma işlemini örnek üzerinden açıklar.\nTasarım alanın bir elemanın silinmesini ve geri alınmasını örnekler üzerinden açıklar.\nTasarım alanında blok işlemlerini bir devre üzerinden açıklar.\nElemanlar arasında iletken bağlantıların yapılmasını örnek bir devre tasarımı üzerinden açıklar.\nİletken hattı bağlantı özelliklerinin değiştirilmesi örneklerle açıklar.\nİletkenlere bağlantı noktası ekleme ve düzenleme işlemlerini örneklerle açıklar.\nBağlantısı yapılan elemanların taşınması ve döndürülmesi işlemlerini devre tasarımı üzerinden açıklar.\nÇoklu yol (BUS) hattının kullanılmasını yapılmış devre üzerinden açıklar.\nBağlantı terminallerinin kullanılmasını bir devre tasarlayarak açıklar.\nTasarım alanında örnek bir devre oluşturarak"
+        },
+        {
+          "theme": "B. BİLGİSAYARLA BASKI DEVRE ÇİZİMİ",
+          "hours": "36",
+          "E": "Baskı Devre Yazılımı ve Menüleri\nBaskı Devre Yazılımı ile Genel İşlemler\nBaskı Devre",
+          "D": "Zararlı yazılımlara dikkat ederek elektronik baskı devre programını kullanır.\nBaskı devre yazılımının özelliklerini açıklar. Açıklarken lisans durumuna dikkat edilir.\nBaskı devre yazılımının kurulum aşamaları"
+        }
+      ],
+      "hash": "a410a60c60f3ff47598e89327928a979f37a135f2acfc9bdaf032a0e9cb6a6ec",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "BİYOMALZEME VE BİYOMEKANİK 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/biyomedikal.rar",
+      "units": [
+        {
+          "theme": "Biyomalzemeler",
+          "hours": "10",
+          "E": "Biyomalzeme\nBiyomalzeme çeşitleri\nBiyouyumluluk\nVücutta kullanılan biyomalzemelerin malzeme özellikleri",
+          "D": "1- Biyomalzemeyi açıklar.\nBiyomalzeme açıklanır.\nBiyomalzeme özellikleri tanımlanır.\nMalzeme çeşitleri açıklanır. 2- Biyomalzeme çeşitlerini açıklar.\nMetaller ve alaşımları açıklanır.\nSeramikler açıklanır.\nPolimerler ve yapıları açıklanır.\nKompozitler ve yapıları açıklanır.\nBiyomalzeme uygulamalarına örnekler açıklanır.\nSentetik ve Doğal malzemelerin biyomedikal uygulamaları açıklanır. 3- Biyouyumluluğu ve önemini açıklar.\nBiyouyumluluk açıklanır.\nBiyouyumluluğun önemi açıklanır. 4- Biyomalzemeleri özelliklerine göre sınıflandırır.\nVücutta kullanılan malzemeler biyouyumluluğuna göre sınıflandırılır."
+        },
+        {
+          "theme": "Biyomekanik",
+          "hours": "20",
+          "E": "Biyomekanik nedir?\nBiyomekaniğin Önemi\nBiyomekanik örnekler\nOrtopedik implantlar ve kardiyovasküler cihazlar\nKuvvet,Newtonyasaları,Moment\nStres(Gerilme)\nGerinme",
+          "D": "Biyomekaniği açıklar.\nBiyomekanik açıklanır.\nİnsan vücudunun mekaniği açıklanır.\nBiyomekaniğin önemini açıklar.\nBiyomekaniğin önemi açıklanır.\nMekaniğin dalları ve biyomekanik örnekleri açıklar.\nMekanik ve dalları sınıflandırılır.\nBiyomekanik örnekler açıklanır.\nOrtopedik implantları ve vücut mekanik sistemini açıklar.\nOrtopedik implantlar açıklanır.\nKardiyovasküler cihazlar açıklanır.\nTaşınan yük arasında kurulan mekanik sistem:Basit kiriş açıklanır.\nKuvveti, momenti ve Newton yasalarını açıklar.\nKuvvet açıklanır.\nNewton yasaları açıklanır.\nMoment açıklanır.\nStresi(gerilme ) açıklar.\nİç kuvvet yoğunluğu açıklanır.\nStres(gerilme ) açıklanır.\nKesme gerilmesi açıklanır.\nGerinme’yi açıklar.\nGerinme açıklanır."
+        },
+        {
+          "theme": "Sert Dokuların Biyomekanik özellikleri",
+          "hours": "12",
+          "E": "Kemik Dokusu ve Kemik Tipleri\nDişler ve dişin anatomik yapısı\nÇiğneme biyomekaniği ve dentaloklüzyon\nDentalimplantlar ve dental farklı biyomekanik destekler\nParsiyel ve total dişsizlik",
+          "D": "1-Kemik dokusu ve kemik tiplerini açıklar.\nKemik doku açıklanır.\nKemik bağ dokusu açıklanır.\nKemik hücreleri açıklanır.\nKemik matriksi açıklanır.\nKemik tipleri açıklanır.\nPrimer ve Sekonder kemik dokusu açıklanır.\nKemiğin biyomekanik özellikleri açıklanır. 2- Dişleri ve dişin anatomik yapısını açıklar.\nDişler açıklanır.\nSüt dişleri açıklanır.\nKalıcı dişler açıklanır.\nDişin anatomik yapısı açıklanır. 3-Dental anatomiyi ve çiğneme biyomekaniğini açıklar.\nDentaloklüzyon açıklanır.\nÇiğneme biyomekaniği açıklanır. 4- Dentalimplantları ve dental farklı biyomekanik destekleri açıklar.\nDentalimplant açıklanır.\nVida yöntemi açıklanır. 5- Parsiyel dişsizliği ve total dişsizliği açıklar.\nParsiyel dişsizlik açıklanır.\nTotal dişsizlik açıklanır."
+        },
+        {
+          "theme": "Yumuşak Dokuların Biyomekanik özellikleri",
+          "hours": "14",
+          "E": "Kas Dokusu\nİskelet kası ve İskelet Kasının Uyarılması\nKalp kası,kasların yapısal özellikleri ve düz kaslar\nTemel motorik kas özellikleri\nEklemin yapısı\nHareketli ,yarı hareketli ve hareketsiz eklemler",
+          "D": "1-Kas dokusunu açıklar.\nKas dokusu açıklanır.\nKas dokusu tipleri açıklanır. 2- İskelet kasını ve iskelet kasının uyarılmasını açıklar.\nİskelet kası açıklanır.\nÇizgili kas açıklanır.\nKasın kasılma mekanizması açıklanır.\nKas kasılmasının başlangıcı ve oluşum basamakları açıklanır.\nİskelet kasının uyarılması açıklanır. 3- Kalp kasını, kasların yapısal özelliklerini ve düz kasları açıklar.\nKalp kası açıklanır.\nDüz kas açıklanır.\nDüz kasın yapısal özellikleri açıklanır.\nKas dokusunun yenilenmesi açıklanır. 4-Temel motorik kas özelliklerini açıklar.\nKas kuvvet ilişkisi açıklanır.\nİzometrik,konsantrik, auxotonik ve eksantrik kasılma açıklanır.\nKuvvet antremanlarında solunum açıklanır."
+        },
+        {
+          "theme": "Yürüme Analizi",
+          "hours": "16",
+          "E": "Yürüme analizinin tanımı ve yürüme siklusu\nYürüme Fazları\nİnsan VücununÜç Boyutlu İncelenmesi\nYürümenin ön koşulları ve yürümede enerji tüketimi\nYürüme analizinin önemi ve yürüyüş analizinin kullanıldığı hastalık grupları",
+          "D": "Yürüme analizini ve yürüme siklusunuaçıklar.\nNormal yürüme açıklanır.\nYürüme analizinin tanımı açıklanır.\nYürüme siklusu açıklanır.\nYürüme fazlarını açıklar.\nYürümenin fazları açıklanır.\nYürümede hız ve mesafe ölçümleri açıklanır.\nYürüme hızı ve dakikadaki adım sayısı açıklanır.\nİnsan vücudunun üç boyutlu incelenmesini açıklar.\nİnsan vücudunun üç boyutlu incelenmesi açıklanır.\nVücut ağırlık merkezi açıklanır.\nTaşınan birim-taşıyıcı birim ilişkisi açıklanır.\nYürümenin ön koşulları ve yürümede enerji tüketimini açıklar.\nYürümenin ön koşulları açıklanır.\nStatik denge açıklanır.\nDinamik denge açıklanır.\nVücudun ilerletilmesi açıklanır.\nYürümede enerji tüketimi açıklanır.\nVücut ağırlık merkezini hareketi açıklanır.\nYürümenin fazları açıklanır.\nYürümede kas aktivitesi açıklanır.\nÇocuklarda yürüme özellikleri açıklanır."
+        }
+      ],
+      "hash": "825b57ec751199643c0d68a63f88c81cf6df0234a9d5ed11c32b44e0741284f3",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "BİYOMEDİKAL MESLEKİ İNGİLİZCE 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/biyomedikal.rar",
+      "units": [
+        {
+          "theme": "Temel İngilizce (Basıc Englısh)",
+          "hours": "14",
+          "E": "İngilizce Cümle Yapıları\nİngilizcede Şart Cümlecikleri\nİngilizcede Emirli Cümleler\nİngilizcede Tavsiye Cümleleri\nİngilizcede Kipler",
+          "D": "İngilizce zamanlarını cümle yapıları ile açıklar.\nİngilizce sözcükler ve sözcük dizimleri açıklanır.\nİngilizcede cümleleri oluşturan öğeler açıklanır.\nİngilizcede zaman kavramı açıklanır.\nİngilizcede zamanların özellikleri açıklanır.\nİngilizcede zaman türleri açıklanır.\nİngilizcede zaman cümlelerinde kullanılan zarf ve fiillerin özellikleri açıklanır.\nİngilizcede şart cümleciklerini açıklar.\nİngilizcede şart cümleciklerinin yapısı açıklanır.\nİngilizcede emirli cümle yapılarını açıklar.\nİngilizcede emirli cümle yapısının özellikleri açıklanır.\nİngilizcede emirli cümle çeşitleri açıklanır.\nİngilizcede tavsiye cümle yapılarını açıklar.\nİngilizcede tavsiye cümle yapısının özellikleri açıklanır.\nİngilizcede kiplerle oluşturulan cümle yapılarını açıklar\nİngilizcede kiplerle oluşturulan cümle yapılarının özellikleri açıklanır.\nZorunluluk ve gereklilik belirtirken kullanılan kipler açıklanır.\nYasaklama belirtirken kullanılan kipler açıklanır.\nOlanak/Olasılık belirtirken"
+        },
+        {
+          "theme": "Biyomedikal Ölçme Ekipmanları Ve Güvenlik (Bıomedıcal Measurement Equıpment And Safety)",
+          "hours": "12",
+          "E": "Güvenlik Kuralları\nEl Aletleri\nÖlçü Aletleri",
+          "D": "Güvenlik kurallarını ve İngilizce karşılıklarını açıklar.\nDokümantasyon kurallarına dikkat ederek ve İngilizce gramer kurallarına uygun olarak, güvenlik kurallarının İngilizce karşılıkları açıklanır.\nGüvenlik aletlerinin İngilizce karşılıkları açıklanır.\nAtölye çalışmalarının İngilizce karşılıkları açıklanır.\nEl aletlerini ve İngilizce karşılıklarını açıklar.\nDokümantasyon kurallarına dikkat ederek ve ingilizce gramer kurallarına uygun olarak, atölye donanımlarının İngilizce karşılıkları açıklanır.\nAtölye el aletlerinin İngilizce karşılıkları açıklanır.\nAtölye cihazlarının İngilizce karşılıkları açıklanır.\nÖlçü aletlerini ve İngilizce karşılıklarını açıklar.\nDokümantasyon kurallarına dikkat ederek ve İngilizce gramer kurallarına uygun olarak, Fiziksel ölçü aletlerinin İngilizce karşılıkları açıklanır.\nElektriksel ölçü aletlerinin İngilizce karşılıkları açıklanır.\nÖlçü aleti çalıştırma ve kullanmanın İngilizce karşılıkları açıklanır."
+        },
+        {
+          "theme": "Genel Biyomedikal Terimler (General Bıomedıcal Terms)",
+          "hours": "12",
+          "E": "Genel sağlık terimleri\nİnsan vücuduna ve vücut sistemlerine ilişkin terimler\nHastane organizasyon yapısı",
+          "D": "Sağlığa ilişkin temel terimlerin yabancı dildeki karşılıklarını tekniğine uygun kullanır.\nSağlığa ilişkin temel kelime ve terimler seçilir.\nSağlığa ilişkin temel kelime ve terimler cümle içerisinde uygun şekilde kullanılır.\nİnsan vücuduna ve vücut sistemlerine ilişkin temel terimlerin yabancı dildeki karşılıklarını tekniğine uygun olarak kullanır."
+        },
+        {
+          "theme": "Biyomedikal Algılayıcı Ve Dönüştürücüler (Bıomedıcal Sensor And Transducers)",
+          "hours": "8",
+          "E": "Fiziksel algılayıcılar ve Dönüştürücü katagorileri\nAlgılama amaçlı elektrotlar",
+          "D": "Biyomedikal fiziksel algılayıcılar ve dönüştürücülerin katagorilerini ve İngilizce karşılıklarını açıklar.\nBiyomedikal dönüştürücülerin ingilizce karşılıkları açıklanır.\nSıcaklık algılayıcılar ve çeşitleri İngilizce olarak açıklanır\nOptik algılayıcılar ve çeşitleri İngilizce olarak açıklanır\nBasınç algılayıcılar ve çeşitleri İngilizce olarak açıklanır\nSes algılayıcılar İngilizce olarak açıklanır\nAlgılama amaçlı elektrotları ve İngilizce karşılıklarını açıklar.\nAlgılayıcı elektrotların özellikleri İngilizce olarak açıklanır\nAlgılayıcı elektrotların çeşitleri İngilizce olarak açıklanır\nBiyolojik kökenli işaretlerin İngilizce karşılıkları açıklanır"
+        },
+        {
+          "theme": "Biyomedikal Cihazlar Ve Servis Dokümanları (Bıomedıcal Devıces And Servıce Documents)",
+          "hours": "26",
+          "E": "Elektrokardiyogram(EKG) cihazının özellikleri ve tasarım parametreleri",
+          "D": "Elektrokardiyogram (EKG) cihazının özelliklerini ve tasarım parametrelerinin İngilizce karşılıklarını açıklar."
+        }
+      ],
+      "hash": "f06b96884d48b6158add9bf4b6ac4cf63b8fcb165471d0a4ff31c975c99464bf",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "BİYOMEDİKAL MESLEKİ PROJELER 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/biyomedikal.rar",
+      "units": [
+        {
+          "theme": "A. PROJE HAZIRLAMA TEKNİKLERİ",
+          "hours": "18",
+          "E": "Proje Konusunun Belirlenmesi\nProje Donanım Aşamaları\nProje Yazılım Aşamaları\nProje Dokümanlarının Hazırlanması\nProje Sunumu",
+          "D": "Dokümantasyon hazırlama kurallarına uygun olarak proje konusunu belirler.\nÖğrenci yeteneklerine göre proje konusunun tespit aşamaları açıklanır.\nOkul, çevre ve sanayi ihtiyaçlarına göre proje konusunun tespit aşamaları açıklanır.\nDokümantasyon hazırlama kurallarına uygun olarak proje donanım aşamalarını açıklar.\nProje seçiminin belirlenmesi açıklanır. Burada ilgili yapılacak projelerin kriterleri belirlenir.\nDoküman ve kaynak taranması işlemi açıklanır. Özellikle internetten bilgi alımında dikkat edilmesi gereken hususlar ele alınır.\nÖn rapor hazırlanması açıklanır. Burada araştırmalardan elde edilen ilk bilgilerin nasıl yazılacağı vurgulanır.\nProjenin yapılabilirlik kontrolü açıklanır.\nMalzeme ve cihaz listelerinin hazırlanması ve temin edilmesi açıklanır. Malzemelerin nasıl ve ne şekilde temin edilmesi gerektiği üzerinde vurgular yapılır.\nMalzeme ve cihazların sağlamlık kontrolleri açıklanır.\nProje devrelerinin çizim aşamaları açıklanır. Özellikle teknik resim kurallarına vurgular yapılır ve yazıların elle hazırlanması gerektiği belirtilir.\nProje devresinin tasarlanması ve uygulanması açıklanır. Bu işlemler birer yönergeler ile belirtilir.\nProje devresinin test edilmesi açıklanır. Hangi eleman hangi ölçü aleti ile test edileceği vurgulanır.\nProje maketinin hazırlanması açıklanır. Hangi maketin hangi uygulamalar için gerektiği bahsedilir\nProjenin mekanik yapısının oluşturulması açıklanır.\nProjenin montajı ve tamamlanması açıklanır. Hangi şart ve sürelerde nasıl yapılması gerektiği ve nasıl teslim edileceği gibi hususlar yönergeler ile belirtilir.\nDokümantasyon hazırlama kurallarına uygun olarak proje yazılım aşamalarını açıklar.\nYazılım programlama dilinin seçimi açıklanır. Özellikle öğrenilen programlama diline vurgu yapılır."
+        },
+        {
+          "theme": "B. TEMEL BİYOMEDİKALPROJELER",
+          "hours": "27",
+          "E": "Elektrik- Elektronik Temelli Biyomedikal Ölçüm ve Algılama Projeleri\nMikrodenetleyici Temelli Biyomedikal Ölçüm ve Algılama Projeleri\nElektropnömatik Temelli Biyomedikal Ölçüm ve Algılama Projeleri\nElektrohidrolik Temelli",
+          "D": "Dokümantasyon ve proje hazırlama kurallarına uygun olarak elektrik\nelektronik temelli biyomedikal ölçüm ve algılama projelerini belirlenen sürede yapar.\nKurulacak devre ve özellikleri belirlenir ve kullanılacak elektronik eleman özellikleri açıklanır.\nYapılacak biyomedikal projelerin proje"
+        },
+        {
+          "theme": "D. İLERİ BİYOMEDİKAL PROJELER",
+          "hours": "36",
+          "E": "Temel Biyomedikal Ölçüm Ve Algılama Projelererini Tasarım ve Simülasyon Programları İle Gerçekleştirme\nAnatomi ve Fizyoloji Temelli İnsan Vücudu Modelleme Projeleri\nBiyomedikal Enstrümantasyon Sistemleri Projeleri\nHastane Ortamı Çalışma Dinamiği Projeleri",
+          "D": "Dokümantasyon ve proje hazırlama kurallarına uygun olarak biyomedikal ölçüm ve algılama projelererini tasarım ve simülasyon programları ile gerçekleştirme projelerini belirlenen sürede yapar.\nKullanılacak tasarım ve simülasyon programının özellikleri açıklanır.\nSeçilen program ile yapılan çeşitli simülasyon projeleri açıklanır.\nDokümantasyon ve proje hazırlama kurallarına uygun olarak anatomi ve fizyoloji temelli insan vücudu modelleme projelerini belirlenen sürede yapar.\nİnsan vücudu anatomik ve fizyolojik yapısı açıklanır."
+        },
+        {
+          "theme": "E. UYGULAMA PROJELERİ",
+          "hours": "27",
+          "E": "Uygulama Projesi\n1\nUygulama Projesi\n2\nAraştırma Projesi ve Sunumu\nUygulama Sınavı\n2",
+          "D": "Dokümantasyon ve proje hazırlama kurallarına uygun olarak araştırılarak tasarlanan uygulama projesi-1’i belirlenen sürede yapar.\nUygulama projesinin özellikleri ve talimatları açıklanır. Özellikle hangi kurallara dikkat edilmesi gerektiği ve projede izlemesi gereken adımlar açıklanır.\nUygulama projesinin araştırılması ve hazırlanması açıklanır. Projede izlenmesi gereken adımlar listelenir.\nUygulama projesinin uygulama aşamaları listelenir. Her bir listede yapılacaklar vurgulanır.\nUygulama dosyasının hazırlanması ve teslimi açıklanır. Okul ve sınıf şartları gözetilerek uygulama ve dosyasında olması gereken temel bilgiler bahsedilir.\nÇeşitli uygulama projeleri açıklanır. Bu projeler; elektronik devreler, güvenlik devreleri, haberleşme devreleri, mikrodenetleyici devreleri, kodlama ve programlama devreleri ile robotik devreler ile ilgili proje isimleri seçilir.\nDokümantasyon ve proje hazırlama kurallarına uygun olarak araştırılarak tasarlanan uygulama projesi-2’yi belirlenen sürede yapar.\nUygulama projesinin özellikleri ve"
+        }
+      ],
+      "hash": "a4fdcd5c0675a01abbb4759bd4c537fae8fdc04735ed39f757f3eedfb0b1dc96",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "BİYOMEDİKAL SİSTEMLERDE HİDROLİK PNÖMATİK 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/biyomedikal.rar",
+      "units": [
+        {
+          "theme": "Hidrolik-Pnömatik Sistemler",
+          "hours": "36",
+          "E": "Pnömatik Sistemin Devre Elemanları\nPnömatik Sistem Devre Tasarımı\nHidrolik Sistemin Devre Elemanlarını\nHidrolik Sistem Devre Tasarımını",
+          "D": "Pnömatik sistemin devre elemanlarını ayırt eder.\nPnömatik devre elemanlarının yapısı ve çalışma özelliklerini açıklar.\nBasınçlı havanın özelliklerini, hazırlanmasını ve dağıtılmasını açıklar.\nPnömatiğin tanımını ve kullanım alanlarını açıklar.\nPnömatik sistem devre tasarımı yapar.\nBirden fazla silindirlerin kontrolünü devre şeması üzerinde açıklar.\nPnömatik devrelerde mantıksal işlemleri devre şeması üzerinde açıklar.\nTemel pnömatik devreleri şema üzerinde açıklar.\nHidrolik sistemin devre elemanlarını ayırt eder.\nHidrolik devre elemanlarının yapısı ve çalışma özelliklerini açıklar.\nHidrolik yağın özelliklerini, hazırlanmasını ve dağıtılmasını açıklar.\nHidroliğin tanımını ve kullanım alanlarını açıklar.\nHidrolik sistem devre tasarımını yapar.\nBirden fazla silindirlerin kontrolünü devre şeması üzerinde açıklar.\nHidrolik devrelerde kademeli basınç kontrolünü açıklar.\nTemel hidrolik devreleri şema üzerinde açıklar."
+        },
+        {
+          "theme": "Elekropnömatik Sistemler",
+          "hours": "18",
+          "E": "Elektropnömatik Sistem Devre Elemanları\nElektropnömatik Sistem Devre Tasarımı",
+          "D": "Elektropnömatik sistemin devre elemanlarını ayırt eder.\nElektropnömatik devre elemanlarının çalışma özelliklerini açıklar.\nElektropnömatik devre elemanlarını sıralar.\nElektropnömatik sistem devre tasarımı yapar.\nElektropnömatik devrelerde mantıksal işlemleri açıklar.\nElektropnömatik silindirlerin kontrolünü tarif eder.\nElektropnömatik devrelerin ünitelerini açıklar.\nElektropnömatik devre elemanlarının sembollerini açıklar."
+        },
+        {
+          "theme": "Elektrohidrolik Sistem",
+          "hours": "18",
+          "E": "Elektrohidrolik Sistem Devre Elemanları\nElektrohidrolik Sistem Devre Tasarımı",
+          "D": "Elektrohidrolik sistemin devre elemanlarını ayırt eder.\nElektrohidrolik devre elemanlarının çalışma özelliklerini açıklar.\nElektrohidrolik devre elemanlarını sıralar.\nElektrohidrolik sistem devre tasarımı yapar.\nElektrohidrolik devrelerde mantıksal işlemleri açıklar.\nElektrohidrolik silindirlerin kontrolünü tarif eder.\nElektrohidrolik devre elemanlarının sembollerini açıklar.\nElektrohidrolik devrelerin ünitelerini açıklar."
+        }
+      ],
+      "hash": "5a2823e92447d333bb0e41820a2f2012efdc1f86074381eb39d38926a76b1326",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "FİZYOLOJİK SİNYAL İZLEYİCİLER 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/biyomedikal.rar",
+      "units": [
+        {
+          "theme": "Göz Sinyal İzleyicilerinin Kurulumu ve Kullanımı",
+          "hours": "56",
+          "E": "Göz Sinyal İzleyicilerinin Kurulumu ve Kullanımı",
+          "D": "Göz Sinyal İzleyicilerinin Kurulumu ve Kullanımı"
+        },
+        {
+          "theme": "Göz Sinyal İzleyicilerinin Arızaları",
+          "hours": "36",
+          "E": "Göz Sinyal İzleyicilerinin Arızaları",
+          "D": "Göz Sinyal İzleyicilerinin Arızaları"
+        },
+        {
+          "theme": "PC Tipi Sinyal izleme Cihazlarının Arızaları",
+          "hours": "36",
+          "E": "PC Tipi Sinyal izleme Cihazlarının Arızaları",
+          "D": "PC Tipi Sinyal izleme Cihazlarının Arızaları"
+        },
+        {
+          "theme": "PC Tipi Sinyal izleme Cihazlarının Bakım ve Yazılım Güncellenmesi",
+          "hours": "16",
+          "E": "PC Tipi Sinyal izleme Cihazlarının Bakım ve Yazılım Güncellenmesi",
+          "D": "PC Tipi Sinyal izleme Cihazlarının Bakım ve Yazılım Güncellenmesi"
+        }
+      ],
+      "hash": "cc941b8e1ad70f55dacc4c73f308107de0e19d0e6c6221c35f612e33ce5aafdd",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "NÜKLEER TIP CİHAZLARI 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/biyomedikal.rar",
+      "units": [
+        {
+          "theme": "Nükleer Tıp Ünitelerinin Kurulumu",
+          "hours": "12",
+          "E": "Nükleer Tıp Ünitelerinin Kurulumu",
+          "D": "Nükleer Tıp Ünitelerinin Kurulumu"
+        },
+        {
+          "theme": "Gamma Kamera Ünitelerinin Montajı",
+          "hours": "28",
+          "E": "Gamma Kamera Ünitelerinin Montajı",
+          "D": "Gamma Kamera Ünitelerinin Montajı"
+        },
+        {
+          "theme": "Gamma Kameraları Kullanıma Hazırlama",
+          "hours": "28",
+          "E": "Gamma Kameraları Kullanıma Hazırlama",
+          "D": "Gamma Kameraları Kullanıma Hazırlama"
+        },
+        {
+          "theme": "Gamma Kamera Cihazlarında Elektromekanik Arızalar",
+          "hours": "16",
+          "E": "Gamma Kamera Cihazlarında Elektromekanik Arızalar",
+          "D": "Gamma Kamera Cihazlarında Elektromekanik Arızalar"
+        },
+        {
+          "theme": "Gamma Kamera Cihazlarında Donanım Arızaları",
+          "hours": "28",
+          "E": "Gamma Kamera Cihazlarında Donanım Arızaları",
+          "D": "Gamma Kamera Cihazlarında Donanım Arızaları"
+        },
+        {
+          "theme": "Gamma Kamera Cihazlarının Periyodik Bakımı",
+          "hours": "16",
+          "E": "Gamma Kamera Cihazlarının Periyodik Bakımı",
+          "D": "Gamma Kamera Cihazlarının Periyodik Bakımı"
+        },
+        {
+          "theme": "Biyomedikal Monitör Seçimi Ve Montajı",
+          "hours": "8",
+          "E": "Biyomedikal Monitör Seçimi Ve Montajı",
+          "D": "Biyomedikal Monitör Seçimi Ve Montajı"
+        },
+        {
+          "theme": "İleri Sistem Görüntüleme Cihazlarının kurulumu",
+          "hours": "8",
+          "E": "İleri Sistem Görüntüleme Cihazlarının kurulumu",
+          "D": "İleri Sistem Görüntüleme Cihazlarının kurulumu"
+        }
+      ],
+      "hash": "2e277ab8f15f4873973dabf857bf46f64ec150f3c0399a86436a94c6eb5885d2",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "OTOANALİZÖRLER 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/biyomedikal.rar",
+      "units": [
+        {
+          "theme": "Otoanalizörlerin Kurulumu",
+          "hours": "16",
+          "E": "Otoanalizörlerin Kurulumu",
+          "D": "Otoanalizörlerin Kurulumu"
+        },
+        {
+          "theme": "Otoanalizörlerin Montajı",
+          "hours": "28",
+          "E": "Otoanalizörlerin Montajı",
+          "D": "Otoanalizörlerin Montajı"
+        },
+        {
+          "theme": "Otoanalizörlerin Mekanik Arızaları",
+          "hours": "28",
+          "E": "Otoanalizörlerin Mekanik Arızaları",
+          "D": "Otoanalizörlerin Mekanik Arızaları"
+        },
+        {
+          "theme": "Otoanalizörlerin Hata Kodlu Elektronik Birimlerin Arızaları",
+          "hours": "20",
+          "E": "Otoanalizörlerin Hata Kodlu Elektronik Birimlerin Arızaları",
+          "D": "Otoanalizörlerin Hata Kodlu Elektronik Birimlerin Arızaları"
+        },
+        {
+          "theme": "Otoanalizörlerin Özel Birimlerinin Arızaları",
+          "hours": "20",
+          "E": "Otoanalizörlerin Özel Birimlerinin Arızaları",
+          "D": "Otoanalizörlerin Özel Birimlerinin Arızaları"
+        },
+        {
+          "theme": "Otoanalizörlerin Bakımı",
+          "hours": "16",
+          "E": "Otoanalizörlerin Bakımı",
+          "D": "Otoanalizörlerin Bakımı"
+        },
+        {
+          "theme": "Otoanalizörlerde montaj ve Dekontaminasyon",
+          "hours": "16",
+          "E": "Otoanalizörlerde montaj ve Dekontaminasyon",
+          "D": "Otoanalizörlerde montaj ve Dekontaminasyon"
+        }
+      ],
+      "hash": "173021a69ffbd81bc83ad39c6c0a1a81b9e9500e227048b2492903eb7de15678",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "ROBİTİK VE KODLAMA 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/biyomedikal.rar",
+      "units": [
+        {
+          "theme": "Görsel Blok Programlama",
+          "hours": "36",
+          "E": "Görsel blok programa platformu\nGörsel blok programını kullanarak kodlama",
+          "D": "Görsel blok programlama platformunu kullanır.\nYazılım kavramı açıklanır.\nGörsel blok programında çevrimiçi kayıt yaptırır.\nGörsel blok programlama ortamı açıklanır.\nGörsel blok programlama ortamında kukla ekleme işlemi gösterilir.\nGörsel blok programlama ortamında dekor ekleme işlemi gösterilerek anlatılır.\nGörsel blok programlamada yapılan işlemlerin çevrimiçi ortamda paylaşımını yaptırır.\nGörsel blok programını kullanarak kodlama yapar.\nTemel hareket kontrol komutlarının kullanımı gösterilir.\nHareket komutlarını kullanarak bir nesneyi hareket ettirmeyi sağlayan uygulama yaptırılır.\nEkrana çizim yaptıracak kod blokları anlatılır.\nEkrana çizim yaptıracak kod bloklarıyla çalışma açıklanır.\nÇizim kod bloklarını kullanarak ekrana geometrik şekiller çizdirilir.\nEkrandaki bir nesnenin konumunun belirlenmesi açıklanır.\nBir nesnenin konumunun koordinat kod blokları yardımıyla değiştirilmesi açıklanır.\nKlavye kontrol kod blokları anlatılır."
+        },
+        {
+          "theme": "Robotik Programlama Platformları",
+          "hours": "8",
+          "E": "Robotik programlama platrformu yapısı ve Çeşitleri\nRobotik programlama platrformu IDE",
+          "D": "Robotik programlama platformu yapısı ve çeşitlerini açıklar.\nArduino’nun fiziksel yapısını açıklar.\nArduino çeşitlerini listeler.\nSistem gereksinimlerine uygun programlama yazılımın kurulumunu yapar.\nSisteme uygun arduino ide yazılımı internet ortamından bilgisayara indirir.\nArduino ide yazılım kurulumunu yapar.\nArduino ide yazılımı ile arduino kartı arasındaki bağlantı şeklini açıklar."
+        },
+        {
+          "theme": "Programlama platformu Uygulamaları",
+          "hours": "28",
+          "E": "Led ile yapılan uygulamalar\nBiyomedikal Sensör uygulaması\nBiyomedikal cihaz modüllerindeki uygulamalar",
+          "D": "Ledli uygulama devreleri yapar.\nLed yapısını ve çeşitlerini açıklar.\nAkım, volt, ohm terimlerini açıklar.\nBreadboard yapısını açıklar.\nDirenç üzerindeki renklere göre direnç değerini bulur.\nUygulamanın devre şemasını Tinkercad üzerinde çizer.\nLedin artı ve eksi yönüne dikkat ederek devreye bağlantısnı yapar.\nDevreye uygun direnç değerini bulur.\nDirenci devreye uygun yere monte eder.\nLed’i açıp kapatmak için kod yapısını oluşturarak mikrodenetleyici karta yükler.\nBiyomedikal sensör uygulamalarını yapar.\nMesafe sensörünün çalışma mantığını açıklar.\nUygulamanın devre şemasını Tinkercad üzerinde çizer.\nMesafe sensörünü breadboard üzerinde uygun yere monte ederek bağlantısını yapar.\nBuzzer’ı breadboard üzerinde uygun yere monte ederek bağlantısını yapar.\nBiyomedikalde kullanılabilecek algılayıcı uygulamaları yapar. 3 Biyomedikal cihaz modüllerindeki (sıcaklık, pipetleme, oksijen) uygulamaları yapar.\nLdr sensörünün çalışma mantığını açıklar.\nUygulamanın devre şemasını Tinkercad üzerinde çizer.\nLdr sensörünü breadboard üzerinde uygun yere monte ederek bağlantısını yapar.\nLedin artı ve eksi yönüne dikkat ederek devreye bağlantısını yapar.\nDirenci devrede uygun yere monte ederek bağlantısını yapar.\nLdr sensöründen gelen değere göre led’i açıp kapatmak için. kod yapısını oluşturarak mikrodenetleyici karta yükler.\nSıcaklık sensör uygulaması yapar."
+        }
+      ],
+      "hash": "921f704cf04e81e8371b5b05054e9952debaa3ea8e9ee4e902a94b05676e1050",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "TIBBİ TEKNOLOJİ ORGANİZASYONU 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/biyomedikal.rar",
+      "units": [
+        {
+          "theme": "Teknik Organizasyon ve kayıt",
+          "hours": "48",
+          "E": "Biyomedikal Teknik Servisinin hastane organizasyonundaki yeri\nÇalışma planı ve Periyodik bakım takvimi oluşturma\nTekniğine uygun olarak depolama ortamını hazırlama\nEnvanter oluşturma\nTıbbi cihaz tutanağı hazırlama\nTeknik şartname ve proforma fatura düzenleme\nİşçilik ve malzeme maliyetlerini hesaplama\nArşivleme yapma",
+          "D": "Biyomedikal teknik servisinin hastane organizasyonundaki yeri ve görevini açıklar.\nBiyomedikal teknik servislerinin hastane organizasyonundaki yeri açıklanır.\nTeknik servislerin görevleri sıralanır.\nTeknik servis elemanları sıralanır ve görevleri açıklanır.\nTekniğine uygun olarak çalışma planı ve periyodik bakım takvimini oluşturur.\nPlanlama tanımlanır.\nPlanlama süreci basamakları sırası ile açıklanır.\nPlanlamada dikkat edilecek hususlar listelenir.\nPeriyodik bakımın önemi açıklanır.\nPeriyodik bakım zamanı hesapları açıklanır.\nPeriyodik bakım formu oluşturmadaki hususlar açıklanır.\nTekniğine uygun olarak depolama ortamını hazırlar.\nDepolama yöntemleri açıklanır.\nDepolamada dikkat edilecek hususlar sıralanır.\nDepolamada stok kontrolü açıklanır.\nGMDN (Global medical device nomenclature/ Evrensel tıbbi cihaz terminolojisi), ve TS EN ISO standartlarına uygun olarak envanter oluşturur.\nTıbbi cihazların envanter oluşturması açıklanır.\nTıbbi cihazların envanterlerinin güncellemesi tarif edilir.\nGMDN kod sistemine göre etiketleme açıklanır.\nTıbbi cihaz sicil kartında bulunması gereken bilgiler sıralanır.\nBarkod okuma sistemi üzerinde durulur.\nTekniğine uygun olarak tıbbi cihaz tutanağı hazırlar.\nTıbbi cihaz tutanakları açıklanır.\nTıbbi cihaz tutanağı hazırlanması tarif edilir.\nTekniğine uygun olarak teknik şartname ve proforma fatura düzenler.\nTeknik şartname tarif edilir.\nTeknik şartnamede dikkat edilecek hususlar açıklanır.\nTeknik şartnamede yer alması gereken konu başlıkları listelenerek açıklanır.\nProforma fatura tarif edilir."
+        },
+        {
+          "theme": "Hastane otomasyon ve bilgi sistemleri",
+          "hours": "24",
+          "E": "ESK sistemi ve uygulamaları\nE-sağlık sistemleri ve hastane bilgi sistemleri",
+          "D": "ESK sistemi ve uygulamalarını yapar.\nESK sistemi anlatılır.\nBarkod uygulamaları yapılır.\nE-sağlık sistemleri ve hastane bilgi sistemi uygulamalarını yapar.\nHastane yönetim sisteminin takibi örneklerle açıklanır.\nHastane Bilgi Sistemi (HIS) kullanım ve uygulamaları anlatılır.\nPicture Archiving and Communication System (PACS) / Radyoloji Bilgi Sistemi (RIS) konrol ve kullanımı anlatılır.\nLaboratuvar Bilgi Sistemi (LIS) kullanımı ve uygulamaları anlatılır.\nEczane bilgi sisteminin takip ve içeriği anlatılır."
+        }
+      ],
+      "hash": "c793eb6a3279048f7d3ed132d7f8b9efce710575eaf773ad8463f02b8a64f628",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "ÖZEL TEDAVİ CİHAZLARI 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/biyomedikal.rar",
+      "units": [
+        {
+          "theme": "Hiperbarik Oksijen Tedavi Cihazları",
+          "hours": "32",
+          "E": "Hiperbarik Oksijen Tedavi Cihazlarının Kurulumu\nHiperbarik Oksijen Tedavi Cihazlarının Bakımı Ve Kalibrasyonu\nHiperbarik Oksijen Tedavi Cihazlarının Kompresör Arızaları\nHiperbarik Oksijen Tedavi Cihazlarının Algılama Arızaları\nHiperbarik Oksijen Tedavi Cihazlarının Monitör Ve Görüntü Birimi Arızaları\nHiperbarik Oksijen Tedavi Cihazlarının Güç Ünitesinin Arızaları\nHiperbarik Oksijen Tedavi Cihazlarının Elektronik Kart Arızaları",
+          "D": "1-Hiperbarik oksijen tedavi cihazlarının kurulumunu yapar. ● Hiperbarik oksijen tedavi cihazlarının tanımı ve kullanım alanları açıklanır. ● Hiperbarik oksijen tedavi cihazlarının genel parçalarının tanımı açıklanır. ● Teslim tutanağında bulunması gereken bilgiler sıralanır. 2- Hiperbarik oksijen tedavi cihazlarının bakımını ve kalibrasyonunu yapar. ● Hiperbarik oksijen tedavi cihazı kullanıcı ve servis bakımları açıklanır. ● Çalışma ve fonksiyon testleri açıklanır ve testler yapılır. ● Cihaz kalibratörleri sıralanır. ● Kalibrasyon sertifikasında bulunması gereken bilgileri listelenir. ● Bakım formunda bulunması gereken bilgiler listelenir ve yazılır. 3- Hiperbarik oksijen tedavi cihazlarının kompresör arızalarını giderir. ● Hiperbarik oksijen tedavi cihazlarında kullanılan kompresörün özellikleri açıklanır. ● Olası kompresör arızaları açıklanır ve giderilir. ● Arıza bilgi formunda bulunması gereken bilgileri listelenir ve kontrol edilir."
+        },
+        {
+          "theme": "Diş Ünitleri",
+          "hours": "30",
+          "E": "Diş Ünitinin Kurulumu\nDiş ÜnitininKompresör Arızaları\nDiş ÜnitininPnömatik Ve Hidrolik Arızaları\nDiş ÜnitininGüç Ünite Arızaları\nDiş ÜnitininBakımı Ve Kalibrasyonuyapar",
+          "D": "Diş ünitinin kurulumunu yapar. ● Diş ünitinin çeşitleri ve özellikleri açıklanır. ● Diş ünitinin genel parçaları açıklanır ve kontrol edilir. ● Diş ünitinin montajı için gerekli olan ortam koşulları belirlenir ve hazırlanır. ● Diş üniti teslim tutanağında bulunması gereken bilgileri sıralanır ve kontrolü yapılır.\nDiş ünitinin kompresör arızalarını giderir. ● Diş ünitinde kullanılan kompresörün özellikleri açıklanır. ● Diş ünitinin olası kompresör arızaları açıklanır ve giderilir. ● Diş üniti arıza formunda bulunması gereken bilgiler listelenir ve yazılır.\nDiş ünitinin pnömatik ve hidrolik arızalarını giderir. ● Diş ünitinde kullanılan hidrolik ve pnömatik elemanlar sıralanır. ● Diş ünitinin olası hidrolik-pnömatik sistem arızaları açıklanır ve arızalar kontrol edilir. ● Diş ünitin arıza bilgi formunda bulunması gereken bilgileri listelenir.\nDiş ünitinin güç ünite arızalarını giderir. ● Diş ünitinin güç üniteleri açıklanır. ● Diş ünitinin olası güç ünite arızaları açıklanır ve giderilir.\nDiş ünitinin bakımını ve kalibrasyonunu yapar. ● Diş ünitinin kullanıcı ve servis bakımları açıklanır ve bakımları yapılır. ● Diş ünitinin çalışma ve fonksiyon testleri açıklanır ve testler yapılır. ● Diş ünitinin kalibrasyon testleri açıklanır ve kalibrasyonu yapılır. ● Diş üniti kalibrasyon sertifikasında bulunması gereken bilgiler+ listelenir. ● Diş ünitinin bakım formunda bulunması gereken bilgileri listelenir."
+        },
+        {
+          "theme": "Lazer Cihazları",
+          "hours": "30",
+          "E": "Lazer cihazlarının kurulumu\nLazer cihazlarının bakımı ve kalibrasyonu\nLazer ışığının kaynak üreteci arızaları\nLazer soğutucu arızaları\nLazer cihazları yüksek gerilim ve güç ünite ünitesi arızaları\nLazer cihazları elektronik kart, monitör ve görüntü birimi arızaları",
+          "D": "1- Lazer cihazlarının kurulumunu yapar. ● Lazer cihazlarının tanımı ve çeşitleri açıklanır. ● Lazer cihazı genel parçalarının tanımı açıklanır ve kontrol edilir. ● Teslim tutanağında bulunması gereken bilgiler sıralanır ve yazılır. 2- Lazer cihazlarının bakımını ve kalibrasyonunu yapar. ● Lazer cihazı kullanıcı ve servis bakımları açıklanır ve bakımları yapılır. ● Çalışma ve fonksiyon testleri açıklanır ve testler yapılır. ● Kalibrasyon sertifikasında bulunması gereken bilgiler listelenir. ● Bakım formunda bulunması gereken bilgiler listelenir. 3- Lazer ışığının kaynak üreteci arızalarını giderir. ● Lazer çeşitleri sıralanır. ● Kristal lazer arızaları açıklanır. ● Gazlı lazer arızaları açıklanır. ● Yarı iletken lazer arızaları açıklanır. ● Arıza bilgi formunda bulunması gereken bilgiler listelenir. 4- Lazer soğutucu arızalarını giderir. ● Lazer soğutucu ünitesinde kullanılan elemanlar sıralanır. ● Soğutucu ünitelerinde oluşabilecek arızalar açıklanır ve arızalar giderilir. ● Arıza bilgi formunda bulunması gereken bilgiler listelenir. 5- Lazer cihazları yüksek gerilim ve güç ünitesi arızalarını giderir. ● Lazer cihazlarının güç üniteleri açıklanır. ● Yüksek gerilim devrelerinde kullanılan elemanlar açıklanır. ● Olası güç ünitesi arızaları açıklanır ve arızaları giderilir. ● Arıza bilgi formunda bulunması gereken bilgiler listelenir. 6- Lazer cihazları elektronik kart, monitör ve görüntü birimi arızalarını giderir. ● Lazer cihazlarında kullanılan elektronik kartlar sıralanır. ● Temel arıza bulma teknikleri açıklanır ve kontrol edilir."
+        },
+        {
+          "theme": "Fizik Tedavi Cihazları",
+          "hours": "30",
+          "E": "Elektroterapi Cihazlarının Bakımı\nKısa Dalga Diatermi Cihazlarının Bakımı\nUltrasonik Tedavi Cihazlarının Bakımı\nHidroterapi Sistemleri Cihazlarının Bakımı\nTraksiyon Tedavi Araçlarının Bakımı",
+          "D": "1- Elektroterapi cihazlarının bakımlarını yapar. ● Servis el kitabına göre bakım talimatları açıklanır. ● Cihazın bakım ve etiket kontrolleri açıklanır ve uygulanır. ● Bakım takvimi açıklanır ve yapılır. ● Cihaz temizlik malzemeleri açıklanır. ● Cihaz genel temizliği açıklanır ve temizliği yapılır. ● Elektronik kart, fan, hava filtrelerinin temizliği açıklanır ve temizliği yapılır. ● Prop ve soketlerin özel solüsyonlarla temizliği açıklanır ve uygulanır. ● Bakım formlarının doldurulması açıklanır ve formlar doldurulur. 2- Kısa dalga diatermi cihazlarının bakımlarını yapar. ● Servis el kitabına göre bakım talimatları açıklanır. ● Cihazın bakım ve etiketini kontrolleri açıklanır ve kontrol edilir. ● Bakım takvimi açıklanır. ● Cihaz temizlik malzemeleri açıklanır ve kontrol edilir. ● Cihaz genel temizliği açıklanır ve temizliği yapılır. ● Elektronik kart, fan, hava filtrelerinin temizliğini açıklanır ve temizliği yapılır. ● Prop ve soketlerin özel solüsyonlarla temizliği açıklanır ve uygulanır."
+        },
+        {
+          "theme": "Radyoterapi Cihazları",
+          "hours": "12",
+          "E": "Radyoterapi Cihazı ana ünite, aparat ve aksesuarları\nRadyoterapi Cihazının kurulum, ortam şartları ve gereklilikleri",
+          "D": "1- Radyoterapi cihazının aparatlarının ve aksesuarlarının kontrollerini yapar. ● Radyoterapi cihazının kullanım alanları açıklanır. ● Radyoterapi cihazının çeşitleri açıklanır ve incelenir. ● Radyoterapi cihazının çeşidine göre; ana ünite, parça ve aparatları bilinir ve kontrol edilir. 2- Radyoterapi cihazının kurulum şartlarını tespit eder. ● Radyoterapi cihazının çalışması açıklanır ve kontrol edilir. ● Radyoterapi cihazının ortam şartları bilinir ve kontrolü yapılır. ● Radyoterapi cihazının elektriksel devresi bilinir ve incelenir."
+        },
+        {
+          "theme": "Ekstrakorporal",
+          "hours": "10",
+          "E": "1- Ekstrakorpor almembrano ksijenizasyo nu (ECMO) cihazının yapısı ve kurulumu 2- Ekstrakorpor almembrano ksijenizasyo nu (ECMO) cihazının bakım ve kalibrasyonu",
+          "D": "1-Ekstrakorporal membran oksijenizasyonu (ECMO) cihazının yapısını açıklar ve kurulum şartlarını tespit eder. ● Ecmo cihazının yapısı açıklanır. ● Ecmo cihazının kullanıldığı hastalık grupları açıklanır. ● Ecmo cihazının kurulumu için gerekli şartlar açıklanır ve kontrol edilir. ● Ecmo cihazının kurulumu için dikkat edilmesi gerekenler açıklanır ve kurulum yapılır. 2-Ekstrakorporal membran oksijenizasyonu (ECMO) cihazının bakımını ve kalibrasyonunu yapar. ● Ecmo cihazının periyodik bakımı açıklanır ve uygulanır. ● Ecmo cihazının kalibrasyonu için ortam şartları açıklanır ve kontrol edilir. ● Ecmo cihazının kalibrasyonu"
+        }
+      ],
+      "hash": "521a0833e02464987cd10611976d46b301080652dd4aa11c1b82985cdd513382",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "KLİNİK GÖRÜNTÜLEME CİHAZLARI 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/biyomedikal.rar",
+      "units": [
+        {
+          "theme": "Ultrasonik Görüntüleyicilerin Montajı ve Kullanıma Hazırlama",
+          "hours": "18",
+          "E": "Ultrasonik Görüntüleyicilerin Montajı ve Kullanıma Hazırlama",
+          "D": "Ultrasonik Görüntüleyicilerin Montajı ve Kullanıma Hazırlama"
+        },
+        {
+          "theme": "Ultrasonik Görüntüleyicilerin Bakımı",
+          "hours": "12",
+          "E": "Ultrasonik Görüntüleyicilerin Bakımı",
+          "D": "Ultrasonik Görüntüleyicilerin Bakımı"
+        },
+        {
+          "theme": "Endoskopik Sistemlerin Kullanımı",
+          "hours": "15",
+          "E": "Endoskopik Sistemlerin Kullanımı",
+          "D": "Endoskopik Sistemlerin Kullanımı"
+        },
+        {
+          "theme": "Konvansiyonel Sistemlerin Kullanımı ve Bakımı",
+          "hours": "5",
+          "E": "Konvansiyonel Sistemlerin Kullanımı ve Bakımı",
+          "D": "Konvansiyonel Sistemlerin Kullanımı ve Bakımı"
+        },
+        {
+          "theme": "Manyetik Rezonans Ünitelerinin Kurulumu",
+          "hours": "18",
+          "E": "Manyetik Rezonans Ünitelerinin Kurulumu",
+          "D": "Manyetik Rezonans Ünitelerinin Kurulumu"
+        },
+        {
+          "theme": "Manyetik Rezonans Ana Ünitelerinin Montajı",
+          "hours": "12",
+          "E": "Manyetik Rezonans Ana Ünitelerinin Montajı",
+          "D": "Manyetik Rezonans Ana Ünitelerinin Montajı"
+        },
+        {
+          "theme": "Manyetik Rezonans Ünitelerini Kullanıma Hazırlama",
+          "hours": "9",
+          "E": "Manyetik Rezonans Ünitelerini Kullanıma Hazırlama",
+          "D": "Manyetik Rezonans Ünitelerini Kullanıma Hazırlama"
+        },
+        {
+          "theme": "Manyetik Rezonans Ünitelerinin Periyodik Bakımları",
+          "hours": "9",
+          "E": "Manyetik Rezonans Ünitelerinin Periyodik Bakımları",
+          "D": "Manyetik Rezonans Ünitelerinin Periyodik Bakımları"
+        },
+        {
+          "theme": "Carto Cihazının Özellikleri ve Kurulumu",
+          "hours": "10",
+          "E": "Carto Cihazının Özellikleri ve Kurulumu",
+          "D": "Carto Cihazının Özellikleri ve Kurulumu"
+        }
+      ],
+      "hash": "669e9ce5f846e2fc4819009bb6e887cd709a24225d8832af7da4763cb5ccaca1",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "RADYOLOJİ CİHAZLARI ATÖLYESİ 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/biyomedikal.rar",
+      "units": [
+        {
+          "theme": "Ultrasonik Görüntüleyicilerin Montajı ve Kullanıma Hazırlama",
+          "hours": "24",
+          "E": "Ultrasonik Görüntüleyicilerin Montajı ve Kullanıma Hazırlama",
+          "D": "Ultrasonik Görüntüleyicilerin Montajı ve Kullanıma Hazırlama"
+        },
+        {
+          "theme": "Ultrasonik Görüntüleyicilerin Elektromekanik Arızaları",
+          "hours": "12",
+          "E": "Ultrasonik Görüntüleyicilerin Elektromekanik Arızaları",
+          "D": "Ultrasonik Görüntüleyicilerin Elektromekanik Arızaları"
+        },
+        {
+          "theme": "Ultrasonik Görüntüleyicilerde Hata Kodlu Arızaları",
+          "hours": "12",
+          "E": "Ultrasonik Görüntüleyicilerde Hata Kodlu Arızaları",
+          "D": "Ultrasonik Görüntüleyicilerde Hata Kodlu Arızaları"
+        },
+        {
+          "theme": "Ultrasonik Görüntüleyicilerde Özel Birim Arızaları",
+          "hours": "12",
+          "E": "Ultrasonik Görüntüleyicilerde Özel Birim Arızaları",
+          "D": "Ultrasonik Görüntüleyicilerde Özel Birim Arızaları"
+        },
+        {
+          "theme": "Ultrasonik Görüntüleyicilerin Bakımı",
+          "hours": "12",
+          "E": "Ultrasonik Görüntüleyicilerin Bakımı",
+          "D": "Ultrasonik Görüntüleyicilerin Bakımı"
+        },
+        {
+          "theme": "X-Işınlı Görüntüleme Cihazlarının Kurulumu",
+          "hours": "12",
+          "E": "X-Işınlı Görüntüleme Cihazlarının Kurulumu",
+          "D": "X-Işınlı Görüntüleme Cihazlarının Kurulumu"
+        },
+        {
+          "theme": "Röntgen Ana Ünitelerinin Montajı",
+          "hours": "12",
+          "E": "Röntgen Ana Ünitelerinin Montajı",
+          "D": "Röntgen Ana Ünitelerinin Montajı"
+        },
+        {
+          "theme": "Röntgen Cihazlarını Kullanıma Hazırlama",
+          "hours": "12",
+          "E": "Röntgen Cihazlarını Kullanıma Hazırlama",
+          "D": "Röntgen Cihazlarını Kullanıma Hazırlama"
+        },
+        {
+          "theme": "Röntgen Cihazlarının Elektromekanik Arızaları",
+          "hours": "12",
+          "E": "Röntgen Cihazlarının Elektromekanik Arızaları",
+          "D": "Röntgen Cihazlarının Elektromekanik Arızaları"
+        },
+        {
+          "theme": "Röntgen Cihazlarının Donanımlarına Ait Arızalar",
+          "hours": "12",
+          "E": "Röntgen Cihazlarının Donanımlarına Ait Arızalar",
+          "D": "Röntgen Cihazlarının Donanımlarına Ait Arızalar"
+        },
+        {
+          "theme": "Röntgen Cihazlarında Özel Kontroller Ve Arızaları",
+          "hours": "12",
+          "E": "Röntgen Cihazlarında Özel Kontroller Ve Arızaları",
+          "D": "Röntgen Cihazlarında Özel Kontroller Ve Arızaları"
+        },
+        {
+          "theme": "Röntgen Cihazlarının Periyodik Bakımı",
+          "hours": "12",
+          "E": "Röntgen Cihazlarının Periyodik Bakımı",
+          "D": "Röntgen Cihazlarının Periyodik Bakımı"
+        },
+        {
+          "theme": "Endoskopik Sistemlerin Kullanımı, Bakımı Ve Onarımı",
+          "hours": "12",
+          "E": "Endoskopik Sistemlerin Kullanımı, Bakımı Ve Onarımı",
+          "D": "Endoskopik Sistemlerin Kullanımı, Bakımı Ve Onarımı"
+        },
+        {
+          "theme": "Konvansiyonel Sistemlerin Kullanımı, Bakımı Ve Onarımı",
+          "hours": "12",
+          "E": "Konvansiyonel Sistemlerin Kullanımı, Bakımı Ve Onarımı",
+          "D": "Konvansiyonel Sistemlerin Kullanımı, Bakımı Ve Onarımı"
+        },
+        {
+          "theme": "Manyetik Rezonans Ünitelerinin Kurulumu",
+          "hours": "12",
+          "E": "Manyetik Rezonans Ünitelerinin Kurulumu",
+          "D": "Manyetik Rezonans Ünitelerinin Kurulumu"
+        },
+        {
+          "theme": "Manyetik Rezonans Ana Ünitelerinin Montajı",
+          "hours": "24",
+          "E": "Manyetik Rezonans Ana Ünitelerinin Montajı",
+          "D": "Manyetik Rezonans Ana Ünitelerinin Montajı"
+        },
+        {
+          "theme": "Manyetik Rezonans Ünitelerini Kullanıma Hazırlanması",
+          "hours": "24",
+          "E": "Manyetik Rezonans Ünitelerini Kullanıma Hazırlanması",
+          "D": "Manyetik Rezonans Ünitelerini Kullanıma Hazırlanması"
+        },
+        {
+          "theme": "Manyetik Rezonans Ünitelerinde Elektromekanik Arızalar",
+          "hours": "24",
+          "E": "Manyetik Rezonans Ünitelerinde Elektromekanik Arızalar",
+          "D": "Manyetik Rezonans Ünitelerinde Elektromekanik Arızalar"
+        },
+        {
+          "theme": "Manyetik Rezonans Ünitelerinde Donanım Arızaları",
+          "hours": "12",
+          "E": "Manyetik Rezonans Ünitelerinde Donanım Arızaları",
+          "D": "Manyetik Rezonans Ünitelerinde Donanım Arızaları"
+        },
+        {
+          "theme": "Manyetik Rezonans Ünitelerinin Periyodik Bakımı",
+          "hours": "12",
+          "E": "Manyetik Rezonans Ünitelerinin Periyodik Bakımı",
+          "D": "Manyetik Rezonans Ünitelerinin Periyodik Bakımı"
+        },
+        {
+          "theme": "Tomografi Cihazlarının Montajları",
+          "hours": "24",
+          "E": "Tomografi Cihazlarının Montajları",
+          "D": "Tomografi Cihazlarının Montajları"
+        },
+        {
+          "theme": "Tomografi Cihazlarının Fonksiyon Testi",
+          "hours": "12",
+          "E": "Tomografi Cihazlarının Fonksiyon Testi",
+          "D": "Tomografi Cihazlarının Fonksiyon Testi"
+        },
+        {
+          "theme": "Tomografi Cihazlarının Elektromekanik Arızaları",
+          "hours": "12",
+          "E": "Tomografi Cihazlarının Elektromekanik Arızaları",
+          "D": "Tomografi Cihazlarının Elektromekanik Arızaları"
+        },
+        {
+          "theme": "Tomografi Cihazlarının Donanım Arızaları",
+          "hours": "36",
+          "E": "Tomografi Cihazlarının Donanım Arızaları",
+          "D": "Tomografi Cihazlarının Donanım Arızaları"
+        },
+        {
+          "theme": "Bilgisayarlı Tomografi (BT) Cihazlarının Periyodik Bakımı",
+          "hours": "24",
+          "E": "Bilgisayarlı Tomografi (BT) Cihazlarının Periyodik Bakımı",
+          "D": "Bilgisayarlı Tomografi (BT) Cihazlarının Periyodik Bakımı"
+        },
+        {
+          "theme": "Flash Ct Cihazının montajı",
+          "hours": "12",
+          "E": "Flash Ct Cihazının montajı",
+          "D": "Flash Ct Cihazının montajı"
+        },
+        {
+          "theme": "Flash Ct Cihazının Arızaları,Periyodik Bakımı ve Kalibrasyonu",
+          "hours": "24",
+          "E": "Flash Ct Cihazının Arızaları,Periyodik Bakımı ve Kalibrasyonu",
+          "D": "Flash Ct Cihazının Arızaları,Periyodik Bakımı ve Kalibrasyonu"
+        }
+      ],
+      "hash": "92f0ca7500aa5855e47362e7a814f5585c51c737494bbe8cc2119205bb2c9670",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "X-IŞINLI GÖRÜNTÜLEYİCİLER 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/biyomedikal.rar",
+      "units": [
+        {
+          "theme": "X-Işınlı Görüntüleme Cihazlarının Kurulumu",
+          "hours": "4",
+          "E": "Kurulum alanında yalıtımların kontrolü\nRadyoaktif emniyet tedbirleri\nX-Işınlı görüntüleme Cihazlarının güvenli nakli",
+          "D": "Radyoaktif sağlık ve güvenlik tedbirlerini açıklar. ● X-ışın üretilmesi açıklanır ● X-ışın tüplerinin yapıları açıklanır ● Radyoaktiviteye karşı korunma yolları ve gereçleri açıklanır. ● Ulusal ve uluslararası radyasyon yönetmelik ve standartları açıklanır.\nKurulum alanında yalıtımların kontrolünü açıklar. ● X\nIşınlı görüntüleyici çeşitleri açıklanır ● X-Işınlı görüntüleme cihazlarının kurulum ve kullanım yerlerinin özellikleri açıklanır. ● Görüntüleme odalarının cihaz özelliklerine uygun planlanması açıklanır. ● Radyoaktif yalıtım açıklanır ● Yalıtım malzemeleri açıklanır.\nX-ışınlı görüntüleme cihazlarının güvenli naklini açıklar. ● X\nışınlı görüntüleyicilerin taşıma aparatları açıklanır. ● Uygun ambalajlama ve etiketleme kuralları sıralanır. ● Cihazları taşımak için kullanılan malzeme ve nakil araçları açıklanır."
+        },
+        {
+          "theme": "Röntgen Ana Ünitelerinin Montajı",
+          "hours": "10",
+          "E": "Montaj hazırlığı\nKumanda masası montajı\nSabit ve hareketli hasta masaları Montajı\nStatif montajı\nRöntgen tüpleri ve tüp tutucuların montajı\nYüksek voltaj ünitesi montajı\nKolimatör (Işın Sınırlayıcı) montajı\nElektriksel kablo bağlantıları\nOtomatik banyo makineleri",
+          "D": "Montaj hazırlığını açıklar. ● Montajda kullanılacak araç gereçler listelenir ve açıklanır. ● Röntgen cihazların ana üniteleri ve diğer parçaları açıklanır. ● Röntgen cihazının ana ünite parçalarının özellikleri açıklanır. ● Röntgen cihazları kurulum blok diyagramları izah edilir. ● Röntgen cihazlarının montajında dikkat edilecek hususlar açıklanır. ● Röntgen cihazı kullanımı açıklanır.\nKumanda masasının montajını açıklar. ● Gösterge elemanları listelenir"
+        },
+        {
+          "theme": "Röntgen Cihazlarını Kullanıma Hazırlama ve Kullanımı",
+          "hours": "10",
+          "E": "Sistem bütünlüğünün kontrolü\nGüvenlik testleri\nFonksiyon testi ve kalibrasyon kontrolleri",
+          "D": "Sistem bütünlüğünü ve röntgen cihazının kullanımını açıklar. ● Röntgen cihazları açıklanır. ● Röntgen cihazlarının çalışma prensibi açıklanır. ● Röntgen cihazları montaj blok diyagramları izah edilir ● Röntgen cihazlarının donanımsal (aparat, parça, ek donanım, esas donanım, ek ünite) farklılıkları açıklanır. ● Röntgen kullanımı açıklanır.\nGüvenlik testlerini açıklar. ● Elektriksel güvenlik analizörünün yapısı ve çalışması açıklanır. ● Elektriksel güvenlik analizörü ile yapılan testler açıklanır. ● Elektriksel güvenlik analizörü ile röntgen cihazında kontrol edilecek noktalar sıralanır. ● Kontrol değerleri açıklanır\nFonksiyon testi ve kalibrasyon kontrollerini açıklar. ● Kwp metre ile ölçüm açıklanır. ● X-ışını kullanarak görüntü oluşumu açıklanır."
+        },
+        {
+          "theme": "Röntgen Cihazlarının Periyodik Bakımı",
+          "hours": "10",
+          "E": "Servis el kitabına göre bakım planlaması ve hazırlığı\nPeriyodik bakım aşamasındaki temizleme ve yağlama faaliyetleri\nBirimlerin bakımı",
+          "D": "Servis el kitabına göre bakım planlamasını ve hazırlığını açıklar. ● Röntgen bakım hazırlıkları açıklanır. ● Röntgen bakım malzemeleri sıralanır. ● Röntgen bakım kuralları açıklanır. ● Röntgen cihazının ömürlü malzemeleri listelenir. ● Bakım formunda bulunması gereken bilgiler sıralanır.\nPeriyodik bakım aşamasındaki temizleme ve yağlama faaliyetlerini açıklar. ● Röntgenlerin kullanılan kısmına göre yağ çeşitleri listelenir ● Uygulama yöntemleri izah edilir. ● Periyodik bakımlarda röntgen temizliği açıklanır. ● Temizlik noktaları izah edilir. ● Temizlik malzemeleri listelenir\nBirimlerin bakımını açıklar. ● Sistem bütünlüğünün kontrolleri açıklanır. ● Hareketli ve sabit kısımların bakımları açıklanır. ● Ek parça ve aparatların bakımları açıklanır. ● Röntgen tüplerinin bakımları açıklanır. ● Periyodik ölçümler açıklanır. ● Masa bakımları açıklanır. ● Bakım kayıtları açıklanır."
+        },
+        {
+          "theme": "Tomografi Cihazlarının Montajları",
+          "hours": "6",
+          "E": "Tomografi cihazının montajı\nGantry ünitesinin montajı\nYüksek voltaj jeneratörünün montajı\nX-ışını tüpü montajı\nBilgisayar sisteminin montajı\nAna konsol ünitelerinin montajı",
+          "D": "Tomografi cihazının montaj hazırlıklarını açıklar. ● Tomografinin ana kısımları açıklanır ● BT nin sistem blok diyagramı açıklanır. ● BT nin montaj hazırlıkları listelenir. ● BT nin montaj resimleri izah edilir.\nGantry ünitesinin montajını açıklar. ● Gantry açıklanır. ● Gantrynin teknik özellikleri açıklanır. ● Gantrynin montaj kuralları açıklanır. ● Gantrynin ek parça ve aparatları açıklanır.\nYüksek voltaj jeneratörünün montajını açıklar. ● BT yüksek voltaj jenaratörlerini oluşturan kısımlar listelenir. ● BT yüksek voltaj jenaratörlerinin yapısı ve çalışma prensibi açıklanır.\nX-ışını tüpü montajını açıklar. ● X-Işın tüpü çeşitleri listelenir. ● X-Işın tüpü çalışma prensipleri açıklanır. ● Tomografi cihazlarında bilgisayar sistemi açıklanır. ● BT lerde kesintisiz güç kaynakları açıklanır. ● BT çevre birimleri açıklanır.\nBilgisayar sisteminin montajını açıklar. ● Tomografi cihazlarında bilgisayar sistemi açıklanır. ● Bilgisayar donanımı gereksinimi açıklanır. ● BT’lerde çevre birimleri açıklanır. ● BT’lerde bağlantı elemanları listelenir.\nAna konsol ünitelerinin montajını açıklar. ● BT lerde konsol masası açıklanır. ● BT lerde ana parçalar açıklanır."
+        },
+        {
+          "theme": "Tomografi Cihazlarının Fonksiyon Testi ve Kullanımı",
+          "hours": "8",
+          "E": "Tomografi cihazlarının sistem bütünlüğünü kontrolü.\nTomografi cihazlarında fantom ile test çekimi\nTomografi cihazlarında kalibrasyon",
+          "D": "Tomografi cihazlarının sistem bütünlüğünün kontrolünü ve kullanımını açıklar. ● BT lerin sistem bütünlüğü açıklanır. ● BT sisteminin parçaları ve görevleri listelenir. ● BT cihazının kullanımını açıklar.\nTomografi cihazlarında fantom ile test çekimini açıklar. ● BT fantomları açıklanır. ● BT fantomlarının yapısı açıklanır. ● BT fantomlarının kullanım amacı açıklanır. ● BT fantomlarının çeşitleri listelenir.\nTomografi cihazlarında kalibrasyon kontrolünü açıklar. ● Kalibrasyonun önemi açıklanır. ● Kalibrasyon yöntemleri açıklanır. ● Kalibratörler açıklanır."
+        },
+        {
+          "theme": "Bilgisayarlı Tomografi (BT) Cihazlarının Periyodik Bakımı",
+          "hours": "10",
+          "E": "Servis el kitabına göre planlama ve hazırlık\nCihazın gerekli olan bölümlerini uygun yağ ile yağlama.\nCihazın iç temizliği.\nBirimlerin bakımı",
+          "D": "Servis el kitabına göre planlama ve hazırlığı açıklar. ● BT nin bakım takvimleri açıklanır. ● BT nin bakım malzemeleri açıklanır. ● BT nin bakım kuralları açıklanır. ● BT nin ömürlü malzemeleri açıklanır.\nGerekli olan bölümlerini uygun yağ ile yağlamayı açıklar. ● Kullanılan kısma göre yağ çeşitleri açıklanır. ● Uygulama yöntemleri izah edilir.\nCihazın iç temizliğini açıklar. ● Tomografinin temizlik noktaları listelenir. ● Temizlik malzemeleri listelenip açıklanır.\nBirimlerin bakımını açıklar. ● BT’lerin hareketli ve sabit kısımlarının bakımları açıklanır. ● Ek parça ve aparatların bakımları listelenir. ● X-ışın tüplerinin bakımları açıklanır. ● Periyodik ölçümler açıklanır. ● Masa bakımları açıklanır. ● Bakım kayıtları açıklanır."
+        },
+        {
+          "theme": "Flash CT Cihazının Montajı",
+          "hours": "6",
+          "E": "Flash CT cihazının montajı\nFlash CT Cihazının ana konsol ünitelerinin montajı",
+          "D": "Flash CT cihazının montaj hazırlıklarını açıklar. ● Flash Ct’nin sistem blok diagramı açıklanır. ● Flash Ct’nin montaj hazırlıkları açıklanır. ● Flash Ct’nin montaj resimleri izah edilir. ● Flash CT çevre birimleri açıklanır.\nAna konsol ünitelerinin montajını açıklar. ● Flash CT Cihazında bilgisayar sistemi açıklanır. ● Flash CT cihazında çevre birimleri açıklanır. ● Flash CT cihazında bağlantı elemanları açıklanır."
+        },
+        {
+          "theme": "Flash CT Periyodik Bakımı, Kullanımı ve Kalibrasyonu",
+          "hours": "8",
+          "E": "Servis el kitabına göre planlama ve hazırlık\nFlash CT cihazının iİç temizliği\nBirimlerin bakımı",
+          "D": "Servis el kitabına göre planı ve hazırlığı açıklar. ● Flash CT cihazı bakım takvimleri listelenir. ● Flash CT cihazı bakım malzemeleri listelenip açıklanır. ● Flash CT cihazı bakım kuralları sayılır.\nCihazın iç temizliğini açıklar. ● Flash CT cihazı temizlik noktaları listelenir. ● Temizlik malzemeleri listelenip açıklanır.\nBirimlerin bakımını ve kullanımını açıklar. ● Flash CT cihazı hareketli ve sabit kısımlarının bakımları açıklanır. ● Ek parça ve aparatların bakımları listelenir. ● Periyodik ölçümleri sıralanıp açıklanır. ● Bakım kayıtları açıklanır. ● Cihazın kullanımını açıklanır. ● Kalibrasyonun önemi açıklanır. ● Kalibrasyon yöntemleri izah edilir."
+        }
+      ],
+      "hash": "742760bd4328f5f7e3eb31dcae473c2eef58457128c8e9674749878ec3f5ef6a",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "ANALİZ VE LABORATUVAR CİHAZLARI 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/biyomedikal.rar",
+      "units": [
+        {
+          "theme": "Koagulametre Cihazları",
+          "hours": "12",
+          "E": "Koagulametre Cihazları",
+          "D": "Koagulametre Cihazları"
+        },
+        {
+          "theme": "Mikroskop Cihazları",
+          "hours": "9",
+          "E": "Mikroskop Cihazları",
+          "D": "Mikroskop Cihazları"
+        },
+        {
+          "theme": "Kan Gazları Cihazları",
+          "hours": "12",
+          "E": "Kan Gazları Cihazları",
+          "D": "Kan Gazları Cihazları"
+        },
+        {
+          "theme": "İdrar Analizör Cihazları",
+          "hours": "12",
+          "E": "İdrar Analizör Cihazları",
+          "D": "İdrar Analizör Cihazları"
+        },
+        {
+          "theme": "Mikrobiyoloji Cihazları",
+          "hours": "12",
+          "E": "Mikrobiyoloji Cihazları",
+          "D": "Mikrobiyoloji Cihazları"
+        },
+        {
+          "theme": "Kan Saklama Dolapları",
+          "hours": "9",
+          "E": "Kan Saklama Dolapları",
+          "D": "Kan Saklama Dolapları"
+        },
+        {
+          "theme": "Kan Sayım Cihazlarının Elektronik Birimi",
+          "hours": "9",
+          "E": "Kan Sayım Cihazlarının Elektronik Birimi",
+          "D": "Kan Sayım Cihazlarının Elektronik Birimi"
+        },
+        {
+          "theme": "Kan Sayım Cihazlarının Elektromekanik Birimleri",
+          "hours": "9",
+          "E": "Kan Sayım Cihazlarının Elektromekanik Birimleri",
+          "D": "Kan Sayım Cihazlarının Elektromekanik Birimleri"
+        },
+        {
+          "theme": "Analiz Cihazlarında Okuma Yöntemleri",
+          "hours": "9",
+          "E": "Analiz Cihazlarında Okuma Yöntemleri",
+          "D": "Analiz Cihazlarında Okuma Yöntemleri"
+        },
+        {
+          "theme": "Otoanalizörler",
+          "hours": "15",
+          "E": "Otoanalizörler",
+          "D": "Otoanalizörler"
+        }
+      ],
+      "hash": "56a5b3ff7af963299ec33209f8e6ff0b712ef1570938e01030ef136c96899692",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "KLİNİK LABORATUVAR CİHAZLARI 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/biyomedikal.rar",
+      "units": [
+        {
+          "theme": "Santrifüj Cihazları",
+          "hours": "48",
+          "E": "Santrifüj Cihazları",
+          "D": "Santrifüj Cihazları"
+        },
+        {
+          "theme": "Manyetik Karıştırıcı Cihazları",
+          "hours": "48",
+          "E": "Manyetik Karıştırıcı Cihazları",
+          "D": "Manyetik Karıştırıcı Cihazları"
+        },
+        {
+          "theme": "Benmari Cihazları",
+          "hours": "36",
+          "E": "Benmari Cihazları",
+          "D": "Benmari Cihazları"
+        },
+        {
+          "theme": "Su Distile Cihazlarında Arızalar",
+          "hours": "48",
+          "E": "Su Distile Cihazlarında Arızalar",
+          "D": "Su Distile Cihazlarında Arızalar"
+        },
+        {
+          "theme": "Koagulometre Cihazlarında Arızalar",
+          "hours": "48",
+          "E": "Koagulometre Cihazlarında Arızalar",
+          "D": "Koagulometre Cihazlarında Arızalar"
+        },
+        {
+          "theme": "Mikroskop Cihazlarında Arızalar",
+          "hours": "24",
+          "E": "Mikroskop Cihazlarında Arızalar",
+          "D": "Mikroskop Cihazlarında Arızalar"
+        },
+        {
+          "theme": "Kan Gazları Cihazlarında Arızalar",
+          "hours": "48",
+          "E": "Kan Gazları Cihazlarında Arızalar",
+          "D": "Kan Gazları Cihazlarında Arızalar"
+        },
+        {
+          "theme": "Kan Saklama Dolaplarında Arızalar",
+          "hours": "24",
+          "E": "Kan Saklama Dolaplarında Arızalar",
+          "D": "Kan Saklama Dolaplarında Arızalar"
+        },
+        {
+          "theme": "Kuru Hava Sterilizatör Cihazlarında Arızalar",
+          "hours": "24",
+          "E": "Kuru Hava Sterilizatör Cihazlarında Arızalar",
+          "D": "Kuru Hava Sterilizatör Cihazlarında Arızalar"
+        },
+        {
+          "theme": "Otoklav Cihazlarında Elektronik Arızalar",
+          "hours": "36",
+          "E": "Otoklav Cihazlarında Elektronik Arızalar",
+          "D": "Otoklav Cihazlarında Elektronik Arızalar"
+        },
+        {
+          "theme": "Otoklav Cihazlarında Elektromekanik Arızalar",
+          "hours": "24",
+          "E": "Otoklav Cihazlarında Elektromekanik Arızalar",
+          "D": "Otoklav Cihazlarında Elektromekanik Arızalar"
+        },
+        {
+          "theme": "Analiz Cihazlarında Okuma Yöntemi Sistem Arızaları",
+          "hours": "24",
+          "E": "Analiz Cihazlarında Okuma Yöntemi Sistem Arızaları",
+          "D": "Analiz Cihazlarında Okuma Yöntemi Sistem Arızaları"
+        }
+      ],
+      "hash": "9f142c64f85efd8fcc2a93f4308c9e1ebe241453f4a293d0ddb4b79063f79f3d",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "LABORATUVAR DESTEK CİHAZLARI 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/biyomedikal.rar",
+      "units": [
+        {
+          "theme": "Santrifüj Cihazları",
+          "hours": "10",
+          "E": "Santrifüj Cihazının Montajı\nSantrifüj Cihazının Besleme Ünitesi\nSantrifüj Cihazının Elektronik Kontrol Kartı\nSantrifüj Cihazlarında Motor\nSantrifüj Cihazının Bakımı Ve Fonksiyon Testi\nSantrifüj Cihazının Kalibrasyonu",
+          "D": "Santrifüj cihazının montajını tarif eder. ● Santrifüj cihazı tanımı ve kullanım amacı açıklanır. ● Santrifüj cihazının kullanım alanları sıralanır. ● Açılı ve açılır santrifüj çeşitleri arasındaki farkı açıklanır. ● G kuvvetinin santrifüj cihazının tüpleri üzerindeki etkisi açıklanır. ● Santrifüj cihazının blok diyagramı ve çalışması tarif edilir.\nSantrifüj cihazının besleme ünitesini açıklar. ● Santrifüj cihazı anakart besleme ünitesi açıklanır.\nSantrifüj cihazının elektronik kontrol kartlarını açıklar. ● Santrifüj cihazı merkezi işlem ünitesi açıklanır. ● Santrifüj cihazının zamanlayıcı ünitesi açıklanır.\nSantrifüj cihazının motor yapısını açıklar. ● Santrifüj cihazlarında kullanılan motorun özellikleri açıklanır. ● Motor çeşitleri listelenir.\nSantrifüj cihazının bakımını ve fonksiyon testini tarif eder. ● Santrifüj cihazının bakımında dikkat edilecek hususlar listelenir. ● Bakım talimatları açıklanır.\nSantrifüj cihazının kalibrasyonunu tarif eder. ● Kalibrasyonun gerekliliği ve çeşitleri açıklanır."
+        },
+        {
+          "theme": "Manyetik Karıştırıcı Cihazlar",
+          "hours": "8",
+          "E": "Manyetik Karıştırıcı Cihazının Montajı\nManyetik Karıştırıcı Cihazının Besleme Ünitesi\nManyetik Karıştırıcı Cihazının Elektronik Kontrol Kartı\nManyetik Karıştırıcı Cihazı Motoru\nManyetik Karıştırıcı Cihazında Isıtıcı Tabla\nManyetik Karıştırıcı Cihazının Fonksiyon Testi\nManyetik Karıştırıcı Cihazının Kalibrasyonu",
+          "D": "Manyetik karıştırıcı cihazının montajını tarif eder. ● Manyetik karıştırıcı cihazının tanımı açıklanır. ● Manyetik karıştırıcı cihazının kullanım amacı ve çeşitleri açıklanır. ● Manyetik karıştırıcı cihazlarında kullanılan aksesuarlar listelenir. ● Manyetik karıştırıcı cihazının kullanım alanları açıklanır.\nManyetik karıştırıcı cihazının besleme ünitesini açıklar. ● Manyetik karıştırıcı cihazı besleme ünitesinin çalışma prensibi açıklanır. ● Manyetik karıştırıcı cihazının besleme devresinde kullanılan elektronik elemanların görevleri açıklanır. ● Doğrultma, filtre ve regüle devrelerinin yapısı ve çalışması açıklanır.\nManyetik karıştırıcı cihazının elektronik kontrol kartlarını açıklar. ● Manyetik karıştırıcı cihazının anakart,ısı kontrol, motor kontrol ünitesinin çalışması açıklanır.\nManyetik karıştırıcı cihazının motor yapısını açıklar. ● DC motorun çalışma prensibi açıklanır. ● DC motorun yapısı açıklanır. ● Manyetik karıştırıcı cihazlarında kullanılan motorun özellikleri açıklanır.\nManyetik karıştırıcı cihazında ısıtıcı tabla yapısını açıklar. ● Manyetik karıştırıcı cihazlarında ısıtıcı tablanın özellikleri açıklanır. ● Isıtıcı tablada kullanılan malzemeleri listeler ve özellikleri açıklanır.\nManyetik karıştırıcı cihazının fonksiyon testini tarif eder."
+        },
+        {
+          "theme": "Benmari Cihazları",
+          "hours": "6",
+          "E": "Benmari Cihazlarının Montajı\nBenmari Cihazlarının Besleme Ünitesi\nBenmari Cihazlarının Elektronik Kontrol Kartı\nBenmari Cihazlarının Motor Ünitesi\nBenmari Cihazlarının Bakım ve Fonksiyon Testi\nBenmari Cihazlarının Kalibrasyon Testi",
+          "D": "Benmari cihazlarının montajını tarif eder. ● Benmari cihazının tanımı ve kullanım amacı açıklanır. ● Benmari cihazının kullanım alanları sıralanır. ● Benmari cihazının montajında dikkat edilecek hususlar sıralanır.\nBenmari cihazlarının besleme ünitesinin çalışmasını tarif eder. ● Benmari cihazı anakart besleme ünitesinin çalışması tarif edilir. ● Benmari cihazının motor besleme ünitesinin çalışması açıklanır.\nBenmari cihazlarının elektronik kontrol kartlarını açıklar. ● Benmari cihazı anakart, motor kontrol ve gösterge ünitesinin yapısıı açıklanır.\nBenmari cihazlarının ısıtıcı modülünü açıklar. ● Benmari cihazları ısıtıcı modülü yapısı açıklanır. ● Tek fazlı motorların yapısı ve çalışma prensibi açıklanır.\nBenmari cihazlarının bakımını ve fonksiyon testini tarif eder. ● Benmari cihazının bakımında dikkat edilecek hususlar listelenir. ● Bakım talimatları açıklanır.\nBenmari cihazlarının kalibrasyonunu tarif eder."
+        },
+        {
+          "theme": "Su Distile Cihazları",
+          "hours": "8",
+          "E": "Su Distile Cihazlarının Montajı\nSu Distile Cihazlarının Besleme Ünitesi\nSu Distile Cihazlarının Elektronik Kontrol Kartı\nSu Distile Cihazlarının Isıtıcı Ünitesi\nSu Distile Cihazlarının Bakımı Ve Fonksiyon Testi\nSu Distile Cihazlarının Kalibrasyonu",
+          "D": "Su distile cihazlarının montajını tarif eder. ● Su distile cihazlarının tanımı ve kullanım amacı açıklanır. ● Su distile cihazları montajında dikkat edilecek hususları sıralanır.\nSu distile cihazlarının besleme ünitesini açıklar. ● Su distile cihazı besleme devresinin elemanları ve çalışması açıklanır.\nSu distile cihazlarının elektronik kontrol kartlarını açıklar. ● Su distile cihazındaki elektronik kontrol kartının çalışması açıklanır. ● Su distile cihazlarının kontrol lambalarının ve sensörlerinin çalışması açıklanır.\nSu distile cihazlarının ısıtıcı ünitesini açıklar. ● Su distile cihazlarında kullanılan ısıtıcıların yapısı açıklanır. ● Su distile cihazlarında kullanılan ısıtıcıların özellikler açıklanır.\nSu distile cihazlarının bakımını ve fonksiyon testini tarif eder. ● Bakım talimatları açıklanır. ● Sterilizasyonda kullanılan temizlik maddeleri açıklanır. ● Su distile cihazlarının fonksiyon testi açıklanır. ● Yıllık bakım çizelgesinde bulunması gereken bilgiler listelenir."
+        },
+        {
+          "theme": "Sterilizasyon Üniteleri ve kurulumu",
+          "hours": "8",
+          "E": "Sterilizasyon tedbirleri\nSterilizasyon yöntemleri\nSterilizatör cihazlarının elektriksel bağlantıları ve besleme üniteleri\nSterilizatör cihazlarının montajı",
+          "D": "Sterilizasyon tedbirlerini açıklar. ● Sterilizasyon açıklanır. ● Sterilizasyonun amaçları açıklanır. ● Steril ortamın özellikleri sıralanır. ● Sterilizasyonun kullanım alanları açıklanır. ● Sterilizasyonda kullanılan cihaz çeşitleri açıklanır.\nSterilizasyon yöntemlerini açıklar. ● Sterilizasyon çeşitleri sıralanır. ● Isı(Sıcaklık) ile yapılan sterilizasyonun çeşitleri ve özellikleri açıklanır. ● Süzme ile yapılan sterilizasyonun özellikleri açıklanır. ● Kimyasallar ile sterilizasyonun özellikleri açıklanır. ● Işınlama ile sterilizasyonun özellikleri açıklanır.\nSterilizatör cihazları elektriksel bağlantılarını ve besleme ünitelerini açıklar. ● Sterilizatör cihazlarının elektriksel özellikleri açıklanır. ● Sterilizatör cihazlarının besleme devre şeması açıklanır. ● Anakart besleme ünitesinin çalışması tarif edilir. ● Isı algılayıcı transdüserlerin çalışması açıklanır. ● Isıtıcı besleme ünitesinin çalışması açıklanır.\nSterilizatör cihazlarının montajını tarif eder. ● Sterilizasyonun uygunluğunu test eden indikatör ve çeşitleri sıralanır. ● Sterilizatör cihazı montajında dikkat edilecek hususlar sıralanır. ● Teslim tutanağında bulunması gereken bilgiler listelenir."
+        },
+        {
+          "theme": "Kuru Hava Sterilizatörleri",
+          "hours": "4",
+          "E": "Kuru hava sterilizatör cihazlarındaki elektronik kontrol kartı\nKuru hava sterilizatör cihazlarındaki ısıtıcı ünitesi\nKuru hava sterilizatör cihazlarının bakımı ve fonksiyon testi.\nKuru hava sterilizatör cihazlarının kalibrasyonu",
+          "D": "Kuru hava sterilizatör cihazlarındaki elektronik kontrol kartını açıklar. ● Kuru hava sterilizatör cihazı elektronik kontrol kartı devre şeması açıklanır. ● Kuru hava sterilizatör cihazı merkezi işlem, zamanlayıcı, sıcaklık kontrol ünitesi açıklanır. ● Kuru hava sterilizatörün PID kontrollü çalışması açıklanır. ● Sıcaklık ve zamanlayıcı gösterge ünitesi açıklanır.\nKuru hava sterilizatör cihazlarındaki ısıtıcı ünitesini açıklar. ● Kuru hava sterilizatör cihazlarında kullanılan ısıtıcı çeşitleri ve özellikleri açıklanır. ● Isıtıcı yol verme kontaktörü ve kontaktör çeşitleri açıklanır.\nKuru hava sterilizatör cihazlarının bakımını ve fonksiyon testini tarif eder. ● Kuru hava sterilizatör cihazının bakımında dikkat edilecek hususlar açıklanır. ● Sızdırmazlık contaları ve çeşitleri açıklanır.\nKuru hava sterilizatör cihazlarının kalibrasyonunu tarif eder. ● Kalibrasyonun tanımı ve gerekliliği açıklanır. ● Kuru hava sterilizatör cihazında yapılan kalibrasyon çeşitleri listelenir."
+        },
+        {
+          "theme": "Laboratuvarda İklimlendirme",
+          "hours": "8",
+          "E": "Laboratuvarlarda iklimlendirme\nKlima cihazının montaj ve demontajı\nKlimalarda bakım\nNem alma cihazları",
+          "D": "Laboratuvarlarda iklimlendirme yöntemlerini açıklar. ● Laboratuvarların sıcaklık ve nem değerlerinin cihazların çalışması için uygun şartlar açıklanır. ● Merkezi sistem havalandırma ve uygunluğu açıklanır.\nKlima cihazının montaj ve demontajını açıklar. ● Klima cihazının yapısı, çalışması ve çeşitleri açıklanır. ● Laboratuvarın hacim ve içerideki ısı yayan cihazlar dikkate alınarak uygun güçte klima seçimi açıklanır. ● Klima kurulumu için doğru yerin tespiti anlatılır. ● Klima montajında dikkat edilecek hususlar açıklanır. ● Klima demontajı yapılırken dikkat edilecek konular açıklanır. ● Demonte edilen klimaların depolanması açıklanır."
+        },
+        {
+          "theme": "Otomatik pipetler",
+          "hours": "8",
+          "E": "Otomatik pipetin yapısı ve çalışması\nOtomatik pipet çeşitleri\nOtomatik pipet bakımı\nOtomatik pipet kalibrasyonu",
+          "D": "Otomatik pipetin yapısı ve çalışma şeklini açıklar ● Otomatik pipetin tanımını ve kullanım amacı açıklanır. ● Otomatik pipetin montajında dikkat edilecek hususlar sıralanır.\nOtomatik pipet çeşitlerini açıklar. ● Otomatik pipet çeşitlerini açıklanır.\nOtomatik pipet bakımını tarif eder. ● Otomatik pipet bakımında dikkat edilecek hususlar açıklanır. ● Otomatik pipet bakımı yapılır.\nOtomatik pipet kalibrasyonunu tarif eder. ● Kalibrasyonun tanımı ve özellikleri açıklanır. ● Otomatik pipet kalibrasyonu yapılır. ● Kalibrasyon sertifikasında bulunması gereken bilgiler listelenir."
+        },
+        {
+          "theme": "Otoklav Cihazlarının Elektronik Birimleri",
+          "hours": "6",
+          "E": "Otoklav cihazlarının montajı.\nOtoklav cihazlarının elektronik kontrol kartı\nOtoklav cihazlarının ısıtıcı ünitesi\nOtoklav cihazlarının sensörleri",
+          "D": "Otoklav cihazının montajını tarif eder. ● Otoklav cihazının tanımı ve kullanım amacı açıklanır. ● Otoklav cihazının kullanım alanları açıklanır. ● Sterilizasyonda vakumun önemi açıklanır. ● Sterilizasyonun uygunluğunu test eden indikatör ve çeşitli listelenir. ● Otoklav cihazı montajında dikkat edilecek hususlar listelenir.\nOtoklav cihazlarının elektronik kontrol kartını açıklar. ● Otoklav cihazları elektronik kontrol kartı devre şeması açıklanır."
+        },
+        {
+          "theme": "Otoklav Cihazlarının Elektromekanik Birimleri",
+          "hours": "6",
+          "E": "Otoklav cihazlarında kapak sistemi\nOtoklav cihazlarında selenoid valfler\nOtoklav cihazlarının bakımı ve fonksiyon testi.",
+          "D": "Otoklav cihazlarında kapak sistemini açıklar. ● Otoklav cihazları mekanik şeması açıklanır. ● Otoklav cihazları kapak kilit sisteminin yapısı açıklanır. ● Kapak dişli sistemi tarif edilir. ● Kullanılan conta çeşitleri açıklanır.\nOtoklav cihazlarında selenoid valfleri tarif eder. ● Selenoid valflerin görevi ve çeşitleri açıklanır.\nOtoklav cihazlarının bakımını ve fonksiyon testini tarif eder. ● Otoklav cihazlarının bakımında dikkat edilecek hususlar listelenir."
+        }
+      ],
+      "hash": "a0309d28ae99457fff7c59ecb2746859407f99b8dc43f3d849d6b76b2a86c1a7",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "ACİL SERVİS VE DESTEK TEDAVİ CİHAZLARI 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/biyomedikal.rar",
+      "units": [
+        {
+          "theme": "Acil Servis Ve Hasta Nakil Araçları",
+          "hours": "12",
+          "E": "Acil servis iş organizasyonları ve biyomedikal donanımlar\nHasta nakil araçlarındaki biyomedikal donanımların temel kontrolleri",
+          "D": "Acil servis iş organizasyonlarını ve biyomedikal donanımlarını ayırt eder. ● Acil servis hizmetinin görevi ve birimleri açıklanır. ● Acil servis ortamı ve donanımları açıklanır.\nHasta nakil araçlarındaki biyomedikal donanımların temel kontrollerini açıklar. ● Acil yardım ve hasta nakil araçlarının teknik donanım özellikleri açıklanır. ● Temel acil servis tanımları açıklanır. ● Hasta nakil araçları sınıflandırılır. ● Acil sağlık aracı içerisinde bulunan malzemeler listelenir."
+        },
+        {
+          "theme": "Defibrilatör Cihazları",
+          "hours": "21",
+          "E": "Defibrillatör cihazlarının kurulumu\nDefibrillatör cihazlarının bakımı\nDefibrillatör cihazlarının kalibrasyonu",
+          "D": "Defibrilatör cihazlarının kurulumunu açıklar. ● Kalp ve dolaşım sistemi açıklanır. ● Defibrilatör cihazının görevi açıklanır. ● Defibrilatör çeşitleri sıralanır. ● Pacemakerlerın (Vurudüzenleyiciler) görevi açıklanır. ● Defibrilatör cihazlarının genel parçaları açıklanır.\nDefibrilatör cihazlarının bakımını açıklar. ● Cihazın kullanıcı ve servis bakımları açıklanır. ● Bakım formunda bulunması gereken bilgiler listelenir.\nDefibrilatör cihazlarının kalibrasyonunu açıklar. ● Çalışma ve fonksiyon testleri açıklanır. ● Kalibrasyon sertifikasında bulunması gereken bilgiler listelenir."
+        },
+        {
+          "theme": "İşitme Cihazları",
+          "hours": "12",
+          "E": "İşitme cihazlarının kurulumu\nİşitme cihazlarının bakımı\nİşitme cihazlarının kalibrasyonu",
+          "D": "İşitme cihazlarının kurulumunu açıklar. ● Kulağın yapısı ve işitme açıklanır. ● İşitme cihazları açıklanır. ● İşitme cihazı çeşitleri listelenir. ● İşitme cihazlarının genel parçaları listelenir. ● İşitme cihazlarının montaj aşamaları sıralanır.\nİşitme cihazlarının bakımını açıklar. ● İşitme cihazlarının kullanıcı bakımları açıklanır. ● İşitme cihazlarının servis bakımları açıklanır.\nİşitme cihazlarının kalibrasyonunu açıklar. ● Kalibrasyona yönelik ölçme işleminde, ölçme işleminin yapılacağı ortam şartları açıklanır. ● Cihaz fonksiyon testleri açıklanır."
+        },
+        {
+          "theme": "Vücut Dışı Böbrek Taşı Kırma Cihazı(ESWL)",
+          "hours": "27",
+          "E": "Vücut dışı böbrek taşı kırma (ESWL) cihazının kurulumu\nVücut dışı böbrek taşı kırma (ESWL) cihazının bakımı\nVücut dışı böbrek taşı kırma (ESWL) cihazının kalibrasyonu",
+          "D": "Vücut dışı böbrek taşı kırma (ESWL) cihazının kurulumunu açıklar. ● ESWL cihazının bağlantı kurduğu anatomik yapılar açıklanır. ● ESWL cihazının ilişkili olduğu anatomik yapılar ayırt edilir. ● Vücut dışı böbrek taşı kırma cihazının özellikleri ve çeşitleri sıralanır. ● ESWL cihazının kurulum şartlarını bilir. ● Vücut dışı böbrek taşı kırma cihazının genel parçaları listelenir. ● ESWL cihazının ünitelerinin bağlantıları bilinir.\nVücut dışı böbrek taşı kırma (ESWL) cihazının bakımını açıklar. ● Cihazın kullanıcı ve servis bakımları açıklanır. ● Bakım formunda bulunması gereken bilgiler listelenir.\nVücut dışı böbrek taşı kırma (ESWL) cihazının kalibrasyonunu açıklar. ● Çalışma ve fonksiyon testleri açıklanır. ● Kalibrasyon sertifikasında bulunması gereken bilgiler listelenir."
+        },
+        {
+          "theme": "Kuvöz Cihazları",
+          "hours": "12",
+          "E": "Kuvöz cihazlarının kurulumu\nKuvöz cihazlarının bakımı\nKuvöz cihazlarının kalibrasyonu",
+          "D": "Kuvöz cihazlarının kurulumunu açıklar. ● Kuvöz cihazlarının tanımı açıklanır. ● Kuvöz cihazlarının çeşitleri listelenir. ● Kuvöz cihazlarının genel parçalarını açıklar. ● Teslim tutanağında bulunması gereken bilgiler sıralanır.\nKuvöz cihazlarının bakımını açıklar. ● Kuvöz cihazının bakımı açıklanır. ● Çalışma ve fonksiyon testleri açıklanır. ● Bakım formunda bulunması gereken bilgiler listelenir.\nKuvöz cihazlarının kalibrasyonunu açıklar."
+        },
+        {
+          "theme": "Diyaliz Cihazı",
+          "hours": "24",
+          "E": "Diyaliz cihazının kurulumu\nDiyaliz cihazının bakımı\nDiyaliz cihazının kalibrasyonu",
+          "D": "Diyaliz cihazının kurulumunu açıklar. ● Böbreğin yapısı açıklanır. ● Diyaliz cihazının bağlantılı olduğu anatomik yapılar açıklanır. ● Diyaliz cihazının tanımı ve kullanım alanları açıklanır. ● Diyaliz cihazı çeşitleri ve aparatları sıralanır. ● Diyaliz cihazı genel parçalarının tanımı açıklanır. ● Montaj için gerekli olan ortam koşulları listelenir. ● Teslim tutanağında bulunması gereken bilgiler sıralanır.\nDiyaliz cihazının bakımını açıklar. ● Diyaliz cihazı kullanıcı ve servis bakımları açıklanır. ● Diyaliz cihazı yalıtım yöntemleri açıklanır. ● Çalışma ve fonksiyon testleri açıklanır.\nDiyaliz cihazının kalibrasyonunu açıklar. ● Cihaz kalibratörleri sıralanır. ● Cihazda kullanılan solüsyonlar açıklanır. ● Kalibrasyon sertifikasında bulunması gereken bilgiler listelenir. ● Bakım formunda bulunması gereken bilgiler listelenir."
+        }
+      ],
+      "hash": "46b7f78e5ed700bd5c78d541c48d180110eed5c0ce0026fa84309a57d300946e",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "AMELİYATHANE VE YOĞUN BAKIM CİHAZLARI 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/biyomedikal.rar",
+      "units": [
+        {
+          "theme": "Ameliyathane ve Yoğun Bakım",
+          "hours": "8",
+          "E": "Ameliyathane çeşit ve ortamları\nYoğun bakım çeşit ve ortamları\nTemiz oda ve iklimlendirme\nAmeliyathane lambalarının kurulumu\nAmeliyathane lambalarının bakımı ve kalibrasyonu\nAmeliyat masalarının kurulumu\nAmeliyat masalarının bakımı",
+          "D": "Ameliyathane cihazlarını ayırt ederek ameliyathane ortamının yerleşim organizasyonunu yapar. ● Ameliyathane çeşitleri ve niteliklerini açıklanır. ● Ameliyathanede bulunması gereken cihazlar sıralanır. ● Ameliyathane çalışanları açıklanır. ● Ameliyathane yerleşim planları ve kuralları açıklanır.\nYoğun bakım ortamının yerleşim organizasyonunu açıklar. ● Yoğun bakım üniteleri ve çeşitleri açıklanır. ● Yoğun bakım ünitelerinin nitelikleri sıralanır. ● Yoğun bakım ortamında kullanılan cihazları açıklanır. ● Yoğun bakım ünitesinin tasarım kuralları açıklanır.\nTemiz oda ve iklimlendirme elemanlarını açıklar. ● Temiz odanın taşıması gereken özellikleri açıklanır. ● Hastanelerdeki temiz odalarda kullanılan iklimlendirme elemanları açıklanır. ● Temiz odadaki hava akış modelleri sıralanır.\nAmeliyathane lambalarının kurulumunu açıklar. ● Ameliyathane lambalarının çeşitlerini ve özelliklerini açıklanır. ● Ameliyathane lambalarının genel parçaları açıklanır.\nAmeliyathane lambalarının bakımını ve kalibrasyonunu açıklar. ● Ameliyathane lambalarının kullanıcı ve servis bakımları açıklanır. ● Ameliyathane lambalarının çalışma ve fonksiyon testleri açıklanır. ● Ameliyathane lambaları kalibrasyon sertifikasında bulunması gereken bilgiler listelenir. ● Ameliyathane lambaları bakım formunda bulunması gereken bilgiler listelenir.\nAmeliyathane masalarının kurulumunu açıklar."
+        },
+        {
+          "theme": "Medikal Gazlar",
+          "hours": "6",
+          "E": "Medikal gaz çeşitleri\nMedikal gazlardan korunma yöntemleri",
+          "D": "Medikal gaz çeşitlerini sıralar. ● Medikal gazlar açıklanır. ● Medikal gaz çeşitleri açıklanır. ● Medikal gazların kullanım yerleri açıklanır.\nMedikal gazlardan korunma yöntemlerini açıklar. ● Medikal gaz depolama ve dağıtım elemanları açıklanır. ● Medikal gazlardan korunma türleri sıralanır."
+        },
+        {
+          "theme": "Ventilatör Cihazları",
+          "hours": "12",
+          "E": "Ventilatör cihazının kullanıma hazır hale getirilmesi\nVentilatör cihazının bakımı ve kalibrasyonu",
+          "D": "Ventilatör cihazının ilk kullanımını açıklar. ● Ventilatör cihazını bilir, ilişkili olduğu anatomik yapılar açıklanır. ● Ventilatör cihazının, ilişkili olduğu solunum parametreleri açıklanır. ● Ventilatör cihazının çeşitleri listelenir. ● Ventilasyon cihazının modları açıklanır. ● Ventilatör cihazı parça ve aparatları açıklanır. ● Ventilatör bağlantıları açıklanıp test çeşitleri sıralanır.\nVentilatör cihazının bakımını ve kalibrasyonunu açıklar. ● Ventilatör cihazının kalibrasyon gerekliliği ve çeşitleri açıklanır. ● Ventilatör cihazının kalibrasyon sertifikasında bulunması gereken bilgileri listelenir. ● Ventilatör cihazı bakım formunda bulunması gereken bilgiler listelenir."
+        },
+        {
+          "theme": "Anestezi Cihazları",
+          "hours": "12",
+          "E": "Anestezi cihazlarının kurulumu\nAnestezi cihazının bakımı ve kalibrasyonu",
+          "D": "Anestezi cihazının kurulumunu açıklar. ● Anestezi cihazı ve kullanıldıkları alanlar açıklanır. ● Anestezi cihazı çeşitleri ve aparatları listelenir. ● Anestezi cihazının yerleştirileceği alandaki ortam şartları açıklanır. ● Anestezik gazlar ve vaporizatörler açıklanır.\nAnestezi cihazının bakımını ve kalibrasyonunu açıklar. ● Kullanıcı ve servis bakımlarının gerekliliği açıklanır. ● Kalibrasyonun gerekliliği ve çeşitleri açıklanır. ● Kalibrasyon sertifikasında bulunması gereken bilgiler listelenir. ● Bakım formunda bulunması gereken bilgiler listelenir."
+        },
+        {
+          "theme": "Kalp Akciğer Makinesi",
+          "hours": "10",
+          "E": "Kalp-Akciğer makinesinin kurulumu\nKalp-Akciğer makinesinin bakımı ve kalibrasyonu",
+          "D": "Kalp-akciğer makinesinin kurulumunu açıklar. ● Kalp ve dolaşım sistemi açıklanır. ● Kalp akciğer makinesi tanımlanır, bölümleri açıklanır. ● Kalp akciğer makinesinin ilişkili olduğu anatomik yapılar açıklanır. ● KAM bağlantıları açıklanır.\nKalp-akciğer makinesinin bakımını ve kalibrasyonunu açıklar. ● Kam bakımı açıklanır. ● Bakım formu açıklanır. ● Kalibrasyon gerekliliği ve çeşitleri açıklanır. ● Kalibrasyon sertifikasında bulunması gereken bilgiler listelenir. ● Bakım formunda bulunması gereken bilgiler listelenir."
+        },
+        {
+          "theme": "Elektrokoter Cihazları",
+          "hours": "8",
+          "E": "Elektrokoter cihazlarının kurulumu\nElektrokoter cihazlarının bakımı ve kalibrasyonu",
+          "D": "Elektrokoter cihazlarının kurulumunu açıklar. ● Elektrokoter cihazları açıklanır. ● Elektrokoter cihazı çeşitleri ve kullanım alanları listelenir. ● Elektrokoter cihazının genel parçaları açıklanır. ● Elektrokoter cihazı montajı açıklanır.\nElektrokoter cihazlarının bakımını ve kalibrasyonunu açıklar. ● Elektrokoter cihazlarının kullanıcı bakımı açıklanır ● Elektrokoter cihazlarının servis bakımın da dikkat edilecek hususlar sıralanır. ● Elektrokoter cihazlarının kalibrasyonu açıklanır."
+        },
+        {
+          "theme": "Aspiratör Cihazları",
+          "hours": "6",
+          "E": "Aspiratör cihazlarının kurulumu\nAspiratör cihazlarının bakım ve kalibrasyonu",
+          "D": "Aspiratör cihazlarının kurulumunu açıklar. ● Aspiratör cihazlarının çeşitleri ve özellikleri açıklanır. ● Aspiratör cihazlarının genel parçaları sıralanıp açıklanır. ● Montaj için gerekli olan ortam koşulları listelenir. ● Teslim tutanağında bulunması gereken bilgiler sıralanır.\nAspiratör cihazlarının bakımını ve kalibrasyonunu açıklar. ● Aspiratör cihazlarının kullanıcı ve servis bakımları açıklanır. ● Çalışma ve fonksiyon testleri açıklanır. ● Kalibrasyon sertifikasında bulunması gereken bilgiler listelenir. ● Bakım formunda bulunması gereken bilgiler listelenir."
+        },
+        {
+          "theme": "İnfüzyon Pompaları",
+          "hours": "4",
+          "E": "İntravenöz cihazlarının kurulumu\nİntravenöz cihazlarının bakımı ve kalibrasyonu",
+          "D": "İntravenöz cihazlarının kurulumunu açıklar. ● İntravenöz terapi cihazları açıklanır ● İntravenöz terapi cihazlarının kullanım alanları açıklanır. ● İntravenöz terapi cihazlarının çeşitleri listelenir. ● İntravenöz terapi cihazlarının genel parçaları sıralanır. ● İntravenöz terapi cihazlarının kurulumu açıklanır. ● Teslim tutanağında bulunması gereken bilgileri sıralanır.\nİntravenöz cihazlarının bakımını ve kalibrasyonunu açıklar. ● İntravenöz terapi cihazlarının kullanıcı ve servis bakımları açıklanır. ● Kalibrasyon sertifikasında bulunması gereken bilgileri listelenir. ● Çalışma ve fonksiyon testleri açıklanır. ● Cihaz kalibratörleri sıralanır. ● Bakım formunda bulunması gereken bilgileri listelenir."
+        },
+        {
+          "theme": "Nemlendirme Cihazları",
+          "hours": "6",
+          "E": "Nemlendirme cihazlarının kurulumu\nNemlendirme cihazlarının bakımı ve kalibrasyonu",
+          "D": "Nemlendirme cihazlarının kurulumunu açıklar. ● Nemlendirme cihazının özellikleri ve çeşitleri sıralanır. ● Nemlendirme cihazının genel parçaları listelenir. ● Nemlendirme cihazının kurulumu açıklanır. ● Teslim tutanağında bulunması gereken bilgileri sıralanır.\nNemlendirme cihazlarının bakımını ve kalibrasyonunu açıklar. ● Nemlendirme cihazlarının kullanıcı ve servis bakımları açıklanır. ● Çalışma ve fonksiyon testleri açıklanır. ● Kalibrasyon sertifikasında bulunması gereken bilgileri listelenir. ● Bakım formunda bulunması gereken bilgiler listelenir."
+        }
+      ],
+      "hash": "360c66315182d10635ae56e2308f6f5a1fd58da8c5d7033d7c4d8dab5cbe580e",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "YAŞAM DESTEK CİHAZLARI ATÖLYESİ 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/biyomedikal.rar",
+      "units": [
+        {
+          "theme": "Ameliyathane ve Yoğun Bakım",
+          "hours": "36",
+          "E": "Ameliyathane ve Yoğun Bakım",
+          "D": "Ameliyathane ve Yoğun Bakım"
+        },
+        {
+          "theme": "Acil Servis ve Hasta Nakil Araçları",
+          "hours": "12",
+          "E": "Acil Servis ve Hasta Nakil Araçları",
+          "D": "Acil Servis ve Hasta Nakil Araçları"
+        },
+        {
+          "theme": "Defibrilatör Cihazları",
+          "hours": "48",
+          "E": "Defibrilatör Cihazları",
+          "D": "Defibrilatör Cihazları"
+        },
+        {
+          "theme": "Medikal Gazlar",
+          "hours": "12",
+          "E": "Medikal Gazlar",
+          "D": "Medikal Gazlar"
+        },
+        {
+          "theme": "İşitme Cihazları",
+          "hours": "12",
+          "E": "İşitme Cihazları",
+          "D": "İşitme Cihazları"
+        },
+        {
+          "theme": "Ventilatör Cihazları",
+          "hours": "48",
+          "E": "Ventilatör Cihazları",
+          "D": "Ventilatör Cihazları"
+        },
+        {
+          "theme": "Vücut Dışı Böbrek Taşı Kırma Cihazı(ESWL)",
+          "hours": "48",
+          "E": "Vücut Dışı Böbrek Taşı Kırma Cihazı(ESWL)",
+          "D": "Vücut Dışı Böbrek Taşı Kırma Cihazı(ESWL)"
+        },
+        {
+          "theme": "Anestezi Cihazı",
+          "hours": "48",
+          "E": "Anestezi Cihazı",
+          "D": "Anestezi Cihazı"
+        },
+        {
+          "theme": "Kalp-Akciğer Makinesi",
+          "hours": "36",
+          "E": "Kalp-Akciğer Makinesi",
+          "D": "Kalp-Akciğer Makinesi"
+        },
+        {
+          "theme": "Elektrokoter Cihazları",
+          "hours": "24",
+          "E": "Elektrokoter Cihazları",
+          "D": "Elektrokoter Cihazları"
+        },
+        {
+          "theme": "Aspiratör Cihazları",
+          "hours": "12",
+          "E": "Aspiratör Cihazları",
+          "D": "Aspiratör Cihazları"
+        },
+        {
+          "theme": "Kuvöz Cihazları",
+          "hours": "24",
+          "E": "Kuvöz Cihazları",
+          "D": "Kuvöz Cihazları"
+        },
+        {
+          "theme": "Diyaliz Cihazı",
+          "hours": "48",
+          "E": "Diyaliz Cihazı",
+          "D": "Diyaliz Cihazı"
+        },
+        {
+          "theme": "İnfüzyon Pompaları",
+          "hours": "12",
+          "E": "İnfüzyon Pompaları",
+          "D": "İnfüzyon Pompaları"
+        },
+        {
+          "theme": "Nemlendirme Cihazları",
+          "hours": "12",
+          "E": "Nemlendirme Cihazları",
+          "D": "Nemlendirme Cihazları"
+        }
+      ],
+      "hash": "665bdcdecd42c1e5d89e654c65872717ff41824f07f12f1e50564853be88f579",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "BİYO ÖLÇME ATÖLYESİ 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/biyomedikal.rar",
+      "units": [
+        {
+          "theme": "BİYOMEDİKAL ELEKTRİK VE ÖLÇME",
+          "hours": "153",
+          "E": "İletkenleri ve yalıtkan malzemeleri seçerek iletken bağlantıları\nTopraklama elemanlarını seçerek topraklama\nZayıf akım tesisat devreleri\nKuvvetli akım tesisat devreleri\nDoğru akımın özellikleri mantığı\nAnalog devre elemanları, karakteristik özellikleri, görevleri ve elektriksel büyüklüklerin ölçümü\nDoğru akım devre hesaplamaları ve ölçümleri\nOHM Kanunu\nKirşof Kanunları\nAlternatif akım özellikleri\nAC devre çeşitlerinin çözümlemeleri ve devre ölçümleri",
+          "D": "İletkenleri ve yalıtkan malzemeleri seçerek iletken bağlantılarını yapar. ● Elektrik akımı ve elektrik akımının elde edilmesi açıklanır. ● Elektrik yükü ve birimi açıklanır. ● Statik elektrik açıklanır. ● İletkenler açıklanır. ● Yalıtkanlar açıklanır. ● Yalıtılmış iletkenler açıklanır. ● Kablolar açıklanır. ● İletken bağlantıları yapılır. ● Kablo pabucu kullanımı açıklanır.\nTopraklama elemanlarını seçerek topraklama yapar. ● Topraklama açıklanır. ● Topraklama elemanları açıklanır.\nZayıf akım tesisat devrelerini açıklar. ● Zayıf akım tesisat devrelerini açıklanır. ● Elektrik akımının etkileri açıklanır.\nKuvvetli akım tesisat devrelerini açıklar. ● Kuvvetli akım tesisatı açıklanır. ● Kuvvetli akım tesisatında kullanılacak malzemeleri açıklar. ● Temel elektrik devreleri açıklanır. ● Açık devre, kapalı devre ve kısa devre açıklanır.\nDoğru akımın özelliklerini açıklar. ● Doğru akımın özellikleri açıklanır. ● Breadboard açıklanır.\nAnalog devre elemanlarını, karakteristik özelliklerini, görevlerini açıklayarak elektriksel büyüklükleri ölçer. ● Elektriksel ölçü aletleri kullanılır. ● Direnç açıklanır. ● Direnç renk kodları açıklanır. ● Direnç hesaplamaları yapılır. ● Akım ve gerilim ölçümü yapılır. ● Kondansatör açıklanır. ● Kondansatör çeşitleri açıklanır. ● Bobin açıklanır. ● Bobin özellikleri açıklanır. ● Osiloskop ve özellikleri açıklanır. ● Osiloskopta genlik, periyod ve frekans hesabı yapılır.\nDoğru akım devrelerinin hesaplamasını ve bağlantısını yapar. ● Doğru akımda direnç bağlanarak devre kontrolü yapılır. ● Doğru akımda seri devreler, paralel devreler ve karışık devreler açıklanır. ● Doğru akımda bobin bağlanıp devre kontrolü yaparak devre çözümleri üzerinde durulur. ● Doğru akımda bobinlerin seri, paralel ve karışık bağlanması açıklanır. ● Doğru akımda kondansatör bağlayıp devre kontrolü yaparak devre çözümleri üzerinde durulur."
+        },
+        {
+          "theme": "BİYOMEDİKAL TEMEL VE SAYISAL ELEKTRONİK",
+          "hours": "126",
+          "E": "Baskı devre ve lehimleme\nBiyomedikal sistemlerdeki güç kaynakları\nTransistörlü temel yükselteç ve anahtarlama devreleri\nOsilatör uygulamaları\nTemel mantık devreleri\nElektrik-elektronik devre şemaları, devre şemalarının bilgisayarda çizimi ve Simülasyon uygulaması",
+          "D": "Baskı devre hazırlar, uygular ve çıkarır. Tekniğine uygun şekilde lehimleme ve baskı devre simülasyon tasarımını gerçekleştirir. ● Lehimlemede kullanılacak malzemeler açıklanır. ● Lehimleme yöntemleri açıklanır. ● Lehimleme uygulamaları yapılır. ● Baskı devre uygulamaları yapılır.\nBiyomedikal sistemlerde kullanılan güç kaynaklarını açıklar, arızalarının tespitini yaparak arızalarını giderir. ● Doğrultucular açıklanır. ● Transformatörler açıklanır. ● Doğrultma devresi açıklanır. ● Diyot, diyot çeşitleri ve kontrolü açıklanır. ● Doğrultmaç devre tipleri açıklanır. ● Filtre devreleri açıklanır. ● Regüle devreleri açıklanır.\nTransistörlü temel yükselteç ve anahtarlama devrelerini açıklar ve kontrol eder. ● Transistör açıklanır. ● Transistörlerin çalışması açıklanır. ● Transistörlerin katalog bilgisi açıklanır. ● Transistörlerin sağlamlık kontrolü yapılır."
+        },
+        {
+          "theme": "BİYOMEDİKAL TEMEL ELEKTROMEKANİK",
+          "hours": "45",
+          "E": "Biyomedikal sistemlerde kullanılan DC, AC, özel (step ve servo vb.) motorlar\nHidrolik ve pnömatik sistemler",
+          "D": "Biyomedikal sistemlerde kullanılan DC, AC, özel (step ve servo vb.) motorları açıklar, kontrol ve uygulamalarını gerçekleştirir. ● AC motorlar açıklanır. ● DC motorlar açıklanır. ● Step motorlar açıklanır. ● Servo motorlar açıklanır.\nElektromekanik devre elemanlarını, hidrolik pnömatik devre elemanlarını açıklar, kontrol eder ve uygular. ● Pnömatik sistemler açıklanır. ● Elektropnömatik sistemler açıklanır. ● Hidrolik sistemler açıklanır. ● Elektrohidrolik sistemler açıklanır."
+        }
+      ],
+      "hash": "94f48114a594bc0d3cfb22863d7bfdd7c0de9d44028b141e28e849cf64ccd00a",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "BİYO SİNYAL İZLEME VE TAKİP CİHAZLARI ATÖLYESİ 11 DBF",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf11/biyomedikal.rar",
+      "units": [
+        {
+          "theme": "Efor EKG Cihazı ve Arızaları",
+          "hours": "10",
+          "E": "Efor EKG sistemi mekanik aksamları,çalışması, kontrolü ve arıza tespiti",
+          "D": "Efor EKG cihazı sisteminin mekanik aksamlarını, çalışmasını kontrolünü ve arıza tespitini yapar. ● Efor EKG cihazının yapısı incelenir ve çalışma prensibi kontrol edilir. ● Efor EKG cihazının mekanizmalarının bakımı yapılır. ● Efor EKG cihazının arıza tespiti yapılır ve giderilir. ● Efor EKG cihazının kullanımı gerçekleştirir."
+        },
+        {
+          "theme": "Holter Cihazı ve Arızaları",
+          "hours": "10",
+          "E": "Holter cihazının bakımı ve arızaları\nBilgisayar kaydı ve yazılım desteği aparatları",
+          "D": "Holter cihazı sistem özelliklerini ve ölçme sistemlerini ayırt eder. ● Holter cihazının mekanizmaların bakımı yapılır. ● Holter cihazının arıza tespiti yapılır ve giderilir. ● Holter cihazı bakımı yapılır.\nHolter cihazı bilgisayar kaydını açıklar.\nHolter bilgisayar kaydı gerçekleştirilir."
+        },
+        {
+          "theme": "EKT (Elektrokonvülsi f) Cihazı Arızaları",
+          "hours": "20",
+          "E": "EKT (Elektrokonvülsif) cihazı ölçümleri\nEKT (Elektrokonvülsif) cihazı besleme katı arızaları\nEKT (Elektrokonvülsif) cihazı aparatlarındaki rastgele arızalar",
+          "D": "EKT (Elektrokonvülsif) cihaz ölçümlerini yapar.\nEKT (Elektrokonvülsif) cihazı mekanik aksamları açıklanır.\nEKT (Elektrokonvülsif) cihazı kurulumunu yapar.\nEKT (Elektrokonvülsif) cihazı şekli ve yapısı anlatılır.\nEKT (Elektrokonvülsif) cihazı mekanizmalarının bakımı yapılır.\nEKT (Elektrokonvülsif) cihazı besleme kat arızalarını giderir.\nEKT Cihazı besleme katı arızalar tespit edilir ve giderilir.\nEKT (Elektrokonvülsif) cihaz aparatlarındaki rastgele arızalar giderir.\nEKT cihazı rastgele arızalarının tespiti açıklanır ve arıza giderilir.\nEKT Besleme-güç ünitesi ve arızaları tespit edilir ve giderilir.\nAna PCB, LCD ünitesi ve diğer ünite arızaları sıralanır.\nEKT Fonksiyon testleri ve ayarları yapılır."
+        },
+        {
+          "theme": "EKG Montajı",
+          "hours": "10",
+          "E": "EKG cihazının nakli ve kurulumu\nEKG cihazlarının elektriksel güvenlik testlerini yapmak.\nEKG yazıcısı",
+          "D": "EKG cihazının naklini ve kurulumunu yapar.\nEKG cihazının aparatları kontrol edilir.\nEKG cihazlarının kurulumunu yapar.\nTeslim tutanağı hazırlanır.\nEKG cihazlarının elektriksel güvenlik testlerin yaparak gerekli tedbirler alır.\nEKG Cihazı çalıştırır.\nEKG Cihazlarında kaçak akım kontrolü yapılır.\nEş potansiyel topraklama kontrolü yapılır.\nEKG yazıcısını çalıştırır.\nEKG yazıcısında kağıt değişimi yapılır ve test çıktısı alınır."
+        },
+        {
+          "theme": "EKG’yi Kullanıma Hazırlama ve Kullanımı",
+          "hours": "10",
+          "E": "EKG’nin dış birimlerinin kontrolün\nEKG bağlantı, ayar ve sistem bütünlüğü kontrolü\nEKG’nin fonksiyonel testi ve kalibrasyonu ve kullanımı",
+          "D": "EKG’nin dış birimlerinin kontrolünü yapar\nEKG cihazının dış birimler kontrol edilir.\nEKG cihazında kullanılan aparatlar kontrol edilir.\nEKG bağlantı, ayar ve sistem bütünlüğü kontrolünü yapar. ● Hasta kablolarının kullanır. ● Kablo sembolleri ve renklerini açıklar. ● EKG harici ekipmanları kontrol edilir. ● EKG harici elemanlarının bağlantı şekilleri ve iletişim yöntemlerini gerçekleştirir.\nEKG’nin fonksiyonel testini ve kalibrasyonunu yapar ve kullanır. ● EKG fonksiyon testi yapılır ● Manuel ve otomatik fonksiyon kontrolü yapılır. ● EKG simülatörü ile fonksiyon kontrolü açıklanır ve gerçekleştirilir. ● EKG cihazlarında kalibrasyonu yapılan parametreler açıklanır ve kalibrasyon yapılır. ● Kalibrasyon sertifikası hazırlanır."
+        },
+        {
+          "theme": "EKG LCD Ekran, Elektrot ve Rastgele Arızaları",
+          "hours": "5",
+          "E": "EKG cihazı LCD ekran lead ve soket arızaları\nEKG cihazı elektrot ve rastgele arızaları",
+          "D": "EKG cihazı LCD ekran lead ve soket arızalarını giderir. ● LCD ekran sürücü devresinin arızaları tespit edilir ve giderilir.. ● EKG lead ve soket arızaları tespit edilir ve giderilir. ● Arıza bilgi formu hazırlanır.\nEKG cihazı elektrot ve rastgele arızalarını giderir. ● EKG cihazında kullanılan elektrotların arızaları tespit edilir ve giderilir. ● EKG genel arıza çeşitleri tespit edilir ve giderilir. ● EKG ölçüm hataları tespit edilir. ● Arıza bilgi formu hazırlanır."
+        },
+        {
+          "theme": "EKG Besleme, Sinyal İşleme ve Diğer Ünite Arızaları",
+          "hours": "10",
+          "E": "EKG cihazı AC ve DC besleme ünitelerinin arızaları\nElektrokardiyografi ölçüm düzenekleri\nEKG sinyal yükselteç katı arızaları ve diğer ünite arızaları",
+          "D": "EKG cihazı AC ve DC besleme ünitelerinin arızaların giderir. ● Güç ünitesinin birimlerinin kontrolü yapılır ve arızaları giderilir ● Simetrik gerilim kontrolü yapılır ve arızalar giderilir. ● Arıza bilgi formu hazırlanır.\nKalp-dolaşım sisteminin özellikleri ve elektrokardiyografi ölçüm düzeneklerini ayırt eder. ● EKG işaretlerinin parametrelerini ayırt eder. ● Kalp sinyallerini algılama metotları açıklanır.\nEKG sinyal yükselteç katı ve diğer ünite arızaların giderir. ● EKG iç yapısında ve blok diyagramındaki arızalar tespit edilir ve giderilir. ● EKG cihazı yükselteç katındaki arızalar tespit edilir ve giderilir. ● Sağ bacak sürücü devresi ve blok diyagramındaki arızalar tespit edilir ve giderilir. ● Mikroişlemcili EKG düzeni kurulur. ● Arıza bilgi formu hazırlanır."
+        },
+        {
+          "theme": "EKG Bakımı ve Yazıcı Arızaları",
+          "hours": "10",
+          "E": "EKG yazıcı arızaları\nEKG bakımı",
+          "D": "EKG yazıcı arızalarını giderir. ● EKG yazıcı mekaniği ve çalışma arızasını giderir. ● Arıza bilgi formu hazırlanır."
+        },
+        {
+          "theme": "EKG İşaretlerini Değerlendiren Diğer Düzenlerin Arızaları",
+          "hours": "10",
+          "E": "Kardiyotakometre çalışma Sistemi\nFetal EKG arızaları",
+          "D": "Kardiyotakometre çalışma sistemini ayırt eder. ● Kardiyotakometrenin yapısı incelenir.\nFetal EKG arızalarını giderir. ● Fetal Monitör Kurulumu gerçekleştirilir. ● Fetal Monitör Elektriksel Güvenlik kontrolü yapılır. ● Fetal monitör blok yapısı kontrol edilir. ● Kablolu fetal monitör transduser arızaları tespit edilir ve giderilir. ● Kablosuz fetal transduser arızaları tespit edilir ve giderilir. ● Arıza bilgi formu hazırlanır."
+        },
+        {
+          "theme": "HBM Kurulumu ve Kullanımı",
+          "hours": "15",
+          "E": "HBM ile takip edilen parametreler ve özellikleri\nHBM ün yerleşim ve montajı\nHBM elektriksel güvenlik Testleri\nHBM bağlantı, ayar ve sistem bütünlüğü kontrol ile fonksiyon testleri ve kullanımı",
+          "D": "HBM ile takip edilen parametreleri ve özelliklerin ayırt eder. ● HBM ile parametreler takip edilir ● HBM ile takip edilen parametrelerin ölçüm yöntemleri incelenir.\nHBM’nin yerleşim ve montajını yapar. ● HBM’nin elektriksel özellikleri kontro edilir.\nHBM’nin montajı gerçekleştirilir.\nHBM’nin aparatlarının montajı yapılır.\nTeslim tutanağı hazırlanır.\nHBM elektriksel güvenlik testlerin yaparak gerekli tedbirleri alır. ● HBM’ye enerji uygulanır. ● HBM akım kaçağı kontrolü yapılır. ● Eş potansiyelli topraklama kontrolü yapılır.\nHBM bağlantı, ayar ve sistem bütünlüğü kontrolü ile fonksiyon testlerini yapar ve kullanır. ● Hasta ve diğer kablo bağlantıları yapılır. ● HBM fonksiyon testi yapılır. ● HBM ayarları gerçekleştirilir ve cihaz kullanılır."
+        },
+        {
+          "theme": "HBM Giriş Çıkış Üniteleri Arızaları",
+          "hours": "10",
+          "E": "HBM besleme-güç ünitesi arızaları\nHBM ekran-görüntü arızaları\nHBM yazıcı arızaların\nHBM kayıt üniteleri arızaları",
+          "D": "HBM besleme-güç ünitesi arızaların giderir. ● HBM’nin besleme ünitesinin arızalar tespit edilir ve giderilir. ● Besleme devresi birimlerinin çıkış sinyalleri takip edilir. ● Arıza bilgi formu hazırlanır.\nHBM ekran-görüntü arızalarını giderir ● Ekran ve görüntü ayarları yapılır. ● Olası görüntü arızaları tespit edilir ve giderilir. ● Arıza bilgi formu hazırlanır.\nHBM yazıcı arızalarını giderir. ● Cihazlara özel dâhili yazıcı üniteler arızaları tespit edilir ve giderilir. ● Arıza bilgi formu hazırlanır.\nHBM kayıt üniteleri arızalarını giderir. ● HBM kayıt ünitesinin arızaları tespit edilir ve giderilir. ● Arıza bilgi formu hazırlanır."
+        },
+        {
+          "theme": "HBM Bakımı ve Onarımı",
+          "hours": "15",
+          "E": "HBM sistem arızaları\nHBM anahtar, soket ve sensör arızaları",
+          "D": "HBM sistem arızalarını giderir.\nHBM’ün ünite ve birim arızaları tespi edilir ve giderilir.\nArıza bilgi formu hazırlanır.\nHBM anahtar, soket ve sensör arızalarını giderir."
+        },
+        {
+          "theme": "Solunum Ölçüm Cihazları",
+          "hours": "15",
+          "E": "Solunum sistemi özellikleri ve ölçme sistemleri\nSpirometre kurulumu\nSpirometre arızaları\nSpirometre bakım ve kalibrasyonu ve kullanımı",
+          "D": "Solunum sistemi özellikleri ve ölçme sistemlerini ayırt eder.\nSolunum ölçme yöntemleri ayırt edilir\nSpirometre kurulumunu yapar. .\nSpirometrenin montajın gerçekleştirilir.\nTeslim tutanağı hazırlanır.\nSpirometre arızalarını giderir.\nSpirometrenin parçaları listelenir.\nSpirometrenin tipik arızaları tespi edilir ve giderilir.\nArıza bilgi formu hazırlanır.\nSpirometre bakım ve kalibrasyonunu yapar ve kullanır.\nBakım çizelgesi hazırlanır.\nKalibrasyon yapılır.\nFonksiyon testi yapılır.\nKalibrasyon sertifikası hazırlanır.\nCihaz kullanılır."
+        },
+        {
+          "theme": "Timpanometri Cihazı Arızaları",
+          "hours": "15",
+          "E": "Timpanometri cihazı ölçümleri\nTimpanome tri cihazının besleme katı arızaları\nTimpanome tri cihazının rastgele arızalar",
+          "D": "Timpanometri cihazı ölçümlerin yapar. ● Timpanometri cihazı ölçümlerini yapar. ● Timpanometri cihazının mekanizmalarının bakımı yapılır.\nTimpanometri cihazının besleme kat arızalarını giderir. ● Timpanometri cihazının arıza tespiti yapılır. ● Timpanometri cihazının besleme kat arızaları tespit edilir ve giderilir.\nTimpanometri cihazının rastgele arızalarını giderir. ● Timpanometri cihazının rastgele arızaları tespit edilir ve giderilir. Arıza bilgi formu hazırlanır."
+        },
+        {
+          "theme": "Odyometri Cihazlarının Bakımı ve Onarımı",
+          "hours": "15",
+          "E": "İşitme sistemi özellikleri ve ölçme sistemleri.\nOdyometri kurulumu\nOdyometri arızaları\nOdyometri cihazının bakım ve kalibrasyonu ve kullanımı",
+          "D": "İşitme sistemi özelliklerini ve ölçme sistemlerini ayırt eder. ● Odyolojik inceleme yapılır.\nOdyometri kurulumunu yapar. ● Odyometri kurulumu yapar. ● Odyometrik testlerin uygulanma yöntemleri gerçekleştirilir. ● Teslim tutanağı hazırlanır.\nOdyometri arızalarını giderir. ● Odyometri cihazının parçaları listelenir. ● Odyometrinin tipik arızaları tespit edilir ve giderilir. ● Arıza bilgi formu hazırlanır.\nOdyometri cihazının bakım ve kalibrasyonunu yapar ve kullanır. ● Cihaz bakımı yapılır. ● Bakım çizelgesi hazırlanır. ● Kalibrasyonun gerekliliği ve çeşitler açıklanır. ● Fonksiyon testi yapılır. ● Kalibrasyon sertifikası hazırlanır."
+        }
+      ],
+      "hash": "364ef65ea2b2dcfadda4b21a935cc49d7d08ef9ac86600788673adf860a1aa96",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    }
+  ]
+}

@@ -1,0 +1,817 @@
+{
+  "schema": 1,
+  "version": 1,
+  "area": "Halkla İlişkiler",
+  "courses": [
+    {
+      "name": "TEMEL BİLGİ TEKNOLOJİLERİ 9",
+      "model": "maarif",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9/halklailiskiler.rar",
+      "units": [
+        {
+          "theme": "Temel Donanım ve Yazılım Bileşenleri",
+          "hours": "24",
+          "D": "Temel dona- nım ve yazılım bileşenlerini ayırt edebilme",
+          "E": "Temel Donanım Bileşenleri Yazılım Bileşenleri Donanım ve Yazılım Bileşenlerini Sınıflandırma",
+          "steps": "Bilgisayarın donanım ve yazılım bileşenleri hakkında bilgilendirici kitapçık hazırlamak Farklı donanım ve yazılım bileşenlerini, özelliklerine göre dijital bir karşılaştırma tablosu ile göstermek",
+          "values": "D17.2",
+          "literacy": "OB1"
+        },
+        {
+          "theme": "Dosya Yönetimi ve Temel İşletim Sistemi İşlemleri",
+          "hours": "24",
+          "D": "Dosya yönetimi ve temel işletim sistemi işlemle- rini yapabilme",
+          "E": "İşletim Sistemlerinin Temel Görevleri Klasör ve Dosya Oluşturma Dosya İşlemleri Dosya Açma",
+          "steps": "Proje dosyalarım klasörü oluşturmak ve dosyaları yönetmek Dosya ve klasörlerin özelliklerini inceleyerek erişim izinlerini değiştirmek ve dosya boyutlarını kontrol etmek",
+          "skills": "SDB1.2",
+          "values": "D17.2",
+          "literacy": "OB2"
+        },
+        {
+          "theme": "Kelime İşlemci Programı",
+          "hours": "24",
+          "D": "Kelime işlemci programını kullanabilme",
+          "E": "Kelime İşlemci Programının Kullanımı Kelime İşlemci Programı ve Programı Oluşturan Temel Unsurlar Metin Biçimlendirme İşlemleri",
+          "steps": "Teknolojinin insan hayatındaki rolü konusunda bir metin yazmak ve metni kelime işlemci programının unsurlarını kullanarak biçimlendirmek Öz geçmiş taslağı hazırlamak ve bu taslakta biçimsel düzenlemeler yapmak",
+          "values": "D17.2",
+          "literacy": "OB1, OB2"
+        },
+        {
+          "theme": "Elektronik Tablolama Programı",
+          "hours": "24",
+          "D": "Elektronik tablolama programını kullanabilme",
+          "E": "Elektronik Tablolama Programının Kullanımı Temel Dosya İşlemleri Hücrelerde Veri Girişi ve Biçimlendirme İşlemleri Temel Aritmetik İşlemler Veri Grafikleri Yazdırma İşlemleri",
+          "steps": "Aylık harcama ve birikim takibi için elektronik tablo hazırlamak ve bu tabloyu yazdırmak Günlük ders çalışma takvimi hazırlamak",
+          "skills": "SDB1.2",
+          "values": "D17.2",
+          "literacy": "OB2, OB7"
+        },
+        {
+          "theme": "Sunum Hazırlama Programı",
+          "hours": "24",
+          "D": "Sunum hazırlama programını kullanabilme",
+          "E": "Sunum Programının Kullanımı Slayt Oluşturma Sunum Programında Slayt Düzenleme Geçiş ve Animasyon Efektleri Sunum Gerçek- leştirme Yazdırma İşlemleri",
+          "steps": "“Geri Dönüşüm ve Sürdürülebilirliğin Önemi” konulu sunum hazırlamak “Bilinçli Tüketici Olmanın Önemi” konulu sunum hazırlamak",
+          "skills": "SDB1.2",
+          "values": "D17.3",
+          "literacy": "OB1, OB2, OB7"
+        },
+        {
+          "theme": "Dijital Güvenlik",
+          "hours": "24",
+          "D": "Dijital güvenliği açıklayabilme",
+          "E": "Dijital Kimlik Güvenliği Zararlı Yazılımlar Dijital Ortamları Bilinçli ve Güvenli Kullanma Sosyal Medya Kullanımında Alınması Gereken Güvenlik Önlemleri E-alışveriş İle İlgili Güvenlik Önlemleri",
+          "steps": "“Güvenli İnternet Kullanımı” konulu slayt hazırlamak “Dijital Ayak İzi” konulu farkındalık afişi hazırlamak",
+          "values": "D8.2, D17.2",
+          "literacy": "OB2"
+        }
+      ],
+      "hash": "79537d8327a0318f37e26f4accf926d301c412c2adf0ba8115f356c67d9a627e",
+      "formDate": "07.09.2026",
+      "grade": "9",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/TEMEL BİLGİ TEKNOLOJİLERİ 9 (SOSYAL HİZMETLER).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "TEMEL İLETİŞİM 9",
+      "model": "maarif",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9/halklailiskiler.rar",
+      "units": [
+        {
+          "theme": "Temel İletişim Bilgileri",
+          "hours": "21",
+          "D": "Temel iletişim bilgilerini açıklayabilme",
+          "E": "İletişimin Önemi İletişim Süreci",
+          "steps": "İletişim teknolojilerinin iletişim sürecini nasıl etkilediğini gösteren görseller hazırlamak İletişim sürecinde yer alan ögelerle ilgili dosya hazırlamak",
+          "skills": "SDB2.1, SDB2.2",
+          "literacy": "OB2, OB8"
+        },
+        {
+          "theme": "İletişim Türleri",
+          "hours": "27",
+          "D": "Türlerine uygun iletişim kurabilme",
+          "E": "Kullanılan Araca Uygun İletişim Türleri Katılımcı Sayısına Uygun İletişim Türleri",
+          "steps": "Toplumsal farkındalık yaratacak bir konu ile ilgili kullanılan bir afiş hazırlayarak sunmak",
+          "skills": "SDB2.1, SDB2.2"
+        },
+        {
+          "theme": "Etkili İletişim",
+          "hours": "33",
+          "D": "Etkili iletişim kurabilme",
+          "E": "Etkin Dinleme Empati Drama İkna Teknikleri İletişim Engelleri",
+          "values": "D14.1",
+          "literacy": "OB2"
+        },
+        {
+          "theme": "Kişisel Gelişim",
+          "hours": "27",
+          "D": "Kişisel gelişim sürecini planlayabilme",
+          "E": "Kişisel Gelişimin Temel Boyutları Kişisel Gelişim Planı",
+          "steps": "İkili eşleşerek etkin dinlemenin önemi ile ilgili uygulamalar yapmak. Empati yoksunluğunun doğurabileceği sonuçlara dair drama çalışması yapmak İkna tekniklerinin kullanımı ile ilgili canlandırmalar yapmak İletişim engellerini aşma yöntemleri ile ilgili drama çalışması yapmak",
+          "skills": "SDB2.1, SDB2.2, SDB2.3",
+          "values": "D14.1"
+        }
+      ],
+      "hash": "6b8966874c6b7804e1574474a893c2ee6852b0fb7cecd19fde017db3f4067ff2",
+      "formDate": "07.09.2026",
+      "grade": "9",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/TEMEL İLETİŞİM 9 (HALKLA İLİŞKİLER ALANI).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "YAZILI VE SÖZLÜ ANLATIM 9",
+      "model": "maarif",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9/halklailiskiler.rar",
+      "units": [
+        {
+          "theme": "Yazılı Anlatım",
+          "hours": "27",
+          "D": "Yazılı anlatım yapabilme",
+          "E": "Yazılı Anlatımın Temel Yapısı ve Önemi Resmî Olmayan (İnformal) Yazılar Resmî (Formal) Yazılar",
+          "steps": "Belirli bir tema çerçevesinde kurumsal blog yazısı yazmak Halkla ilişkilerde kullanılan yaratıcı yazıları yazmak Halkla ilişkilerde kullanılan resmi yazı türlerinden birisi olan basın bülteni türünde yazı yazmak",
+          "skills": "SDB2.1",
+          "values": "D3.2, D3.3",
+          "literacy": "OB2"
+        },
+        {
+          "theme": "Diksiyon",
+          "hours": "30",
+          "D": "Diksiyon kurallarını uygulayabilme",
+          "E": "Sesi Doğru ve Etkili Kullanma Boğumlama (Artikülasyon) Konuşmayı Anlamlı Kılan Ögeler Türkçenin Doğru ve Etkili Kullanımı",
+          "steps": "Diyafram nefesi alabilmek için nefes egzersizleri yapmak Farklı türlerdeki metinleri diksiyon kurallarına uygun olarak seslendirmek Dudak, çene ve dil kaslarını çalıştıran egzersizler yapmak Harfleri ve belirli kelime grubunu diksiyon kurallarına uygun olarak seslendirmek Türkçedeki zor seslerin doğru söylenişi ile ilgili seslendirme çalışmaları yapmak Farklı zorluk seviyelerinde tekerleme çalışmaları yapmak Nefes kontrolü, tonlama, vurgulama, duraklama tekniklerine dikkat ederek konuşma, haber metni, şiir gibi metinleri seslendirmek Türkçede sıkça yanlış telaffuz edilen kelimeleri doğru telaffuz etmek",
+          "skills": "SDB2.1",
+          "values": "D3.3, D3.4",
+          "literacy": "OB2"
+        },
+        {
+          "theme": "Sözlü Anlatım",
+          "hours": "27",
+          "D": "Sözlü anlatım yapabilme",
+          "E": "Etkili Okuma Hazırlıklı Konuşma Hazırlıksız Konuşma",
+          "steps": "Bir tiyatro metni üzerinde sesli ve sessiz okuma yapmak Belirlenecek bir konuyla ilgili hazırlıklı konuşma yapmak Bir kriz anı planlayarak hazırlıksız kriz açıklaması yapmak",
+          "values": "D3.3",
+          "literacy": "OB2"
+        },
+        {
+          "theme": "Sunum",
+          "hours": "24",
+          "D": "Sunum yapabilme",
+          "E": "Sunumu Planlama Sunum Uygulamaları",
+          "steps": "Aşamalarına uygun sunum planlaması yapmak Halkla ilişkilerdeki sunum türlerine uygun olarak diksiyon ve beden dili kullanımına dikkat ederek farklı ortamlarda (kamera karşısında, sahnede, çevrimiçi ortamlarda vb.) sunum yapmak Sunum sonrasında sunum değerlendirme raporu hazırlamak",
+          "skills": "SDB2.1",
+          "values": "D3.2, D3.3",
+          "literacy": "OB2"
+        }
+      ],
+      "hash": "1e44698f3061ee7d0281f5afa645da370f5a49fd9b096a6553a1c689a253ce34",
+      "formDate": "07.09.2026",
+      "grade": "9",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/YAZILI VE SÖZLÜ ANLATIM 9 (HALKLA İLİŞKİLER).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "halkla ilişkiler ve medya 10 dbf",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/halklailiskiler.rar",
+      "units": [
+        {
+          "theme": "Medya Okuryazarlığı",
+          "hours": "36",
+          "E": "Geleneksel Medyayı anlamak\nDijital Medyayı anlamak\nMedya okuryazarlığında analiz\nMedya Okuryazarlığında Sentez\nMedyayı Kavramak",
+          "D": "Geleneksel medya araçlarında veri taraması yapar.\nDijital medya araçlarında veri taraması yapar.\nMedya araçlarında topladığı verileri analiz eder.\nMedya araçlarından topladığı verileri sentez eder.\nMedya araçlarından enformasyon raporu hazırlar."
+        },
+        {
+          "theme": "Halkla İlişkilerde Medya Analizi",
+          "hours": "72",
+          "E": "Hedef Kitle ve Kurum ile İlgili Haber Toplamak\nHedef Kitle ve Kurum ile İlgili Haber Verilerinin Analizi\nKurum ile İlgili Medya Takip Raporu\nKurum ile İlgili Haber ve Bülten Yazmak",
+          "D": "Hedef kitle ve kurum ile ilgili haber toplar.\nHedef kitle ve kurum ile ilgili haber verilerini analiz eder."
+        },
+        {
+          "theme": "Halkla İlişkilerde Medya Araçları",
+          "hours": "36",
+          "E": "Halkla İlişkiler Çalışmalarında Geleneksel Medya Araçları\nHalkla İlişkiler Çalışmalarında Dijital Medya Araçları",
+          "D": "Halkla ilişkiler çalışmalarında geleneksel medya araçlarını kullanır.\nHalkla ilişkiler çalışmalarında dijital medya araçlarını kullanır."
+        }
+      ],
+      "hash": "9467a83256dee0357c26fef50019a32f0a64ceca9817d1114e31217c15beed4d",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "halkla ilişkiler ve meslek uygulamaları 10 dbf",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/halklailiskiler.rar",
+      "units": [
+        {
+          "theme": "Halkla İlişkiler ve Diğer Disiplinlerle İlişkisi",
+          "hours": "14",
+          "E": "Halkla ilişkiler kavramı\nHalkla ilişkiler ve reklam\nHalkla ilişkiler ve propaganda\nHalkla ilişkiler ve Lobicilik\nHalkla ilişkiler ve pazarlama",
+          "D": "Halkla ilişkiler kavramını, diğer disiplinlerle ilişkisini açıklar.\nHalkla ilişkiler ve reklam ilişkisini inceler.\nPropaganda ve halkla ilişkileri karşılaştırır.\nHalkla ilişkiler ve lobicilik ilişkisini inceler.\nPazarlama ve halkla ilişkiler kavramı arasındaki farkları sıralar."
+        },
+        {
+          "theme": "Halkla İlişkiler Yaklaşımları",
+          "hours": "14",
+          "E": "Proaktif İletişim Planı\nReaktif İletişim Planı",
+          "D": "Halkla ilişkiler uygulamalarında proaktif iletişim yaklaşımını uygular.\nHalkla ilişkiler uygulamalarında reaktif iletişim yaklaşımını uygular."
+        },
+        {
+          "theme": "Organizasyon ve Çeşitleri",
+          "hours": "44",
+          "E": "Organizasyon Kavramları\nOrganizasyon Hizmet Alanları\nOrganizasyonda Mekân Tasarımı\nOrganizasyon Düzenleme",
+          "D": "Organizasyon ile ilgili kavramları açıklar.\nOrganizasyon hizmet alanlarını açıklar."
+        },
+        {
+          "theme": "Halkla İlişkiler Faaliyetleri",
+          "hours": "42",
+          "E": "Sponsorluk\nBasınla İlişkiler\nKurumsal İtibarın Korunması",
+          "D": "Seçilen sponsorluk alanına göre sponsorluk faaliyetinin yürütülmesine yardımcı olur.\nBasın kuruluşları ile işbirliği geliştirecek materyal ve etkinlikleri tasarlar.\nDüz Piramit, Kare, Dikdörtgen, Serbest, vb.) örnek bir haber metni üzerinde uygulatılır.\nKurumsal itibarın oluşturulması ve koruma yöntemlerini sıralar."
+        },
+        {
+          "theme": "Kurum İçi Halkla İlişkiler",
+          "hours": "56",
+          "E": "Kurum İçi Halkla İlişkiler Kavramı\nKurum İçi Halkla İlişkiler Araçları ve Ortamları\nKurum İçi Halkla İlişkilerde Yazılı İletişim Araçları\nKurum İçi Halkla İlişkilerde İşletme Gazetesi/ Dergisi\nGörüşme Yöntemleri\nKurum İçi Halkla İlişkilerde Toplantılar",
+          "D": "Kurum içi halkla ilişkileri açıklar.\nKurum içi halkla ilişkiler araçlarını açıklar.\nKurum içi yazılar yazar.\nİşletme gazetesi/dergisi hazırlamanın aşamalarını açıklar.\nGörüşme yöntemlerini kullanarak görüşme yapar."
+        },
+        {
+          "theme": "Tanıtım Kampanyaları",
+          "hours": "46",
+          "E": "Halkla İlişkiler ve Tanıtım\nTanıtım Türleri\nTanıtım Materyalleri Belirleme\nMarka Tanıtım Kampanyası Hazırlama\nEtkinliklerde Marka Tanıtımı Yapma\nTanıtım faaliyet raporunun hazırlanması",
+          "D": "Halkla ilişkiler ve tanıtım ilişkisini inceler.\nTanıtım türlerini sınıflandırır.\nTanıtım materyallerini seçer.\nTanıtım kampanyasının araştırma, planlama, uygulama ve değerlendirme sürecini açıklar."
+        },
+        {
+          "theme": "Halkla İlişkilerde Kampanya",
+          "hours": "36",
+          "E": "Araştırma\nHalkla ilişkiler Kampanya Planı\nKampanya Uygulama\nKampanya Değerlendirmesi",
+          "D": "Kampanyanın araştırma aşamasında hedef kitleyi seçer.\nHalkla ilişkiler kampanyası planını hazırlar.\nKampanyanın uygulama sürecinde görev alır."
+        }
+      ],
+      "hash": "1b7266cd4961b22499ed6196f68a5e72eb833c19a59d8d583737b246bcb77692",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "mesleki hukuk 10 dbf",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/halklailiskiler.rar",
+      "units": [
+        {
+          "theme": "Temel Hukuk Bilgileri",
+          "hours": "28",
+          "E": "Toplumsal Düzen Kuralları\nTemel Hukuk Kavramları ve Kaynakları",
+          "D": "Birey olarak yaşadığı toplumsal hayat içerisinde düzen kurallarını açıklar.\nHukuk, temel hukuk kavramlarını ve hukukun kaynaklarını açıklar."
+        },
+        {
+          "theme": "Anayasal Hak ve Sorumluluklar",
+          "hours": "16",
+          "E": "Anayasanın Temel İlkeleri\nKişinin Anayasal Hak ve Sorumlulukları",
+          "D": "Türkiye Cumhuriyeti Anayasasının temel ilkelerini açıklar.\nVatandaş olarak anayasal hak ve sorumluluklarını sıralar."
+        },
+        {
+          "theme": "Halkla İlişkiler Etik Yasaları ve Sorumlulukları",
+          "hours": "28",
+          "E": "Halkla ilişkiler Etiği ve Standartları\nHalkla İlişkilerde Uluslararası Meslek Kuruluşları ve Yasaları\nHalkla İlişkiler Meslek ilkeleri ve Disiplin Yönetmeliği\nHalkla İlişkilerde Mesleki Sorumluluklar",
+          "D": "Halkla ilişkiler mesleğinin ve elemanının etik standartlarını açıklar.\nHalkla ilişkilerle ilgili uluslararası meslek kuruluşlarını ve yasalarını sıralar.\nUlusal halkla ilişkilerin meslek ilkelerini ve disiplin yönetmeliğini açıklar.\nHalkla ilişkiler öğrencisi ya da elemanı olarak mesleki sorumluluklarını yerine getirir."
+        }
+      ],
+      "hash": "b976b9d8d936f8cdff76fed30590d77b54d20cfc64f2690a4800872c04634190",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "Halkla İlişkiler ve Reklam 11 dbf",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/halklailiskiler.rar",
+      "units": [
+        {
+          "theme": "Reklam Süreci",
+          "hours": "14",
+          "E": "Reklam Kavramı\nReklam Türleri",
+          "D": "Ulusal ve uluslararası meslek ilkelerine uygun olarak reklam sürecini açıklar.\nReklam ile ilgili kavramlar ve bu kavramların önemleri verilir.\nReklamın özellikleri ve işlevleri verilir.\nReklamın amaçları verilir.\nReklam sürecinin işleyiş modellerinden olan hiyerarşi modellerinin açıklanması sağlanır.\nGünümüz reklamının işleyiş sürecinde yenilikçi reklam modellerinin giriş düzeyinde tanınması sağlanır.\nReklam türleri ile ilgili literatür taraması yaparak reklam türlerini sınıflandırır.\nReklamın reklam verenlere göre sınıflandırılması sağlanır.\nReklamın amacına göre sınıflandırılması sağlanır.\nReklamın mesaj içeriğine göre sınıflandırılması sağlanır.\nReklamın coğrafi alana göre sınıflandırılması sağlanır.\nReklamın ürün yerleştirmeye göre sınıflandırılması sağlanır.\nReklamın yayımlandığı ortama göre sınıflandırılması sağlanır.\nReklam türleri ile ilgili dijital ortamda sunum yapılması sağlanır."
+        },
+        {
+          "theme": "Reklam Ortamları",
+          "hours": "42",
+          "E": "Basılı Reklamlar\nGörsel ve İşitsel Medyada Reklam\nDiğer Reklam Ortamları",
+          "D": "Meslek ilkelerine uygun olarak basılı reklamları kullanır.\nBasılı reklam ortamları ile ilgili kavramlar ve bu ortamların özellikleri verilir.\nBasılı reklam ortamlarının avantaj ve dezavantajları ile ilgili sunum yapılması sağlanır.\nGazete ve dergi reklamı materyallerinin derlenerek paylaşılması sağlanır.\nDoğrudan postalama (el ilanı, broşür, katalog) reklamı örneklerinin derlenerek paylaşılması sağlanır.\nDoğrudan postalama reklamlarının hazırlanması sağlanır.\nMeslek ilkelerine uygun olarak görsel, işitsel medyada reklam aşamalarını sıralar.\nGörsel, işitsel reklam ortamları ile ilgili kavramlar ve bu ortamların özellikleri verilir.\nGörsel ve işitsel basında kullanılan reklam türlerinin listelenmesi sağlanır.\nGörsel, işitsel reklam ortamlarının avantaj ve dezavantajlarının karşılaştırılması ile ilgili sunum yapılması sağlanır.\nRadyo reklamı örneklerinin derlenerek paylaşılması sağlanır.\nTV reklamı örneklerinin derlenerek paylaşılması sağlanır.\nSinema reklamı örneklerinin derlenerek paylaşılması sağlanır."
+        },
+        {
+          "theme": "Reklamcılıkta Araştırma",
+          "hours": "21",
+          "E": "Tüketici analizi\nPazar Analizi\nMal Analizi",
+          "D": "Ulusal ve uluslararası meslek ilkelerine uygun olarak tüketici analiz kurallarını sıralar.\nTüketici ile ilgili kavramlar verilir.\nTüketici davranışları ve tüketici davranışlarının özellikleri verilir.\nTüketicinin satın alma davranışını etkileyen faktörlerin açıklanması sağlanır\nTüketicinin satın almaya karar verme sürecinin açıklanması sağlanır.\nPazar analizi dosyası hazırlar.\nPazar ve pazar türleri ile ilgili kavramlar verilir. .\nPazar türlerinin şema ile gösterilmesi sağlanır.\nPazar bölümlendirmesi ile ilgili kavramlar verilir.\nHedef pazar ile ilgili kavramlar verilir.\nPazar seçimi ile ilgili dikkat edilmesi gereken unsurlar verilir.\nUlusal ve uluslararası meslek ilkelerine uygun olarak mal analizi yapar.\nMal ile ilgili kavramlar ve ürün kavramı verilir.\nÜrün çeşitlerinin açıklanması sağlanır.\nÜrün seçimini etkileyen ürünün soyut ve somut özelliklerinin açıklanması sağlanır.\nÜrün yaşam dönemleri verilir."
+        },
+        {
+          "theme": "Reklamcılıkta Planlama ve Değerlendirme",
+          "hours": "35",
+          "E": "Yazılı Basında Reklam Mesajı\nYazılı Basında Reklam Metni\nYazılı Basında Başlık ve Slogan\nYazılı Basında Marka, Logo ve Amblem Belirleme\nYazılı Basın Reklamlarında Görsel, Renk ve Tipografik Ögeler\nReklamda Layout Oluşturma",
+          "D": "Yazılı basında mesajı belirleme sürecini açıklar.\nYazılı basında yenilik ile ilgili ifadeler açıklanır. Türk tarihinden yenilik çalışmalarına örnekler verilir.\nYenilikçi kişilik özellikleri tanıtılarak kendindeki yenilikçilik potansiyelinin fark edilmesi sağlanır.\nTürkiye’de farklı sektörlerde öne çıkmış yenilikçi kişilerle ilgili sunum yoluyla örnek verilmesi istenir.\nReklam ajanslarında yeniliklerin ortaya çıkabilmesi için yenilikçi kişilerin çalışma ortamlarının nasıl olması gerektiği bilgisi verilir.\nReklam ajanslarında yenilikçi faaliyetler, yenilikçi bölüm, bu bölümde çalışanlar ve bu bölüm çalışanlarının yaptıkları işlerin bilgisi verilir.\nYenilikçi reklamın özellikleri, hedefleri verilerek yazılı basın reklamlarının başarısının değerlendirilmesi sağlanır.\nReklam mesajı hazırlama süreci öncesi hedef kitle, ürün, reklam stratejisi ile ilgili temel bilgilere gözlem ve araştırma yapılarak sahip olunması sağlanır.\nReklam mesajının özellikleri verilerek örnek reklamların mesajlarının taşıdığı özellikler bakımından incelenmesi istenir.\nReklam mesajı oluşturmada uygun yöntemler kullanılarak seçilen ürüne, reklam stratejisine, mecraya uygun mesajlar hazırlanması sağlanır.\nYazılı basında reklam metni yazım sürecini açıklar.\nReklam metni ile ilgili kavramlar ve bu kavramların özellikleri verilir.\nReklam metninin özellikleri verilir.\nReklam metni türlerinin şema ve örneklerle panoda sergilenmesi sağlanır.\nSeçilen ürüne, stratejiye, mesaja, başlıklara ve mecraya uygun, amacına yönelik reklam metninin hazırlanması sağlanır."
+        },
+        {
+          "theme": "Yazılı Basında Yenilikçi Faaliyetler",
+          "hours": "56",
+          "E": "Görsel ve İşitsel Medyada Reklam Senaryosu\nGörsel ve İşitsel Medyada Storyboard Çalışmaları\nGörsel ve İşitsel Medyada Reklam Yapımı\nPost Yapım Süreci",
+          "D": "Reklamda senaryo yazım sürecini açıklar.\nReklam senaryosu (metni) ile ilgili kavramlar ve bu kavramların özellikleri açıklanır.\nReklam senaryosu türleri üzerinde durulur.\nReklam senaryosu yazımında uyulması gereken kurallar üzerinde durulur.\nReklamın amacına uygun senaryo türünün seçilmesi sağlanır.\nReklam senaryosu taslağı yazılması sağlanır.\nStoryboard çalışma sürecini açıklar.\nStoryboard (görsel senaryo taslağı) ile ilgili kavramlar ve bu kavramların özellikleri üzerinde durulur.\nStoryboard uygulamalarının (örnekler) incelenmesi sağlanır.\nStoryboard çizim süreci açıklanır.\nStoryboard çizim süreci ile ilgili görsel sunum hazırlanması sağlanır.\nSeçilen ürün, hizmet ve hedef kitleye uygun storyboard hazırlanması sağlanır.\nStoryboard değerlendirme süreci ile ilgili gözlemlerin paylaşılması sağlanır.\nShootingboard (şutingbord) ile ilgili kavramların açıklanması sağlanır.\nShootingboard hazırlama süreci ile ilgili uygulama yapılması sağlanır.\nYeni fikirler üretirken öz güvenli olmanın önemi ile ilgili uygulama yapılması sağlanır.\nCasting çalışmalarını sıralar.\nCasting (rol dağılımı) ile ilgili kavramlar açıklanır.\nCasting ve casting kuruluşlarının özellikleri üzerinde durulur.\nReklam senaryosunun amacına uygun oyuncu seçimi; teknik yapımda (prodüksiyon) renk, mekân ve dekor"
+        },
+        {
+          "theme": "Görsel/İşitsel Medyada Yenilikçi Faaliyetler",
+          "hours": "84",
+          "E": "Görsel/İşitsel Medyada Yenilikçi Faaliyetler",
+          "D": "Görsel/İşitsel Medyada Yenilikçi Faaliyetler"
+        }
+      ],
+      "hash": "922659f0865d8ed1bfa64beb4f7bbe60abf8de8dd4daaff14f4e62de387fa5c7",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "Halkla İlişkilerde Bütünleşik Pazarlama İletişimi Dersi 11 dbf",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/halklailiskiler.rar",
+      "units": [
+        {
+          "theme": "Modern Pazarlama",
+          "hours": "24",
+          "E": "Modern Pazarlamanın Temelleri\nPazarlamada 4P\nPazarlamada 4C\nDoğrudan Pazarlama",
+          "D": "Modern pazarlamanın temellerini açıklar.\nPazarlamanın temel kavramları açıklanır.\nPazarlamanın gelişim süreci hakkında bilgi verilir.\nTüketici davranışlarını etkileyen sosyolojik ve kültürel etmenler açıklanır.\nTüketicinin davranışlarını etkileyen psikolojik etmenler açıklanır.\nTüketicinin davranışlarını etkileyen kişisel etmenler açıklanır.\nPazarlamanın ögesi olan 4P kavramını açıklar.\nPazarlama karması olarak ürünün önemi açıklanır.\nPazarlama karması olarak fiyatın önemi açıklanır.\nPazarlama karması olarak dağıtımın önemi açıklanır.\nPazarlama karması olarak tutundurmanın önemi açıklanır.\nTutundurma sürecinde halkla ilişkiler ve reklamın önemine değinilir.\nPazarlamanın ögesi olan 4C kavramını açıklar.\nPazarlamanın yeni karması olan tüketici değeri konusu açıklanır.\nTüketici sorunlarına çözüm geliştirmenin önemi anlatılır.\nPazarlamanın yeni karması olan tüketici maliyeti konusu açıklanır.\nPiyasaya sunulan ürünün fiyatlandırmasının müşteriye göre yapılmasının önemi açıklanır.\nPazarlamanın yeni karması olan tüketiciye uygunluk (kolaylık) konusu açıklanır.\nTüketicinin bir ürüne en uygun koşullarda erişmesinin önemi açıklanır.\nPazarlamanın yeni karması olan tüketici iletişimi konusu açıklanır.\nÜrünün tüketiciye doğru ve uygun şekilde anlatılması konusu açıklanır.\nDoğrudan pazarlama kavramını açıklar.\nDoğrudan pazarlamanın tanımı ve önemi anlatılır.\nDoğrudan pazarlama yöntemleri açıklanır.\nGünümüzde aktif olan doğrudan pazarlama tekniklerinin örnekleri verilir."
+        },
+        {
+          "theme": "Pazarlama ve İletişim",
+          "hours": "18",
+          "E": "Pazarlama ve İletişim\nPazarlama ve Geleneksel Medya Araçları\nPazarlama ve Dijital Medya Araçları",
+          "D": "Pazarlama ve iletişim arasındaki ilişkiyi belirtir.\nPazarlama için iletişimin önemini anlatılır.\nÜrün veya hizmet pazarlaması yapılırken kullanılan iletişim araçları sıralanır.\nÜrün veya hizmet pazarlaması yapılırken iletişim araçlarını kullanmanın avantajları açıklanır.\nPazarlama karmasında geleneksel medyanın rolünü açıklar.\nÜrün pazarlamasında TV, radyo, gazete ve derginin önemi anlatılır.\nPazarlama karmasında geleneksel medyanın avantajları açıklanır.\nPazarlama karmasında geleneksel medyanın dezavantajları açıklanır.\nPazarlama karmasında dijital medya araçlarının önemini açıklar.\nPazarlama karmasında sosyal medya ve web sitelerinin önemi açıklanır.\nDijital medya araçlarının pazarlama karmasındaki avantajlarını ve dezavantajlarını karşılaştırır.\nPazarlama 4.0 kavramı açıklanır."
+        },
+        {
+          "theme": "Bütünleşik Pazarlama İletişimi",
+          "hours": "30",
+          "E": "Pazarlama ve Halkla İlişkiler\nPazarlama ve Reklam\nPazarlama ve Sponsorluk\nOnline ve Offline Pazarlama\nMarka Yönetimi",
+          "D": "Pazarlama ve halkla ilişkiler ilişkisini açıklar.\nPazarlamada halkla ilişkiler kavramı tanımlanır.\nPazarlamada halkla ilişkilerin önemi açıklanır.\nHalkla ilişkilerin pazarlamanın hangi aşamasında yer aldığı anlatılır.\nPazarlama yönlü halkla ilişkiler stratejileri açıklanır\nPazarlama ve reklam ilişkisini açıklar.\nPazarlamada reklam kavramı tanımlanır.\nPazarlamada reklamın önemi açıklanır.\nReklam aracının pazarlamanın hangi aşamasında yer aldığı anlatılır.\nPazarlamada reklam kampanyası yönetimi açıklanır.\nPazarlama ve sponsorluk ilişkisini açıklar.\nSponsorluk kavramının pazarlama için önemi açıklanır.\nOnline ve offline pazarlama kavramlarını açıklar.\nOnline pazarlamanın tanımı ve önemi verilir.\nOnline pazarlama araçları anlatılır.\nOffline pazarlamanın tanımı ve önemi verilir.\nOnline pazarlama araçları anlatılır.\nE-ticaret tanımı ve önemi verilir.\nE-ticaret çeşitleri anlatılır.\nPazarlamada marka yönetimi sürecini açıklar.\nPazarlama sürecinde marka yönetimi kavramı açıklanır.\nMarka kimliği oluşturmanın pazarlama için önemi anlatılır.\nMarka imajı oluşturmanın pazarlama için önemi anlatılır.\nMarka değeri oluşturmanın pazarlama için önemi anlatılır.\nMarka sadakati oluşturmanın pazarlama için önemi anlatılır."
+        }
+      ],
+      "hash": "57fd8d6279db4ca7be8dae0ef7e69a88f5824be4854defee25cbf030a4cbf432",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "Seçmeli_Anketörlük 11-12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/halklailiskiler.rar",
+      "units": [
+        {
+          "theme": "Kamuoyu",
+          "hours": "28",
+          "E": "Kamuoyu kavramı\nKamuoyunun önemi ve özellikleri\nKamuoyunu oluşturan kaynaklar",
+          "D": "Kamuoyu kavramını açıklar\nKamuoyu ile ilgili kavramlar açıklanır\nHalkla ilişkilerde kamuoyu araştırmalarının kullanılma nedenlerini ve alanlarını açıklar\nKamuoyunun önemi ve özelliklerini sıralar\nKamuoyunun özellikleri sıralanır\nKamuoyunun belirlenmesinin halkla ilişkiler çalışmalarında ne gibi önemi olduğu açıklanır\nKamuoyunun özellikleri listelenir\nKamuoyunu oluşturan kaynakları sıralar\nKamuoyunu oluşturan kaynaklar ile ilgili kavramları açıklamaları sağlanır.\nKamuoyunu belirleyen araçlar listelenir.\nKamuoyu kaynaklarının çeşitleri sıralatılır\nKamuoyunu belirleyen kişisel araçların neler olduğu açıklatılır.\nKamuoyu oluşturmada sosyal medyada kullanılan araçlar açıklatılır."
+        },
+        {
+          "theme": "Piyasa ve Pazar",
+          "hours": "20",
+          "E": "Piyasa ve pazar\nPiyasa ve piyasa araştırma alanları",
+          "D": "Piyasa ve pazar kavramını açıklar\nPiyasa ile ilgili kavramlar açıklanır\nPiyasa araştırması ile ilgili temel kavramların sıralaması yaptırılır\nPiyasa çeşitlerini sıralatılır\nPazar kavramı açıklatılır\nPazar çeşitleri listelettirilir\nTüketicinin özelliklerini sıralaması sağlanır\nPiyasa ve pazar araştırma alanlarını açıklar\nPazar araştırması çeşitlerini sıralar.\nPiyasa araştırma alanlarını listeler.\nPazarlama yöntemleri sıralar."
+        },
+        {
+          "theme": "Araştırma planı hazırlama",
+          "hours": "24",
+          "E": "Araştırmanın tanımı\nAraştırma yapılacak alanlar\nEvren ve örneklem\nAraştırma planı",
+          "D": "Araştırma planı hazırlanırken yapılacakları açıklar.\nAraştırmanın tanımı yapılır\nAraştırmanın önemi açıklatılır\nAraştırma çeşitleri sıralanır\nVarsayım ile ilgili kavramlar açıklanır.\nAraştırmada varsayımın özellikleri sıralanır.\nAraştırma yapılacak alanı seçer\nAraştırma türünü seçerken belirlenen değişkenleri sıralatılır.\nAraştırma türleri listelenir.\nEvren ve örneklem hazırlanılışı ile ilgili yapılacakları açıklar\nEvren kavramını açıklar.\nEvrenin özellikleri sıralanır.\nÖrneklem kavramı açıklanır."
+        },
+        {
+          "theme": "Kaynak taraması",
+          "hours": "12",
+          "E": "Süreli yayınlar ve istatistikî kaynaklar\nVaka çalışması",
+          "D": "Süreli yayınları ve istatistikî kaynakları sıralar\nSüreli yayınlar açıklanır.\nSüreli yayın çeşitleri listelenir\nİçerik çözümlemesi açıklanır\nİstatistiki kaynaklar ile ilgili kavramlar açıklar 2 . Vaka çalışması yapılış aşamalarını sıralar\nVaka çalışması açıklanır.\nKişisel belgeler açıklanır\nDolaylı belgelerden veri toplama tekniğini açıklar.\nGözlem çeşitleri listelenir.\nGözlem yapılırken dikkat edilecek noktalar listelenir ."
+        },
+        {
+          "theme": "Anket Hazırlama ve uygulama",
+          "hours": "32",
+          "E": "Ön hazırlık\nSoru hazırlama\nAnketi cevaplayıcılara ulaştırma\nCevaplayıcıyı bilgilendirme\nAnket uygulama",
+          "D": "Anket ile ilgili kavramları açıklar.\nAnket ile ilgili kavramları açıklar.\nAnket türlerini listeler.\nKullanılacak anket türünü göre soru seçer\nAçık uçlu soruların özelliklerini açıklar.\nKapalı uçlu soruların özelliklerini açıklar.\nAçık ve kapalı uçlu soruların avantaj ve dezavantajlarını sıralar.\nSoru kâğıdını uygulayacağı cevaplayıcıya ulaşma aşamalarını bilir\nSorumlu olduğu adreslerin listesini teslim almayı açıklar\nKâğıt ortamında yapılan çalışmalar için soru kâğıtlarını teslim almayı açıklar\nElektronik ortamda yapılan çalışmalar için kullanacağı ekipmanı teslim almayı açıklar\nCevaplayıcıyı çalışma hakkında bilgilendirir ve çalışmayı uygular\nİş takvimini belirlemeyi bilir\nSoru kâğıdını uygulayacağı cevaplayıcıya ulaşmayı bilir\nCevaplayıcıyı çalışma hakkında bilgilendirmeyi açıklar\nAnket çalışmasını uygular."
+        },
+        {
+          "theme": "Anket değerlendirme raporu",
+          "hours": "28",
+          "E": "Raporun ön bölümünü hazırlama\nRaporun ana bölümlerini hazırlama\nRaporun arka bölümünü hazırlamak\nHalkla ilişkilerde kullanılan anket çalışma örnekleri",
+          "D": "Raporun ön bölümünü hazırlama kurallarını sıralar\nRaporun başlık sayfasının özellikleri sıralanır\nÖnsöz ya da teşekkür bölümünün önemi açıklanır\nİçindekiler bölümünün özellikleri listelenir.\nRaporun ana bölümlerini hazırlama kurallarını sıralar\nGiriş kısmının önemi açıklanır."
+        }
+      ],
+      "hash": "e32fbd093434f1e4792d647e38c6fd921335da640842d79bec69fa55379b84ac",
+      "formDate": "10.07.2025",
+      "grade": "11-12",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "Seçmeli_Halkla İlişkilerde Metin Yazarlığı 11-12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/halklailiskiler.rar",
+      "units": [
+        {
+          "theme": "Haber Metinleri",
+          "hours": "36",
+          "E": "Metin yazarının görevi\nMetin yazarının önemi\nHaber yazımı\nRöportaj\nDergi haberi",
+          "D": "Halkla ilişkiler faaliyetlerinde metin yazarının görevlerini açıklar.\nKurumsal iletişimde metin yazarlarının görevleri aktarılır.\nKurumsal firmalardan örnekler verilir.\nKurumlar için kurumsal metin yazarlığının önemini açıklar.\nHalkla ilişkiler faaliyetlerinde metin yazarlığının önemi aktarılır.\nHaber yazım tekniklerine uygun haber yazar.\nOkul içinde yapılan güncel etkinliklerin haberlerini yazdırır.\nGüncel olayların haberleri incelenir ve farklı bir bakış açısı ile yeniden yazdırır.\nGüncel bilimsel konuların haberleri yazdırılır.\nRöportaj yapar.\nOkul içinde görevli olan biri ile gazete röportajı yaptırılır.\nBulunduğu ilde yetkili bir isim ile dergi röportajı yaptırılır.\nDergi Haberi yazar.\nGüncel bilimsel gelişmelerden dergi haberi yazdırılır.\nEdebiyat alanından dergi haberi yazdırılır."
+        },
+        {
+          "theme": "Kurumsal Metinler",
+          "hours": "36",
+          "E": "Basın Bülteni\nBasın kiti\nKurumsal e-posta, notlar ve mektuplar\nFaaliyet raporu",
+          "D": "Basın bülteni yazar\nOkula dair etkinlikler için basın bülteni yazdırılıp ve basına gönderilir.\nBasın kiti hazırlar.\nGüncel olaylardan ve şehirde yapılmış bir etkinliğin basın kiti hazırlanır.\nKurumsal e-posta, notlar ve mektuplar hazırlar.\nOkul personeline kutlama e-postası hazırlatılır ve gönderilir.\nOkulda çalışan öğretmenler için 24 Kasım Öğretmenler günü mektubu hazırlatılır.\nOkul içinde duyuru notu hazırlatılır ve okul personellerine gönderilir.\nFaaliyet raporu hazırlar.\nPeriyodik zaman dilimlerine ait faaliyet raporu hazırlatılır.\nFaaliyet raporu hazırlanırken okul içindeki etkinlikler dikkate alınır."
+        }
+      ],
+      "hash": "5705fefece34cb4da2097df33ead4e61320c862eedcd0e214e4a87fa37866109",
+      "formDate": "10.07.2025",
+      "grade": "11-12",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "Seçmeli_İnsan Kaynakları Faaliyetleri 11-12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/halklailiskiler.rar",
+      "units": [
+        {
+          "theme": "İnsan Kaynakları Kavramı",
+          "hours": "16",
+          "E": "İnsan Kaynakları Kavramı\nİnsan Kaynaklarının Faaliyet Alanları Amaçları\nİnsan Kaynakları Faaliyetlerinin Kuruma ve Çalışana Faydaları",
+          "D": "İnsan kaynakları kavramını ve kurumsal açıdan önemini açıklar.\nİnsan kaynakları ile ilgili kavramlar, rolü ve önemi açıklanır.\nİnsan kaynaklarının organizasyonlarındaki yeri, yapısıörnek modellemeler üzerinden açıklanır.\nİnsan kaynaklarınınişletmedeki diğer birimlerle işbirliği örnek modellemeler üzerinden açıklanır.\nİnsan kaynakları elemanında bulunması gereken özellikleri sıralaması sağlanır.\nİnsan kaynaklarını etkileyen iç ve dış faktörleri şema ile panoda sergilemesi sağlanır.\nİnsan kaynaklarının faaliyet alanlarını, işlevlerini ve amaçlarını açıklar.\nTemel faaliyet alanları(örgüt, iş ve insanlar için planlama yapılması,insan kaynağının elde edilmesi,insan kaynağının elde tutulması,bireysel ve örgütsel performansın artırılması) açıklanır.\nTemel işlevler(Personel bulma, seçme,İşe yerleştirme,işe alıştırma ve sosyalizasyon) açıklanır.\nYapılan faaliyetlerin amaçları açıklanır.\nİnsan kaynakları yönetiminde ilkeleri araştırarak sıralaması sağlanır.\nFaaliyetlerin kuruma ve çalışanlara ne gibi fayda sunduğunu açıklar. (cid:0) İnsan kaynaklarının kuruma sağladığı yararlar ( işçilik maliyetinin,işgücü devri oranı, işe devamsızlık ve temarüz, iş kazaları,hatalı üretimin düşmesi;üretim kalitesi,rekabet edebilirliğin yükselmesi vb) açıklanır. (cid:0) İnsan kaynaklarının çalışana sağladığı yararlar( moral ve motivasyonun,işyeri tatmini artması,işyeri atmosferinin iyileşmesi,çalışma barışının sağlanması vb) açıklanır."
+        },
+        {
+          "theme": "İşe Alma, İşe Alıştırma ve İşten Çıkarma İşlemleri",
+          "hours": "20",
+          "E": "İşe Alma Süreci\nİşe Alıştırma Süreci ve Süreçte Karşılaşılan Sorunlar\nİşe Alıştırmada Kullanılan Araç ve Yöntemler\nİşten çıkış süreci",
+          "D": "Kuruma alınacak personelin işe alım sürecini ve bu süreci etkileyen faktörleri elaman bulma yöntemlerinin neler olduğunu ve işe alma aşamalarını açıklar.\nAday araştırma ve bulmayıetkileyen faktörleri\nİşgören temin kaynaklarının(İç kaynaklardan ve dış kaynaklardan bulma) araştırılarak sıralanması sağlanır.\nİşgören seçimi(\nBaşvuruların kabulü ve ilk görüşme\nBaşvuru Formu Doldurtma(CV Hazırlama),Öz Geçmiş ve Başvuru Formlarının Değerlendirilmesi3. Sınavlar: Testler\nİş Görüşmesi ( Mülakat)teknikleri ve çeşitleri ) açıklanır."
+        },
+        {
+          "theme": "İnsan Kaynakları (İK) Bilgi Sistemi",
+          "hours": "16",
+          "E": "2.\n4. KariyerKavramı Kariyer Planlama Süreci Ve Amaçları Mesleki Kariyer Ve Performans Değerlendirme Disiplin SistemiVeDisiplini Gerektiren Nedenler",
+          "D": "2. Kariyer kavramını, yaklaşımlarını ve hangi evrelere ayrıldığını açıklar.\nKariyer kavramı örnekler üzerinden açıklanır.\nKariyer gelişiminde roller açıklanır.\nKariyer evreleriyle ilgili tablo hazırlanması sağlanır. Kariyer planlamanın aşamalarını, amaçlarını ve önemini açıklar.\nKariyer planlamayla ilgili form hazırlayarak arkadaşları ile paylaşması sağlanır.\nKariyer planlamanın aşamaları şema hazırlanarak açıklanır. Mesleki kariyer seçimi için yapılması gerekenleri ve performans değerlendirme sürecini açıklar.\nPerformans kavramı örneklerle açıklanır.\nPerformans değerlendirmenin önemi ve amaçları sıralanır.\nPerformans değerlendirme yöntemleri hazırlayarak sınıfta sunum yaparak paylaşması sağlanır.\nPerformans değerlendirme formu hazırlayarak uygulaması ve rapor olarak sınıfta paylaşması sağlanır.\nPerformans değerlendirme kriterleri araştırması yapılarak arkadaşlarıyla paylaşılması sağlanır."
+        },
+        {
+          "theme": "Kariyer Planlama ve Disiplin Sistemi",
+          "hours": "20",
+          "E": "Kariyer Planlama ve Disiplin Sistemi",
+          "D": "Kariyer Planlama ve Disiplin Sistemi"
+        }
+      ],
+      "hash": "467c130542a3e6af492f4d4855b243c809ad2eba76e2315813284d57d53b181e",
+      "formDate": "10.07.2025",
+      "grade": "11-12",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "Seçmeli_Müşteri Temsilciliği 11-12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/halklailiskiler.rar",
+      "units": [
+        {
+          "theme": "Müşteri Temsilcisinin Görevleri",
+          "hours": "36",
+          "E": "Müşteri temsilciliği yönetimi\nMüşteri temsilciliğinin kurum için önemi\nHalkla ilişkilerde müşteri temsilciliğinin önemi\nMüşteri temsilcisinin olumsuz davranışlarının kuruma etkisi",
+          "D": "Müşteri temsilciliği yönetimini ve sürecine ilişkin yapılan işlemleri açıklar.\nMüşteri temsilciliği yönetimi kavramı açıklanır.\nMüşteri temsilciliği yönetiminin amaçları, unsurları ve fonksiyonları açıklanır.\nMüşteri temsilciliği yönetim süreci açıklanır.\nMüşteri temsilciliğinin kurum için önemini açıklar.\nKurumların müşteri temsilciliğine yönelme nedenleri açıklanır.\nMüşteri temsilciliğinin kurumlara sağladığı faydalar açıklanır.\nKurumlar için elektronik müşteri temsilciliğinin önemi açıklanır.\nMüşteri temsilciliğinin halkla ilişkiler faaliyetleri açısından önemini açıklar.\nMüşteri temsilciliğinin halkla ilişkiler faaliyetleri için neden önemli olduğu açıklanır.\nHalkla ilişkilerde müşteri temsilciliği yöntemlerinin nasıl kullanıldığı açıklanır.\nMüşteri temsilcisinin olumsuz davranışlarının kurum itibarına olacak olumsuz etkiyi açıklar.\nMüşteri temsilcisinin görev ve sorumluluk ihmalinin kurum itibarına olumsuz etkileri açıklanır.\nMüşteri temsilcisinin iletişim hatalarının kurum itibarına olumsuz etkileri açıklanır.\nMüşteri temsilcisinin uygulamada yaptığı yanlışların kurum itibarına olumsuz etkileri açıklanır."
+        },
+        {
+          "theme": "Müşteri İlişkileri",
+          "hours": "36",
+          "E": "Müşteri iletişim araçları\nKurum müşterisinin özellikleri\nMüşteriyi ikna etme\nMüşteri memnuniyetini sağlayacak koşullar",
+          "D": "Müşteriye en uygun iletişim araçları ve araçların kullanım yoğunluğu hakkında rapor hazırlar.\nMüşteriye en uygun iletişim araçları sıralanır.\nMüşteri kitlesine uygun iletişim araçlarının kulanım yoğunluğu hakkında bilgi verilir.\nMüşteriye en uygun iletişim araçlarının kullanım yoğunluğu hakkında rapor hazırlanır.\nKurum müşterisinin özelliklerini belirler.\nKurum müşterisinin özellikleri belirlenirken kullanılabilecek kategoriler açıklanır.\nFarklı kategorilere göre kurum müşterisinin genel özellikleri sıralanır.\nMüşteriyi ikna edecek mesajları seçer.\nMüşteriyi ikna etme faaliyetleri sıralanır.\nMüşteriyi ikna edebilecek mesajlar açıklanır.\nFarklı mesajlar arasından müşteriyi ikna edebilecek mesajlar seçilir.\nMüşterinin ürün/hizmetten memnun kalmasını sağlayacak koşulları hazırlar.\nMüşterinin ürün veya hizmetten memnun kalmasını sağlayacak koşulları sıralanır.\nMüşterilerin ürün veya hizmetten memnun kalmasını"
+        },
+        {
+          "theme": "Müşteri Memnuniyeti",
+          "hours": "36",
+          "E": "Hizmet kalitesi ve müşteri memnuniyeti\nMüşteri memnuniyetinin sağlayıcıları\nHizmet kalitesinin ölçütleri\nMüşteride marka sadakati\nMüşterinin sorun ve şikâyetini çözme",
+          "D": "Hizmet kalitesi ve müşteri memnuniyetini açıklar.\nHizmet kalitesi kavramı açıklanır.\nMüşteri memnuniyeti kavramı açıklanır.\nHizmet kalitesi ve müşteri memnuniyeti arasındaki farklar sıralanır.\nMüşteri memnuniyetinin sağlayıcılarını açıklar.\nMüşteri memnuniyetinin sağlayıcıları sıralanır.\nMüşteri memnuniyetini etkileyen faktörler açıklanır.\nSunulan hizmetin kalite ölçütlerini açıklar.\nSunulan hizmetin kalite ölçütleri sıralanır.\nHizmet kalitesini ölçme yaklaşımları açıklanır.\nMüşteride marka sadakati kavramını açıklar.\nMarka sadakati kavramı açıklanır.\nMüşteri sadakati kavramı açıklanır\nMüşteride marka sadakatinin önemini açıklanır.\nMarka sadakat yaklaşımları açıklanır.\nMüşteri sadakat düzeyleri açıklanır\nMüşteri sadakat programları açıklanır.\nMüşteriden gelen şikâyetlerin ve sorunların çözümünü açıklar.\nMüşteri temsilciliğinin müşteri ilişkilerinde karşılaşılabileceği sorunlar sıralanır.\nMüşteri şikâyetleri açıklanır.\nMüşterinin sorun ve şikâyetlerine yönelik çözümler açıklanır."
+        }
+      ],
+      "hash": "9ca3d7690e064d665395948858aff88215dee8dee443b4d281358f81a8e620dc",
+      "formDate": "10.07.2025",
+      "grade": "11-12",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "Seçmeli_Organizasyon 11-12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/halklailiskiler.rar",
+      "units": [
+        {
+          "theme": "Toplantı Organizasyonları",
+          "hours": "45",
+          "E": "İş Toplantıları\nBayii Toplantı Organizasyonu\nKampanya Organizasyonu\nAçılış, Kokteyl Ve Ziyafet Organizasyonları",
+          "D": "Mesleki etik doğrultusunda, ticaret hukuku kurallarına uygun olarak iş toplantıları organizasyonu yapar.\nİş toplantısı ile ilgili kavramları ve süreci açıklanır.\nİş toplantısı çeşitlerini örnekler üzerinden sıralaması sağlanır.\nİş toplantılarında mekân seçimi ve mekân tasarım tekniklerinin araştırılması sağlanır.\nTaslak iş toplantısı organizasyonu hazırlanması sağlanır.\nHalkla ilişkiler meslek ilkelerini dikkate alarak bayii toplantısı organizasyonu yapar.\nBayii toplantısı ile ilgili kavramlar açıklanır.\nBayii toplantılarında mekân seçimi ve mekan tasarım tekniklerinin araştırılması sağlanır.\nYardımcı hizmetleri(ulaşım, konaklama, catring, servis, güvenlik, ilkyardım) temin edeceği yerlerle iletişim kurması sağlanır.\nBayii toplantısı düzenleme işlemleri raporunu sunması sağlanır.\nTicaret hukuku, halkla ilişkiler meslek ilkelerini dikkate alarak kampanya organizasyonu yapar.\nKampanyada etkinlik yönetimi ile ilgili kavramlar açıklanır.\nÜrüne vitrin düzenlemesi yapması sağlanır.\nSeçilen stant tipine göre düzenlemesi yapması sağlanır.\nHalkla ilişkiler meslek ilkelerine uygun olarak açılış, kokteyl ve ziyafet organizasyonu yapar.\nAçılış, kokteyl ve ziyafet organizasyonları etkinlik yönetimi ile ilgili kavramlar açıklanır.\nAçılış, kokteyl ve ziyafet organizasyon etkinliklerinde mekân tasarımı açıklanır.\nAçılış, kokteyl ve ziyafet organizasyon etkinliklerinde ile ilgili etkinlik dosyası hazırlanması ve sunulması sağlanır.\nOrganizasyon etkinliklerinde alınacak yardımcı hizmetler açıklanır.\nOkul içi etkinliklerde(belirli gün ve hafta kutlama törenlerinde) kokteyl uygulamaları yapılması sağlanır."
+        },
+        {
+          "theme": "Eğitim ve Kültür Organizasyonları",
+          "hours": "40",
+          "E": "Konferans Organizasyonu\nSempozyum Organizasyonu\nSeminer Organizasyonu\nKongre Organizasyonu",
+          "D": "Halkla ilişkiler meslek ilkelerini dikkate alarak konferans organizasyonu yapar.\nKonferans etkinlikleri ile ilgili kavramlar açıklanır.\nKonferans çeşitleri açıklanır.\nKonferans etkinliklerinde mekan tasarımı ve yardımcı hizmetler açıklanır.\nOkul içi etkinlikler (belirli gün ve haftalar içerikli) için konferans planlanması sağlanır.\nHalkla ilişkiler meslek ilkelerini dikkate alarak sempozyum (bilgi şöleni) organizasyonu yapar.\nSempozyum etkinlikleri ile ilgili kavramlar açıklanır.\nSempozyum etkinliklerinde mekan tasarımı ve yardımcı hizmetler açıklanır.\nHalkla ilişkiler meslek ilkelerini dikkate alarak seminer organizasyonu yapar.\nSeminer etkinlikleri ile ilgili kavramlar açıklanır.\nSeminer çeşitleri açıklanır.\nSeminer etkinliklerinde mekan tasarımı ve yardımcı hizmetler açıklanır.\nOkul içi etkinlikler (belirli gün ve haftalar içerikli) için seminer etkinliği uygulama faaliyeti yaptırılır.\nHalkla ilişkiler meslek ilkelerini dikkate alarak kongre organizasyonu yapar\nKongre etkinlikleri ile ilgili kavramlar açıklanır.\nKongre çeşitleri açıklanır.\nKongre etkinliklerinde mekân tasarımı ve yardımcı hizmetler açıklanır."
+        },
+        {
+          "theme": "Sosyal Organizasyonlar",
+          "hours": "40",
+          "E": "Piknik Organizasyonu\nGezi Organizasyonu\nFestival (Şenlik) Organizasyonu\nKonser Organizasyonları",
+          "D": "Halkla ilişkiler sektörü etiğine uygun piknik organizasyonu yapar.\nPiknik etkinlikleri ile ilgili kavramlar açıklanır.\nPiknik etkinliklerinin ve ekipman temini konusunda planlama yapılması açıklanır.\nPiknik alanlarının korunması ile ilgili uyulması gereken kurallar açıklanır.\nPiknik etkinliği uygulaması yaptırılır.\nHalkla ilişkiler sektörü etiğine uygun gezi organizasyonu yapar.\nGezi etkinlikleri ile ilgili kavramlar açıklanır.\nGezilerde alınması gereken izinler açıklanır.\nGezi etkinlik çeşitleri açıklanır.\nUlaşım ve konaklama ile ilgili seyahat acenteleri ve tur operatörleri ile iletişime geçmeleri sağlanır.\nGezi etkinliklerinde mekanlarda aranacak özellikleri açıklanır.\nGezi etkinliklerinde organizasyon katılımcı sayısını, katılımcılara duyuru yapma ve etkinliklerin planlanması sağlanır.\nGezi etkinliklerinde ekipmanlarının planlanması yaptırılır.\nGezi yapılması sağlanır."
+        },
+        {
+          "theme": "Özel Organizasyonlar",
+          "hours": "55",
+          "E": "Özel Gün Organizasyonları\nDüğün Organizasyonu\nParti Düzenleme\nDoğum Günü Organizasyonu\nMezuniyet Organizasyonu\nBebek Doğum Partisi",
+          "D": "Özel gün organizasyon çeşitliliğine göre halkla ilişkiler etiğine uygun olarak mekân seçer.\nÖzel gün etkinlikleri ile ilgili kavramlar açıklanır.\nÖzel gün etkinlik çeşitleri açıklanır.\nOkul ortamında özel gün organizasyonu yapılması sağlanır. (Anneler Günü, Babalar Günü vb.)\nHalkla ilişkiler etiğine uygun olarak düğün organizasyonu yapar.\nDüğün etkinlikleri ile ilgili kavramlar açıklanır.\nDüğün etkinliklerinde konseptlere göre mekan düzenlemesi açıklanır.\nKonseptlere göre düğün taslak planı hazırlatılır.\nHalkla ilişkiler meslek ilkelerini dikkate alarak parti organizasyonu yapar.\nParti etkinlikleri ile ilgili kavramlar açıklanır.\nParti etkinlik çeşitleri açıklanır\nParti etkinliklerinde konseptine uygun mekan tasarımı ve süsleme malzemeleri kullanımı sağlanır.\nOkul ortamında parti organizasyonu yapılması sağlanır.\nHalkla ilişkiler sektörünün meslek ilkeleri doğrultusunda doğum günü organizasyonu yapar.\nDoğum günü etkinlikleri ile ilgili kavramlar açıklanır.\nDoğum günü etkinliklerinde konseptine göre mekan tasarımı açıklanır.\nOkul ortamında doğum günü etkinliği yapılması sağlanır.\nHalkla ilişkiler meslek ilkelerini dikkate alarak mezuniyet organizasyonu yapar.\nMezuniyet etkinlikleri ile ilgili kavramlar açıklanır.\nMezuniyet etkinliklerine göre uygun mekân tasarımı açıklanır.\nMezuniyet etkinliklerinde katılımcı sayısı ve duyurunun"
+        }
+      ],
+      "hash": "47bedb6a22422bd19530d91e5f47a6c3c2a0d0e10dec1ecd5ec994c59904c848",
+      "formDate": "10.07.2025",
+      "grade": "11-12",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "Seçmeli_Rekreasyon 11-12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/halklailiskiler.rar",
+      "units": [
+        {
+          "theme": "Serbest Zaman Değerlendirilmesi",
+          "hours": "8",
+          "E": "Serbest zaman ve serbest zaman değerlendirilmesi\nRekreasyon eğitiminin toplumsal önemi\nRekreasyonun ilişkili olduğu alanları\nRekreasyonun sınıflandırılması",
+          "D": "Serbest zaman ve serbest zaman değerlendirilmesinin tanımını yapar\nÖğrenciye zamanın ne anlama geldiğini, zaman çeşitlerini açıklattırır.\nSerbest zamanın ne anlama geldiğini, tarihsel süreçte serbest zaman algısının değişimini, neden değerlendirilmesi gerektiğini açıklatır.\nRekreasyon kavramını, rekreasyona katılma nedenlerini ve rekreasyona katılmayı etkileyen faktörleri açıklaması sağlar.\nRekreasyon eğitiminin toplumsal önemini sıralar.\nÖrgün ve yaygın eğitim kapsamında yapılan rekreasyon eğitimini açıklattırır. Örnekler verdirir.\nRekreasyon eğitiminin toplumsal önemini, rekreasyon eğitimi almayan bireylerin serbest zamanlarında yönelebileceği zararlı faaliyetleri örnekler vererek açıklatır.\nRekreasyonun ilişkili olduğu alanları araştırır.\nRekreasyonun ilişkili olduğu alanlar sıralanır. Örnekler verilerek anlattırılır.\nRekreasyonun sınıflandırılmasını yapar.\nRekreasyonu şema halinde sınıflandırır."
+        },
+        {
+          "theme": "Rekreasyonda İletişim Becerileri",
+          "hours": "14",
+          "E": "Rekreasyonda iletişim\nRekreasyonda iletişim çeşitleri\nRekreasyonda iletişim süreci ve öğeleri\nRekreasyonda iletişimin işlevleri",
+          "D": "Rekreasyonda iletişimi açıklar.\nRekreasyonda iletişimin öneminin açıklaması sağlanır.\nRekreasyon türlerinde iletişimin etkisi açıklanır.\nRekreasyonda iletişimin çeşitlerini sıralar.\nRekreasyonda iletişim çeşitlerinin kullanımı açıklanır.\nİletişim örnekleri incelenerek hangisinin rekreasyonda kullanıldığında yapılan etkinliğin daha başarılı olacağının örneklerle açıklanır.\nRekreasyonda iletişim süreci ve öğelerini açıklar.\nRekreasyonda iletişimde, iletişim sürecinin etkili işleyişi açıklanır.\nİletişimde yer alan öğeler rekreasyon etkinliklerine uyarlanarak açıklanır.\nRekreasyonda iletişimin işlevlerini sıralar.\nRekreasyon etkinliklerinde iletişimin işlevlerini açıklar.\nİletişimin işlevlerinden her birinin rekreasyonda etkisi açıklanır."
+        },
+        {
+          "theme": "Rekreasyonda Halkla İlişkiler",
+          "hours": "10",
+          "E": "Rekreasyon yönetiminde halkla ilişkiler\nRekreasyon çalışmalarında kurumsal iletişim teknikleri",
+          "D": "Rekreasyon yönetimi kavramını açıklatır.\nRekreasyon ve Halkla ilişkiler ilişkisini açıklatır.\nRekreasyon yönetiminde halkla ilişkilerin önemini araştırmalarını sağlar.\nRekreasyon Yönetiminde Halkla İlişkilerin Temel İlkelerini açıklatır.\nRekreasyon Yönetiminde Halkla İlişkilerin Fonksiyonlarını sıralatır.\nKurumsal imajı etkileyen faktörleri örnekler vererek açıklatır.\nRekreasyon yönetiminde yapılan halkla ilişkiler faaliyetlerini sıralatır.\nFarklı rekreasyon sektörlerinde yapılan halkla ilişkiler çalışmalarını açıklatır.\nRekreasyon çalışmalarında kurumsal iletişim tekniklerini kullanır.\nKurumsal İletişim kavramını ve ilişkili olduğu kavramları açıklatır.\nKurumsal İletişimde kullanılan halkla ilişkiler iletişim tekniklerini incelemesi sağlanır."
+        },
+        {
+          "theme": "Rekreasyon Etkinlik Alanları",
+          "hours": "24",
+          "E": "Rekreasyonel turizm seyahati organizasyonları\nMacera rekreasyonu organizasyonları\nSosyal ve eğitim içerikli organizasyonları\nTerapatik rekreasyon organizasyonları\nEğlence ve animasyon organizasyonları\nRekreatif sanayi organizasyonu",
+          "D": "Rekreasyonel turizm seyahati organizasyonlarını açıklar.\nRekresyonel turizm seyahati kavramı açıklanır\nRekresyonel turizm seyahatinin sınıflandırılması sıralanır.\n2. Macera rekreasyonu organizasyonlarını açıklar.\nMacera ve macera turizmi kavramını açıklaması sağlanır.\nMacera turizminin neleri içerdiği açıklanır.\nMacera rekreasyonu etkinliklerini sınıflandırır.\nMacera rekreasyonunun kişiye kazandırdıkları açıklanır.\nMacera rekreasyonunda zorluk algılaması ve zorluk kaynakları açıklanır.\nSosyal ve eğitim içerikli organizasyonları açıklar.\nSosyal içerikli organizasyonların neler olduğu ve nerelerde uygulama olarak yapıldığı açıklanır.\nEğitim içerikli organizasyonların neler olduğu ve nerelerde yapıldığını açıklaması sağlanır.\nTerapatik rekreasyon organizasyonlarını açıklar.\nTelepatik rekreasyonu tanımlaması sağlanır.\nTerapatik rekreasyon organizasyon programlarını açıklaması sağlanır.\nTerapatik rekreasyon programında etkinlik çeşitlerini açıklaması sağlanır.\nTerapatik rekreasyon programında etkinliklerin uygulama alanlarını açıklaması sağlanır.\nEğlence ve animasyon organizasyonlarını açıklar.\nEğlence kavramı açıklanır\nEğlence sektörünü açıklanır.\nAnimasyon kavramı açıklanır\nAnimasyon çeşitleri sıralanır.\nRekreatif sanayi organizasyonunu açıklar.\nÖzellikle ofis ortamında çalışanların fiziksel özelliklerini geliştirmek ve ruh sağlığına katkı yapabilmek için hangi rekreatif çalışmalardan yararlanıldığını araştırmalarını sağlar."
+        },
+        {
+          "theme": "Rekreasyon Etkinliğini Planlama",
+          "hours": "16",
+          "E": "Etkinliğin amaçlarını belirlenme\nFizibilitenin yapılması ve ilgili kararları alınmasını araştırma\nPlanlama yapma\nEtkinliği gerçekleştirilme\nGeri besleme ve değerlendirme yapma",
+          "D": "Etkinliğin amaçlarını sıralar.\nEtkinlik kavramı ve rekreasyon yönetimi hakkında bilgi verilir.\nEtkinliğin düzenlenme amaçlarını tablo şeklinde sıralanır.\nEtkinliğin unsurlarını açıklaması sağlanır.\nFizibilitenin yapılması ve ilgili kararları alınmasını açıklar.\nFizibilite kavramı hakkında bilgi verilir.\nFizibilite çalışmasını aşamalarını kavramasını sağlanır.\nFizibilite çalışmasını raporlaştırarak ilgili kararların alınmasını sağlanır."
+        }
+      ],
+      "hash": "a633430504d2ae3202031f0cebf93b044cc06750eec6846c0077636a10f5688b",
+      "formDate": "10.07.2025",
+      "grade": "11-12",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "Seçmeli_Tanıtım Faaliyetleri 11-12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/halklailiskiler.rar",
+      "units": [
+        {
+          "theme": "Ürün Tanıtımı",
+          "hours": "15",
+          "E": "Ürün Tanıtımı Kavramları\nÜrün Tanıtımı İşlemleri\nÜrün Tanıtımı Donatı Elemanları\nÜrün Tanıtımı Teknik Ekipmanları\nÜrün Tanıtım Etkinlikleri",
+          "D": "Ürün tanıtımı kavramları ve çeşitlerini açıklar.\nÜrün tanıtımı(lansman) kavramını açıklanır.\nÜrün tanıtımının kurumlar için önemi açıklanır.\nÜrün tanıtım faaliyetleri çeşitlerinin kavram haritası üzerinde gösterilmesi sağlanır.\nÜrün tanıtım çeşitleri ve özellikleri örneklerle açıklanır.\nKitle iletişim araçlarında yayınlanan ürün ve hizmet tanıtımlarını takip ederek seçilen örneklerden pano ya da sunu çalışması hazırlaması sağlanır.\nÜrün tanıtımında organizasyon firmalarının hizmetlerini inceler.\nÜrün tanıtımında organizasyon firmalarının hizmetleri örneklenerek sıralatılır.\nHalkla ilişkiler görevlisinin ürün tanıtım (Lansman) toplantıları öncesi, sırası ve sonrasında yapacağı işlemleri araştırması sağlanır.\nÜrün tanıtımı donatı elemanlarını sıralar.\nÜrün tanıtım donatı elemanlarını tablo üzerinde göstermesi sağlanır.\nÜrün tanıtımı teknik ekipmanlarını sıralar.\nÜrün tanıtım teknik ekipmanlarını görsellerle sunması sağlanır.\nÜrün tanıtım etkinliklerini açıklar.\nTanıtım elemanının görevleri açıklanır.\nÜrün tanıtım katılımcı sayısı ve katılımcı özellikleri örnekler üzerinden açıklanır.\nÜrün tanıtım mekân seçimi ve mekân tasarım tekniklerinin araştırılması sağlanır.\nTaslak ürün tanıtım organizasyonu etkinlikleri hazırlaması sağlanır.\nSeçilen sektörden bir firmanın ürün tanıtım çalışmalarını içeren dosya hazırlatılır."
+        },
+        {
+          "theme": "Promosyon ile Tanıtım",
+          "hours": "14",
+          "E": "Tanzim-Teşhir ile Tanıtım Kavramları\nTanzim-Teşhir ile Tanıtım İşlemleri",
+          "D": "Tanzim-teşhir ile tanıtım kavramları ve çeşitlerini açıklar.\nTanzim-teşhir ile tanıtım kavramları açıklanır.\nTanzim-teşhir ile tanıtımın özellikleri örneklerle açıklanır.\nTanzim-teşhir ile tanıtımları takip ederek seçilen örneklerden sunu hazırlaması sağlanır.\nTanzim-teşhir ile tanıtımda organizasyon firmalarının hizmetlerini inceler.\nTanzim-teşhir ile tanıtımında organizasyon firmalarının hizmetleri örneklenerek sıralatılır.\nHalkla ilişkiler görevlisinin tanzim-teşhir ile tanıtım toplantıları öncesi, sırası ve sonrasında yapacağı işlemleri organizasyon firmalarından araştırması sağlanır.\nTanzim-teşhir ile tanıtım donatı elemanlarını sıralar.\nTanzim-teşhir ile tanıtım donatı elemanları örneklerle açıklanır.\nSektör tanzim-teşhir ile tanıtımlarını gözlemleyerek, mekâna uygun donatı elemanlarını seçmesi sağlanır."
+        },
+        {
+          "theme": "Tanzim-Teşhir ile Tanıtım",
+          "hours": "15",
+          "E": "Tadım Aktiviteleri Kavramları\nTadım Aktiviteleri İşlemleri\nTadım Aktiviteleri Donatı Elemanları\nTadım Aktiviteleri Teknik Ekipmanları\nTadım Aktiviteleri Organizasyonu",
+          "D": "Tadım aktiviteleri ile tanıtım kavramları ve çeşitlerini açıklar.\nTadım aktiviteleri ile tanıtım kavramlarını kurum, departman, ajanslar, iletişim danışmanlık şirketlerinden örneklerle açıklanır.\nTadım aktivitelerinin özelliklerini, işlevlerini, yararlarını hazırladığı sunumla paylaşması sağlanır.\nTadım aktiviteleri ile tanıtım çeşitlerini kavram haritası üzerinde sıralaması sağlanır.\nKitle iletişim araçlarında yayınlanan tadım aktiviteleri ile tanıtımları takip ederek seçilen örneklerden sunu hazırlaması sağlanır.\nTadım aktiviteleri ile tanıtımda organizasyon firmalarının hizmetlerini inceler.\nTadım aktiviteleri ile tanıtımında organizasyon firmalarının hizmetleri örneklenerek sıralatılır.\nHalkla ilişkiler görevlisinin tadım aktiviteleri ile tanıtım toplantıları öncesi, sırası ve sonrasında yapacağı işlemleri organizasyon firmalarından araştırması sağlanır.\nTadım aktiviteleri ile tanıtım düzenleme işlemleri raporu hazırlayarak sunması sağlanır.\nTadım aktiviteleri ile tanıtım donatı elemanlarını sıralar.\nTadım aktiviteleri ile tanıtım donatı elemanları örneklerle açıklanır.\nTadım aktiviteleri ile tanıtım donatı elemanlarının görevlerini tablo üzerinde göstermesi sağlanır."
+        },
+        {
+          "theme": "Tadım Aktiviteleri",
+          "hours": "15",
+          "E": "Roadshow Kavramları\nRoadshow İşlemleri\nRoadshow Donatı Elemanları\nRoadshow Teknik Ekipmanları\nRoadshow Etkinlikleri",
+          "D": "Roadshow ile tanıtım kavramları ve çeşitlerini açıklar.\nRoadshow ile tanıtım kavramları açıklanır.\nRoadshow ile tanıtımın özelliklerini örneklerle açıklanır.\nRoadshow ile yapılan tanıtımları takip ederek seçilen örneklerden sunu hazırlaması sağlanır.\nRoadshow ile tanıtımda organizasyon firmalarının hizmetlerini inceler.\nRoadshow ile tanıtımında organizasyon firmalarının hizmetleri örneklenerek sıralatılır.\nHalkla ilişkiler görevlisinin roadshow ile tanıtım toplantıları öncesi, sırası ve sonrasında yapacağı işlemleri organizasyon firmalarından araştırması sağlanır.\nRoadshowile tanıtım donatı elemanlarını sıralar.\nRoadshow ile tanıtım donatı elemanları örneklerle açıklanır.\nSektör roadshow ile tanıtımlarını gözlemleyerek, mekâna uygun donatı elemanlarını seçmesi sağlanır.\nRoadshowile tanıtım teknik ekipmanlarını sıralar.\nRoadshow ile tanıtım teknik ekipmanlarını görsellerle sunması sağlanır."
+        },
+        {
+          "theme": "Roadshow",
+          "hours": "13",
+          "E": "Roadshow",
+          "D": "Roadshow"
+        }
+      ],
+      "hash": "4d3a9eb28c9c8497973fc6d80644ce575b66efc7cffbc1ed9e51149c366008e5",
+      "formDate": "10.07.2025",
+      "grade": "11-12",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "Yeni Medyada Halkla İlişkiler 11 dbf",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/halklailiskiler.rar",
+      "units": [
+        {
+          "theme": "WEB’ de İçerik Üretimi ve Yönetimi",
+          "hours": "45",
+          "E": "Yeni medyada hedef kitle ile sanal iletişim kurma\nHazır web sitesi taslakları kullanarak kurumsal web sitesi tasarlama\nKurumsal web sitesine içerik üretme",
+          "D": "Yeni medyada hedef kitle ile sanal iletişim kurar.\nYüz yüze iletişim ile sanal iletişim arasındaki fark açıklanır.\nHalkla ilişkilerde sanal iletişimin önemi kavratılır.\nKurumsal sanal iletişiminde hedef kitle açıklanır.\nElektronik basın bülteni hazırlatılır.\nKurumsal blog içeriği hazırlatılır.\nSanal iletişimde itibar yönetimine uygun örnek mesajlar hazırlatılır.\nHazır web sitesi taslaklarını kullanarak kurumsal web sitesi tasarlar.\nKurumsal web sitesinin önemi kavratılır.\nKurumsal web sitesi kurulurken dikkat edilmesi gereken özelliklere dikkat ettirilir.\nHazır web sitesi taslakları (Wordpress) kullanılarak kurumsal bir web sitesi hazırlatılır.\nİlgili kurumun kimliği dikkate alınarak web site planı yaptırılır.\nTemel SEO çalışması yaptırılır.\nKurumsal web sitesine içerik oluşturur.\nBelirlenen bir web sitesine kurum haberlerinden oluşan içerikler oluşturulur.\nKurumun web sitesinde yayınlanmak üzere tanıtım yazısı hazırlatılır.\nÖzel gün ve bayramlara dair 1 dakikalık kamu spotu hazırlatılır.\nWeb sitesindeki sanal basın odası kısmına basın bültenleri hazırlatılır.\n5 hafta boyunca kurumun duyuruları web sitesinde güncel olarak yayınlanır."
+        },
+        {
+          "theme": "Sosyal Medya Araçlarında Halkla İlişkiler",
+          "hours": "90",
+          "E": "Sosyal medyada yeni bir markanın kurumsal kimliğini oluşturma\nKurumsal sosyal medya hesaplarına içerik üretme\nKurum ve markaya ait kurumsal sosyal medya hesaplarını yönetme\nSosyal medyada kriz iletişimi kampanyası plan ve uygulaması",
+          "D": "Sosyal medyada yeni bir markanın kurumsal kimliğini oluşturur.\nMarka için marka kimliğini oluşturacak rengi, fontu, marka yüzü seçtirilir.\nDuyusal mesajlar ile marka imajı oluşturulmaya yönlendirilir.\nMarka sadakati oluşturmaya yönelik planlamalar yaptırılır.\nHalkla ilişkiler kampanyası için çevrim içi programlarla müzik ve seslendirmeler seçilir.\nKurumsal sosyal medya hesaplarına içerik üretir.\nBelirlenen bir kurum veya markaya ait sosyal medya hesaplarına içerik takvimi ile periyodik içerik hazırlatılır.\nÖzel gün veya bayramlar için kutlama mesajlarını içeren görsel ve metinler ile içerik oluşturulur.\nKurumun sosyal medya hesapları için kurumun özel günlerine dair içerikler oluşturulur.\nKurum etkinlik ve haberleri periyodik olarak hesaplarda paylaşılması için hazırlatılır."
+        },
+        {
+          "theme": "Sosyal Medya Araçlarında Reklam",
+          "hours": "45",
+          "E": "Sosyal medya reklamlarında hedef kitle analizi yapmak\nSosyal medyada reklam metni yazmak\nSosyal medyada reklam kampanyası oluşturmak",
+          "D": "Sosyal medya reklamlarında hedef kitleyi araştırır.\nHedeflenen kampanyanın sosyal medyadaki hedef kitle araştırması yaptırılır.\nBelirlenen hedef kitlenin analizi yaptırılır.\nHedef kitlenin kullandığı sosyal medya ve aktif kullandığı saatler konusunda araştırma hazırlatılır.\nSosyal medyada reklam metni yazar.\nReklam kampanyasının diline uygun reklam metni yazdırılır.\nSosyal medyada reklam kampanyası için mesaj stratejisinin, çekiciliklerin ve taktiklerin planlamaları yaptırılır.\nReklam kampanyası için hedef kitleye mesaj ve alt metin hazırlatılır.\nSosyal medyada reklam kampanyası oluşturur.\nReklam kampanyası için slogan ve motto hazırlatılır.\nReklam kampanyası için hâkim renk seçtirilir.\nReklam kampanyası süresince kullanılacak görseller hazırlatılır.\nReklam kampanyasında kullanılacak sosyal medya mecraları ve erişilmesi gereken kişi sayısına uygun reklam bütçesi hazırlatılır.\n5 haftalık sosyal medya planlaması yaptırılır.\nHazırlanan reklam kampanyası 5 hafta boyunca kısmi olarak uygulanır.\nSosyal medyada uygulanmak üzere birer tane online ve offline reklam kampanyası taslağı hazırlatılır."
+        }
+      ],
+      "hash": "c22f2e038e4313d180dfa3575bd36499008ea947d6c8383ed82dfc9b0592a080",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "Çağrı Merkezi İşlemleri 11 dbf",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/halklailiskiler.rar",
+      "units": [
+        {
+          "theme": "Çağrı Merkezi Temel Kavramları",
+          "hours": "12",
+          "E": "Çağrı Merkezi Kavramı ve Terimleri\nÇağrı Merkezinin Bileşenleri ve Faydaları",
+          "D": "Çağrı merkezi kavramını, önemini ve çağrı merkezlerinde kullanılan terimleri açıklar.\nKavramsal çerçevede fazla detaylara girilmeden gerekli olan tanım ve açıklamaların anlaşılması sağlanır.\nÇağrı merkezi bileşenleri ile çağrı merkezi kullanımının insanlara ve kurumlara sağladığı faydaları sıralar\nİnsan kaynağı, süreç, strateji ve teknoloji gibi bileşenlerin açıklamasını yaptırır.\nÇağrı merkezi hizmetlerinden yararlanmanın ne gibi katkılarının olduğunu belirlemesini sağlar."
+        },
+        {
+          "theme": "Çağrı Merkezi Sektörüne Genel Bakış",
+          "hours": "24",
+          "E": "Çağrı Merkezi Sektörünün Hacmi, İstihdam Durumu ve Dağılımı\nÇağrı Merkezlerinde Çalışanların Durumu\nÇağrı Merkezlerinde Telefonla İletişim\nÇağrı Merkezlerinde Hizmet Kalitesi ve Ölçümleme Araçları",
+          "D": "Çağrı merkezi sektörünün ekonomideki hacmini, coğrafi yönden/sektörel dağılımını ve istihdam durumunu teknolojiden faydalanarak sunum hazırlar.\nSektörün maddi anlamda ekonomide ne kadar bir paya sahip olduğu, hangi bölgelerde çağrı merkezlerinin kaç tane olduğu ve buralardaki çalışan sayılarının belirlenmesi sağlanır.\nHangi sektörlerin çağrı merkezi hizmetlerini kullandığını organize ettirir.\nÇağrı merkezlerindeki personelin işe alım, eğitim süreci, vardiya planlanması gibi çalışma koşullarını ve sektörde çalışanların yetkinlikleri ile etik ilkeler kapsamında sorumluluklarını açıklar.\nİnsan kaynağından ne ölçüde faydalanıldığı ve hangi koşullarda istihdam edildiğini gösteren bir araştırma yaptırır.\nNitelikli personelin görevleri ve çalışma alanlarının açıklanması sağlanır.\nMüşteriye hizmet verirken hizmetin türüne göre telefonla iletişim kurallarını açıklar.\nHerhangi bir sorunun çözümünde, kampanya bilgilendirmesi yaparken ya da telefonda satış yaparken kullanılacak teknikleri sıralatır.\nMüşteriye verilen hizmetin bireysel ve kurumsal bazda kalitesini ölçümleme araçlarını kullanır.\nÇağrı merkezinden hizmet alan kurumların ya da bu kurumların müşterilerinin aldığı hizmetin kalitesini ölçmede yöntemlerini seçtirir."
+        },
+        {
+          "theme": "Çağrı Merkezinde Teknoloji Kullanımı",
+          "hours": "72",
+          "E": "Çağrı Merkezlerinde Teknolojinin Önemi ve Katkısı\nÇağrı Merkezinde Sunulan Teknolojik Hizmetlerin Uygulanması",
+          "D": "Teknolojinin kavramsal çerçevede açıklanmasıyla birlikte önemi ve sektöre olan katkısını açıklar.\nTeknoloji konusunda fazla detaylara girilmeden kullanımı ve katkısı açısından gerekli olan tanım ve açıklamaların anlaşılması sağlanır.\nÇağrı merkezlerinde kullanılan teknolojiler ile müşterilere sunulan hizmetleri örnek çalışmalarla tek tek uygular.\nÇağrı merkezlerinde verilen hizmetlerde kullanılan teknolojilerin açıklanması sağlanır.\nTeknolojiden faydalanarak kurumsal ya da bireysel müşterilere verilen hizmetlerin açıklanması sağlanır.\nBu hizmetlerin şikâyet yönetimi, teknik destek, tele satış vb. gibi hizmetlerin kurulacak çağrı masalarında örnek çalışmalarla tek tek uygulanması sağlanır."
+        }
+      ],
+      "hash": "813fe9347d90c116d68e52a945d8c2fb27081522dd5e78d36c497aadbc4ef454",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "Halkla İlişkiler ve İletişim 9 dbf",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/halklailiskiler.rar",
+      "units": [
+        {
+          "theme": "İletişim Bilgisi",
+          "hours": "20",
+          "E": "İletişimin Önemi\nİletişim Süreci\nİletişim Türleri",
+          "D": "İletişim kavramının önemini açıklar.\nİletişim sürecindeki öğeleri şema çizerek açıklar.\nİletişim kurarken alıcıya göre doğru türün seçimini yapar."
+        },
+        {
+          "theme": "Etkin İletişim",
+          "hours": "48",
+          "E": "Dinleme Kavramı\nEmpati Kavramı\nAlgı Kavramı\nİletişimde Soru-Cevap\nİletişim Engelleri",
+          "D": "İletişimde dinlemenin önemine ve etkin dinlemenin kurallarına göre dinlemeyi açıklar.\nEmpati kavramının her alanda kullanılan iletişimde önemli olduğunu açıklar.\nGünlük hayatta iletişim kurarken algıkavramının öneminiaçıklar."
+        },
+        {
+          "theme": "İletişim Yöntemleri",
+          "hours": "32",
+          "E": "İçsel iletişim\nKişilerarası iletişim\nKitle iletişim\nGrup iletişim\nÖrgüt iletişim",
+          "D": "İçsel iletişim ile ilgili kavramları açıklar.\nKişilerarası iletişimin önemini açıklar."
+        },
+        {
+          "theme": "Müşteri ile İletişim",
+          "hours": "12",
+          "E": "Müşteri İsteklerinin Tespiti\nMüşteri İletişimini Sağlama",
+          "D": "Belirlenen bir müşteri grubunun istek ve beklentilerini belirler.\nBelirlenen bir müşteri grubu ile iletişim kurar."
+        },
+        {
+          "theme": "İletişimde Yaratıcı Drama",
+          "hours": "32",
+          "E": "Drama ile İletişim\nDramada Kullanılan Araç- Gereçleri\nÖfke Kontrolü\nStres Kontrolü\nZaman Kontrolü\nZor İnsanlarla Baş Etme",
+          "D": "Konuşma kurallarına uygun olarak drama ile etkili iletişim kurar.\nDrama oyunları araç gereçlerini hazırlayarak etkili iletişimde kullanır.\nÖfke kontrolü tekniklerine uygun sağlıklı iletişim kurar."
+        }
+      ],
+      "hash": "de8dd3c8e5b06e6ea9aedf3511b71866267ff1ca4b13f7a84a12d2a4faa3025c",
+      "formDate": "10.07.2025",
+      "grade": "9",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "Halkla İlişkilerde Yazma ve Konuşma 9 dbf",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/halklailiskiler.rar",
+      "units": [
+        {
+          "theme": "Etkin Okuma",
+          "hours": "6",
+          "E": "Etkin Okuma\nHızlı Okuma\nOkuduğunu Anlama",
+          "D": "Etkin okumanın mesleki ve toplumsal önemini açıklar.\nOkumanın amaçlarını, türlerini, yöntemlerini ve unsurlarını öğrencinin açıklaması sağlanır.\nSeçerek okuma yapılması örneklerle verilir.\nDoğru ve anlayarak okuma tekniklerini kullanarak öğrencinin verilen metni anlaması uygulama yapılarak öğretilir.\nVerilen metni kurallarına uygun olarak sesli ve sessiz okuma çalışmaları yaptırılır.\nOkuduğu metinle ilgili soru çıkarması ve sorulara cevap vermesi sağlanır.\nHızlı okuma tekniklerine göre hızlı okuma yapar.\nHızlı okuma kavramını, hızlı okumanın önemini ve yararlarını öğrenmelerine yönelik açıklamalar yapılır.\nOkuma hızı ölçülerek hızlandırma çalışmaları yaptırılır.\nVerilen metni doğru ve anlayarak okur.\nDoğru ve anlayarak okuma tekniklerini kullanarak öğrencinin verilen metni anlaması sağlanır.\nOkuduğu metinle ilgili soru çıkarması ve sorulara cevap vermesi uygulamalarla örneklendirilir."
+        },
+        {
+          "theme": "Mesleki Yazılar",
+          "hours": "36",
+          "E": "Tanıtım Yazıları ve Açılış Konuşması\nDavetiye, Broşür, El İlanı, Afiş\nBasın Bülteni, Basın Bildirisi, Basın Kiti ve Rapor\nResmi Yazılar",
+          "D": "Yazım ve hitap kurallarına dikkat ederek tanıtım yazısı ve açılış konuşması yazar.\nTanıtım yazısı ile ilgili kavramlar üzerinde durulur.\nTanıtım yazısı hazırlarken dikkat edilecek noktalar göz önüne alınarak tanıtım yazısı yazdırılır.\nTanıtım yazısı yazmanın kurallarını uygulamada örneklendirilir.\nTanıtım yazısı çeşitlerine örnekler verdirilir.\nAçış konuşması kavramı açıklanır.\nAçış ve açılış konuşması arasındaki farkları örneklerle gösterilir.\nYapılacak etkinliğin türüne göre açış konuşması hazırlattırılır.\nAçılış konuşması hazırlamanın kuralları uygulamalı olarak verilir.\nYazım, hitap, tasarım kurallarına uygun olarak davetiye, broşür, el ilanı ve afiş hazırlar.\nDavetiye kavramı açıklatılır.\nDavetiyenin içeriğinde verilebilecek bilgiler doğrultusunda örnekler yaptırılır.\nDavetiye yazmanın kuralları örneklerle gösterilir.\nBroşürün ne olduğunu broşürü oluşturan öğeler örnekler üzerinden gösterilir.\nBroşür hazırlamada dikkat edilmesi gereken noktalar uygulamalı gösterilir.\nBroşür tasarımı yaptırılır.\nEl ilanının ne olduğunu açıklanır.\nEl ilanı hazırlamada dikkat edilmesi gereken noktalar örnekler üzerinden gösterilir.\nAfişin ne olduğu ve afiş çeşitleri uygulanarak hazırlattırılır.\nBasın bülteni, basın bildirisi, basın kiti ve rapor hazırlarken nelere dikkat edileceğini açıklar.\nBasın bülteni, basın bildirisi, basın kiti kavramları açıklanır."
+        },
+        {
+          "theme": "Türkçeyi Güzel Konuşma",
+          "hours": "42",
+          "E": "Ses ve Nefes Denetimi\nHarflerin ve Kelimelerin Doğru Telaffuzu\nKonuşmayı Anlamlı Kılan Öğeler\nRadyo ve Televizyon Yayınlarında Türkçe’nin Kullanımı\nİyi Bir Konuşmacı, Spiker ve Sunucuda Bulunması Gereken Özellikler\nBeden Dili",
+          "D": "Güzel konuşmanın ilk aşaması olan ses ve nefes denetimini doğru teknik ve egzersizlerle uygular.\nGüzel konuşmanın toplum hayatındaki önemine vurgu yapılır.\nKonuşmanın unsurları ve doğru nefes alma teknikleri örneklerle gösterilir.\nDoğru nefes almanın insan sağlığı üzerindeki etkilerine değinilir.\nDoğru nefes almayı gösterir.\nÜnlü sesleri ve ünsüz sesleri doğru çıkarmalarını sağlar.\nSesin nitelikleri ve ses kusurlarını uygulamalarla gösterir.\nSes ve diyafram alıştırmaları yaptırılır.\nFonetik alfabeye göre harfleri ve kelimeleri doğru telaffuz eder.\nTürkçenin ses özellikleri açıklanır.\nYazı dili ile konuşma dili arasındaki farkları şive, lehçe ve ağız konusunu örneklerle açıklanır.\nSes, hece ve kelimelerin doğru anlaşılır olması için boğumlama ve sağ deyi yaptırılır.\nKelimelerin doğru telaffuz edilmesi sağlanır.\nHarflerin söyleyiş kuralları üzerinde durulur.\nDoğru bilinen yanlışlar tablo ile gösterilir.\nMetin okumaları ve tekerlemeleri yaptırılır.\nKonuşmayı anlamlı kılan vurgu, tonlama, durak gibi öğeleri doğru yerde ve zamanda kullanır.\nSes, hece ve kelimelerin doğru anlaşılır olması için vurgu, tonlama, durak, ezgi, ulama, bükümlülük çalışmaları yaptırılır.\nTekerleme, şiir ve hitabet metni okuma çalışmaları yaptırılır.\nYayınlarda Türkçeyi doğru ve güzel kullanmanın önemini sıklıkla yapılan yanlışları açıklar.\nRadyo ve Televizyon yayınlarının dil kullanımı açısından önemine vurgu yapılır.\nTelevizyon ve radyo yayınlarında Türkçe kullanımı ve kuralları örneklerle gösterilir.\nSes, kelime ve söyleyiş hatalarını bulmayı gösterir.\nAnlatım hatalarını bulmayı gösterir.\nİyi bir konuşmacı, spiker ve sunucuda bulunması gereken özellikleri sıralar.\nSpikerlerin ve sunucuların özellikleri sıralanır.\nSpikerlerin ve sunucuların sorumluluklarına değinilir.\nSpikerler ve sunucular için olması gereken etik kurallar açıklanır.\nBeden dilini etkin kullanarak mesajın doğru verilmesini ve verilen mesajı doğru anlamayı açıklar.\nBeden dilinin önemine vurgu yapılır.\nBeden dilindeki farklılıkları oluşturan unsurlar gösterilir.\nJest ve mimikle ile iletişime geçme yöntemleri açıklanır.\nJest olarak el ve kollar ile ayak ve bacakların kullanımı konusunda uygulamalar yaptırılır.\nBaş, göz ve mimiklerin kullanımı ile ilgili uygulamalar yaptırılır."
+        },
+        {
+          "theme": "Görgü Kuralları",
+          "hours": "24",
+          "E": "Görgü ve Nezaket Kuralları\nProtokol Kuralları",
+          "D": "Günlük hayatta ve iş hayatında uyulması gereken görgü ve nezaket kurallarını açıklar.\nGünlük hayatta ve iş hayatında karşılama-uğurlama, tanışma- selamlaşma, konuşma, hitap etme, giyinme, davet, toplantı, telefonla konuşma, hediyeleşme ve yemek gibi ortam ve durumlarda uyulması gereken görgü ve nezaket kurallarına vurgu yapılır.\nİş hayatında, resmî törenlerde, makam odaları-araçlarında uyulması gereken protokol kurallarını açıklar.\nİş hayatında, resmî törenlerde, makam odaları-araçlarında karşılama-uğurlama, tanışma-selamlaşma, konuşma, hitap etme, giyinme, davet, toplantı, telefonla konuşma ve yemek gibi ortam ve durumlarda uyulması gereken protokol kurallarına vurgu yapılır."
+        }
+      ],
+      "hash": "c709e62d368eca3d36c0c953b381539ad6d8155b4cdfbf2dfc6bdbd698b941a7",
+      "formDate": "10.07.2025",
+      "grade": "9",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "Ofis Uygulamaları 9 dbf (Ortak)",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/halklailiskiler.rar",
+      "units": [
+        {
+          "theme": "Kelime İşlemci",
+          "hours": "66",
+          "E": "Kelime işlemci programı\nDosya menüsü\nMetin ve Paragraf biçimlendirme\nStiller ve Dokümanda Gezinme\nTablo, Resim, Şekil ve Grafik ekleme\nSayfa Düzeni ve Sayfa Görünümleri\nYazım Denetimi ve Dokümanın Yazma",
+          "D": "Kelime İşlemci Programında program arabirimini oluşturan temel bileşenleri tanır.\nDosya Menüsünü kullanır.\nMetin İşlemleri ve Paragraf biçimlendirme işlemlerini uygular.\nStill uygulamaları yapar."
+        },
+        {
+          "theme": "Elektronik Tablolama",
+          "hours": "51",
+          "E": "Elektronik Tablolama programı\nHücreler ve Çalışma Sayfalarının biçimlendirilmesi\nÇalışma Sayfaları ve Kitapları\nVeriler\nGrafikler\nFonksiyonlar\nYazdırma",
+          "D": "Elektronik tablolama programını tanır.\nHücreleri ve çalışma sayfalarını biçimlendirme işlemlerini yapar."
+        },
+        {
+          "theme": "Sunu Hazırlama",
+          "hours": "27",
+          "E": "Sunu hazırlama programı\nSlaytla çalışma\nSlayt tasarımı yapma\nSlayt nesneleri ile çalışma\nGösteri ayarlarını yapma\nYazdırma işlemleri",
+          "D": "Sunu Hazırlama programını tanır.\nSlaytla çalışır.\nSlayt tasarımı yapar.\nSlayt nesneleri ile çalışır.\nGösteri ayarlarını yapar.\nProgram seçenekleri ile çalışır."
+        }
+      ],
+      "hash": "6ba5ec96391e9bff7d1a1242fc663c811c3f734d14fc1e119c117b80eaf7d51f",
+      "formDate": "10.07.2025",
+      "grade": "9",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    }
+  ]
+}

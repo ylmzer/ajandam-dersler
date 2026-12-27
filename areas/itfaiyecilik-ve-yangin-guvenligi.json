@@ -1,0 +1,667 @@
+{
+  "schema": 1,
+  "version": 1,
+  "area": "İtfaiyecilik ve Yangın Güvenliği",
+  "courses": [
+    {
+      "name": "İTFAİYE EKİPMANI 9",
+      "model": "maarif",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9/itfaiyecilik.rar",
+      "units": [
+        {
+          "theme": "İtfaiyecilikteİşSağlığıveGüvenliği",
+          "hours": "24",
+          "D": "İtfaiyecilikteiş sağlığıve güvenliği tedbirlerini uygulayabilme",
+          "E": "İşSağlığıve GüvenliğiKuralları KişiselKoruyucu Donanımlar YüksekteveKapalı AlandaÇalışma MeslekHastalıkları veSağlıkRiskleri"
+        },
+        {
+          "theme": "TeknikElAletleri",
+          "hours": "24",
+          "D": "Teknikel aletlerini kullanabilme",
+          "E": "Kesme,Ayırmave ŞekillendirmeAletleri Sıkma,Sökmeve BağlantıAletleri GüçMotorluAletler DiğerYardımcıAletler"
+        },
+        {
+          "theme": "YangınaMüdahaleEkipmanı",
+          "hours": "36",
+          "D": "Yangına müdahale ekipmanını kullanabilme",
+          "E": "YangınSöndürme Ekipmanı"
+        },
+        {
+          "theme": "KurtarmaEkipmanı",
+          "hours": "36",
+          "D": "Kurtarma Ekipmanını Kullanabilme",
+          "E": "AramaveKurtarma Ekipmanı Kesme,Ayırmave KaldırmaEkipmanı"
+        },
+        {
+          "theme": "İtfaiyeMüdahaleAraçları",
+          "hours": "32",
+          "D": "İtfaiye müdahale araçlarının kontrolünü yapabilme",
+          "E": "İtfaiyeMüdahaleAraç Çeşitleri İtfaiyeMüdahaleAraç Sistemleri İtfaiyeMüdahale"
+        },
+        {
+          "theme": "YangınAlgılamaveGüvenlikSistemleri",
+          "hours": "28",
+          "D": "Yangınalgılama vegüvenlik sistemlerini kullanabilme",
+          "E": "YangınAlgılamave AlarmSistemleri SabitYangın Söndürme Sistemleri BinaYangın GüvenlikSistemleri"
+        }
+      ],
+      "hash": "4ece1406e4f56ad76e466faca33d369888935b3363de613a0e15a8e1111ae900",
+      "formDate": "07.09.2026",
+      "grade": "9",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/İTFAİYE EKİPMANI 9 (İtfaiyecilik ve Yangın Güv).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "TEKNİK RESİM 9",
+      "model": "maarif",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9/itfaiyecilik.rar",
+      "units": [
+        {
+          "theme": "Teknik Resim Temel Kavramları",
+          "hours": "8",
+          "D": "Teknik resmin temel kavramlarını açıklayabilme",
+          "E": "Teknik Resim ve Önemi Teknik Resimde Kullanılan Kalem ve Silgiler Teknik Resimde Kullanılan Cetveller Teknik Resimde Kullanılan Gönyeler Teknik Resimde Kullanılan Pergel ve Şablonlar Teknik Resimde Kullanılan Resim Kâğıtları Teknik Resimde Kullanılan Çizim Araçlarının Saklanması",
+          "steps": "Teknik resmin tarihsel gelişimine yönelik pano hazırlamak. Teknik resimde var olan standartların listesini yapmak. Teknik resimde kullanılan kalemler, silgiler ve bunların kullanıldığı yerlerin listesini / tablosunu yapmak. Teknik resimde kullanılan cetvel ve gönyelerin listesini yapmak. Teknik resimde kullanılan pergel ve şablon listelerini yapmak. Kâğıt çeşitlerinin dosyalama uygulamalarını yapmak.",
+          "skills": "SDB3.1, SDB3.3",
+          "values": "D3.2, D17.2",
+          "literacy": "OB1, OB4"
+        },
+        {
+          "theme": "Geometrik Çizimler",
+          "hours": "10",
+          "D": "Geometrik çizimler Yapabilme",
+          "E": "Eğik ve Dik Standart Yazı",
+          "steps": "Eğik ve dik standart yazı ile alfabe uygulaması yapmak. Eğik ve dik standart yazı ile çeşitli metin uygulamaları yapmak . Serbest elle çizgi çizme uygulaması yapmak. Teknik resim çizim araçları ile çeşitli çizgiler çizmek. Paralel ve dik doğruların çizimini yapmak. Doğru parçalarının bölünmesine ilişkin uygulamalar yapmak. Daire içine çokgen çizmek. Teğet çizim uygulamaları yapmak.",
+          "skills": "SDB3.3",
+          "values": "D3.1",
+          "literacy": "OB4"
+        },
+        {
+          "theme": "Görünüş Çıkarma ve Kesit Görünüşler",
+          "hours": "30",
+          "D": "Görünüş çıkarma ve kesit işlemini yapabilme",
+          "E": "Görünüş Çıkarma Kesit Görünüşler",
+          "steps": "Noktanın izdüşümünü çizmek. Doğrunun izdüşümünü çizmek. Düzlemlerin izdüşümünü çizmek. Cisimlerin izdüşümünü çizmek. Serbest el Teknik resim çizim araçları kullanarak üç görünüş çizmek. Teknik resim çizim araçları kullanarak tek görünüşün yeterli olduğu çizim uygulaması yapmak. Teknik resim çizim araçları kullanarak iki veya daha fazla görünüş çizmek. Yardımcı, detay ve özel görünüş uygulamaları yapmak. Serbest el ve çizim takımlarıyla parçanın özelliğine uygun türde kesit alma uygulamaları yapmak.",
+          "skills": "SDB3.3",
+          "values": "D3.1",
+          "literacy": "OB4"
+        },
+        {
+          "theme": "Ölçülendirme, Yüzey İşlemleri ve Tolerans",
+          "hours": "14",
+          "D": "Ölçülendirme, Yüzey ve Tolerans İşlemlerini Yapabilme",
+          "E": "Ölçülendirme Yüzey İşlemleri Tolerans",
+          "steps": "Teknik resim kurallarına göre çizilen iş parçasının ölçülendirme uygulamalarını yapmak. Teknik resim kurallarına göre çizilen iş parçası resmi üzerine uygun yüzey işleme işaretleri çizmek.",
+          "skills": "SDB3.3",
+          "values": "D12.1",
+          "literacy": "OB4"
+        },
+        {
+          "theme": "Kroki, Perspektif ve Yapım Resmi",
+          "hours": "10",
+          "D": "Kroki, Perspektif ve Yapım Resmi Çizebilme",
+          "E": "Kroki Çizimi Perspektif Çizimi İmalat Resmi Çizimi",
+          "steps": "Kroki çizimi uygulamaları yapmak. Perspektif çizimi uygulamaları yapmak. Yapım resmi çizim uygulamaları yapmak.",
+          "skills": "SDB3.3",
+          "values": "D6.2, D16.1",
+          "literacy": "OB4"
+        }
+      ],
+      "hash": "32f4bdc57a957a71209e633e66b6ed42db490c21461ebf04050224a4be06a355",
+      "formDate": "07.09.2026",
+      "grade": "9",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/TEKNİK RESİM 9 ORTAK (MAKİNE VE TASARIM TEKNOLOJİSİ).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "TEMEL İTFAİYECİLİK 9",
+      "model": "maarif",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9/itfaiyecilik.rar",
+      "units": [
+        {
+          "theme": "İtfaiyecilik Teşkilatı",
+          "hours": "24",
+          "D": "İtfaiyecilik teşkilatı oluşturabilme",
+          "E": "İtfaiyecilik Mesleği İtfaiye Organizasyonu"
+        },
+        {
+          "theme": "Yanma ve Yangın",
+          "hours": "48",
+          "D": "Yanma ve yangın açıklayabilme",
+          "E": "Yanma Olayı Yangın Sınıfları ve Yanıcı Madde Özellikleri"
+        },
+        {
+          "theme": "Elektrik Güvenliği",
+          "hours": "36",
+          "D": "Yanma ve Yangın",
+          "E": "Isı ve Isı Transferi Yangın Ortamındaki Tehlikeler Yangının Gelişim Süreci ve Davranışı Yangın Kaynaklı Riskler"
+        }
+      ],
+      "hash": "2afd7a3c28a64dcf562800e2a90682fbdcee65aacf1e2d2bdf5a3a2632a633cb",
+      "formDate": "07.09.2026",
+      "grade": "9",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/TEMEL İTFAİYECİLİK 9 (İTFAİYECİLİK VE YANGIN GÜVENLİĞİ).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "ATÖLYE_DBF_10 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/itfaiyecilik.rar",
+      "units": [
+        {
+          "theme": "Arama Kurtarmaya Hazırlık",
+          "hours": "21",
+          "E": "Doğal Afet Hareket Planı\nArama Kurtarma Ekibinin Kurulması\nÇevre Ve Ekibe Yönelik Güvenlik Tedbirler\nEnkaz Ve Göçük Değerlendirmesi",
+          "D": "Doğal afet hareket planı yapar.\nArama kurtarmaya başlamadan önce arama kurtarma ekibini kurar.\nArama kurtarmaya başlamadan önce kurallarına uygun şekilde iş sağlığı ve güvenliği tedbirlerini alır.\nArama kurtarmaya başlamadan önce enkazın / göçüğün durumunu ve riskleri değerlendirir."
+        },
+        {
+          "theme": "Basit Arama",
+          "hours": "23",
+          "E": "Kişisel Arama\nToprak Kaymasında Ve Çökmesinde Arama\nKöpekle Arama\nÇığ Düşmelerinde Arama- Kurtarma",
+          "D": "Seslenme, dokunma ve dinleme yöntemleri ile arama yapar.\nToprak kayması ve çökme durumlarında toprak aktarıp arama yapar.\nEğitimli köpekleri yönlendirip arama yapar.\nÇığ düşmelerinde çeşitli arama kurtarma tekniklerini uygulayıp belirlenen yerlerde arama işlemini gerçekleştirir."
+        },
+        {
+          "theme": "Cihaz İle Arama",
+          "hours": "20",
+          "E": "Termal Kamera İle Arama\nEnkaz Ve Göçükte Görüntülü Cihaz İle Arama\nEnkaz Ve Göçükte Ses Dinleme Cihazı İle Arama",
+          "D": "Enkaz bölgesinde ısıya duyarlı kameralar yardımıyla arama işlemini gerçekleştirir.\nEnkaz ve göçük bölgelerinde kameralı arama cihazları ile arama yapar.\nEnkaz ve göçük bölgelerinde ses dinleme cihazları ile arama yapar."
+        },
+        {
+          "theme": "Enkaz ve Göçük Altındaki Canlıların Kurtarılması",
+          "hours": "20",
+          "E": "Enkaz Ve Göçükte Yol Açılması\nYıkıntının Desteklenmesi",
+          "D": "Enkaz ve göçük bölgesinde kazazedeye ulaşmak amacıyla kurallara uygun yol açar.\nEnkazın arama kurtarmaya engel oluşturan kısmına uygulanacak destekleme yöntemini belirleyerek enkazı uzaklaştırır."
+        },
+        {
+          "theme": "Su Baskınında Canlıları Kurtarma",
+          "hours": "20",
+          "E": "Suyun Tahliyesi\nCanlının Tahliyesi",
+          "D": "Su tahliyesi için kullanılacak ekipmanı seçerek suyu tahliye eder.\nSu baskınında mahsur kalan canlıya ulaşarak canlıyı sudan kurtarma yöntemlerini uygular."
+        },
+        {
+          "theme": "Trafik Kazalarında Kurtarma",
+          "hours": "60",
+          "E": "Olay Yerinin Güvenliği\nAracın Sabitlenmesi\nElektrik Tesisatının Kesilmesi",
+          "D": "Emniyet şeridi çekerek olay yerinde personel ve kazazede güvenliğini sağlar.\nMüdahale öncesi sabitleme yöntemlerini kullanarak kaza yapan aracı sabitler.\nAraçtaki akü bağlantılarını güvenli bir şekilde kuralına göre söker."
+        },
+        {
+          "theme": "Yüksekten Kurtarma",
+          "hours": "52",
+          "E": "Atlama Yatağı Açılması\nMerdivenle Kurtarma\nSedye İle Kurtarma\nKurtarma Tüneli İle Kurtarma",
+          "D": "Atlama yatağı kurulacak yere göre tekniğine uygun atlama yatağı açar.\nOlay yerinden canlıyı merdivenle güvenle indirir.\nKurallarına uygun olarak olay yerinde sedye ile canlıyı sabitleyerek taşır\nKurtarma tünelini binaya monte ederek kontrollü bir şekilde kurtarma yapar"
+        },
+        {
+          "theme": "Asansörden Kurtarma",
+          "hours": "30",
+          "E": "Asansör Enerjisi Kesilmesi\nKabinin Kat Hizasına Getirilmesi\nAsansör Kapısı Açılması\nKabin İle Kuyu Duvarı Arasındaki Sıkışmalarda Kurtarma",
+          "D": "Asansör kumanda panosundan elektrik enerjisini keser.\nTekniğine uygun şekilde asansör kabinini kat hizasına ulaştırır.\nAsansör kapısını acil açma anahtarı veya kırma / açma teknikleri ile güvenli şekilde açar.\nKabin ile kuyu duvarı arasındaki bölgede sıkışan kazazedeyi ayırma / kesme işlemi ile çıkartır."
+        },
+        {
+          "theme": "Kuyudan Kurtarma",
+          "hours": "30",
+          "E": "Kuyuya İnme Hazırlıkları\nCanlının Kuyudan Çıkarılması",
+          "D": "Kuyuda zehirli gaz ve oksijen ölçümü sonrası aydınlatma, aspirasyon ve vantilasyon işlemlerini gerçekleştirerek tripodu kurar.\nİş sağlığı ve güvenliği tedbirlerini alarak kuyudan uygun yöntemlerle kazazedeyi çıkarır."
+        },
+        {
+          "theme": "İlkyardım",
+          "hours": "68",
+          "E": "İlkyardım İçin Durum Analizi\nKazazedeye Psikolojik Destek\nTemel Yaşam Desteği\nKanamaya Ve Şoka Müdahale\nGöze, Kulağa Ve Buruna Kaçan Yabancı Cismin Çıkarılması",
+          "D": "İlk yardım önceliklerini saptayarak olay yerini ve yaralıyı değerlendirir.\nKazazedenin durumunu değerlendirip kazazede ile iletişim kurar.\nKazazedenin nabız kontrolü ile kan dolaşımını değerlendirerek durumuna göre uygun suni solunum ve kalp masajı uygulamalarını gerçekleştirir.\nVücutta baskı uygulanacak noktaları tespit ederek kanamaya müdahale eder.\nGöze, kulağa ve buruna kaçan yabancı cisimleri tespit ederek çıkartır."
+        }
+      ],
+      "hash": "25751f7b005af56aba6e8aedb6075aff8007c56e216f2032884876dc4c4108d9",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "ATÖLYE 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/itfaiyecilik.rar",
+      "units": [
+        {
+          "theme": "Olay Yerine İntikal",
+          "hours": "20",
+          "E": "İtfai Olay İhbarının Alınması\nOlay Yerine İntikal Öncesi Hazırlıklar\nİstasyondan Çıkış Yapılması",
+          "D": "Haberleşme cihazlarını kurallarına uygun olarak kullanarak gelen ihbarı alır.\nHaberleşme cihazlarının çeşitlerini ve kullanım şekilleri açıklanır.\nTeslim aldığı haberleşme cihazlarının kontrol aşamaları sıralanır.\nGörevi tamamladığında, nöbeti sırasında meydana gelen olaylar listelenir.\nAldığı ihbarları içeriklerine göre sınıflandırır.\nHer öğrenciye farklı itfai olay ihbarlarının alınması, personele duyurulması uygulaması yaptırılır.\nGelen ihbara göre ekipleri, ilgili kuruluşlarla iletişim halinde, uygun güzergâhtan olay yerine sevk eder.\nOlay yerine en uygun ulaşım güzergâhını seçme işlemi açıklanır.\nYangına müdahale araç ve ekipleri tanımlanır.\nYangın olayları ile ilgili ayrıntılar açıklanır.\nBirimler arasında bilgi aktarım yöntemleri açıklanır.\nHer öğrenciye olaya müdahale eden ekiple komuta merkezi arası haberleşme uygulaması farklı senaryolar halinde yaptırılır.\nYangın olayları ile ilgili kuruluşları listeler.\nGelen ihbarın niteliğine bağlı olarak, yollarda uygun hareket tarzına göre olay mahalline ulaşır.\nKişisel koruyucu donanımlar açıklanır.\nHer öğrenciye yangına müdahale kişisel koruyucu donanımın kuşanılması uygulaması yaptırılır.\nGelen ihbarın niteliğine bağlı olarak kişisel koruyucu donanımını kuşanır.\nİstasyondan hızlı ve güvenli çıkış yapma yöntemler açıklanır.\nStandart çıkış yöntemi açıklanır.\nUlaşım sırasında yollarda hareket tarzı açıklanır."
+        },
+        {
+          "theme": "Tabyalama",
+          "hours": "25",
+          "E": "Araç ve Ekipman Tabyalaması\nEkip Tabyalaması\nİkaz ve İşaretlemeler",
+          "D": "Olay yerindeki tehlikeleri belirleyip yangına müdahale araç ve ekipmanları için uygun tabyalama alanı seçer.\nTabyalama açıklanır.\nTabyalamanın önemi açıklanır.\nTabyalamanın türleri sıralanır.\nAraç tabyalaması açıklanır.\nEkipman tabyalaması açıklanır.\nHer öğrenciye farklı olaylara göre itfaiye araçlarının tabyalanması(Olay yerine yerleşim) uygulaması yaptırılır.\nYanıcı maddenin ve yanan yerin konumuna uygun müdahale şeklini belirler.\nMüdahale ekipleri tanımlanır.\nTabyalama yönetimi açıklanır.\nTabyalama planlamasının aşamaları sıralanır.\nEkip tabyalamasını açıklanır.\nHer öğrenciye müdahale ekiplerinin yerleşimi uygulaması yaptırılır.\nKaynakların yönetimi açıklanır.\nTabyalamada yönetim ve organizasyon açıklanır.\nTabyalamaya etki eden değişken faktörler açıklanır.\nOlayın seyrine göre yangına müdahale ekiplerini organize ederek yönetir.\nİkaz ve işaretlemelerin önemi açıklanır.\nİkaz ve işaretlemeler için kullanılan malzemeler listelenir.\nGüvenlik şeritleri açıklanır.\nHer öğrenciye olay yeri güvenliği için ikaz ve işaretleme malzemeleri yerleştirme uygulaması yaptırılır."
+        },
+        {
+          "theme": "Yangında İlerleme",
+          "hours": "60",
+          "E": "Yangın Hortumu Açılması",
+          "D": "Yangın hortumlarını ve yangına müdahalede kullanılan diğer ekipmanları kurallarına uygun kullanır.\nYangın hortumları açıklanır.\nHidrantlar açıklanır.\nLanslar açıklanır.\nİtfaiye aracı bağlantıları açıklanır.\nİkmal yöntemleri sıralanır.\nHortum kullanıcı personel tanımlanır.\nMıntıkacı ve merdivenci personel tanımlanır.\nYangında hortumla birlikte kullanılan diğer ekipmanlar listelenir."
+        },
+        {
+          "theme": "İtfaiye Araç Ekipmanlarının Kullanımı",
+          "hours": "30",
+          "E": "İtfaiye Merdiven Aracı\nMotopomp\nİtfaiye Aracı Kumanda Panosu",
+          "D": "Merdiven aracının özelliklerini dikkate alıp merdiven aracı kumanda panosu ve merdiven simülatörünü kullanır.\nMerdiven araçları listelenir.\nMerdiven aracının dengesinin sağlanması açıklanır.\nMerdivenin açılmasına engel olan etkenler sıralanır.\nMerdiven aracına kumanda etme açıklanır.\nHer öğrenciye merdiven aracında hidrolik merdivene kumanda etme uygulaması yaptırılır.\nUygun bağlantı şekline göre motopomp (motorlu tulumba) kullanır.\nMotopomp çeşitleri sıralanır.\nMotopomp hortum bağlantı şekilleri açıklanır.\nMotopomp kumanda şekilleri açıklanır.\nHer öğrenciye motopompu çalıştırma, su basma uygulaması yaptırılır.\nİtfaiye araçlarının üzerinde bulunan ekipmanları tekniğine uygun kullanır.\nİtfaiye araçları açıklanır.\nİtfaiye araçlarının su ile beslemesinin gereği açıklanır."
+        },
+        {
+          "theme": "Yanıcı Maddeyi Ortadan Kaldırarak Söndürme",
+          "hours": "30",
+          "E": "Yanan Maddenin Isıdan Ayrılması\nAra Boşluğun Meydana Getirilmesi",
+          "D": "Uygun yöntem ile yanıcı maddeyi yanan ortamdan ayırıp söndürür.\nYanan madde nitelendirilir.\nYanıcı maddeyi ısıdan ayırma tarif edilir.\nKatı yanıcı maddeyi emniyetli alana nakletme planı yapılır.\nSıvı ve gaz akışını kesmenin gerekliliği açıklanır.\nEngelleme prensibi açıklanır.\nHer öğrenciye yanan maddeyi ortamdan ayırarak söndürme uygulaması yaptırılır.\nYangın ortamında ara boşluğu meydana getirip yangını söndürür.\nYangının yayılma yönü tarif edilir.\nAra boşluğu açmanın amacı ve önemi açıklanır.\nAra boşluğu açmada kullanılan yöntemler açıklanır.\nHer öğrenciye ara boşluk oluşturarak söndürme uygulaması yaptırılır."
+        },
+        {
+          "theme": "Yangını Soğutma Yaparak Söndürme",
+          "hours": "30",
+          "E": "Su İle Soğutarak Söndürme\nKimyasal Maddelerle Soğutarak Söndürme",
+          "D": "Yanıcı maddeyi su ile soğutup yangını söndürür.\nSoğutma prensibi açıklanır.\nSu ile söndürme prensibi açıklanır.\nSuyun avantaj ve dezavantajları sıralanır.\nSu işleme teknikleri sıralanır.\nHer öğrenciye yanıcı maddeyi su ile soğutarak söndürme uygulaması yaptırılır.\nYanıcı maddeyi kimyasal maddelerle soğutup yangını söndürür.\nKimyasal soğutma maddesi tarif edilir.\nKimyasal soğutma madde çeşitleri ve kullanım yöntemleri sıralanır.\nHer öğrenciye yanıcı maddeyi kimyasal madde ile soğutarak söndürme uygulaması yaptırılır."
+        },
+        {
+          "theme": "Yangını Havayı Keserek Söndürme",
+          "hours": "50",
+          "E": "Yangını Örterek Söndürme\nYangını Köpük ile Boğarak Söndürme",
+          "D": "Yanan maddenin üzerini kum ve diğer materyallerle örtüp söndürür.\nYanıcı maddeyi örtmenin söndürmeye etkisi açıklanır.\nYanmaz örtü tarif edilir.\nYanmaz örtüyle yanan maddelerin söndürülmesi açıklanır.\nYanan maddeyi kum ve diğer materyallerle ile örtme açıklanır.\nHer öğrenciye yanıcı maddeyi örterek söndürme uygulaması yaptırılır.\nYangını çeşitli köpükleme yöntemleriyle boğup söndürür.\nBoğma prensibi açıklanır.\nKöpük hazırlamakta kullanılan maddeler sıralanır."
+        },
+        {
+          "theme": "Özellik Arz Eden Yangınları Söndürme",
+          "hours": "50",
+          "E": "Baca Yangınları\nAraç Yangınları\nMetro, Tünel ve Yeraltı Çarşısı Yangınları",
+          "D": "Baca çeşitlerine göre uygun müdahale yöntemi ile baca yangınlarını söndürür.\nBaca çeşitlerini ve yapılarını sıralar.\nYangın önleme tedbiri olarak baca temizliğini tarif eder.\nBaca yangınlarında çatı arasını soğutmanın önemini açıklar.\nBaca soğutma işlemini açıklar.\nHer öğrenciye baca yangınını expektör ile söndürme uygulaması yaptırılır.\nAraç yangınlarında, varsa taşınan tehlikeli kimyasal maddenin çeşidini de dikkate alıp uygun müdahale yöntemi ile yangını söndürür.\nTehlikeli kimyasalları açıklar.\nEriccard cetvelini açıklar.\nAraçlar hakkında genel teknik bilgileri sıralar.\nAraç yangınına müdahale işlemlerini sıralar.\nHer öğrenciye araç yangını söndürme uygulaması yaptırılır.\nMetro, tünel ve yer altı çarşısı yangınlarını söndürür.\nMetro, tünel ve yeraltı çarşısı havalandırma çeşitleri ve çalışma prensiplerini açıklar.\nMetro, tünel ve yeraltı çarşısı yangın çeşitlerini ve müdahale yöntemlerini açıklar.\nKaçış koridorları çeşitlerini ve ilgili yönetmelik esaslarını açıklar.\nMetro, tünel ve yeraltı çarşılarında tahliye yöntemlerini açıklar."
+        },
+        {
+          "theme": "Akaryakıt, Gaz ve Kimyasal Tesis Yangınlarını Söndürme",
+          "hours": "30",
+          "E": "Akaryakıt Yangınları\nGaz Yangınları",
+          "D": "Yanan akaryakıtın cinsine uygun müdahale yöntemleri ile yangını söndürür.\nSıvı yanıcı çeşitlerini tarif eder.\nSıvı yanıcı madde özelliklerini açıklar.\nSöndürme maddesini açıklar.\nYangını söndürmeyi açıklar.\nHer öğrenciye sıvı yangınını söndürme uygulaması yaptırılır.\nYanan gazın cinsine uygun müdahale yöntemleri ile yangını söndürür.\nLPG ve doğalgazın özelliklerini açıklar.\nLPG ve doğalgaz yangınlarını söndürme biçimlerini tarif eder.\nGaz akışını kesme nedenlerini açıklar."
+        },
+        {
+          "theme": "KBRN Saldırı, Kaza ve Yangınlarına Müdahale Etme",
+          "hours": "35",
+          "E": "Kimyasal Etkilerin Tespiti\nTehlikeli Kimyasalların Etkilerinin Tespiti\nBiyolojik Etkilerin Tespiti\nNükleer Etkilerin Tespiti",
+          "D": "Tehlikeli kimyasallardan etkilenme şekillerine göre korunma yöntemlerini tespit eder.\nKimyasal savaş ajanları tanımlanır.\nTehlikeli madde çeşitleri açıklanır.\nKimyasal savaş ajanlarına karşı korunma yöntemleri açıklanır.\nKimyasal maddelerden etkilenme çeşitleri açıklanır.\nHer öğrenciye tehlikeli maddelere müdahale kılavuzunu kullanma uygulaması yaptırılır.\nÖlçüm sonuçlarına ve fiziksel yapılarına göre tehlikeli kimyasalları ayırt eder.\nTehlikeli kimyasal maddeleri tanımlanır.\nTehlikeli kimyasal maddelerin fiziksel özellikleri açıklanır.\nKimyasal madde çeşitleri sıralanır.\nBiyolojik etkilerin sonuçlarına göre korunma önlemlerini alır.\nBiyolojik etkilenme tanımlanır.\nEtkilenme tipleri açıklanır.\nBiyolojik etkilerden korunma yöntemleri açıklanır.\nRadyoaktivite ölçüm sonuçlarına göre nükleer maddelerin olumsuz etkilerine karşı önlem alır.\nMaddelerin radyoaktif özellikleri açıklanır.\nRadyoaktif bozunma türleri sıralanır.\nNükleer enerjinin oluşumu açıklanır.\nRadyoaktivite birimleri açıklanır.\nRadyoaktif kirlenme ve etkileri açıklanır.\nRadyasyonun etkilerinden korunma yolları açıklanır.\nNükleer saldırılara karşı alınacak önlemleri açıklanır.\nNBC madde sızıntısı şüphesi bulunan bölgeyi izole etme uygulaması yaptırılır.\nKBRN teması şüphesi bulunan personelin dekontaminasyon uygulaması yaptırılır."
+        }
+      ],
+      "hash": "a38e3ac196c48163534d9bec01b27597ca20c7f12007369e5d7f95d2b2d0e702",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/ATÖLYE 10 (İtfaiyecilik ve Yangın Güv).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "DOKÜMANTASYON VE ARŞİVLEME . 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/itfaiyecilik.rar",
+      "units": [
+        {
+          "theme": "Kent İtfaiyesi Dokümantasyonu ve Arşivlemesi",
+          "hours": "24",
+          "E": "Olay Dokümantasyonu ve Arşivi Yapma\nKent İtfaiyesi İş Organizasyonu Dokümantasyonu Yapma\nKent İtfaiyesi Bakım İşlemleri ve Emniyet Tedbirleri Dokümantasyonu Yapma",
+          "D": "Kurallara uygun şekilde olay raporlaması yapar. İhbar formunu açıklar.\nKeşif ve yangın raporu açıklanır.\nYangın defteri açıklanır.\nOlay yeri bilgi formu açıklanır.\nKamera ve fotoğraflarla belgeleme açıklanır.\nArşivlemenin özellikleri açıklanır.\nHer öğrenciye yangın sonrası olay yeri inceleme ve yangın raporunun hazırlanması uygulaması yaptırılır.\nKurallara uygun şekilde kent itfaiyesinde kullanılan matbu formları doldurur.\nİmza çizelgeleri açıklanır.\nEkipman ve malzeme istek formları açıklanır.\nHer öğrenciye malzeme istek formunun doldurulması uygulaması yaptırılır.\nPersonel bilgi formu açıklanır.\nGünlük eğitim takip formu ya da defteri açıklanır.\nSantral devir teslim defteri açıklanır.\nHer öğrenciye santral devir teslim defteri doldurulması uygulaması yaptırılır.\nNöbet devir teslim defteri açıklanır.\nHer öğrenciye nöbet devir teslim defteri doldurulması uygulaması yaptırılır.\nGünlük vukuat defteri açıklanır.\nHer öğrenciye günlük vukuat defteri doldurulması uygulaması yaptırılır.\nKurallara uygun şekilde kent itfaiyesi standart bakım kartlarını doldurur.\nBakım işlemleri dokümantasyonu açıklanır.\nBina yangın talimatının hazırlanması açıklanır."
+        },
+        {
+          "theme": "Yapılarda Ruhsat İşlemi",
+          "hours": "16",
+          "E": "İnşaat Öncesi Yapı Projelerini Yangın Tedbirleri Açısından Kontrol Etme\nİnşaat Sonrası Yapıların Projeye Uygunluğunu, Yangın Açısından Kontrol Etme",
+          "D": "İnşaat öncesi yapı projelerinin yangın açısından proje uygunluklarını denetler.\nYapılarda proje ve çeşitleri açıklanır.\nİtfaiyecinin yapı ruhsat işlemlerindeki görevleri ve ilgili mevzuatlar açıklanır.\nProje onay ve kontrolü açıklanır.\nRaporlamanın yapılış şekli açıklanır.\nİnşaat sonrası yapı projelerinin yangın açısından proje uygunluklarını denetler.\nİnşaat tamamlandıktan sonra proje uygunluk kontrolleri açıklanır.\nİşletme ruhsatı aşamasındaki yapıların yönetmeliğe uygunluğunun denetlenmesi açıklanır.\nİşletme ruhsatı almış işletmelerin belli aralıklarla denetlenmesi açıklanır.\nHer öğrenciye bina yangın raporu hazırlanması uygulaması yaptırılır."
+        },
+        {
+          "theme": "Havaalanı İtfaiyesi (Arff) Dokümantasyonu ve Arşivlemesi",
+          "hours": "32",
+          "E": "Uçak Kaza-Kırım Raporu Tanzim Etme",
+          "D": "Havaalanı uçak yangın ve kazalarını kamera görüntüleri ve fotoğraflar yardımı ile raporlar.\nUçak kaza-kırım raporları açıklanır.\nHer öğrenciye uçak kaza-kırım raporu hazırlanması"
+        }
+      ],
+      "hash": "e043a55dcc949bf27792480d249aec1a9d8d5ef8b8f5ad6286f8529976008ec4",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "DOĞADA ARAMA KURTARMA 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/itfaiyecilik.rar",
+      "units": [
+        {
+          "theme": "Arazide/Dağda Arama ve kurtarma",
+          "hours": "45",
+          "E": "Arama Kurtarma Organizasyonu\nAcil Durumlar Ve Müdahale Yöntemleri\nArama Kurtarma Ekipmanları\nTemel İlkyardım\nArazide/Dağda Sedye",
+          "D": "Arazide/Dağda arama kurtarma organizasyonu aşamalarını belirler.\nArazide/dağda arama kurtarma tanımlanır.\nArazide/dağda arama kurtarma organizasyonu içerisinde yapılması gerekenler sıralanır.\nArazide/dağda arama kurtarma organizasyonu içerisinde oluşturulacak ekipler açıklanır.\nArazide/dağda arama kurtarma organizasyonunda olan ekiplerin görev ve sorumlulukları açıklanır.\nArazide/dağda arama kurtarma organizasyonunda ilgili kurumlar tanımlanır.\nArazide/dağda arama kurtarma organizasyonunda kurumlar arası iletişim açıklanır.\nArazide/dağda arama kurtarma organizasyonu aşamalarında yapılması gerekenler açıklanır.\nArazide/Dağda acil durumlarda uygulanacak müdahale yöntemini belirler.\nArazide/dağda acil durumlar tanımlanır.\nArazide/dağda acil durumlarda uygulanabilecek müdahale yöntemleri açıklanır.\nArazide/Dağda uygun arama kurtarma ekipmanlarını kullanarak kurtarma yapar.\nArazide/dağda arama kurtarma çalışmasında kullanılabilecek uygun ekipmanlar açıklanır.\nArazide/dağda arama kurtarma çalışmasında kullanılabilecek uygun ekipmanlarla uygulama yapılır.\nArazide/dağda arama kurtarma çalışmasında kullanılabilecek ipler tanımlanır.\nArazide/dağda arama kurtarma çalışmasında kullanılabilecek düğümler açıklanır.\nHer öğrenciye kurtarma çalışmasında kullanılan düğümler yaptırılır.\nArazide/dağda arama kurtarma çalışmasında iple iniş teknikleri ve yöntemleri açıklanır.\nHer öğrenciye yüksek açıdan kurtarma ve alçak noktadan kurtarma çalışması yaptırılır.\nArazide/Dağda olan kazazedeye temel ilkyardım ilkelerine göre uygun müdahale eder.\nArazide/dağda olan kazazedenin yaşayabileceği olumsuz durumlar tanımlanır.\nArazide/dağda olan kazazedeye uygulanacak temel ilkyardım ilkeleri tanımlanır.\nArazide/dağda olan kazazedeye temel ilkyardım ilkelerine göre uygun müdahale yöntemi belirlenir.\nHer öğrenciye manken üzerinde CPR uygulaması yaptırılır.\nArazide/Dağda mahsur kalmış veya yaralı"
+        },
+        {
+          "theme": "Hayatta Kalma",
+          "hours": "30",
+          "E": "Yaban Hayat ve Tehlikeleri\nSu Bulma Yöntemleri\nBarınak Yapma Yöntemleri\nTemel Kampçılık Bilgileri\nBeslenme Yöntemleri",
+          "D": "Doğada yaban hayat içerisindeki tehlikeleri belirler ve gerekli önlemleri alır.\nDoğada yaban hayatı ve doğa şartları açıklanır.\nDoğada yaban hayatı içerisinde karşılaşılabilecek tehlikeler belirlenir.\nDoğada yaban hayatı içerisinde karşılaşılabilecek tehlikelere karşı gerekli önlemler alınır.\nDoğada uygun şekilde su bulma yöntemini belirler.\nDoğada su kaynaklarının bulunabileceği bölgeler belirlenir.\nDoğada uygun şekilde su bulma yöntemleri açıklanır.\nDoğada bireyin yaşam fonksiyonlarını sağlıklı bir şekilde devam ettirebilmesi için barınak yapar.\nDoğada karşılaşılabilecek olumsuz durumlar açıklanır.\nBarınak yapımında kullanılabilecek malzemeler belirlenir.\nBarınak yapma yöntemleri açıklanır.\nHer öğrenciye farklı barınak yapma uygulaması yaptırılır.\nDağcılık kurallarına göre temel kampçılık aşamalarını belirler.\nDağcılık tanımlanır.\nDağcılığın temel unsurları açıklanır.\nDağcılık malzemeleri açıklanır.\nDağcılık kurallarına göre temel kampçılık aşamaları açıklanır.\nDoğada bireyin yaşamını devam ettirebilmesi için uygun beslenme yöntemleri belirler.\nDoğada bireyin beslenme açısından yaşayabileceği sorunlar açıklanır.\nDoğada uygun beslenme yöntemleri belirlenir."
+        },
+        {
+          "theme": "Harita- Pusula",
+          "hours": "18",
+          "E": "Harita ve Pusula Kullanımı",
+          "D": "Arazide/Dağda uygun şekilde harita-pusula kullanır.\nHarita elemanları ve pusula açıklanır.\nArazide/dağda kaybolmuş birey uygun bir şekilde harita-"
+        },
+        {
+          "theme": "Sualtı ve Su Üstü Kurtarma",
+          "hours": "15",
+          "E": "Yüzme Teknikleri\nSuüstü Kurtarma Yöntemleri\nScuba Dalış\nSualtı Arama Yöntemleri",
+          "D": "Sualtı/Su üstü kurtarma personeli için yeterli olacak yüzme tekniklerini uygular.\nYüzme teknikleri açıklanır.\nKurtarma personeli için yeterli olacak yüzme teknikleri uygulanır.\nHer öğrenciye farklı yüzme teknikleri uygulaması yaptırılır.\nKurtarma tekniklerini kullanarak su üstü kurtarma yöntemini uygular.\nKurtarma yöntemleri açıklanır.\nSudan kurtarma ekipmanları sıralanır.\nSudan kurtarma yöntemleri sıralanır.\nCanlıyı yüzerek kurtarmadaki yöntem ve riskler açıklanır.\nSualtında olan kazazede veya farklı durumlar için scuba (Aletli) dalış yapar.\nSualtında oluşabilecek farklı durumlar açıklanır.\nSualtında kurtarma personeli için uygun nefes teknikleri açıklanır.\nScuba(aletli) dalış ekipmanları açıklanır.\nSualtında olan kazazede veya farklı durumlar için scuba(aletli) dalış uygulaması yapılır.\nSualtında olabilecek kazazedeler için uygun arama yöntemini belirler.\nSualtında olabilecek kazazedeler için uygun arama yöntemleri açıklanır.\nSualtında olabilecek kazazedeler için uygun arama yöntemi belirleyerek uygulanır."
+        }
+      ],
+      "hash": "56ef1c89f43ba50fca05c58d1f9d75c2dbe88ca81c5438c761ce627abd0c9949",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "DOĞAL AFETLERE HAZIRLIK.. 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/itfaiyecilik.rar",
+      "units": [
+        {
+          "theme": "Doğal Afet Hareket Planı",
+          "hours": "16",
+          "E": "Risk Bölgelerini ve Toplanma Yerlerini Belirleme\nAlternatif Ulaşım Yollarını Tespit Etme\nTesisat Hat ve Vana Yerlerini Şehir Planı Üzerinde İşaretleme\nSu Kaynaklarının Yerlerini Tespit Etme",
+          "D": "Doğal afet hareket planında risk bölgelerini ve toplanma yerlerini tespit eder.\nRisk bölgeleri tanımlanır.\nToplanma alanları tanımlanır.\nEmniyetli bölgeleri tanımlanır.\nPlan üzerinde risk bölgeleri, emniyetli bölgeler ve toplanma alanları işaretlenir.\nDoğal afet hareket planında alternatif ulaşım yollarını belirler.\nHaritadan alternatif ulaşım yolları tanımlanır.\nPlan üzerinde alternatif ulaşım yolları işaretlenir.\nDoğal afet hareket planında tesisat hat ve vana yerlerini işaretler.\nMevcut doğalgaz hatlarının yerlerini şehir yerleşim planı üzerinde işaretlenir.\nMevcut su hatlarının şehir yerleşim planı üzerinde işaretlenir.\nMevcut elektrik hatlarının yerlerini şehir yerleşim planı üzerinde işaretlenir.\nSu ve doğalgaz vana şehir yerleşim planı üzerinde işaretlenir.\nDoğal afet hareket planında su kaynaklarının yerlerini tespit eder. Doğal afet hareket planı üzerinde yerlerini işaretler.\nHaritadan kullanma suyu kaynakları işaretlenir.\nHaritadan içme suyu kaynakları işaretlenir.\nSu kaynaklarının yerleri harita üzerinde işaretlenir."
+        },
+        {
+          "theme": "Doğal Afet Seyyar Kurtarma Konteyneri",
+          "hours": "24",
+          "E": "Kurtarma ve Söndürme Ekipmanlarını Yerleştirme\nGöçük Arama Cihazlarını Yerleştirme",
+          "D": "Doğal afet seyyar kurtarma konteynerinde kurtarma ve söndürme ekipmanlarını yerleştirir.\nDoğal afet seyyar kurtarma konteynerinde kesici ekipmanlar yerleştirilir.\nDoğal afet seyyar kurtarma konteynerinde ayırıcı ekipmanlar yerleştirilir.\nDoğal afet seyyar kurtarma konteynerinde kaldırıcı ekipmanlar yerleştirilir.\nDoğal afet seyyar kurtarma konteynerinde jeneratör yerleştirilir.\nDoğal afet seyyar kurtarma konteynerinde taşınabilir yangın söndürücüler yerleştirilir.\nDoğal afet seyyar kurtarma konteynerinde göçük arama cihazlarını yerleştirir.\nDoğal afet seyyar kurtarma konteynerinde sismik dinleme cihazı yerleştirilir.\nDoğal afet seyyar kurtarma konteynerinde termal kamera cihazı yerleştirilir."
+        },
+        {
+          "theme": "Doğal Afet Tatbikatı",
+          "hours": "14",
+          "E": "Tatbikat Senaryosu Hazırlama\nOlay Yeri Tehlikeleri Hakkında Eğitimi Verme\nSenaryo Uygulama",
+          "D": "Doğal afet tatbikat senaryosu hazırlamak için gereken işlemleri yapar.\nDoğal afet tatbikatındaki ekipler oluşturulur.\nDoğal afet tatbikat senaryosunu ekiplere anlatılır.\nEkiplerin görev ve sorumlulukları açıklanır.\nHer öğrenciye farklı doğal afet tatbikat senaryosu yaptırılır.\nTatbikatta olay yeri tehlikeleri ve oluşabilecek riskler hakkında yapılmasını gerekenleri önlemler alır.\nTatbikat olay yerini tanıtarak oluşabilecek tehlikeler açıklanır.\nTatbikat olay yeri harita üzerinde yeri işaretlenerek ulaşım ve tahliye yolları belirlenir.\nTatbikatta alınabilecek önlemler hakkında eğitim verilir.\nDoğal afet tatbikatı hazırlayarak bir senaryo uygulaması aşamalarını uygular.\nTatbikat sırasında veya sonrasında oluşabilecek yangın senaryosu uygulanır.\nTatbikatta gerçekleştirilebilecek arama kurtarma senaryosu uygulanır."
+        },
+        {
+          "theme": "Depreme Hazırlık",
+          "hours": "18",
+          "E": "Deprem Etkileri\nAfet Öncesi Yapılacak İşlemler\nDepremin Etkilerine Karşı Önlemler",
+          "D": "Afet öncesi deprem etkilerini açıklar.\nDeprem tanımlanır\nTürkiye’deki ve dünyadaki deprem bölgeleri belirlenir.\nHarita üzerinde deprem bölgeleri işaretlenir.\nTürkiye’deki yer yapısı ve faylar tanımlanarak bölgeler belirlenir.\nTürkiye’nin sismik haritaları incelenir.\nDeprem şiddeti ve büyüklüğü tanımlanarak arasındaki farklar açıklanır.\nDeprem sırasında ve sonucunda oluşabilecek durumlar açıklanır.\nAfet ile ilgili mevzuat çerçevesinde yapılması gereken işlemleri belirler.\nDeprem ile ilgili mevzuat incelenerek yapılabilecek işlemler açıklanır.\nYerel afet gönüllülerin oluşturulması açıklanır.\nYerel afet gönüllüsü eğitim programları açıklanır.\nDepremin etkilerine karşı alınması gereken önlemleri alır.\nDepreme karşı bireysel olarak alabileceğimiz önlemler açıklanır.\nMevcut yapıları ve şekilleri tanımlanır.\nBinaların deprem sırasında ve sonrasında oluşabilecek etkileri açıklanır.\nDepreme dayanıklı yapılar açıklanır.\nPlanlar üzerinde işaretlemeler yapılarak depreme dayanıklı yapılara uygun yerler tespit edilir."
+        }
+      ],
+      "hash": "4865670702ace03f618426045e2b0bacb8f90766125b230a396f3a62163f5ab0",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "OTOMATİK YANGIN SÖNDÜRME SİSTEMLERİ. 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/itfaiyecilik.rar",
+      "units": [
+        {
+          "theme": "Otomatik Söndürme Sistemleri Kullanım Alanları",
+          "hours": "15",
+          "E": "Otomatik Söndürme Sistemleri Kullanım Alanları\nOtomatik Söndürme Sistemleri Kullanım Sebepleri",
+          "D": "Otomatik söndürme sistemlerinin kullanım alanlarını açıklar.\nOtomatik söndürme sistemleri açıklanır.\nOtomatik söndürme sistemlerinin kullanım alanları açıklanır.\nOtomatik söndürme sistemlerinin kullanım alanlarına göre doğru sistemin nasıl seçileceği açıklanır.\nOtomatik söndürme sistemlerinin kullanım sebeplerini açıklar.\nOtomatik söndürme sistemlerinin önemi açıklanır.\nOtomatik söndürme sistemlerinin yararları açıklanır."
+        },
+        {
+          "theme": "Gazlı Otomatik Söndürme Sistemleri",
+          "hours": "24",
+          "E": "Gazlı Otomatik Söndürme Sistemleri Çeşitleri\nKarbondioksitli Otomatik Yangın Söndürme Sistemleri\nFM-200 Gazlı Otomatik Yangın Söndürme Sistemleri\nNovec 1230 Söndürme Sistemlerinin Genel Özellikleri\nNitrojen (azot) Gazlı Söndürme Sistemlerinin Genel Özellikler",
+          "D": "Gazlı otomatik söndürme sistemlerinin çeşitlerini açıklar.\nGazlı otomatik söndürme sistemleri neden tercih edilmeli açıklanır.\nGazlı otomatik söndürme sistemlerinin avantaj ve dezavantajları açıklanır.\nKarbondioksitli otomatik yangın söndürme sistemlerini açıklar.\nKarbondioksitli otomatik yangın söndürme sistemleri neden tercih edilmeli açıklanır.\nKarbondioksitli otomatik yangın söndürme sistemleri nerelerde tercih edilmeli açıklanır.\nFM-200 gazlı otomatik yangın söndürme sistemlerini açıklar.\nFM-200 gazlı otomatik yangın söndürme sistemleri neden tercih edilmeli açıklanır.\nFM-200 gazlı otomatik yangın söndürme sistemleri nerelerde tercih edilmeli açıklanır.\nNOVEC 1230 gazlı otomatik yangın söndürme sistemlerini açıklar.\nNOVEC 1230 gazlı otomatik yangın söndürme sistemleri neden tercih edilmeli açıklanır.\nNOVEC 1230 gazlı otomatik yangın söndürme sistemleri nerelerde tercih edilmeli açıklanır.\nNitrojen gazlı otomatik yangın söndürme sistemlerini açıklar.\nNitrojen gazlı otomatik yangın söndürme sistemleri neden tercih edilmeli açıklanır.\nNitrojen gazlı otomatik yangın söndürme sistemleri nerelerde tercih edilmeli"
+        },
+        {
+          "theme": "Sulu Otomatik Söndürme Sistemleri",
+          "hours": "21",
+          "E": "Sulu Otomatik Söndürme Sistemleri Çeşitleri\nIslak Borulu Sprinkler Sistemleri\nKuru Borulu Sprinkler Sistemleri\nÖn Tepkili (Preaction) Sprinkler Sistemleri\nBaskın (Deluge) Sprinkler Sistemleri",
+          "D": "Sulu otomatik söndürme sistemlerinin çeşitlerini açıklar.\nSulu otomatik söndürme sistemleri neden tercih edilmeli açıklanır.\nSulu otomatik söndürme sistemlerinin avantaj ve dezavantajları açıklanır.\nIslak borulu sprinkler yangın söndürme sistemlerini açıklar.\nIslak borulu sprinkler yangın söndürme sistemleri neden tercih edilmeli açıklanır.\nIslak borulu sprinkler yangın söndürme sistemleri nerelerde tercih edilmeli açıklanır.\nKuru borulu sprinker yangın söndürme sistemlerini açıklar.\nKuru borulu sprinker yangın söndürme sistemleri neden tercih edilmeli açıklanır.\nKuru borulu sprinker yangın söndürme sistemleri nerelerde tercih edilmeli açıklanır.\nÖn tepkili sprinkler yangın söndürme sistemlerini açıklar.\nÖn tepkili sprinkler yangın söndürme sistemleri neden tercih edilmeli açıklanır.\nÖn tepkili sprinkler yangın söndürme sistemleri nerelerde tercih edilmeli açıklanır.\nBaskın sprinkler yangın söndürme sistemlerini açıklar.\nBaskın sprinkler yangın söndürme sistemleri neden tercih edilmeli açıklanır.\nBaskın sprinkler yangın söndürme sistemleri nerelerde tercih edilmeli açıklanır."
+        },
+        {
+          "theme": "Köpüklü Otomatik Söndürme Sistemleri",
+          "hours": "21",
+          "E": "Köpüklü Otomatik Söndürme Sistemleri Çeşitleri\nKöpük Jeneratörleri\nKöpük Konsantrasyonları\nKöpük Monitörleri\nKöpük Sprinker Sistemleri\nKöpüklü Otomatik Söndürme Sistemleri Kurulum ve Bakımı",
+          "D": "Köpüklü otomatik söndürme sistemlerinin çeşitlerini açıklar.\nKöpüklü otomatik söndürme sistemleri neden tercih edilmeli açıklanır.\nKöpüklü otomatik söndürme sistemleri avantaj ve dezavantajları açıklanır\nKöpük jeneratörleri otomatik yangın söndürme sistemlerini açıklar.\nKöpük jeneratörleri otomatik yangın söndürme sistemleri neden tercih edilmeli açıklanır.\nKöpük jeneratörleri otomatik yangın söndürme sistemleri nerelerde tercih edilmeli açıklanır.\nKöpük konsantrasyonları otomatik yangın söndürme sistemlerini açıklar.\nKöpük jeneratörleri otomatik yangın söndürme sistemleri neden tercih edilmeli açıklanır.\nKöpük jeneratörleri otomatik yangın söndürme sistemleri nerelerde tercih edilmeli açıklanır.\nKöpük monitörleri otomatik yangın söndürme sistemlerini açıklar.\nKöpük monitörleri yangın söndürme sistemleri neden tercih edilmeli açıklanır.\nKöpük monitörleri yangın söndürme sistemleri nerelerde tercih edilmeli açıklanır.\nKöpük sprinkler yangın söndürme sistemlerini açıklar.\nKöpük sprinkler yangın söndürme sistemleri neden tercih edilmeli açıklanır.\nKöpük sprinkler yangın söndürme sistemleri nerelerde tercih edilmeli açıklanır.\nKöpüklü otomatik söndürme sistemleri kurulum ve bakım işlemlerini açıklar.\nKöpüklü otomatik söndürme sistemleri kurulum esaslarını açıklanır.\nKöpüklü otomatik söndürme sistemleri"
+        },
+        {
+          "theme": "Tozlu Otomatik Söndürme Sistemleri",
+          "hours": "15",
+          "E": "KKT Yapılışı\nKKT İçeriği\nKKT Kullanım Sebebi\nKKT Kullanım Şekli",
+          "D": "KKT yapılışının aşamalarını ve yöntemini açıklar.\nKKT nedir açıklanır.\nKKT yapılışı için gerekli maddeler açıklanır.\nKKT yapılış yöntemi açıklanır.\nKKT’nin içindeki kimyasal maddelerini açıklar.\nKKT yapımında kullanılan kimyasal maddeler açıklanır.\nKKT’nin kullanım sebeplerini nedenleri ile birlikte açıklar.\nKKT kullanım nedenleri açıklanır.\nKKT kullanım kolaylığı açıklanır.\nKKT kullanımını ve şekillerini açıklar.\nKKT kullanımı aşamaları açıklanır."
+        },
+        {
+          "theme": "Davlumbaz Otomatik Söndürme Sistemleri",
+          "hours": "12",
+          "E": "Davlumbaz Otomatik Söndürme Sistemleri Çeşitleri\nDavlumbaz Otomatik Söndürme Sistemleri Çalışma Prensibi\nDavlumbaz Otomatik Söndürme Sistemleri Bakım- Onarımı",
+          "D": "Davlumbaz otomatik söndürme sistemleri çeşitlerini açıklar.\nDavlumbaz otomatik söndürme sistemleri neden tercih edilmeli açıklanır.\nDavlumbaz otomatik söndürme sistemleri avantaj ve dezavantajları açıklanır.\nDavlumbaz otomatik söndürme sistemlerinin çalışma prensipleri ve özelliklerini açıklar.\nDavlumbaz otomatik söndürme sistemlerinin çalışma prensipleri açıklanır.\nDavlumbaz otomatik söndürme sistemlerinin özellikleri açıklanır.\nDavlumbaz otomatik söndürme sistemlerinin bakım ve onarım işlemlerini açıklar.\nDavlumbaz otomatik söndürme sistemleri kurulum esaslarını açıklanır.\nDavlumbaz otomatik söndürme sistemleri bakımının önemi açıklanır.\nDavlumbaz otomatik söndürme sistemleri bakım esasları açıklanır."
+        }
+      ],
+      "hash": "25d22c29a1b13d70afff39909a6391a2ee11054f5902d3feeb0b0ac321ed075c",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "UÇAK KAZA KIRIM VE YANGINLARI. 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/itfaiyecilik.rar",
+      "units": [
+        {
+          "theme": "Acil Durum Haberleşmesi Yapmak ve Alarm Verme",
+          "hours": "16",
+          "E": "Alarm ve Gözlem Odası Operatörlüğü\nHavaalanında Acil Durum Haberleşmesi",
+          "D": "Havaalanında acil durum haberleşmesi yapar.\nHavaalanı haberleşme ve alarm sistemleri, havaalanında olabilecek acil durumlar açıklanır.\nHavaalanında haberleşme ve alarm sistemleri çalıştırma esaslarının belirtildiği SHGM’nin(Sivil Havacılık Genel Müdürlüğü) yayınladığı havaalanlarında kurtarma ve yangınla mücadele hizmetleri yayını ve Annex- 14(Havaalanları, Cilt I — Havaalanı Tasarımı ve İşletiminde yer alan hükümler gereğince uygun şekilde anlatılmalıdır.\nHavaalanında acil durumlarda birimler arası haberleşmeyi sağlar.\nHavaalanı acil durumlarında kullanılan haberleşme araçları, havaalanında birimler arası haberleşme prosedürü açıklanır.\nFonetik alfabe açıklanır.(Milli ve Uluslararası)\nICAO tarafından belirlenen standartlar açıklanır.\nHer öğrenciye havaalanında birimler arası telsiz haberleşmesi yaptırılması uygulaması yaptırılır."
+        },
+        {
+          "theme": "Uçak Kazasına Müdahale Etme",
+          "hours": "24",
+          "E": "İstasyondan Çıkış\nOlay Değerlendirmesi\nUçak Kazasında Pozisyon\nUçak Yangınına Müdahale",
+          "D": "Uçak kazasında alarmın durumuna göre istasyondan çıkış yapar.\nHava alanında hizmet gerektirecek acil durumlar tanımlanır.\nARFF istasyonundan çıkış aşamaları ve çıkış yapılırken araç içerisinde bulunması gereken ekipmanlar açıklanır.\nUçak kazasında hava ve arazi şartlarına göre tehlikeli maddelerin değerlendirmesini yapar.\nAcil durum olay değerlendirmesi açıklanır.\nTehlikeli maddeleri sınıflandırır ve oluşturduğu acil durumlar sıralanır.\nUçak içerisinde bulunan tehlikeli maddelerin ne şekilde saklanması gerektiği açıklanır.(ICAO standartlarına göre)\nHavaalanında uçak kazasına müdahale için kurtarma ve söndürme araçlarını uygun şekilde konumlandırır.\nUçak kazasında kurtarma ve söndürme araçlarının müdahale pozisyonu alma esasları açıklanır.\nOlay yerinin aydınlatılmasının önemi açıklanır.\nOlay yerinde koordinasyonun sağlanması açıklanır.\nRisk durumuna göre uygun yöntemlerle helikopter ve uçak yangınına müdahale eder.\nHelikopter ve uçaklar açıklanır.\nUçak yapısal ve yanıcı malzemeleri sıralanır.\nUçaklarda meydana gelebilecek yangın çeşitleri, uçak yangın söndürme teknikleri açıklanır."
+        },
+        {
+          "theme": "Uçak Kazasında Kurtarma Yapma",
+          "hours": "20",
+          "E": "Uçak Kazasında Kazazedeleri Tahliyesi\nUçak Kazasında Kazazedelerin Kurtarılması\nZor Çevre Şartlarında Birimler Arası Koordinasyonu Sağlayarak Kurtarma Operasyonu Yürütülmesi",
+          "D": "Uçak içerisine havalandırmayı sağlayarak kaza sonrasında uçakta sıkışanları olay yerinden güvenli olarak tahliye eder.\nUçak tahliye çıkışları ve uçak tahliye ekipmanları açıklanır.\nUçak tahliyesinde acil durumlarda uygulanması gereken işlemler gerekli prosedürlere göre açıklanır.\nUçak kazasında kazazedeleri kurtarmak için gerekli çalışmaları yapar.\nUçak kazasında kurtarma taktikleri açıklanır.\nUçak kazasında gerekebilecek kurtarma ekipmanları sıralanır.\nKurtarma operasyonlarında uçuş mürettebatı ile koordinasyonu açıklanır.\nZor çevre şartlarında birimler arası koordinasyonu sağlayarak uygun yöntemlerle kurtarma yapar.\nSuda meydana gelen kazalar için operasyon adımları açıklanır.\nMüdahale personeli eğitimi açıklanır.\nKurtarma ile İlgili kuruluşlarla koordinasyonun önemi açıklanır.\nBataklık veya bozuk arazilerde meydana gelen kazalar için operasyon adımları ve kurtarma teknikleri açıklanır."
+        },
+        {
+          "theme": "İniş Takımları Açılmayan Uçağa Müdahale Etme",
+          "hours": "24",
+          "E": "Pist Köpükleme Hazırlıkları\nPist Köpükleme",
+          "D": "İniş takımları açılmayan uçağa müdahale için pist köpükleme hazırlıkları yapar.\nPist köpüklenmesi gereken haller, pist köpüklenmesine engel olan operasyonel problemler açıklanır.\nİniş takımları açılmayan uçağa müdahale için hava şartlarını değerlendirip pisti köpükler.\nPist köpüklüme teknikleri, köpüğün yayılması ve temizlenmesi işlemleri açıklanır."
+        },
+        {
+          "theme": "Hareket Kabiliyetini Kaybeden Uçaklara Müdahale Etme",
+          "hours": "44",
+          "E": "Hareket Kabiliyetini Kaybeden Uçağı Kurtarmaya Hazırlık\nUçak Kaza-Kırım Krokisi Çizilmesi",
+          "D": "Gerekli ekipmanlarla ve kurtarma usul ve teknikleri ile uçağı kurtarmak için gereken hazırlıkları yapar.\nHareket kabiliyetini yitiren uçakların kurtarılması süreci açıklanır.\nKurtarma öncesi yapılacak işlemler açıklanır.\nKurtarma operasyonu öncesi ve sonrasında gerekli prosedürler açıklanır.\nOlay yerinin ayrıntılı fotoğraflarından faydalanarak uçağın ana gövdesini ve uçak parçalarını kareli haritada işaretler.\nUçak kaza krokisi, kaza yerindeki uçak parçalarının yerinin kroki üzerinde işaretlenmesi açıklanır.\nKareli harita açıklanır.\nOlay yerinin fotoğraflanması açıklanır.\nUçak kazası inceleme el kitabı açıklanır."
+        },
+        {
+          "theme": "Havaalanı İtfaiyesi (ARFF) Dokümantasyonu ve Arşivlemesini Yapma",
+          "hours": "16",
+          "E": "Uçak Kaza-Kırım Raporu Tanzimi\nARFF İstasyonu İş Organizasyonu Dokümantasyonu\nARFF İstasyonu Bakım İşlemleri Dokümantasyonu",
+          "D": "Havaalanı uçak yangını ve kazalarını kamera görüntüleri ve fotoğraflar yardımı ile raporlar.\nUçak kaza-kırım raporları, arşivleme kuralları açıklanır.\nProsedürlere uygun şekilde ilgili kurumlarla koordinasyon sağlanması açıklanır.\nHer öğrenciye uçak kaza yerinin fotoğraflarının çekilmesi uygulaması yaptırılır.\nHer öğrenciye kareli haritada farklı senaryoda uçak kazasının yerinin gösterilmesi uygulaması yaptırılır.\nHer öğrenciye uçak kaza-kırım raporunun uygun şekilde doldurulması uygulaması yaptırılır.\nKurallara uygun şekilde ARFF istasyonunda kullanılan matbu formları doldurur.\nNöbetçi ekip görev dağılım formu, aylık faaliyet raporu açıklanır.\nHer öğrenciye ARFF istasyonunda nöbetçi ekip görev dağılım formu, aylık faaliyet raporu hazırlanması uygulaması yaptırılır.\nKurallara uygun şekilde ARFF istasyonunda kullanılan bakım kartlarını doldurur.\nArıza takip formu açıklanır.\nHer öğrenciye ekipman arıza takip formu doldurulması uygulaması yaptırılır.\nKurtarma ve yangın söndürme araçları için bakım kontrol formu açıklanır.\nHer öğrenciye ARFF istasyonundaki kurtarma ve yangın"
+        }
+      ],
+      "hash": "7438464445e2c5627da1ebf01580d7f396be906e457b11ba5d8a01a40f48a62c",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "YANGIN ALGILAMA VE İHBAR SİSTEMLERİ 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/itfaiyecilik.rar",
+      "units": [
+        {
+          "theme": "Yangın Alarm Sistemleri",
+          "hours": "6",
+          "E": "Yangın Alarm Sistemleri ve Bölümleri.\nYangın Alarm Sistemlerinin Çeşitleri ve Kurulumu.",
+          "D": "Yangın alarm sistemlerini ve bölümlerini açıklar.\nBinalarda konvansiyonel yangın algılama ve ihbar sistemlerinin yapısı ve özellikleri açıklanır.\nBinalarda adresli yangın algılama ve ihbar sistemlerinin yapısı ve özellikleri açıklanır.\nYangın alarm sisteminin bölümlerini sıralanır.\nYangın alarm sistemleri çeşitleri ve kurulumunu açıklar.\nYangın alarm sisteminin çeşitleri açıklanır.\nYangın alarm sisteminin kurulumu açıklanır.\nYangın alarm sisteminin kontrolü açıklanır."
+        },
+        {
+          "theme": "Yangın Alarm Sistemlerinin Yapısı Ve Elemanları",
+          "hours": "18",
+          "E": "Değerlendirme (Kontrol) Üniteleri\nYangın Alarm Sistemi Giriş Devresi Elemanları\nYangın Alarm Sistemleri Çıkış Devresi Elemanları",
+          "D": "Değerlendirme (Kontrol) Ünitelerinin çeşitlerini ve yapılarını açıklar.\nKonvansiyonel yangın alarm panelleri açıklanır.\nAdreslenebilir yangın alarm panelleri açıklanır.\nElektronik adreslenebilir alarm panelleri (interaktif) açıklanır.\nYangın Alarm Sistemi Giriş Devresi Elemanlarını açıklar\nYangın dedektörlerinin çeşitleri ve özellikleri açıklanır.\nYangın butonlarının çeşitleri ve özellikleri açıklanır.\nGaz algılama cihazlarının çeşitleri ve özellikleri açıklanır.\nDedektör ve diğer ekipmanların yerleştirilme esasları açıklanır.\nYangın Alarm Sistemleri Çıkış Devresi Elemanlarını açıklar.\nSirenler ve kornaların yapıları ve montaj şekilleri açıklanır.\nFlaşörler ve lambaların yapıları ve montaj şekilleri açıklanır.\nTelefon arama cihazının yapıları ve montaj şekilleri açıklanır.\nTekrarlayıcı panelin yapıları ve montaj şekilleri açıklanır."
+        },
+        {
+          "theme": "Yangın Acil Yönlendirme Levha Ve Armatürleri",
+          "hours": "15",
+          "E": "Acil Yönlendirme Levhaları ve Aydınlatma Armatürleri\nÇıkış İşaretleri",
+          "D": "Acil yönlendirme levhaları ve aydınlatma armatürlerinin kullanımını açıklar.\nBinalarda acil aydınlatma ışık düzeyleri ve süre standartları belirlenir.\nAcil yönlendirme levhaları ve aydınlatma armatürlerinin montaj yerleri belirlenir.\nMontaj şekline uygun çıkış işaretinin tespitini yapar.\nÇıkış işaretlerin çeşitleri ve anlamları açıklanır."
+        },
+        {
+          "theme": "Yangın Alarm Tesisatı Maliyet Hesabı",
+          "hours": "15",
+          "E": "Yangın Alarm Sistem Tesisatı Keşif Maliyeti Hesabı\nYangın Alarm Sistem Tesisatı Şartnamesi",
+          "D": "Binalarda Yangın alarm sistem tesisatı keşif maliyeti hesabının yapılışını açıklar.\nYangın alarm ve ihbar tesisatı keşif maliyeti hesabı açıklanır.\nBayındırlık Bakanlığı birim fiyat listeleri açıklanır.\nYangın alarm sistem tesisatı teknik ve özel şartnamelerini açıklar.\nYangın alarm ve ihbar tesisatı teknik şartnamesi hazırlama esasları açıklanır.\nYangın alarm ve ihbar tesisatı özel şartnamesi hazırlama esasları açıklanır.\nMaliyet hesabı sonrası teklif mektubu hazırlanması aşamaları açıklanır."
+        },
+        {
+          "theme": "Yangın Alarm Sistemi Projesinin Montaj Krokisi",
+          "hours": "9",
+          "E": "Montaj Krokisi\nÇizim Uygulaması",
+          "D": "Binada yangın alarm sistemi montaj krokisi çiziminde yapılacak işlemleri belirler.\nYangın algılama ve ihbar sistemi tesisatı yapılacak binada kullanılacak elemanların kroki üzerinde gösterilmesi işlemleri açıklanır.\nBinada yapılan plan ve tesisata göre kablo güzergâhının tespiti işlemi açıklanır.\nBinada yangın alarm sistemleri projesinin montaj krokisi çizimi yapılır.\nYangın alarm ve ihbar sisteminde kullanılan semboller açıklanır.\nYangın alarm sistemindeki elemanlarının yerleştirme planı açıklanır."
+        },
+        {
+          "theme": "Yangın Alarm Sistemi Kontrol, Bakım Ve Onarımı",
+          "hours": "45",
+          "E": "Arıza Tespiti Yapmak\nArızayı Gidermek",
+          "D": "Binada mevcut yangın algılama ve ihbar sisteminde olan arızanın tespiti aşamalarını açıklar.\nSistemin arızası hakkında bilgi toplama işlemi açıklanır.\nArızalı ekipman veya elemanların belirlenmesi işlemi açıklanır.\nYangın algılama ve ihbar sisteminde arızanın giderilmesi aşamalarını açıklar.\nYangın algılama ve ihbar sisteminde elektronik kart değişimi işlemi açıklanır.\nYangın algılama ve ihbar sisteminde arızalı"
+        }
+      ],
+      "hash": "fa223b2692d97c9fbb05e37a954e6f9094c833d692d99ccbe67bdd8f0d032207",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "YANGIN OLAY YERİ İNCELEME 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/itfaiyecilik.rar",
+      "units": [
+        {
+          "theme": "Yangın Çıkış Sebebinin Araştırılması",
+          "hours": "16",
+          "E": "Olayın Tespiti\nDelillerin Tespiti\nDokümantasyon ve Belgeleme İşlemleri",
+          "D": "Olayın nasıl başladığının, geliştiğinin ve olay yerinin tespitini açıklar.\nYangın çıkmasına sebep olan unsurları açıklanır.\nOlayın büyümesine sebep olan nedenleri açıklanır.\nOlay yerinin sınırlarının nasıl tespit edileceği açıklanır.\nOlay mahallini inceleyerek adli soruşturma için gerekli delillerin toplanma şekillerini açıklar.\nOlay yeri inceleme yöntemleri açıklanır.\nİlgili delillerin nasıl tespit edileceği açıklanır.\nDelillerin nasıl zarar vermeden toplanacağı açıklanır.\nOlay ile ilgili raporlama ve delil belgeleme gibi dokümantasyon işlemlerinin yapılışını açıklar.\nOlayın raporlamasının nasıl yapılacağı açıklanır.\nDelillerin uygun şekilde nasıl belgelendirileceği açıklanır.\nDokümantasyon işlemlerinin nasıl uygun şekilde yapılacağı açıklanır."
+        },
+        {
+          "theme": "Yangın Olay Yerinde Sorumlulukları Bulunan Personeller",
+          "hours": "20",
+          "E": "Olay Yerinde Bulunan Personel\nİnceleme Ekibinin Görev ve Sorumlulukları\nOlay Yerindeki Diğer Personellerin Görev- Sorumlulukları",
+          "D": "Olay yerinde bulunan personelleri açıklar.\nİlk ekibi ve görevleri açıklanır.\nSoruşturma ekibinin sorumlulukları açıklanır.\nOlay yeri inceleme ekibinin görevlerini açıklar.\nBilimsel yöntemlere göre inceleme yöntemleri açıklanır.\nEkip ile uyumlu inceleme gerçekleştirme yöntemi açıklanır.\nBulunan delilleri yorumlama yöntemleri açıklanır.\nOlay yerindeki diğer personellerin görev ve sorumluluklarını açıklar.\nCumhuriyet Savcısının görevleri açıklanır.\nAdli Tıp Uzmanının görevleri açıklanır.\nAcil Müdahale Ekibinin görevleri açıklanır.\nUzman Personelin görevleri açıklanır."
+        },
+        {
+          "theme": "Yangın Olay Yerinde İhtiyaç Duyulan Malzemeler Ve Yapılan Gözlemler",
+          "hours": "20",
+          "E": "Kişisel Koruyucu Malzemeler\nYanan Binaya Ait Bilgiler",
+          "D": "Olay yerinde oluşabilecek ikincil kazalardan kendisini koruyacak malzemeleri açıklar.\nİkincil kaza oluşturabilecek tehlikeler açıklanır.\nİkincil kazalar önleme yöntemleri açıklanır.\nKazalardan korunmak için kullanılacak malzemeler açıklanır.\nOlayı görenlerden ve müdahale ekibinden yanan binaya ait bilgilerin toplanma yöntemlerini açıklar.\nGörgü tanıklarına olay ile ilgili sorulacak doğru sorular açıklanır."
+        },
+        {
+          "theme": "Yangın Olay Yerini Sistematik Olarak İncelemek",
+          "hours": "36",
+          "E": "Yangın Mahallerinde Emniyetin Sağlanması\nYangının Başlangıç Noktasının Bulunması\nKundaklama",
+          "D": "Gerekli olan güvenlik önlemlerini açıklar.\nDelil kayıplarını önlemek için alınacak güvenlik önlemleri açıklanır.\nİncelemeye uygun ortam yaratabilmek için alınacak güvenlik önlemleri açıklanır.\nYangının başlangıç noktasını açıklar.\nYanan bölge inceleme yöntemleri açıklanır.\nYanan bölge yoruma yöntemleri açıklanır.\nYangının sebebini saptama yöntemleri açıklanır.\nKundaklama şüphesini açıklar.\nKundaklama şüphesini ön görerek olay yeri inceleme yöntemleri açıklanır.\nKundaklama şüphesini ön görerek delilleri inceleme yöntemleri açıklanır.\nKundaklama ile ilgili rapor yazım şekli açıklanır."
+        },
+        {
+          "theme": "Yangın Olay Yeri Tespit Ve Belgeleme Metotları",
+          "hours": "16",
+          "E": "Fotoğraf-Kamera Çekimi\nPlan-Kroki Çizimi\nTutanak/Rapor Yazımı",
+          "D": "Fotoğraf ve kamera çekimi yapma yöntemlerini açıklar.\nDelil kayıplarını önlemek için fotoğraf ve kamera çekimi yöntemleri açıklanır.\nDoğru açı ve ışık ile fotoğraf çekme yöntemleri açıklanır.\nOlay yerinin ve çevresinin krokisini-planını çizme yöntemlerini açıklar.\nÖlçülere uygun çizim yapım yöntemleri açıklanır.\nKroki çizme yöntemleri açıklanır.\nDoğru şekilde tutanak tutma yöntemlerini açıklar.\nİnceleme işlemlerinden sonra tutanak tutma yöntemleri açıklanır.\nKayıt işlemlerinden sonra tutanak tutma yöntemleri açıklanır."
+        }
+      ],
+      "hash": "77f1d4c2d0e1eaa23130319253c616ec42cdfa5a103df5caae4d4cb6665e617c",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "YANGIN ÖNLEME TEDBİRLERİ 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/itfaiyecilik.rar",
+      "units": [
+        {
+          "theme": "Bina ve Tesis Yangın Riskleri",
+          "hours": "36",
+          "E": "Bina ve Tesislerin Fiziki Durumu\nBina ve Tesislerde Risk Oluşturacak Yanıcı Maddenin Durumu\nTesisatların Yangın Risk Durumu",
+          "D": "Yapıların fiziki şartlarını yangın yönetmeliğine göre inceler.\nKullanma amacına göre yapılar, inşaat şekline göre yapılar, malzeme çeşitlerine göre inşaatlar açıklanır.\nİnşaatların genel yangın yönetmeliği hükümleri anlatılır.\nYapılarda yangın riski taşıyan unsurları saptar.\nBinalarda kullanılan ısınma sistemleri açıklanır.\nBinalarda bulunabilecek yanıcı maddeler açıklanır.\nBinalara ilişkin genel yangın güvenliği hükümleri açıklanır.\nYapılarda elektrik ve doğalgaz tesisatlarının taşıdığı yangın risklerini tespit eder.\nYapılarda kullanılan tesisat çeşitleri ve tesisatların yangın riskleri ile ilgili mevzuatlar açıklanır.\nHer öğrenciye elektrik tesisatlarının yangın risk durumunun belirlenmesi uygulaması yaptırılır."
+        },
+        {
+          "theme": "Bina ve Tesis Yangın Güvenlik Tedbirlerinin Kontrolü",
+          "hours": "36",
+          "E": "Yapı Bakımdan Yangın Güvenlik Tedbirlerinin Kontrolü\nYangın Söndürme Sistemlerinin Kontrolü\nYangın Uyarı Sistemlerinin Kontrolü",
+          "D": "İnşaat projelerine göre yapıların yangın güvenlik tedbirlerini ilgili yönetmeliğe uygunluğunu kontrol eder.\nBaca çeşitleri, bacalar için güvenlik önlemleri, bacalar ile ilgili mevzuat sıralanır.\nYangın bölme duvarları ve ilgili mevzuat açıklanır.\nKaçış yolları ve merdivenleri ile ilgili mevzuat açıklanır.\nHer öğrenciye örnek projeye göre kaçış yolları ve merdivenleri ile ilgili yangın güvenlik tedbirlerinin incelenmesi uygulaması yaptırılır.\nBinalarda yangın dolapları, yangın muslukları, portatif söndürme cihazları ve otomatik söndürme sistemlerini ilgili yönetmeliğe göre kontrol eder. .\nYangın dolapları açıklanır.\nBina dışı yangın muslukları (hidrantlar) açıklanır.\nSeyyar yangın söndürme cihazları, otomatik yangın söndürme sistemleri açıklanır.\nHer öğrenciye örnek binanın yangın dolabı ve söndürme cihazlarının kontrolünü yapma uygulaması yaptırılır.\nBinalarda yangın algılama ve tahliye sistemlerini ilgili yönetmeliğe göre kontrol eder.\nYangın algılama ve uyarı sistemleri açıklanır.\nHer öğrenciye örnek binanın yangın algılama ve ihbar sisteminin kontrolünü yapma uygulaması yaptırılır.\nSabit uyarı levhaları açıklanır.\nKaçış yolları acil aydınlatma ve yönlendirme sistemi açıklanır."
+        },
+        {
+          "theme": "Risk Önleyici Tedbirler",
+          "hours": "36",
+          "E": "Yangın Riski Taşıyan İşlere Nezaret Edilmesi\nYangın Önleyici Tedbirlerle İlgili Eğitim Verilmesi",
+          "D": "Yangın riski taşıyan işlere iş sağlığı ve güvenliği amacıyla eşlik eder.\nArk ve ateş çıkaran işlere nezaret edilmesi açıklanır.\nParlayıcı ve patlayıcı madde nezareti açıklanır.\nUçaklara nezaret edilmesi açıklanır.\nYangın riski taşıyan işletmelerde önleyici tedbirlerle ilgili bilinçlendirme eğitimleri verir.\nYangın önleyici tedbirlerle ilgili eğitim ihtiyacı açıklanır.\nHer öğrenciye yangın riski taşıyan işletmelerde önleyici tedbirlerle ilgili bilinçlendirme eğitim sunumu hazırlanması uygulaması yaptırılır.\nYangın tatbikatının önemi açıklanır.\nYapılacak eğitimler ile halk üzerinde bilgi seviyesi için anketler düzenlenmesi açıklanır.\nSeyyar cihaz kullanımı açıklanır."
+        }
+      ],
+      "hash": "ca7f4a5bccc0a3b777d3a8ba72d33d2cad6c3c46f477108356a132233a32e30f",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "TEMEL İTFAİYECİLİK 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/itfaiyecilik.rar",
+      "units": [
+        {
+          "theme": "Elektrik Temel İşlemleri",
+          "hours": "16",
+          "E": "Statik Elektriğin İstenmeyen Etkilerine Karşı Tedbirler\nElektrik Akımının Öngörülmeyen Etkilerine Karşı Önlemler",
+          "D": "Tekniğine uygun, iş sağlığı ve güvenliği tedbirlerini alarak statik elektrik oluşumu ve etkilerine karşı oluşabilecek zararları önlemeye yönelik tedbirler alır.\nTekniğine uygun, iş sağlığı ve güvenliği tedbirlerini alarak elektrik akımının etkilerine karşı oluşabilecek zararları önlemeye yönelik tedbirler alır."
+        },
+        {
+          "theme": "Yangın Kimyası işlemleri",
+          "hours": "36",
+          "E": "Temel Kavramlar\nKatı, Sıvı Ve Gaz Yakıt Özellikleri\nYangın Sınıflarına Göre Müdahale Yöntemleri",
+          "D": "Yangın Kimyası ile ilgili temel kavramları açıklar.\nKatı, sıvı ve gazların yapıları ve erime noktalarına göre gerekli ölçüm ve hesaplamaları yapar.\nİş sağlığı ve güvenliği tedbirlerini alarak yangın sınıflarına göre tekniğine uygun etkili müdahale yöntemini uygular."
+        },
+        {
+          "theme": "Isı Transferi",
+          "hours": "16",
+          "E": "Isı İle Genleşme\nReaksiyon Isısının Ölçülmesi",
+          "D": "Metallerin ısı ile genleşmesi olayını açıklar.\nReaksiyon ısısının ölçüm ve deney yöntemlerini açıklar.\nÇeşitli maddelerdeki kondüksiyon ile ısının iletimi"
+        },
+        {
+          "theme": "KBRN Etkilerinin Tespiti",
+          "hours": "40",
+          "E": "Kimyasal Etkiler\nTehlikeli Kimyasalların Etkileri\nBiyolojik Etkiler\nNükleer Etkiler",
+          "D": "İş sağlığı ve güvenliği tedbirlerini alarak tehlikeli kimyasallardan etkilenme şekillerine göre korunma yöntemlerini tespit eder.\nİş sağlığı ve güvenliği tedbirlerini alarak ölçüm sonuçlarına ve fiziksel yapılarına göre tehlikeli kimyasalları ayırt eder.\nİş sağlığı ve güvenliği tedbirlerini alarak biyolojik etkilerin sonuçlarına göre korunma önlemlerini alır.\nİş sağlığı ve güvenliği tedbirlerini alarak radyoaktivite ölçüm sonuçlarına göre nükleer maddelerin olumsuz etkilerine karşı önlem alır."
+        }
+      ],
+      "hash": "2005d84d5cb06eca3fa648b70bed431b73fb15f23c4f4f55c8cb38649907c4e3",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    }
+  ]
+}

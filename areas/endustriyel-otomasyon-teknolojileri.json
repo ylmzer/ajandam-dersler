@@ -1,0 +1,715 @@
+{
+  "schema": 1,
+  "version": 1,
+  "area": "Endüstriyel Otomasyon Teknolojileri",
+  "courses": [
+    {
+      "name": "TEKNİK RESİM 9",
+      "model": "maarif",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9/endustriyel.rar",
+      "units": [
+        {
+          "theme": "Teknik Resim Temel Kavramları",
+          "hours": "8",
+          "D": "Teknik resmin temel kavramlarını açıklayabilme",
+          "E": "Teknik Resim ve Önemi Teknik Resimde Kullanılan Kalem ve Silgiler Teknik Resimde Kullanılan Cetveller Teknik Resimde Kullanılan Gönyeler Teknik Resimde Kullanılan Pergel ve Şablonlar Teknik Resimde Kullanılan Resim Kâğıtları Teknik Resimde Kullanılan Çizim Araçlarının Saklanması",
+          "steps": "Teknik resmin tarihsel gelişimine yönelik pano hazırlamak. Teknik resimde var olan standartların listesini yapmak. Teknik resimde kullanılan kalemler, silgiler ve bunların kullanıldığı yerlerin listesini / tablosunu yapmak. Teknik resimde kullanılan cetvel ve gönyelerin listesini yapmak. Teknik resimde kullanılan pergel ve şablon listelerini yapmak. Kâğıt çeşitlerinin dosyalama uygulamalarını yapmak.",
+          "skills": "SDB3.1, SDB3.3",
+          "values": "D3.2, D17.2",
+          "literacy": "OB1, OB4"
+        },
+        {
+          "theme": "Geometrik Çizimler",
+          "hours": "10",
+          "D": "Geometrik çizimler Yapabilme",
+          "E": "Eğik ve Dik Standart Yazı",
+          "steps": "Eğik ve dik standart yazı ile alfabe uygulaması yapmak. Eğik ve dik standart yazı ile çeşitli metin uygulamaları yapmak . Serbest elle çizgi çizme uygulaması yapmak. Teknik resim çizim araçları ile çeşitli çizgiler çizmek. Paralel ve dik doğruların çizimini yapmak. Doğru parçalarının bölünmesine ilişkin uygulamalar yapmak. Daire içine çokgen çizmek. Teğet çizim uygulamaları yapmak.",
+          "skills": "SDB3.3",
+          "values": "D3.1",
+          "literacy": "OB4"
+        },
+        {
+          "theme": "Görünüş Çıkarma ve Kesit Görünüşler",
+          "hours": "30",
+          "D": "Görünüş çıkarma ve kesit işlemini yapabilme",
+          "E": "Görünüş Çıkarma Kesit Görünüşler",
+          "steps": "Noktanın izdüşümünü çizmek. Doğrunun izdüşümünü çizmek. Düzlemlerin izdüşümünü çizmek. Cisimlerin izdüşümünü çizmek. Serbest el Teknik resim çizim araçları kullanarak üç görünüş çizmek. Teknik resim çizim araçları kullanarak tek görünüşün yeterli olduğu çizim uygulaması yapmak. Teknik resim çizim araçları kullanarak iki veya daha fazla görünüş çizmek. Yardımcı, detay ve özel görünüş uygulamaları yapmak. Serbest el ve çizim takımlarıyla parçanın özelliğine uygun türde kesit alma uygulamaları yapmak.",
+          "skills": "SDB3.3",
+          "values": "D3.1",
+          "literacy": "OB4"
+        },
+        {
+          "theme": "Ölçülendirme, Yüzey İşlemleri ve Tolerans",
+          "hours": "14",
+          "D": "Ölçülendirme, Yüzey ve Tolerans İşlemlerini Yapabilme",
+          "E": "Ölçülendirme Yüzey İşlemleri Tolerans",
+          "steps": "Teknik resim kurallarına göre çizilen iş parçasının ölçülendirme uygulamalarını yapmak. Teknik resim kurallarına göre çizilen iş parçası resmi üzerine uygun yüzey işleme işaretleri çizmek.",
+          "skills": "SDB3.3",
+          "values": "D12.1",
+          "literacy": "OB4"
+        },
+        {
+          "theme": "Kroki, Perspektif ve Yapım Resmi",
+          "hours": "10",
+          "D": "Kroki, Perspektif ve Yapım Resmi Çizebilme",
+          "E": "Kroki Çizimi Perspektif Çizimi İmalat Resmi Çizimi",
+          "steps": "Kroki çizimi uygulamaları yapmak. Perspektif çizimi uygulamaları yapmak. Yapım resmi çizim uygulamaları yapmak.",
+          "skills": "SDB3.3",
+          "values": "D6.2, D16.1",
+          "literacy": "OB4"
+        }
+      ],
+      "hash": "32f4bdc57a957a71209e633e66b6ed42db490c21461ebf04050224a4be06a355",
+      "formDate": "07.09.2026",
+      "grade": "9",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/TEKNİK RESİM 9 ORTAK (MAKİNE VE TASARIM TEKNOLOJİSİ).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "TEMEL ELEKTRONİK 9",
+      "model": "maarif",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9/endustriyel.rar",
+      "units": [
+        {
+          "theme": "Doğru Akım Devresi",
+          "hours": "32",
+          "D": "Doğru akım devresini yapabilme",
+          "E": "Akım ve Gerilim Doğru Akım Direnç Devre Kurma Malzemeleri Multimetre ile Ölçme Ohm Kanunu Kirchoff Kanunları",
+          "steps": "Direnç okuma uygulamaları yapmak. Multimetre ile akım, gerilim ve direnç ölçmek. Ohm Kanunu deneylerini yapmak (ölçme ve hesaplama yaparak karşılaştırma tablosuna işleme). Kirchhoff Kanunları deneylerini yapmak (ölçme ve hesaplama yaparak karşılaştırma tablosuna işleme).",
+          "literacy": "OB4, OB7"
+        },
+        {
+          "theme": "Alternatif Akım Devresi",
+          "hours": "20",
+          "D": "Alternatif akım devresini yapabilme",
+          "E": "Alternatif Akım Osiloskop ile Ölçme Güç Elektriksel İş Kondansatör Bobin Alternatif Akımda Faz Farkı",
+          "steps": "Yarı iletken elemanların uçlarının tespitini ve sağlamlık kontrolünü yapmak. Transistör ile anahtarlama devresi kurmak. LDR ile gece lambası uygulaması yapmak. Breadboard (Bredbord) üzerinde yarı iletken elemanlar ile devreler kurmak.",
+          "skills": "SDB2.2",
+          "values": "D3.3"
+        },
+        {
+          "theme": "Yarı iletken Elemanlar",
+          "hours": "20",
+          "D": "Yarı iletken elemanları n uygulamal arını yapabilme",
+          "E": "Diyot Transistör Optik Elemanlar Termistör Mosfet Tristör Triyak Diyak",
+          "steps": "Seri devrelerde ölçüm yapmak. Paralel devrelerde ölçüm yapmak. Karışık devrelerde ölçüm yapmak. Bir buton bir LED uygulaması yapmak. AC devre uygulamaları yapmak. Turn-on ve Turn- off devresi kurmak. Transistör kullanılarak röle üzerinden DC motor kontrolü yapmak. Flip-Flop uygulaması yapmak. Kara şimşek uygulaması yapmak.",
+          "literacy": "OB2, OB7"
+        },
+        {
+          "theme": "Elektronik Çizim Programı",
+          "hours": "36",
+          "D": "Elektronik çizim programını kullanabil me",
+          "E": "Elektronik Devre Simülasyon Yazılımı Programda Devre Tasarımı Programda Simülasyon İşlemleri Programda Ölçüm İşlemleri Baskı Devre (PCB) Çizim Uygulamaları",
+          "steps": "İletkenlerin düz ek, T ek ve çift T ek bağlantısını yapmak. Nokta lehimleme yapmak. Delikli plakete zil teli lehimlemek. Delikli plakete numara yazımı yapmak. Tel ızgara lehimleme yapmak. Tel kafes lehimleme yapmak. Baskı devre montajlı flip-flop devresi yapmak. Baskı devre montajlı kara şimşek devresi yapmak. Baskı devre montajlı melodi devresi yapmak.",
+          "values": "D12.2, D12.3, D18.2, D18.3"
+        },
+        {
+          "theme": "Lehimleme ve Baskı Devre",
+          "hours": "36",
+          "D": "Lehimleme ve baskı devre yapabilme",
+          "E": "Elektrik ve Elektronik El Aletleri Temel İletken Bağlantıları Lehimleme İşlemleri Baskı Devre (PCB) İşlemleri"
+        }
+      ],
+      "hash": "171b522e28ea50e16b9c37909bc117f6cfab988661fd36dd1dd2751acf9c8e19",
+      "formDate": "07.09.2026",
+      "grade": "9",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/TEMEL ELEKTRONİK_9 (ENDÜSTRİYEL OTOMASYON TEKNOLOJİLERİ).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "TEMEL MEKANİK 9",
+      "model": "maarif",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9/endustriyel.rar",
+      "units": [
+        {
+          "theme": "Temel Talaşlı İmalat",
+          "hours": "72",
+          "D": "Temel talaşlı imalat yapabilme",
+          "E": "İş Sağlığı ve Güvenliği (İSG) El Tesviyeciliği Ölçme ve Kontrol İşlemleri Talaşlı Üretim Malzemeleri Temel Eğeleme İşlemleri Markalama İşlemleri Temel Kesme İşlemleri Matkap ile delik açma işlemleri Kılavuz ve Pafta Çekme İşlemleri Temel Bükme İşlemleri",
+          "steps": "Kumpas ile ölçmeler yapmak Mikrometre ile ölçmeler yapmak Dikdörtgen prizma parçasına yüzey eğeleme yapmak Dikdörtgen prizma parçasına markalama/kesme/eğeleme işlemleri yapmak Dikdörtgen prizma parçasına delme/pah kırma/zımparalama işlemlerini yapmak Dikdörtgen prizma parçasına kılavuz çekmek Silindirik parçaya pafta çekmek",
+          "skills": "SDB1.2, SDB3.3",
+          "values": "D3.1, D3.2, D3.3, D3.4, D16.3, D18.2",
+          "literacy": "OB4"
+        },
+        {
+          "theme": "Temel Tornalama",
+          "hours": "36",
+          "D": "Temel tornalama işlemlerini yapabilme",
+          "E": "Üniversal Torna Tezgâhı Torna Kesicileri Torna Tezgâhına İş Parçasını Bağlama Alın Tornalama",
+          "steps": "Torna tezgâhının kullanımına yönelik temel uygulamalar yapmak Silindir parçasına yüzey tornalama yapmak Silindir parçasına alın tornalama yapmak Silindir parçasına kademeli tornalama yapmak Silindir parçasına konik tornalama yapmak",
+          "skills": "SDB1.2",
+          "values": "D12.1, D12.3, D16.2, D18.2",
+          "literacy": "OB4"
+        },
+        {
+          "theme": "Temel Frezeleme",
+          "hours": "36",
+          "D": "Temel frezeleme işlemlerini yapabilme",
+          "E": "Freze Tezgâhı Freze Kesicileri Freze Tezgâhına İş Parçasını Bağlama Düzlem Yüzey Frezeleme Düşey ve Eğik Yüzey Frezeleme Kanal Frezeleme",
+          "steps": "Freze tezgâhının kullanımına yönelik temel uygulamalar yapmak Küp prizma parçasına yüzey frezeleme yapmak Küp prizma parçasına kanal açmak",
+          "skills": "SDB1.2, SDB2.2, SDB3.3",
+          "values": "D3.4, D16.2, D16.3"
+        }
+      ],
+      "hash": "022fe8c5a695e5600e54d5451d9c37bb284b98fb157437fa7a5bd790c5cefbac",
+      "formDate": "07.09.2026",
+      "grade": "9",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/TEMEL MEKANİK_9 (ENDÜSTRİYEL OTOMASYON TEKNOLOJİLERİ).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "003_10_ATOLYE_DBF 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/endustriyel.rar",
+      "units": [
+        {
+          "theme": "Sayısal işlemler",
+          "hours": "20",
+          "E": "1- Sayı sistemleri 2- Temel lojik kapılar",
+          "D": "1- Sayı sistemlerinin özelliklerini açıklayarak birbirine dönüştürme işlemlerini yapar."
+        },
+        {
+          "theme": "Temel kumanda ve güç devreleri",
+          "hours": "60",
+          "E": "1- Asenkron motorlar 2- Kumanda ve güç devre elemanları 3- Kumanda ve güç devrelerini çizme ve çalıştırma",
+          "D": "1- Asenkron motorların özelliklerini açıklar."
+        },
+        {
+          "theme": "PLC uygulamaları",
+          "hours": "98",
+          "E": "1- PLC'lerin özellikleri ve çeşitleri 2- PLC çevre birim bağlantıları ve temel programlama 3- Kontaktör, inverter kullanarak plc ile",
+          "D": "PLC’lerin özelliklerini açıklayarak, işe uygun özellikteki PLC’yi seçer."
+        },
+        {
+          "theme": "Elektropnömatik uygulamaları",
+          "hours": "50",
+          "E": "Elektropnömatik elemanlar\nElektropnömatik devre simülasyonları\nElektropnömatik sistem",
+          "D": "1- Elektropnömatik elemanların özellikleri ve çeşitlerini açıklar"
+        },
+        {
+          "theme": "Mikrodenetleyici uygulamaları",
+          "hours": "96",
+          "E": "1- Mikrodenetleyici özellikleri, çeşitleri ve programını tanıma 2- Mikrodenetleyici ile giriş\nçıkış kontrolü 3- ADC ve PWM işlemleri 4- Motor kontrol uygulamaları 5- Sensör uygulamaları",
+          "D": "1- Mikrodenetleyicilerin; özelliklerini, çeşitlerini, yapılarını, seçme işlemlerini ve programlama yazılımlarını açıklar."
+        }
+      ],
+      "hash": "a46e342662dcdbb06d1b53697dd026be094cd31ed2c89953c9ca8b79313030a4",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "004_10_MODELLEME_VE_MONTAJ_DBF 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/endustriyel.rar",
+      "units": [
+        {
+          "theme": "Makine parçalarının modellenmesi",
+          "hours": "44",
+          "E": "1- Taslak çizim yapmak. 2- Üç boyutlu katı modelleme yapmak. 3- Makine parçalarının yapım resimlerini oluşturmak.",
+          "D": "1- İki boyutlu çizim uygulamaları yapar."
+        },
+        {
+          "theme": "Bilgisayarda montaj",
+          "hours": "22",
+          "E": "1- Katı modellerin montajını yapmak. 2- Simülasyon yapmak.",
+          "D": "1- Katı modellemesi yapılan elemanların montajını yaparak çeşitli mekanizlamaları oluşturur."
+        }
+      ],
+      "hash": "b8bcf4eaa1798994af6ad5799155e63f04cd0347802f5f80e54c165745df274b",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "005_10_SENSORLER_DBF 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/endustriyel.rar",
+      "units": [
+        {
+          "theme": "Sensörlerin yapı özellikleri",
+          "hours": "24",
+          "E": "Sensör ve transdüser\nSensörlerin çalışma prensipleri",
+          "D": "Sensörlerin ve transdüserlerin kavramını, özelliklerini, kullanım alanlarını, seçiminde dikkat edilecek hususları açıklar.\nSensör ve transdüser kavramlarının anlatılması sağlanmalıdır.\nFarklı araç gereçlerde kullanılan sensörlerle ilgili araştırma yapması sağlanmalıdır.\nSensör seçerken dikkat edilecek hususlar üzerinde durulmalıdır.\nSensörlerin çalışma prensiplerini açıklar.\nSensörler insan beş duyu organına benzetilerek öğrenme ilişkisi kurulmalıdır.\nSensörlerin algılaması sonucu çıkış sinyallerinin oluşumu anlatılmalıdır. (Direnç,Empedans,Kapasitans,Voltaj vb. değişimleri)"
+        },
+        {
+          "theme": "Sensör kullanım alanına göre çeşitleri",
+          "hours": "48",
+          "E": "Mekanik, Termal ve Elektriksel sensörler\nManyetik, Işıma ve Kimyasal sensörler",
+          "D": "Mekanik,termal, elektriksel sensörlerin ve transdüserlerin özelliklerini ve kullanım alanlarını açıklar.\nManyetik, Işıma ve Kimyasal sensörlerin özelliklerini ve kullanım alanlarını açıklar."
+        }
+      ],
+      "hash": "d5263ac85c8ad55d8478dcebbdfb0fc81ff5bf1e7344ef2ddd6bd4ed96e18899",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "0020_11_12_SECMELİ_DENETIM_SISTEMLERI_DBF 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/endustriyel.rar",
+      "units": [
+        {
+          "theme": "Açık Çevrim Kontrolü",
+          "hours": "24",
+          "E": "Açık çevrim kontrolü ve Otomatik kontrol türlerini\nAçık çevrim yöntemleri ve blok şeması",
+          "D": "Açık çevrim kontrol sistemlerini çalışma prensiplerini ve elemanlarını tanıyarak otomatik üretim kontrol türlerini açıklar.\nGerçek hayat teknikleri ile açık çevrim sistemi açıklanmalıdır.\nAçık çevrim yöntemlerini açıklayarak açık çevrim blok şemasını okur ve açıklar.\nÖğrencinin açık çevrim blok şeması elamanlarını tanıması ve doğru şekilde çizmesi sağlanmalıdır."
+        },
+        {
+          "theme": "Kapalı Çevrim Kontrolü",
+          "hours": "24",
+          "E": "Kapalı çevrim denetim sistemi ve geri besleme\nKapalı çevrim yöntemleri ve blok şeması",
+          "D": "Kapalı çevrim denetim sistemi kavramlarını açıklar.\nGerçek hayat teknikleri ile kapalı çevrim sistemi açıklanmalıdır.\nGeri besleme kavramı üzerinde durulmalıdır.\nKapalı çevrim yöntemlerini ve blok şemasını açıklar.\nÖğrencinin kapalı çevrim blok şeması elamanlarını tanıması ve doğru şekilde çizmesi sağlanmalıdır."
+        },
+        {
+          "theme": "PID Kontrol",
+          "hours": "24",
+          "E": "PID Kontrol",
+          "D": "PID Kontrol"
+        }
+      ],
+      "hash": "5b20e336c93e1dbcf133a773b1e183b373e7d19073304b55d389d0ccb8cb548c",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "009_11_12_SECMELI_ELEKTROHİDROLİK_UYGULAMALAR_DBF 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/endustriyel.rar",
+      "units": [
+        {
+          "theme": "Temel Hidrolik devre kurmak",
+          "hours": "36",
+          "E": "Temel hidrolik devre elemanları\nSimülasyon programı kullanarak temel hidrolik devre çizimi uygulamaları\nTemel hidrolik sistem uygulamaları",
+          "D": "1- Temel hidrolik elemanların özellikleri ve çeşitlerini açıklar. 2- Hidrolik sistem devre tasarımını bilgisayarda ki simülasyon programında yapar.\nHidrolik devre çizimlerinde elemanların numaralandırılması sağlanır. 3- Hidrolik devreleri kurarak çalıştırır."
+        },
+        {
+          "theme": "Elektrohidrolik devre kurmak",
+          "hours": "36",
+          "E": "Elektrohidrolik devre elemanlarını\nSimülasyon programı kullanarak elektrohidrolik devre çizimi uygulamaları\nBir ve birden fazla etkili elektrohidrolik sistemi uygulamaları",
+          "D": "1- Elektrohidrolik elemanların özellikleri ve çeşitlerini açıklar.\nTemaslı temassız algılayıcılar bağlantı tipleri ve sınır anahtarları ile benzerlikleri ve farkları üzerinde durulur. 2- Elektrohidrolik sistem devre tasarımını bilgisayarda ki simülasyon programında yapar. 3- Elektrohidrolik devreleri kurarak çalıştırır."
+        }
+      ],
+      "hash": "8459b36c65a5ea41ae3fd0c827948f04eb79d8a5c9975137fdcaeac518ef8da9",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "010_11_12_SECMELI_ILERİ_PLC_UYGULAMALARI_DBF 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/endustriyel.rar",
+      "units": [
+        {
+          "theme": "İşlemsel fonksiyonlar",
+          "hours": "38",
+          "E": "Veri tipleri, analog işlemler ve karşılaşılaştırma işlemleri\nMantıksal operatörler, matematiksel ve çevirme işlemleri\nKaydırma, döndürme, taşıma, program kontrol fonksiyonları",
+          "D": "1- Veri tipleri, analog işlemler ve karşılaşılaştırma işlemlerini yapar\nBool, Byte, Word ve Dwords, tam sayı (Integer), sabit olmayan, noktalı gerçek (Real) sayı veri tipleri açıklanmalıdır.\nAnalog çıkış adreslemeleri, sinyal türleri (akım- gerilim), sinyal işleme, dijital karşılıkları ve komutları açıklanır. 2- Mantıksal operatörler, matematiksel ve çevirme işlemleri yapar.\nAND (VE), OR (VEYA) Komutu,XOR(ÖZEL VEYA), INVERT (TERS ÇEVİRME) komutları açıklanmalıdır.\nADD (Toplama), SUB (çıkarma), MUL (Çarpma), DIV (Bölme), INC (INCREMENT) (Değeri artırma), DEC (DECREMENT) (Değeri azaltma), ABS (Mutlak Değer Alma),MIN,MAX, SQR (Kare Alma), SQRT (Karekök Alma), SIN (Açının Sinüsünü Alma), COS (Açının Kosinüsünü alma ), TAN (Açının Tanjantını alma) komutları açıklanmalıdır.\nCONV (CONVERT) (Çevirme / Dönüştürme ), ROUND (Tam sayılara yuvarlama ), CEIL (Üst tam sayıya yuvarlama), FLOOR (Alt tam sayıya yuvarlama), SCALE_X (Ölçek_X), NORM_X(Normalize_X) komutları açıklanmalıdır. 3- Kaydırma, döndürme, taşıma, program kontrol işlemlerini yapar.\nSHIFT(Kaydırma), ROTATE (Döndürme), MOVE(taşıma), komutları açıklanmalıdır.\nJMP (JUMP) (Atlama-Sıçrama), LABEL (Etiket), SWITCH (Anahtar komutu), RET(Geri dönüş)"
+        },
+        {
+          "theme": "Fonksiyonlar, Fonksiyon Blokları, haberleşme",
+          "hours": "34",
+          "E": "Organizasyon blokları ve fonksiyon blokları\nFonksiyon ve data blok\nTCP/IP haberleşme",
+          "D": "1- Organizasyon blokları ve fonksiyon bloklarını açıklar. 2- Fonksiyon ve data blokları açıkalar. 3- Plc ile TCP/IP protekolü kullanarak haberleşme işlemini yapar."
+        },
+        {
+          "theme": "Motor kontrol uygulamaları",
+          "hours": "36",
+          "E": "Doğru akım motoru ve step motor kontrolü\nServo motor kontrolü\nOperatör paneli programlama",
+          "D": "1- Doğru akım motoru ve step motor kontrolü yapar 2- AC Servo motor kontrolü yapar 3- Operatör paneli ve operatör paneli programlar"
+        }
+      ],
+      "hash": "fd0ac2e685efc328904e6069dd719a97a226ceb0f8deead0524b540da0ec928c",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "012_11_12_SECMELI_ENDUSTRIYEL_GORSEL_PROGRAMLAMA_DBF 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/endustriyel.rar",
+      "units": [
+        {
+          "theme": "Görüntü İşleme",
+          "hours": "77",
+          "E": "1- Resim işleme, Plaka Tanıma ve çizgi kod (barcode) uygulamaları 2- Yüz tanıma uygulamaları",
+          "D": "1- Resim işleme, plaka tanıma ve barkod uygulamalrı yapar.\nResim işleme uygulamlarını resim ve video kaynağundan yapılır.\nPlaka tanıma işleminde Türkiye’de geçerli plaka sistemine dikkat edilir.\nBarkod uygulamalarında çizgi tip olanları seçilir. 2- Yüz tanıma tekniklerini yapar.\nPortre resimleri bmp formatlı olanlardan seçilir.\nVideo kaynaklı uygulamada en fazla 3 kişinin tanıtımı olmalıdır."
+        },
+        {
+          "theme": "Yapay Zeka",
+          "hours": "77",
+          "E": "Yapay zeka özellikleri\nTrafik sinyalizasyon, Hava durum tahmini",
+          "D": "1- Yapay zeka algoritmaları hakkında bilgi sahibi olur.\nEğitimde ve sosyal hayata uygun uygulamalar 2- Amaca uygun farklı yapay zeka uygulamaları hakkında bilgi sahibi olur."
+        },
+        {
+          "theme": "Nesnelerin Interneti",
+          "hours": "65",
+          "E": "1- Birim kontrol 2- Veri (Bulut) toplama",
+          "D": "1- Okul, ev, kurum vb binalarda bulunan birimlerin konrolünü gerçekleştirir.\nOkul ve evlerde sıkça kıllanılan cihazlar seçilir. 2- Toplanan verileri internet ortamında bulunan veritabanına mikrodenetleyiciler vasıtası ile gönderilir.\nSıcaklık ve nem gibi fiziksel niceliklerin bilgi verileri toplanır analiz edilir."
+        },
+        {
+          "theme": "PLC'lere direk erişim",
+          "hours": "33",
+          "E": "1- Görsel programlama ile PLC haberleşme 2- Görsel programlama ile PLC Kontrol",
+          "D": "1- Görsel programlama dili ile arada herhangi bir yazılım olmadan PLC’ler ile haberleşir.\nİşletmelerde sıkça kullanılan en fazla üç adet farklı marka model PLC seçilir. 2- Görsel programlama dili ile PLC’lere direk erişim kodlamaları yapar\nKodlama yapmadan önce PLC lere yardımcı röleleri de kullanan ladder programlar yüklenmelidir."
+        }
+      ],
+      "hash": "74556866cf1e36d60e2a28d8d9cd4ad10592a88b2e7115c1328a997e19844c31",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "013_11_12_SECMELI_ENDUSTRIYEL_PROJE_DBF 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/endustriyel.rar",
+      "units": [
+        {
+          "theme": "Proje hazırlık",
+          "hours": "20",
+          "E": "1- Projeyi belirlemek 2- Proje analizi yapmak",
+          "D": "1- Proje belirlerken literatür taramalarını yapar.\nProje taramaları yapılırken, önceki projeler dikkate alınmamalıdır. 2- Projesine ait analizleri yapar.\nMaliyet analizine dikkat edilir."
+        },
+        {
+          "theme": "Elektronik ve Mekanik sistemler",
+          "hours": "44",
+          "E": "1- Elektronik devreyi tasarlamak ve yapmak. 2- Mekanik sistemi tasarlamak ve yapmak. Elektronik devre ile mekanik sistemin montajını yapmak.",
+          "D": "1- Projesine uygun elektronik devrenin açık şemasını ve pcb baskı şemasını tasarlar.\nPCB şemayı mini CNC ile üretimini gerçekleştiriniz. 2- Projesine uygun mekanik sistemi tasarlar.\nElektronik tasarımında motor kontrolleri var ise mekanik tasarımındaki yerlerinin uygunluğuna dikkat edilir."
+        },
+        {
+          "theme": "Yazılım geliştirme ve testler",
+          "hours": "64",
+          "E": "1- Yazılım diline karar vermek. Ekran tasarımlarını yapmak. 2- Yazılımın elektronik devre ile bağlantısını gerçekleştirmek. Enerjili ve enerjiiz testler yapmak.",
+          "D": "1- Ekran arayüz tasarımında kullanacağı program diline karar verir. 2- Yazılım ile elektronik devreyi haberleştirir\nEnerjili ve enerjisiz testler yapılır."
+        },
+        {
+          "theme": "Rapor, Afiş ve sunum",
+          "hours": "16",
+          "E": "1- Projenin tüm safhalarını; resim, grafik veya çizimlerle rapor yazmak. Rapor, elektronik ve mekanik sistemi baz alarak tek sayfada afiş hazırlamak. 2- Okul, fuar ve/veya sınıf içinde uygulamalı sunum yapmak.",
+          "D": "1- Projelerde afiş yapmanın önemini kavrar. 2- Sunum yapmanın farkındalığını anlar"
+        }
+      ],
+      "hash": "65df9d2a913242e404a9d3999e8360355f962e44751af19d4c2e8c63f4d5100b",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "014_11_12_SECMELI_ILERI_ROBOT_KOL_UYGULAMALARI_DBF 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/endustriyel.rar",
+      "units": [
+        {
+          "theme": "Robot kol ile kaynak Uygulamaları",
+          "hours": "54",
+          "E": "1- Robot Kolu kaynak için hazırlamak. 2- Robot kol ile kaynak işlemi için programlamak",
+          "D": "1- Robot kolu kaynak yapmak için hazırlar. 2- Robot ile kaynak yapma programını yazar."
+        },
+        {
+          "theme": "Robot kol ile boya Uygulamaları",
+          "hours": "54",
+          "E": "1- Robot Kolu kaynak için hazırlamak. 2- Robot kol ile kaynak işlemi için programlamak",
+          "D": "1- Robot kolu boya yapmak için hazırlar. 2- Robot ile boya yapma programını yazar."
+        }
+      ],
+      "hash": "f2322e164e3ac8e4b135b789146bbe1e7d065a703b324c7a3487d713a19ec268",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "016_11_12_SECMELI_MESLEKİ_YABANCI_DİL_DBF 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/endustriyel.rar",
+      "units": [
+        {
+          "theme": "Yabancı Dilde Endüstriyel Otomasyon Terminolojisi",
+          "hours": "36",
+          "E": "Teknik Birimler\nTeknik Çizim\nBasit El Aletleri\nMalzemeler\nElektrik ve Elektronik\nÖlçü Aletleri",
+          "D": "Teknik birimleri yabancı dilde açıklar.\nTeknik birimler arasındaki çevrimleri yabancı dilde yaptırınız.\nTeknik birim terimlerini yabancı dilde cümle içinde kullandırılmalıdır.\nTeknik çizim terimlerini yabancı dilde açıklar.\nTeknik çizim terimlerini yabancı okunuşlarına dikkat çekilir.\nTeknik çizim terimlerini yabancı dilde yazılışlarına dikkat çekilir.\nTeknik çizim terimlerini yabancı dilde cümle içinde kullandırılır.\nBasit el aletlerini ve çalışmalarını yabancı dilde açıklar.\nBasit el aletleri terimlerini yabancı dilde okunuşlarına dikkat çekilir.\nBasit el aletlerini terimlerini yabancı dilde yazılışlarına dikkat çekilir.\nBasit el aletleri terimlerini yabancı dilde cümle içinde kullandırılır.\nMalzeme terimlerini yabancı dilde açıklar."
+        },
+        {
+          "theme": "Yabancı Dilde Otomasyon Bilgisi",
+          "hours": "36",
+          "E": "Mekanizmalar\nPLC\nServo Motorlar\nBakım El Kitapları",
+          "D": "Mekatronik sistemin mekanik kısmının montajını yapar.\nTeknik çizim terimlerini yabancı dilde okur.\nTeknik çizim terimlerini yabancı dilde yazar.\nTeknik çizim terimlerini yabancı dilde cümle içinde kullanır"
+        }
+      ],
+      "hash": "ed5e0019ef716f20440c5c36ab9484635af46ce323fc3840701ef5b32b99ea6b",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "017_11_12_SECMELI_DİJİTAL_TASARIM_DBF 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/endustriyel.rar",
+      "units": [
+        {
+          "theme": "Dijital Tasarım",
+          "hours": "24",
+          "E": "Tasarım Araçları\nÇalışma Düzlemi İşlemleri\nŞekillerle Çalışma\nYeni Şekiller Oluşturma\nİçe Aktarma İşlemi\nDışa Aktarma İşlemi",
+          "D": "Tasarıma yardımcı araçları kullanır.\nProfil hesabı düzenlemeleri açıklanır.\nÇizim programı ortamını tanıtır.\nYeni bir proje oluşturma adımlarını açıklanır.\nÇalışma düzlemine şekil ekler.\nÇalışma ortamına nesne ekletir.\nÇalışma düzleminin kontrol edilmesini sağlar.\nŞekilleri gruplandırarak yeni şekiller oluşturur.\nGruplama ve grup çözme ile ilgili işlemleri yaptırır.\nBir şekilden başka bir şekli çıkararak yeni şekil oluşturur.\nEksiltme veya ekleme özelliğini kullanarak şekillerde boşluk yaptırır.\nİçe aktarmayı kullanarak özgün şekiller oluşturur.\nVar olan bir çalışmayı içe aktarmayı açıklanır.\nTasarımını başka uygulamalar ya da 3d yazıcı için dışa aktarır.\nYapılan çalışmayı üç boyutlu yazıcı için dışa aktarılmasını açıklanır."
+        },
+        {
+          "theme": "Hazır Web Sayfası",
+          "hours": "18",
+          "E": "İçerik Yönetimi Yazılımı\nYönetim Paneli\nİçerik ve Kategori İşlemleri\nMenü ve Sayfa İşlemleri",
+          "D": "İçerik yönetimi yazılımını ve eklentisini kurar.\nİçerik yönetimi yazılımının kurulumu açıklanır.\nEklentilerin kurulumu açıklanır.\nİçerik Yönetimi yazılımını bilgisayarda kurdurur.\nYönetim panelinde web sitesi ile ilgili ayarları yapar.\nİçerik yönetimi yazılımı yönetim paneli açıklanır.\nİçerik yönetimi yazılımı yönetim panelinde istenilen özelliklere göre ayarları yaptırır.\nİçerik ve kategori işlemlerini yapar.\nİçerik yönetimi yazılımında içerik işlemlerini yaptırır.\nİçerik yönetimi yazılımında kategori işlemlerini yaptırır.\nMenü ve sayfa işlemlerini yapar.\nİçerik yönetimi yazılımında menüler açıklanır.\nİçerik yönetimi yazılımında menü işlemlerini yaptırır.\nİçerik yönetimi yazılımında sayfa işlemleri"
+        },
+        {
+          "theme": "Animasyon Hazırlama",
+          "hours": "30",
+          "E": "Animasyon Hazırlama Programı\nÇalışma Düzlemi\nNesneler\nÖzellikler\nDüzenleme\nMaterial Editörü\nKamera İşlemi\nAnimasyon Geliştirme\nÇalışmayı Çıktı Alma\nRender Araçları",
+          "D": "Çalışma ekranını kendine uyarlar.\nAnimasyon hazırlama programı arayüzü açıklanır.\nStandart şekilleri çalışma düzlemine ekler.\nÇalışma düzlemi açıklanır.\nÇalışma düzlemine şekiller ekletilir.\nTasarım araçlarıyla nesneler üzerinde işlemler yapar.\nTasarım araçları açıklanır.\nNesneler üzerinde işlemler yaptırır.\nEklenen şeklin parametrik özelliklerini değiştirir.\nNesnelerin özelliklerinin değiştirilmesi açıklanır.\nEklenen şekilleri modifiye araçlarını kullanarak geliştirir.\nNesneler üzerinde değişiklikler yaptırır.\nMaterial Editörünü kullanarak tasarlanan nesnelere doku ekler.\nDoku ekleme işlemi açıklanır.\nNesnelere doku ekletilir.\nÇalışılan projeye animasyonda kullanılmak üzere kamera ekler.\nKamera ekleme işlemi açıklanır.\nProjeye kamera ekletilir.\nAnahtar kareleri kullanarak animasyonlar geliştirir.\nAnahtar kareler açıklanır.\nAnahtar karelerle animasyonda geliştirmeler yaptırır.\nÇalışmayı çıktı (render) olarak alır.\nRender alma işlemi açıklanır.\nYapılan çalışmayı çıktı aldırır.\nEklenti olarak kullanılan çıktı (render) araçlarını açıklar.\nRender araçları açıklanır."
+        }
+      ],
+      "hash": "ac95b64e2f308cc3d67d649ef89e955ef5eb038416d220b14e07a3c5df14640b",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "018_11_12_SECMELI_PROGRAMLAMA_DBF 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/endustriyel.rar",
+      "units": [
+        {
+          "theme": "Blok Tabanlı Programlama",
+          "hours": "24",
+          "E": "Blok Tabanlı Programlama Ortamı\nTemel Algoritmalar\nHata Ayıklama\nProgramı Geliştirme\nKarar Yapıları\nProje Oluşturma",
+          "D": "Blok tabanlı programlama aracında sunulan bir programın işlevlerini açıklar.\nBlok tabanlı programlama yazılımını bilgisayara kurdurur.\nBlok tabanlı programlama yazılımı arayüzünü tanıtır.\nBlok tabanlı programlama yazılım ortamında basit bir uygulama yaptırır.\nBlok tabanlı programlama ortamında oluşturulan uygulama açıklanır.\nBlok tabanlı programlama aracında uygun teknikleri kullanarak temel algoritmalar planlar.\nAlgoritma kavramı açıklanır.\nFarklı algoritma örnekleri üzerinden çözümün nasıl gerçekleştirileceği açıklanır.\nBlok tabanlı programlama aracında sunulan bir programın hatalarını ayıklar.\nProblem çözmede algoritma ile program hataları ve hata giderme anlatılır.\nBlok tabanlı programlama aracında sunulan bir programı verilen ölçütlere göre geliştirerek düzenler.\nHazırlanan programın ölçütlere göre geliştirilmesi yaptırılır.\nBir algoritmayı uyarlamak için en uygun karar yapılarını seçer.\nKarar kontrol deyimleri açıklanır.\nKarar kontrol deyimlerini kullandırır.\nTüm programlama yapılarını içeren özgün bir proje oluşturur.\nTüm yapıları içeren çeşitli projeler yaptırılır."
+        },
+        {
+          "theme": "Nesnelerin İnterneti",
+          "hours": "18",
+          "E": "Devre Elemanları\nBlok Temelli Programlama Araçları\nNesnelerin İnternetinde Programlama\nMikrodenetleyici Kart Yapısı ve Arayüzü\nSimülasyon Aracı",
+          "D": "Devre elemanlarının görevlerini açıklar.\nDevre elemanlarının görevleri açıklanır.\nBasit bir devre uygulaması yaptırılır.\nBlok temelli programlama araçlarıyla uygulamalar yapar.\nBlok temelli programlama araçlarıyla uygulamalar yaptırır.\nProgramlama dili ile nesnelerin interneti için program yazar."
+        },
+        {
+          "theme": "Oyun Programlama",
+          "hours": "30",
+          "E": "Oyun Programlama Temelleri\nKarakter ve Çevre Düzenleme\nAnimasyon ve Simülasyon\nTest ve Yayınlama",
+          "D": "Temel kodlama ve kullanıcı etkileşim işlemlerini yapar.\nOyun uygulamasında temel kodlama yaptırır.\nKullanıcı etkileşim işlemlerini yaptırır.\nKarakter ve çevre düzenlemelerini yapar.\nSenaryo oluşturma adımlarını yaptırır.\nResim düzenleme işlemlerini yaptırır.\nÜç boyutlu modelleme adımlarını uygulatır.\nOyun programına aktarma adımlarını uygulatır.\nAnimasyon ve simülasyon işlemlerini yapar.\nAnimasyon işlemlerini yaptırır.\nSimülasyon işlemlerini yaptırır.\nKarakter ve çevre oluşturma işlemlerini yaptırır.\nOluşturulan oyunu testinden sonra yayınlar.\nTest etme ve iyileştirme işlemlerini yaptırır.\nDerleme ve yayınlama işlemlerini yaptırır."
+        }
+      ],
+      "hash": "10a533f10105f21e226b85675fa467103505f362d5db0e8214f69b79464cfd63",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "006_11_ATOLYE_DBF 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/endustriyel.rar",
+      "units": [
+        {
+          "theme": "Görsel programlama ortamı",
+          "hours": "45",
+          "E": "1- Editör ve derleyici ortamını kullanmak 2- Arayüz oluşturmak",
+          "D": "1-. Editör ve derleyici ortamını kullanarak ara yüz oluşturur"
+        },
+        {
+          "theme": "Temel programlama",
+          "hours": "90",
+          "E": "1- Değişkenler, sabitler ve temel veri tiplerini kullanmak 2- Aritmetiksel ve mantıksal operatörleri, şartlı ifadeler ve döngü yapılarını kullanır.kullanmak",
+          "D": "1- Değişkenler, sabitler ve temel veri tipleri ile temel programlama yapar."
+        },
+        {
+          "theme": "Port kontrolü",
+          "hours": "145",
+          "E": "1- Seri ve USB port kontrolü yapmak 2- Ethernet port kontrolü yapmak 3- Bluetooth kontrolü. 4- SQLITE Veri tabanı",
+          "D": "1- Seri port ve USB port kontrol uygulamaları yapar."
+        },
+        {
+          "theme": "Mobil programlama",
+          "hours": "80",
+          "E": "Android işletim sisteminin alt yapısını oluşturmak\nMobil arayüz oluşturmak",
+          "D": "1- Android işletim sistem programlamanın alt yapısını hazırlar."
+        }
+      ],
+      "hash": "09e74bfde47dc745754021b459e1206c13e06f73fe833c96fab7390cfdcaad6e",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "007_11_MEKATRONİK_SİSTEMLER_DBF 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/endustriyel.rar",
+      "units": [
+        {
+          "theme": "Mekatronik Sistemi Sökme",
+          "hours": "42",
+          "E": "Mekatronik sistemin kumanda bölümünü sökmek\nMekatronik sistemin mekanik bölümünü sökmek\nMekatronik sistemin üretim sistemlerini taşımak",
+          "D": "Mekatronik sistemin kumanda bölümünü söker.\nMekatronik sistemin mekanik bölümünü söker.\nMekatronik sistemi taşınma yöntemlerini açıklar."
+        },
+        {
+          "theme": "Mekatronik Sistemin Montajı",
+          "hours": "36",
+          "E": "Mekatronik sistemin mekanik kısmının montajını yapmak\nMekatronik sistemin kumanda elemanlarını panoya montajını yapmak",
+          "D": "Mekatronik sistemin mekanik kısmının montajını yapar.\nMekatronik sistemin kumanda elemanlarını panoya montajını yapar."
+        },
+        {
+          "theme": "Mekatronik Sistemleri Devreye Alma",
+          "hours": "18",
+          "E": "Mekatronik sistemlerin enerjisiz sistem testlerini yapmak\nMekatronik sistemleri enerji altında test etmek",
+          "D": "Mekatronik sistemlerin enerjisiz sistem testlerini yapar.\nMekatronik sistemlerin enerji altında sistem testlerini yapar."
+        },
+        {
+          "theme": "Mekatronik Sistemlerinin Bakım ve Onarımları",
+          "hours": "12",
+          "E": "Mekatronik sistemlerin bakımını yapmak\nMekatronik sistemin onarmak",
+          "D": "Mekatronik sistemlerin bakımını yapar.\nMekatronik sistemin onarımını yapar."
+        }
+      ],
+      "hash": "8e3a588cd735d99a31a878ac766051ca432c2ba14fae5dcfc3609c3073bd334a",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "008_11_OTOMATIK_URETIM_DBF 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/endustriyel.rar",
+      "units": [
+        {
+          "theme": "CNC freze ile üretim",
+          "hours": "48",
+          "E": "1- CNC frezeyi üretime hazırlamak 2- Freze için makine işleme kodlarını yazmak 3- Freze için CAM programlama",
+          "D": "1- CNC freze için İş parçası ve takım ayarlarını yapar.\ntelafileri kavratılmalıdır."
+        },
+        {
+          "theme": "CNC torna ile üretim",
+          "hours": "48",
+          "E": "1- CNC tornayı üretime hazırlamak 2- Torna için makine işleme kodlarını yazmak 3- Torna için CAM programlama",
+          "D": "1- CNC torna için İş parçası ve takım ayarlarını yapar. 2- G ve M kodları ile CNC torna için işleme programı yazar. 3- CNC torna için CAM programında takım yollarını belirler."
+        },
+        {
+          "theme": "Robot sisteminin programlanması",
+          "hours": "24",
+          "E": "1- Pozisyon listesini hazırlamak 2- Robot programı yazmak",
+          "D": "1- Robot kol pozisyon listesini oluşturur. 2- Robot programını yazarak robota aktarır."
+        },
+        {
+          "theme": "Robot ile üretim",
+          "hours": "24",
+          "E": "1- Robotta giriş\nçıkış işlemleri yapmak 2- Robotu çevre birimlerle haberleştirmek",
+          "D": "1- Robotu çevre birimleriyle haberleştirmek için giriş ve çıkış ünitesi bağlantılarını yapar. 2- Robotu; PLC ve CNC gibi araçlarla haberleştirme programlarını yazarak robota ve PLC’ye aktarır."
+        }
+      ],
+      "hash": "1c1132cef5d745fd98a9df907f7682ea3b57364943ca41ec678de865d5327c4f",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "001_9_ATOLYE_DBF 9",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/endustriyel.rar",
+      "units": [
+        {
+          "theme": "Temel Talaşlı İmalat",
+          "hours": "126",
+          "E": "Teknik resim çizimleri\nTemel tesviyecilik işlemleri\nTemel tornalama işlemleri\nTemel frezeleme işlemleri",
+          "D": "1- Yapım resimlerini çizer."
+        },
+        {
+          "theme": "Elektronik çizim programı",
+          "hours": "29",
+          "E": "Dosyalama\nDevre kurma\nDevre üzerinde ölçme",
+          "D": "1- Elektronik çizim programında dosyalama işlemi yapar. 2-Elektronik çizim programı ile elektrik elektronik devre şemaları çizer."
+        },
+        {
+          "theme": "Elektrik elektronik ölçme",
+          "hours": "35",
+          "E": "DA, AA ölçme ve kontrol\nYarı iletken elemanlar ile ölçme ve kontrol",
+          "D": "1- Elektrik-elektronik devrelerde ölçme işlemlerini yapar."
+        },
+        {
+          "theme": "İletken bağlantıları, lehimleme ve PCB",
+          "hours": "62",
+          "E": "El aletleri\nTemel iletken bağlantıları\nLehimleme\nPCB çizimi ve Mini CNC ile PCB",
+          "D": "1- Elektrik elektronikte kullanılan el aletlerinin özelliklerini açıklar."
+        }
+      ],
+      "hash": "4e88e34f0118f95933e3ae9c49bc7164a10bc9da3fdceb3fa26f98db6a3f3b69",
+      "formDate": "10.07.2025",
+      "grade": "9",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "002_9_ELEKTROTEKNIK_DBF 9",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/endustriyel.rar",
+      "units": [
+        {
+          "theme": "Doğru Akım Devresi",
+          "hours": "20",
+          "E": "Elektriksel büyüklükler ve multimetre ile ölçme işlemleri\nPasif devre elemanları ve Doğru akım\nOhm kanunu\nKirchoff kanunları",
+          "D": "Elektriksel büyüklükleri, multimetrenin özelliklerini ve ölçme yöntemlerini açıklar.\nPasif devre elemanlarının sembollerini ve doğru akımın özelliklerini açıklar.\nAkım, gerilim ve direnç arasındaki ilişkiyi ohm kanunu ile açıklar.\nparalel devreler üzerinden ohm kanunu kullanarak akım, gerilim ve direnç hesaplamaları yapması sağlanmalıdır.\nElektrik devrelerindeki akım gerilim ilişkilerini Kirchoff kanunları ile açıklar."
+        },
+        {
+          "theme": "Alternatif Akım Devresi",
+          "hours": "28",
+          "E": "Alternatif akım ve bileşenleri\nOsiloskobun özellikleri ve ac sinyal ölçme işlemi\nAkım, gerilim ve güç ilişkisi\nBobinler ve kondansatörler\nAlternatif akımda faz farkı, aktif, reaktif ve görünür güç",
+          "D": "Alternatif akımın özelliklerini ve frekans, periyot, alternans arasındaki ilişkileri açıklar.\nOsiloskobun özelliklerini ve AA sinyal ölçme işlemini açıklar.\nAkım, gerilim ve elektrik gücü arasında ilişkiyi açıklar.\nBobin ve kondansatörün yapısını açıklar."
+        },
+        {
+          "theme": "Yarıiletken Elemanlar",
+          "hours": "24",
+          "E": "Diyot ve transistör röle kontrolü\nLDR, Optokuplör, Foto diyot ve fototransistör\nTermistör ve Mosfet\nTristör, Triyak ve Diyak",
+          "D": "Diyot, röle ve transistörün özelliklerin, yarı iletken devre elemanları ile röleyi kontrol etme işlemlerini açıklar.\nFoto diyot ve fototransistorun yapısını, LDR’nin ve optokuplörün çalışmasını açıklar.\nTermistörün özellikleri, çalışma yöntemlerini ve mosfet özelliklerini açıklar.\nTristörün, triyakın ve diyakın özelliklerini açıklar."
+        }
+      ],
+      "hash": "e0ebdca64f1ad61564ad93b8a680f689615a597328c1582a2e0cf2e92679b563",
+      "formDate": "10.07.2025",
+      "grade": "9",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    }
+  ]
+}

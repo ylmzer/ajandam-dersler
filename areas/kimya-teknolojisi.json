@@ -1,0 +1,304 @@
+{
+  "schema": 1,
+  "version": 1,
+  "area": "Kimya Teknolojisi",
+  "courses": [
+    {
+      "name": "TEMEL KİMYA 9",
+      "model": "maarif",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9/kimya.rar",
+      "units": [
+        {
+          "theme": "Laboratuvarda Güvenli Çalışma",
+          "hours": "20",
+          "D": "Laboratuvarda güvenli çalışma yapabilme",
+          "E": "Laboratuvarda Çalışma Kuralları Laboratuvardaki Malzemeler ve Temizliği",
+          "steps": "Laboratuvarda kullanılan kimyasalların malzeme güvenlik bilgi formları ile ilgili bilgileri öğrencilerle beraber değerlendirmek Laboratuvar malzemelerinin tanınmasıyla ilgili uygulama yapmak Laboratuvar ekipmanlarının temizliğine ilişkin uygulama yapmak",
+          "values": "D2.2, D18.2"
+        },
+        {
+          "theme": "Mesleki Sayısal İşlemler",
+          "hours": "20",
+          "D": "Mesleki sayısal işlemleri yapabilme",
+          "E": "Basit Matematiksel İşlemler Logaritma",
+          "steps": "Kesirli, Ondalıklı, Üslü ve Köklü sayılarla dört işlem yapmak Oran/orantı hesapları yapmak On tabanına göre logaritma işlemi yapmak Logaritmayı kullanarak pH hesaplaması yapmak",
+          "values": "D5.3"
+        },
+        {
+          "theme": "Element ve Bileşikler",
+          "hours": "60",
+          "D": "Element ve bileşikleri açıklayabilme",
+          "E": "Elementlerin Özellikleri Bileşiklerin Özellikleri Atomun Yapısı Atom Orbitalleri Periyodik Tabloya Yerleşim Periyodik Özellikler Kimyasal Türler Arası Etkileşimler",
+          "steps": "Verilen örnekleri element ve bileşik olarak sınıflandırmak Element sembolleri ve bileşik formülleriyle isimleri eşleştirme uygulaması yapmak Atom numarası verilen elementlerin periyodik tablodaki yerini bularak sınıflandırmak Periyodik tablodaki blokları özelliklerine göre sınıflandırmak Katyon ve anyonlardan bileşik oluşturup adlandırmak Molekül modelleriyle bileşik oluşturmak ve bağ yapılarını açıklamak Maddelerin fiziksel özelliklerini (çözünürlük, erime noktası, kaynama noktası vb.) yapılarındaki bağlar bakımından incelemek",
+          "skills": "SDB2.2"
+        },
+        {
+          "theme": "Kimyasal Tepkimeler",
+          "hours": "60",
+          "D": "Kimyasal tepkimelerle ilgili hesaplama yaparak deney yapabilme",
+          "E": "Kimyanın Temel Kanunları Mol Kavramı Kimyasal Tepkimeler ve Denklemler Kimyasal Tepkimelerde Hesaplamalar",
+          "steps": "Kurşun(II) iyodürün çökelmesi deneyini yapmak Demir(II) sülfür bileşiğinin elde edilmesi deneyini yapmak KClO3’tan MnO2 katalizörlüğünde O2 eldesi deneyini yapmak CaO’ten Ca(OH)2 eldesi deneyini yapmak HCl ve NaOH bileşiklerinin fenolftaleyn eşliğinde nötralleşme deneyi yapmak Yanıcı bir maddeyi (kâğıt, talaş, etanol vb.) yakmak",
+          "skills": "SDB2.2",
+          "values": "D3.4, D17.2",
+          "literacy": "OB7"
+        },
+        {
+          "theme": "Kütle ve Hacim",
+          "hours": "30",
+          "D": "Kütle ve hacim ölçümü yapabilme",
+          "E": "Kütle Hacim",
+          "steps": "Analitik terazide tartım işlemi yapmak Bir maddeden belirli miktarda tartım almak Pipetle hacim ölçmek Mezürle hacim ölçmek Büretle hacim ölçmek Düzgün bir geometrik şekle sahip cismin hacmini hesaplamak Düzgün geometrik şekli olmayan katıların hacmini ölçmek",
+          "values": "D17.2"
+        },
+        {
+          "theme": "Özkütle ve Viskozite",
+          "hours": "30",
+          "D": "Özkütle, viskozite ve yüzey gerilimi ile ilgili deney yapabilme",
+          "E": "Özkütle Yüzey Gerilimi Viskozite",
+          "steps": "Süzme ile ayırma yapmak Özkütle farkı ile ayırma yapmak Çözünürlük farkı ile ayırma yapmak Katı iyodu süblimleştirmek Mıknatıslama yöntemiyle ayırma işlemi yapmak Damıtma ile ayırma uygulaması yapmak Ekstraksiyonla ayırma uygulaması yapmak Kristallendirme ile ayırma uygulaması yapmak",
+          "values": "D2.1, D5.2, D17.2",
+          "literacy": "OB8"
+        },
+        {
+          "theme": "Karışımlar",
+          "hours": "60",
+          "D": "Heterojen ve homojen karışımları ayırabilme",
+          "E": "Karışımların Sınıflandırılması Heterojen Karışımların Ayrılması Homojen Karışımların Ayrılması",
+          "steps": "Kütlece % derişimi belli olan çözelti hazırlamak Hacimce % derişimi belli olan çözelti hazırlamak Molar derişimi belli olan çözelti hazırlamak Çözelti seyreltme işlemi yapmak",
+          "skills": "SDB2.2",
+          "values": "D17.2, D18.2",
+          "literacy": "OB7"
+        },
+        {
+          "theme": "Çözelti Hazırlama",
+          "hours": "60",
+          "D": "Çözelti hazırlayabilme",
+          "E": "Kütlece ve Hacimce % Derişim Molar, Normal, Molal ve ppm Derişim Çözeltileri Seyreltme ve Deriştirme Çözeltilerin Muhafazası"
+        },
+        {
+          "theme": "Asitler ve Bazlar",
+          "hours": "20",
+          "D": "Asit, baz, tuz ve oksitlerin özellikleriyle ilgili deney yapabilme",
+          "E": "Asitlerin Özellikleri Bazların Özellikleri pH Ölçümü Tuzların Özellikleri Oksitlerin Özellikleri"
+        }
+      ],
+      "hash": "c03f05293988fcd5c29d5dfa21930915f43838dc85fa7a866f3934adfd154b49",
+      "formDate": "07.09.2026",
+      "grade": "9",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/TEMEL KİMYA 9 (KİMYA TEKNOLOJİSİ).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "10_KİMYASAL KİNETİK_DBF 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf11/kimya.rar",
+      "units": [
+        {
+          "theme": "Gazlar ve Özellikleri",
+          "hours": "24",
+          "E": "Gazların Genel Özellikleri\nGazlarda Kinetik Teori\nGaz Karışımları",
+          "D": "Gazların betimlenmesinde kullanılan birimleri açıklar.\nBasınç ve hacim birimleri kısaca açıklanır.\nGaz davranışlarını Kinetik Teori ile açıklar.\nKinetik teorinin temel varsayımları kullanılarak Graham Düfüzyon ve Efüzyon yasaları üzerinde durulur.\nGaz karışımlarının önemini günlük hayatla ilişkilendirir.\nSıvıların doygun buhar basınçları kısmi basınçile ilişkilendirilir."
+        },
+        {
+          "theme": "Gaz Kanunları",
+          "hours": "24",
+          "E": "Gaz Yasaları\nİdeal Gaz Yasası\nGerçek Gazlar",
+          "D": "Gaz yasalarını açıklar.\nGazların genel özelliklerine ilişkin yasalar (Boyle, Charles, Gay Lussac ve Avogadro) üzerinde durulur.\nİdeal Gaz Yasasını kullanarak matematiksel işlemler yapar.\nDeneysel yoldan türetilmiş gaz yasaları ile ideal gaz yasası arasındaki ilişkiyi açıklanır.\nSoğutma sisteminde kullanılan gerçek gazları günlük hayattan örneklerle açıklar."
+        },
+        {
+          "theme": "Tepkimelerde Entalpi ve Hız",
+          "hours": "24",
+          "E": "Tepkimelerde Isı Değişimi\nOluşum Entalpisi ve Bağ Enerjileri.\nTepkime Isılarının Toplanabilirliği\nTepkime Hızları\nTepkime Hızını Etkileyen Faktörler",
+          "D": "Tepkimelerde meydana gelen enerji değişimlerini açıklar.\nTepkimelerin endotermik ve ekzotermik olması ısı alışverişi ile ilişkilendirilir.\nStandart oluşum entalpileri ve bağ enerjileri üzerinden tepkime entalpilerini hesaplar.\nKırılan ve oluşan bağ enerjileri üzerinden entalpi hesaplamaları yapılır.\nHess Yasasını açıklar.\nHess Yasası ile ilgili hesaplamalar yapılır.\nKimyasal tepkimelerde hız kavramını açıklar.\nKimyasal tepkimeler ile tanecik çarpışmaları arasındaki ilişkiyi ve kimyasal tepkimelerin hızları açıklanır.\nHomojen ve heterojen faz tepkimelerine örnekler verilir.\nTek basamaklı tepkimelerin derişime bağlı hız ifadeleri verilir.\nMadde miktarı ile tepkime hızı ilişkilendirilir.\nOrtalama tepkime hızı kavramı açıklanır.\nTepkime Hızını Etkileyen Faktörleri açıklar.\nMadde cinsi, derişim, sıcaklık, katalizör (enzimlere girilmez) ve temas yüzeyinin tepkime hızına etkisi üzerinde durulur.\nÇok basamaklı tepkimeler için hız belirleyici basamağın üzerinde durulur."
+        },
+        {
+          "theme": "Kimyasal Tepkimelerde Denge",
+          "hours": "44",
+          "E": "Kimyasal Denge\nDengeyi Etkileyen Faktörler\nSulu Çözelti Dengeleri\nÇözünme Çökelme Tepkimeleri",
+          "D": "Fiziksel ve kimyasal değişimlerde dengeyi açıklar.\nMaksimum düzensizlik ve minimum enerji eğilimleri üzerinden denge açıklanır.\nİleri ve geri tepkime hızları üzerinden denge açıklanır.\nTersinir reaksiyonlar için derişim ve basınç cinsinden denge ifadeleri türetilerek hesaplamalar yapılır.\nFarklı denge sabitleri arasındaki ilişki incelenir.\nDengeyi Etkileyen faktörleri açıklar.\nSıcaklığın, derişimin, hacmin, kısmi basınçların ve toplam basıncın dengeye etkisi denge ifadesi üzerinden açıklanır.\nLe Chatelier İlkesi ile ilgili hesaplamalara yer verilir.\nKatalizör-denge ilişkisi vurgulanır.\nSulu çözeltilerde asit bazların kuvvetliliği ve iyonlaşmalarını pH hesaplamaları ile açıklar.\npH ve pOH kavramlarını suyun oto-iyonizasyonu üzerinden açıklanır.\nBrönsted-Lowry asitlerini/bazlarını karşılaştırır.\nAsitlik/bazlık gücü ile ayrışma denge sabitleri arasında ilişki kurar. Asitlerin/bazların iyonlaşma oranlarının denge sabitleriyle ilişkilendirilmesi sağlanır.\nTampon çözeltilerin özellikleri ile günlük kullanım alanlarını ilişkilendirir. Tampon çözeltilerin canlı organizmalar açısından önemine değinilir.\nTuz çözeltilerinin asitlik/bazlık özelliklerini açıklar. Asidik, bazik ve nötr tuz kavramları açıklanır.\nSulu ortamlarda çözünme-çökelme dengelerini çözünürlük çarpımı ile ilişkilendirerek açıklar.\nSulu ortamlarda çözünme-çökelme dengelerini açıklar. Çözünme-çökelme denge örneklerine yer verilir; çözünürlük çarpımı (K ) ve çözünürlük (s) çç kavramları ilişkilendirilir.\nTuzların çözünürlüğüne etki eden faktörlerden, sıcaklık ve ortak iyon etkisi üzerinde durulur. Ortak iyon etkisi hesaplamaları yapılır."
+        },
+        {
+          "theme": "Elektrokimya",
+          "hours": "28",
+          "E": "İndirgenme-Yükseltgenme Tepkimelerinde Elektrik Akımı\nElektrotlar ve Elektrokimyasal Hücreler\nElektrot Potansiyelleri\nKimyasallardan Elektrik Üretimi\nElektroliz\nKorozyon",
+          "D": "İndirgenme\nYükseltgenme Tepkimelerinde Elektrik Akımı yaygın yükseltgenlerle ilişkilendirir.\nRedoks tepkimelerini tanır. Yükseltgenme ve indirgenme kavramları üzerinde durur. Redoks tepkimeleri denkleştirilerek yaygın yükseltgenler (O, KMnO, HSO, HNO, HO) ve indirgenler (H, SO) tanıtır. Redoks 2 4 2 4 3 2 2 2 2 tepkimeleriyle elektrik enerjisi arasındaki ilişki açıklanır.\nElektrotlar ve Elektrokimyasal Hücreleri yaygın pillerle ilişkilendirir.\nElektrot ve elektrokimyasal hücre kavramlarını açıklanır. Katot ve anot kavramları, indirgenme-yükseltgenme ile ilişkilendirilerek ele alınır. Elektrot, yarı-hücre ve hücre kavramları üzerinde durulur. İnert elektrotların hangi durumlarda gerekli olduğu belirtilir. Pillerde tuz köprüsünün işlevi açıklanır.\nElektrot potansiyellerini metallerin aktiflik özelliklerini kullanarak açıklar.\nRedoks tepkimelerinin istemliliğini standart elektrot potansiyellerini kullanarak açıklanır. Standart yarı hücre indirgenme potansiyelleri, standart hidrojen yarı hücresi ile ilişkilendirilir. Metallerin aktiflik sırası üzerinde durur. İki ayrı yarı hücre arasındaki istemli redoks tepkimesinin, standart indirgenme potansiyelleri ile ilişkilendirerek açıklanır.\nElektrokimyasallardan Elektrik üretimini lityum iyon pilleri üzerinden açıklar.\nLityum iyon pillerinin önemini kullanım alanlarıyla ilişkilendirerek açıklanır.\nElektroliz olayını, Faraday bağıntısı kullanarak herhangi bir kaplama deneyi ve suyun elektrolizi üzerinden açıklar.\nElektroliz olayını elektrik akımı, zaman ve değişime uğrayan madde kütlesi açısından açıklanır. 1 mol elektronun toplam yükü üzerinden elektrik yükü- kütle ilişkisini kurar. Yük birimi Coulomb (C) tanımlanır. Faraday bağıntısı açıklanarak bu bağıntının kullanıldığı hesaplamalar yapılır.\nKimyasal maddelerin elektroliz yöntemiyle elde ediliş sürecini açıklanır. Suyun elektrolizi ile hidrojen ve oksijen eldesi deneyi yapılır.\nKorozyon elektrokimyasal ve metallerin aktifliği ile ilişkilendirerek kurban elektrot örneği üzerinden açıklar.\nKorozyon kavramını, korozyon önleme yöntemlerinin elektrokimyasal temellerini açıklanır. Korozyondan koruma süreci metallerin aktiflik sırası ile ilişkilendirir; kurban elektrot kavramı üzerinde durur. Kurban elektrotun kullanım alanlarına örnekler verir."
+        }
+      ],
+      "hash": "420e6b32ba0b3f3526efd51843cd378cb0c8bcd732398755a96ec3cd0adce8ce",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "LASTİK SEÇİMİ VE SINIFLANDIRILMASI 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf11/kimya.rar",
+      "units": [
+        {
+          "theme": "Araca Uygun Lastik Seçimi",
+          "hours": "36",
+          "E": "Lastiğin Yapısı ve Görevleri\nLastiğin Tanımlanmasında Kullanılan Temel Ölçümler\nLastikteki Yanak Markalarını Okuma",
+          "D": "Lastiğin yapısını ve görevlerini ayırt eder.\nLastiğin tanımlanmasında kullanılan temel ölçümleri yapar.\nLastikteki yanak markalamasını okuyup açıklar."
+        },
+        {
+          "theme": "Araç Lastiklerinin Sınıflandırılması",
+          "hours": "36",
+          "E": "Lastikleri Yapılarına Göre Sınıflandırma\nLastikleri Desenlerine Göre Sınıflandırma\nLastikleri Hava Tutma Şekline Göre Sınıflandırma",
+          "D": "Lastikleri yapılarına göre sınıflandırır.\nTS Standardına uygun olarak lastikleri desenlerine göre sınıflandırır."
+        }
+      ],
+      "hash": "4f7aa856322061d250e4560d977ac338315f0c21aa44052edb74c7f8227a951b",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/LASTİK SEÇİMİ VE SINIFLANDIRILMASI 11-12 (Kimya Teknolojisi).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "LASTİK ÜRETİM PROSESİ 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf11/kimya.rar",
+      "units": [
+        {
+          "theme": "Lastik Karışımı Oluşturma",
+          "hours": "35",
+          "E": "Lastik Hammaddelerini Üretime Hazırlama\nMikseri Üretime Hazırlama\nLastik Karışımı Oluşturma",
+          "D": "Lastik hammaddelerini üretime hazırlar.\nMikseri üretime hazırlar."
+        },
+        {
+          "theme": "Lastik Bileşenleri Oluşturma",
+          "hours": "35",
+          "E": "Lastiğin Sırt ve Yanak Bileşenlerini Oluşturma\nLastiğin Gövde Katlarını ve Çelik Kuşakları Oluşturma\nLastik Topuğu Oluşturma",
+          "D": "Lastiğin sırt ve yanak bileşenlerini oluşturur.\nLastiğin gövde katlarını ve çelik kuşaklarını oluşturur.\nLastik topuğu oluşturur."
+        },
+        {
+          "theme": "Ham Lastik Üretimi",
+          "hours": "25",
+          "E": "Çapraz Katlı Ham Lastik Üretimi\nRadyal Ham Lastik Üretimi",
+          "D": "Çapraz katlı ham lastik üretimi yapar.\nRadyal ham lastik üretimi yapar."
+        },
+        {
+          "theme": "Lastiğe Şekil Verme",
+          "hours": "30",
+          "E": "Ham Lastiği Boyama\nHam Lastiği Pişirme",
+          "D": "Ham lastiği boyama işlemini yapar.\nHam lastiği pişirme işlemini yapar."
+        },
+        {
+          "theme": "Lastikte Son Kontrol",
+          "hours": "30",
+          "E": "Lastiği Tıraşlama\nLastiği Göz ve El (Enspeksiyon) İle Kontrolü\nÜniformita Kontrolü",
+          "D": "Lastiği tıraşlama yapar."
+        },
+        {
+          "theme": "Lastik ve Hammaddelerini Depolama",
+          "hours": "25",
+          "E": "Lastikleri Depolama\nLastik Hammaddelerini Depolama",
+          "D": "İş sağlığı ve güvenliği tedbirlerini alarak TSE ve TS ISO standartlarına uygun şekilde lastikleri depolar.\nLastik ham maddelerini depolar."
+        }
+      ],
+      "hash": "359c7e767968149a3e2189ec6eb15ccce8d05bed95082d0a6e4cdd01521be657",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/LASTİK ÜRETİM PROSESİ 11-12 (Kimya Teknolojisi).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "LASTİK ÜRETİMİNE GİRİŞ 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf11/kimya.rar",
+      "units": [
+        {
+          "theme": "Doğal Kauçuk Özellikleri ve Testleri",
+          "hours": "36",
+          "E": "Doğal Kauçukta Yağ ve Kirlilik Testi\nDoğal Kauçukta Nem ve Kül Tayini\nDoğal Kauçukta Viskozite Mooney Testi",
+          "D": "Yağ ve kirlilik testini yapar.\nNem ve kül tayini yapar.\nViskozite Mooney testini yapar."
+        },
+        {
+          "theme": "Sentetik Kauçukların Özellikleri ve Testleri",
+          "hours": "36",
+          "E": "Sentetik Kauçuklarda Viskozite Mooney Testi\nETA Ekstraksiyonu\nReolojik Kontrol\nSentetik Kauçuklarda Nem ve Kül Tayini",
+          "D": "Viskozite Mooney testini yapar.\nETA ekstraksiyonu yapar.\nReolojik kontrol yapar.\nNem ve kül tayini yapar."
+        },
+        {
+          "theme": "Karbon Karası Testleri",
+          "hours": "30",
+          "E": "DBP Adsorbsiyonu\nKarbon Karasında İyot Adsorbsiyonu\nKarbon Karasında Elek Artığı Analizi\nKarbon Karası Dağılımının Mikroskopla Tayini",
+          "D": "DBP adsorbsiyonu yapar.\nKarbon karasında iyot adsorbsiyonu yapar.\nKarbon karasında elek analizi yapar.\nKarbon karası dağılımının mikroskopla tayinini yapar."
+        },
+        {
+          "theme": "Yumuşatıcılar ve Testleri",
+          "hours": "36",
+          "E": "Su Miktarı Tayini\nAlevlenme Noktası Tayini\nAnilin Noktası Tayini\nViskozite Tayini\nYoğunluk Tayini",
+          "D": "Su miktarı tayini yapar.\nAlevlenme noktası tayini yapar.\nAnilin noktası tayini yapar.\nViskozite tayini yapar.\nYoğunluk tayini yapar."
+        },
+        {
+          "theme": "Reçineler- Yavaşlatıcılar ve Testleri",
+          "hours": "36",
+          "E": "Reçinelerde Erime Noktası Tayini\nYavaşlatıcılarda Donma Noktası Tayini",
+          "D": "Reçinelerde erime noktası tayini yapar.\nLastik ham maddelerinde donma noktası tayini yapar."
+        },
+        {
+          "theme": "Çelik Kord",
+          "hours": "18",
+          "E": "Çelik Kordun 1 Metresinin Kütlesi\nÇap Tayini\nAdım Sayısı\nÇelik Kordun Kopma Testi, Sinirlilik ve Doğrusallık Tayini\nÇelik Kordun Lastiğe Yapışma Testi ve Çelik Kordun Bakır Tayini",
+          "D": "TS EN standardına uygun şekilde çelik kordun bir metresinin kütlesini bulur.\nASTM veya TSE standardına uygun şekilde çap tayini yapar.\nTSE standardına uygun şekilde adım sayısını bulur."
+        },
+        {
+          "theme": "Kord Bezi",
+          "hours": "24",
+          "E": "Kord Bezinin Karışıma Yapışma Testi\nKord Bezinin Kopma Büküm Testi\nKord Bezinin Kısalma Oranı ve Yapı Tayini",
+          "D": "Kord bezinin karışıma yapışma testini yapar.\nKord bezinin büküm testini (torsion) yapar.\nKord bezinin kısalma oranı ve yapı tayinini yapar."
+        }
+      ],
+      "hash": "8d47f7f8d3dd167db96df13bfabc56f18f5ee4f12843d1887fddd3475c755ced",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/LASTİK ÜRETİMİNE GİRİŞ 11-12 (Kimya Teknolojisi).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "POLİMER KİMYA_DBF_25_01_23 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf11/kimya.rar",
+      "units": [
+        {
+          "theme": "Polimer veÖzellikleri",
+          "hours": "39",
+          "E": "Polimerlerin Fiziksel Özellikleri\nPolimerlerin Termal Özellikleri\nPolimerlerin Mekanik Özellikleri",
+          "D": "Tekniğine uygun olarak polimerlerin fiziksel özelliklerini belirler.\nPolimer, monomer, mer kavramını tarihsel gelişim süreci göz önünde bulundurarak örneklerle açıklar.\nPolimerlerde molekül ağırlığı ve molekül ağırlığı dağılımını açıklar. Polimerlerin molekül ağırlıklarının hesaplanmasında farklı yöntemler kullanıldığı belirtilir ancak molekül ağırlığının nasıl hesaplandığına girilmez.\nMolekül ağırlığının polimerin fiziksel özellikleri üzerindeki etkisini açıklar.\nPolimer ham maddeleri örnekler vererek listeler.\nPolimerlerin yaygın ve IUPAC adlarını örnekler üzerinden açıklar.\nTS ve ISO Standartlarına göre polimerlerin termal özelliklerini belirler.\nPolimerlerin erime ve camsı geçiş sıcaklığını tanımlar.\nPolimerlerde camsı geçiş sıcaklığının nasıl belirlenebileceğini örnek yöntemlerle açıklar.\nPolimerlerin camsı geçiş sıcaklığına etki eden faktörleri açıklar.\nTS EN Standardına göre polimerlerin mekanik özelliklerini belirler.\nPolimerlerin mekanik özelliklerinin polimerlerin kullanım alanları üzerindeki etkilerini örneklerle açıklar.\nElastik ve plastik şekil değiştirme kavramlarını açıklar.\nSertlik, süneklik, sürünme, tokluk kavramlarını açıklar."
+        },
+        {
+          "theme": "PolimerleriSınıflandırma",
+          "hours": "36",
+          "E": "Polimerleri Kimyasal ÖzelliklerineGöre Sınıflandır ma\nPolimerleri MekanikÖzelliklerine Göre Sınıflandırma",
+          "D": "Tekniğine uygun olarak polimerleri kimyasal özelliklerine göre sınıflandırır.\nPolimerleri oluşumuna, monomer yapılarına, zincir yapılarına ve mekanik özelliklerine göre sınıflandırır.\nOluşumuna göre doğal, sentetik ve yarı sentetik polimerleri örneklerle açıklar.\nMonomer yapılarına göre homopolimerler ve kopolimerleri tanımlar.\nZincir yapılarına göre düz zincirli, dallanmış zincirli ve çapraz bağlı polimerleri örneklerle açıklar.\nZincir yapısının polimerlerin özellikleri üzerindeki etkisini açıklar.\nTekniğine uygun olarak polimerleri mekanik özelliklerine göre sınıflandırır."
+        },
+        {
+          "theme": "Polimer Eldesi",
+          "hours": "33",
+          "E": "Katılma Polimerizasyonu ile Polimer Üretme\nKondenzasyon Polimerizasyonu ile Polimer Üretme",
+          "D": "İş sağlığı ve güvenliği tedbirlerini alarak tekniğine uygun şekilde katılma polimerizasyonu ile polimer üretir.\nPolimerlerin temel olarak katılma ve kondenzasyon polimerizasyonu ile elde edildiğini açıklar.\nRadikalik ve iyonik katılma polimerizasyonunu örnekler üzerinden açıklar.\nİş sağlığı ve güvenliği tedbirlerini alarak tekniğine uygun şekilde kondenzasyonpolimerizasyonu ile polimer üretir.\nKondenzasyon polimerizasyonunu örnekler üzerinden açıklar.\nKondenzasyon polimerizasyonuyla elde edilen ve yaygın kullanım alanı bulunan polyesterler, poliamitler, poliüretanlar, polialkilfenilleri kullanım alanlarıyla birlikte tanır.\nKatılma ve kondenzasyon polimerizasyonlarını kıyaslar.\nKütle, çözelti, süspansiyon, emülsiyon polimerizasyon yöntemlerini avantaj ve dezavantajları ile birlikte açıklar."
+        }
+      ],
+      "hash": "10182331a4f9dee1a256f107429492615deee9cc525b146b78e94d825d85b89c",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    }
+  ]
+}

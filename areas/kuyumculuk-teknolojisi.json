@@ -1,0 +1,933 @@
+{
+  "schema": 1,
+  "version": 1,
+  "area": "Kuyumculuk Teknolojisi",
+  "courses": [
+    {
+      "name": "TAKIDA ŞEKİLLENDİRME TEKNİKLERİ 9",
+      "model": "maarif",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9/kuyumculuk.rar",
+      "units": [
+        {
+          "theme": "Alaşım Metali ve Kimyasallar",
+          "hours": "32",
+          "D": "Alaşım metali ve kimyasalları hazırlayabilme",
+          "E": "Kuyumculukta Kullanılan Metallerle Alaşım Kuyumculukta Kullanılan Kimyasallar Ve Ramat",
+          "steps": "İlave kaynak alaşımı hazırlamak Kuyumculukta kullanılan asitleri hazırlamak Ramat ayrıştırma yapmak",
+          "skills": "SDB2.1",
+          "values": "D17.2",
+          "literacy": "OB1, OB2, OB4"
+        },
+        {
+          "theme": "Alaşım Metal Oranları",
+          "hours": "32",
+          "D": "Alaşım metal oranlarını yapabilme",
+          "E": "Alaşımların Ayar Ve Milyem Tespiti Kuyumculukta Ayar, Milyem ve Maliyet Hesabı",
+          "steps": "Ayar tespiti yapmak Ayar düşürme, ayar yükseltme, ortak milyem hesap- lama, maliyet (metal, taş, yarı mamül vb.), işçilik, değer biçme ve fire hesaplama işlemleri yapmak",
+          "skills": "SDB2.1, SDB2.2",
+          "values": "D6.2",
+          "literacy": "OB2"
+        },
+        {
+          "theme": "Yarı Mamul Hazırlama",
+          "hours": "32",
+          "D": "Yarı mamul hazırlayabilme",
+          "E": "Ağırlık Ölçümü Alaşım Metallerini Eritme Uzunluk Ölçme Tel ve Levha Tavlama Tel Çekme Levha Çekme",
+          "steps": "Alaşım yapımında kullanılan metallerin oran hesapla- malarını yapmak Alaşım metallerini hazırlayıp ergitme ve maden temizliği yapmak Ölçüm araç gereci ile çeşitli ölçme işlemleri yapmak Tel ve levhaların tavlama işlemleri yapmak Tel çekme işlemleri yapmak Astar çekme işlemleri yapmak",
+          "skills": "SDB2.1, SDB2.2",
+          "values": "D3.4, D6.2, D17.2",
+          "literacy": "OB2"
+        },
+        {
+          "theme": "Markalama",
+          "hours": "32",
+          "D": "Markalama yapabilme",
+          "E": "Düzeltme İşlemi Desen Aktarma",
+          "steps": "Formu bozuk olan metal iş parçalarını düzeltmek Modeli metal iş parçasına markalamak",
+          "values": "D12.3",
+          "literacy": "OB4"
+        },
+        {
+          "theme": "Delme-Kesme",
+          "hours": "32",
+          "D": "Delme-kesme yapabilme",
+          "E": "Delme İşlemi Kesme İşlemi",
+          "values": "D3.1, D17.2, D18.3",
+          "literacy": "OB2"
+        },
+        {
+          "theme": "Eğeleme",
+          "hours": "32",
+          "D": "Eğeleme yapabilme",
+          "E": "Çeşitli Eğeler ile Takı Parçalarını Eğeleme Takı Üzerindeki Zımpara- lama İşlemleri",
+          "steps": "Yüzey şekillerine göre eğe seçilip eğeleme işlemleri yapmak Eğeleme işlemi ile bombeli yüzey yapmak Eğeleme işlemi ile düz yüzey yapmak Cila motoru ile zımparalama işlemleri yapmak",
+          "values": "D16.3"
+        },
+        {
+          "theme": "Tel ve Levha Şekillendirme",
+          "hours": "32",
+          "D": "Tel ve levha şekillendire- bilme",
+          "E": "Çeşitli El Aletleri ile Eğme Ve Bükme Tel ve Levhayı Burma İşlemi Tel ve levhayı Halka Hâlinde Sarma Şarnel Yapımı Pimleme Yapımı Heştekleme İşlemi",
+          "steps": "Madeni tavlayıp, el aletleri ile eğme bükme yapmak Tel ve levhaları burma işlemleri yapmak Tellerle çeşitli halkalar yapmak Şerit levhadan şarnel yapmak Metal iş parçalarına pimleme yapmak Heştekleme işlemleri yapmak",
+          "values": "D3.1, D12.1, D12.3, D17.2, D18.3",
+          "literacy": "OB4"
+        },
+        {
+          "theme": "Kuyumculukta Kaynak",
+          "hours": "32",
+          "D": "Kuyumculukta kaynak yapa- bilme",
+          "E": "Kaynak Yapımına Hazırlık Kaynak İşlemleri Yapma",
+          "steps": "Kaynak işlemleri yapmak Telleri kaynaklamak Düz yüzeyleri kaynaklamak Halkaları kaynaklamak Kaynak sonrası temizlik ve ağartma işlemleri yapmak",
+          "values": "D13.4, D17.2, D18.3"
+        },
+        {
+          "theme": "Cilalama",
+          "hours": "32",
+          "D": "Cilalama yapa- bilme",
+          "E": "Üretimi Son Aşamaya Gelen Ürünü Cilalama Cilalama Sonrası Ürünü Yıkama Cilalama Sonrası Ürünü Kurutma",
+          "steps": "Cila makinesi ve freze motorları ile aşamalı olarak; zımpara, bezler ve tüy vurularak cilalama işlemleri yapmak Ultrasonik yıkama makinesi veya el ile yıkama işlem- leri, istim makinesinde son temizlik işlemlerini yapmak Kurutma işlemleri yapmak",
+          "values": "D13.4, D16.3, D17.1, D18.3"
+        }
+      ],
+      "hash": "9f7d13a565bee85b0767e71207117452d95da5a60eddd150a38eb1a1f428f004",
+      "formDate": "07.09.2026",
+      "grade": "9",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/TAKIDA ŞEKİLLENDİRME TEKNİKLERİ 9 (KUYUMCULUK TEKNOLOJİSİ).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "TEKNİK RESİM 9",
+      "model": "maarif",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9/kuyumculuk.rar",
+      "units": [
+        {
+          "theme": "Teknik Resim Temel Kavramları",
+          "hours": "8",
+          "D": "Teknik resmin temel kavramlarını açıklayabilme",
+          "E": "Teknik Resim ve Önemi Teknik Resimde Kullanılan Kalem ve Silgiler Teknik Resimde Kullanılan Cetveller Teknik Resimde Kullanılan Gönyeler Teknik Resimde Kullanılan Pergel ve Şablonlar Teknik Resimde Kullanılan Resim Kâğıtları Teknik Resimde Kullanılan Çizim Araçlarının Saklanması",
+          "steps": "Teknik resmin tarihsel gelişimine yönelik pano hazırlamak. Teknik resimde var olan standartların listesini yapmak. Teknik resimde kullanılan kalemler, silgiler ve bunların kullanıldığı yerlerin listesini / tablosunu yapmak. Teknik resimde kullanılan cetvel ve gönyelerin listesini yapmak. Teknik resimde kullanılan pergel ve şablon listelerini yapmak. Kâğıt çeşitlerinin dosyalama uygulamalarını yapmak.",
+          "skills": "SDB3.1, SDB3.3",
+          "values": "D3.2, D17.2",
+          "literacy": "OB1, OB4"
+        },
+        {
+          "theme": "Geometrik Çizimler",
+          "hours": "10",
+          "D": "Geometrik çizimler Yapabilme",
+          "E": "Eğik ve Dik Standart Yazı",
+          "steps": "Eğik ve dik standart yazı ile alfabe uygulaması yapmak. Eğik ve dik standart yazı ile çeşitli metin uygulamaları yapmak . Serbest elle çizgi çizme uygulaması yapmak. Teknik resim çizim araçları ile çeşitli çizgiler çizmek. Paralel ve dik doğruların çizimini yapmak. Doğru parçalarının bölünmesine ilişkin uygulamalar yapmak. Daire içine çokgen çizmek. Teğet çizim uygulamaları yapmak.",
+          "skills": "SDB3.3",
+          "values": "D3.1",
+          "literacy": "OB4"
+        },
+        {
+          "theme": "Görünüş Çıkarma ve Kesit Görünüşler",
+          "hours": "30",
+          "D": "Görünüş çıkarma ve kesit işlemini yapabilme",
+          "E": "Görünüş Çıkarma Kesit Görünüşler",
+          "steps": "Noktanın izdüşümünü çizmek. Doğrunun izdüşümünü çizmek. Düzlemlerin izdüşümünü çizmek. Cisimlerin izdüşümünü çizmek. Serbest el Teknik resim çizim araçları kullanarak üç görünüş çizmek. Teknik resim çizim araçları kullanarak tek görünüşün yeterli olduğu çizim uygulaması yapmak. Teknik resim çizim araçları kullanarak iki veya daha fazla görünüş çizmek. Yardımcı, detay ve özel görünüş uygulamaları yapmak. Serbest el ve çizim takımlarıyla parçanın özelliğine uygun türde kesit alma uygulamaları yapmak.",
+          "skills": "SDB3.3",
+          "values": "D3.1",
+          "literacy": "OB4"
+        },
+        {
+          "theme": "Ölçülendirme, Yüzey İşlemleri ve Tolerans",
+          "hours": "14",
+          "D": "Ölçülendirme, Yüzey ve Tolerans İşlemlerini Yapabilme",
+          "E": "Ölçülendirme Yüzey İşlemleri Tolerans",
+          "steps": "Teknik resim kurallarına göre çizilen iş parçasının ölçülendirme uygulamalarını yapmak. Teknik resim kurallarına göre çizilen iş parçası resmi üzerine uygun yüzey işleme işaretleri çizmek.",
+          "skills": "SDB3.3",
+          "values": "D12.1",
+          "literacy": "OB4"
+        },
+        {
+          "theme": "Kroki, Perspektif ve Yapım Resmi",
+          "hours": "10",
+          "D": "Kroki, Perspektif ve Yapım Resmi Çizebilme",
+          "E": "Kroki Çizimi Perspektif Çizimi İmalat Resmi Çizimi",
+          "steps": "Kroki çizimi uygulamaları yapmak. Perspektif çizimi uygulamaları yapmak. Yapım resmi çizim uygulamaları yapmak.",
+          "skills": "SDB3.3",
+          "values": "D6.2, D16.1",
+          "literacy": "OB4"
+        }
+      ],
+      "hash": "32f4bdc57a957a71209e633e66b6ed42db490c21461ebf04050224a4be06a355",
+      "formDate": "07.09.2026",
+      "grade": "9",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/TEKNİK RESİM 9 ORTAK (MAKİNE VE TASARIM TEKNOLOJİSİ).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "ATÖLYE 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/kuyumculuk.rar",
+      "units": [
+        {
+          "theme": "Takı Yapımı",
+          "hours": "188",
+          "E": "Kilit yapımı\nYüzük yapımı\nKolye ucu yapımı\nKüpe yapımı\nBilezik yapımı\nMadalyon-anahtarlık yapımı\nBroş-rozet yapımı\nZincir yapımı\nPres takı yapımı",
+          "D": "Temel şekillendirme yöntemleri ile metali kilit hâline getirir.\nKilit parçalarının esnekliğini kaybetmemesi gerektiği anlatılır\nŞekillendirme sonrası kilit parçalarının ısıl işleme girmemesi gerektiği anlatılır\nÇeşitli kilit formlarının üretimi yaptırılır.\nTemel şekillendirme teknikleri ile metali yüzük hâline getirir.\nYüzük ölçüsü alınırken levha kalınlığının önemi açıklanır.\nYüzük ölçüsü alma işlemi açıklanır\nYüzük üretiminde metal uzunluğu açıklanır\nÇeşitli yüzük formlarının üretimi yaptırılır.\nTemel şekillendirme teknikleri ile metali kolye ucu hâline getirir.\nKolye ucunun estetik ve kullanılabilir olması açıklanır.\nMetali şekillendirilmesi işleminden sonra gerekli olan İşlem sonrası araç gereç temizliği açıklanır.\nÇeşitli kolye ucu formlarının üretimi yaptırılır.\nTemel şekillendirme teknikleri ile metali küpe hâline getirir.\nKüpe üretiminde estetik ve kulakta duruş şekli açıklanır\nKüpeye uygun kilit sistemi seçimi açıklanır\nMetali şekillendirilmesi işleminden sonra gerekli olan İşlem sonrası araç gereç temizliği açıklanır.\nÇeşitli küpe formlarının üretimi yaptırılır.\nTemel şekillendirme teknikleri ile metali bilezik hâline getirir.\nBilezik şekline uygun kilit sistemi anlatılır.\nMetali şekillendirilmesi işleminden sonra gerekli olan İşlem sonrası araç gereç temizliği açıklanır\nÇeşitli bilezik formlarının üretimi yaptırılır.\nTemel şekillendirme teknikleri ile metalden madalyon- anahtarlık yapar.\nMadalyon üretiminde estetiğin önemi açıklanır\nMetali şekillendirilmesi işleminden sonra gerekli olan İşlem sonrası araç gereç temizliği açıklanır.\nÇeşitli madalyon-anahtarlık formlarının üretimi yaptırılır.\nTemel şekillendirme teknikleri ile metali broş-rozet hâline getirir.\nBroşa uygun kilit sistemi açıklanır\nMetali şekillendirilmesi işleminden sonra gerekli olan İşlem sonrası araç gereç temizliği açıklanır.\nÇeşitli broş-rozet formlarının üretimi yaptırılır.\nTemel şekillendirme teknikleri ile metalden zincir yapar.\nZincir örümünde tavlamanın önemi açıklanır\nMetali şekillendirilmesi işleminden sonra gerekli olan İşlem sonrası araç gereç temizliği açıklanır.\nÇeşitli zincir formlarının üretimi yaptırılır.\nPresleme ve birleştirme işlemlerini yapar.\nPres takıların kaynağı anlatılır"
+        },
+        {
+          "theme": "Kuyumculukta Sipariş Formu",
+          "hours": "14",
+          "E": "Sipariş Formu\nİş Planı Hazırlama",
+          "D": "Müşteri sipariş formları hazırlayarak örnek bir sipariş formu düzenler.\nSipariş formu hazırlama açıklanır.\nSipariş formu hazırlarken dikkat edilmesi gereken huşular açıklanır.\nSipariş formu çeşitleri açıklanır.\nÖrnek sipariş formları hazırlatılır.\nYapılacak ürüne göre iş planı hazırlayarak ürün akışı düzenler.\nÜretim planı açıklanır.\nÜretim organizasyonu, işletme organizasyonu açıklanır.\nÜretim ortamı açıklanır.\nOrtamın fiziksel şartlarının nasıl olması gerektiği açıklanır.\nÜrüne göre iş akışı açıklanır.\nÖrnek üretim planı yaptırılır."
+        },
+        {
+          "theme": "Takının müşteriye Teslimi",
+          "hours": "14",
+          "E": "Kalite Kontrol\nÜrünün Teslimi",
+          "D": "Ürün sipariş formunu ve ürünün kalite standartlarına uygunluğunu kontrol eder.\nKalite Kontrolün tanımı, önemi ve aşamaları açıklanır.\nÇeşitli kalite kontrol uygulamaları yaptırılır.\nÜrünlerin sınıflandırmasını yaparak sevk ve irsaliye faturalarını düzenler.\nMüşterinin siparişi teslim alması açıklanır.\nÜrünün müşteriye gönderilmesi açıklanır.\nTakının müşteriye teslimi, sevk ve irsaliye faturalarını düzenleme ile ilgili örnek uygulama yaptırılır."
+        }
+      ],
+      "hash": "89837f8fe2897974ed8a3909512e81c72064dea2c8218b6b55a6b90b98a694fc",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/ATÖLYE UYGULAMALARI 10 (SOSYAL DESTEK HİZMETLERİ) (Aile ve Tüketici Hizmetleri).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "TAKI ETÜDÜ VE ÇİZİMİ 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/kuyumculuk.rar",
+      "units": [
+        {
+          "theme": "Takıda Detay Çizimleri",
+          "hours": "33",
+          "E": "Kilit ve Bağlantı Sistemi\nTaş Kesim Çizimleri\nYuva Çizimleri",
+          "D": "Çeşitli kilit ve bağlantı sistemlerinin çizimini ve renklendirmesini yapar.\nKilit ve bağlantı sistemlerinin tanımı, önemi, çeşitleri açılanır.\nKilit ve bağlantı sistemlerinin çiziminde ve renklendirmesinde kullanılacak araç-gereçler, yöntemler açıklanır.\nÇeşitli kilit ve bağlantı sistemlerinin çizim ve renklendirmesi yaptırılır.\nÇeşitli taş kesim şekillerinin çizimini ve renklendirmesini yapar.\nTaşların sınıflandırılması, çeşitleri, özellikleri, taş kesim şekilleri açıklanır.\nTaşların çiziminde ve renklendirmesinde kullanılacak araç-gereçler ve yöntemler açıklanır.\nKaboşon ve fasetalı kesim taşların çizim ve renklendirmesi yaptırılır.\nÇeşitli taş yuvası şekillerinin çizimini ve renklendirmesini yapar.\nTaş yuvası, taş yuvası çeşitleri örneklerle açıklanır.\nTaş yuvası çiziminde ve renklendirmesinde kullanılacak araç-gereçler ve yöntemler açıklanır.\nTırnaklı ve tırnaksız taş yuvalarının çizim ve renklendirmesi yaptırılır."
+        },
+        {
+          "theme": "Takı Çizimleri",
+          "hours": "57",
+          "E": "Zincir Çizimi\nYüzük Çizimi\nKolye Çizimi\nKüpe Çizimi\nBilezik Çizimi\nBroş-Rozet Çizimi\nMadalyon-Anahtarlık Çizimi\nRoleks Takı Çizimi",
+          "D": "Çeşitli zincir formlarının çizimini ve renklendirmesini yapar.\nZincir ve çeşitleri açıklanır.\nZincir çizimi ve renklendirmesinde kullanılacak araç-gereçler ve yöntemler açıklanır.\nÇeşitli formlarda basit ve grift zincir çizimi ve renklendirmesi örneklerle açıklanır.\nÇeşitli formlarda basit ve grift zincir çizimi ve renklendirmesi yaptırılır.\nÇeşitli yüzük formlarının çizimini ve renklendirmesini yapar.\nYüzük ve çeşitleri açıklanır.\nÇeşitli formlarda yüzük çizimi ve renklendirmesi örneklerle açıklanır.\nÇeşitli formlarda yüzük çizimi ve renklendirmesi yaptırılır.\nÇeşitli kolye formlarının çizimini ve renklendirmesini yapar.\nKolye ve çeşitleri açıklanır.\nÇeşitli formlarda kolye çizimi ve renklendirmesi örneklerle açıklanır.\nÇeşitli formlarda kolye çizimi ve renklendirmesi yaptırılır.\nÇeşitli küpe formlarının çizimini ve renklendirmesini yapar.\nKüpe ve çeşitleri açıklanır.\nÇeşitli formlarda küpe çizimi ve"
+        },
+        {
+          "theme": "Stilizasyon ve Deformasyon ile Takı Çizimleri",
+          "hours": "18",
+          "E": "Stilizasyon\nDeformasyon",
+          "D": "Çeşitli objelerden stilizasyon tekniği ile takı formları çizip renklendirir.\nStilizasyon, stilizasyon yaparken dikkat edilecek hususlar, stilizasyon teknikleri açıklanır.\nCanlı ve cansız objelerden stilizasyon tekniği ile takı formu çizme örneklerle açıklanır.\nCanlı ve cansız objelerden stilizasyon tekniği ile takı formları çizimi ve renklendirmesi yaptırılır.\nÇeşitli objelerden deformasyon tekniği ile takı formları çizip renklendirir.\nDeformasyon, deformasyon yaparken dikkat edilecek hususlar açıklanır.\nCanlı ve cansız objelerden deformasyon tekniği ile takı formu çizme örneklerle açıklanır.\nCanlı ve cansız objelerden deformasyon tekniği ile takı formları çizimi ve renklendirmesi yaptırılır."
+        }
+      ],
+      "hash": "4b8a53917ebb4bb4a998703c9805235005ba52dbc509dca3f2f3a84599332791",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "TAKIDA TEMEL TASARIM 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/kuyumculuk.rar",
+      "units": [
+        {
+          "theme": "Nokta-Çizgi",
+          "hours": "32",
+          "E": "Temel Tasarım Elemanı Olarak Nokta\nTemel Tasarım Elemanı Olarak Çizgi\nNokta ve Çizgi\nPaspartu",
+          "D": "Temel tasarım elemanı olarak nokta ile yüzey düzenlemeleri yapar.\nTemel tasarım eğitiminin önemi açıklanır.\nNokta tanımlanarak plastik sanatlardaki önemi açıklanır.\nTemel tasarım elemanı olarak çizgi ile yüzey düzenlemeleri yapar.\nÇizgi tanımlanarak plastik sanatlardaki önemi açıklanır.\nÇizgi çeşitleri açıklanarak çizginin psikolojik ve karakteristik etkileri üzerinde durulur.\nNokta ve çizgiyi birlikte kullanarak yüzey düzenlemeleri yapar.\nÇalışmaya uygun malzeme ve renk seçimi yaparak paspartulama yapar.\nPaspartulama yöntemleri açıklanır."
+        },
+        {
+          "theme": "Tasarı İlkeleri",
+          "hours": "32",
+          "E": "Form ve Kompozisyon\nÜç Boyutlu Formlar",
+          "D": "Oluşturduğu geometrik formlarla tasarı ilkelerine uygun iki boyutlu yüzey düzenlemeleri yapar.\nKompozisyonun önemi açıklanarak, iki boyut ve üç boyut kavramı üzerinde durulur.\nKompozisyonda zemin biçim ilişkisini üzerinde durulur.\nTasarı ilkeleri açıklanarak örnekler gösterilir.\nForm kavramı açıklanır, geometrik şekillerden hareketle eksiltme, çoğaltma, bölme işlemleri kullanılarak yeni şekil ya da biçimler oluşturmaları istenir.\nOluşturduğu üç boyutlu geometrik formlarla tasarı ilkelerine uygun yüzey düzenlemeleri yapar.\nSanat eğitiminde üç boyutlu çalışmalar yapmanın önemi açıklanır.\nÜç boyutlu formlar oluşturulması sağlanır."
+        },
+        {
+          "theme": "Açık-Koyu",
+          "hours": "28",
+          "E": "Açık-koyu İle İlgili Kavramlar\nAçık-koyu İle Yüzey Düzenlemesi",
+          "D": "Işığa dikkat ederek açık-koyu ile geometrik formları hacimlendirir.\nAçık-koyu, ton, ton çubuğu (Valör), form kavramları açıklanır.\nVerilen ölçülerde ton çubuğu uygulatılır.\nGeometrik form hacimlendirmeleri yaptırılır.\nAçık-koyu ile hacim verilen geometrik formlardan yüzey düzenlemesi yapar.\nYüzey düzenlemesi yaparken dikkat edilecek hususlar üzerinde durulur.\nHacimlendirilen özgün geometrik formlarla yüzey düzenleme yaptırılır."
+        },
+        {
+          "theme": "Obje Etüdü ve Renklendirme",
+          "hours": "52",
+          "E": "Ölçü-Oran\nRenk\nObje Etüdü\nDoku",
+          "D": "Çeşitli objeleri ölçü oran kurallarına göre çizer.\nÖlçü-oranın tanımı, ölçü-oran ile etüt yapmanın önemi, kullanılan araç-gereçler üzerinde durulur.\nYakına yerleştirilen objelerden ölçü aldırarak çizdirilir.\nUzağa yerleştirilen objelerden ölçü aldırarak çizdirilir.\nRenk tonlarını doğru yerlerde kullanarak renk çemberi ve ton çubuğu yapar.\nRenk ile ilgili kavramlar açıklanır.\nAna, ara, zıt, sıcak-soğuk renkler üzerinde durulur.\nRenklendirmede kullanılacak araç-gereç özellikler üzerinde durulur.\nAna ve ara renkleri doğru yerlerde kullanarak renk çemberi yaptırılır.\nRenk ile ton çubuğu yaptırılır.\nCam ve metal objeleri etüt ederek renklendirmesini yapar.\nObje etüdü açıklanır.\nCam ve metal obje etüdü açıklanır.\nCam objelerin etüt ve renklendirmesi yaptırılır.\nMetal objelerin etüt ve renklendirmesi yaptırılır.\nDokulu objeleri etüt ederek renklendirmesini yapar.\nDoku ile ilgili kavramlar\ndoku, biçim, biçim-birim (modül), bağ elemanı, sistem, strüktür(iç doku), tekstür(dış doku)- açıklanır.\nDoku çeşitleri açıklanır.\nDoğal dokulu objelerin etüt ve renklendirmesi yaptırılır."
+        }
+      ],
+      "hash": "7c2fcf93690e24f5b929b9f1d76379a46a22aa83aebcb532a47aa63819a73914",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/TAKIDA TEMEL TASARIM 10 (Kuyumculuk Teknolojisi).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "-ATÖLYE 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/kuyumculuk.rar",
+      "units": [
+        {
+          "theme": "Mıhlama Tekniği",
+          "hours": "63",
+          "E": "Kuyumculukta kullanılan taşlar\nMıhlama araç ve gereçleri\nTaş ölçümü\nAmerikan mıhlama\nKanal mıhlama\nGüverseli mıhlama\nSıvama mıhlama",
+          "D": "Kuyumculukta kullanılan taş çeşitlerini ve özelliklerini açıklar.\nDeğerli yarı değerli taş çeşitlerini açıklanır\nTaşların özellikleri ve kullanım yerleri açıklanır.\nDeğerli taşları ayırt etme özellikleri açıklanır.\nMıhlama işleminde kullanılan araç-gereçleri açıklar.\nMıhlama tanımı ve kuyumculuktaki yeri açıklanır.\nMıhlama çeşitleri açıklanır.\nMıhlama yöntemlerine göre kullanılan araç ve gereçler açıklanır.\nMıhlamada kullanacağı taşın ölçümünü yapar.\nMıhlamada kullanılacak taşların şekilleri, boyutları ve ağırlıkları açıklanır.\nTaşların ölçümünde kullanılan araç-gereçler ile ilgili bilgi verilir.\nMıhlamada kullanacağı taşı seçtirerek ölçüleri hesaplatılır.\nAmerikan mıhlama yapar.\nAmerikan mıhlama tekniği açıklanır.\nAmerikan mıhlama tekniğinde işlem basamakları açıklanır.\nAmerikan mıhlamada dikkat edilecek hususlar açıklanır.\nKanal mıhlama yapar.\nKanal mıhlama tekniği anlatılır.\nKanal mıhlama tekniğinde işlem basamakları anlatılır.\nKanal mıhlamada dikkat edilecek hususlar açıklanır.\nGüverseli mıhlama yapar.\nGüverseli mıhlama tekniği anlatılır.\nGüverseli mıhlama tekniğinde işlem basamakları anlatılır.\nGüverseli mıhlamada dikkat edilecek hususlar açıklanır.\nSıvama mıhlama yapar.\nSıvama mıhlama tekniği anlatılır.\nSıvama mıhlama tekniğinde işlem basamakları anlatılır.\nSıvamada mıhlamada dikkat edilecek hususlar açıklanır."
+        },
+        {
+          "theme": "Mine Tekniği",
+          "hours": "36",
+          "E": "Mine araç gereçleri\nMine Yapma işlemi",
+          "D": "Mine yapma işlemlerinde kullanılacak araç gereçleri hazırlar.\nMineyi tanımlayarak kullanılan araç gereçler açıklanır.\nMine çeşitleri açıklanır.\nMine yapım yöntemleri açıklaır.\nTakı yüzeyine uygun yöntem ve teknikler ile mine yapar.\nMine yapma işlemlerinde işlem basamakları ve dikkat edilecek hususlar açıklanır.\nMine yöntemleri, mine tatbik edilecek metalin yüzey temizliği ve mine pişirme işlemi açıklanır."
+        },
+        {
+          "theme": "Kalem Atma İşlemi",
+          "hours": "36",
+          "E": "Kalem atmada kullanılan araç- gereçler\nKalem atma işlemi",
+          "D": "Kalem atma yöntemine uygun araç gereçleri hazırlar.\nKalem atma işlemini tanımlanarak çeşitleri anlatılır\nKalem atma yöntemlerinde kullanılan araç gereçler anlatılır.\nKalem atma öncesi parça hazırlığı ve dikkat edilecek hususlar anlatılır.\nÇeşitli teknikler ile takı yüzeyine kalem atar.\nKalem atma yöntemleri anlatılır.\nKalem atma işlemlerinde yöntemlere göre işlem basamakları açıklanır.\nKalem atma işlemi esnasında ve kalem atma işlemi sonrası ürün temizliğinde dikkat edilecek hususlar anlatılır."
+        },
+        {
+          "theme": "Yaldız İşlemi",
+          "hours": "18",
+          "E": "Yaldızlama öncesi ürün ağartma\nÜrünü parlatma\nYaldız banyosu hazırlama\nÜrünü yaldızlama",
+          "D": "Yaldızlama işlemi öncesinde ürünü asit yardımıyla ağartır.\nAğartmanın önemi ve kullanılan araç gereçler açıklanır.\nAğartma işleminde kullanılan kimyasallar anlatılır.\nAğartma işleminde dikkat edilecek hususlar açıklanır\nÜrünü cilalayıp parlatır.\nParlatmanın önemini ve gerekliliği anlatılır.\nParlatma işleminde kullanılan kimyasallar, araç ve gereçler anlatılır.\nKimyasallarla yaldız banyosunu ve kral suyunu hazırlar.\nBanyo hazırlamada kullanılan kimyasallar, araç ve gereçler açıklanır\nKral suyu hazırlanışı ve dikkat edilecek hususlar açıklanır\nKimyasallarla çalışırken dikkat edilecek hususlar açıklanır.\nÜrüne yaldızlama yapar.\nYaldızlama işlemi ve yapılırken dikkat edilecek hususlar açıklanır."
+        },
+        {
+          "theme": "Rodaj İşlemi",
+          "hours": "18",
+          "E": "Ürünü yıkama\nRodaj banyosu hazırlama\nRodajlama işlemi",
+          "D": "Rodaj öncesi ürünü yıkama işlemini yapar.\nRodaj öncesi yapılacak yıkama ve kurutma işleminin önemi anlatılır\nRodajlama yöntemleri anlatılır.\nRodaj banyosu hazırlar.\nRodaj banyosu hazırlığında kullanılan kimyasallar anlatılır.\nBanyo hazırlarken dikkat edilecek kurallar ve tedbirler anlatılır.\nRodajlama işlemini yapar.\nRodajlama yöntemleri anlatılır\nRodajlama işlemlerinin yapılısı ve işlem esnasında dikkat edilecek kurallar anlatılır."
+        },
+        {
+          "theme": "Telkari Tekniği",
+          "hours": "45",
+          "E": "Telkaride çatı teli hazırlama\nTelkari dolgu teli hazırlama ve yerleştirme\nTelkaride kaynak\nTelkaride Modernizasyon",
+          "D": "Telkari işleminde çatı teli hazırlar.\nTelkari yapımında kullanılan araç gereçler anlatılır.\nTelkaride çatı teli tanımlanır ve hazırlanışı açıklanır.\nÇatı teli oluşturmada kullanılan araç gereçler ve dikkat edilecek hususlar anlatılır.\nTelkaride dolgu teli ve dolgu çeşitlerini hazırlar.\nTelkaride dolgu oluşturma ve dolgu teli hazırlama anlatılır\nDolgu teli hazırlanmasında kullanılan araç gereçler anlatılır.\nDolgu teli teknikleri ve biçimleri anlatılır.\nTelkaride kaynak işlemlerini yapar.\nTelkaride kullanılan kaynak yöntemleri anlatılır.\nToz kaynak hazırlanışı anlatılır.\nKaynak sonrası ağartma işlemi anlatılır.\nTelkaride modernizasyon yöntemiyle yeni takı formları yapar.\nTelkaride modernizasyon açıklanır.\nModernizasyon yararlanılacak kaynaklar açıklanır.\nModernizasyon ile takı çizim ve renklendirme teknikleri açıklanır."
+        },
+        {
+          "theme": "Örme Tekniği",
+          "hours": "45",
+          "E": "Örme işlemi için tel ve levha hazırlama\nÖrme işlemi\nÖrgüyü ürüne dönüştürme\nModernizasyon yöntemiyle örgülü takılar",
+          "D": "Örme işlemi için tel ve levha hazırlar.\nÖrgü çeşitleri sıralanır.\nTel ve levhanın hazırlanması ve kullanılan araç gereçler anlatılır.\nTel levha hazırlanmasında dikkat edilecek hususlar anlatılır.\nÇeşitli örme işlemlerini yapar.\nÖrme işlemlerinde kullanılan araç gereçler anlatılır.\nÖrme işleminde dikkat edilecek hususlar anlatılır.\nÖrümü biten ürünü takıya dönüştürme işlemlerini yapar.\nUygun kilit sistemi ve kilidin montajı açıklanır.\nTakıya dönüşen örgüyü ağartır ve yüzey temizliğini yapar.\nÖrgü sonrası fireyi hesaplar.\nModernizasyon yöntemiyle örgüden yeni takı formları yapar.\nModernizasyon yöntemiyle örgü takı modellerinin yapımı açıklanır.\nModernizasyon yöntemiyle örgü takı formlarının çizimi ve renklendirmesi açıklanır."
+        },
+        {
+          "theme": "Kakma-Kabartma Tekniği",
+          "hours": "36",
+          "E": "Uygun araç gereçleri hazırlama\nKakma kabartmada desen Aktarma\nKakma Kabartma",
+          "D": "Kakma kabartmada desen aktarma işleminde kullanılan araç gereçleri hazırlar.\nKakma kabartma işlemleri ve kullanılan araç gereçler açıklanır.\nKakma kabartma işleminde kullanılacak levha ve malzemelerin hazırlığı açıklanır.\nKakma kabartmada desen aktarma işlemini yapar.\nKakma kabartma işlemi öncesi yapılacak işlemler açıklanır.\nKakma kabartma öncesi metale desen aktarma açıklanır.\nKakma kabarma işlemi öncesi zemin macunu hazırlama açıklanır.\nKakma Kabarma işlemini yapar.\nYüzey kakma yöntemi ve kullanım alanları açıklanır.\nHacim kakma yöntemi ve kullanım alanları açıklanır.\nKakma işlemi yapılırken dikkat edilecek hususlar açıklanır\nKakma kabartma işlemi sonrası ürün temizliği açıklanır."
+        },
+        {
+          "theme": "Kakma Tekniği",
+          "hours": "27",
+          "E": "Şablon ve dolgu malzemesi hazırlama\nKakma işlemi\nYüzey Kalitesini artırma",
+          "D": "Şablon ve dolgu malzemesi hazırlar.\nKakma işlemi, markalama yöntemleri ve dolgu malzemeleri çeşitleri açıklanır.\nDolgu malzemelerinin hazırlanması ve hazırlıkta dikkat edilecek hususlar açıklanır.\nKakma İşlemini yapar.\nKakma teknikleri açıklanır\nKakmada kullanılan araç gereçler ve kakma esnasında dikkat edilecek hususlar açıklanır.\nKakma işlemi sonrasında yüzey kalitesini artırma işlemlerini yapar.\nKakma işleminde yüzey kalitesini artırma işlemi açıklanır\nYüzey kalitesini artırmada kullanılan araç gereçler açıklanır.\nKakma ürününün yüzey kalitesini artırmada dikkat edilecek hususlar açıklanır."
+        }
+      ],
+      "hash": "1f89160a439d831804fe1af5957ee2f68e459fd63e7a4470360a774a71f13fe3",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/ATÖLYE UYGULAMALARI (TÜKETİCİ HİZMETLERİ) 11 (Aile ve Tüketici Hizmetleri).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "-BİLGİSAYARDA TAKI TASARIMI 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/kuyumculuk.rar",
+      "units": [
+        {
+          "theme": "Takı Tasarım Programı",
+          "hours": "48",
+          "E": "Menü ve Ekran Düzen Ayarları\nKomutlar",
+          "D": "Menü ve ekran düzen ayarlarını yapar.\nBilgisayar destekli tasarımın tanımı ve önemi açıklanır.\nTakı tasarım programlarını sınıflandırır.\nMenü ve ekran düzen ayarları açıklanır.\nProgram çalıştırılıp, menü ve ekran düzen ayarları yaptırılır.\nTakı tasarım programı komutlarını kullanarak uygulamalar yapar.\nTakı tasarım programı komutları açıklanır.\nTakı tasarım programı komutlarıyla uygulamalar yaptırılır."
+        },
+        {
+          "theme": "Takı Modelleme",
+          "hours": "96",
+          "E": "İki Boyutlu Modeller\nÜç Boyutlu Modeller\nİç Boşaltma\nModel Üretim Makineleri\nBüyültme-Küçültme\nDeformasyon",
+          "D": "Çizgi komutlarını kullanarak iki boyutlu modeller çizer.\nİki boyutlu modelleme açıklanır.\nÇizgi komutlarıyla iki boyutlu model çizimleri yaptırılır.\nÇizgi, yüzey ve katı modelleme komutlarıyla üç boyutlu modeller çizer.\nÜç boyutlu modelleme açıklanır.\nÜç boyutlu takı modelleri çizdirilir.\nÜç boyutlu takı modellerinin katı modelleme komutlarıyla iç boşaltmasını yapar.\nÜç boyutlu takı modellemede iç boşaltmanın önemi açıklanır.\nÇizdirilen üç boyutlu takı modellerinin iç boşaltmaları yaptırılır.\nModel Üretim makinelerini açıklar.\nModel üretim makineleri açıklanır.\nÇizimi tamamlanan üç boyutlu takı modellerinin makineye atılmadan önce yapılması gereken işlemler açıklanır.\nMakineden çıkarılan üç boyutlu modellerin temizlik ve muhafaza işlemleri açıklanır.\nÜç boyutlu takı modellerinin değiştirme komutlarıyla büyütme\nküçültmelerini yapar.\nÇizilen takı modellerinin büyültmesi yaptırılır.\nÇizilen takı modellerinin küçültmesi yaptırılır.\nÜç boyutlu takı modellerinin değiştirme komutlarıyla deformasyonunu yapar.\nDeformasyon ile üç boyutlu takı modelleri yaptırılır. ."
+        }
+      ],
+      "hash": "fe46bb0ed1d74d91c8b38f28b7a6738b813a9567c1c27c3153b3a288f645f51a",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "11-MUM MODELAJ ve DÖKÜM 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/kuyumculuk.rar",
+      "units": [
+        {
+          "theme": "Mum Model Şekillendirme",
+          "hours": "24",
+          "E": "Form verme\nYüzey süslemesi\nGüverse\nBakım onarım",
+          "D": "Mum modelleme teknikleri ile mum malzemesine form verir.\nMum model yapımında kullanılan araç ve gereçler açıklanır.\nFreze uçları ve el yontu aletleri yardımıyla mum modelde yüzey süslemesi yapar.\nMum modelajda yüzey süsleme tanımlanır.\nYüzey süslemede kullanılan araç ve gereçler açıklanır.\nÖzel uçlu havyalar yardımıyla mum modelin yüzeyinde desen çalışması yapar.\nMum modele güverse ve yüzey üzerine desen yapımı açıklanır.\nMum model şekillendirme işlemlerinden sonra takım, alet ve makinelerin bakım ve temizliğini yapar.\nMum model şekillendirme işlemlerinden sonra takım, alet ve makinelerin bakım ve temizliği açıklanır."
+        },
+        {
+          "theme": "Mum Modelde Rölyef",
+          "hours": "16",
+          "E": "İki boyutlu form\nAlçı negatifi alma\nAlçı kalıptan model alma\nBakım onarım",
+          "D": "Çeşitli yontu aletleri ile mum malzemesinden iki boyutlu form (rölyef) yapar.\nİki boyutlu form açıklanır.\nRölyef yapımında kullanılan araç ve gereçler sıralanır.\nRölyef yapım teknikleri açıklanır.\nSert malzemeden yapılmış ana modeli alçı ile kalıba alıp temizliğini yapar.\nAlçı ile negatif kalıp almak açıklanır.\nAlçı kalıp almada kullanılan araç ve gereçler sıralanır.\nAlçı kalıba almada dikkat edilecek hususlar açıklanır..\nAlçı kalıptan mum ile pozitifini alıp yüzey temizliğini yapar.\nAlçı kalıptan pozitif mum model alma açıklanır.\nRötuş yapma yöntemleri açıklanır..\nAlçı kalıp almada kullanılan araç, gereç ve aparatların temizliğini yapar.\nAlçı kalıp almada kullanılan araç, gereç ve aparatların temizliği açıklanır."
+        },
+        {
+          "theme": "Mum Modeli Döküme Hazırlama",
+          "hours": "32",
+          "E": "Üç boyutlu form\nDetay çalışma\nHafifletme\nYüzey kalitesi\nBakım onarım",
+          "D": "Model mumundan üç boyutlu formlarda çeşitli ana kalıplar ( küpe modeli, yüzük modeli kolye modeli vb.) yapar.\nMum modelde yüzey kalitesini arttırma açıklanır.\n3 boyutlu form oluştururken dikkat edilecek hususlar.\nÇeşitli yöntemlerle mum modelde detay çalışmaları (motif, figür desen) yapar.\nÜç boyutlu formda detay çalışma açıklanır.\nDetay çalışmalar yapılırken dikkat edilecek hususlar açıklanır.\nÇeşitli aparatlar ve uçlar yardımıyla yapılan mum modelin içinin boşaltmasını yapar.\nMum modeli hafifletme yöntemleri açıklanır.\nMum modeli hafifletmenin önemi açıklanır.\nHafifletme yönteminde dikkat edilecek hususlar açıklanır.\nDöküm öncesi mum modelin yüzey temizliğini yapar.\nMum yüzeyi temizleme açıklanır.\nKusurlu modellerin telafi yöntemleri açıklanır.\nMum modellerin yüzey temizliğinde dikkat edilecek hususlar açıklanır.\nDöküme hazırlık işlemlerinden sonra kullanılan takım, alet ve makinelerin bakımını yapar.\nDöküme hazırlık işlemlerinden sonra kullanılan takım, alet ve makinelerin bakımı açıklanır."
+        },
+        {
+          "theme": "Kauçuk Kalıp",
+          "hours": "20",
+          "E": "Kauçuk kalıp malzemesi\nMerkezleme\nPişirme\nKesim\nBakım onarım",
+          "D": "Kauçuk plakaları flanş ölçüsüne göre keser.\nKauçuk kalıp alma açıklanır.\nKuyumculukta kullanılan kauçuk malzemeleri açıklanır.\nKauçuk kalıp yapımında kullanılan araç ve gereçler açıklanır.\nKauçuk kesiminde dikkat edilecek hususlar açıklanır .\nÇeşitli yöntemler ile kauçuk kalıbın merkezlemesini yapar.\nKauçuk kalıpta merkezleme açıklanır.\nKauçuk kalıpta merkezleme yöntemleri açıklanır.\nMerkezleme yapılırken dikkat edilecek hususlar açıklanır.\nAna modelin olduğu kauçuk kalıbı sıcak presleme ile pişirir.\nKauçuk kalıbı pişirme (vulkanizasyon) açıklanır.\nKauçuk pişirme kalıbı hazırlanmasında dikkat edilecek hususlar açıklanır.\nKauçuk kalıbı neşter yardımıyla kesip içinden ana modeli çıkarır.\nKauçuk kalıbı kesme açıklanır.\nKauçuk kalıp kesmede dikkat edilecek hususlar açıklanır."
+        },
+        {
+          "theme": "Alçı Kalıp",
+          "hours": "28",
+          "E": "Mum basma\nMum ağacı\nMetal miktarı hesabı\nAlçılama\nMum indirme\nBakım onarım",
+          "D": "Flanşlar yardımıyla mum enjeksiyon kazanından kauçuk kalıba mum basar.\nMum enjeksiyon kazanları açıklanır.\nMum çeşitleri ve özellikleri açıklanır.\nMum basma açıklanır.\nMum basma işleminde dikkat edilecek hususlar açıklanır.\nKauçuk kalıptan çıkarılan mum modelleri çeşitli yöntemlerle dizip mum ağacını yapar.\nMum ağacı tanımlanır.\nDara alma açıklanır.\nMum ağacı dizme yöntemleri açıklanarak ve mum ağacı almada dikkat edilecek hususlar açıklanır.\nDöküm için gerekli metal miktarını dara alma yöntemini kullanarak hesaplar.\nDöküm mumu ağırlığından kullanılacak metal miktarını hesaplama açıklanır.\nMetal miktarını hesaplamayı açıklar.\nDökümde kullanılacak metal miktarını hesaplamada dikkat edilecek hususları açıklar\nYapılan mum ağacını fanusların içine yerleştirip alçılama ve vakumlama yapar.\nDökümde kullanılan alçılar ve özellikleri açıklanır.\nAlçılama işleminde kullanılan araç ve gereçler açıklanır.\nAlçıya almada dikkat edilecek hususlar açıklanır.\nDonan alçı kalıbın içindeki mumu çeşitli yöntem ve tekniklerle boşaltır.\nMum indirme ve yöntemleri açıklanır.\nMum indirmede kullanılan araç ve gereçler açıklanır.\nMum indirmede dikkat edilecek hususlar açıklanır.\nAlçı kalıp almada kullanılan takım, alet ve aparatların bakımını yapar.\nAlçı kalıp almada kullanılan takım, alet ve aparatların bakımı açıklanır."
+        },
+        {
+          "theme": "Döküm",
+          "hours": "24",
+          "E": "Alçı pişirme\nMetali eritme\nDöküm yapma\nModel ağacı temizleme\nFire hesabı\nBakım onarım",
+          "D": "Alçıyla doldurulan fanusu pişirme fırınında pişirir.\nAlçı pişirme açıklanır.\nAlçı pişirmede kullanılacak araç ve gereçler açıklanır.\nAlçı pişirmede dikkat edilecek hususlar açıklanır.\nAlaşımı yapılacak madenlerin hesaplamalarını yaparak grafit potada eritir.\nAlaşımda kullanılacak metaller açıklanır..\nAlaşım hesaplamaları açıklanır.\nAlaşım hesaplamada ve eritmede dikkat edilecek hususlar açıklanır.\nDöküm teknikleri ile döküm yapar.\nDöküm işlemi açıklanır.\nDöküm işleminde kullanılan araç ve gereçler açıklanır.\nDöküm makinesinin hazırlanması açıklanır ve döküm işleminde dikkat edilecek hususlar açıklanır.\nÇeşitli yöntemler ile model ağacını yıkar.\nModel ağacını temizleme işlemlerinde dikkat edilecek hususlar açıklanır.\nDöküm işleminden sonra model ağacını tartarak fire hesabı yapar.\nDöküm işleminde fire açıklanır.\nFire hesabı yapılırken dikkat edilecek hususlar açıklanır.\nDöküm işleminden sonra takım alet ve makinelerin bakımını, basit onarımını yapar.\nDöküm işleminden sonra takım alet ve makinelerin bakımı, basit onarımı açıklanır."
+        }
+      ],
+      "hash": "7828eb30d488e6ab51924824851a9c4eb4a294b6b0ee6a6fef83279f98facd9f",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "GEMOLOJİ 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/kuyumculuk.rar",
+      "units": [
+        {
+          "theme": "Süs Taşı Madenciliği",
+          "hours": "28",
+          "E": "Petrografi, Petroloji ve Kayaç Türleri\nSüs Taşlarının Jeolojik Oluşumu\nSüs Taşlarının Madenciliği\nMineraloji\nKristallografi",
+          "D": "Kayaç Türlerini ve oluşumunu açıklar.\nPetrografi, petroloji ve kayaç türleri açıklanır.\nPetroloji, petrografi ve kayaç türleri ile ilgili sunum hazırlatılır.\nSüs Taşlarının Jeolojik Oluşumunu açıklar.\nSüs taşı kavramı, süs taşlarının oluşumu, Türkiye’deki süs taşı oluşumu açıklanır.\nSüs taşları oluşumu ile ilgili sunum hazırlatılır.\nSüs Taşlarının Madenciliğini açıklar.\nSüs taşı madenciliği ve Türkiye’de süs taşı madenciliği açıklanır.\nMineralojiyi açıklar.\nMineraloji, minerallerin süs taşlarına etkisi, süs taşlarının mistik özellikleri açıklanır.\nMineraloji ile ilgili sunum ve görsel hazırlatılır.\nKristallografiyi açıklar.\nKristallografi, süs taşlarının kristal yapılanması, kristallenmenin süs taşı işlemeciliğine etkisi açıklanır."
+        },
+        {
+          "theme": "Kuyumculukta Kullanılan Değerli Taşalar",
+          "hours": "32",
+          "E": "Süs Taşlarının Sınıflandırılması\nKuyumculukta Kullanılan Değerli Taşlar\nKuyumculukta Kullanılan Yarı Değerli Taşlar\nKuyumculukta Kullanılan Organik Taşlar\nKuyumculukta Kullanılan Sentetik Taşlar",
+          "D": "Süs taşlarının oluşumsal sınıflandırmasını açıklar.\nSüs taşlarının oluşumsal (doğal, sentetik) sınıflandırılması açıklanır.\nSüs taşlarının sınıflandırılması ile ilgili sunum hazırlatılır.\nSüs taşlarının kökensel sınıflandırmasını açıklar.\nSüs taşlarının kökensel (organik kökenli, mineral kökenli, kayaç kökenli) sınıflandırılması açıklanır.\nSüs taşlarının değersel sınıflandırmasını açıklar.\nSüs taşlarının değersel sınıflandırması açıklanır.\nSüs taşlarına değer biçilmesine etki eden faktörler sıralanır.\nKuyumculukta kullanılan değerli taşları açıklar.\nKuyumculukta kullanılan değerli taşlar, ayırt etme yöntemleri, değerli taş kesim çeşitleri açıklanır.\nKuyumculukta kullanılan yarı değerli taşları açıklar.\nYarı değerli taşlar, yarı değerli taşların özellikleri, yarı değerli taşların kesim şekilleri, yarı değerli taşları kesiminde dikkat edilmesi gereken hususlar açıklanır.\nYarı değerli taşlar diğer taşlardan ayırt edilir.\nKuyumculukta kullanılan organik taşları"
+        },
+        {
+          "theme": "Pırlanta",
+          "hours": "32",
+          "E": "Elmas\nPırlanta\nPırlanta Değer Arttırma Yöntemleri\nPırlanta Derecelendirilmesi/Değerlendiril mesi",
+          "D": "Elmasın özelliklerini açıklar.\nElmas, elmasın tarihçesi, mineralojisi ve oluşumu açıklanır.\nElmasın kristal yapısı, genel özellikleri açıklanır.\nElmas madenciliği ve işlenme yöntem- teknikleri, elması diğer taşlardan ayırt etmeye yarayan araç ve gereçler, elmas işlemede kullanılan araç ve gereçleri açıklanır.\nElmas (muadil taş) diğer taşlardan ayırt edilir.\nPırlantayı açıklar.\nPırlanta, pırlantanın 4C özellikleri, pırlanta kesim şekilleri, pırlanta ayırt etmede kullanılan araç ve gereçler açıklanır.\nPırlantayı taklitlerinden ayırt etme yöntemleri kullanılır.\nPırlanta derecelendirme formu düzenlenir.\nPırlantada değer arttırma yöntemlerini açıklar.\nPırlanta kesiminin değer biçmeye etkisi, pırlantada tedavi/onarma teknikleri, pırlantada pazarlama yöntemleri açıklanır.\nUluslararası pırlanta derecelendirme ve değerlendirme kuruluşları ve çalışmaları açıklanır.\nPırlanta derecelendirilmesini/ değerlendirilmesini açıklar.\nPırlanta derecelendirme yöntemleri açıklanır.\nÇeşitli yöntemler kullanarak örnek taşların 4C özelliklerine göre derecelendirmesi yapılır.\nPırlantaya değer biçmede etki eden faktörler açıklanır.\nHassas terazi kullanarak derecelendirilmesi yapılan taşların güncel kur üzerinden Carat (ct.) fiyatlandırması yapılır."
+        },
+        {
+          "theme": "Süs Taşı İşlemeciliği",
+          "hours": "52",
+          "E": "Süs Taşı İşlemeciliğinin Tarihçesi\nSüs Taşlarının Kesimi\nSüs Taşlarının Tıraşlanması\nSüs Taşlarının Parlatılması",
+          "D": "Süs taşı işlemeciliğinin tarihçesini açıklar.\nSüs taşı işlemeciliğinin tanımı, tarihçesi ve süs taşı işleme teknikleri açıklanır.\nSüs taşı işlemeciliğinin tarihçesi ile ilgili araştırma yaptırılır.\nSüs taşlarının kesimini açıklar.\nTaş kesme makineleri, ham taşların dilimlenmesi, fazlalıkların çıkarılması ve markalama açıklanır.\nHam taşlardan dilim alınarak çeşitli şekillerde(kare, yuvarlak, üçgen, dikdörtgen vb.) taş kesimi yaptırılır.\nSüs taşlarının tıraşlanmasını açıklar.\nSüs taşları tıraşlama çeşitleri ve yapılışı, kullanılan makineler açılanır.\nÇeşitli şekillerde kesilen süs taşlarına kabaşon ve faset tıraşlama yaptırılır.\nSüs taşlarının parlatılmasını açıklar.\nSüs taşlarının parlatılması, cilalanması, kullanılan makineler açıklanır.\nSüs taşlarının parlatma işlemleri yaptırılır."
+        }
+      ],
+      "hash": "ebaa0f00af0bc66366e8e6a7aba4a13b9c50f9c62b860039af3db3ccbf87f821",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "KUYUMCULUKTA HASIR ÖRME 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/kuyumculuk.rar",
+      "units": [
+        {
+          "theme": "Hasır Örme Öncesi Hazırlık",
+          "hours": "44",
+          "E": "Hasır örmede kullanılan Araç gereçler\nHasır örmede alaşım hazırlama\nHasır örme telini haddeden çekme",
+          "D": "Hasır örmede kullanılan araç gereçleri açıklar\nHasır örmede kullanılan araç gereçler açıklanır\nHasır örmede kullanılan malzemeler ve asitler açıklanır.\nHasır örmede kullanacağı teli hazırlar.\nHasır örmede kullanılacak tel özellikleri açıklanır\nHasır örme telini haddede çeker.\nHaddeden çekme işleminde dikkat edilecek hususlar açıklanır."
+        },
+        {
+          "theme": "Hasır Örme İşlemi",
+          "hours": "64",
+          "E": "Hasır örme tekniği ile bileklik örme\nHasır örme tekniği ile gerdanlık örme\nHasır örme tekniği ile kemer örme",
+          "D": "Hasır örme tekniği ile bileklik örer.\nBileklik ölçüleri açıklanır\nÖrümde dikkat edilecek hususlar açıklanır.\nHasır örme tekniği ile gerdanlık örer.\nGerdanlık ölçüleri açıklanır\nGerdanlık örümünde dikkat edilecek hususlar açıklanır.\nHasır örme tekniği ile kemer örer.\nKemer ölçüleri açıklanır\nKemer örümünde dikkat edilecek hususlar açıklanır."
+        },
+        {
+          "theme": "Hasır Örme İşlemi Sonrası İşlemler",
+          "hours": "36",
+          "E": "Hasır örme işlemi sonrası düzeltme\nHasır örgü kilitleri\nHasır örgü yüzey temizliği",
+          "D": "Hasır örüm işlemi sonrası düzeltme işlemlerini yapar.\nDüzeltme işleminde dikkat edilecek hususlar açıklanır.\nHasır örgülere uygun kilit montajını yapar.\nKilit çeşitleri ve özellikleri açıklanır.\nHasır takıların yüzey temizliği ve parlatma işlemlerini yapar.\nHasır yüzey temizliğinde dikkat edilecek hususlar açıklanır."
+        }
+      ],
+      "hash": "1c0cca52c8c4fcf92cc9a5ba8308a37034f51e8de325cd59f43d1da5c76bdf21",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "MATERYALLERLE TAKI İMALATI 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/kuyumculuk.rar",
+      "units": [
+        {
+          "theme": "Örme ve Düğümlü Takılar",
+          "hours": "64",
+          "E": "Düğüm atma işlemi\nElle tel örme işlemi\nTığ ve şişle örme işlemi",
+          "D": "Düğüm atma işlemini yapar.\nDüğüm atma yöntemleri kullanılan araç-gereç ve malzemeler açıklanır.\nElle tel örme işlemini yapar.\nTel örme işleminde tel özellikleri ve biçimleri açıklanır.\nTığ ve Şiş ile örme işlemini yapar.\nTığ ve şiş örme işleminde sınıf içi hareketlere dikkat edilmesi açıklanır.\nTığ kullanılacak örüm aletlerinin özelliği açıklanır."
+        },
+        {
+          "theme": "Misinalı Takılar",
+          "hours": "40",
+          "E": "Misina bağlantısı ile takı işlemi\nMisina ile örme işlemi",
+          "D": "Misina ile bağlantı ve örme işlemini yapar.\nMisina çeşitleri açıklanır.\nAraç-gereç ve malzemeler açıklanır.\nMisinaya uygun bağlantı Parçaları açıklanır.\nMisina üzerine boncuk dizme ve bağlama açıklanır.\nMisina ile örme işlemini yapar.\nMisina ile örmede misinaların özellikleri ve örüm sonrası duruşu açıklanır."
+        },
+        {
+          "theme": "Çivi ve Telli Takılar",
+          "hours": "40",
+          "E": "Çivi ile takı yapma işlemi\nHazır tel ile takı yapma işlemi",
+          "D": "Çivi ile takı yapma işlemini açıklar.\nÇivi çeşitleri, kullanılan araç-gereç ve malzemeler açıklanır.\nHazır tel ile takı yapar.\nKullanılan malzeme ve araç gereç açıklanır.\nHazır takı yapımında teller ve boncukların estetik görünümü açıklanır."
+        }
+      ],
+      "hash": "1666876522d7ed8cba4dc8f21d1fabf21dcd6f2e87f8db6e9f3dc27b7b09345c",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "MESLEKİ YABANCI DİL 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/kuyumculuk.rar",
+      "units": [
+        {
+          "theme": "Yabancı Dilde Kuyumculuk Terimleri",
+          "hours": "36",
+          "E": "Kuyumculuk Teknolojisi alanı ile ilgili temel kavramlar\nŞekillendirme tekniklerinde kullanılan araç-gereç ve makineler",
+          "D": "Kuyumculuk teknolojisi alanı ile ilgili temel kavramları yabancı dilde ifade eder.\nKuyumculuk teknolojisi alanı ile ilgili temel kavramların Türkçe-İngilizce çevirileri yapılır.\nKavramlar İngilizce cümle içinde kullanılır.\nKonuyla ilgili dinleme, konuşma, okuma ve yazma etkinliklerine yer verilir.\nŞekillendirme tekniklerinde kullanılan araç-gereç ve makineleri yabancı dilde ifade eder.\nKuyumculukta kullanılan metallerin, kimyasalların, maliyet hesabı yapmada kullanılan terimlerin Türkçe-İngilizce çevirileri yapılır.\nŞekillendirme tekniklerinde kullanılan araç- gereç ve makinelerin Türkçe-İngilizce çevirileri yapılır.\nMetali şekillendirmede kullanılan teknik terimlerin Türkçe-İngilizce çevirileri yapılır.\nKonuyla ilgili kavramlar cümle içinde kullanılır.\nKonuyla ilgili dinleme, konuşma, okuma ve yazma etkinliklerine yer verilir."
+        },
+        {
+          "theme": "Yabancı Dilde Kuyumculuk Teknikleri",
+          "hours": "36",
+          "E": "Kuyumculukta Kullanılan Teknikler\nTakı Satışı ile ilgili terimler",
+          "D": "Kuyumculukta kullanılan teknikleri yabancı dilde ifade eder.\nTakı tasarımı ile ilgili kavramların Türkçe- İngilizce çevirileri yapılır.\nTakı üretiminde kullanılan teknik terimlerin Türkçe-İngilizce çevirileri yapılır.\nTakı yüzeyini süsleme, yöresel takı uygulamaları, mum modelaj ve döküm ile ilgili terimlerin Türkçe-İngilizce çevirileri yapılır.\nKonuyla ilgili kavramlar cümle içinde kullanılır.\nKonuyla ilgili dinleme, konuşma, okuma ve yazma etkinliklerine yer verilir.\nTakı satışı ile ilgili terimleri yabancı dilde açıklar.\nÜrün pazarlamada kullanılan kelimelerin Türkçe-İngilizce çevirileri yapılır.\nÜrün pazarlamada kullanılan kelimeler İngilizce cümle içinde kullanılır.\nÜrün pazarlamada kullanılan diyaloglarla dinleme, okuma, yazma ve konuşma etkinlikleri yaptırılır."
+        }
+      ],
+      "hash": "363e7417944b5b5e9403b1dbdddc9053cca92a45c8f79db0b4c5090ef0856add",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/MESLEKİ YABANCI DİL 10 (Denizcilik).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "MİNE TEKNİKLERİ 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/kuyumculuk.rar",
+      "units": [
+        {
+          "theme": "Mine Yapımına Hazırlık",
+          "hours": "42",
+          "E": "Kuyumculukta mine\nTakıyı mine işlemine hazırlama\nMine malzemelerini hazırlama",
+          "D": "Kuyumculukta mineciliği açıklar.\nMinenin tanımı, mine sanatının tarihçesi açıklanır.\nTakıyı mine işlemine hazırlar.\nMine yapımı öncesi mine yapılacak takının hazırlık işlemleri açıklanır.\nMine malzemelerini hazırlar.\nMine yapımında kullanılan araç-gereç ve malzemeler açıklanır."
+        },
+        {
+          "theme": "Mine Yöntemleri",
+          "hours": "98",
+          "E": "Soğuk mine\nSıcak mine\nLazer mine",
+          "D": "Soğuk mine yöntemini açıklar.\nSoğuk mine yöntemi açıklanır.\nSıcak mine yöntemini açıklar.\nSıcak mine yöntemi açıklanır.\nMine uygulama teknikleri açıklanır.\nLazer mine yöntemini açıklar.\nLazer mine yöntemi açıklanır."
+        },
+        {
+          "theme": "Mineli Takı Uygulamaları",
+          "hours": "112",
+          "E": "Mineli yüzük\nMineli kolye\nMineli küpe\nMineli broş-rozet\nMineli kol düğmesi",
+          "D": "Mineli yüzük yapar.\nMineli yüzük yapımı açıklanır.\nMineli kolye yapar.\nMineli kolye yapımı açıklanır.\nMineli küpe yapar.\nMineli küpe yapımı açıklanır.\nMineli broş-rozet yapar.\nMineli broş-rozet yapımı açıklanır.\nMineli kol düğmesi yapar.\nMineli kol düğmesi yapımı açıklanır."
+        }
+      ],
+      "hash": "96a786b5925d0ac5ba631ec4fb106a77e90454e2304151817fdc7d7f0d56fd4c",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "SERBEST TAKI UYGULAMALARI 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/kuyumculuk.rar",
+      "units": [
+        {
+          "theme": "Özgün Takı Formları Geliştirme",
+          "hours": "126",
+          "E": "Kültür Miraslardan Takı Formları\nFarklı Teknikler ile Takı Formları\nÇağdaş Sanat Akımları İle Takı Formları\nFarkı Malzemeler ile Takı Formları\nGeri Dönüşebilir Malzemeler ile Takı Formları",
+          "D": "Kültürel miraslardan faydalanarak takı formları yapar\nKültürel miraslar ve bunların takı formlarına dönüştürülmesi aşaması anlatılır.\nTakı üretimine uygun motifler ve form oluşturma aşaması açıklanır.\nFarklı teknikler ile takı formları yapar.\nTakı üretimi dışında kullanılan farklı teknikler hakkında bilgi verilir\nOluşturulan obje ve takı formlarının sunum dosyasının hazırlanması açıklanır.\nÇağdaş sanat akımlarından faydalanarak takı formları yapar.\nÇağdaş sanat akımları ışığında oluşturulabilecek takı formları açıklanır.\nOluşturulan obje ve takı formlarının sunum dosyasının hazırlanması açıklanır.\nFarklı malzemeler ile takı formları yapar.\nAksesuar veya takıya elverişli malzemeler açıklanır.\nOluşturulan obje ve takı formlarının sunum dosyasının hazırlanması açıklanır.\nGeri dönüşebilir malzemeler ile takı formları yapar.\nGeri dönüşebilir malzemeler ve özellikleri açıklanır.\nOluşturulan obje ve takı formlarının sunum dosyasının hazırlanması aşaması açıklanır."
+        },
+        {
+          "theme": "Özgün Obje, Aksesuar ve Serbest Takılar",
+          "hours": "126",
+          "E": "Obje ve Aksesuar Üretimi\nSerbest Takı Üretimi",
+          "D": "Oluşturduğu takı formları yardımıyla obje ve aksesuar yapar.\nÖnceden oluşturduğu formlardan faydalanarak obje ve aksesuar üretim aşamaları açıklanır.\nOluşturduğu takı formları yardımıyla serbest takı yapar.\nÖnceden oluşturduğu formlardan faydalanarak takı üretim aşamaları açıklanır."
+        }
+      ],
+      "hash": "7e04d227732e5b1675110a384194101793194f9a1954bc55b6a1edfc4e75f8c3",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "TAKI SATIŞI 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/kuyumculuk.rar",
+      "units": [
+        {
+          "theme": "Vitrin Malzemeleri",
+          "hours": "9",
+          "E": "Ürünün rengine göre vitrin malzemeleri\nÜrünün profiline göre vitrin malzemeleri\nVitrin aydınlatma",
+          "D": "Ürünün rengine göre vitrin malzemelerinin seçimini yapar\nÜrün rengine uygun vitrin malzemelerinin özellikleri anlatılır\nÜrün profiline uygun vitrin malzeme seçimini yapar\nÜrün özelliğine ve profiline uygun vitrin malzemesi seçimi anlatılır.\nVitrin aydınlatma işlemini yapar\nVitrin aydınlatma araçları açıklanır\nAydınlatma araçlarının seçiminde dikkat edilecek hususlar anlatılır.\nVitrinin özelliğine uygun aydınlatma sistemi açıklanır."
+        },
+        {
+          "theme": "Vitrin Tasarımı",
+          "hours": "12",
+          "E": "Vitrin malzemeleri\nÜrüne uygun vitrin düzenlemesi\nMüşteri isteğine uygun vitrin düzenlemesi",
+          "D": "Vitrin malzemelerini açıklar.\nVitrin malzemelerinin çeşitleri ve özellikleri açıklanır.\nÜrüne uygun vitrin düzenlemesini yapar\nÜrün çeşitlerine göre vitrin malzemeleri açıklanır\nÜrün özelliklerine uygun vitrin malzemelerinin özellikleri açıklanır\nMüşterinin isteğine uygun vitrin düzenlemesini yapar\nVitrin düzenlemesinde müşteri istekleri açıklanır.\nMüşteri isteklerine uygun vitrin düzenlemesi açıklanır."
+        },
+        {
+          "theme": "Takı Sergileme",
+          "hours": "12",
+          "E": "Sergileme yöntemleri\nTakı sergileme\nSergide güvenlik tedbirleri",
+          "D": "Sergileme yöntemlerini açıklar\nVitrinde sergilemenin özellikleri ve önemi açıklanır\nTakı sergileme yöntemlerini açıklar\nTakı sergileme yöntemleri açıklanır.\nTakı sergilemede dikkat edilecek hususlar açıklanır\nTakı sergilemede alınacak güvenlik tedbirlerini açıklar.\nVitrinde takı sergileme yapılırken alınacak güvenlik tedbirleri açıklanır\nGüvenlik tedbirlerinin önemi ve amacı açıklanır."
+        },
+        {
+          "theme": "Değerli Taş ve Metal Temizliği",
+          "hours": "12",
+          "E": "Vitrin ve takı temizliği\nDeğerli taş ve bakımı\nMücevher ve bakımı",
+          "D": "Vitrin ve takı temizliğini yapar.\nVitrin ve takı temizliğinin önemi açıklanır\nVitrin ve takı temizliğinin yapılışı açıklanır.\nDeğerli taşların bakımlarını açıklar.\nDeğerli taşlar hakkında bilgiler açıklanır\nDeğerli taşların bakımı ve korunması açıklanır\nMücevher ve bakımlarının yapılışını açıklar.\nMücevherin tanımı ve özellikleri anlatılır\nMücevher çeşitleri anlatılır\nMücevherlerin bakımı ve korunması açıklanır."
+        },
+        {
+          "theme": "Takı Tamiri",
+          "hours": "9",
+          "E": "Takı alımı\nTakı tamiri",
+          "D": "Takı alımındaki işlemleri açıklar\nTakı alırken dikkat edilecek hususlar açıklanır\nTakı alımının nasıl yapıldığı açıklanır.\nTakı satısında meydana gelen takı tamirlerini yapar\nTakı tamirinde yapılabilecek tamiratlar anlatılır.\nYapılacak tamiratın takı özelliğine göre nasıl yapılacağı açıklanır."
+        },
+        {
+          "theme": "Taşlı ve Taşsız Takılara Değer Biçme",
+          "hours": "9",
+          "E": "Ayar ve milyem hesapları\nAyar ve milyem tespiti",
+          "D": "Ayar ve milyem hesaplarını yapar.\nAlaşım hesaplamalarında dikkat edilecek hususlar açıklanır.\nAyar ve milyem tespitini yapar\nAyar ve milyem tespit yöntemleri açıklanır\nAyar ve milyem tespitinde dikkat edilecek hususlar açıklanır"
+        },
+        {
+          "theme": "Takı Satış Yöntemleri",
+          "hours": "12",
+          "E": "Kuyumculukta sanal satış\nKuyumculukta mağazacılık\nKuyumculukta çantacılık",
+          "D": "Kuyumculukta yapılan sanal satışı açıklar\nSanal satışın yapılışı açıklanır\nSanal satışta dikkat edilecek hususlar açıklanır\nMağaza satışlarını açıklar.\nMağaza satışlarının tanımı ve yapılışı açıklanır\nMağazacılık satışlarında dikkat edilecek hususlar açıklanır\nÇantacılıkla yapılan satışı açıklar\nÇantayla yapılan satışın tanımı ve önemi açıklanır\nÇantayla yapılan satışta dikkat edilecek hususlar açıklanır"
+        },
+        {
+          "theme": "Piyasa Takibi",
+          "hours": "9",
+          "E": "Kıymetli Metal ve taş borsası\nKıymetli metal üretimi\nDarphane ve antikacılık",
+          "D": "Kıymetli taşların satışını ve satış işlemlerini açıklar\nKıymetli taşların özellikleri açıklanır\nTaşların satış yöntemleri açıklanır\nTaşların satışında dikkat edilecek hususlar açıklanır\nKıymetli metal üretiminin yapılışını açıklar\nAltın gümüş üretimi açıklanır\nAltın gümüş üretiminde dikkat edilecek hususlar açıklanır\nDarphane ve antikacıları açıklar\nDarphane ve antikacıların yaptığı işlemler açıklanır\nDarphanenin görevleri açıklanır"
+        },
+        {
+          "theme": "Takıları Fiyatlandırma",
+          "hours": "12",
+          "E": "Değerli metale değer biçme\nDeğerli taşa fiyat biçme",
+          "D": "Aldığı veya sattığı değerli metale değer biçme işlemini açıklar\nAlınan veya satılan değerli metalin ayar ve milyem tespiti açıklanır\nKakma işlemi tanımlanarak çeşitleri anlatılır\nDeğerli taşların alımında değerli taşlara değer biçme işlemini yapar.\nDeğerli taşarlara değer biçme yöntemleri açıklanır\nDeğer biçilirken dikkat edilecek hususlar açıklanır"
+        },
+        {
+          "theme": "Müşteri Özellikleri",
+          "hours": "6",
+          "E": "Müşteri profili\nMüşteri istekleri",
+          "D": "Satış işleminde müşteri profilini açıklar\nTakı satışında bölgesel müşteri profilini ve takı satışı açıklanır\nMüşteri profiline uygun takı satışında dikkat edilecek hususlar açıklanır\nMüşterinin isteklerini açıklar\nSatış işlemleri müşteri isteklerine uygun düzenlenmesi açıklanır\nMüşteri isteklerinde dikkat edilecek hususlar açıklanır."
+        },
+        {
+          "theme": "Müşteri Memnuniyeti",
+          "hours": "6",
+          "E": "Müşteri ilişkileri\nMüşteri davranışları\nSatış sonrası müşteri takibi ve memnuniyeti",
+          "D": "Müşteri ilişkilerini açıklar\nMüşteri ile ilişkiler açıklanır\nMüşteri ilişkilerinde dikkat edilecek hususlar açıklanır\nMüşteri davranışlarını açıklar\nSatış esnasında müşteri davranışları açıklanır\nMüşteri davranışlarında dikkat edilecek hususlar açıklanır.\nSatış sonrası müşteri takibi ve memnuniyetini açıklar\nSatış sonrası müşteri memnuniyetinde dikkat edilecek hususlar açıklanır\nMüşteri memnuniyetinin satış üzerindeki etkiler açıklanır"
+        }
+      ],
+      "hash": "93d21fc737c6b229649a3fae1eab8750e24dbd864a317740d893d19654aff49f",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "TAKI TARİHİ 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/kuyumculuk.rar",
+      "units": [
+        {
+          "theme": "İlk Çağda Takı",
+          "hours": "24",
+          "E": "Tarih Öncesi Çağlarda Takı\nMezopotamya takı sanatı\nMısır Takı Sanatı\nAnadolu Uygarlıklarında Takı\nAntik Yunan Takı Sanatı",
+          "D": "Tarih öncesi çağlara ait takıları açıklar.\nTarih öncesi çağlarda takı açıklanır.\nTarih öncesi çağlardaki takılarla ilgili görsellere yer verilir.\nMezopotamya sanatının takıya yansımalarını açıklar.\nMezopotamya takı sanatı açıklanır.\nMezopotamya takı sanatı ile ilgili görsellere yer verilir.\nMezopotamya takı sanatı ile ilgili araştırma yaptırılır.\nMısır takı sanatını açıklar.\nMısır takı sanatı açıklanır.\nMısır takı sanatı ile ilgili görsellere yer verilir.\nMısır takı sanatı ile ilgili ilgili araştırma yaptırılır.\nAnadolu Uygarlıklarında kullanılan takıları açıklar.\nAnadolu Uygarlıklarında takı açıklanır.\nAnadolu uygarlıklarında takı ile ilgili araştırma yaptırılır.\nAntik Yunan takı sanatını açıklar.\nAntik Yunan takı sanatı açıklanır.\nAntik Yunan takı sanatı ile ilgili görsellere yer verilir.\nAntik Yunan takıları ile ilgili araştırma yaptırılır."
+        },
+        {
+          "theme": "Orta Çağda Takı",
+          "hours": "22",
+          "E": "Roma Takı Sanatı\nErken Orta Çağ ve Orta Çağ Avrupa Takı Sanatı\nSelçuklu Dönemi Takı Sanatı\nOsmanlı Dönemi Takı Sanatı",
+          "D": "Roma takı sanatını açıklar.\nRoma takı sanatı açıklanır.\nRoma takı kültürü ve eserleri ile ilgili görsellere yer verilir.\nRoma takı sanatıyla ilgili araştırma yaptırılır.\nErken Orta Çağ ve Orta Çağ Avrupa takı sanatını açıklar.\nOrta Çağ takı sanatı açıklanır.\nOrta Çağ takılarıyla ilgili görsellere yer verilir.\nOrta Çağ takı sanatıyla ilgili araştırma yaptırılır.\nSelçuklu dönemi takı sanatını açıklar.\nSelçuklu dönemi takı sanatı açıklanır.\nSelçuklu dönemine ait takı görsellerine yer verilir.\nSelçuklu dönemi takı sanatıyla ilgili araştırma yaptırılır.\nOsmanlı dönemi takı sanatını açıklar.\nOsmanlı dönemi takı sanatı açıklanır.\nOsmanlı dönemine ait takı görsellerine yer verilir.\nOsmanlı dönemi takı sanatıyla ilgili araştırma yaptırılır."
+        },
+        {
+          "theme": "Yakın Çağda Takı",
+          "hours": "14",
+          "E": "Rönesans Dönemi Takı Sanatı\nManierizm-Barok- Rokoko Dönemi Takı Sanatı\nNeoklasizm- Romantizm Dönemi Takı Sanatı",
+          "D": "Rönesans dönemi takı sanatını açıklar.\nRönesans dönemi takı sanatı açıklanır.\nRönesans dönemine özgü takı görsellerine yer verilir.\nRönesans dönemi takı sanatıyla ilgili araştırma yaptırılır.\nManierizm- Barok- Rokoko dönemi takı sanatını açıklar.\nManerizm-Barok-Rokoko Dönemi takı sanatı açıklanır.\nManerizm-Barok-Rokoko Dönemi takı sanatıyla ilgili görsellere yer verilir.\nManerizm-Barok-Rokoko Dönemi takı sanatıyla ilgili araştırma yaptırılır.\nNeoklasizm-Romantizm dönemi takı sanatını açıklar.\nNeoklasizm-Romantizm-Neoklasizm Dönemi takı sanatı açıklanır.\nNeoklasizm-Romantizm-Neoklasizm Dönemi takı sanatıyla ilgili görsellere yer verilir.\nNeoklasizm-Romantizm-Neoklasizm Dönemi takı sanatıyla ilgili araştırma yaptırılır."
+        },
+        {
+          "theme": "Modern Çağda Takı",
+          "hours": "12",
+          "E": "Yeni Sanat Akımları\nTakının Toplum Yaşamında ve Ekonomideki Yeri",
+          "D": "Yeni sanat akımlarını açıklar.\nYeni sanat akımları ve takıya yansımaları açıklanır.\nYeni sanat akımları ile ilgili görsellere yer verilir.\nYeni sanat akımları ve takıya yansımaları ile ilgili araştırma yaptırılır.\nTakının toplum yaşamında ve ekonomideki yerini açıklar.\nTakının toplum yaşamında ve ekonomideki yeri, önemi açıklanır.\nTakının toplum yaşamında ve ekonomideki yeri, önemi ile ilgili araştırma yaptırılır."
+        }
+      ],
+      "hash": "f0219922195f29a6110b3d39f33a592c48f7631613e70efcd497cca18be61da5",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "TAKI TASARIMI VE MODELLEME 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/kuyumculuk.rar",
+      "units": [
+        {
+          "theme": "Yüzük Tasarımı ve Modelleme",
+          "hours": "49",
+          "E": "Yüzük tasarımı\nBilgisayarda yüzük modelleme",
+          "D": "Yüzük tasarımı yapar.\nÖğrencilere yararlanmak istedikleri kaynaklardan eskiz yüzük çizimleri yaptırılır.\nÇizilen üretime uygun yüzük eskizlerinin renklendirmesi yaptırılır.\nBilgisayarda yüzük modellemesi yapar.\nÖğrencilere, tasarladıkları yüzüğün bilgisayarda 3 boyutlu modellemesi yaptırılır."
+        },
+        {
+          "theme": "Kolye Tasarımı ve Modelleme",
+          "hours": "42",
+          "E": "Kolye tasarımı\nBilgisayarda kolye modelleme",
+          "D": "Kolye tasarımı yapar.\nÖğrencilere yararlanmak istedikleri kaynaklardan eskiz kolye çizimleri yaptırılır.\nÇizilen üretime uygun kolye eskizlerinin renklendirmesi yaptırılır.\nBilgisayarda kolye modellemesi yapar.\nÖğrencilere, tasarladıkları kolyenin bilgisayarda 3 boyutlu modellemesi yaptırılır."
+        },
+        {
+          "theme": "Küpe Tasarımı ve Modelleme",
+          "hours": "42",
+          "E": "Küpe tasarımı\nBilgisayarda küpe modelleme",
+          "D": "Küpe tasarımı yapar.\nÖğrencilere yararlanmak istedikleri kaynaklardan eskiz küpe çizimleri yaptırılır.\nÇizilen üretime uygun küpe eskizlerinin renklendirmesi yaptırılır.\nBilgisayarda küpe modellemesi yapar.\nÖğrencilere, tasarladıkları küpenin bilgisayarda 3 boyutlu modellemesi yaptırılır."
+        },
+        {
+          "theme": "Bilezik Tasarımı ve Modelleme",
+          "hours": "35",
+          "E": "Bilezik tasarımı\nBilgisayarda bilezik modelleme",
+          "D": "Bilezik tasarımı yapar.\nÖğrencilere yararlanmak istedikleri kaynaklardan eskiz bilezik çizimleri yaptırılır.\nÇizilen üretime uygun bilezik eskizlerinin renklendirmesi yaptırılır.\nBilgisayarda bilezik modellemesi yapar.\nÖğrencilere, tasarladıkları bileziğin bilgisayarda 3 boyutlu modellemesi yaptırılır."
+        },
+        {
+          "theme": "Broş-Rozet Tasarımı ve Modelleme",
+          "hours": "42",
+          "E": "Broş-rozet tasarımı\nBilgisayarda broş- rozet modelleme",
+          "D": "Broş-rozet tasarımı yapar.\nÖğrencilere yararlanmak istedikleri kaynaklardan eskiz broş-rozet çizimleri yaptırılır.\nÇizilen üretime uygun broş-rozet eskizlerinin renklendirmesi yaptırılır.\nBilgisayarda broş-rozet modellemesi yapar.\nÖğrencilere, tasarladıkları broş-rozet çalışmasının bilgisayarda 3 boyutlu modellemesi yaptırılır."
+        },
+        {
+          "theme": "Madalyon- Anahtarlık Tasarımı ve Modelleme",
+          "hours": "42",
+          "E": "Madalyon-anahtarlık tasarımı\nBilgisayarda madalyon-anahtarlık modelleme",
+          "D": "Madalyon-anahtarlık tasarımı yapar.\nÖğrencilere yararlanmak istedikleri kaynaklardan eskiz madalyon-anahtarlık çizimleri yaptırılır.\nÇizilen üretime uygun madalyon-anahtarlık eskizlerinin renklendirmesi yaptırılır.\nBilgisayarda madalyon-anahtarlık modellemesi yapar.\nÖğrencilere, tasarladıkları madalyon- anahtarlık çalışmasının bilgisayarda 3 boyutlu modellemesi yaptırılır."
+        }
+      ],
+      "hash": "f51c8e313ea36a4f9e554db3a6dc28dbe95b73046effe2bcc3a02cba1609d917",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "TAKI TASARIMI 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/kuyumculuk.rar",
+      "units": [
+        {
+          "theme": "Tasarıma Giriş",
+          "hours": "30",
+          "E": "Tasarım ile ilgili kavramlar\nMateryal Toplama Teknikleri\nTürk ve Dünya Takı Tasarımcıları",
+          "D": "Tasarımla ilgili kavramları açıklar.\nTasarım ile ilgili kavramlar açıklanır.\nTakı tasarımı, takı tasarımında kullanılan araç-gereç ve malzemeler açıklanır.\nMateryal toplama tekniklerini açıklar.\nMateryal toplama teknikleri açıklanır.\nTasarımda kullanabileceği materyallerle ilgili pano hazırlatılır.\nTürk ve Dünya Takı Tasarımcılarının eserlerini inceler.\nTürk ve Dünya takı tasarımcıları ile ilgili bilgiler öğrenciye görsel kaynaklarla birlikte açıklanır.\nTürk ve Dünya takı tasarımcıları ile ilgili görsel hazırlatılır."
+        },
+        {
+          "theme": "Takı Çizimi",
+          "hours": "78",
+          "E": "Geometrik Formlardan Takı Tasarlama\nObjelerden Esinlenerek Takı Tasarlama\nDoğadan Esinlenerek Takı Tasarlama\nTarihsel Kaynaklardan Takı Tasarlama\nSu Altı Dünyasından Esinlenerek Takı Tasarlama\nHeykelsi Formlarda Takı Tasarlama",
+          "D": "Geometrik formlardan yararlanarak takı tasarımı yapar.\nGeometrik formlarla ilgili temel bilgiler açıklanır.\nGeometrik formlarla yapılmış takı tasarım örnekleri gösterilir.\nÖğrencilere konuyla ilgili eskiz yapma, renklendirme ve sunuma hazırlama etkinlikleri yaptırılır.\nGeometrik formlardan yararlanarak yüzük, kolye, küpe, bilezik, broş vb. takı tasarımları yaptırılır.\nÇeşitli objelerden esinlenerek takı tasarımı yapar.\nYararlanılabilecek objeler açıklanır.\nÇeşitli objelerden esinlenerek yapılmış takı tasarım örnekleri gösterilir.\nÖğrencilere konuyla ilgili eskiz yapma, renklendirme ve sunuma hazırlama etkinlikleri yaptırılır.\nÇeşitli objelerden esinlenerek yüzük, kolye, küpe, bilezik, broş vb. takı tasarımları yaptırılır.\nDoğadan esinlenerek takı tasarımı yapar.\nDoğadan esinlenilebilecek kaynaklar açıklanır.\nDoğadan esinlenilerek yapılmış takı tasarım örnekleri gösterilir.\nÖğrencilere konuyla ilgili eskiz yapma, renklendirme ve sunuma hazırlama etkinlikleri yaptırılır.\nDoğadan esinlenerek yüzük, kolye, küpe, bilezik, broş vb. takı tasarımları yaptırılır.\nTarihsel kaynaklardan yararlanarak takı tasarımı yapar.\nEsinlenilebilecek tarihsel kaynaklar açıklanır.\nTarihsel kaynaklardan yararlanarak yapılmış takı tasarım örnekleri gösterilir."
+        }
+      ],
+      "hash": "245385c2b13bb4759cc3eb7d8d7f9f13ba3facbfa6e2ec078d3dba519be2c69f",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "TELKARİ  TAKI YAPIMI 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/kuyumculuk.rar",
+      "units": [
+        {
+          "theme": "Telkari İşlemi Öncesi Ön Hazırlık",
+          "hours": "70",
+          "E": "Telkaride Kullanılan Araç gereçler\nTelkari de Kullanılan Tel çeşitleri\nTelkaride Kaynak çeşitleri ve Kaynak Malzemeleri",
+          "D": "Telkaride kullanılan araç gereçleri açıklar.\nTelkaride kullanılan araç gereçler ve malzemeler açıklanır\nTelkaride kullanılan tel çeşitlerini hazırlar.\nTelkaride kullanılan çatı teli ve dolgu telleri açıklanır.\nTelkaride kullanılan kaynak malzemeleri ve kaynak çeşitlerini açıklar.\nTelkaride kullanılan kaynak çeşitleri ve özellikleri açıklanır.\nTelkaride kullanılan kaynak yöntemleri açıklanır."
+        },
+        {
+          "theme": "Telkari Teknikleri İle Takı Yapımı",
+          "hours": "182",
+          "E": "Telkari Tekniği ile Kolye Yapımı\nTelkari Tekniği ile Broş ve Rozet Yapımı\nTelkari Tekniği ile Küpe Yapımı.\nTelkari Tekniği ile Süs Eşyası Yapımı.\nTelkaride son Yüzey Temizliği.",
+          "D": "Telkari tekniği ile kolye yapar\nKolyeye uygun çatı teli ve dolgu telini hazırlanır.\nTelkari tekniği ile broş ve rozet yapar.\nBroş ve rozete uygun çatı teli ve dolgu teli hazırlanır.\nTelkari tekniği ile küpe yapar.\nKüpe şekline uygun çatı teli ve dolgu teli hazırlanır.\nTelkari tekniği ile süs eşyası yapar.\nSeçtiği süs eşyasına uygun çatı teli ve dolgu teli hazırlanır.\nTelkari takılarının son yüzey temizliğini yapar.\nTelkari tellerinin temizliğinde kullanılacak malzemeler açıklanır.\nTelkari takıların yüzey temizliğinde dikkat edilecek hususlar açıklanır."
+        }
+      ],
+      "hash": "3e0b41c355da046a0bd74dd07fa778fc8a79a7a16d7df6883636133f2c9b7f90",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "ATÖLYE_9 9",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/kuyumculuk.rar",
+      "units": [
+        {
+          "theme": "Alaşım Metali ve Kimyasallar",
+          "hours": "21",
+          "E": "Alaşım metalleri\nKimyasallar\nBakım onarım",
+          "D": "Kuyumculukta kullanılan metaller ile alaşım yapar.\nAlaşım yapılırken metallerin ergime derecesine dikkat edilir.\nİlave kaynak malzemesinin yapımında kaynak sertliği ve kadmiyum ilavesi zamanına dikkat edilir.\nKuyumculukta kullanılan kimyasalları ve ramatı açıklar.\nAsitlerle çalışma esnasında zehirlenmelere ve yanıklara karşı alınacak tedbirler açıklanır.\nÇalışma esnasında fire ve rahatın önemine ve dikkat edilmesine değinilir.\nAlaşım yapımında kullandığı ekipmanların temizlik ve bakımını yapar."
+        },
+        {
+          "theme": "Alaşım Metal Oranları",
+          "hours": "28",
+          "E": "Ayar-milyem tespiti\nAyar-milyem hesapları\nMaliyet hesabı",
+          "D": "Alaşımların ayar ve milyem tespitini yapar.\nAyar suları dikkatli ve yerinde kullanılır.\nAyar suların saklanmasına özen ve dikkat gösterilir.\nAlaşımların ayar ve milyem hesabını yapar.\nHesaplamalarda milyem değerleri açıklanır.\nMaliyet hesabı yapar.\nSatış fiyatlandırmalarında ve işçilik hesaplamalarında odaların verdiği fiyat açıklanır."
+        },
+        {
+          "theme": "Yarı Mamul Hazırlama",
+          "hours": "35",
+          "E": "Ağırlık ölçümü\nMetal Eritme\nUzunluk ölçümü\nTavlama\nTel çekme\nLevha çekme\nBakım onarım",
+          "D": "Ağırlık ölçümü yapar.\nAğırlık tartım işlemlerinde terazinin zemini ve hava sirkülâsyonunun önemi açıklanır.\nAlaşım metallerini eritir.\nEritme işleminde metal ergime sıcaklıkları açıklanır.\nEriyik metal dökülürken şidenin ısıtılması ve yağlanması anlatılır.\nYanıklara karşı tedbirler anlatılır.\nUzunluk ölçme aparatları ile ölçüm yapar.\nUzunluk ölçmede ısı ve ışık durumu anlatılır.\nTel ve levha tavlama işlemini yapar.\nTavlama esnasında metalin çevrilmesi işlemi açıklanır.\nYanmalara karşı alınacak tedbirler açıklanır.\nTel çekme işlemini yapar.\nTel çekme işleminde silindirde çalışma esnasında güvenlik tedbirleri açıklanır.\nTel veya levhanın zaman zaman tavlanması gerektiği açıklanır.\nLevha çekme işlemini yapar.\nSilindirde çalışma kuralları açıklanır.\nSilindirlerin emniyet kuralları açıklanır.\nYarı mamul hazırlamada kullanılan ekipmanların bakım ve temizliğini yapar."
+        },
+        {
+          "theme": "Markalama",
+          "hours": "21",
+          "E": "Düzeltme\nDesen aktarma\nBakım onarım",
+          "D": "Düzeltme işlemi yapar.\nYüzeylerin zarar görmemesi için alınacak tedbirler açıklanır.\nDesen aktarma işlemini yapar.\nYüzeylerin yemiz olması açıklanır.\nYanmalara ve kesiklere karşı tedbirler alınır.\nDesen aktarma işleminde kullanılan ekipmanların bakım ve temizliğini yapar."
+        },
+        {
+          "theme": "Delme-Kesme",
+          "hours": "28",
+          "E": "Parça delme\nParça kesme\nBakım onarım",
+          "D": "Gerekli delme işlemlerini yapar.\nMatkap çaplarına uygun devir açıklanır.\nMatkapta ki uygulanacak kuvvetin şekli ve miktarı açıklanır.\nGerekli kesme işlemlerini yapar.\nMalzeme ve motife uygun testere kılı seçilmesi açıklanır.\nKesilmeler karşı tedbirler ve ramatların toplanması açıklanır.\nDelme-kesme işleminde kullanılan ekipmanların bakım ve temizliğini yapar."
+        },
+        {
+          "theme": "Eğeleme",
+          "hours": "28",
+          "E": "Eğeleme\nZımparalama\nBakım onarım",
+          "D": "Çeşitli eğeler ile takı parçalarına eğeleme yapar.\nYüzeylerin temiz olması açıklanır.\nEğenin yüzeydeki kuvvet dengesi açıklanır.\nTakı üzerindeki zımparalama işlemlerini yapar.\nCila motorunda uygulanacak baskı kuvveti açıklanır.\nEğeleme işleminde kullanılan ekipmanların bakım ve temizliğini yapar."
+        },
+        {
+          "theme": "Tel ve Levha Şekillendirme",
+          "hours": "35",
+          "E": "Eğme-bükme\nTel ve Levha Burma\nTel ve Levha Sarma\nHeştekleme\nBakım onarım",
+          "D": "Çeşitli el aletleri ile eğme ve bükme işlemi yapar\nEğme bükmenin tanımı, önemi açıklanır.\nKullanılan araç gereçler açıklanır.\nTel ve levha eğme bükmede dikkat edilecek hususlar açıklanır.\nTavlamanın önemi açıklanır.\nUygun metal için uygun takım kullanılması açıklanır.\nTel ve levhayı burma işlemi yapar.\nTel ve levha burma açıklanır.\nKullanılan araç gereçler açıklanır.\nBurma işleminde dikkat edilecek hususlar açıklanır.\nTavlamanın önemi açıklanır.\nUygun metal için uygun takım kullanılması açıklanır.\nTelleri halka halinde sarar.\nHalka sarma, şarnel yapımı, kullanılan araç gereçler, dikkat edilecek hususlar açıklanır.\nTavlamanın önemi açıklanır.\nUygun metal için uygun takım kullanılması açıklanır.\nHeştekleme işlemi yapar.\nHeştekleme, kullanılan araç gereçler, dikkat edilecek hususlar açıklanır.\nTavlamanın önemi açıklanır.\nLevha kalınlığı ve kullanılacak zımba ölçüsünün önemi açıklanır.\nTel ve levha şekillendirme işleminde kullanılan ekipmanların bakım ve temizliğini yapar."
+        },
+        {
+          "theme": "Kuyumculukta Kaynak",
+          "hours": "28",
+          "E": "Kaynak yapımına hazırlık\nKaynak yapımı\nBakım onarım",
+          "D": "Kaynak araç ve gereçlerini hazırlar.\nKaynak işlemini, çeşitleri, kullanılan araç-gereç ve malzemeler açıklanır.\nİşin özelliğine ve malzeme cinsine uygun kaynak seçimi açıklanır.\nKaynak işlemlerini yapar.\nKaynak yapımında dikkat edilecek hususlar açıklanır.\nKaynak öncesi sağlıklı kaynak için yüzey temizliği açıklanır.\nKaynak esnasında şaloma mesafesi ve şaloma ölçüsü açıklanır.\nKaynak yapma işleminde kullanılan ekipmanların bakım ve temizliğini yapar."
+        },
+        {
+          "theme": "Cilalama",
+          "hours": "28",
+          "E": "Cilalama\nYıkama\nKurutma\nBakım onarım",
+          "D": "Üretimi son aşamaya gelen ürünün cilalanması işlemini yapar.\nCila işlemi, kullanılan araç-gereç ve malzemeler, dikkat edilecek hususlar açıklanır.\nCila işlemi esnasında maske kullanımı açıklanır.\nTakı cinsine uygun fırça seçimi açıklanır.\nCilalama sonrası ürünün yıkama işlemini yapar.\nÜrün yıkanmasında kullanılacak deterjan çeşitleri ve kimyasallar açıklanır.\nCilalama sonrası ürünün kurutma işlemini yapar.\nTakıya uygun kurutma yönteminin şekli açıklanır.\nCilalama, yıkama ve kurutma işlemlerinde kullanılan ekipmanların bakım ve temizliğini yapar."
+        }
+      ],
+      "hash": "3aa0526df90c359c3378f87e785469c392b0e788662c4e4e338a76eefa2bd18a",
+      "formDate": "10.07.2025",
+      "grade": "9",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "TAKIDA TEKNİK RESİM 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/kuyumculuk.rar",
+      "units": [
+        {
+          "theme": "Temel Teknik Resim",
+          "hours": "36",
+          "E": "Norm Yazı çalışmaları\nTeknik resimde kullanılan çizgiler\nGeometrik çizimler\nGörünüş çıkarma işlemi",
+          "D": "Teknik resimde kullanılan norm yazıları yazar.\nTeknik resmin endüstrideki önemi üzerinde durulur.\nTeknik resim araç gereçleri ve çizim kâğıtları üzerinde durulur.\nStandart yazı ve norm yazı örnekleri verilir.\nNorm yazı temrinleri verilir.\nTeknik resimde kullanılan çizgileri çizer.\nÇizgi çeşitleri ve çizgi kalınlıkları üzerinde durulur.\nÇizgi çeşitlerinin kullanım alanları ile ilgili örnekler verilir.\nÇizgi çalışması temrinleri verilir.\nGeometrik çizimler yapar\nTeknik resimde açı, paralellik ve diklik kavramları üzerinde durulur.\nÇember ve teğet doğrular üzerinde durulur.\nTeğet çizim örnekleri verilir.\nÇokgen çizim yöntemleri üzerinde durulur.\nAçılı çizimler, çember ve teğet çizimleri, çokgen çizim temrinleri verilir.\nÇokgen çizim örnekleri verilir.\nGörünüş çıkarma çizimleri yapar.\nİzdüşüm ve görünüş çeşitleri üzerinde durulur.\nGörünüş sayısı, yardımcı, detay ve özel görünüş belirleme üzerinde durulur.\nDik izdüşüm örnekleri ve temrinleri verilir.\nTek görünüşün yeterli olduğu temrinler verilir.\nİki veya daha fazla görünüş isteyen temrinler verilir.\nYardımcı, detay ve özel görünüş temrinleri verilir."
+        },
+        {
+          "theme": "Takıda Üç Boyut",
+          "hours": "36",
+          "E": "Perspektif çizimler\nKlasik takı formları\nKlasik takıların üç görünüşleri",
+          "D": "Perspektif çizimleri yapar\nPerspektif kavramı, perspektif çizmenin önemi üzerinde durulur.\nPerspektif resim türleri ve perspektif resim özellikleri üzerinde durulur.\nİzometrik, eğik ve merkezi perspektif üzerinde durulur.\nPerspektiflerin çiziminde çizgi çalışmalarına ve temizliğe verilen önem açıklanır.\nPerspektif çizimlerinde dikkat edilecek hususlar açıklanır.\nÇeşitli perspektif temrinleri verilir.\nBasit takı formlarını çizer\nBasit takı formu çizmede dikkat edilecek hususlar açıklanır.\nBasit takıların üç görünüşünü çizer.\nÜç görünüşlerde takı çeşidi ve duruş şekli açıklanır\nÜç boyutlu takı çiziminde dikkat edilecek hususlar açıklanır."
+        }
+      ],
+      "hash": "758680e46daa2c8cf57355b0aa0bec7386da966e5b837e29f0edb6dfdbdb4d86",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "ATÖLYE 10 2023",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf12/kuyumculuk.rar",
+      "units": [
+        {
+          "theme": "Takı Yapımı",
+          "hours": "188",
+          "E": "Kilit yapımı\nYüzük yapımı\nKolye ucu yapımı\nKüpe yapımı\nBilezik yapımı\nMadalyon-anahtarlık yapımı\nBroş-rozet yapımı\nZincir yapımı\nPres takı yapımı",
+          "D": "Temel şekillendirme yöntemleri ile metali kilit hâline getirir.\nKilit parçalarının esnekliğini kaybetmemesi gerektiği anlatılır\nŞekillendirme sonrası kilit parçalarının ısıl işleme girmemesi gerektiği anlatılır\nÇeşitli kilit formlarının üretimi yaptırılır.\nTemel şekillendirme teknikleri ile metali yüzük hâline getirir.\nYüzük ölçüsü alınırken levha kalınlığının önemi açıklanır.\nYüzük ölçüsü alma işlemi açıklanır\nYüzük üretiminde metal uzunluğu açıklanır\nÇeşitli yüzük formlarının üretimi yaptırılır.\nTemel şekillendirme teknikleri ile metali kolye ucu hâline getirir.\nKolye ucunun estetik ve kullanılabilir olması açıklanır.\nMetali şekillendirilmesi işleminden sonra gerekli olan İşlem sonrası araç gereç temizliği açıklanır.\nÇeşitli kolye ucu formlarının üretimi yaptırılır.\nTemel şekillendirme teknikleri ile metali küpe hâline getirir.\nKüpe üretiminde estetik ve kulakta duruş şekli açıklanır\nKüpeye uygun kilit sistemi seçimi açıklanır\nMetali şekillendirilmesi işleminden sonra gerekli olan İşlem sonrası araç gereç temizliği açıklanır.\nÇeşitli küpe formlarının üretimi yaptırılır.\nTemel şekillendirme teknikleri ile metali bilezik hâline getirir.\nBilezik şekline uygun kilit sistemi anlatılır.\nMetali şekillendirilmesi işleminden sonra gerekli olan İşlem sonrası araç gereç temizliği açıklanır\nÇeşitli bilezik formlarının üretimi yaptırılır.\nTemel şekillendirme teknikleri ile metalden madalyon- anahtarlık yapar.\nMadalyon üretiminde estetiğin önemi açıklanır\nMetali şekillendirilmesi işleminden sonra gerekli olan İşlem sonrası araç gereç temizliği açıklanır.\nÇeşitli madalyon-anahtarlık formlarının üretimi yaptırılır.\nTemel şekillendirme teknikleri ile metali broş-rozet hâline getirir.\nBroşa uygun kilit sistemi açıklanır\nMetali şekillendirilmesi işleminden sonra gerekli olan İşlem sonrası araç gereç temizliği açıklanır.\nÇeşitli broş-rozet formlarının üretimi yaptırılır.\nTemel şekillendirme teknikleri ile metalden zincir yapar.\nZincir örümünde tavlamanın önemi açıklanır\nMetali şekillendirilmesi işleminden sonra gerekli olan İşlem sonrası araç gereç temizliği açıklanır.\nÇeşitli zincir formlarının üretimi yaptırılır.\nPresleme ve birleştirme işlemlerini yapar.\nPres takıların kaynağı anlatılır"
+        },
+        {
+          "theme": "Kuyumculukta Sipariş Formu",
+          "hours": "14",
+          "E": "Sipariş Formu\nİş Planı Hazırlama",
+          "D": "Müşteri sipariş formları hazırlayarak örnek bir sipariş formu düzenler.\nSipariş formu hazırlama açıklanır.\nSipariş formu hazırlarken dikkat edilmesi gereken huşular açıklanır.\nSipariş formu çeşitleri açıklanır.\nÖrnek sipariş formları hazırlatılır.\nYapılacak ürüne göre iş planı hazırlayarak ürün akışı düzenler.\nÜretim planı açıklanır.\nÜretim organizasyonu, işletme organizasyonu açıklanır.\nÜretim ortamı açıklanır.\nOrtamın fiziksel şartlarının nasıl olması gerektiği açıklanır.\nÜrüne göre iş akışı açıklanır.\nÖrnek üretim planı yaptırılır."
+        },
+        {
+          "theme": "Takının müşteriye Teslimi",
+          "hours": "14",
+          "E": "Kalite Kontrol\nÜrünün Teslimi",
+          "D": "Ürün sipariş formunu ve ürünün kalite standartlarına uygunluğunu kontrol eder.\nKalite Kontrolün tanımı, önemi ve aşamaları açıklanır.\nÇeşitli kalite kontrol uygulamaları yaptırılır.\nÜrünlerin sınıflandırmasını yaparak sevk ve irsaliye faturalarını düzenler.\nMüşterinin siparişi teslim alması açıklanır.\nÜrünün müşteriye gönderilmesi açıklanır.\nTakının müşteriye teslimi, sevk ve irsaliye faturalarını düzenleme ile ilgili örnek uygulama yaptırılır."
+        }
+      ],
+      "hash": "0547aba46cb3939cbbf4932642e8419318a3b165e3991719662f3acbba69767e",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    }
+  ]
+}

@@ -1,0 +1,946 @@
+{
+  "schema": 1,
+  "version": 1,
+  "area": "Harita-Tapu-Kadastro",
+  "courses": [
+    {
+      "name": "MESLEKİ TEMEL HUKUK 9",
+      "model": "maarif",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9/harita.rar",
+      "units": [
+        {
+          "theme": "Medeni Hukukun Esasları",
+          "hours": "72",
+          "D": "Medeni hukukun esaslarını açıklayabilme",
+          "E": "Medeni Hukukla İlgili Temel Kavramlar Hak Kavramları",
+          "steps": "Öğrencilere toplumsal düzen kuralları (din, ahlak, görgü, hukuk) arasındaki ilişkileri gösteren bir kavram haritası veya ağaç şeması hazırlamak Gerçek kişiler ve tüzel kişileri karşılaştırmalı olarak değerlendirmek",
+          "skills": "SDB2.2, SDB2.3",
+          "values": "D1.1",
+          "literacy": "OB1, OB4"
+        },
+        {
+          "theme": "Medeni Usul Hukuku",
+          "hours": "25",
+          "D": "Medeni usul hukukunun esaslarını açıklayabilme",
+          "E": "Medeni Usul Hukukunu Meydana Getiren Esaslar Yargılamaya İlişkin Esaslar",
+          "steps": "Yargı örgütünü şematik olarak çizmek",
+          "skills": "SDB2.2, SDB2.3",
+          "values": "D1.1, D6.1",
+          "literacy": "OB1, OB2"
+        },
+        {
+          "theme": "İcra ve İflas Hukuku",
+          "hours": "25",
+          "D": "İcra ve iflas hukukunun esaslarını açıklayabilme",
+          "E": "İcra Hukukunu Oluşturan Esaslar İflas Yoluyla Takip",
+          "steps": "İcra takip çeşitlerini birbirinden ayırmak İflas takip çeşitlerini birbirinden ayırmak",
+          "skills": "SDB2.1",
+          "values": "D14.1",
+          "literacy": "OB1, OB2"
+        },
+        {
+          "theme": "İdare Hukuku",
+          "hours": "58",
+          "D": "İdare hukukunun esaslarını açıklayabilme",
+          "E": "İdare Hukukunu Oluşturan Temel İlkeler Merkezi Ve Mahalli İdare Teşkilatları Hizmet Yönünden Yerinden Yönetim Kuruluşları Kamu Görevlilerinin Statüsü Kamu Mallarıyla İlgili Temel Esaslar",
+          "steps": "Merkezi ve Mahalli idare teşkilatını ve hiyerarşik yapısını gösteren bir kavram haritası hazırlamak",
+          "skills": "SDB2.2",
+          "values": "D20.1",
+          "literacy": "OB1, OB2, OB4"
+        }
+      ],
+      "hash": "20d388290c5fd2a7551f2b43127b1ca135af4b4534e1d54c35d193a067d5dc5a",
+      "formDate": "07.09.2026",
+      "grade": "9",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/MESLEKİ TEMEL HUKUK 9 (Harita-Tapu-Kadastro).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "TEMEL MESLEKİ UYGULAMALAR 9",
+      "model": "maarif",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9/harita.rar",
+      "units": [
+        {
+          "theme": "Harita ve Kadastronun Temel Konuları",
+          "hours": "20",
+          "D": "Harita ve kadastro- nun temel konularını inceleyebilme",
+          "E": "Haritacılığın Konusu Kadastronun Konusu Harita–Tapu- Kadastro İlişkisi",
+          "steps": "Haritacılık tarihini kronolojik sıralamak Kadastro terimlerinin görselini hazırlamak Tapu Kadastro Genel Müdürlüğü teşkilat yapısını şematik olarak çizmek",
+          "values": "D3.3",
+          "literacy": "OB7"
+        },
+        {
+          "theme": "Tapu Sicil Kütükleri",
+          "hours": "20",
+          "D": "Tapu sicil kütüklerini oluşturabilme",
+          "E": "Tapu Kütüğü Kat Mülkiyeti Kütüğü Yevmiye Defteri Kamu Ortak Malları Sicil Defteri Aziller Sicili Düzeltmeler Sicili Tapu Siciline Hâkim İlkeler",
+          "steps": "Ana ve yardımcı siciller kavram haritası hazırlamak Kat mülkiyeti kütüğü örneğini sınıfta sunmak Kamu ortak malları panosu hazırlamak Yevmiye defteri örnekleri tutmak Aziller sicilinin yanlış tutulmasını araştırmak Tapu siciline hâkim ilkeler ile ilgili sunum yapmak Tapu siciline kayıtlı kütükleri araştırmak",
+          "literacy": "OB2, OB4, OB7"
+        },
+        {
+          "theme": "Tapu Müdürlüklerine Başvuru İşlemleri",
+          "hours": "20",
+          "D": "Tapu müdürlüklerine başvuru işlemlerini yapabilme",
+          "E": "Tapu Müdürlüklerine Başvuru Bilgi ve Belge Örneği",
+          "steps": "Tapu müdürlükleri tarafından yapılan işlemleri sunmak Örnek senaryoda (vekaletle satış gibi) tasarruf yetkisini kontrol etmek Yazılı bir isteme cevap olarak resmî yazı hazırlamak Tapu müdürlüklerine yapılan başvurularda izlenen işlem basamaklarını sunmak",
+          "skills": "SDB3.3",
+          "values": "D3.3, D8.2"
+        },
+        {
+          "theme": "Harita Çizim Hazırlığı",
+          "hours": "45",
+          "D": "Harita çizim hazırlığı yapabilme",
+          "E": "Yazı Yazma Çizgi Çizme Geometrik Şekiller Çizme Harita ve Planlar Pafta Açma",
+          "steps": "A4 kâğıdına satır çizgileri çizmek Dik norm yazı kurallarına göre alfabeyi yazmak Çizim araçları ile düzgün geometrik şekilleri çizmek Haritaların ölçeklerine göre kavram haritası oluşturmak Paftanın unsurları ile ilgili sunum yapmak Dijital pafta oluşturmak",
+          "skills": "SDB1.1",
+          "values": "D3.2",
+          "literacy": "OB4, OB2"
+        },
+        {
+          "theme": "Kroki Çizimi",
+          "hours": "30",
+          "D": "Kroki çizebilme",
+          "E": "Basit Kroki Röper Krokisi",
+          "steps": "Okul binasını çelik şerit metre ile ölçmek Elektronik aleti kurmak Elektronik aletle yatay açı düşey açı ve uzunluk ölçmek",
+          "skills": "SDB2.2",
+          "literacy": "OB2"
+        },
+        {
+          "theme": "Arazide Uzunluk ve Açı Ölçümü",
+          "hours": "45",
+          "D": "Arazide uzunluk ve açı ölçme yapabilme",
+          "E": "Basit Aletlerle Uzunluk ve Yükseklik Ölçme Elektronik Aletle Uzunluk ve Açı Ölçme"
+        }
+      ],
+      "hash": "16ad504dfedd33803684e4d01a568b9cc40fc8816ad53438b8321e21fde3ebea",
+      "formDate": "07.09.2026",
+      "grade": "9",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/TEMEL MESLEKİ UYGULAMALAR 9 (Harita-Tapu-Kadastro).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "HARİTA HESAPLARI 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/harita.rar",
+      "units": [
+        {
+          "theme": "Trigonometrik Fonksiyonlar",
+          "hours": "24",
+          "E": "Ölçü birimleri dönüşümü\nTrigonometrik fonksiyonlar\nTrigonometrik fonksiyonlar arasındaki bağıntılar\nTrigonometrik fonksiyonlarla ilgili teoremler",
+          "D": "Matematik kurallarına uygun olarak ölçü birimleri arasında dönüşüm işlemlerini yapar.\nMatematik kurallarına uygun olarak trigonometrik fonksiyonlarla ilgili işlemler yapar.\nMatematik kurallarına uygun olarak trigonometrik fonksiyonlar arasındaki bağıntılarla ilgili işlemler yapar.\nMatematik kurallarına uygun olarak trigonometrik fonksiyonlar ilgili teoremlere ait işlemler yapar."
+        },
+        {
+          "theme": "Geometrik Hesaplamalar",
+          "hours": "30",
+          "E": "Üçgen çözümleri\nDüzgün geometrik şekillerin alan hesapları\nDüzgün geometrik şekillerin hacim hesapları",
+          "D": "Matematik kurallarına uygun olarak üçgen çözümleri yapar.\nMatematik kurallarına uygun olarak düzgün geometrik şekillerin alan hesaplarını yapar."
+        },
+        {
+          "theme": "Koordinat Sistemleri",
+          "hours": "24",
+          "E": "Dik koordinat sistemi\nKutupsal koordinat sistemi\nJeodezik birim daire",
+          "D": "Jeodezik hesap kurallarına uygun olarak dik koordinat sistemiyle ilgili işlemleri yapar.\nJeodezik hesap kurallarına uygun olarak kutupsal koordinat sistemiyle ilgili işlemleri yapar.\nJeodezik hesap kurallarına uygun olarak jeodezik birim daire bölgesini belirler"
+        },
+        {
+          "theme": "Alan Hesapları",
+          "hours": "30",
+          "E": "Ölçü değerlerine göre alan hesapları\nKoordinat değerlerine göre alan hesapları\nPlanimetre ile alan hesapları",
+          "D": "Büyük Ölçekli Haritaların Yapım ve Üretim Yönetmeliğine uygun olarak ölçü değerlerini kullanarak arazi parçalarının alan hesaplarını yapar (Thomson Yöntemi)\nBüyük Ölçekli Haritaların Yapım ve Üretim"
+        }
+      ],
+      "hash": "44743aa1f7533ef39054e4f313c42080934aa4699ddfea27e6eb053e10e3c46f",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/HARİTA HESAPLARI 10 (Harita-Tapu-Kadastro).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "UYGULAMA 10 HARİTA KADASTRO",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/harita.rar",
+      "units": [
+        {
+          "theme": "Yer Kontrol Noktaları",
+          "hours": "20",
+          "E": "Arazi hazırlıkları\nİstikşaf\nNirengi noktaları\nPoligon noktaları\nNivelman noktaları",
+          "D": "İş sağlığı ve güvenliği tedbirlerine uyarak arazi hazırlıkları yapar.\nBüyük Ölçekli Harita ve Harita Bilgileri Üretim Yönetmeliğine uygun olarak arazide yer kontrol noktalarının konumlarını belirler.\nBüyük Ölçekli Harita ve Harita Bilgileri Üretim Yönetmeliğine uygun olarak araziye nirengi noktaları tesis eder.\nBüyük Ölçekli Harita ve Harita Bilgileri Üretim Yönetmeliğine uygun olarak araziye poligon noktaları tesis eder.\nBüyük Ölçekli Harita ve Harita Bilgileri Üretim Yönetmeliğine uygun olarak araziye nivelman (RS) noktaları tesis eder."
+        },
+        {
+          "theme": "Detay Ölçmeleri",
+          "hours": "60",
+          "E": "Dik koordinat yöntemiyle detay alımı\nKutupsal koordinat yöntemiyle detay alımı",
+          "D": "İş sağlığı ve güvenliği tedbirleri doğrultusunda Büyük Ölçekli Harita ve Harita Bilgileri Üretim Yönetmeliğine uyarak arazide dik koordinat yöntemiyle detay ölçmeleri yapar.\nİş sağlığı ve güvenliği tedbirleri doğrultusunda Büyük Ölçekli Harita ve Harita Bilgileri Üretim Yönetmeliğine uyarak arazide kutupsal koordinat yöntemiyle detay ölçmeleri yapar."
+        },
+        {
+          "theme": "Ölçü Krokisi",
+          "hours": "50",
+          "E": "Paftaya nokta dökümü\nHaritadan ölçü alma\nÖlçü doğrusuna göre çizim",
+          "D": "Büyük Ölçekli Harita ve Harita Bilgileri Üretim Yönetmeliğine uygun olarak koordinatı verilen noktaları paftaya çizer.\nBüyük Ölçekli Harita ve Harita Bilgileri Üretim Yönetmeliğine uygun olarak haritadan ölçü çıkarır.\nBüyük Ölçekli Harita ve Harita Bilgileri Üretim Yönetmeliğine uygun olarak prizmatik ölçülmüş alanın çizimini yapar."
+        },
+        {
+          "theme": "Poligon Hesapları",
+          "hours": "55",
+          "E": "Temel Ödevler\nDayalı poligon hesabı\nKapalı poligon hesabı",
+          "D": "Jeodezik hesap kurallarına uygun olarak temel ödev hesapları yapar.\nBüyük Ölçekli Harita ve Harita Bilgileri Üretim Yönetmeliğine uygun olarak dayalı poligon hesapları yapar.\nBüyük Ölçekli Harita ve Harita Bilgileri Üretim Yönetmeliğine uygun olarak kapalı poligon hesapları yapar."
+        },
+        {
+          "theme": "Zemine Uygulama",
+          "hours": "65",
+          "E": "Nokta aplikasyonu\nDoğru aplikasyonu\nAçı aplikasyonu\nParsel aplikasyonu\nAplikasyon krokisi",
+          "D": "İş sağlığı ve güvenliği tedbirleri doğrultusunda Büyük Ölçekli Harita ve Harita Bilgileri Üretim Yönetmeliğine uyarak arazide nokta aplikasyonu yapar.\nİş sağlığı ve güvenliği tedbirleri doğrultusunda Büyük Ölçekli Harita ve Harita Bilgileri Üretim Yönetmeliğine uyarak arazide doğru aplikasyonu yapar.\nİş sağlığı ve güvenliği tedbirleri doğrultusunda Büyük Ölçekli Harita ve Harita Bilgileri Üretim Yönetmeliğine uyarak arazide açı aplikasyonu yapar."
+        },
+        {
+          "theme": "GPS (Global Positioning System)",
+          "hours": "55",
+          "E": "Küresel konum belirleme sistemi\nGPS ile detay alımı\nGPS ile aplikasyon\nGPS ile ofsetleme",
+          "D": "Küresel konum belirleme sistemini açıklar.\nİş sağlığı ve güvenliği kurallarına uygun olarak GPS ile detay alımı yapar.\nİş sağlığı ve güvenliği kurallarına uygun olarak GPS ile aplikasyon yapar.\nGPS ile ofsetleme yapar."
+        },
+        {
+          "theme": "Yükseklik Ölçme",
+          "hours": "55",
+          "E": "Geometrik Nivelman\nKesit çizme\nTrigonometrik Nivelman\nYüksek yapı ölçümü",
+          "D": "İş sağlığı ve güvenliği tedbirleri doğrultusunda arazide geometrik yöntemle yükseklik ölçer.\nBüyük Ölçekli Harita ve Harita Bilgileri Üretim Yönetmeliğine uyarak en kesit ve boykesit çizimi yapar.\nİş sağlığı ve güvenliği tedbirleri doğrultusunda arazide trigonometrik yöntemle yükseklik ölçer.\nİş sağlığı ve güvenliği tedbirleri doğrultusunda arazide yüksek yapıların yüksekliğini ölçer."
+        }
+      ],
+      "hash": "be75b3359f47540a50cded7a057069048e2a67c3b8777795d52f3673f1bb995e",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/UYGULAMA (HARİTA-KADASTRO) 10 (Harita-Tapu-Kadastro).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "CEZA HUKUKU 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/harita.rar",
+      "units": [
+        {
+          "theme": "Ceza ve Suç Unsurları",
+          "hours": "36",
+          "E": "Ceza kavramı\nSuç kavramı",
+          "D": "Türk Ceza Kanunu’na uygun olarak ceza kavramını açıklar.\nTürk Ceza Kanunu’na uygun olarak suç kavramını açıklar."
+        },
+        {
+          "theme": "Suç Şekilleri ve Cezanın Düşmesi",
+          "hours": "36",
+          "E": "Suç şekilleri\nDava ve cezanın sona ermesini gerektiren nedenler",
+          "D": "Türk Ceza Kanunu’na uygun olarak suç şekillerini açıklar."
+        }
+      ],
+      "hash": "f7778ba703ef6b377b1997a0f2e9ebc09f91b148e1305c8b204f9189c0496b5f",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/CEZA HUKUKU 10 (Harita-Tapu-Kadastro).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "İDARE HUKUKU 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/harita.rar",
+      "units": [
+        {
+          "theme": "İdare Hukukunun Esasları",
+          "hours": "36",
+          "E": "İdare ve idare hukukunu oluşturan temel ilkeleri\nMerkezi ve mahalli idare teşkilatları\nHizmet yönünden yerinden yönetim kuruluşları\nİdari işlemler",
+          "D": "İdare Hukuku’na uygun olarak İdare ve idare hukukunu oluşturan temel ilkeleri açıklar.\nMedeni Usul Hukuku’nun mevzuatına uygun olarak merkezi ve mahalli idare teşkilatlarını açıklar.\nİdare Hukuku’na uygun olarak hizmet yönünden yerinden yönetim kuruluşlarını açıklar."
+        },
+        {
+          "theme": "Kamu Düzeninin Yapısı",
+          "hours": "36",
+          "E": "Kamu hizmeti ve kamu düzeni\nKamu görevlilerinin statüsü\nKamu mallarıyla ilgili temel esaslar\nİdarenin sorumluluğu",
+          "D": "İdare Hukuku’na uygun olarak kamu hizmeti ve kamu düzenini açıklar.\nMedeni Usul Hukuku’na uygun olarak kamu görevlerinin statüsünü açıklar.\nİdare Hukuku’na uygun olarak kamu mallarıyla ilgili temel esasları açıklar."
+        }
+      ],
+      "hash": "5d4333c978c9d9c382d0197572034e001e85f1e7c746e92c8eea3cb34355bec8",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/İDARE HUKUKU 10 (Harita-Tapu-Kadastro).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "UYGULAMA 10 TAPU",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/harita.rar",
+      "units": [
+        {
+          "theme": "Resmi Senet – Tescil İstem Belgesi",
+          "hours": "18",
+          "E": "Resmi senet\nTescil istem belgesi\nArşiv",
+          "D": "Tapu Sicil Mevzuatı doğrultusunda resmi senet hazırlar.\nTapu Sicil Mevzuatı doğrultusunda tescil istem belgesi hazırlar.\nTapu Sicil Mevzuatı doğrultusunda arşiv oluşturmayı açıklar."
+        },
+        {
+          "theme": "Rehin ve Terkin",
+          "hours": "46",
+          "E": "İpotek\nTicari İşletme Rehini\nİpotek Terkini\nİntifa Terkini\nMuhdesatın Devri ve Terkini\nKat Mülkiyeti ve Kat İrtifakı Terkini",
+          "D": "Tapu Sicil Mevzuatı doğrultusunda ipotek işlemi yapar\nTapu Sicil Mevzuatı doğrultusunda ticari işletme rehini işlemi yapar\nTapu Sicil Mevzuatı doğrultusunda ipotek terkini işlemi yapar\nTapu Sicil Mevzuatı doğrultusunda intifa terkini işlemi yapar"
+        },
+        {
+          "theme": "Teknik Nitelikli Tapu İşlemleri",
+          "hours": "46",
+          "E": "Yola Terk İşlemi\nYoldan İhdas işlemi\nBirleştirme İşlemi\nAyırma İşlemi\nBağımsız Bölümlerin Ayırma ve Birleştirme İşlemi\nCins Değişikliği İşlemi\nTeknik hataları Düzeltme",
+          "D": "Tapu Sicil Mevzuatı doğrultusunda yola terk işlemi yapar\nTapu Sicil Mevzuatı doğrultusunda yoldan ihdas işlemi yapar\nTapu Sicil Mevzuatı doğrultusunda arsa veya arazilerin birleştirme işlemini yapar\nTapu Sicil Mevzuatı doğrultusunda arsa veya arazilerin ayırma işlemini yapar\nTapu Sicil Mevzuatı doğrultusunda bağımsız bölümlerin ayırma ve birleştirme işlemini yapar"
+        },
+        {
+          "theme": "İsteğe Bağlı Mülkiyet Nakli",
+          "hours": "26",
+          "E": "Satış işlemi\nBağış işlemi\nTrampa (Takas) İşlemi\nTaksim (Paylaşma) İşlemi",
+          "D": "Tapu Sicil Mevzuatı doğrultusunda tapu kütüğüne satış işleminin kaydını yapar\nTapu Sicil Mevzuatı doğrultusunda tapu kütüğüne bağış işleminin kaydını yapar\nTapu Sicil Mevzuatı doğrultusunda tapu kütüğüne trampa (takas) işleminin kaydını yapar\nTapu Sicil Mevzuatı doğrultusunda tapu kütüğüne taksim (paylaşma) işleminin kaydını"
+        },
+        {
+          "theme": "Akit ve Miras Yoluyla Mülkiyet Nakli",
+          "hours": "36",
+          "E": "Ölünceye Kadar Bakma Akdi İşlemi\nÖlünceye Kadar Gelir Sözleşmesi İşlemi\nMirasın İntikali İşlemi\nMiras Payının Temliki İşlemi\nVasiyetin Tenfizi İşlemi\nKat Karşılığı Temliki İşlemi",
+          "D": "Tapu Sicil Mevzuatı doğrultusunda tapu kütüğüne ölünceye kadar bakma akdi işleminin kaydını yapar\nTapu Sicil Mevzuatı doğrultusunda tapu kütüğüne ölünceye kadar gelir sözleşmesi akdi işleminin kaydını yapar\nTapu Sicil Mevzuatı doğrultusunda mirasın intikali işlemini açıklar.\nTapu Sicil Mevzuatı doğrultusunda tapu kütüğüne miras payının temliki işleminin kaydını yapar\nTapu Sicil Mevzuatı doğrultusunda tapu kütüğüne vasiyetin tenfizi işleminin kaydını yapar"
+        },
+        {
+          "theme": "Paylaşım Yoluyla Mülkiyet Nakli",
+          "hours": "36",
+          "E": "Kooperatif Üyelerine Tahsis İşlemi\nİzale-i Şuyu Satışı\nCebri satışların Tescili\nMahkeme Kararının Tescili\nİdareler arasında taşınmaz mal devri\nKamulaştırma işlemi",
+          "D": "Tapu Sicil Mevzuatı doğrultusunda tapu kütüğüne kooperatif üyelerine tahsis işlemini yapar\nTapu Sicil Mevzuatı doğrultusunda tapu kütüğüne izale-i şüyu satış işleminin kaydını yapar\nTapu Sicil Mevzuatı doğrultusunda tapu kütüğüne cebri satışların tescilini yapar\nTapu Sicil Mevzuatı doğrultusunda tapu kütüğüne mahkeme kararının tescilini yapar\nTapu Sicil Mevzuatı doğrultusunda tapu kütüğüne idareler arasında taşınmaz mal devri işleminin kaydını yapar\nTapu Sicil Mevzuatı doğrultusunda tapu kütüğüne kamulaştırma kaydı yapar."
+        },
+        {
+          "theme": "Tasarruf Kısıtlayıcı Veya Yasaklayıcı Şerhler",
+          "hours": "36",
+          "E": "Kira Şerhi\nSatış, Bağış Vaadi Ve Kat Karşılığı İnşaat Hakkı Şerhi\nVefa (Gerialım), Sözleşmeden Doğan Şufa (Önalım), İştira (Alım) Hakkı Şerhleri\nAile Konutu Şerhi\nGeçici Tescil Şerhi (Muvakkat Şerh)",
+          "D": "Tapu Sicil Mevzuatı doğrultusunda tapu kütüğüne kira şerhinin kaydını yapar.\nTapu Sicil Mevzuatı doğrultusunda tapu kütüğüne satış, bağış vaadi ve kat karşılığı inşaat hakkı şerhinin kaydını yapar.\nTapu Sicil Mevzuatı doğrultusunda tapu kütüğüne vefa (gerialım), sözleşmeden doğan şufa (önalım), iştira (alım) hakkı şerhlerinin kaydını yapar\nTapu Sicil Mevzuatı doğrultusunda tapu kütüğüne aile konutu şerhinin kaydını yapar.\nTapu Sicil Mevzuatı doğrultusunda tapu kütüğüne geçici tescil (muvakkat) şerhinin kaydını yapar."
+        },
+        {
+          "theme": "Kat Mülkiyeti",
+          "hours": "26",
+          "E": "Kat Mülkiyeti Tesisi\nKat İrtifakı İşlemi\nKat İlavesi Ve Arsa Payı Değişikliği\nDevre Mülk İşlemi",
+          "D": "Tapu Sicil Mevzuatı doğrultusunda tapu kütüğüne kat mülkiyeti tesisi işleminin kaydını yapar.\nTapu Sicil Mevzuatı doğrultusunda tapu kütüğüne kat irtifakı tesisi işleminin kaydını yapar.\nTapu Sicil Mevzuatı doğrultusunda tapu kütüğüne kat ilavesi ve arsa payı değişikliği işlemlerinin kaydını yapar\nTapu Sicil Mevzuatı doğrultusunda tapu kütüğüne devre mülk işlemlerinin kaydını yapar"
+        },
+        {
+          "theme": "İrtifak Hakkı",
+          "hours": "54",
+          "E": "Oturma Hakkı (Sükna)\nGeçit Hakkı\nKaynak Hakkı\nÜst (İnşaat) Hakkı\nDiğer İrtifak Hakları\nGayrimenkul Mükellefiyeti\nİntifa Hakkı",
+          "D": "Tapu Sicil Mevzuatı doğrultusunda tapu kütüğüne oturma hakkı (sükna) işleminin kaydını yapar."
+        }
+      ],
+      "hash": "5cbde5d246336c98d4118194c91b5c6284d16ecf1362c3e3b719804095645d91",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/UYGULAMA (TAPU) 10 (Harita-Tapu-Kadastro).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "BİLGİSAYARLA_HARİTA_ÇİZİMİ_11.SINIF_DBF 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/harita.rar",
+      "units": [
+        {
+          "theme": "CAD menüleri",
+          "hours": "16",
+          "E": "Ana menüler\nÇizim menüleri",
+          "D": "CAD programları çizim kurallarına uygun olarak ana menüleri uygulamada kullanır.\nCAD programları çizim kurallarına uygun olarak çizim menülerini uygulamada kullanır."
+        },
+        {
+          "theme": "Hesap İşlemleri",
+          "hours": "26",
+          "E": "Hesap işlemleri\nMesleki hesaplamalar",
+          "D": "CAD programları kurallarına uygun olarak hesap menüsünü uygulamada kullanır.\nCAD programları kurallarına uygun olarak meslek hesaplarını yapar."
+        },
+        {
+          "theme": "İmar Uygulaması",
+          "hours": "34",
+          "E": "Sayısallaştırma\nİmar uygulaması yapma",
+          "D": "CAD programları kurallarına uygun olarak grafik paftayı sayısallaştırır.\nCAD programları kurallarına uygun olarak imar uygulama projesi yapar."
+        },
+        {
+          "theme": "Proje Uygulaması",
+          "hours": "32",
+          "E": "Proje hazırlama\nKesit işlemleri",
+          "D": "CAD programları kurallarına uygun olarak proje hazırlar.\nCAD programları kurallarına uygun olarak kesit çıkarır."
+        }
+      ],
+      "hash": "ec234c24d29218b50024841cec5987be1147e116d4bcc189903e2c81c1fc1339",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "İMAR_11.SINIF_DBF 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/harita.rar",
+      "units": [
+        {
+          "theme": "İmar Planı Uygulamaları",
+          "hours": "36",
+          "E": "İmar planı hazırlık çalışmaları\nArazi ve arsa düzenlemesi\nYapılara ilişkin çalışmalar\nTeknik uygulama sorumluluğu",
+          "D": "İmar Kanunu’na uygun olarak imar planı hazırlık çalışmalarını açıklar.\nİmar Kanunu, İmar Tüzesi ve İmar Yönetmeliği açıklanır.\nBüyükşehir belediyeleri ve ilçe belediyelerinin görevleri açıklanır.\nBelediyelerin organları açıklanır.\nİmar planı çeşitleri açıklanır.\nİmar planı yapım yolları açıklanır.\nİmar planı hazırlık çalışmaları açıklanır.\nİmar Kanunu’na uygun olarak arsa ve arazi düzenlemeleri yapar.\nKonu ile ilgili terimler açıklanır.\nDüzenleme hazırlık çalışmalarının arazi ve büro işlemleri açıklanır.\nDüzenleme işlemleri açıklanır.\nİmar Kanununa uygun olarak yapılara ilişkin çalışmaları kavrar.\nKonu ile ilgili terimler açıklanır.\nİmar yeri tespiti açıklanır.\nİmar durumu belgesi düzenleme uygulaması yaptırılır.\nYapı izni alma işlemleri açıklanır.\nYapı yeri gösterme işlemleri açıklanır.\nBinalara kot verme uygulaması yaptırılır.\nTemel vizesi işlemleri açıklanır.\nCins değişikliği açıklanır.\nTeknik uygulama sorumluluğu (TUS) dosyası hazırlar.\nTeknik Uygulama Sorumluluğu açıklanır.\nTUS dosyasında bulunması gereken belgeler açıklanır.\nÖrnek bir TUS dosyası hazırlattırılır."
+        },
+        {
+          "theme": "Kentsel Dönüşüm İşlemleri",
+          "hours": "18",
+          "E": "Kentsel dönüşüm alanlarını belirleme\nProje hazırlıkları\nProje uygulamaları",
+          "D": "Afet Riski Altındaki Alanların Dönüştürülmesi Hakkında Kanuna uygun olarak kentsel dönüşüm işlemlerini açıklar.\nKentsel dönüşüm mevzuatı açıklanır.\nKentsel dönüşüme girmesi gereken alanların özellikleri açıklanır.\nKentsel dönüşüme girmesi gereken alanların belirlenme işlemleri açıklanır.\nKentsel dönüşüm hazırlık çalışmaları açıklanır.\nAfet Riski Altındaki Alanların Dönüştürülmesi Hakkında Kanuna uygun olarak proje hazırlıkları yapar.\nKentsel dönüşüm proje alanına uygun modeli belirleme işlemleri açıklanır.\nKentsel dönüşüm alanının mülkiyet bilgilerini belirleme açıklanır.\nKentsel dönüşüm alanının halihazır haritasını güncelleme işlemi açıklanır.\nKentsel dönüşüm proje alanının kent planı ile bütünlüğünü sağlama açıklanır.\nAfet Riski Altındaki Alanların Dönüştürülmesi Hakkında Kanuna uygun olarak proje uygulamalarını"
+        },
+        {
+          "theme": "Arazi Toplulaştırması",
+          "hours": "18",
+          "E": "Ön etüd çalışması\nPlanlama\nProjelendirme",
+          "D": "Toprak Koruma ve Arazi Kullanımı Kanununa uygun olarak ön etüd çalışmalarını açıklar.\nArazi toplulaştırmasının faydaları açıklanır\nParsellerin sıra numarasına göre sahiplerinin listesi sıralanır.\nArazi malikleri için muvafakat name belgelerini nasıl hazırlanacağı izah edilir.\nÖn etüt raporunun nasıl hazırlanacağını açıklar.\nToprak Koruma ve Arazi Kullanımı Kanununa uygun olarak planlama çalışmalarını açıklar.\nToplulaştırma alanının ilanını ve tapu kütüğüne şerhinin niçin yapıldığı izah edilir.\nArazinin derecelendirilmesi anlatılır.\nOrtak tesislere katılma payının hesaplaması açıklanır.\nPlanlama raporu izah edilir.\nToprak Koruma ve Arazi Kullanımı Kanununa uygun olarak planlama projelendirme çalışmalarını açıklar.\nMülakat formlarının nasıl düzenleneceği açıklanır.\nYeni mülkiyet haritasının askı işlemleri açıklanır.\nProje dosyası içerisinde bulunması gereken evraklar açıklanır."
+        }
+      ],
+      "hash": "0a76e81c77e59a6cb9c1e51c8692e91920b8f897f1cdb9a3210381dfa56970f7",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "KADASTRO_11.SINIF_DBF 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/harita.rar",
+      "units": [
+        {
+          "theme": "Kadastro Çalışmaları",
+          "hours": "26",
+          "E": "Ön Hazırlık\nAda Bölümleme\nParsel Sınırlandırması\nSınırlandırma Krokisi\nTapuya Kayıt",
+          "D": "Kadastro Kanununa uygun olarak ön hazırlık yapar.\nKadastro ile ilgili terimler açıklanır.\nKadastro sınırı belirleme için gerekli belgeler açıklanır.\nGenel sınır krokisi açıklanır.\nÖrnek bir genel sınır krokisi çizdirilir.\nKadastro Kanununa uygun olarak ada bölümleme işlemini açıklar.\nAda bölümü krokisi açıklanır.\nÖrnek bir ada bölümü krokisi çizdirilir.\nAda bölümü krokisi açıklanır.\nÖrnek bir ada bölümü krokisi çizdirilir.\nAda mevki ilanı açıklanır.\nKadastro Kanununa uygun olarak parsel sınırlandırma işlemini açıklar.\nUygulama alanına ait kayıt ve belgelerle parsel sınırlandırması açıklanır.\nZeminde mevcut olan sınırlara göre parsel sınırlandırması açıklanır.\nMevcut kadastro haritalarından yararlanarak parsel sınırlandırması açıklanır.\nİlgililerce ibraz edilecek belgelere göre parsel sınırlandırması açıklanır.\nBeyanlar doğrultusunda parsel sınırlandırması açıklanır.\nKadastro Kanununa uygun olarak sınırlandırma krokisi hazırlar.\nMevcut adadaki parsellerin çizimi yaptırılır.\nMülkiyet sınır köşe ve kırık nokta işaretleri çizilir.\nBelirsiz sınırların röperlemesi ve çizimi yapılır.\nMülkiyet sınırları üzerindeki detayların çizimi yapılır.\nEk sınırlandırma krokileri çizilir.\nKroki hataları varsa düzeltilir.\nKadastro tutanağı için gerekli belgeler açıklanır.\nKadastro tutanağının yazılması açıklanır.\nAskı cetvelleri açıklanır.\nTapu Sicil Tüzüğüne uygun olarak tapuya kayıt işlemi açıklanır.\nVarsa itirazlı parsellerin durumu açıklanır.\nGerekli belgeler açıklanır.\nİşlemlerin tapuya devri açıklanır."
+        },
+        {
+          "theme": "Kadastro Yenileme Çalışmaları",
+          "hours": "20",
+          "E": "Yenileme Raporu\nYenileme İşlemleri",
+          "D": "Kadastro Kanununa uygun olarak yenileme raporu yazar.\nYenileme raporu ve yer alacak bilgiler açıklanır.\nYenileme ilanı açıklanır.\nYenileme için gerekli bilgi ve belgeler açıklanır.\nGörevlendirilecek bilirkişilerin seçimi açıklanır.\nSınır çeşitleri açıklanır."
+        },
+        {
+          "theme": "Kadastral Kontroller",
+          "hours": "26",
+          "E": "Tescil Gerektirmeyen Talebe Bağlı İşlemler\nTescil Gerektiren İşlemler\nİmar Değişikliği İşlemlerinin Kontrolü",
+          "D": "Kadastro Kanununa uygun olarak tescil gerektirmeyen işlemleri yapar.\nHarita plan örneği (çap) verme işlemi açıklanır.\nHarita plan örneği (çap) çizdirilir.\nParseli yerinde gösterme işlemi açıklanır.\nParsel gösterme uygulaması arazide yaptırılır.\nKadastro Kanununa uygun olarak tescil gerektiren işlemleri yapar.\nBirleştirme işleminin ilgili kadastro müdürlüğünce kontrol etme aşamaları açıklanır.\nCins değişikliği işleminin ilgili kadastro müdürlüğünce kontrol etme aşamaları açıklanır.\nİrtifak hakkı işleminin ilgili kadastro müdürlüğünce kontrol etme aşamaları açıklanır.\nTeknik hataların düzeltme işlemleri açıklanır.\nKadastro Kanununa uygun olarak imar değişikliği işlemlerinin kontrolünü açıklar.\nYola terk ve yoldan ihdas haritalarının kontrolü için gerekli belgeler açıklanır.\nParselasyon ve sınırlandırma haritalarının kontrolü için gerekli belgeler açıklanır.\nKamulaştırma haritalarının kontrolü için gerekli belgeler açıklanır.\nAyırma haritalarının kontrolü için gerekli belgeler açıklanır.\nBüro kontrolü açıklanır.\nArazi kontrolü açıklanır."
+        }
+      ],
+      "hash": "b3ecc15a5659aff2049ce0883b1579d0457156fc28850c1b0eb58846896a8ec8",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "UYGULAMA_11.SINIF_DBF 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/harita.rar",
+      "units": [
+        {
+          "theme": "Harita Çizimi Uygulamaları",
+          "hours": "45",
+          "E": "Kanava çizimi\nKutupsal değerlere göre çizim",
+          "D": "Büyük Ölçekli Harita ve Harita Bilgileri Üretim Yönetmeliğine uygun olarak poligon ve nirengi kanavaları çizer.\nBüyük Ölçekli Harita ve Harita Bilgileri Üretim Yönetmeliğine uygun olarak kutupsal değerlere göre ölçülmüş alanın çizimini yapar.\ngereç açıklanır."
+        },
+        {
+          "theme": "Eş Yükseklik Eğrileri",
+          "hours": "50",
+          "E": "Eş yükseklik eğrileri çizimi\nKesit çıkarma",
+          "D": "Büyük Ölçekli Harita ve Harita Bilgileri Üretim Yönetmeliğine uygun olarak pafta üzerinde eş yükseklik eğrileri çizebilir.\nBüyük Ölçekli Harita ve Harita Bilgileri Üretim Yönetmeliğine uygun olarak eş yükseklik eğrili haritada kesit çıkarma işlemlerini yapar."
+        },
+        {
+          "theme": "İş Hukuku",
+          "hours": "20",
+          "E": "İş Hukukuna yön veren temel ilkeler\nİş sözleşmesi\nPersonelin özlük hakları",
+          "D": "İş Kanunu’na uygun olarak İş Hukukuna Yön Veren Temel İlkeleri açıklar.\nİş Kanunu’na uygun olarak iş sözleşmesini açıklar.\nİş Kanunu’na uygun olarak Personelin Özlük Haklarını açıklar."
+        },
+        {
+          "theme": "Arazi Değişikliği İşlemleri",
+          "hours": "35",
+          "E": "Ayırma (İfraz) ve Birleştirme (Tevhit)\nTeknik çalışmalar\nParselasyon",
+          "D": "İş Sağlığı ve Güvenliği kuralları doğrultusunda İmar Kanununa uygun olarak ayırma ve birleştirme çalışmaları yapar.\nİmar Kanununa uygun olarak ayırma ve birleştirme ile ilgili teknik çalışmalar yapar.\nİmar Kanununa uygun olarak parselasyon işlemi yapar."
+        },
+        {
+          "theme": "Yola Ait İmar Uygulamaları",
+          "hours": "30",
+          "E": "Yola terk\nYoldan ihdas",
+          "D": "İş Sağlığı ve Güvenliği kuralları doğrultusunda İmar Kanununa uygun olarak yola terk işlemi yapar.\nİmar Kanununa uygun olarak yoldan ihdas işlemi yapar."
+        },
+        {
+          "theme": "Kamulaştırma Haritaları",
+          "hours": "30",
+          "E": "Kamulaştırma\nKamulaştırma haritaları",
+          "D": "İmar Kanununa uygun olarak kamulaştırmayı açıklar.\nİmar Kanununa uygun olarak kamulaştırma haritası yapar."
+        },
+        {
+          "theme": "Yol İstikşafı ve Etüdü",
+          "hours": "30",
+          "E": "İstikşaf\nEtüd hazırlıkları\nGüzergâh araştırması",
+          "D": "Büyük Ölçekli Harita ve Harita Bilgileri Üretim Yönetmeliğine uygun olarak arazide yol projesi için istikşaf çalışması yapar.\nBüyük Ölçekli Harita ve Harita Bilgileri Üretim Yönetmeliğine uygun olarak yol projesi için etüd hazırlıkları yapar.\nİş Sağlığı ve Güvenliği kuralları doğrultusunda Büyük Ölçekli Harita ve Harita Bilgileri Üretim Yönetmeliğine uygun olarak yol projesi için güzergâh araştırması yapar."
+        },
+        {
+          "theme": "Yol Projesi",
+          "hours": "40",
+          "E": "Kesit çizimi\nAlan hesabı",
+          "D": "İş Sağlığı ve Güvenliği kuralları doğrultusunda Büyük Ölçekli Harita ve Harita Bilgileri Üretim Yönetmeliğine uygun olarak yol projesi için kesit çizimleri yapar.\nBüyük Ölçekli Harita ve Harita Bilgileri Üretim Yönetmeliğine uygun olarak yol projesi için alan hesabı yapar."
+        },
+        {
+          "theme": "Yol Aplikasyonu",
+          "hours": "45",
+          "E": "Aplikasyon hazırlığı\nYatay kurplar\nKesit nivelmanı",
+          "D": "Büyük Ölçekli Harita ve Harita Bilgileri Üretim Yönetmeliğine uygun olarak yol projesini araziye aplike etme hazırlıkları yapar.\nBüyük Ölçekli Harita ve Harita Bilgileri Üretim Yönetmeliğine uygun olarak yatay kurpların araziye aplikasyonunu yapar.\nİş Sağlığı ve Güvenliği kuralları doğrultusunda Büyük Ölçekli Harita ve Harita Bilgileri Üretim Yönetmeliğine uygun olarak arazide kesit nivelmanı işlemi yapar."
+        },
+        {
+          "theme": "Küçük Nokta ve Yan Nokta Hesabı",
+          "hours": "35",
+          "E": "Küçük nokta hesabı\nYan nokta hesabı",
+          "D": "Büyük Ölçekli Harita ve Harita Bilgileri Üretim Yönetmeliğine uygun olarak küçük nokta hesabı yapar.\nBüyük Ölçekli Harita ve Harita Bilgileri Üretim Yönetmeliğine uygun olarak yan nokta hesabı yapar."
+        }
+      ],
+      "hash": "d37136d4968b74c521a2684d43353319ad23260be0fa3e28e0ff2897bfe6e216",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "COĞRAFİ BİLGİ SİSTEMLERİ _DBF 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/harita.rar",
+      "units": [
+        {
+          "theme": "Veri Oluşturma",
+          "hours": "10",
+          "E": "Coğrafi bilgi sistemi\nVeri Planlaması\nVeri Toplama Yöntemi\nVeri Tabanı ve Coğrafi Bilgi Sistemi Yazılımı\nBilgi Girişi\nRapor-Analiz Oluşturma",
+          "D": "Kuralına uygun olarak coğrafi bilgi sistemini açıklar.\nVeri planlama işlemlerini GIS standartlarına uygun olarak açıklar.\nVeri toplama yöntemlerini GIS standartlarına uygun olarak açıklar.\nVeri tabanı ve coğrafi bilgi sistemi yazılımını GIS standartlarına uygun olarak açıklar.\nBilgi girişi faaliyetlerini GIS standartlarına uygun"
+        },
+        {
+          "theme": "Ana Menüler",
+          "hours": "10",
+          "E": "Program Ekranı\nProje Menüleri",
+          "D": "GIS programlarını kullanarak program ekranını açıklar.\nGIS programlarını kullanarak program menülerini uygular."
+        },
+        {
+          "theme": "Veri Görüntüleme",
+          "hours": "17",
+          "E": "Tablo Açma\nRaster Veri Görüntüleme\nProje Açma ve Kaydetme\nYeni Harita Penceresi Açma\nVeri Sayfası Penceresi Açma\nProjeksiyonu Ayarlama",
+          "D": "GIS programlarını kullanarak tablo açma işlemini uygular.\nGIS programlarını kullanarak raster veriyi ekranda görüntüleme işlemini yapar.\nGIS programlarını kullanarak proje açma ve kaydetme işlemini yapar.\nGIS programlarını kullanarak yeni harita penceresi açar."
+        },
+        {
+          "theme": "Harita Penceresi",
+          "hours": "22",
+          "E": "Ölçek Değiştirme\nKatman görüntüleme\nYaklaşma ve uzaklaşma\nSeçme ve Kaydırma\nÖlçek Çubuğu\nKuzey Oku",
+          "D": "GIS programlarını kullanarak ölçek değiştirme işlemini yapar.\nGIS programlarını kullanarak katman görüntüleme işlemini yapar.\nGIS programlarını kullanarak yaklaşma ve uzaklaşma işlemini yapar."
+        },
+        {
+          "theme": "Katmanlar ve Harita",
+          "hours": "14",
+          "E": "Katman Kontrolü Kullanımı\nBilgi Aracı Kullanımı\nKatman Görünüm Ayarları\nKatman Görünüşü",
+          "D": "GIS programlarını katman kontrolü ile ilgili işlemleri yapar.\nGIS programlarını kullanarak bilgi aracı kullanımı ile ilgili işlemleri yapar.\nGIS programlarını kullanarak katman görünüm ayarları ile ilgili işlemleri yapar."
+        },
+        {
+          "theme": "Seçim İşlemleri",
+          "hours": "10",
+          "E": "İstatistiksel İşlemler\nSeçme İşlemleri",
+          "D": "GIS programlarını kullanarak istatistiksel işlemleri yapar.\nGIS programlarını kullanarak seçme işlemlerini yapar."
+        },
+        {
+          "theme": "Etiketleme İşlemleri",
+          "hours": "18",
+          "E": "Tüm Nesneleri Otomatik Etiketleme\nKlikleyerek etiketleme\nEtiketleri Düzenleme\nEtiketleri silme\nEtiketleri kaydetme",
+          "D": "GIS programlarını kullanarak tüm nesneleri otomatik etiketleme işlemlerini yapar.\nGIS programlarını kullanarak klikleyerek etiketleme işlemlerini yapar."
+        },
+        {
+          "theme": "Tablo Yapısını İzleme Değiştirme (Kolon Güncelleme)",
+          "hours": "18",
+          "E": "Tablo adını değiştirme\nTablo yapısını değiştirme\nKolonu değiştirme\nUzunluk hesabı\nAlan hesabı",
+          "D": "GIS programlarını kullanarak tablo adını değiştirme işlemini yapar.\nGIS programlarını kullanarak tablo yapısını değiştirme ile ilgili işlemleri yapar.\nGIS programlarını kullanarak kolonu değiştirme işlemlerini yapar."
+        },
+        {
+          "theme": "Çıktı Penceresi",
+          "hours": "25",
+          "E": "Çıktı Hazırlama\nHaritadan Direkt Çıktı Alma\nÇıktı Penceresini Kullanma\nÖlçekli Çıktı Alma\nÇerçeveyi Taşıma\nÇerçeve Büyüklüğünü Değiştirme\nÇıktı Penceresine Yazı Ekleme",
+          "D": "GIS programlarını kullanarak çıktı hazırlama işlemlerini yapar.\nGIS programlarını kullanarak haritadan direk çıktı alma ile ilgili işlemleri yapar.\nGIS programlarını kullanarak ölçekli çıktı alma ile ilgili işlemleri yapar.\nGIS programlarını kullanarak ölçekli çıktı alma ile ilgili işlemleri yapar."
+        }
+      ],
+      "hash": "42e7f33569f9f02de821d71a50513ab5793a62cdaccd4580ddcc888d32fc23dc",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "İHA (DRONE) KULLANIMI_DBF 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/harita.rar",
+      "units": [
+        {
+          "theme": "İnsansız Hava Aracı Temel Bilgileri",
+          "hours": "28",
+          "E": "İnsansız Hava Aracı Çeşitleri\nİnsansız Hava Aracı Donanımları",
+          "D": "İnsansız Hava Aracı (drone) çeşitlerini açıklar.\nİnsansız Hava Aracı (drone) donanımlarını açıklar."
+        },
+        {
+          "theme": "Uçuşa Hazırlık",
+          "hours": "40",
+          "E": "Uçuş Öncesi Hazırlık\nUçuş Sahasını Çizme\nUçuş Planı Yapma",
+          "D": "Uçuş öncesi hazırlık yapar.\nUçuş sahasının çizimini yapar.\nUçuş planının yapılışını açıklar."
+        },
+        {
+          "theme": "Dronla Harita Ölçümü",
+          "hours": "40",
+          "E": "Uçuş Planını Yükleme\nÇıktı Ürününü Alma",
+          "D": "Uçuş planını cihaza yükler.\nÇıktı ürününü alır."
+        }
+      ],
+      "hash": "713ddcf1f8074c053ceadf66ba7f3cb52a55480c069fb7841ef0051763afc9b8",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "KLAVYE TEKNİKLERİ_DBF 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/harita.rar",
+      "units": [
+        {
+          "theme": "Standart Türk Klavyesine (F Klavyeye) Giriş",
+          "hours": "6",
+          "E": "Dünya Klavye Çeşitleri ve Türk Klavyesi\nQ Klavye Gerçeği Neden F Klavye?\nStandart Türk Klavyesinde Tuşların Yerleşim Planı\nKlavye Yazımında Oturuş Ve Duruş Nasıl Olmalı",
+          "D": "Dünya klavye çeşitlerini listeler.\nStandart Türk Klavyesini kullanmanın önemini açıklar.\nTuşların klavyede yerleştirilme düzenini açıklar.\nDokümanların hazırlanmasında bilgisayarda ergonomik olarak oturur ve durur."
+        },
+        {
+          "theme": "Klavye Tuşlarının Gruplandırılması",
+          "hours": "45",
+          "E": "Parmaklarının Yerleşimi\nTemel Sıra Tuşları\nTemel Sıra Dışındaki Tuşlar\nNoktalama işaretleri ve Özel Tuşlar\nYardımcı Tuşlar\nRakam Tuşları",
+          "D": "Parmaklarını temel sıraya yerleştirir.\nKlavyeye bakmadan, temel sıra tuşlarından yazılması gereken tuşu yazması gereken parmağa yazdırır.\nKlavyeye bakmadan, temel sıra dışındaki yazılması gereken tuşları yazması gereken parmağa yazdırır."
+        },
+        {
+          "theme": "Süreli Metin Çalışmaları",
+          "hours": "57",
+          "E": "Kelime ve Cümle Çalışmaları\nKelime Sözcük Sayımı\nMetinlerle Çalışmak",
+          "D": "Metinlerde verilen kelimeleri belirlenen sürede yazmaya çalışır.\nMetinlerde verilen cümleleri belirlenen sürede yazmaya çalışır.\nSüre bitinceye kadar yazılan metnin yanlışlarını bularak puan hesaplamasını yapar."
+        }
+      ],
+      "hash": "b61c00d3627ef45999a1dd96e664d7b8fe4ff633564b60be901a141f41755c7b",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "OFİS UYGULAMALARI 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/harita.rar",
+      "units": [
+        {
+          "theme": "Kelime İşlemci",
+          "hours": "66",
+          "E": "Kelime işlemci programı\nTemel dosya işlemleri\nMetin İşlemleri\nParagraf Sekme Ve Sütunlar\nSayfayı Biçimlendirme İşlemleri\nStiller\nTablolar\nResimler Ve Çizimler\nGrafikler\nSayfa Düzeni Ayarlanma\nDoküman Bölümlerinin Ve Görünümünün Ayarlama\nDoküman İçerisinde Dolaşma\nYazım Denetimi Ve Dokümanın Yazma",
+          "D": "Kelime işlemci programını ve programı oluşturan temel kavramların kullanır.\nTemel dosya işlemlerini yapar.\nMetin işlemlerini yapar."
+        },
+        {
+          "theme": "Elektronik Tablolama",
+          "hours": "48",
+          "E": "Elektronik Tablolama programı\nHücreleri Ve Çalışma Sayfalarını Biçimlendir\nÇalışma Sayfaları Ve Kitapları İle Çalışma\nVerilerle Çalışma\nGrafikler İle Çalışma\nFonksiyonlar İle Çalışma\nYazdırma İşlemleri",
+          "D": "Elektronik tablolama programını tanır.\nHücreleri Ve Çalışma Sayfalarını Biçimlendirme işlemlerini yapar."
+        },
+        {
+          "theme": "Sunu Hazırlama",
+          "hours": "30",
+          "E": "Sunu hazırlama programı\nSlaytla çalışma\nSlayt tasarımı yapma\nSlayt nesneleri ile çalışma\nGösteri ayarlarını yapma\nYazdırma işlemleri",
+          "D": "Sunu Hazırlama programını tanır.\nSlaytlarla çalışır.\nSlayt tasarımı yapar.\nSlayt nesneleri ile çalışır."
+        }
+      ],
+      "hash": "37d9dd4032ab88d96d5816e1f5fed65a5b13df27125238c34a6c2e74a416bd99",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/OFİS UYGULAMALARI (Büro Yön).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "TAPU İŞLEMLERİ_DBF 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/harita.rar",
+      "units": [
+        {
+          "theme": "Müşteri Görüşmeleri",
+          "hours": "25",
+          "E": "Hizmet Kalitesi ve Müşteri Tatmini Kavramları\nMüşteri Tatminin Belirleyicileri\nHizmet Kalitesinin Boyutları\nMüşteri tatmini, Sadakati ve Elde Tutma Yöntemleri\nMüşteri şikâyet yöntemi\nMüşteri İlişkilerinde Karşılaşılan Sorunlar ve Çözüm Yöntemleri",
+          "D": "Hizmet kalitesi ve müşteri tatmini kavramlarını açıklar.\nMüşteri tatminin belirleyicilerini açıklar.\nHizmet kalitesinin boyutlarını açıklar.\nMüşteri tatmini, sadakati ve elde etme tutma yöntemlerini açıklar.\nMüşteri şikâyet yöntemi kavramını açıklar.\nMüşteri ilişkilerinde karşılaşılan sorunları ve çözüm yöntemlerini açıklar."
+        },
+        {
+          "theme": "Satış İşlemi Evrakları",
+          "hours": "20",
+          "E": "Şirketlerin satış işlem evrakları\nKooperatiflerin satış işlem evrakları\nÖzel bankalar ve finans kurumlarının satış işlem evrakları",
+          "D": "Tapu Sicil Mevzuatı doğrultusunda şirketlerin satış işlemi ile ilgili evrakları hazırlar.\nTapu Sicil Mevzuatı doğrultusunda kooperatiflerin satış işlemi ile ilgili evrakları hazırlar.\nTapu Sicil Mevzuatı doğrultusunda özel bankalar ve finans kurumlarının satış işlemi ile ilgili evrakları hazırlar."
+        },
+        {
+          "theme": "İpotek İşlemi Evrakları",
+          "hours": "15",
+          "E": "İpotek İşlemi Evrakları\nTicari İpotek İşlemi",
+          "D": "Tapu Sicil Mevzuatı doğrultusunda ipotek işlemi ile ilgili evrakları hazırlar."
+        },
+        {
+          "theme": "İntikal İşlemi Evrakları",
+          "hours": "24",
+          "E": "Veraset İlamı\nVeraset ve İntikal vergisi beyannamesi\nTapuda veraset intikal işlemleri",
+          "D": "Tapu Sicil Mevzuatı doğrultusunda veraset ilamını açıklar.\nTapu Sicil Mevzuatı doğrultusunda veraset intikal vergisini açıklar.\nTapu Sicil Mevzuatı doğrultusunda tapuda veraset intikal işlemleri ile ilgili evrakları hazırlar."
+        },
+        {
+          "theme": "Evrak Takip İşlemleri",
+          "hours": "24",
+          "E": "İlgili belgeleri temin etme\nResmi kuruma başvuru işlemleri\nİşlemi sonuçlandırma",
+          "D": "Tapu Sicil Mevzuatı doğrultusunda ilgili belgeleri temin etme işlemi ile ilgili evrak takip işlemlerini yapar.\nTapu Sicil Mevzuatı doğrultusunda resmi kuruma başvuru işlemlerini yapar.\nTapu Sicil Mevzuatı doğrultusunda işlemi sonuçlandırmayla ile ilgili uygulamaları yapar."
+        }
+      ],
+      "hash": "f76c1e9f9b11db5d87ad172950567340212f5c186b554a85f59c73cd63bb305a",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "TOPOĞRAF_DBF 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/harita.rar",
+      "units": [
+        {
+          "theme": "Arazi Hazırlıkları",
+          "hours": "15",
+          "E": "İş sağlığı ve güvenliği\nBüro hazırlığı\nDonatım hazırlığı",
+          "D": "İş Sağlığı ve Güvenliği Kanununa uygun olarak iş sağlığı ve güvenliği tedbirlerini uygular.\nBüro hazırlıkları yapar.\nDonatım hazırlıkları yapar."
+        },
+        {
+          "theme": "İstikşaf",
+          "hours": "25",
+          "E": "Röper\nNirengi noktaları\nPoligon noktaları\nNivelman noktaları",
+          "D": "Büyük Ölçekli Harita ve Harita Bilgileri Üretim Yönetmeliğine uygun olarak röper hazırlar.\nBüyük Ölçekli Harita ve Harita Bilgileri Üretim Yönetmeliğine uygun olarak araziye nirengi noktaları tesis eder.\nBüyük Ölçekli Harita ve Harita Bilgileri Üretim Yönetmeliğine uygun olarak araziye poligon noktaları tesis eder.\nBüyük Ölçekli Harita ve Harita Bilgileri Üretim Yönetmeliğine uygun olarak araziye nivelman (RS) noktaları tesis eder."
+        },
+        {
+          "theme": "Detay Ölçmeleri",
+          "hours": "32",
+          "E": "Total station ile detay alımı\nGPS ile detay alımı",
+          "D": "İş sağlığı ve güvenliği tedbirleri doğrultusunda arazide total station ile detay ölçmeleri yapar.\nİş sağlığı ve güvenliği tedbirleri doğrultusunda arazide GPS ile detay ölçmeleri yapar."
+        },
+        {
+          "theme": "Aplikasyon",
+          "hours": "32",
+          "E": "Geometrik Nivelman\nKesit nivelmanı\nTrigonometrik Nivelman\nYüksek yapı ölçümü",
+          "D": "İş sağlığı ve güvenliği tedbirleri doğrultusunda Büyük Ölçekli Harita ve Harita Bilgileri Üretim Yönetmeliğine uyarak arazide geometrik yöntemle yükseklik ölçer.\nİş sağlığı ve güvenliği tedbirleri doğrultusunda Büyük Ölçekli Harita ve Harita Bilgileri Üretim Yönetmeliğine uyarak kesit nivelmanı yapar.\nİş sağlığı ve güvenliği tedbirleri doğrultusunda Büyük Ölçekli Harita ve Harita Bilgileri Üretim Yönetmeliğine uyarak arazide trigonometrik yöntemle yükseklik ölçmesi yapar.\nİş sağlığı ve güvenliği tedbirleri doğrultusunda Büyük Ölçekli Harita ve Harita Bilgileri Üretim Yönetmeliğine uyarak arazide yüksek yapıların yüksekliğini ölçer."
+        },
+        {
+          "theme": "Yükseklik Ölçme",
+          "hours": "40",
+          "E": "Yükseklik Ölçme",
+          "D": "Yükseklik Ölçme"
+        }
+      ],
+      "hash": "7bd56fc1f0272a9bc1775b54cc56e97826668adb343682122e5da4b03f624cf5",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "11.SINIF-TAPU-MİRAS VE AYNİ HAKLAR HUKUKU_DBF_CUNDA",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/harita.rar",
+      "units": [
+        {
+          "theme": "Miras Hukukunu Oluşturan Esaslar",
+          "hours": "28",
+          "E": "Miras ve mirasçılık\nMurisin iradesine dayanan mirasçılık\nMirasın açılması",
+          "D": "Türk Medeni Kanunu’na uygun olarak miras ve mirasçılık kavramlarını açıklar.\nTürk Medeni Kanunu’na uygun olarak murisin iradesine dayanan mirasçılığı açıklar.\nTürk Medeni Kanunu’na uygun olarak mirasın açılması işlemini açıklar."
+        },
+        {
+          "theme": "Eşya Hukukunun Temel Esasları",
+          "hours": "40",
+          "E": "Eşya hukukuna ilişkin genel esaslar\nAyni haklar\nZilyetlik\nMülkiyet hakkı",
+          "D": "Türk Medeni Kanunu’na uygun olarak Eşya Hukuku’na ilişkin genel esasları açıklar.\nTürk Medeni Kanunu’na uygun olarak ayni hakları açıklar.\nTürk Medeni Kanunu’na uygun olarak zilyetlik kavramını açıklar.\nTürk Medeni Kanunu’na uygun olarak mülkiyet hakkını açıklar."
+        },
+        {
+          "theme": "Taşınmaz Mülkiyeti",
+          "hours": "40",
+          "E": "Gayrimenkul (taşınmaz) mülkiyeti\nKat mülkiyeti\nMenkul mülkiyeti\nSınırlı ayni haklar",
+          "D": "Türk Medeni Kanunu’na uygun olarak gayrimenkul (taşınmaz) mülkiyeti açıklar.\nTürk Medeni Kanunu’na uygun olarak kat mülkiyeti işlemlerini açıklar.\nTürk Medeni Kanunu’na uygun olarak menkul mülkiyeti işlemlerini açıklar.\nTürk Medeni Kanunu’na uygun olarak sınırlı ayni hakları açıklar."
+        }
+      ],
+      "hash": "d4ac36454c2b53762db30f15a6a01f16a9c82b4e44d7479d953245869a0b718c",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "11.SINIF_BORÇLAR HUKUKU_DBF",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/harita.rar",
+      "units": [
+        {
+          "theme": "Borçları Doğuran Sebepler",
+          "hours": "40",
+          "E": "Borç hukukunun konusu\nBorcu doğuran sebepler\nBorcu doğuran sözleşmeler",
+          "D": "Borçlar Kanunu’na göre borç hukukunun konusunu açıklar.\nBorç kavramı tanımlanır.\nBorçlar Hukukunun konusu açıklanır.\nBorçlar Hukuku’nun kaynakları ve Borçlar Kanunu’nun sistemini açıklanır.\nBorçlar Kanunu açıklanır.\nBorçlar Kanunu’nun sistemi açıklanır.\nÖrf ve Adet Hukuku açıklanır.\nBorç ilişkisi kavramı açıklanır.\nBorç ilişkisi kavramı ve unsurları açıklanır.\nBorç ilişkisinin niteliği açıklanır.\nHukuksal işlemlerden doğan borçları açıklanır.\nHaksız fiil ve benzerlerinden doğan borçlar açıklanır.\nSebepsiz zenginleşmeden doğan borçlar açıklanır.\nBorcun yaptırımı olarak sorumluluğun tanımı yapılır.\nBorcun yaptırımı olarak sorumluluğun türlerine örnekler verilir.\nBorçlar Kanunu’na göre borcu doğuran sebepleri açıklar.\nSözleşmeden doğan borçlar açıklanır.\nSözleşmeler ve türleri açıklanır.\nSözleşmelerin oluşması tanımlanır.\nSözleşme yapma serbestisi ve bunun sınırlandırılması açıklanır.\nSözleşmelerin yorumu açıklanır.\nHaksız fiilden doğan borçlar tanımlanır.\nGenel olarak haksız fiilden doğan borçlar tanımlanır.\nHaksız fiil sorumluluğunun dayandığı ilkeler açıklanır.\nHaksız fiil sorumluluğunun şartları açıklanır.\nHaksız fiil sorumluluğunun sonucu açıklanır.\nHaksız fiil sorumluluğunda zaman aşımı açıklanır.\nSebepsiz mal kazanmalardan doğan borçlar açıklanır.\nSebepsiz mal kazanmanın şartları açıklanır.\nSebepsiz mal kazanmadan doğan borcun talebi açıklanır.\nSebepsiz mal kazanmada zaman aşımı açıklanır.\nBorçlar Kanunu’na göre borcu doğuran sözleşmeleri yapar.\nMülkiyeti devir borcu doğuran sözleşmeler açıklanır.\nSatım akdi açıklanır.\nTrampa akdi açıklanır.\nBağışlama akdi açıklanır.\nKullandırma borcu doğuran sözleşmeler açıklanır.\nKira akdi örneklerle açıklanır.\nAriyet (Ödünç) akdi örneklerle açıklanır.\nKarz (Tüketim Ödüncü) sözleşmesi açıklanır.\nLeasing (Finansal Kiralama) sözleşmesi açıklanır.\nİş görme borcu doğuran sözleşmeler açıklanır.\nHizmet akdi açıklanır.\nİstisna (Eser) akdi açıklanır.\nVekâlet akdi açıklanır.\nHavale kavramı tanımlanır.\nNeşir (Yayım) sözleşmesi açıklanır.\nMatbu evrak üzerinde sözleşme türlerinin yazımıyla ilgili uygulama yaptırılır."
+        },
+        {
+          "theme": "Borç İlişkileri",
+          "hours": "32",
+          "E": "Borç ilişkisinde özel durumlar\nBorç ilişkisini sonlandırmak",
+          "D": "Borçlar Kanunu’na göre borç ilişkisindeki özel durumları açıklar.\nTemsilin tanımı ve türleri açıklanır.\nTemsil görevinin şekli ve kapsamı açıklanır\nTemsilin sona ermesi açıklanır.\nBorçların üçüncü kişilere etkileri açıklanır.\nÜçüncü kişiler lehine sözleşmeler açıklanır.\nÜçüncü kişinin edasına taahhüdü açıklanır.\nAlacağın temliki ve borcun nakli açıklanır.\nAlacağın temliki kanuni halefiyeti açıklanır.\nGenel olarak alacağın temliki tanımlanır.\nAlacağın temlikinin türleri açıklanır.\nAlacağın temlikinin konusu tanımlanır.\nAlacağın temlikinin şekli açıklanır.\nAlacağın temlikinin hükümleri açıklanır.\nBorcun nakli tanımlanır.\nBorcun nakli türleri açıklanır.\nBorcun nakli sözleşmesinin hükümleri açıklanır.\nMüteselsil borç ilişkisi açıklanır.\nMüteselsil borcun doğuşu açıklanır.\nMüteselsil borcun hükümleri açıklanır.\nBorçlar Kanunu’na uygun olarak borç ilişkisini sonlandırma işlemini açıklar.\nBorçları sona erdiren iradi sebepler açıklanır.\nİfa kavramı tanımlanır.\nİfanın konusu açıklanır.\nFesih, yenileme, takas, ibra kavramları tanımlanır.\nBorçları sona erdiren iradi dışı sebepler açıklanır.\nİfanın imkânsızlığı ve zaman aşımı tanımlanır."
+        }
+      ],
+      "hash": "78e779db589f115fa0cd937d154117504ed22cf3e26544c6b667e91ab6090110",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "11.SINIF_MEDENİ USUL VE İCRA HUKUKU_DBF",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/harita.rar",
+      "units": [
+        {
+          "theme": "Medeni Usul Hukuku",
+          "hours": "36",
+          "E": "Medeni usul hukukunu meydana getiren esaslar\nYargılamaya ilişkin esaslar",
+          "D": "Medeni Kanun’a uygun olarak Medeni usul hukukunu meydana getiren esasları açıklar.\nMedeni usul hukukunun önemi üzerinde durulur.\nMedeni usul hukukunun uygulama alanı açıklanır.\nYargı örgütü açıklanır.\nYargı görevlileri örnekleyerek açıklanır.\nMahkeme görevlileri örnekleyerek açıklanır.\nMahkemelerin yetkisi açıklanır.\nMedeni Kanun’a uygun olarak yargılamaya ilişkin esasları açıklar.\nYargılamaya ilişkin esaslar örnekleyerek açıklanır.\nKanun yolları açıklanır.\nDavadaki özel durumlar açıklanır."
+        },
+        {
+          "theme": "İcra ve İflas Hukuku",
+          "hours": "36",
+          "E": "İcra hukukunu oluşturan esaslar\nİflas yoluyla takip",
+          "D": "İcra ve İflas Hukuku’na uygun olarak icra hukukunu oluşturan esasları icra takipleriyle birlikte açıklar.\nCebri İcra Hukuku örnek verilerek açıklanır.\nİlamlı takip, genel haciz yoluyla takip ve diğer icra takiplerini örnekleyerek açıklanır.\nİcra ve İflas Hukuku’na uygun olarak iflas yoluyla takip kavramlarını açıklar.\nİflas davası açıklanır.\nDoğrudan doğruya iflas halleri örnekleyerek açıklanır.\nİflasın hukuki sonuçları açıklanır.\nKonkordato (iflas antlaşması) şartlarıyla birlikte açıklanır."
+        }
+      ],
+      "hash": "21846969fb17c69669bb18720fdc2375e572e1117d0cb39efdc3cf812e5fb77e",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "11.SINIF_TAPU_UYGULAMA_DBF",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/harita.rar",
+      "units": [
+        {
+          "theme": "İş Hukuku",
+          "hours": "10",
+          "E": "İş Hukukuna yön veren temel ilkeleri\nİş Sözleşmesi\nPersonelin Özlük Hakları",
+          "D": "İş Kanunu’na uygun olarak İş Hukukuna Yön Veren Temel İlkeleri açıklar.\nİş Kanunu’na uygun olarak iş sözleşmesini açıklar."
+        },
+        {
+          "theme": "Evrak Takip İşlemleri",
+          "hours": "32",
+          "E": "Dosya Kavramı Ve Türleri\nDosyalama Sistemleri Ve Süreci\nHukuki Belgeler Ve Hukuki Dosyalama Terimleri\nMesleki Program İçerisindeki Dosyalama Ve Doküman Yönetim Sistemi\nDosyaların Arşivde Saklanma Koşulları Ve Yasal Süreleri\nMesleki Programda Kayıt İşlemleri İçin Fihrist Ve İndex Oluşturma\nArşivin İşlev Ve Türleri\nAyıklama Ve İmha İşlemleri",
+          "D": "Dosya kavramı ve türlerini açıklar.\nDosyalama sistemlerini ve sürecini açıklar.\nHukuki belgeler ve hukuki dosyalama terimlerini açıklar.\nMesleki Program içerisindeki Dosyalama Ve Doküman Yönetim Sistemini kullanır.\nDosyaların arşivde saklanma koşullarını ve yasal süreleri açıklar."
+        },
+        {
+          "theme": "Evrak Tasnif İşlemleri",
+          "hours": "36",
+          "E": "Gelen evrak işlem süreci\nGelen evrakın dağıtım ve dolaşım süreci\nGelen evrak bilgisayarla ve elle kayıt kayıt yapma esasları\nGelen evrak kayıt defterlerinin kullanımı\nGiden evrak işlem süreci\nGiden evrakın dağıtım ve dolaşım süreci\nGiden evrak bilgisayarla ve elle kayıt kayıt yapma esasları\nGiden evrak kayıt",
+          "D": "Gelen evrak işlem sürecini açıklar.\nGelen evrakın dağıtım ve dolaşım sürecini açıklar.\nGelen evrak bilgisayarla ve elle kayıt kayıt yapma esaslarını açıklar."
+        },
+        {
+          "theme": "Tüzel Kişilerin Tapu İşlemleri",
+          "hours": "30",
+          "E": "Kanunla kurulmuş tüzel kişilerin tapu işlemleri\nTüzükle kurulmuş meslek odalarının tapu işlemleri\nAna sözleşme ile kurulmuş tüzel kişilerin tapu işlemleri",
+          "D": "Tapu Sicil Tüzüğü’ne ve ilgili yönetmeliklere uygun olarak kanunla kurulmuş tüzel kişilerin tapu işlemlerini yapar.\nTapu Sicil Tüzüğü’ne ve ilgili yönetmeliklere uygun olarak tüzükle kurulmuş tüzel kişilerin tapu işlemlerini yapar.\nTapu Sicil Tüzüğü’ne ve ilgili yönetmeliklere uygun olarak ana sözleşme ile kurulmuş tüzel kişilerin tapu işlemlerini yapar."
+        },
+        {
+          "theme": "Yabancıların Taşınmaz Mal Edinimi Tapu İşlemleri",
+          "hours": "30",
+          "E": "Yabancı uyruklu gerçek kişilerin taşınmaz mal edinimi tapu işlemleri\nYabancı uyruklu tüzel kişilerin ve yabancı sermayeli şirketlerin taşınmaz mal edinimi tapu işlemleri",
+          "D": "Tapu Sicil Tüzüğü’ne ve ilgili yönetmeliklere uygun olarak yabancı uyruklu gerçek kişilerin tapu işlemlerini yapar.\nTapu Sicil Tüzüğü’ne ve ilgili yönetmeliklere uygun olarak yabancı uyruklu tüzel kişilerin ve yabancı sermayeli şirketlerin tapu işlemlerini yapar."
+        },
+        {
+          "theme": "Tapu Kütüğü İşlemleri",
+          "hours": "30",
+          "E": "Şerh işlemi\nBeyan(belirtme) işlemi\nTescil işlemi\nTescil (tapu kaydı) hatalarının düzeltilmesi işlemi",
+          "D": "Tapu Sicil Tüzüğü’ne ve ilgili yönetmeliklere uygun olarak şerh işlemini yapar.\nTapu Sicil Tüzüğü’ne ve ilgili yönetmeliklere uygun olarak beyan(belirtme) işlemini yapar.\nTapu Sicil Tüzüğü’ne ve ilgili yönetmeliklere"
+        },
+        {
+          "theme": "Resmi İstemli Şerh İşlemleri",
+          "hours": "40",
+          "E": "Tacirin ticareti terk ettiğine dair şerh işlemi\nHarcamalara katılma payı şerh işlemi\nHenüz kesinleşmemiş ilam, \"Davalıdır.\" Şerh işlemi\nOrtaklığın giderilmesi (izale-i şüyu) şerhi işlemi\nKamulaştırma şerh işlemi",
+          "D": "Tapu Sicil Tüzüğü’ne, İcra ve İflas Kanunu’na uygun olarak tacirin ticareti terk ettiğine dair şerh işlemini yapar.\nTapu Sicil Tüzüğü’ne ve ilgili yönetmeliklere uygun olarak harcamalara katılma payı şerh işlemini yapar.\nTapu Sicil Tüzüğü’ne ve Medeni Kanun’a uygun olarak henüz kesinleşmemiş ilam,’davalıdır.’ şerh işlemini yapar."
+        },
+        {
+          "theme": "Belirtme (Beyanlar Hanesi) İşlemleri",
+          "hours": "56",
+          "E": "Yenileme belirtmesi\nİmarla ilgili belirtmeler\nİmar affı kanununa göre belirtme\nSulama ve toplulaştırma alanları için belirtme\nKültür ve tabiat varlıkları için belirtme\nAskeri yasak bölgeler ve güvenlik bölgeleri için belirtme\nTeferruatın yazımı\nDiğer müdürlük ile müşterek yapılan işlemin tescili",
+          "D": "Tapu Sicil Tüzüğü ve Kadastro Kanununa uygun olarak yenileme belirtmesi ile ilgili işlemlerini yapar.\nTapu Sicil Tüzüğü ve İmar Kanununa uygun olarak imarla ilgili belirtmeleri yapar. o İşlemler için gerekli belgeler yazılır.\nİmar Affı Kanunu’na uygun olarak belirtme işlemi yapar."
+        },
+        {
+          "theme": "Tahsis Suretiyle Tescil",
+          "hours": "40",
+          "E": "Tahsis suretiyle tescil\nİmar Kanunu uygulamasına göre tescil\nKöy yerleşim alanlarında tahsis suretiyle tescil\nToprak ve tarım reformu Kanunu’na göre tahsis suretiyle tescil\nİskân Kanunu'na göre tahsis suretiyle tescil\nAfet Kanunu'na göre tahsis suretiyle tescil",
+          "D": "Tapu Sicil Tüzüğü ve ilgili yönetmeliklere uygun olarak tahsis suretiyle tescil işlemini yapar.\nİmar Kanunu ve Tapu Sicil Tüzüğüne göre tahsis suretiyle tescil işlemini yapar.\nKöy Yerleşim Kanununa göre tahsis suretiyle tescil işlemini yapar.\nToprak ve Tarım Reformu Kanunu’na göre tahsis suretiyle tescil işlemini yapar."
+        },
+        {
+          "theme": "Resmi Kurumların Başvurusuyla İlgili Tapu Uygulamaları",
+          "hours": "56",
+          "E": "Vergi ve icra dairesinden gelen haciz istemi\nMahkemelerden gelen ihtiyati tedbir istemi\nİflas dairesinden gelen iflas istemi\nİcra tetkik merci hâkimliğinden gelen iflas anlaşması (konkordato) istemi\nBelediyelerden gelen yol harcamalarına katılma payı istemi\nİcra dairesinden gelen ipoteğin paraya çevrilmesi istemi\nİstemin reddi işlemi\nTereddüt edilen konu hakkında bölge müdürlüğüne görüş yazısı",
+          "D": "Tapu Sicil Tüzüğüne uygun olarak vergi dairesinden gelen haciz istemi ile ilgili işlemleri yapar.\nTapu Sicil Tüzüğüne uygun olarak mahkemelerden gelen ihtiyati tedbir istemi ile ilgili işlemleri yapar.\nTapu Sicil Tüzüğüne uygun olarak iflas dairesinden gelen iflas istemi ile ilgili işlemleri yapar.\nTapu Sicil Tüzüğüne uygun olarak icra tetkik merci hakimliğinden gelen iflas anlaşması (konkordato) istemi ile ilgili işlemleri yapar.\nTapu Sicil Tüzüğüne uygun olarak belediyelerden gelen yol harcamalarına katılma payı istemi ile ilgili işlemleri yapar."
+        }
+      ],
+      "hash": "3bab4e3672695807810af243065761342a710a792c0a9f30e4b77db85bdcf77a",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "MEDENİ HUKUK 9",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/harita.rar",
+      "units": [
+        {
+          "theme": "Medeni Hukuku Oluşturan Esaslar",
+          "hours": "40",
+          "E": "Medeni Hukukla ilgili temel kavramlar\nHak kavramları\nMedeni Kanun başlangıç hükümleri\nHukukun kaynakları",
+          "D": "Medeni hukukla ilgili temel kavramları açıklar.\nHak kavramlarını açıklar.\nMedeni Kanun’un başlangıç hükümlerini açıklar.\nHukukun kaynaklarını açıklar."
+        },
+        {
+          "theme": "Kişi ve Aile Hukuku",
+          "hours": "32",
+          "E": "Kişiler hukuku\nAile Hukuku",
+          "D": "Türk Medeni Kanunu’na göre kişiler hukukunu açıklar.\nTürk Medeni Kanunu’na göre aile hukukunu açıklar."
+        }
+      ],
+      "hash": "3a95e4eb97dbf304de5cea02359485eb5584822da213df4e8fdb97d318e90f70",
+      "formDate": "10.07.2025",
+      "grade": "9",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    }
+  ]
+}

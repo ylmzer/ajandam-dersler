@@ -1,0 +1,2099 @@
+{
+  "schema": 1,
+  "version": 1,
+  "area": "Motorlu Araçlar Teknolojisi",
+  "courses": [
+    {
+      "name": "ELEKTRİK MAKİNELERİ VE DÖNÜŞTÜRÜCÜLER 10_DBF 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/motorluarac.rar",
+      "units": [
+        {
+          "theme": "Dönüştürücüler",
+          "hours": "8",
+          "E": "Konvertörlerin Yapısı\nKonvertörlerin Çalışması\nKonvertör Kontrolleri\nİnvertörlerin Yapısı\nİnvertörlerin Çalışması\nİnvertörlerin Kontrolleri",
+          "D": "Konvertörlerin yapısını açıklar.\nKonvertörlerin çalışmasını açıklar.\nKonvertörlerin kontrollerini yapar.\nİnvertörlerin yapısını açıklar.\nİnvertörlerin çalışmasını açıklar.\nİnvertörlerin kontrollerini yapar."
+        },
+        {
+          "theme": "Doğru Akım Motorları",
+          "hours": "10",
+          "E": "Yapısı\nÇeşitleri 2.1. Seri Motorlar 2.2. Servo Motorlar 2.3. Step Motorlar\nÇalışması\nÖlçüm ve Kontrolleri",
+          "D": "Doğru akım motorlarının yapısını açıklar.\nDoğru akım motorlarının çeşitlerini sıralar.\nDoğru akım motorlarının çalışmasını açıklar.\nDoğru akım motorlarının kontrollerini yapar."
+        },
+        {
+          "theme": "Asenkron Motorlar",
+          "hours": "10",
+          "E": "Yapısı\nÇeşitleri\nÇalışması\nÖlçüm ve Kontrolleri",
+          "D": "Asenkron motorların yapısını açıklar.\nAsenkron motorların çeşitlerini sıralar.\nAsenkron motorların çalışmasını açıklar.\nAsenkron motorların kontrollerini yapar."
+        },
+        {
+          "theme": "Relüktans Motorlar",
+          "hours": "10",
+          "E": "Yapısı\nÇeşitleri\nÇalışması\nÖlçüm ve Kontrolleri",
+          "D": "Relüktans motorun yapısını açıklar.\nRelüktans motorun çeşitlerini sıralar.\nRelüktans motorun çalışmasını açıklar.\nRelüktans motorun kontrollerini yapar."
+        },
+        {
+          "theme": "Senkron Motorlar",
+          "hours": "10",
+          "E": "Yapısı\nÇeşitleri\nSenkron Motorlara Yol Verme\nÇalışması\nÖlçüm ve Kontrolleri",
+          "D": "Senkron motorların yapısını açıklar.\nSenkron motorun çeşitlerini sıralar.\nSenkron motora yol verme deneyi yapar.\nSenkron motorun çalışmasını açıklar.\nSenkron motorun kontrollerini yapar."
+        },
+        {
+          "theme": "Tekerlek İçi Motor",
+          "hours": "10",
+          "E": "Yapısı\nÇeşitleri\nÇalışması\nÖlçüm ve Kontrolleri",
+          "D": "Tekerlek içi motorun yapısını açıklar.\nTekerlek içi motorun çeşitlerini sıralar.\nTekerlek içi motorun çalışmasını açıklar.\nTekerlek içi motorun kontrollerini yapar."
+        },
+        {
+          "theme": "Senkron Jeneratörler",
+          "hours": "8",
+          "E": "Yapısı\nÇeşitleri\nÇalışması\nÖlçüm ve Kontrolleri",
+          "D": "Senkron jeneratörlerin yapısını açıklar.\nSenkron jeneratörlerin çalışmasını açıklar.\nSenkron jeneratörlerin çeşitlerini sıralar.\nSenkron jeneratörlerin kontrollerini yapar."
+        },
+        {
+          "theme": "Elektrik Makinelerinde Soğutma",
+          "hours": "6",
+          "E": "Görevleri\nÇeşitleri\nParçaları\nÇalışması\nKontrolleri",
+          "D": "Soğutma sisteminin görevlerini açıklar.\nSoğutma sisteminin çeşitlerini sıralar.\nSoğutma sisteminin parçalarını sıralar.\nSoğutma sisteminin çalışmasını açıklar.\nSoğutma sisteminin kontrollerini yapar."
+        }
+      ],
+      "hash": "e09bbb097cb36a58eba2e4ab9b3433e10d3e62a6886c1fe2fdbb172c31c1de2f",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "ELEKTRİKLİ ARAÇ TEKNOLOJİSİ ATÖLYESİ 10_DBF 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/motorluarac.rar",
+      "units": [
+        {
+          "theme": "Elektrikli ve Hibrit Araçlarda İş Güvenliği",
+          "hours": "20",
+          "E": "Servis Alanının Güvenliği\nKişisel Güvenlik Tedbirleri\nElektrikli ve Hibrit Aracın Emniyete Alınması",
+          "D": "Servis alanının güvenliğinin sağlar.\nKişisel koruyucu donanımlarını kullanır.\nElektrikli aracın emniyete alınmasını sağlar."
+        },
+        {
+          "theme": "Hibrit Araç Teknolojisine Giriş",
+          "hours": "40",
+          "E": "Hibrit araçların Yapısı 1.1 İçten Yanmalı Motor 1.2 Elektrik Makineleri 1.3 Bataryalar 1.4 Hibrit Yönetim Sistemi\nÇeşitleri 2.1. Seri Hibrit Paralel Hibrit 2.2. Seri ve Paralel(Karışık) Hibrit 2.3. Fişli (Plug-in) Hibrit\nÇalışması\nGüç Kontrol ünitesi",
+          "D": "Hibrit araçların yapısını açıklar.\nHibrit sistemlerin çeşitlerini açıklar."
+        },
+        {
+          "theme": "Hibrit Araçlarda Ateşleme Sistemleri",
+          "hours": "20",
+          "E": "Elektronik Kontrollü Ateşleme Sistemi\nAteşleme Sistemi Parçalarının Kontrolleri",
+          "D": "Elektronik kontrollü ateşleme sisteminin yapısını açıklar.\nElektronik kontrollü ateşleme sistemi parçalarının kontrolünü ve değişimini yapar."
+        },
+        {
+          "theme": "Hibrit Araçlarda Yakıt Enjeksiyon Sistemleri",
+          "hours": "20",
+          "E": "Anahtarsız Çalıştırma Sistemi\nMarş Devresi\nMarş Motoru elamanları",
+          "D": "Anahtarsız çalıştırma sisteminin kontrolünü ve parça değişimini yapar.\nMarş sisteminin elektrik tesisatının kontrolünü ve değişimini yapar.\nMarş motoru elamanlarının kontrolünü ve değişimini yapar."
+        },
+        {
+          "theme": "Hibrit Araçlarda Marş Sistemi",
+          "hours": "20",
+          "E": "Hibrit Araç Motor Yönetim Sistemi\nSensörler 2.1. Krank mili konum sensörü 2.2. Kam mili konum sensörü 2.3. Su sıcaklık sensörü 2.4. Hava sıcaklık sensörü 2.5. Hava akış ölçer 2.6. Vuruntu sensörü 2.7. Gaz kelebeği konum sensörü 2.8. Gaz pedalı konum sensörü 2.9. Manifold basınç sensörü 2.10. Oksijen sensörü 2.11. Hava yakıt oranı sensörü 2.12. Yağ basınç sensörü 2.13. Yağ seviye sensörü 2.14. Vakum Sensörü\nKumandalar 3.1. Gaz kelebeği 3.2. Enjektörler 3.3. Ateşleme Bobini 3.4. Elektrikli Su pompası 3.5. Akıllı supap zamanlama valfi 3.6. Kanister valfi\nElektronik Kontrol Ünitesi",
+          "D": "Hibrit araç motor yönetim sistemindeki sensörlerin kontrollerini ve değişimini yapar."
+        },
+        {
+          "theme": "Hibrit Araçlarda Motor Yönetim Sistemleri",
+          "hours": "40",
+          "E": "Elektrikli Araçların Gelişimi\nYapısı 2.1 Bataryalar 2.2 Dönüştürücüler 2.3 Elektrik Makineleri 2.4 Elektrikli Araç Yönetim Sistemleri 2.5 Besleme kabloları\nÇeşitleri\nÇalışması",
+          "D": "Elektrikli araçların gelişimini açıklar.\nElektrikli araçların çeşitlerini açıklar.\nElektrikli araçların çalışmasını açıklar.\nElektrikli araç yönetim sistemi elamanlarının kontrollerini ve değişimini yapar."
+        },
+        {
+          "theme": "Elektrikli Araç Teknolojisine Giriş",
+          "hours": "40",
+          "E": "Şarj Sistemi Elemanları\nŞarj sistemi Tesisatı\nSenkron Jeneratör Elamanları",
+          "D": "Elektrikli araç şarj sistemi elemanlarının kontrollerini ve değişimlerini yapar.\nŞarj sisteminin elektrik tesisatının kontrolünü ve değişimini yapar."
+        },
+        {
+          "theme": "Elektrikli Araçlarda Şarj Sistemi",
+          "hours": "20",
+          "E": "Gösterge paneli\nİmmobilizer sistemi\nUzaktan kumanda sistemi\nAlarm sistemi\nAirbag sistemi\nEmniyet kemeri\nAkıllı giriş sistemleri",
+          "D": "Gösterge panelinin kontrollerini ve değişimlerini yapar.\nImmobilizer sistem kontrollerini değişimlerini yapar.\nUzaktan kumanda sisteminin kontrollerini ve değişimlerini yapar.\nAlarm sisteminin kontrollerini ve değişimlerini yapar."
+        },
+        {
+          "theme": "Araç Gösterge ve Güvenlik Sistemleri",
+          "hours": "20",
+          "E": "Araç iklimlendirme sistemi\nElektrikli Klima kompresörü\niklimlendirme sistemi soğutucu akışkan devresi\nOtomatik iklimlendirme sistemi",
+          "D": "Araç iklimlendirme sisteminin yapısını ve çalışmasını açıklar.\nElektrikli klima kompresörünün kontrolünü ve değişimini yapar."
+        },
+        {
+          "theme": "Araç İklimlendirme Sistemleri",
+          "hours": "20",
+          "E": "Elektrikli Kalorifer sistemi\nHavalandırma sistemi\nİlave kalorifer sistemi",
+          "D": "Elektrikli araç kalorifer sistemi elamanlarının kontrollerini ve değişimlerini yapar.\nAraç havalandırma sistemi elamanlarının kontrollerini ve değişimlerini yapar.\nİlave kalorifer sisteminin elamanlarının kontrollerini ve değişimlerini yapar."
+        },
+        {
+          "theme": "Araç Isıtma ve Havalandırma Sistemleri",
+          "hours": "20",
+          "E": "Araç elektrik tesisatları\nAydınlatma devreleri\nFar Ayarı\nKornalar\nUyarı lambaları\nSigorta ve role kutuları",
+          "D": "Araç üstü elektrik tesisatı elamanlarının yapılarını açıklar."
+        },
+        {
+          "theme": "Aydınlatma ve Uyarı Sistemleri",
+          "hours": "20",
+          "E": "Araç haberleşme ağ sistemi\nHaberleşme ağ mimarileri 2.1 Veri yolu modeli 2.2 Yıldız modeli 2.3 Halka modeli\nHaberleşme ağı Çeşitleri 3.1 CAN haberleşme ağı 3.2 LIN haberleşme ağı 3.3 MOST haberleşme ağı 3.4 FLEXRAY haberleşme ağı",
+          "D": "Araç haberleşme ağ sistemlerinin yapısını açıklar.\nAraç haberleşme ağ mimarileri çeşitlerini açıklar.\nAraç haberleşme ağlarının kontrolünü yapar."
+        },
+        {
+          "theme": "Araç Haberleşme Ağları",
+          "hours": "20",
+          "E": "Diagnostik sistem\nDiagnostik cihazı ile arıza tespiti\nDiagnostik cihazı ile tanıtım\nHibrit ve Elektrikli araç batarya kapasite testi\nElektrik motorları kontrolleri\nSilindir kaçak testi",
+          "D": "Diagnostik cihazı ile elektronik sistemlerinin arıza tespitini yapar.\nDiagnostik cihaz ile elektronik kontrol ünitesindeki arızaların tespitini yapar."
+        },
+        {
+          "theme": "Araç Sistem Testleri",
+          "hours": "20",
+          "E": "Hibrit aracın içten yanmalı motorunun periyodik bakımı",
+          "D": "Hibrit aracın içten yanmalı motorunun periyodik bakımını yapar."
+        },
+        {
+          "theme": "Periyodik Bakım",
+          "hours": "20",
+          "E": "Periyodik Bakım",
+          "D": "Periyodik Bakım"
+        }
+      ],
+      "hash": "d31a1360b9b802679d4634b6be1fc166a9241b2bcaacc8f258ebed19aa946eb9",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "OTOMOTİV TEKNİK RESMİ (DAL ORTAK ERSİ) 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/motorluarac.rar",
+      "units": [
+        {
+          "theme": "Temel Çizimler",
+          "hours": "36",
+          "E": "Teknik Resme Giriş\nTemel Geometrik Çizimler\nGörünüş Çıkarma",
+          "D": "Teknik resim kurallarına göre yazı rakam ve doğruları çizer.\nTeknik resim kurallarına göre geometrik şekilleri çizer.\nTeknik resim kurallarına göre görünüşleri çizer."
+        },
+        {
+          "theme": "Perspektif ve Ölçülendirme",
+          "hours": "36",
+          "E": "Perspektifler\nÖlçülendirme",
+          "D": "Teknik resim kurallarına göre perspektif çizer.\nTeknik resim kurallarına göre ölçülendirme yapar."
+        }
+      ],
+      "hash": "5dd35483daf571056b46f44d9a18c474a6e16fdb6903526b4c9102aed41bc1be",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/OTOMOTİV TEKNİK RESMİ 10 (Motorlu Araçlar Teknolojisi).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "ARAÇLARDA HİDROLİK VE PNÖMATİK SİSTEMLER (DAL ORTAK DERS) 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/motorluarac.rar",
+      "units": [
+        {
+          "theme": "Hidrolik Prensipler",
+          "hours": "16",
+          "E": "Hidrolik\nHidrostatik Prensipler\nHidrodinamik Prensipler\nHidrolik Akışkanlar ve Yağlar\nHidrolik Devrede Kullanılan Semboller\nHidrolik Devreler",
+          "D": "Kütle, kuvvet ve basınç ile ilgili hesaplamaları yapar.\nHidrolik ile ilgili temel terimleri açıklanır.\nHidroliğin tanımı, endüstrideki yeri ve önemi açıklanır.\nHidrolik sistemlerin olumlu ve olumsuz yönleri açıklanır.\nHidrolikte kullanılan birimleri dönüştürmesi sağlanır.\nHidrostatik ile ilgili hesaplamaları yapar.\nHidrostatik prensipleri açıklanır.\nPascal kanunu ile ilgili hesapları yapması sağlanır.\nHidrodinamik ile ilgili hesaplamaları yapar.\nHidrodinamik prensipleri açıklanır.\nBernoulli prensibi ile ilgili hesapları yapması sağlanır.\nSüreklilik denklemi ile ilgili hesapları yapması sağlanır.\nHidrolik sistemlerde uygun hidrolik yağ seçimi yapar.\nHidrolik yağın görevleri ve yağlarda aranan özellikleri açıklanır.\nHidrolik yağ çeşitleri açıklanır.\nHidrolik yağı kullanım yerine uygun şekilde seçmesi sağlanır.\nHidrolik sembollerini seçip kullanır.\nHidrolik devre çiziminde kullanılan hatlar ve semboller açıklanır.\nHidrolik devre sembollerini okuması sağlanır.\nHidrolik devre sembollerini çizmesi sağlanır.\nBasit hidrolik devre çizer.\nHidrolik devre çeşitleri açıklanır.\nHidrolik devre üzerindeki hatlar ve devrelerin ana kısımları açıklanır.\nHidrolik devre çizimi yapması sağlanır."
+        },
+        {
+          "theme": "Hidrolik Sistemler",
+          "hours": "36",
+          "E": "Depolar ve donanım\nFiltreler\nHidrolik Pompalar\nHidrolik Motorlar\nValfler\nHidrolik Silindirler\nBorular ve Hortumlar\nHidrolik Akümülatör",
+          "D": "Hidrolik tank ve donanımını seçer.\nYağ depolarının tanımı, görevi ve sembolü açıklanır.\nHidrolik yağ deposu seçiminin doğru olarak yapması sağlanır.\nIsıtıcıların\nsoğutucuların görevi ve özellikleri açıklanır.\nDepo üzerinde bulunması gereken diğer avadanlıklar açıklanır.\nİş güvenliği kuralları açıklanır.\nHidrolik filtre ve donanımının seçimini yapar.\nFiltrelerin görevi, sembolü, çeşitleri ve yapısal özellikleri açıklanır.\nHidrolik sistemde kullanılan filtre ve filtre donanımlarını seçmesi sağlanır.\nHidrolik pompaları gerekli hesaplamaları yaparak seçer.\nHidrolik pompaların görevleri, sembolü ve çeşitleri açıklanır.\nPompaların çalışması açıklanır.\nPompalarda debinin tanımı ve hesaplanması açıklanır.\nPompalarda debinin hesaplanması sağlanır.\nHidrolik pompaların verim hesabını yapması sağlanır.\nHidrolik pompaların karşılaştırılması açıklanır.\nHidrolik pompa kullanım alanları açıklanır.\nHidrolik motorları gerekli hesaplamaları yaparak seçer.\nHidrolik motorların görevleri, çeşitleri ve sembolü açıklanır.\nHidrolik motor kullanım alanları açıklanır.\nHidrolik motorlarda döndürme momentinin hesaplanmasının yapılması sağlanır.\nHidrolik valflerin seçimini yapar.\nValflerin görevleri, çeşitleri ve sembolü açıklanır.\nYön kontrol valflerinin sembollerinin çizmesi sağlanır.\nBasınç kontrol valflerini sembollerinin çizmesi sağlanır.\nAkış kontrol valflerini sembollerinin çizmesi sağlanır.\nHidrolik silindirleri gerekli hesaplamaları yaparak seçer.\nHidrolik silindirlerin görevleri, çeşitleri ve sembolü açıklanır.\nHidrolik silindirler ile ilgili hesaplamaları yapması sağlanır.\nHidrolik silindirlerin kullanım alanları açıklanır."
+        },
+        {
+          "theme": "Pnömatik Sistemler",
+          "hours": "20",
+          "E": "Pnömatik Prensipler\nPnömatik Silindirler\nPnömatik Motorlar\nPnömatik Valfler\nPnömatik Devreler\nPnömatik Devrelerin Bakımı",
+          "D": "Havanın hazırlanmasında kullanılan devre elemanlarının kontrol ve hesaplarını yapar.\nPnömatiğin tanımı ve temel prensipleri açıklanır.\nPnömatik sistemlerin endüstrideki yeri ve kullanım alanları açıklanır.\nPnömatik sistemlerin olumlu ve olumsuz yönleri açıklanır.\nHidrolik ve pnömatik sistemlerini karşılaştırması açıklanır.\nPnömatik devrelerin ana kısımları açıklanır.\nHavanın hazırlanması açıklanır.\nBoyle\nMariotte kanunu ile ilgili hesaplamaların yapılması sağlanır.\nGay-Lussac kanunu ile ilgili hesaplamaların yapılması sağlanır.\nHavanın nem miktarını hesaplaması sağlanır.\nPnömatik silindirleri gerekli hesaplamaları yaparak seçer\nPnömatik silindirlerin görevleri, çeşitleri ve simgesi açıklanır.\nPnömatik silindirlerde kuvvet iletiminin hesaplanması açıklanır.\nPnömatik silindirlerde oluşan kuvvetlerin hesaplaması sağlanır.\nPnömatik motorları gerekli hesaplamaları yaparak seçer\nPnömatik motorların görevleri açıklanır.\nPnömatik motorların çeşitleri açıklanır.\nYapılacak işe uygun olarak pnömatik motor seçimi yapması sağlanır.\nPnömatik valflerin seçimini yapar.\nValflerin görevleri, çeşitleri ve sembolü açıklanır.\nYön kontrol valflerini sembollerle çizerek göstermesi sağlanır.\nBasınç kontrol valflerini sembollerle çizerek göstermesi sağlanır.\nAkış kontrol valflerini sembollerle çizerek göstermesi sağlanır.\nPnömatik devre çizer.\nPnömatik devre çeşitleri açıklanır.\nPnömatik devre üzerindeki hatlar ve devrelerin ana kısımları açıklanır.\nPnömatik devre elemanlarının belirlenmesi açıklanır.\nPnömatik devre çizimi yapması sağlanır.\nPnömatik devrelerin bakımını yapar.\nPnömatik devrelerin bakımı açıklanır.\nPnömatik devrelerin bakım zamanları açıklanır.\nHidrolik ve pnömatik devre bakımlarını yapması sağlanır."
+        }
+      ],
+      "hash": "e6ddfdb9e05f5effedd4686723c6a77a459a314d835dfcd97617e0e98232599c",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "İŞ MAKİNALARI TEKNOLOJİSİ ATÖLYESİ 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/motorluarac.rar",
+      "units": [
+        {
+          "theme": "Aydınlatma ve Uyarı Sistemleri",
+          "hours": "30",
+          "E": "Araç Elektrik",
+          "D": "Araç üstü elektrik tesisatları elamanlarının yapılarını açıklar"
+        },
+        {
+          "theme": "Marş Sistemi",
+          "hours": "30",
+          "E": "Marş Sistemi\nMarş Devresi\nMarş Motoru elamanları",
+          "D": "Kontak anahtarının kontrolünü ve değişimini"
+        },
+        {
+          "theme": "Şarj Sistemi",
+          "hours": "30",
+          "E": "Şarj Sistemi Elamanları\nŞarj sistemi elektrik devresi\nAlternatör Elamanları",
+          "D": "Şarj sistemi elamanlarının kontrollerini ve"
+        },
+        {
+          "theme": "Araç İklimlendirme Sistemleri",
+          "hours": "20",
+          "E": "Araç klima sistemi\nKlima kompresörü\nKlima sistemi soğutucu akışkan devresi\nOtomatik klima sistemi",
+          "D": "Araç iklimlendirme sistemi kontrollerini ve"
+        },
+        {
+          "theme": "Araç Isıtma ve Havalandırma Sistemleri",
+          "hours": "20",
+          "E": "Kalorifer sistemi\nHavalandırma sistemi\nİlave kalorifer sistemi",
+          "D": "Elektrikli araç kalorifer sistemi elamanlarının"
+        },
+        {
+          "theme": "Araç Gösterge ve Güvenlik Sistemleri",
+          "hours": "30",
+          "E": "Gösterge paneli\nImmobilizer sistemi\nUzaktan kumanda sistemi\nAlarm sistemi\nAirbag sistemi\nEmniyet kemeri\nAkıllı giriş sistemleri",
+          "D": "Gösterge panelinin kontrollerini ve"
+        },
+        {
+          "theme": "İş Makineleri Seçimi",
+          "hours": "20",
+          "E": "İş ve inşaat makineleri\nEndüstriyel makineleri\nYol ve asfalt makineleri",
+          "D": "İş ve inşaat çalışmalarında yapılacak işe uygun"
+        },
+        {
+          "theme": "İş Makineleri Elektronik Kontrol Sistemleri",
+          "hours": "40",
+          "E": "Müşirler\nSensörler\nSelenoidler\nUygulayıcılar (Aktuvatörler)\nEcu (Elektronik Kontrol Üniteleri)\nMcu (Makine Kontrol Ünitesini)\nCan-Bus (Merkezi Veri Hattını)",
+          "D": "İş makinesi üzerindeki müşirlerin kontrolünü ve değişimini yapar.\nİş makinesi üzerindeki algılayıcıların (sensörleri) kontrolünü ve değişimini yapar.\nİş makinesi üzerindeki selenoidlerin kontrolünü ve değişimini yapar.\nİş makinesi üzerindeki uygulayıcıların (aktuvatörlerin) kontrolünü ve değişimini yapar.\nElektronik kontrol ünitesinin (ECU) kontrolünü ve değişimini yapar."
+        },
+        {
+          "theme": "Dizel Yakıt Besleme Sistemi",
+          "hours": "20",
+          "E": "Yakıt sistemi elemanlarını kontrol eder.\nYakıt borularını ve deposunu kontrol eder.\nYakıt besleme pompasını kontrol eder.\nYakıt filtrelerinin kontrollerini ve değişimini yapar.",
+          "D": "Dizel yakıt sistemi elemanlarının kontrolünü ve değişimini yapar.\nYakıt borularını ve deposunun kontrolünü ve değişimini yapar.\nYakıt besleme pompasının kontrolünü ve değişimini yapar."
+        },
+        {
+          "theme": "Sıra Tipi Dizel Yakıt Enjeksiyon Pompaları",
+          "hours": "20",
+          "E": "Sıra tipi yakıt enjeksiyon pompasının bakım ve onarımını yapar.\nSıra tip yakıt enjeksiyon pompası regülatör ve avans sisteminin bakım ve onarımını yapar.",
+          "D": "Sıra tipi yakıt enjeksiyon pompasının bakımını ve onarımını yapar.\nSıra tip yakıt enjeksiyon pompası regülatör ve avans sistemi elemanlarının değişimini yapar."
+        },
+        {
+          "theme": "Distribütör Tipi Dizel Yakıt Enjeksiyon Pompaları",
+          "hours": "30",
+          "E": "DPA tip pompanın bakım ve onarımını yapar.\nEP/VE tip pompanın bakım ve onarımını yapar.\nDPS tip pompanın bakım ve onarımını yapar.",
+          "D": "DPA tip pompanın bakımını ve onarımını yapar.\nDPS tip pompanın bakımını ve onarımını yapar\nEP/VE tip pompanın bakımını ve onarımını yapar."
+        },
+        {
+          "theme": "Dizel Motorları Yakıt Enjeksiyon Sistemi",
+          "hours": "20",
+          "E": "Hidrolik enjektörlerin kontrollerini ve ayarlarını yapar.\nDizel yakıt sisteminin havasını alır.\nIsıtma bujisini kontrol eder.\nAşırı doldurma ve intercooler sistemlerinin kontrollerini yapar.",
+          "D": "Hidrolik enjektörlerin kontrollerini ve ayarlarını yapar.\nDizel yakıt sisteminin havasını alır."
+        },
+        {
+          "theme": "Elektronik Kontrollü Dizel Yakıt Sistemleri",
+          "hours": "50",
+          "E": "Selenoid valfli pompa- enjektörlerin kontrollerini ve onarımını yapar.\nDizel motor yönetim sistemi 2.1 Sensörler 2.2 Kumandalar 2.3 Elektronik Kontrol Ünitesi\nCommon rail dizel enjeksiyon sisteminin kontrollerini ve onarımını yapar.\nDizel emisyon kontrol sistemlerinin kontrollerini ve onarımını yapar.",
+          "D": "Selenoid valfli pompa-enjektörlerin kontrollerini ve onarımını yapar.\nDizel motor yönetim sistemindeki sensörlerin, kumandaların ve elektronik kontrol ünitesinin kontrolünü ve değişimini yapar."
+        }
+      ],
+      "hash": "2a7d09e43b403feaf8c16220fb46b1ff5f351e985524810389867eaa05c70ac8",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "OTOMOTİV BOYA TEKNOLOJİSİ_DBF 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/motorluarac.rar",
+      "units": [
+        {
+          "theme": "Yüzey Hazırlama Malzeme ve Ekipmanları",
+          "hours": "32",
+          "E": "Zımparalar\nZımpara Makineleri\nPolyester Macunlar\nKontrol Toz Boyalar Görevleri Ve Kullanım Alanları\nİnfraret Isıtıcılar",
+          "D": "Zımparaların görevlerini, çeşitlerini ve kullanırken dikkat edilecek hususları açıklar.\nAraç parçasının uygun şekilde zımparalanmasını yapar."
+        },
+        {
+          "theme": "Kompresörler",
+          "hours": "10",
+          "E": "Kompresörler Hava Hortum Ve Bağlantıları\nKompresör Ayarları",
+          "D": "Kompresörlerin görevi,yapısı ve özelliklerini açıklar.\nKompresörü çalıştırıp ayarlarını yapar."
+        },
+        {
+          "theme": "Boyalar ve Boya uygulama Ekipmanları",
+          "hours": "30",
+          "E": "Boyalar\nBoya (Sprey) Tabancaları\nAstar Kabinleri\nBoyama Ve Kurutma Kabinleri\nTabanca Yıkama Makineleri",
+          "D": "Boyanın tanımını, çeşitlerini ve özelliklerini açıklar.\nBoya tabancalarının pistole, boya miktar ve basınç ayarlarını yapar.\nAstar kabinlerinin görevini, çalışmasını, çeşitlerini ve yapısını açıklar.\nBoyama ve kurutma kabinlerinin boyama ve kurutma ayarlarını yapar.\nTabanca yıkama makinesi kullanarak tabanca temizliği yapar."
+        }
+      ],
+      "hash": "cbc04c76051537b53126c89d7ea9971e2b93d18edc39c3f2aeddac88036acd06",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "OTOMOTİV TEMEL BOYA ATÖLYESİ_10_DBF 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/motorluarac.rar",
+      "units": [
+        {
+          "theme": "Atölye Düzeni ve Güvenliği",
+          "hours": "20",
+          "E": "Boya Atölyesinin Düzeni\nBoya Atölyesinde İş Sağlığı ve Güvenliği\nOnarım Öncesi Yapılması Gereken Hazırlıklar\nTehlikeli ve Zararlı Atıkları",
+          "D": "Boya atölyesinde çalışma yerini, alet ve donanımlarını hazırlar.\nİş sağlığı ve güvenliği ekipmanlarını hazırlar\nBoyanacak parçayı hazırlar.\nTehlikeli atıkların depolanma alanlarını hazırlar."
+        },
+        {
+          "theme": "Yüzey Hazırlama",
+          "hours": "40",
+          "E": "Sac/Çelik/Galvaniz/ Alüminyum Yüzey Hazırlama\nKatoforezli Yüzeyleri Hazırlama\nPlastik Yüzeyleri Hazırlama\nEski Boyalı Yüzeyleri Hazırlama",
+          "D": "Metal yüzeyli otomobil parçasını hazırlar.\nKataforezli otomobil parçasını hazırlar.\nPlastik yüzeyli otomobil parçasını hazırlar.\nEski boyalı otomobil parçasını hazırlar."
+        },
+        {
+          "theme": "Yüzey Dolgu İşlemleri",
+          "hours": "70",
+          "E": "Sac/Çelik/Galvaniz /Alüminyum Yüzeye Macun Uygulaması\nPlastik Yüzeylere Macun Uygulaması\nEski Boyalı Yüzeye Macun Uygulaması",
+          "D": "Metal yüzeyli otomobil parçasının dolgu işlemlerini yapar.\nPlastik yüzeyli otomobil parçasının dolgu işlemlerini yapar.\nEski boya yüzeyli otomobil parçasının dolgu işlemlerini yapar."
+        },
+        {
+          "theme": "Astar Boyaya Hazırlık",
+          "hours": "60",
+          "E": "Maskeleme İşlemleri\nKompresörün Ayar Ve Kontrolleri\nAstar boya yapılacak yüzeyin uygulama için hazırlaması\nBoya Tabancası Ayar, Kontrolleri ve Temizlenmesi",
+          "D": "Maskeleme yapar.\nKompresörü Boyama işlemleri için hazırlar.\nAstar boya yapılacak yüzeyi uygulama için hazırlar.\nBoya tabancasını boyama işlemleri için hazırlar."
+        },
+        {
+          "theme": "Boya Ortamı Hazırlığı",
+          "hours": "40",
+          "E": "Astar Boya Kabinlerinin Hazırlığı\nBoya Kurutma Kabinlerinin (Fırın) Hazırlığı",
+          "D": "Astar boya kabinini boyama işlemleri için hazırlar.\nBoya kurutma kabinini boyalı parçanın kurutulması için hazırlar"
+        },
+        {
+          "theme": "Astar Boya Uygulamaları",
+          "hours": "70",
+          "E": "Astar Boya Uygulaması\nEski Boyalı Yüzeye Astar Uygulaması\nPlastik Parça Üzerine Astar Boya Uygulaması\nRapid Macun Uygulaması",
+          "D": "Araç parçalarına astar boya uygulaması yapar\nEski boyalı araç parçasına astar boya uygulaması yapar.\nPlastik araç parçasına astar boya uygulaması yapar.\nAstar boyalı parçaya rapit macun uygulaması yapar."
+        },
+        {
+          "theme": "Son kat akrilik boya uygulamaları",
+          "hours": "60",
+          "E": "Son Kat Akrilik Boyaya Hazırlık İşlemleri\nSon Kat Akrilik Boya Uygulaması",
+          "D": "Astar boyalı araç parçasını son kat boyaya hazırlar.\nSon kat Akrilik boya uygulaması yapar."
+        }
+      ],
+      "hash": "92b671ba1e926e7dc5391dd5291ea6b5e1cf9a0c75df92c70d9e8f9b04affce2",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "OTOMOTİV_ELEKTROMEKANİK_ATÖLYESİ_10_DBF 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/motorluarac.rar",
+      "units": [
+        {
+          "theme": "Aydınlatma ve Uyarı Sistemleri",
+          "hours": "30",
+          "E": "Araç Elektrik Tesisatları\nAydınlatma Devreleri\nFar Ayarı\nKornalar\nUyarı Lambaları\nSigorta ve Role Kutuları",
+          "D": "Araç üstü elektrik tesisatları elamanlarının yapılarını açıklar\nAraç Aydınlatma sistemi lambalarının kontrolünü ve değişimini yapar.\nAraçlarda kullanılan farların kontrolünü ve ayarını yapar."
+        },
+        {
+          "theme": "Marş Sistemi",
+          "hours": "30",
+          "E": "Marş Sistemi\nMarş Devresi\nMarş Motoru elamanları",
+          "D": "Kontak anahtarının kontrolünü ve değişimini yapar.\nMarş sisteminin elektrik tesisatının kontrolünü ve değişimini yapar."
+        },
+        {
+          "theme": "Şarj Sistemi",
+          "hours": "30",
+          "E": "Şarj Sistemi Elamanları\nŞarj sistemi elektrik devresi\nAlternatör Elamanları",
+          "D": "Şarj sistemi elamanlarının kontrollerini ve değişimlerini yapar.\nŞarj sisteminin elektrik tesisatının kontrolünü ve değişimini yapar.\nAlternatör elamanlarının kontrolünü ve değişimlerini yapar."
+        },
+        {
+          "theme": "Benzinli Motorlarda Ateşleme Sistemleri",
+          "hours": "30",
+          "E": "Klasik ateşleme sistemleri\nElektronik Ateşleme sistemleri 2.1 Platin kumandalı elektronik ateşleme sistemi 2.2 Endüktif vericili elektronik ateşleme sistemleri 2.3 Hall etkisi kumandalı elektronik ateşleme sistemleri 2.4 Distribütörsüz eş silindir elektronik ateşleme sistemi 2.5 Distribütörsüz müstakil ateşleme sistemi",
+          "D": "Klasik ateşleme sistemi elemanlarının ayarlarını ve değişimlerini yapar.\nPlatinin sentil ile ayarının yapılması sağlanır.\nBuji tırnak aralığının sentil ile ayarının yapılması sağlanır.\nAvans ayarının avans tabancası ile ayarının yapılması sağlanır.\nAteşleme sistemi tesisatının avometre ile elektriksel kontrolünün yapılmasını sağlar.\nAteşleme bobininin avometre ile elektriksel kontrollerinin yapılması sağlanır.\nYüksek gerilim kablolarının avometre ile kontrollerinin yapılması sağlanır.\nElektronik ateşleme sistemleri elemanlarının kontrollerini ve değişimlerini yapar."
+        },
+        {
+          "theme": "Benzinli Motorlarda Yakıt Sistemleri",
+          "hours": "30",
+          "E": "Karbüratörlü yakıt sistemi 1.1 Ayarları 1.2 Kontrolleri\nEnjeksiyonlu yakıt sistemleri 2.1 Tek nokta enjeksiyon sistemi 2.1 Çok nokta enjeksiyon sistemi 2.3 Direkt enjeksiyon sistemi",
+          "D": "Karbüratörlü yakıt sisteminin kontrollerini ve ayarlarını yapar.\nEnjeksiyonlu yakıt sistemi parçalarının kontrollerini ve değişimlerini yapar.\nTek nokta enjeksiyon sisteminin genel yapısı açıklanır.\nTek nokta enjeksiyon sisteminin elektriksel"
+        },
+        {
+          "theme": "Benzinli Motor Yönetim Sistemleri",
+          "hours": "40",
+          "E": "Gösterge paneli\nImmobilizer sistemi\nUzaktan kumanda sistemi\nAlarm sistemi\nAirbag sistemi\nEmniyet kemeri\nAkıllı giriş sistemleri",
+          "D": "Gösterge panelinin kontrollerini ve değişimlerini yapar.\nImmobilizer sistemi ünitelerinin kontrollerini değişimlerini yapar.\nUzaktan kumanda sistemi ünitelerinin kontrollerini ve değişimlerini yapar.\nAlarm sisteminin ünitelerinin kontrollerini ve değişimlerini yapar.\nAirbag (Hava yastıkları) sisteminin kontrollerini ve değişimlerini yapar."
+        },
+        {
+          "theme": "Araç Gösterge ve Güvenlik Sistemleri",
+          "hours": "30",
+          "E": "Araç klima sistemi\nKlima kompresörü\nKlima sistemi soğutucu akışkan devresi\nOtomatik klima sistemi",
+          "D": "Araç iklimlendirme sistemi tesisatı kontrollerini ve değişimini yapar.\nKlima kompresörünün kontrolünü ve değişimini yapar.\nKlima sistemi soğutucu akışkan devresi elemanlarının kontrollerini ve değişimlerini yapar."
+        },
+        {
+          "theme": "Araç İklimlendirme Sistemleri",
+          "hours": "20",
+          "E": "Kalorifer sistemi\nHavalandırma sistemi\nİlave kalorifer sistemi",
+          "D": "Elektrikli araç kalorifer sistemi elamanlarının kontrollerini ve değişimlerini yapar.\nAraç havalandırma sistemi elamanlarının kontrollerini ve değişimlerini yapar.\nİlave kalorifer sistemi elemanlarının kontrollerini ve değişimlerini yapar."
+        },
+        {
+          "theme": "Araç Isıtma ve Havalandırma Sistemleri",
+          "hours": "20",
+          "E": "Araç haberleşme ağ sistemi\nHaberleşme ağ mimarileri 2.1 Veri yolu modeli 2.2 Yıldız modeli 2.3 Halka modeli\nHaberleşme ağı çeşitleri 3.1 CAN haberleşme ağı 3.2 LIN haberleşme ağı 3.3 MOST haberleşme ağı 3.4 FLEXRAY haberleşme ağı",
+          "D": "Araç haberleşme ağ sistemlerinin yapısını açıklar.\nAraç haberleşme ağ mimarileri çeşitlerini açıklar.\nAraç haberleşme ağlarının kontrol ve arıza tespitini yapar."
+        },
+        {
+          "theme": "Araç Haberleşme Ağları",
+          "hours": "20",
+          "E": "Diagnostik sistem\nDiagnostik cihazı ile arıza tespiti\nDiagnostik cihazı ile tanıtım\nSilindir kaçak testi\nKompresyon testi\nVakum testi",
+          "D": "Diagnostik cihazı bağlantı ve tanıtımını yapar.\nDiagnostik cihaz ile elektronik kontrol ünitesindeki arızaların tespitini yapar."
+        },
+        {
+          "theme": "Araç Sistem Testleri",
+          "hours": "30",
+          "E": "Benzinli içten yanmalı motorunun periyodik bakımı\nYakıt sistemin periyodik bakımı\nŞarj sisteminin periyodik bakımı\nKlima sisteminin periyodik bakımı\nKalorifer sistemi ve havalandırmanın periyodik bakımı\nAydınlatma sistemi bakımı",
+          "D": "Benzinli içten yanmalı motorunun periyodik bakımını yapar.\nYakıt sisteminin periyodik bakımını yapar.\nŞarj sisteminin periyodik bakımını yapar.\nKlima sisteminin periyodik bakımını yapar.\nKalorifer sisteminin periyodik bakımını yapar."
+        },
+        {
+          "theme": "Periyodik Bakım",
+          "hours": "40",
+          "E": "Periyodik Bakım",
+          "D": "Periyodik Bakım"
+        }
+      ],
+      "hash": "6e79e6e878475006959ae974c54ab8be12bbc6d7adb92c8a1f403eda7700ecdc",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "OTOMOTİV GÖVDE KAYNAK ATÖLYESİ 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/motorluarac.rar",
+      "units": [
+        {
+          "theme": "Atölye Düzeni ve Güvenliği",
+          "hours": "20",
+          "E": "Gövde atölyesinde düzen\nGövde atölyesinde iş sağlığı ve güvenliği\nOnarım öncesi yapılması gereken hazırlıklar\nTehlikeli ve zararlı atıkların geçici depolaması",
+          "D": "Gövde atölyesinde çalışma yerini, alet ve donanımlarını hazırlar.\nİş sağlığı ve güvenliği ekipmanlarını hazırlar\nOnarım yapılacak parçayı hazırlar.\nTehlikeli atıkların depolanma alanlarını hazırlar."
+        },
+        {
+          "theme": "Temel Kaynak",
+          "hours": "80",
+          "E": "Oksi-gaz kaynağı\nTelli kaynak uygulamaları\nKenet (büküntü) kaynağı\nKüt ek kaynağı\nBindirme kaynağı\nElektrik ark kaynağı\nYatayda sol dikiş çekme\nElektrik ark kaynağı ile yatayda küt ek kaynak",
+          "D": "1-Oksi-gaz kaynağı ile yatayda telsiz dikiş çeker"
+        },
+        {
+          "theme": "Punta Kaynağı",
+          "hours": "50",
+          "E": "Punta kaynağı\nPunta kaynağı ile montaj\nDikiş kaynağı",
+          "D": "1-Elektrik direnç kaynağı ile punta kaynağı yapar"
+        },
+        {
+          "theme": "Lehimleme ve Perçinleme",
+          "hours": "50",
+          "E": "Yumuşak lehimle\nYumuşak lehimle sızdırmazlık sağlama\nSert lehim\nFlanşa lehimleme\nAkışkan borulara sert lehim yapma\nPerçinle birleştirme\nŞişirmeli perçinler",
+          "D": "1-Yumuşak lehimleme yapar"
+        },
+        {
+          "theme": "Gazaltı Kaynağı",
+          "hours": "60",
+          "E": "Gazaltı kaynağı\nGazaltı kaynağı ile sol kaynak\nGazaltı kaynağı ile yatayda küt ek kaynak\nGazaltı kaynağı ile dikeyde küt ek kaynak\nGazaltı kaynağı ile köşe kaynağı\nGazaltı kaynağı ile tavan küt ek kaynağı\nGazaltı kaynağı ile alüminyum kaynağı\nGazaltı kaynağı ile tapa kaynağı",
+          "D": "1-Gazaltı kaynağı ile sağ kaynak yapar"
+        },
+        {
+          "theme": "Otomotiv Sac Şekillendirme",
+          "hours": "50",
+          "E": "Otomotiv saclarında bükme teknikleri\nOtomotiv saclarında doğrultma teknikleri\nOtomotiv saclarında çukurlaştırma teknikleri\nOtomotiv saclarında çıkıntı giderme teknikleri\nOtomotiv saclarında düzeltme teknikleri",
+          "D": "1-Otomotiv saclarında bükme işlemi yapar"
+        },
+        {
+          "theme": "Sac Malzemelerden İmalat",
+          "hours": "50",
+          "E": "Kutu yapma teknikleri\nBoru dirsek ve T yapma teknikleri\nKoni piramit yapma teknikleri\nProfilden basit imalatlar yapma teknikleri",
+          "D": "1-Kutu yapar"
+        }
+      ],
+      "hash": "2fc3e4ee46ae30d2bc3d25ff090257cb262cea2d3d25a81c932991cca7b0612c",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/OTOMOTİV GÖVDE KAYNAK ATÖLYESİ 10 (Motorlu Araçlar Teknolojisi).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "OTOMOTİV GÖVDE TEKNOLOJİSİ 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/motorluarac.rar",
+      "units": [
+        {
+          "theme": "Kaynak Ekipmanları",
+          "hours": "36",
+          "E": "Oksi-Gaz Kaynağı ve kullanılan avadanlıklar\nElektrik ark kaynağı Kaynağı ve kullanılan avadanlıklar\nPunta (elektrik direnç) kaynağı ve kullanılan avadanlıklar\nGaz altı kaynak makinası ve kullanılan avadanlıklar\nLehimleme ve kullanılan avadanlıklar",
+          "D": "Oksi-gaz kaynağının ve kullanılan avadanlıkların görevlerini ve özelliklerini açıklar.\nElektrik ark kaynak makinalarının ve kullanılan avadanlıkların görevlerini ve özelliklerini açıklar.\nPunta (elektrik direnç) kaynak makinalarının ve kullanılan avadanlıkların görevlerini ve özelliklerini açıklar.\nGazaltı kaynak makinalarının ve kullanılan avadanlıkların görevlerini açıklar.\nLehimlemede kullanılan avadanlıkların görevlerini açıklar."
+        },
+        {
+          "theme": "Pnömatik Ekipmanlar",
+          "hours": "10",
+          "E": "Hava şartlandırıcısı\nPnömatik karoseri testeresi\nPnömatik punta çürütme cihazı\nPunta çürütme frezesi ve uçları\nPnömatik cam sökme cihazı\nPnömatik avuç taşlama\nPnömatik el matkabı\nPnömatik keski\nPnömatik perçin tabancası\nPnömatik şeritli zımpara makinesi\nPnömatik havşa açma makinesi\nVakumlu pnömatik göçük çektirme makinesi",
+          "D": "Hava Ģartlandırıcısının görevini ve yapısını açıklar.\nPnömatik karoseri testeresinin görevini ve yapısını açıklar.\nPnömatik punta çürütme cihazı görevini ve yapısını açıklar.\nPunta çürütme frezesi ve uçları görevini ve yapısını açıklar.\nPnömatik cam sökme cihazının görevini ve yapısını açıklar.\nPnömatik avuç taĢlamanın görevini ve yapısını açıklar.\nPnömatik breyizin görevini ve yapısını açıklar.\nPnömatik keskinin görevini ve yapısını açıklar.\nPnömatik perçin tabancasının görevini ve yapısını açıklar.\nPnömatik Ģeritli zımpara makinesi görevini ve yapısını açıklar.\nPnömatik havĢa açma makinesinin görevi ve yapısını açıklar.\nVakumlu pnömatik göçük çektirmesinin görevini ve yapısını açıklar."
+        },
+        {
+          "theme": "Elektrikli Ekipmanlar",
+          "hours": "12",
+          "E": "Spiral taşlama\nEl bireyizi,\nMatkap tezgahı,\nZımpara taşı tezgâhı\nSac kesme makinesi(giyotin)\nDöner testere\nZımpara makineleri,\nKuru zımpara toz emiş sistemi\nBoyayı bozmadan göçük düzeltme seti\nPlastik kaynak makinesi\nPlastik tampon tamir seti\nSıcak hava üfleyicisi (fön)\nPlazma kesme cihazı\nİndüksiyon ısıtma cihazı\nManyetik tutucu\nSpot hızlı çektirme cihazı,\nAraç kaldırma liftleri\nMakaslı lift\nDökme mum tabancası\nŞarjlı macun sıkma cihazı",
+          "D": "Spiral taĢlamanın görevini ve yapısını açıklar.\nEl bireyizinin görevini ve yapısını açıklar.\nMatkap tezgâhının görevini ve yapısını açıklar.\nZımpara TaĢı Tezgâhının görevini ve yapısını açıklar.\nSac kesme makinesinin (Giyotin) görevini ve yapısını açıklar.\nDöner testerenin görevini ve yapısını açıklar.\nZımpara makinelerinin görevini ve yapısını açıklar.\nKuru zımpara toz emiĢ sisteminin görevini ve yapısını açıklar.\nBoyayı bozmadan göçük düzeltme seti görevini ve yapısını açıklar.\nPlastik kaynak makinesinin görevini ve yapısını açıklar.\nPlastik tampon tamir setinin görevini ve yapısını açıklar.\nSıcak hava üfleyicisinin (Fön) görevini ve yapısını açıklar.\nPlazma kesme cihazının görevini ve yapısını açıklar.\nĠndüksiyon ısıtma cihazının görevini ve yapısını açıklar.\nManyetik tutucunun görevini ve yapısını açıklar.\nSpot hızlı çektirme cihazının görevini ve yapısını açıklar.\nAraç kaldırma liftlerinin görevini ve yapısını"
+        },
+        {
+          "theme": "Hidrolik Ekipmanlar",
+          "hours": "6",
+          "E": "Bilgisayarlı şasi ölçüm sistemi ve avadanlıkları\nSeyyar üniversal şasi, gövde düzeltme tezgâhı ve avadanlıkları\nŞişe kriko\nİtme pistonu\nArabalı kriko",
+          "D": "Bilgisayarlı Ģasi ölçüm sisteminin ve avadanlıklarının görevini ve yapısını açıklar.\nSeyyar üniversal Ģasi ve gövde düzeltme tezgâhının ve avadanlıklarının görevini ve yapısını açıklar.\nġiĢe krikonun görevini ve yapısını açıklar.\nĠtme pistonunun görevini ve yapısını açıklar.\nArabalı krikonun görevini ve yapısını açıklar."
+        },
+        {
+          "theme": "Gövde El Aletleri",
+          "hours": "8",
+          "E": "Boru bükme makinesi\nCam değiştirme ve sökme ve aksesuarları seti\nÇektirme tertibatı ve aksesuarları seti\nÇok yönlü mengene çektirme\nDelik açma ve kenet yapma pensesi\nKapı sacı bükme pensesi\nSac kesme makinesi\nSac kıvırma (caka) tezgâhı\nSilindir kıvırma makinesi\nPerçin tabancası\nMarkalama aletleri\nDoğrultma takımlar\nKaportacı çekiçleri,",
+          "D": "Boru bükme makinesinin görevini ve yapısını açıklar.\nCam değiĢtirme ve sökme setinin ve aksesuarlarının görevini ve yapısını açıklar.\nÇektirme tertibatı setinin ve aksesuarlarının görevini ve yapısını açıklar.\nÇok yönlü mengene çektirmesinin görevini ve yapısını açıklar.\nDelik açma ve kenet yapma pensesinin görevini ve yapısını açıklar."
+        }
+      ],
+      "hash": "d8d18bcf88c9c0b77b32543928767aa4edb852ad54a4eb58305c00d114d64900",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/OTOMOTİV GÖVDE TEKNOLOJİSİ 10 (Motorlu Araçlar Teknolojisi).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "BATARYA TEKNOLOJİSİ 11_DBF 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/motorluarac.rar",
+      "units": [
+        {
+          "theme": "Bataryalar",
+          "hours": "10",
+          "E": "Tarihçe\nBataryalara İlişkin Terimleri\nBatarya Çeşitleri\nBatarya Gruplama ve Paketleri",
+          "D": "Bataryaların tarihçesini açıklar.\nBataryalara ilişkin terimleri sıralar.\nBatarya çeşitlerini sıralar.\nBataryalarda gruplama ve paket kavramlarını açıklar."
+        },
+        {
+          "theme": "Nikel Temelli Bataryalar",
+          "hours": "8",
+          "E": "Kimyasal Özellikleri\nNikel Kadmiyum Bataryalar\nNikel Metal Hidrit Bataryalar",
+          "D": "Nikel temelli bataryaların kimyasal özelliklerini açıklar.\nNikel Kadmiyum bataryaların özelliklerini açıklar.\nNikel Metal Hidrit bataryaların özelliklerini açıklar.\nNikel temelli bataryaların karşılaştırılmasını yapar."
+        },
+        {
+          "theme": "Lityum Temelli Bataryalar",
+          "hours": "16",
+          "E": "Kimyasal Özellikleri\nLityum Demir Fosfat Bataryalar\nLityum Manganez Kobalt Oksit Bataryalar\nLityum Polimer Bataryalar\nLityum İyon Bataryalar",
+          "D": "Lityum temelli bataryaların kimyasal özelliklerini açıklar.\nLityum Demir fosfat bataryaların kimyasal özelliklerini açıklar.\nLityum manganez kobalt oksit bataryaların kimyasal özelliklerini açıklar.\nLityum polimer bataryaların kimyasal özelliklerini açıklar."
+        },
+        {
+          "theme": "Süperkapasitörler",
+          "hours": "6",
+          "E": "Yapısı\nÇalışması\nÇeşitleri\nElektrikli Araçlarda Kullanımı",
+          "D": "Süper kapasitörlerin yapısını açıklar.\nSüper kapasitörlerin çalışmasını açıklar.\nSüper kapasitörlerin çeşitlerini sıralar.\nElektrikli araçlarda kullanımını açıklar."
+        },
+        {
+          "theme": "Batarya Yönetim Sistemleri",
+          "hours": "6",
+          "E": "Batarya Yönetim Sisteminin Parçaları a)Elektronik Kontrol Ünitesi b)Sensörler c)Güvenlik ve Kumanda Sistemi\nBatarya Yönetim Sisteminin Görevleri\nBatarya Şarj ve Deşarjının Yönetimi\nHücre Dengelemesi",
+          "D": "Batarya yönetim sisteminin parçalarını sıralar.\nBatarya yönetim sisteminin görevlerini açıklar.\nBatarya şarj ve deşarjının yönetimini açıklar.\nHücre dengelemesini açıklar."
+        },
+        {
+          "theme": "Batarya Termal Sistemleri",
+          "hours": "6",
+          "E": "Batarya Soğutma Sistemi a) Sistem Parçaları b) Sistemin Çalışması\nBatarya Isıtma Sistemi a) Sistem Parçaları b) Sistemin Çalışması",
+          "D": "Bataryalarda soğutma sisteminin parçalarını ve çalışmasını açıklar.\nBataryalarda ısıtma sistemini açıklar."
+        },
+        {
+          "theme": "Batarya Şarj Yöntemleri",
+          "hours": "6",
+          "E": "Şarj Aktarım Şekilleri a) DC Şarj b) AC Şarj c) Kablosuz Şarj\nŞarj Soketleri ve İstasyonları",
+          "D": "Bataryalarda şarj aktarım şekillerini açıklar.\nŞarj soketlerini ve istasyonlarını açıklar."
+        },
+        {
+          "theme": "Besleme Kabloları",
+          "hours": "4",
+          "E": "Besleme Kabloları\nKontrolleri",
+          "D": "Besleme kablolarını sınıflandırır.\nBesleme kablolarının kontrollerini yapar."
+        },
+        {
+          "theme": "Batarya Ölçme Teknikleri ve Atık Yönetimi",
+          "hours": "10",
+          "E": "Batarya Şarj Durumu\nBatarya Şarj Durumu Kontrolü\nBatarya Kullanım Ömür Durumu\nKullanım Ömrü Kontrolü\nBatarya Güvenlik Kontrolü\nBatarya Atık Yönetimi",
+          "D": "Batarya şarj durumunu kontrol eder.\nBatarya kullanım ömür durumunu açıklar.\nBatarya kullanım ömür durumunun kontrolünü yapar.\nBatarya değişimini yapar.\nBatarya atık yönetimi prosedürünü uygular."
+        }
+      ],
+      "hash": "45131ffa5c18443bf2f1770f8fea655964e44a85d322928b6c9b4e5b71b49a7b",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "ELEKTRİKLİ ARAÇ HAREKET SİSTEMLERİ ATÖLYESİ_11_DBF 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/motorluarac.rar",
+      "units": [
+        {
+          "theme": "Güç aktarma organları",
+          "hours": "20",
+          "E": "Araç lifte alınırken alınması gereken güvenlik önlemleri\nElektrikli ve Hibrit araçların güç aktarma çeşitleri\nElektrikli ve Hibrit araçlarda güç aktarma organları",
+          "D": "Elektrikli ve Hibrit araçların güç aktarma çeşitlerini açıklar.\nAracı lifte alır.\nAracın güç aktarma organlarının kontrollerini yapar."
+        },
+        {
+          "theme": "Hibrit araç Kavrama Sistemleri",
+          "hours": "20",
+          "E": "Kavramalar 1.1. Görevleri 1.2. Özellikler 1.3. Çeşitleri 1.4. Kumanda sistemleri 1.5. Kontrolleri\nTork konvertörler",
+          "D": "Kavrama sisteminin onarımını yapar.\nTork konvertörün onarımını yapar."
+        },
+        {
+          "theme": "Hibrit Araç Vites Kutuları",
+          "hours": "60",
+          "E": "Hibrit Araçlarda kullanılan vites kutuları 1.1. Görevleri 1.2. Çeşitleri 1.3. Genel Yapıları 1.4. Dişli Oranları ve Devir-Moment hesapları 1.5. Kumanda mekanizması\nHibrit araçlarda mekanik vites kutuların onarımı 2.1 Sökme işlemi 2.2 Kontrolleri 2.3 Takma işlemi\nHibrit araçlarda otomatik vites kutuları 3.1 Çift kavramalı Otomatik vites kutuları 3.2 Sürekli değişken oranlı otomatik şanzıman 3.3 E-CVT otomatik şanzıman.",
+          "D": "Hibrit Araçlarda kullanılan vites kutularını açıklar.\nMekanik vites kutularının onarımını yapar."
+        },
+        {
+          "theme": "Elektrikli araç vites kutusu",
+          "hours": "20",
+          "E": "Elektrikli araç vites kutusu transfer grubu\nElektrikli araç vites kutusu diferansiyel grubu",
+          "D": "Elektrikli araç vites kutusu transfer grubunun onarımını yapar.\nElektrikli araç vites kutusu diferansiyel grubunun onarımını yapar."
+        },
+        {
+          "theme": "Hibrit Araçlarda Şaft ve Diferansiyel",
+          "hours": "30",
+          "E": "Şaftlar\nDiferansiyeller",
+          "D": "Şaftların onarımını yapar.\nDiferansiyelin onarımını yapar."
+        },
+        {
+          "theme": "Akslar",
+          "hours": "20",
+          "E": "Aks mafsalları\nAks körükleri",
+          "D": "Aks mafsallarının değişimini yapar.\nAks körüklerinin değişimini yapar."
+        },
+        {
+          "theme": "Elektrikli Direksiyon Sistemleri",
+          "hours": "40",
+          "E": "Direksiyon sistemleri\nDireksiyon dişli kutuları\nElektrik yardımlı direksiyon sistemleri",
+          "D": "Direksiyon sisteminin kontrol ve ayarını yapar.\nDireksiyon dişli kutusunun onarımını yapar.\nElektrik yardımlı direksiyon sisteminin onarımını yapar."
+        },
+        {
+          "theme": "Süspansiyon Sistemleri",
+          "hours": "30",
+          "E": "Süspansiyon sistemleri\nAmortisörler\nSüspansiyon sistemi elamanları\nAktif (elektronik kontrollü) süspansiyon sistemi",
+          "D": "Süspansiyon sistemlerinin kontrollerini yapar.\nAmortisörlerin değişimini yapar.\nSüspansiyon sistemi elamanlarının değişimlerini yapar.\nAktif elektronik kontrollü süspansiyon sistemi parçalarının değişimini yapar."
+        },
+        {
+          "theme": "Tekerlekler ve Ön Düzen",
+          "hours": "30",
+          "E": "Tekerlekler\nTekerlek basınç kontrol sistemleri\nTekerlek balans ayarı\nÖn takım parçaları\nÖn düzen ayarları",
+          "D": "Tekerleklerin değişimini yapar.\nLastik basınç kontrol sistemi değişimini yapar.\nTekerlek balans ayarını yapar.\nÖn takım parçalarını kontrol edip değiştirir.\nÖn düzen ayarlarını yapar."
+        },
+        {
+          "theme": "Elektronik Kontrollü Fren Sistemleri",
+          "hours": "40",
+          "E": "Fren mekanik Sistemleri 1.1. Fren ana merkezi 1.2. Vakumlu servo(Hidrovak) 1.3. Elektrikli servo 1.4. Fren boruları ve rekorları",
+          "D": "Fren sistemi mekanik elemanlarının değişimini yapar."
+        },
+        {
+          "theme": "Araç Sistem Testleri",
+          "hours": "20",
+          "E": "Diagnostik(Arıza tespit) sistem\nArıza tespit cihazı ile arıza tespiti\nHibrit araç kavrama sisteminin arıza tespiti\nHibrit araç vites kutusunun arıza tespiti\nElektrikli araç vites kutusunun arıza tespiti\nHibrit araç şaft ve diferansiyelin arıza tespiti\nAksların arıza tespiti\nElektrikli direksiyon sistemlerin arıza tespiti\nSüspansiyon sistemlerinin arıza tespiti\nÖn düzen ve tekerleklerin arıza tespiti\nElektronik kontrollü fren sistemlerinin arıza tespiti",
+          "D": "Arıza tespit cihazı ile elektronik sistemlerinin"
+        },
+        {
+          "theme": "Periyodik Bakım",
+          "hours": "30",
+          "E": "Hibrit araç kavrama sisteminin periyodik bakımı\nHibrit araç vites kutusunun periyodik bakımı\nElektrikli araç vites kutusu periyodik bakımı\nHibrit araçlarda şaft ve diferansiyelin periyodik bakımı\nAksların periyodik bakımı\nElektrikli direksiyon sistemleri periyodik bakımı\nSüspansiyon sistemlerinin periyodik bakımı\nÖn düzen ve tekerleklerin periyodik bakımı\nElektronik kontrollü fren sisteminin periyodik bakımı",
+          "D": "Hibrit araç kavrama sisteminin periyodik bakımını"
+        }
+      ],
+      "hash": "ef2bf51b2022ff0097a182aabac8da460ab3a49896dfd6763141dfd05e05c1ac",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "OTOMOTİV MESLEK RESMİ_DBF 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/motorluarac.rar",
+      "units": [
+        {
+          "theme": "Kesit Alma",
+          "hours": "36",
+          "E": "Kesit Görünüşler\nÖlçekler",
+          "D": "Teknik resim kurallarına göre kesit görünüşler çizer.\nTeknik resim kurallarına göre ölçekli çizim yapar."
+        },
+        {
+          "theme": "Yüzey İşaretleri ve Toleranslar",
+          "hours": "36",
+          "E": "Birleştirme Elemanları\nAlıştırma ve Tolerans\nYüzey İşleme İşaretleri",
+          "D": "Teknik resim kurallarına göre birleştirme elemanlarının resmini çizer.\nTeknik resim kurallarına göre alıştırma ve tolerans değerlerini resim üzerine ekler.\nTeknik resim kurallarına göre yüzey işleme işaretlerini resim üzerine ekler."
+        },
+        {
+          "theme": "Yapım ve Montaj Resimleri",
+          "hours": "36",
+          "E": "Yapım Resimleri\nMontaj Resimleri\nKataloglar",
+          "D": "Teknik resim kurallarına göre yapım resimlerini çizer.\nTeknik resim kurallarına göre montaj resimlerini çizer.\nKatalog üzerinden montaj, yapım ve devre şemalarını okuyup yorumlar."
+        }
+      ],
+      "hash": "835317a38a24aaeaf3f90dd3b4dc1da8ab4241c76a3d71fb2a3e0d2ee85e1b57",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "OTONOM ARAÇ TEKNOLOJİSİ 11_DBF 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/motorluarac.rar",
+      "units": [
+        {
+          "theme": "Otonom Araç Temelleri",
+          "hours": "20",
+          "E": "Otonom Kavramı\nOtonom Araç Sistemlerinin Gelişimi\nOtonom Araçlarda Bağlanabilirlik\nOtonom Araç Sürüş Seviyeleri\nOtonom Araç Sürüş Sistemlerinin Donanım Yapısı",
+          "D": "Otonom kavramını açıklar.\nOtonom araç sistemlerinin gelişimini açıklar.\nOtonom araçlarda bağlanabilirlik kavramını açıklar.\nOtonom araç sürüş seviyelerini açıklar.\nOtonom araç sürüş sistemlerinin donanım yapısını açıklar."
+        },
+        {
+          "theme": "Otonom Araçlarda Algılayıcılar",
+          "hours": "20",
+          "E": "Ses Dalgası Esaslı (Ultrasonik) Algılayıcılar\nElektromanyetik Dalga Esaslı (RADAR) Algılayıcılar\nLazer Işını Esaslı (LİDAR) Algılayıcılar\nNormal/Kızılötesi Kamera ve Algılayıcılar\nAlgılayıcıların Ölçümleri, Kontrolleri ve Değişimi",
+          "D": "Ses dalgası esaslı(Ultrasonik) algılayıcıları açıklar.\nElektromanyetik dalga esaslı (radar) algılayıcıları açıklar.\nLazer ışını esaslı (lidar) algılayıcıları açıklar.\nNormal ve kızılötesi kamera ve algılayıcıları açıklar.\nAlgılayıcıların ölçümünü, kontrolünü ve değişimini yapar."
+        },
+        {
+          "theme": "Otonom Araçlarda Karar Sistemleri",
+          "hours": "12",
+          "E": "Görüntü İşleme Sistemleri\nYapay Zekâ Tanımı\nOtonom Sistemlerde Konumlandırma",
+          "D": "Görüntü işleme sistemlerini açıklar.\nYapay zekâ kavramını açıklar.\nOtonom sistemlerde konumlandırmayı açıklar."
+        },
+        {
+          "theme": "Otonom Araç Uygulamaları",
+          "hours": "20",
+          "E": "Otonom\nSeviye uygulamaları\nOtonom\nSeviye uygulamaları\nOtonom\nSeviye uygulamaları\nOtonom\nSeviye uygulamaları\nOtonom\nSeviye uygulamaları",
+          "D": "Otonom\nSeviye uygulamalarını açıklar.\nseviye uygulamaları açıklanır.\nOtonom\nSeviye uygulamalarını açıklar.\nseviye uygulamaları açıklanır.\nOtonom\nSeviye uygulamalarını açıklar.\nseviye uygulamaları açıklanır.\nOtonom\nSeviye uygulamalarını açıklar."
+        }
+      ],
+      "hash": "a7b9470a7d23f1d3bc6baee460f0bef0760c96b1cdd0d04e0978780444fdc727",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "İŞ MAKİNELERİ_HİDROELEKTRİK ATÖLYESİ_DBF 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/motorluarac.rar",
+      "units": [
+        {
+          "theme": "Mobil Hidrolik Pompalar",
+          "hours": "40",
+          "E": "Hidrolik soğutucu, tank ve filtreler\nBasınç\ndebi (P-Q) ayarı\nHidrolik pompalar\nHidrolik pompa regülatörleri\nPilot pompalar",
+          "D": "Hidrolik tank, soğutucu ve filtrelerin bakımını ve"
+        },
+        {
+          "theme": "Mobil Hidrolik Valfler",
+          "hours": "40",
+          "E": "Valfler\nGüç arttırma fonksiyon (power boost)\nNegatif / pozitif kontrol hattı\nYük hissetme /ls ( load sensing) sistemi\nPilot valfler",
+          "D": "Ana kumanda valf bloğunun bakımını ve"
+        },
+        {
+          "theme": "Mobil Hidrolik Motorlar",
+          "hours": "40",
+          "E": "Yürüyüş hidrolik motorları\nYürüyüş hidrolik devresi\nKule dönüş motoru\nKule dönüş hidrolik devresi\nHidrolik fan motorları",
+          "D": "Yürüyüş hidrolik motorlarının bakımını ve"
+        },
+        {
+          "theme": "Mobil Hidrolik Silindirler",
+          "hours": "30",
+          "E": "Hidrolik silindirler\nBom ve arm devresi\nKova devresi\nDestek ayakları devresi\nBıçak devresi\nSarsıntısız yürüyüş devresi\nOsilasyon silindir devresi",
+          "D": "Hidrolik silindirlerin bakımını ve onarımını yapar."
+        },
+        {
+          "theme": "Orbitrollü Direksiyon Sistemleri",
+          "hours": "40",
+          "E": "Direksiyon sistemleri\nDireksiyon pompaları\nDireksiyon valf grubu\nDireksiyon ünitesi (orbitrol)\nDireksiyon hidrolik silindirleri\nDireksiyon sistemi hidrolik devresin basınç kontrolü",
+          "D": "Direksiyon sistemi elemanlarının kontrolünü"
+        },
+        {
+          "theme": "Paletli Dönüş Sistemleri",
+          "hours": "30",
+          "E": "Dönüş kompartmanı ve frenleri\nDönüş pompası\nDönüş pompası çalışma basınçları kontrolü",
+          "D": "Dönüş kompartmanının ve frenlerinin bakımını"
+        },
+        {
+          "theme": "Fren Sistemleri",
+          "hours": "30",
+          "E": "Fren Sistemi\nFren ana merkez ve hidrovak ünitesi\nDiskli fren mekanizması\nKampanalı fren mekanizması\nFren boruları ve rekorları",
+          "D": "Fren Sisteminin kontrollerini yapar."
+        },
+        {
+          "theme": "Hidrolik Akümülatörlü Fren Sistemleri",
+          "hours": "40",
+          "E": "Hidrolik akümülatör destekli çok diskli fren sistemi\nFren pompası\nFren akümülatörleri\nÇok diskli fren grubu\nÇok diskli fren sisteminde basınç testi\nÇok diskli fren sisteminde park frenleri",
+          "D": "Hidrolik akümülatör destekli çok diskli fren"
+        },
+        {
+          "theme": "Kule Dönüş Sistemleri",
+          "hours": "40",
+          "E": "İş makineleri kabinleri\nKule dönüş sistemi\nKule dönüş dişlisi\nDöner dağıtıcı (center joint) sistemi\nKule dönüş dişlisi boşluk kontrolü",
+          "D": "İş makineleri kabin kontrollerini, bakımını ve"
+        },
+        {
+          "theme": "Mobil Hidrolik Ataşmanlar",
+          "hours": "30",
+          "E": "Opsiyonel ataşman hidrolik hatları\nKırıcı\nDiğer ataşmanlar",
+          "D": "Opsiyonel ataşman hidrolik hatları ayarını ve"
+        }
+      ],
+      "hash": "7390167c5aac62b16c4586e24531700040887ab4c6a721015d6c94f0ea47466a",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "İŞ_MAKİNELERİ_HAREKET_KONTROL_SİSTEMLERİ_DBF 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/motorluarac.rar",
+      "units": [
+        {
+          "theme": "Güç İletim Sistemleri",
+          "hours": "52",
+          "E": "Kavrama ve vites kutuları\nTork konvertör\nOtomatik vites kutuları\nGüç dağıtım sistemi (Pto\npower take off)\nKavrama gruplarına etki eden basınçlar\nBayılma testi",
+          "D": "Lastik tekerlekli iş makinesi kavrama ve vites"
+        },
+        {
+          "theme": "Hareket İletim Sistemleri",
+          "hours": "40",
+          "E": "Şaftlar ve istavrozlar\nAkslar\nDiferansiyeller\nTandemler\nTandemlerin bakım onarımı\nLastikler",
+          "D": "Hareket iletim sistemi elemanlarından şaft ve"
+        },
+        {
+          "theme": "Paletli Yürüyüş Sistemleri",
+          "hours": "52",
+          "E": "Paletli iş makinelerinin",
+          "D": "Yürüyüş sisteminde paleti açar."
+        }
+      ],
+      "hash": "eda9024fd90eddb60bfec5a1b05e95df4f537651f946bb64c019d8a63b106eef",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "ARAÇLARDA_HİDROLİK_PNÖMATİK_SİSTEMLER_DBF 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/motorluarac.rar",
+      "units": [
+        {
+          "theme": "Hidrolik Prensipler",
+          "hours": "16",
+          "E": "Hidrolik\nHidrolik Prensipler\nHidrodinamik Prensipler\nHidrolik Akışkanlar ve Yağlar\nHidrolik Devrede Kullanılan Semboller\nHidrolik Devreler",
+          "D": "Kütle, kuvvet ve basınç ile ilgili hesaplamaları yapar.\nHidrostatik ile ilgili hesaplamaları yapar.\nHidrodinamik ile ilgili hesaplamaları yapar.\nHidrolik sistemlerde uygun hidrolik yağ seçimi yapar.\nHidrolik sembollerini seçip kullanır.\nBasit hidrolik devre çizer.\nHidrolik devre çeşitleri açıklanır.\nHidrolik devre üzerindeki hatlar ve devrelerin ana kısımları açıklanır."
+        },
+        {
+          "theme": "Hidrolik Sistemler",
+          "hours": "36",
+          "E": "Depolar ve donanım\nFiltreler\nHidrolik Pompalar\nHidrolik Motorlar\nValfler\nHidrolik Silindirler\nBorular ve Hortumlar\nHidrolik Akümülatör",
+          "D": "Hidrolik tank ve donanımını seçer.\nsoğutucuların görevi ve özellikleri açıklanır.\nHidrolik filtre ve donanımının seçimini yapar.\nHidrolik pompaları gerekli hesaplamaları yaparak seçer.\nHidrolik motorları gerekli hesaplamaları yaparak seçer.\nHidrolik valflerin seçimini yapar.\nHidrolik silindirleri gerekli hesaplamaları yaparak seçer."
+        },
+        {
+          "theme": "Pnömatik Sistemler",
+          "hours": "20",
+          "E": "Pnömatik Prensipler\nPnömatik Silindirler\nPnömatik Motorlar\nPnömatik Valfler\nPnömatik Devreler\nPnömatik Devrelerin Bakımı",
+          "D": "Havanın hazırlanmasında kullanılan devre elemanlarının kontrol ve hesaplarını yapar.\nMariotte kanunu ile ilgili hesaplamaların yapılması sağlanır.\nPnömatik silindirleri gerekli hesaplamaları yaparak seçer"
+        }
+      ],
+      "hash": "de4ac319f1594e90477a4ab4e948edd090e953f0cadbc22a8c2fbe5c8fccaeed",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "OTOMOTİV BOYA ATÖLYESİ_11_DBF 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/motorluarac.rar",
+      "units": [
+        {
+          "theme": "Solvent Bazlı Baz Kat Boya Uygulamaları",
+          "hours": "60",
+          "E": "Solvent bazlı opak, baz kat boya uygulaması\nSolvent bazlı metalik baz kat boya uygulaması\nSolvent bazlı sedefli baz kat boya uygulaması\nAkrilik vernik uygulaması",
+          "D": "Solvent bazlı opak baz kat boya ile araç parçalarını boyar.\nSolvent bazlı metalik baz kat boya ile araç parçalarını boyar.\nSolvent bazlı sedefli baz kat boya ile parçaların boyar.\nAkrilik vernik uygular"
+        },
+        {
+          "theme": "Su Bazlı Baz Kat Boya Uygulamaları",
+          "hours": "70",
+          "E": "Su bazlı opak baz kat boyaların uygulanması\nSu bazlı metalik baz kat boyaların uygulanması\nSu bazlı sedefli baz kat boyaların uygulanması",
+          "D": "Su bazlı opak baz kat boya ile araç parçalarını boyar.\nSu bazlı metalik baz kat boya ile araç parçalarını boyar."
+        },
+        {
+          "theme": "Plastik Yüzey Boyama Uygulamaları",
+          "hours": "60",
+          "E": "Plastik yüzeylerin boyaya hazırlanması\nPlastik yüzeylere boya uygulaması",
+          "D": "Plastik araç parçalarının plastik yüzey macunu kullanarak yüzeylerin boyaya hazırlanmasını sağlar.\nPlastik araç parçalarını boyar."
+        },
+        {
+          "theme": "Yama Teknikleri",
+          "hours": "60",
+          "E": "Rötuş boya yapma\nYama tineri uygulama teknikleri\nYama verniği uygulama teknikleri\nKataforez astarlı sac parçada hasar onarımı\nLokal tamir sistemi uygulaması\nSpot yama uygulaması\nAraç üzerinde tek parça üzerinde küçük hasarlı bölgelerde yama yapma",
+          "D": "Araç üzerinde rötuş yapılacak yerleri tespit ederek rötuş yapar.\nYama tineri uygulaması yapar\nYama verniği uygulaması yapar\nKataforez astarlı sac parçada hasar onarımını yapar.\nAraç parçası boyası üzerindeki hasarı, lokal tamir sistemi uygulayarak boyar.\nAraç paneli üzerindeki kenar ve köşelerde spot yama yapar.\nAraç parçası üzerinde küçük hasarlı bölgelerde yama yapar."
+        },
+        {
+          "theme": "Araç Üzerinde Renk Çalışmaları",
+          "hours": "60",
+          "E": "Opak boyada renk hazırlama\nMetalik boyada renk hazırlama\nSedef boyada renk hazırlama",
+          "D": "Araç üzerindeki renge uygun opak renk hazırlar.\nAraç üzerindeki renge uygun metalik renk hazırlar.\nAraç üzerindeki renge uygun sedef renk hazırlar."
+        },
+        {
+          "theme": "Boya Hatalarını Düzeltme",
+          "hours": "50",
+          "E": "Fiziksel yöntemlerle boya hataları tespit etme\nCihaz vasıtasıyla boya hataları tespit etme\nBoya sonrası oluşan hataları düzeltme\nKullanım sırasında oluşan boya hatalarını düzeltme",
+          "D": "Fiziksel yöntemlerle boya hataları tespit eder.\nCihaz vasıtasıyla boya hataları tespit eder.\nBoya sonrası oluşan hataları düzeltir."
+        }
+      ],
+      "hash": "5175431974c5839f46401284431c9f4376be55a22f82ebda011643ea986e8a02",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "OTOMOTİV BOYA RENK UYGULAMALARI_DBF 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/motorluarac.rar",
+      "units": [
+        {
+          "theme": "Renk Hazırlama",
+          "hours": "36",
+          "E": "Renk İle İlgili Kavramlar\nRenk Hazırlama İşlemi",
+          "D": "Yüzey üzerindeki doğru rengi bulur.\nFormülü bilinen komponentler ile boya rengi hazırlar."
+        },
+        {
+          "theme": "Renk Çalışmaları",
+          "hours": "36",
+          "E": "Renk Verici Kimyasal Maddeler\nRenk Tutturma Çalışmalarında Dikkat Edilecek Hususlar\nRenk Bankası",
+          "D": "Renk verici kimyasal maddeleri açıklar.\nRenk tutturma çalışmalarında yapar.\nRenk bankası oluşturur."
+        }
+      ],
+      "hash": "3263b46b6d680f0bde82f092ed294f20873a2cf76350e45a253770916728e4dd",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "DİZEL_YAKIT_SİSTEMLERİ_DBF 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/motorluarac.rar",
+      "units": [
+        {
+          "theme": "Dizel Yakıt Besleme Sistemi",
+          "hours": "24",
+          "E": "Yakıt sistemi elemanlarını kontrol eder.\nYakıt borularını ve deposunu kontrol eder.\nYakıt besleme pompasını kontrol eder.\nYakıt filtrelerinin kontrollerini ve değişimini yapar.",
+          "D": "Dizel yakıt sistemi elemanlarının kontrollerini ve değişimini yapar.\nYakıt borularının ve deposunun kontrollerini ve değişimini yapar.\nYakıt besleme pompasının kontrolünü ve değişimini yapar.\nYakıt filtresinin kontrolünü ve değişimini yapar."
+        },
+        {
+          "theme": "Sıra Tipi Dizel Yakıt Enjeksiyon Pompaları",
+          "hours": "24",
+          "E": "Sıra tipi yakıt enjeksiyon pompasının bakım ve onarımını yapar.\nSıra tip yakıt enjeksiyon pompası regülatör ve avans sisteminin bakım ve onarımını yapar.",
+          "D": "Sıra tipi yakıt enjeksiyon pompasının bakımını ve onarımını yapar.\nSıra tip yakıt enjeksiyon pompası regülatör ve avans sisteminin ayarlarını yapar."
+        },
+        {
+          "theme": "Distribütör Tipi Dizel Yakıt Enjeksiyon Pompaları",
+          "hours": "24",
+          "E": "DPA tip pompanın bakım ve onarımını yapar.\nEP/VE tip pompanın bakım ve onarımını yapar.\nDPS tip pompanın bakım ve onarımını yapar.",
+          "D": "DPA tip pompanın bakımını ve onarımını yapar.\nDPS tip pompanın bakımını ve onarımını yapar"
+        },
+        {
+          "theme": "Dizel Motorları Yakıt Enjeksiyon Sistemi",
+          "hours": "24",
+          "E": "Hidrolik enjektörlerin kontrollerini ve ayarlarını yapar.\nDizel yakıt sisteminin havasını alır.\nIsıtma bujisini kontrol eder.\nAşırı doldurma ve intercooler sistemlerinin kontrollerini yapar.",
+          "D": "Hidrolik enjektörlerin kontrollerini ve ayarlarını yapar.\nDizel yakıt sisteminin havasını alır.\nIsıtma bujisinin kontrolünü ve değişimini yapar.\nAşırı doldurma ve intercooler sistemlerinin kontrollerini ve değişimlerini yapar."
+        },
+        {
+          "theme": "Elektronik Kontrollü Dizel Yakıt Sistemleri",
+          "hours": "48",
+          "E": "Selenoid valfli pompa- enjektörlerin kontrollerini ve onarımını yapar.\nDizel motor yönetim sistemi 2.1 Sensörler 2.2 Kumandalar 2.3 Elektronik Kontrol Ünitesi\nCommon rail dizel enjeksiyon sisteminin kontrollerini ve onarımını yapar.\nDizel emisyon kontrol sistemlerinin kontrollerini ve onarımını yapar.\nDizel motorunun diagnostik kontrolünü yapar.",
+          "D": "Selenoid valfli pompa-enjektörlerin kontrollerini ve değişimini yapar.\nDizel motor yönetim sistemindeki sensörlerin, kumandaların ve elektronik kontrol ünitesinin kontrolünü ve değişimini yapar."
+        }
+      ],
+      "hash": "b4e4e643b4846b7bdb246190a257653cbb2fc51f49dc94525bb73f35d7e7def1",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "HAREKET_KONTROL_SİSTEMLERİ ATÖLYESİ_DBF 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/motorluarac.rar",
+      "units": [
+        {
+          "theme": "Güç Aktarma Organları",
+          "hours": "10",
+          "E": "Araç lifte alınması\nGüç aktarma organları\nAraçlarda motorun yeri ve çekiş tipleri",
+          "D": "Aracı lifte alır.\nGüç aktarma organlarının genel kontrollerini yapar.\nAracın çekiş tipini ve motorun yerini tespit eder."
+        },
+        {
+          "theme": "Kavrama Sistemleri",
+          "hours": "30",
+          "E": "Kavramalar 1.1. Görevleri 1.2. Özellikler 1.3. Çeşitleri 1.4. Kumanda sistemleri 1.5. Kontrolleri\nTork konvertörler",
+          "D": "Kavrama sistemi elemanlarının kontrollerini ve değişimini yapar.\nTork konvertörün bakım ve onarımını yapar."
+        },
+        {
+          "theme": "Mekanik Vites Kutuları",
+          "hours": "40",
+          "E": "Mekanik vites kutuları 1.1. Görevleri 1.2. Çeşitleri 1.3. Genel Yapıları 1.4. Dişli Oranları ve Devir-Moment hesapları 1.5. Kumanda mekanizması\nMekanik vites kutuların onarımı 2.1 Sökme işlemi 2.2 Kontrolleri 2.3 Takma işlemi",
+          "D": "Mekanik vites kutularını açıklar.\nMekanik vites kutularının kontrollerini ve onarımını yapar."
+        },
+        {
+          "theme": "Otomatik Vites Kutuları",
+          "hours": "50",
+          "E": "Otomatik Vites Kutuları\nElektronik Kontrollü Hidrolik Vites Kutuları\nOtomatikleştirilmiş mekanik vites kutuları\nSürekli değişken geometrili vites kutuları\nÇift kavramalı otomatik vites kutuları",
+          "D": "Otomatik vites kutusunun kontrollerini ve onarımını yapar.\nElektronik kontrollü hidrolik vites kutularının kontrollerini ve onarımını yapar.\nOtomatikleştirilmiş mekanik vites kutularının kontrollerini ve onarımını yapar.\nSürekli değişken geometrili vites kutularının kontrollerini ve onarımını yapar."
+        },
+        {
+          "theme": "Şaft, Diferansiyel ve Akslar",
+          "hours": "30",
+          "E": "Şaftlar ve mafsallar\nDiferansiyeller\nAks ve körükler",
+          "D": "Şaftların onarımını yapar.\nDiferansiyelin onarımını ve ayarını yapar.\nAks ve körüklerin değişimini yapar."
+        },
+        {
+          "theme": "Direksiyon Sistemleri",
+          "hours": "30",
+          "E": "Direksiyon sistemleri\nDireksiyon dişli kutuları\nHidrolik yardımlı direksiyon sistemleri\nElektrik yardımlı direksiyon sistemleri\nDireksiyon yardımcı sistemleri",
+          "D": "Direksiyon sisteminin kontrolünü ve ayarlarını yapar.\nDireksiyon dişli kutusunun onarımını yapar."
+        },
+        {
+          "theme": "Süspansiyon Sistemleri",
+          "hours": "40",
+          "E": "Süspansiyon sistemleri\nAmortisörler\nSüspansiyon sistemi elamanları\nAktif (elektronik kontrollü) süspansiyon sistemi",
+          "D": "Süspansiyon sistemlerinin kontrollerini yapar.\nAmortisörlerin ve yayların değişimini yapar."
+        },
+        {
+          "theme": "Ön Düzen ve Tekerlekler",
+          "hours": "20",
+          "E": "Tekerlekler\nLastik basınç kontrol sistemleri\nTekerlek balans ayarı\nÖn takım parçaları\nÖn düzen ayarları",
+          "D": "Tekerleklerin değişimini yapar.\nLastik basınç kontrol sisteminin değişimini yapar.\nTekerlek balans ayarını yapar.\nÖn takım parçalarını kontrol edip değiştirir.\nÖn düzen ayarlarını yapar."
+        },
+        {
+          "theme": "Fren Sistemleri",
+          "hours": "50",
+          "E": "Fren mekanik sistemleri 1.1 Fren ana merkezi 1.2 Vakumlu fren servosu (Hidrovak) 1.3 Elektrikli fren servosu 1.4 Fren boruları ve rekorları 1.5 Diskli fren mekanizması 1.6 Kampanalı fren mekanizması\nEl fren sistemleri 2.1 Mekanik el freni 2.2Elektromekanik park freni\nElektronik kontrollü fren sistemleri 3.1 Fren kilitlemeyi önleyici sistem(ABS) 3.2 Patinaj Kontrol Sitemi 3.3 Elektronik araç denge kontrol sistemi 3.4 Elektronik fren kuvveti dağılımı sistemi\nHavalı fren sistemi\nFren yardımcı sistemleri",
+          "D": "Fren mekanik sisteminin kontrollerini ve onarımını yapar.\nEl fren sistemlerinin kontrolünü ve onarımını yapar.\nElektronik kontrollü fren sistemi elamanlarının kontrollerini ve değişimlerini yapar."
+        },
+        {
+          "theme": "Araç Sistem Testleri",
+          "hours": "30",
+          "E": "Diagnostik(Arıza tespit) sistem\nArıza tespit cihazı ile arıza tespiti\nKavrama sisteminin arıza tespiti\nVites kutusunun arıza tespiti\nŞaft ve diferansiyelin arıza tespiti\nAksların arıza tespiti\nDireksiyon sistemlerin arıza tespiti\nSüspansiyon sistemlerinin arıza tespiti\nÖn düzen ve tekerleklerin arıza tespiti\nFren sistemlerinin arıza tespiti",
+          "D": "Arıza tespit cihazı ile elektronik sistemlerinin kontrollerini yapar.\nArıza tespit cihazı ile hareket iletim sistemlerindeki elektronik parçaların arıza tespitini yapar.\nKavrama sisteminin testlerini yapar.\nVites kutusunun testlerini yapar.\nKardan mili ve diferansiyelin testlerini yapar.\nAksların testlerini yapar.\nDireksiyon sistemlerinin testlerini yapar."
+        },
+        {
+          "theme": "Periyodik Bakım",
+          "hours": "30",
+          "E": "Kavrama sisteminin periyodik bakımı\nVites kutusunun periyodik bakımı\nOtomatik vites kutusunun periyodik bakımı\nŞaft ve diferansiyelin periyodik bakımı\nAksların periyodik bakımı\nDireksiyon sistemleri periyodik bakımı\nSüspansiyon sistemlerinin periyodik bakımı\nÖn düzen ve tekerleklerin periyodik bakımı\nFren sistemlerinin periyodik bakımı",
+          "D": "Kavrama sisteminin periyodik bakımını yapar.\nMekanik vites kutusunun periyodik bakımını yapar.\nOtomatik vites kutusunun periyodik bakımını yapar.\nŞaft ve diferansiyelin periyodik bakımını yapar."
+        }
+      ],
+      "hash": "5a558706be7306cd80e32022397368c6249a33c0fe66be030dceca58168449b7",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "OTOMOTİV GÖVDE MEKANİĞİ_DBF 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/motorluarac.rar",
+      "units": [
+        {
+          "theme": "Gövde ve Tasarım",
+          "hours": "36",
+          "E": "Gövde çeşitlerini ve özellikleri\nGövdeyi oluşturan yapı elemanları\nGövde yapımında kullanılan saclar\nTasarım öncesi pazar araştırması\nGövde tasarımındaki ölçütler\nTasarımı gerçekleştirme süreci",
+          "D": "Gövde çeşitlerini ve özelliklerini açıklar.\nGövdeyi oluşturan yapı elemanlarını açıklar.\nGövde yapımında kullanılan sacları açıklar.\nTasarım öncesi pazar araştırmasını yapar.\nGövde tasarımındaki kriterleri açıklar.\nTasarımı gerçekleştirme sürecini açıklar."
+        },
+        {
+          "theme": "Gövde Mekaniği",
+          "hours": "36",
+          "E": "Kamu sektörünün belirlediği kaza önleyici ve azaltıcı önlemler\nOtomobil gövdesindeki darbe analizi aşamaları\nOtomotiv imalat sektöründeki kaza önleyici ve azaltıcı önlemler\nOtomobil gövdesinde aerodinamik etkileri tespit edip iyileştirme yöntemler\nOtomobil gövdesinde korozyonun önlenmesinde kullanılan yalıtım yöntemler\nOtomobil gövdesinde su yalıtımında kullanılan yöntemler\nOtomobil gövdesinde ısı ve ses yalıtımında kullanılan yöntemler\nElektrikli otomobillerde gövde yapıları",
+          "D": "Kamu sektörünün belirlediği kaza önleyici ve azaltıcı önlemleri açıklar.\nOtomobil gövdesindeki darbe analizi aşamalarını açıklar.\nOtomotiv imalat sektöründeki kaza önleyici ve azaltıcı önlemleri açıklar.\nOtomobil gövdesinde aerodinamik etkileri tespit edip iyileştirme yöntemlerini açıklar.\nOtomobil gövdesinde korozyonun önlenmesinde kullanılan yalıtım yöntemlerini açıklar.\nOtomobil gövdesinde su yalıtımında kullanılan yöntemlerini açıklar.\nOtomobil gövdesinde ısı ve ses yalıtımında"
+        }
+      ],
+      "hash": "20e69d4995dfac197c0b675d173866fb1d646dadfc9b9375857ba2060692c286",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "OTOMOTİV GÖVDE ONARIM ATÖLYESİ_DBF 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/motorluarac.rar",
+      "units": [
+        {
+          "theme": "Panel Onarımına Hazırlık",
+          "hours": "40",
+          "E": "Yüzey ve mastik temizliği\nPuntaları çürütme\nİnce sacı pnömatik karoseri testeresi ile kesme\nİnce sacı plazma kesici ile kesme\nBirleştirilmiş kalın panel saclarını pnömatik keski ile kesme",
+          "D": "Yüzey ve mastik temizliği yapar\nPuntaları punta çürütme cihazı ile çürütür\nİnce sacı pnömatik karoseri testeresi ile keser\nİnce sacı plazma kesici ile keser\nBirleştirilmiş kalın panel saclarını pnömatik keski ile keser"
+        },
+        {
+          "theme": "Panel Onarım İşlemleri",
+          "hours": "80",
+          "E": "Araç panellerinde oluşan hasar çeşitleri\nEzikleri çekiç ve dayama kullanarak düzeltme\nVakumlu cihaz ile düzeltme\nSpot hızlı çektirme cihazı kullanarak düzeltme\nPanel sacına karbon yedirme (büzdürme)\nAraç paneli üzerindeki ezikleri pul kaynatarak düzeltme\nAraç paneli üzerindeki ezikleri perçin kaynatarak düzeltme\nAraç paneli üzerindeki ezikleri çok noktadan çektirme cihazı ile düzeltme\nPanel üzerindeki çürükleri yama yaparak düzeltme",
+          "D": "Araç panellerinde oluşan hasar çeşitlerini açıklar\nEzikleri çekiç ve dayama kullanarak düzeltir\nVakumlu cihaz ile panel düzeltir.\nSpot hızlı çektirme cihazı kullanarak panel düzeltir.\nIsıtarak panel sacına karbon yedirme (büzdürme) işlemini yapar.\nAraç paneli üzerindeki ezikleri pul kaynatarak düzeltir"
+        },
+        {
+          "theme": "Panel Onarımı Sonrası İşlemler",
+          "hours": "40",
+          "E": "Araç paneli üzerinde macun dolgu işlemi yapma\nAraç paneli üzerinde macun tesviye işlemi yapma",
+          "D": "Araç paneli üzerinde macun dolgu işlemi yapar\nAraç paneli üzerinde macun tesviye işlemi yapar"
+        },
+        {
+          "theme": "Gövde Düzeltmeye Hazırlık",
+          "hours": "30",
+          "E": "Araçtaki hasar tespiti\nAraç gövdesinin boyutlarını ölçme\nAracın darbeli parçalarını sökme\nDarbeli parçaları inceleme",
+          "D": "Göz ile araçtaki hasar tespitini yapar"
+        },
+        {
+          "theme": "Gövde Düzeltme",
+          "hours": "70",
+          "E": "Araç gövdesini sabitlemek ve kalıplara oturtma\nAraç gövdesini kelepçeleme\nAraç gövdesini çekme\nAyrık şasili araçların şasisinde düzeltme\nBirleşim yerlerine mastik çekme",
+          "D": "Araç gövdesini sabitleyerek kalıplara oturtur.\nAraç gövdesini kelepçeler.\nAraç gövdesini hidrolik sistemle çektirir."
+        },
+        {
+          "theme": "Gövde Düzeltme Sonrası İşlemleri",
+          "hours": "40",
+          "E": "Araç gövdesinin onarılamaz parçalarını değiştirme\nİzolasyon ve koruyucu ürünler\nAraç gövdesinin son kontrolünü",
+          "D": "Araç gövdesinin onarılamaz parçalarını değiştirir.\nİzolasyon ve koruyucu ürünleri araç gövdesine tatbik eder\nAraç gövdesinin göz ile son kontrolünü yapar"
+        },
+        {
+          "theme": "Karoseri Onarımı",
+          "hours": "20",
+          "E": "Aracı karoserleri\nŞasiyi örme\nKaroseri iskelet yapıları\nKaroseri kaplama malzemeleri",
+          "D": "Araç karoserlerinde oluşacak hasar çeşitlerini sıralar.\nŞasi örme tekniklerini açıklar\nKaroseri iskelet yapılarını açıklar\nKaroseriyi kaplama malzemeleri ile kaplar"
+        },
+        {
+          "theme": "Otomotiv Cam",
+          "hours": "20",
+          "E": "Sabit yapışma cam işlemleri\nSabit fitilli cam işlemleri\nMekanik cam sistemi işlemleri\nElektrikli cam sistemi işlemleri",
+          "D": "Sabit yapışma camı değiştirir\nSabit fitilli camı değiştirir\nMekanik cam sistemi değişimini ve bakımını yapar\nElektrikli cam sistemi değişimini ve bakımını yapar"
+        },
+        {
+          "theme": "Kilit, Kapı ve Kaput",
+          "hours": "20",
+          "E": "Mekanik kilit sistemi\nMerkezi elektrik kilit sistemi\nOtomobil kapıları\nBagaj kapakları\nMotor kaputları",
+          "D": "Mekanik kilit sistemi çeşitlerini açıklar\nMerkezi elektrik kilit sisteminin kontrolünü ve onarımını yapar\nOtomobil kapılarının kontrolünü ve ayarını yapar\nBagaj kapaklarının kontrolünü ve ayarını yapar\nMotor kaputlarının kontrolünü ve ayarını yapar"
+        }
+      ],
+      "hash": "3a0a7a2c22194ed4c45c6a26b4389879a1c5229bedc071b1e392c01d75bba3e7",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "ALTERNATİF_MOTORLAR_VE _YAKITLAR_DBF 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/motorluarac.rar",
+      "units": [
+        {
+          "theme": "LPG Yakıt Sistemleri",
+          "hours": "18",
+          "E": "LPG yakıt sistemi\nMotorlarda LPG yakıt sistemlerinin bakım ve ayarı",
+          "D": "LPG yakıt sisteminin montajını yapar\nLPG yakıt sisteminin bakım ve ayarlarını yapar."
+        },
+        {
+          "theme": "Doğal Gaz Yakıt Sistemleri",
+          "hours": "18",
+          "E": "Doğal gazlı yakıt sistemi\nMotorlarda doğalgazlı yakıt sisteminin bakım ve ayarı",
+          "D": "Doğal gazlı yakıt sisteminin montajını yapar.\nMotorlarda doğalgazlı yakıt sisteminin bakım ve ayarını yapar."
+        },
+        {
+          "theme": "Alternatif Yakıtlı Motorlar",
+          "hours": "36",
+          "E": "Bitkisel yakıtlarla çalışan motorlar\nAlkollü yakıtlar\nWankel motorları\nElektrik motorlu araçlar\nHibrit araçlar\nYakıt hücreli motorlar",
+          "D": "Bitkisel yakıtlarla çalışan motorların bakımını yapar.\nAlkollü yakıtlarla çalışan motorların bakımını yapar."
+        }
+      ],
+      "hash": "8f0023efbfce06715468385a7ea32162dea52e0dd032ecb6f360333740e18241",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "ASFALT MAKİNELERİ_DBF 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/motorluarac.rar",
+      "units": [
+        {
+          "theme": "Asfalt Frezeleri",
+          "hours": "54",
+          "E": "Asfalt Frezeleri\nAsfalt Frezelerinin Hidrolik Sistemi\nAsfalt Frezelerinin Yürüyüş Sistemi\nAsfalt Frezelerinin Elektrik Sistemi\nAsfalt Frezelerinin Kazıma Tambur Ünitesi\nAsfalt Frezelerinin Konveyör Ünitesi\nAsfalt Frezelerinin Su Püskürtme Sistemi\nAsfalt Frezelerinin Periyodik Bakımı",
+          "D": "Asfalt frezelerinin genel görünüş ve uyarı"
+        },
+        {
+          "theme": "Asfalt Finişerleri",
+          "hours": "54",
+          "E": "Asfalt Finişerleri\nFinişerlerin Hidrolik Sistemi\nFinişerin Yürüyüş Sistemi\nFinişerin Elektrik Sistemi\nFinişerde Malzemenin Taşınması Ve Serilmesi\nFinişerin Kod Sistemlerinin (Seviyeleme) Ayarı\nFinişerin Temizleme Sistemi\nFinişerin Periyodik Bakımı",
+          "D": "Finişerin genel görünüş ve uyarı sistemlerinin"
+        },
+        {
+          "theme": "Yol Silindirleri",
+          "hours": "36",
+          "E": "Lastik tekerlekli",
+          "D": "Lastik tekerlekli sıkıştırma sistemlerinin bakımını ve onarımını yapar."
+        }
+      ],
+      "hash": "a6fe6b5fe9a99e8d03bd314931a2e51bea796767bef56137d72e7724b3ae1684",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "BETON MAKİNELERİ_DBF 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/motorluarac.rar",
+      "units": [
+        {
+          "theme": "Beton Transmikseri",
+          "hours": "36",
+          "E": "Transmikserler Hidrolik",
+          "D": "Transmikserin hidrolik sisteminin bakımını ve"
+        },
+        {
+          "theme": "Beton Pompaları",
+          "hours": "36",
+          "E": "Beton Pompaları Hidrolik Sistemi\nBeton Pompasının Mekanik Sistemi\nBeton Pompasının Elektrik Sistemi\nBeton Basma Hattı\nBeton Pompasının Aşınma Grubu\nBeton Pompası Karıştırıcı Grubu\nBeton Pompalarının Periyodik Bakımı",
+          "D": "Beton pompasının hidrolik sisteminin bakımını"
+        }
+      ],
+      "hash": "166790ad535ab60703f59803e8dcf1a3d3997913c1d6e7644eef91c1d5cfa6e0",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "BİLGİSAYAR DESTEKLİ ÇİZİM VE TASARIM 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/motorluarac.rar",
+      "units": [
+        {
+          "theme": "İki Boyutlu Çizimler",
+          "hours": "27",
+          "E": "Çizim öncesi ayarlar\nÇizim sayfası\nÇizim komutları\nDüzenleme komutları\nGörüntü kontrol komutları",
+          "D": "CAD programında çizim öncesi ayarları yapar.\nBilgisayar ortamında çizim sayfası oluşturur.\nİki boyutlu çizim komutlarını kullanır.\nÇizim düzenleme komutlarını kullanır.\nGörüntü kontrol komutlarını kullanır."
+        },
+        {
+          "theme": "Özellik ve Tanımlama",
+          "hours": "27",
+          "E": "Resimlere yazı ekleme\nResimleri ölçülendirme\nÖzellik ve sorgulama komutları\nKatmanlar, renkler ve çizgiler",
+          "D": "Resimlere yazı ekler.\nResimleri ölçülendirir.\nÖzellik ve sorgulama komutlarını kullanır.\nKatmanlar, renkler ve çizgileri yönetir."
+        },
+        {
+          "theme": "Perspektif çizimi ve kütüphane",
+          "hours": "15",
+          "E": "Çizim kütüphanesi oluşturma\nPerspektif çizme",
+          "D": "Çizim kütüphanesi oluşturur.\nİzometrik perspektif çizer."
+        },
+        {
+          "theme": "Katı ve Yüzey Model Çizimleri",
+          "hours": "15",
+          "E": "Katı ve Yüzey Model Çizimleri",
+          "D": "Katı ve Yüzey Model Çizimleri"
+        },
+        {
+          "theme": "Katıların Montajı",
+          "hours": "12",
+          "E": "Katıların Montajı",
+          "D": "Katıların Montajı"
+        },
+        {
+          "theme": "Katıların Teknik Resmini Alma",
+          "hours": "12",
+          "E": "Katıların Teknik Resmini Alma",
+          "D": "Katıların Teknik Resmini Alma"
+        }
+      ],
+      "hash": "fc85a8733c75b1036b11293cdddf90e9320c36e0f02b1747cb71995960696b59",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "BOYA KORUMA_DBF 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/motorluarac.rar",
+      "units": [
+        {
+          "theme": "Pasta- Cila Uygulamaları",
+          "hours": "36",
+          "E": "Otomotiv boya pastaları\nOtomotiv boya cilaları",
+          "D": "Otomotiv gövdesi üzerine pasta uygulamaları yapar\nOtomotiv gövdesi üzerine cila uygulamaları yapar"
+        },
+        {
+          "theme": "Boya Koruma Uygulamaları",
+          "hours": "36",
+          "E": "Boya Koruma işlemlerinde kullanılacak malzemeler\nBoya Koruma uygulama",
+          "D": "Boya koruma işleminde kullanılacak malzemeleri hazırlar\nBoya koruma uygulamaları yapar"
+        },
+        {
+          "theme": "Seramik Kaplama Uygulamaları",
+          "hours": "36",
+          "E": "Seramik kaplama işlemlerinde kullanılacak malzemeler\nSeramik kaplama uygulaması",
+          "D": "Seramik kaplama işleminde kullanılacak malzemeleri hazırlar\nSeramik kaplama uygulamaları yapar"
+        },
+        {
+          "theme": "İzolasyon ve Koruyucu Ürünler",
+          "hours": "36",
+          "E": "Mastikler\nPütür Boyalar\nHava İle Kurumalı tip Taban Boyaları\nSes İzolasyon Malzemeleri",
+          "D": "Araç parçaları üzerine mastik uygulaması yapar.\nAraç parçaları üzerine pütür boya uygulaması yapar.\nAraç tabanlarına hava ile kurumalı tip taban boyası uygulamasını yapar.\nİzolasyon malzemelerini araç üzerine yapıştırma işlemini yapar."
+        }
+      ],
+      "hash": "3906ff086cee4ee6efab20bdf338a1f46b201e84d224c6607fb1b33853bbf2bf",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "BOYASIZ GÖÇÜK DÜZELTME_DBF 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/motorluarac.rar",
+      "units": [
+        {
+          "theme": "Gövdede Göçük Hasarı Tespiti",
+          "hours": "60",
+          "E": "Araç yüzeyinin incelenmesi\nHasar kaydı oluşturma\nHasar hakkında müşteriyi bilgilendirme",
+          "D": "Araç yüzeyini inceler.\nHasar kaydı oluşturur.\nHasar hakkında müşteri bilgilendirmesini yapar."
+        },
+        {
+          "theme": "Boyasız Göçük Onarımı",
+          "hours": "84",
+          "E": "İndüksiyon cihazı ile hasar onarımı\nSıcak silikon aleti ile hasar onarımı\nDüzeltme şişleri ile hasar onarımı\nBoyasız göçük kalemi ile sivilce ve tepe düzeltme\nOnarımın kontrolü",
+          "D": "İndüksiyon cihazı ile hasar onarımını yapar.\nSıcak silikon aleti ile hasar onarımı yapar\nDüzeltme şişleri ile hasar onarımı yapar."
+        }
+      ],
+      "hash": "2593a9bc99beac17f7619bb3e698f2155d0daf02eac7d4365bbe9de49b9e52ad",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "CİSİMLERİN DAYANIMI_DBF 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/motorluarac.rar",
+      "units": [
+        {
+          "theme": "Kuvvet ve Moment",
+          "hours": "36",
+          "E": "Kuvvetlerin bileşkesi\nKuvvetlerin bileşenleri\nMoment hesaplama\nCisimlerin ve yüzeylerin ağırlık merkezleri",
+          "D": "Kuvvetlerin bileşkesi ilgili hesaplamaları yapar.\nKuvvetlerin bileşenleri ile ilgili hesaplamaları yapar.\nMoment ile ilgili hesaplamaları yapar.\nCisimlerin ve yüzeylerin ağırlık merkezleri ile ilgili hesaplamaları yapar."
+        },
+        {
+          "theme": "Dayanım Bilgisi",
+          "hours": "36",
+          "E": "Basılma dayanımı\nÇekilme dayanımı\nKesilme dayanımı\nEğilme dayanımı\nBurulma dayanımı\nBurkulma dayanımı\nBirleşik dayanım",
+          "D": "Basılma dayanımı ile ilgili hesaplamaları yapar.\nÇekilme dayanımı ile ilgili hesaplamaları yapar.\nKesilme dayanımı ile ilgili hesaplamaları yapar.\nEğilme dayanımı ile ilgili hesaplamaları yapar.\nBurulma dayanımı ile ilgili hesaplamaları yapar\nBurkulma dayanımı ile ilgili hesaplamaları yapar"
+        }
+      ],
+      "hash": "98f67ec0a112d36f51597146b5d6dc8b628d47f998cf987d82f65cde087a677c",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "EMİSYON KONTROL SİSTEMLERİ _DBF 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/motorluarac.rar",
+      "units": [
+        {
+          "theme": "Egzoz Emisyon Kontrolü",
+          "hours": "36",
+          "E": "Hava ve kirletici emisyonlar\nHava kirliliğinin çevre ve insan sağlığına etkileri\nAraçta egzoz emisyonuna etki eden faktörler\nEgzoz emisyonları\nBenzinli motor emisyon kontrolü cihazları (O2,CO,HC,CO2)\nDizel motor emisyon kontrol cihazları (duman ölçer)\nEmisyonlarla İlgili yasal zorunluluklar",
+          "D": "Hava ve kirletici emisyonları açıklar.\nHava kirliliğinin çevre ve insan sağlığına etkilerini açıklar.\nAraçta egzoz emisyonuna etki eden faktörleri açıklar.\nEgzoz emisyon kontrolünü açıklar.\nBenzinli motor emisyon kontrol cihazları (O2,CO,HC,CO2) ile ölçüm ve kontrol yapar."
+        },
+        {
+          "theme": "Emisyon Azaltıcı Sistemler",
+          "hours": "36",
+          "E": "Katalitik konvertörler\nKarter havalandırma sistemi\nEgzoz gazları resirkülasyon (EGR) sistemi\nKarbon kanister valfi\nKurum (Partikül) Tutucu\nSeçici Katalitik İndirgeme (SCR , DPNR) Sistemi\nAdblue Sistemi\nMotor tasarımları ile emisyon indirgeme",
+          "D": "Katalitik Konvertörleri açıklar.\nKarter Havalandırma Sistemlerini açıklar.\nEgzoz gazları resirkülasyon (EGR) sistemini açıklar\nKarbon kanister valfini açıklar.\nKurum (Partikül) Tutucuyu açıklar.\nSCR Sistemini açıklar.\nAdblue Sistemini açıklar"
+        }
+      ],
+      "hash": "4bae8fbfe4dc6462991f8d5f9e85782d624714ba1c369567ed372f372d7611fd",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "GÖVDE PLASTİK ONARIMI_DBF 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/motorluarac.rar",
+      "units": [
+        {
+          "theme": "Plastik Onarımı",
+          "hours": "36",
+          "E": "Göçük plastik parçaları ısıl işlemle doğrultma teknikleri\nKırık, kopuk ve çatlak plastik parçaları onarma yöntemleri\nPlastik parçalar ve bağlantı metotları",
+          "D": "Göçük plastik parçaları ısıl işlemle doğrultma işlemini yapar.\nKırık, kopuk ve çatlak plastik parçaları onarır.\nPlastik parçalar ve bağlantı metotlarını açıklar."
+        },
+        {
+          "theme": "Dış Aksesuarlar",
+          "hours": "36",
+          "E": "Tamponu, marşpiyel bakaliti ve panjurun değişim ve onarımı\nSpoiler, ve araç yan çıtaları değişim ve onarımı\nÇamurluk davlumbazlarının değişim ve onarımı\nKapı fitilleri, bagaj fitili ve motor kaputu takozlarının değişim ve onarımı\nFarları, stop lambalarını ve sinyal lambaları\nAnten, dış dikiz aynası",
+          "D": "Tamponun, marşpiyel bakalitinin ve panjurun değişimini yapar\nTamponu, marşpiyel bakalitin ve panjurun özellikleri açıklanır,\nTamponu, marşpiyel bakaliti ve panjurun montaj metotları ve malzemeleri açıklanır.\nTamponu, marşpiyel bakaliti ve panjuru sökme- takma işlemlerinde kullanılan anahtarlar ve el aletlerini sıralaması sağlanır.\nTamponu, marşpiyel bakaliti ve panjurun değişimini yapması sağlanır.\nSpoilerin, ve araç yan çıtalarının değişimini yapar\nSpoiler, anten, dış dikiz aynası ve araç yan çıtalarının özellikleri açıklanır,\nSpoiler, anten, dış dikiz aynası ve araç yan çıtaları montaj metotları ve malzemeleri açıklanır.\nSpoiler, anten, dış dikiz aynası ve araç yan çıtaları sökme-takma işlemlerinde kullanılan anahtarlar ve el aletlerini sıralaması sağlanır.\nSpoiler, anten, dış dikiz aynası ve araç yan çıtalarının değişimini yapması sağlanır."
+        },
+        {
+          "theme": "Kabin İç Donanımları ve Döşeme",
+          "hours": "72",
+          "E": "Koltuklar\nHavalandırma sistemleri\nGüneş siperlikleri, iç dikiz aynası ve vites kumanda kolu\nAraç üzerinde göğüslük işlemleri\nKapı iç döşemeleri\nTavan döşemeleri\nArka cam önü ve bagaj iç döşemeleri",
+          "D": "Koltuk tamirini ve ayarını yapar\nHavalandırma sistemleri parçalarının montajını yapar"
+        }
+      ],
+      "hash": "d2b9320cc75c50a13ba3499696b491fcfb68ea880485557c6bb7e29fc0ba633e",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "HASARLI ARAÇ  İŞLEMLERİ_DBF 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/motorluarac.rar",
+      "units": [
+        {
+          "theme": "ARAÇLARDA HASAR TESPİTİ",
+          "hours": "36",
+          "E": "2918 sayılı Karayolları ve trafik kanunu ve trafik mevzuatı\nAraç üzerinde hasarı belirlemek\nHasar raporu hazırlamak",
+          "D": "Karayolu trafik kanunlarını ve trafik mevzuatında hasar konulu maddeleri açıklar.\nAraç üzerinde hasarı belirler\nHasar raporu hazırlar."
+        },
+        {
+          "theme": "HASARLI ARAÇ SİGORTA VE EKSPERTİZ İŞLEMLERİ",
+          "hours": "36",
+          "E": "5684 sayılı Sigorta Kanununu ve ilgili yönetmelikleri,\nSigorta şirketlerinin hasarlı araçlarda uygulayacağı işlemleri takip eder\nHasarlı araç alım satım işlemleri",
+          "D": "Sigortacılık ile ilgili kanun ve yönetmelik maddelerini açıklar.\nSigorta ve müşteri işlemlerini takip eder.\nHasarlı araç alım satım işlemlerini yapar."
+        }
+      ],
+      "hash": "ec0c3bc71e642a6c2480beecf780418bccb23bd0dbd7de77248c8b25afc82dc3",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "İŞ MAKİNELERİ SERVİSİ_DBF 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/motorluarac.rar",
+      "units": [
+        {
+          "theme": "İş Makineleri Arıza Tespiti",
+          "hours": "36",
+          "E": "Kompresyon ve silindir kaçak testi\nArıza tespiti 2.1Diagnos ile 2.2Monitör ile\nHidrolik devre takibi\nElektrik devre takibi",
+          "D": "Kompresyon ve silindir kaçak testini yapar."
+        },
+        {
+          "theme": "İş Makineleri Periyodik Bakımı",
+          "hours": "72",
+          "E": "İlk 250 saatlik bakım\nGerektiğinde yapılan bakımlar\n10 saatlik bakım\n50 saatlik bakım\n250 saatlik bakım\n500 saatlik bakım\n1000 saatlik bakım\n2000 saatlik bakım\n4000 saatlik bakım\n8000 saatlik bakım",
+          "D": "İş makinelerinin ilk 250 saatlik bakımını yapar."
+        }
+      ],
+      "hash": "d19e38e163248a93c7d96022b48e44356a1dc46a9d8b8d005b04dc8f9042f199",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "KALDIRMA İLETME MAKİNELERİ_DBF 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/motorluarac.rar",
+      "units": [
+        {
+          "theme": "Forkliftler",
+          "hours": "36",
+          "E": "Forkliftlerin genel",
+          "D": "Forkliftin genel görünüş ve uyarı sistemlerinin"
+        },
+        {
+          "theme": "Vinçler",
+          "hours": "36",
+          "E": "Kren ve vinçler",
+          "D": "Vinçlerin tekerlek tertibatının bakımını ve"
+        }
+      ],
+      "hash": "bf443a0ebb28b7aa209bd6576ff2c0d0c9bd2a9c9df503e841535acebe9bd218",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "MESLEKİ YABANCI DİL (MOTORLU ARAÇLAR TEKNOLOJİSİ)_DBF 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/motorluarac.rar",
+      "units": [
+        {
+          "theme": "Yabancı Dilde Otomotiv ve İş Makineleri Teknolojisi (İNGİLİZCE)",
+          "hours": "36",
+          "E": "Otomotiv motor teknolojisi ile ilgili kavramlar ve sistemler\nOtomotiv güç aktarma organlarının yabancı dilde ifadesi\nHareket kontrol sistemlerinin yabancı dilde ifadesi\nOtomotiv elektrik ve elektronik teknolojisi ile ilgili kavramlar ve sistemler\nİş makineleri mekanik ve hidroelektriği ile ilgili kavramlar ve sistemler\nElektrikli araçlar ile ilgili kavramlar ve sistemler",
+          "D": "Otomotiv motor teknolojisi ile ilgili kavramları ve sistemleri yabancı dilde ifade eder.\nOtomotiv güç aktarma organlarını yabancı dilde ifade eder.\nHareket kontrol sistemlerini yabancı dilde ifade eder.\nOtomotiv elektrik ve elektronik teknolojisi ile ilgili kavramları ve sistemleri yabancı dilde ifade eder."
+        },
+        {
+          "theme": "Yabancı Dilde Otomotiv Gövde ve Boya Teknolojisi (İNGİLİZCE)",
+          "hours": "36",
+          "E": "Otomotiv panel ile ilgili yabancı dilde kavramlar\nOtomotiv gövde ile ilgili yabancı dilde kavramlar\nOtomotiv gövde ile ilgili yabancı dilde yardımcı donanımlar\nOtomotiv boya yüzey hazırlama ile ilgili yabancı dilde kavramlar\nOtomotiv boya yüzey dolgu ile ilgili yabancı dilde kavramlar",
+          "D": "Otomotiv panel ile ilgili kavramları yabancı dilde ifade eder.\nOtomotiv gövde ile ilgili kavramları yabancı dilde ifade eder.\nOtomotiv gövde yardımcı donanımları yabancı dilde ifade eder."
+        }
+      ],
+      "hash": "9b3af395a4d959d58eca1ab5f6f1395456eb126523e7416ad35f85f4b08f7c17",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "OTOMOTİV KONFOR SİSTEMLERİ_DBF 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/motorluarac.rar",
+      "units": [
+        {
+          "theme": "Gövde Konfor Sistemleri",
+          "hours": "54",
+          "E": "Merkezi kilit sistemi\nOtomatik kapı camları\nElektrikli aynalar\nIsıtmalı cam ve aynalar\nSunroof mekanizması\nElektrik kumandalı koltuklar\nSilecek ve cam yıkama sistemleri\nYağmur sensörü",
+          "D": "Merkezî kilit sistemini kontrol edip elemanlarını değiştirir.\nOtomatik kapı camları kumanda sistemlerini kontrol edip elemanlarını değiştirir.\nElektrikli aynaları kontrol edip değiştirir.\nIsıtmalı cam ve aynaları kontrol edip değiştirir.\nSunroof mekanizmasını kontrol edip değiştirir.\nElektrik kumandalı koltukları kontrol edip değiştirir."
+        },
+        {
+          "theme": "Sürüş Konfor Sistemleri",
+          "hours": "54",
+          "E": "Start-stop tertibatı\nPark manevra asistanı\nAkıllı far sistemi\nHız sabitleyici\nTakip mesafesi sensörü\nŞerit değiştirme asistanı\nHaberleşme ve yol takip sistemleri\nYokuş/iniş destek sistemi",
+          "D": "Start-stop tertibatını kontrol edip değiştirir.\nPark manevra asistanını kontrol edip değiştirir.\nAkıllı far sistemini kontrol edip değiştirir.\nHız sabitleyiciyi sistemini kontrol edip değiştirir."
+        }
+      ],
+      "hash": "5846c91f3c63be6cb9349e4868546fef8317b1aca3257e265759c8791e2d4ad5",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "OTOMOTİV MOTOR YENİLEŞTİRME_DBF 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/motorluarac.rar",
+      "units": [
+        {
+          "theme": "Düz Yüzey Yenileştirme",
+          "hours": "40",
+          "E": "Parçaların temizlenmesi ve kontrolü\nParçalarda çatlak kontrolü ve onarımı\nTaşlama tezgâhları ve taşları\nSilindir kapaklarının yenileştirilmesi\nMotor bloğunun yenileştirilmesi\nManifold, volan ve baskı plakasını yenileştirme",
+          "D": "Taşlanacak parçaların temizlik ve kontrollerini yapar.\nParçalarda çatlak kontrolü ve onarımı yapar."
+        },
+        {
+          "theme": "Silindir Yenileştirme",
+          "hours": "35",
+          "E": "Silindirlerin kontrolü\nSilindir rektifiyesi\nSilindir honlama",
+          "D": "Silindirlerin kontrolünü yapar.\nSilindirleri rektifiye eder."
+        },
+        {
+          "theme": "Supap Düzeneğini Yenileştirme",
+          "hours": "25",
+          "E": "Supap yenileştirme\nSupap kılavuzları, itici ve külbütör uçları yenileştirilme\nSupap yuvalarını yenileştirme\nBaga geçirme",
+          "D": "Supapları yenileştirir.\nSupap kılavuzları, itici ve külbütör uçlarını yenileştirir."
+        },
+        {
+          "theme": "Krank ve Kam Mili Yenileştirme",
+          "hours": "40",
+          "E": "Krank milleri\nKrank mili taşlama tezgâhları ve taşlama taşları\nAna ve kol yatak muylularını taşlanması\nPolisaj\nKam milleri",
+          "D": "Krank millerini kontrol eder.\nKrank mili taşlama tezgâhını hazırlayıp krank milini bağlar."
+        },
+        {
+          "theme": "Motor Yataklarını Yenileştirme",
+          "hours": "20",
+          "E": "Yağ ve krank mili eksenel boşluğu\nYatak arızaları ve nedenleri\nKam mili yatakları",
+          "D": "Yağ boşluğu ve krank mili eksenel boşluğunu ölçer.\nAna yatak arızalarını tespit edip değiştirir.\nKam mili yataklarını yenileştirir."
+        },
+        {
+          "theme": "Piston ve Biyel Yenileştirme",
+          "hours": "20",
+          "E": "Piston arızalarının tespiti ve yenileştirilmesi\nSegman arızalarının tespiti ve yenileştirilmesi\nBiyel arızalarının tespiti ve yenileştirilmesi",
+          "D": "Piston arızalarını tespit edip yenileştirir.\nSegman arızalarını tespit edip yenileştirir.\nBiyel arızalarını tespit edip yenileştirir."
+        }
+      ],
+      "hash": "1855bdb4dd58a66588d504797822698659a66550696a6f7e1b015382b588161c",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "OTOMOTİV PERİYODİK BAKIM_DBF 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/motorluarac.rar",
+      "units": [
+        {
+          "theme": "Motorun Periyodik Bakımı",
+          "hours": "30",
+          "E": "Yağ ve yağ filtreleri\nMotor yakıt ve ateşleme sistemleri elemanları\nMotor üzerindeki kayışlar\nSoğutma sistemi elemanları\nZaman ayar mekanizmaları\nSupap boşluk ayarı",
+          "D": "Motor yağını ve filtresini değiştirir.\nMotor yakıt ve ateşleme sisteminin periyodik bakımını yapar\nMotor üzerindeki yardımcı ekipmanlarına hareket veren kayış(ları) değiştirir.\nMotor soğutma sisteminin periyodik bakımını yapar\nZaman ayar mekanizmalarının periyodik bakımını yapar\nSupap boşluk ayarını yapar."
+        },
+        {
+          "theme": "Aktarma Organlarının Periyodik Bakımı",
+          "hours": "15",
+          "E": "Debriyaj sisteminde meydana gelen arızalar\nVites kutusunun araçtan sökülmesini gerektiren durumlar\nDiferansiyelin araçtan sökülme yöntemleri",
+          "D": "Debriyaj sisteminin periyodik bakımını yapar.\nVites kutusunun periyodik bakımını yapar.\nŞaft, diferansiyel ve aksların periyodik bakımını yapar."
+        },
+        {
+          "theme": "Fren Sisteminin ve Lastiklerin Periyodik Bakımı",
+          "hours": "15",
+          "E": "Fren sistemi\nLastik ve jantlar",
+          "D": "Fren sisteminin periyodik bakımını yapar\nAraç lastiklerinin periyodik kontrolünü ve değişimini yapar"
+        },
+        {
+          "theme": "Direksiyon sisteminin Periyodik Bakımı",
+          "hours": "10",
+          "E": "Direksiyon sisteminin arızaları\nDireksiyon hidrolik yağ pompası ve yağ seviyesi",
+          "D": "Mekanik direksiyon sisteminin periyodik bakımını yapar\nHidrolik direksiyon sisteminin periyodik bakımını yapar"
+        },
+        {
+          "theme": "Süspansiyon sisteminin Periyodik Bakımı",
+          "hours": "10",
+          "E": "Süspansiyon sisteminin arızaları\nÖn düzen elemanlarının arızaları",
+          "D": "Süspansiyon sisteminin periyodik bakımını yapar\nÖn düzen elemanlarının periyodik bakımını yapar"
+        },
+        {
+          "theme": "Elektrik ve Elektronik Sistemlerin Periyodik Bakımı",
+          "hours": "28",
+          "E": "Motorlu araçlarda elektrik ve elektronik sistemlerin periyodik bakımı\nKalorifer ve klima sisteminin periyodik bakımı\nAydınlatma sistemi bakımı\nPeriyodik bakımlarda son işlemler",
+          "D": "Elektrik ve elektronik sistemlerin periyodik bakımlarını yapar.\nKalorifer ve klima sisteminin periyodik bakımını yapar.\nAydınlatma sisteminin periyodik bakımını yapar."
+        }
+      ],
+      "hash": "61d8fa8d921d84d05a3d478b396805054fa28284dfe6a34d229e4ee754a5c20b",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "OTOMOTİV SAC VE GÖVDE KAYNAĞI _DBF 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/motorluarac.rar",
+      "units": [
+        {
+          "theme": "Elektrik ark kaynağı",
+          "hours": "25",
+          "E": "Elektrik ark kaynağı\nYatayda dikiş çekme\nYatayda küt ek kaynak",
+          "D": "Elektrik ark kaynağına hazırlık işlemlerini yapar.\nElektrik ark kaynağı ile yatayda dikiş çeker.\nElektrik ark kaynağı ile yatayda küt ek kaynağı yapar"
+        },
+        {
+          "theme": "Oksi-gaz kaynağı",
+          "hours": "30",
+          "E": "Oksi-gaz kaynağı\nOksi-gaz kaynağı uygulama teknikleri\nTelli kaynak uygulamaları\nKenet (büküntü) kaynağı",
+          "D": "Oksi-gaz kaynağına hazırlık işlemlerini yapar\nOksi-gaz kaynağı ile yatayda dikiş çeker\nOksi-gaz kaynağı ile yatayda telli dikiş çeker.\nOksi-gaz kaynağı ile kenet (büküntü) kaynağı yapar"
+        },
+        {
+          "theme": "Punta Kaynağı",
+          "hours": "25",
+          "E": "Punta kaynağı\nPunta kaynak uygulama teknikleri\nPunta kaynağı ile montaj işlemleri",
+          "D": "Punta kaynağına hazırlık işlemlerini yapar\nPunta kaynağı yapar\nPunta kaynağı ile montaj işlemleri yapar"
+        },
+        {
+          "theme": "Gazaltı Kaynağı",
+          "hours": "50",
+          "E": "Gazaltı kaynağı\nGazaltı kaynağı uygulama teknikleri\nKüt ek kaynağı uygulama teknikleri\nKöşe kaynağı\nAlüminyum kaynağı\nTapa kaynağı",
+          "D": "Gazaltı kaynağı için hazırlık işlemlerini yapar\nGazaltı kaynağı ile yatayda dikiş kaynağı yapar\nGazaltı kaynağı ile yatayda küt ek kaynağı yapar\nGazaltı kaynağı ile köşe kaynağı yapar\nGazaltı kaynağı ile alüminyum kaynağı yapar\nGazaltı kaynağı ile tapa kaynağı yapar"
+        },
+        {
+          "theme": "Lehimleme",
+          "hours": "25",
+          "E": "Yumuşak lehimle\nYumuşak lehimle sızdırmazlık sağlama\nSert lehim\nSert lehimleme uygulama alanları ve teknikleri",
+          "D": "Yumuşak lehimleme için hazırlık işlemlerini yapar\nYumuşak lehimleme yapar\nSert lehimleme için hazırlık işlemlerini yapar\nSert lehimleme yapar"
+        },
+        {
+          "theme": "Perçinleme",
+          "hours": "25",
+          "E": "Pop perçinler\nPerçinli birleştirme uygulama alanları ve teknikleri\nŞişirmeli perçinler\nŞişirmeli perçinli birleştirme uygulama alanları ve teknikleri",
+          "D": "Perçinle birleştirme için hazırlık işlemlerini yapar\nPerçinle birleştirme işlemi yapar\nŞişirmeli perçinleme için hazırlık işlemlerini yapar\nŞişirmeli perçinleme ile birleştirme işlemi yapar"
+        }
+      ],
+      "hash": "0bcb6cca70f8e3685b55a8ecb68d130aaabdadff874084ba23be6fd541ed904e",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "OTOMOTİV YÜZEY KAPLAMA UYGULAMALARI_DBF 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/motorluarac.rar",
+      "units": [
+        {
+          "theme": "Folyo Uygulamaları",
+          "hours": "36",
+          "E": "Folyolar\nFolyo uygulama alanları ve malzemenin özellikleri\nFolyo uygulama teknikleri\nFolyo hataları",
+          "D": "Aracı uygulamaya hazırlar\nKullanılacak malzemeyi hazırlar\nFolyo uygulamasını yapar\nUygulama sonrası kontrolleri yapar"
+        },
+        {
+          "theme": "Cam Filmi Uygulamaları",
+          "hours": "36",
+          "E": "Cam filmleri\nCam filmi uygulama alanları ve malzemenin özellikleri\nCam filmi uygulama teknikleri\nCam filmi hataları",
+          "D": "Aracı uygulamaya hazırlar\nKullanılacak malzemeyi hazırlar"
+        }
+      ],
+      "hash": "0a5fe7ce41f12db43cc6120c9775123293ce428761bb206c75f17136db143da3",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "OTOMOTİV_TEST_TEKNİKLERİ_DBF 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/motorluarac.rar",
+      "units": [
+        {
+          "theme": "Arıza Tespiti Hazırlık İşlemleri",
+          "hours": "15",
+          "E": "İş organizasyonuna ilişkin prosedürler\nArıza tespitinde kullanılacak araç gereçler\nKontrol ve test işlemleri öncesi araç üzerinde yapılacak hazırlık ve ön kontroller",
+          "D": "İş organizasyonunu yapar.\nKullanılacak araç, gereç ve malzemeleri belirler.\nKontrol ve test işlemleri öncesi araç üzerinde hazırlık ve ön kontrol yapar."
+        },
+        {
+          "theme": "Kompresyon Testi",
+          "hours": "10",
+          "E": "Kompresyon testine hazırlık işlemleri\nKompresyon testi\nKompresyon test sonuçlarının yorumlanması ve arıza tespiti",
+          "D": "Kompresyon testi hazırlık işlemlerini yapar\nKompresyon testi yapar\nKompresyon test sonuçlarını yorumlayarak arıza tespiti yapar"
+        },
+        {
+          "theme": "Vakum Testi",
+          "hours": "10",
+          "E": "Vakum testine hazırlık işlemleri\nVakum testi\nVakum test sonuçlarının yorumlanması ve arıza tespiti",
+          "D": "Vakum testi hazırlık işlemlerini yapar\nVakum testi yapar\nVakum test sonuçlarını yorumlayarak arıza tespiti yapar"
+        },
+        {
+          "theme": "Silindir Kaçak Testi",
+          "hours": "12",
+          "E": "Silindir kaçak testine hazırlık işlemleri\nSilindir kaçak testi\nSilindir kaçak test sonuçlarının yorumlanması ve arıza tespiti",
+          "D": "Silindir kaçak testine hazırlık işlemlerini yapar\nSilindir kaçak testi yapar\nSilindir kaçak testi sonuçlarını yorumlayarak arıza tespiti yapar"
+        },
+        {
+          "theme": "Motor Yağ Basınç Testi",
+          "hours": "10",
+          "E": "Motor yağ basınç testine hazırlık işlemleri\nMotor yağ basınç testi\nMotor yağ basınç test sonuçlarının yorumlanması ve arıza tespiti",
+          "D": "Motor yağ basınç testine hazırlık işlemlerini yapar\nMotor yağ basınç testi yapar\nMotor yağ basınç testi sonuçlarını yorumlayarak arıza tespiti yapar"
+        },
+        {
+          "theme": "Yakıt sistemi basınç testi",
+          "hours": "10",
+          "E": "Yakıt sistemi basınç testine hazırlık işlemleri\nYakıt sistemi basınç testi\nYakıt sistemi basınç test sonuçlarının yorumlanması ve arıza tespiti",
+          "D": "Yakıt sistemi basınç testine hazırlık işlemlerini yapar\nYakıt sistemi basınç testi yapar\nYakıt sistemi basınç testi sonuçlarını yorumlayarak arıza tespiti yapar"
+        },
+        {
+          "theme": "Supap Ayarı",
+          "hours": "10",
+          "E": "Supap ayarı için motorun hazırlanması\nSupap ayarının yapılışı\nSupap ayarının bozuk olmasının motor çalışma performansı açısından önemi",
+          "D": "Supap ayarına hazırlık işlemlerini yapar\nSupap ayarı yapar\nSupap ayarını motoru çalıştırarak kontrol eder"
+        },
+        {
+          "theme": "Tanılama (Diagnostik) Teknikleri",
+          "hours": "15",
+          "E": "Tanılama (diagnostik) cihazı ile hata bulma, ölçüm yorumlama ve hata silme metotları\nVeri haberleşme hattı çeşitleri, özellikleri ve elemanları\nMotor Sistemlerinin kontrol ve arıza bulma yöntemleri\nGüç aktarma organları elemanlarının, kontrol ve arıza bulma yöntemleri\nHareket kontrol sistemlerinin kontrol ve arıza bulma yöntemleri\nElektrik/elektronik sistemlerin kontrol ve arıza bulma yöntemleri",
+          "D": "Tanılama (diagnostik) testine hazırlık işlemlerini yapar\nVeri haberleşme hattı elemanlarını test eder.\nMotor sistemlerine tanılama (diagnostik) test uygular\nGüç aktarma organlarına tanılama (diagnostik) test uygular.\nHareket kontrol sistemine tanılama (diagnostik) test uygular.\nElektrik/elektronik sistemlere tanılama (diagnostik) test uygular."
+        },
+        {
+          "theme": "Egzoz Emisyon Kontrolleri",
+          "hours": "12",
+          "E": "Egzoz emisyon kontrolü için aracın hazırlanması\nEgzoz emisyon kontrolünün yapılışı\nEgzoz emisyon kontrolü sonuçlarının yorumlanması ve arıza tespiti",
+          "D": "Egzoz emisyon kontrolü için hazırlık işlemlerini yapar\nEgzoz emisyon kontrolünü yapar."
+        },
+        {
+          "theme": "Motor Güç Testi",
+          "hours": "10",
+          "E": "Motor güç testinin amacı\nMotor güç testinde kullanılan ekipmanlar\nMotor güç testinin yapılışı\nMotor güç testi sonucu yapılacak işlemler",
+          "D": "Test öncesi gerekli kontrolleri yapar.\nMotoru teste hazırlar.\nMotor üzerinde gerekli testleri uygular.\nTest sonu işlemleri gerçekleştirir"
+        },
+        {
+          "theme": "Fren Testi",
+          "hours": "10",
+          "E": "Fren testine hazırlık işlemleri\nFren testi\nFren test sonuçlarının yorumlanması ve arıza tespiti",
+          "D": "Fren testine hazırlık işlemlerini yapar\nFren testi yapar\nFren testi sonuçlarını yorumlayarak arıza tespiti yapar"
+        },
+        {
+          "theme": "Yanal Kayma Testi",
+          "hours": "10",
+          "E": "Yanal kayma testine hazırlık işlemleri\nYanal kayma testi\nYanal kayma test sonuçlarının yorumlanması ve arıza tespiti",
+          "D": "Yanal kayma testine hazırlık işlemlerini yapar\nYanal kayma testi yapar\nYanal kayma testi sonuçlarını yorumlayarak arıza tespiti yapar"
+        },
+        {
+          "theme": "Süspansiyon Testi",
+          "hours": "10",
+          "E": "Süspansiyon testine hazırlık işlemleri\nSüspansiyon testi\nSüspansiyon test sonuçlarının yorumlanması ve arıza tespiti",
+          "D": "Süspansiyon testine hazırlık işlemlerini yapar\nSüspansiyon testi yapar\nSüspansiyon testi sonuçlarını yorumlayarak arıza tespiti yapar"
+        },
+        {
+          "theme": "Ön Düzen Ayarı",
+          "hours": "16",
+          "E": "Ön düzen ayarı hazırlık işlemleri\nÖn düzen ayarı\nÖn düzen ayarı yapılan araçta kontroller",
+          "D": "Ön düzen ayarına hazırlık işlemlerini yapar\nÖn düzen ayarını yapar\nÖn düzen ayarı sonu işlemleri gerçekleştirir"
+        },
+        {
+          "theme": "Balans Ayarı",
+          "hours": "10",
+          "E": "Balans ayarı hazırlık işlemleri\nBalans ayarı",
+          "D": "Balans ayarına hazırlık işlemlerini yapar\nBalans ayarını yapar"
+        },
+        {
+          "theme": "Far Ayarı",
+          "hours": "10",
+          "E": "Far ayarı hazırlık işlemleri\nFar ayarı",
+          "D": "Far ayarına hazırlık işlemlerini yapar\nFar ayarını yapar"
+        }
+      ],
+      "hash": "5e6203aa41b9c3d9b1e1a036cd58cb827e524faa3e2d1711ad200b11dd67a617",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "PERSONEL YÜKSELTİCİ PLATFORMLAR_DBF 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/motorluarac.rar",
+      "units": [
+        {
+          "theme": "Statik personel yükseltici platformlar",
+          "hours": "54",
+          "E": "Mobil personel yükseltici platformlar\nMobil personel yükseltici platformlar Hidrolik Sistemi\nMobil personel yükseltici platformlar Yürüyüş Sistemi\nMobil personel yükseltici platformlar Elektrik Sistemi\nMobil personel yükseltici platformlar Periyodik Bakımı\nMobil personel yükseltici platformlar güvenliği",
+          "D": "Mobil personel yükseltici platformların"
+        },
+        {
+          "theme": "Mobil personel yükseltici platformlar",
+          "hours": "54",
+          "E": "Araç üstü personel",
+          "D": "Araç üstü personel yükseltici platformların genel görünüş ve sistemlerinin kontrolünü yapar."
+        },
+        {
+          "theme": "Araç üstü personel yükseltici platformlar",
+          "hours": "36",
+          "E": "Araç üstü personel yükseltici platformlar",
+          "D": "Araç üstü personel yükseltici platformlar"
+        }
+      ],
+      "hash": "14639079686baa4d07ac08b5fe1561c506e8bb98191db6b7cc143552d8045f18",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "TEMEL_MAKİNE_ELEMANLARI_DBF 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/motorluarac.rar",
+      "units": [
+        {
+          "theme": "Birleştirme Elemanları",
+          "hours": "36",
+          "E": "Sökülebilen Birleştirme Elemanları 1.1. Kamalar 1.2. Pimler 1.3. Vida, cıvata ve somunlar 1.4. Tolerans hesaplamaları 1.5. Yüzey kalite işaretleri 1.6. Sökülebilen birleştirme elemanlarının hesapları\nSökülemeyen Birleştirme Elemanları 2.1. Perçinler 2.2. Kaynaklı birleştirmeler 2.3. Lehimleme\nYağlar ve Yağlama 3.1. Madensel yağlar 3.2. Kataloga uygun yağlama 3.3. Soğutma sıvıları 3.4. Yağ katalogları",
+          "D": "Sökülebilen birleştirme elemanları ile birleştirme yapar.\nSökülemeyen birleştirme elemanları ile birleştirme yapar.\nMakine elemanlarının kataloglarına uygun şekilde yağ bakımını yapar."
+        },
+        {
+          "theme": "Hareket İletme Elemanları",
+          "hours": "36",
+          "E": "Miller, Muylu ve Yataklar 1.1. Miller, muylular ve yataklar 1.2. Yuvarlanma dirençli yataklar 1.3. Mil, muylu ve yatakların hesapları\nKayış, Kasnak, Dişli Çark ve Zincirler 2.1. Kayış, kasnak dişli çark ve zincirler 2.2. Kayış, kasnak dişli çark ve zincirlerinin hesaplamaları\nKavramalar",
+          "D": "Miller, muylular ve yatakların seçimini yapar.\nKayış kasnak hareket iletim modeli geliştirir.\nKavramaların yerini ve özelliklerini belirler."
+        }
+      ],
+      "hash": "9f64350f36223f855b6d307747db54ef63e68172fc1344a47250666534e151da",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "YAKIT HÜCRELİ ARAÇLAR12_DBF 12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/motorluarac.rar",
+      "units": [
+        {
+          "theme": "Enerji Kaynağı Olarak Hidrojen",
+          "hours": "14",
+          "E": "Hidrojenin Kimyasal Özellikleri\nHidrojenin Kullanımı",
+          "D": "Hidrojenin kimyasal özelliklerini açıklar.\nHidrojenin kullanımını açıklar."
+        },
+        {
+          "theme": "Hidrojen Depolama Sistemleri",
+          "hours": "12",
+          "E": "Depolama Sistemleri\nÇeşitleri",
+          "D": "Hidrojen depolama sistemlerini açıklar.\nHidrojen depolama sistem çeşitlerini açıklar."
+        },
+        {
+          "theme": "Yakıt Hücreleri",
+          "hours": "24",
+          "E": "Yakıt Hücreleri Bileşenleri\nYakıt Hücreleri Çeşitleri\nYakıt Hücresi Kimyasal Reaksiyonları\nYakıt Hücreleri Elektrik Ölçümleri",
+          "D": "Yakıt hücrelerini ve bileşenlerini açıklar.\nYakıt hücreleri çeşitlerini açıklar.\nYakıt hücresi kimyasal reaksiyonlarını açıklar.\nYakıt hücreleri elektrik ölçümlerini yapar."
+        },
+        {
+          "theme": "Yakıt Hücreli Araçlarda Elektrik Makineleri ve Bataryalar",
+          "hours": "10",
+          "E": "Yakıt Hücreli Araçlarda Kullanılan Bataryalar\nYakıt Hücreli Araçlarda Kullanılan Elektrik Makineleri",
+          "D": "Yakıt hücreli araçlarda kullanılan bataryaları ve çeşitlerini açıklar.\nYakıt hücreli araçlarda kullanılan elektrik motorlarını açıklar."
+        },
+        {
+          "theme": "Yakıt Hücreli Araçlarda Yönetim Sistemleri",
+          "hours": "12",
+          "E": "Yakıt Hücresi Yönetimi\nBatarya Yönetimi\nElektrik Motoru ve Sürücü Sistemleri",
+          "D": "Yakıt hücresi yönetimini açıklar.\nBatarya yönetimini açıklar.\nElektrik motoru ve sürücü sistemlerini açıklar."
+        }
+      ],
+      "hash": "be9af26a0fb18cc44bab3fd80f8a503d4e74f3e225bc3460f720ae247ecdced3",
+      "formDate": "10.07.2025",
+      "grade": "12",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "9 ARAÇ TEKNOLOJİSİ ATÖLYESİ",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/motorluarac.rar",
+      "units": [
+        {
+          "theme": "İş Sağlığı ve Güvenliği",
+          "hours": "9",
+          "E": "Anahtar çeşitleri\nÖzel takımlar\nMotorlu araç kaldırma, sehpalama, motorlu araçların alet ve donanımları\nÖlçü ve kontrol aletleri ile ölçme kontrol",
+          "D": "Anahtar takımlarını kullanım yerlerine uygun şekilde kullanır.\nMesleğe özel el takımlarını kullanım yerlerine uygun şekilde kullanır.\nMotorlu araç kaldırma, sehpalama alet ve donanımlarını uygun şekilde kullanır.\nÖlçü aletleri ile ölçme ve kontrol işlemlerini yapar."
+        },
+        {
+          "theme": "Temel Servis Ekipmanları",
+          "hours": "18",
+          "E": "Kesme\nGönyeleme\nMarkalama\nTaşlama\nBileme\nDelik Delme\nKılavuz ile Diş Açma\nPafta ile Diş Açma\nPerçinleme\nCıvata Sökme ve Takma",
+          "D": "Metal iş parçasını istenilen boyutlarda keser.\nMetal iş parçasını eğeleyerek gönyeye getirir.\nİş parçası üzerine istenilen markalamayı yapar."
+        },
+        {
+          "theme": "Temel Mekanik İşlemler",
+          "hours": "36",
+          "E": "İçten yanmalı motorların tanımı\nİçten yanmalı motorun genel yapısı ve parçaları\nAlternatif motorlar\nMotor terimleri\nMotoru senteye getirme",
+          "D": "İçten yanmalı motorların tanımı, tarihçesi ve kullanıldığı yerleri açıklar.\nİçten yanmalı bir motorun genel yapısını oluşturan parçaları sıralar.\nAlternatif motorları ve çeşitlerini sıralar.\nMotor terimlerini açıklar.\nMotoru senteye getirme işlemini yapar."
+        },
+        {
+          "theme": "Motor Terimleri ve Motoru Senteye Getirme",
+          "hours": "18",
+          "E": "Motor Takozlarının Kontrolleri ve Değişimi\nManifoldların Kontrolleri ve Değişimi\nSilindir Kapağı Kontrolleri ve Değişimi\nSilindir bloğu kontrolleri ve değişimi",
+          "D": "Motor bağlantı takozlarının kontrollerini ve değiştirme işlemlerini yapar.\nEmme ve egzoz manifoldlarının kontrol ve değişimini yapar."
+        },
+        {
+          "theme": "Sabit Motor Parçaları",
+          "hours": "27",
+          "E": "Külbütör mekanizması kontrol ve değişimi\nKam mili kontrol ve değişimi\nZaman ayar mekanizması kontrol ve değişimi\nSupap mekanizması kontrol ve değişimi\nDeğişken supap zamanlama mekanizması kontrol ve değişimi",
+          "D": "Külbütör mekanizmasının kontrollerini ve değişimini yapar.\nKam milinin kontrollerini ve değişimini yapar.\nZaman ayar mekanizmasının kontrollerini ve değişimini yapar.\nSupap mekanizmasının kontrollerini ve parça değişimini yapar."
+        },
+        {
+          "theme": "Supap Sistemleri",
+          "hours": "54",
+          "E": "Motorlarda soğutma sistemi bakım, onarım ve kontrolü\nMotorlarda yağlama sistemi bakım, onarım ve kontrolü",
+          "D": "Motor soğutma sistemlerinin bakım ve onarımını yapar.\nMotor yağlama sistemlerinin bakım ve onarımını yapar."
+        },
+        {
+          "theme": "Motor Donanımları",
+          "hours": "27",
+          "E": "Piston Biyel Mekanizması kontrol ve ölçümü\nKrank mili kontrol ve değişimi\nKrank keçesinin, yatakların kontrol ve değişimi\nVolanın kontrol ve değişimi",
+          "D": "Piston-biyel mekanizması kontrolünü ve değişimini yapar.\nKrank milinin kontrolünü ve değişimini yapar"
+        },
+        {
+          "theme": "Piston Biyel Krank Mekanizması",
+          "hours": "63",
+          "E": "Basit Elektrik Devreleri\nSeri ve paralel elektrik devreleri\nElektriğin manyetik ve kimyasal etkisi",
+          "D": "Basit elektrik devre elemanlarının; gerilim, akım şiddeti, direnç değerlerini ölçer.\nSeri ve paralel devrelerde gerilim ve akım şiddetini ölçerek direnç değerini hesaplar.\nElektriğin manyetik ve kimyasal etkisi deneylerini yapar."
+        },
+        {
+          "theme": "Araçlarda Temel Elektrik İşlemleri",
+          "hours": "27",
+          "E": "Elektronik Devre Elemanlarının kontrolü\nÇeşitli Elektronik Devrelerin yapımı",
+          "D": "Elektronik devre elemanlarının kontrolünü yapar.\nBasit elektronik devreler kurar."
+        },
+        {
+          "theme": "Araçlarda Temel Elektronik İşlemleri",
+          "hours": "27",
+          "E": "Akü kontrolleri ve değişimi\nAkü Şarj işlemi",
+          "D": "Akünün kontrolünü ve değişimini yapar.\nAküyü şarj eder."
+        },
+        {
+          "theme": "Otomotiv Aküleri",
+          "hours": "18",
+          "E": "Otomotiv Aküleri",
+          "D": "Otomotiv Aküleri"
+        }
+      ],
+      "hash": "3c5649e7fa29fa2529e942236f168c02c54dc7f5c1f9f6d5822472c00f6d2ad5",
+      "formDate": "10.07.2025",
+      "grade": "9",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    }
+  ]
+}

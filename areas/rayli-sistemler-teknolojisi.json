@@ -1,0 +1,1484 @@
+{
+  "schema": 1,
+  "version": 1,
+  "area": "Raylı Sistemler Teknolojisi",
+  "courses": [
+    {
+      "name": "RAYLI SİSTEMLERDE TEMEL İŞLEMLER 9",
+      "model": "maarif",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9/rayli.rar",
+      "units": [
+        {
+          "theme": "İş Sağlığı ve Güvenliği",
+          "hours": "8",
+          "D": "İş sağlığı ve güvenliği tedbirlerini alabilme",
+          "E": "Atölye Kuralları ve Çalışma Güvenliği Mekanikte İş Sağlığı ve Güvenliği Elektrikte İş Sağlığı ve Güvenliği",
+          "steps": "Atölye kurallarını inceleyerek güvenli çalışma yönergesi oluşturmak Atölyede iş kazaları ve korunma yollarını listelemek İlk yardım kuralları için bilgilendirme afişi hazırlamak Kişisel koruyucu donanımları tanıyıp eşleştirmek Kişisel koruyucu donanımları doğru şekilde kullanmak Mekanik el aletleri ve elektrikli makineleri güvenli kullanım kurallarına göre tanımak Mekanik kazalara yönelik örnek olay incelemesi yapmak Mekanik atölyesinde İSG tedbirlerini uygulamak Elektrik kazalarının nedenlerini sınıflandırmak Elektrik çarpmasına doğru müdahale uygulaması yapmak Elektrik güvenliği kontrol listesi hazırlamak Elektrik çalışmalarında İSG kurallarını uygulamak Uygulamalı iş sağlığı ve güvenliği denetimi yapmak",
+          "skills": "SDB2.2",
+          "values": "D16.1, D16.3",
+          "literacy": "OB1, OB2, OB4"
+        },
+        {
+          "theme": "Temel El İşlemleri",
+          "hours": "40",
+          "D": "Temel el işlemlerini yapabilme",
+          "E": "Malzeme Özellikleri Mekanik El Aletleri Eğeleme İşlemi Mekanik Ölçü Aletleri Markalama İşlemi Elle Kesme İşlemi",
+          "steps": "Malzemeleri mekanik, fiziksel ve kimyasal özelliklerine göre ayırt etmek Malzemelerin doğaya ve çevreye etkilerini incelemek Malzeme seçerken çevreye duyarlı olmak Saf metaller ile alaşımları karşılaştırmak ve kullanım gerekçelerini rapor hâlinde sunmak Demir yolunda kullanılan rayları kimyasal ve mekanik özelliklerine göre tablo hâline getirmek Ray profillerini (UIC 54, UIC 60 vb.) karşılaştırmak İşe uygun el aletini seçmek Düz yüzey eğeleme yapmak Düzlem yüzey eğelemek ve ölçüye getirmek Eğik yüzey eğeleme yaparak (pah kırma) ölçü ve gönyesine getirme işlemlerini yapmak Ölçü aletlerinin kalibrasyonunu yapmak ve kontrolünü sağlamak",
+          "values": "D3.2, D3.4, D16.1, D16.3, D18.3"
+        },
+        {
+          "theme": "Delme ve Vida İşlemleri",
+          "hours": "32",
+          "D": "Delme ve vida işlemlerini yapabilme",
+          "E": "Delik Açma Elle Kılavuz Çekme Elle Pafta Çekme",
+          "skills": "SDB2.1",
+          "literacy": "OB4"
+        },
+        {
+          "theme": "Makine Elemanları ve Uygulamaları",
+          "hours": "32",
+          "D": "Makine elemanları ile uygulama yapabilme",
+          "E": "Cıvata-Somunlu Bağlantı Pernolu ve Gupilyalı Bağlantı Pimli Bağlantı Kamalı Mil Bağlantı Perçinleme",
+          "steps": "Devir sayısı hesaplamak Soğutma sıvısının çeşitlerini ve gerekliliğini değerlendirmek Delinecek malzemeyi sabitleyerek delme işlemi yapmak Parça üzerine kesme, delme ve eğeleme işlemi yapmak Matkap tezgâhında delme işlemi yapmak Havşa frezesi ile havşa açmak El ile kılavuz çekmek El ile pafta çekmek Havya altlığı yapmak Delme ve vidalama aletlerinin bakımlarını yapmak Delme ve vida işlemleri teknik raporu hazırlamak",
+          "values": "D3.2, D16.3",
+          "literacy": "OB2, OB4"
+        },
+        {
+          "theme": "Temel Kaynak İşlemleri",
+          "hours": "32",
+          "D": "Temel kaynak işlemleri yapabilme",
+          "E": "Elektrik Arkı Oluşturma Elektrik Arkıyla Yatayda Düz Dikiş Elektrik Arkıyla Yatayda Küt Ek Kaynak Elektrik Arkıyla Yatayda Köşe Kaynak Elektrik Arkıyla Yatayda Bindirme Kaynak",
+          "steps": "İki parça arasında cıvata ve somunla bağlantı yapmak Kör delikli-cıvatalı bağlantı yapmak Pernolu ve gupilyalı bağlantı yapmak Pimli ve kamalı bağlantılar yapmak İki parçayı silindirik pimle birleştirmek Parça üzerine markalama ve nokta vurma yapmak Perçin delik çapı hesaplamak Perçin boyu hesaplamak İki parçayı perçinleme (pop perçin) ile birleştirmek ve perçinlemenin sağlamlığını kontrol etmek Parça bağlantı arızalarına çözüm geliştirmek",
+          "values": "D3.2",
+          "literacy": "OB1, OB4"
+        },
+        {
+          "theme": "İletken Bağlantıları",
+          "hours": "16",
+          "D": "İletken bağlantıları yapabilme",
+          "E": "Elektrik Devrelerinde Kullanılan İletkenler İletken Bağlantı Yöntemleri",
+          "steps": "Kaynak makinesi kurulumu ve bağlantılarını yapmak Elektrik arkı ile yatayda düz dikiş çekmek Elektrik arkı ile yatayda küt ek kaynak yapmak Elektrik arkı ile yatayda iç köşe kaynak yapmak Elektrik arkı ile yatayda dış köşe kaynak yapmak Bindirme payı hesaplamak ve yüzey hazırlamak Elektrik arkı ile yatayda bindirme kaynak yapmak Kaynak hatalarını giderme uygulaması yapmak Atık metal elemanları kaynakla montajlayarak ürün oluşturmak",
+          "skills": "SDB3.3",
+          "values": "D5.2, D16.3",
+          "literacy": "OB4"
+        },
+        {
+          "theme": "Zayıf Akım Tesisat Devreleri",
+          "hours": "24",
+          "D": "Zayıf akım tesisat devreleri yapabilme",
+          "E": "Zayıf Akım Tesisat Devre Elemanları Zil Tesisat Devreleri Diyafon Tesisat Devreleri",
+          "steps": "İletkenlerin kesilmesi, soyulması ve yalıtımı işlemlerini yapmak Düz ek yapmak Çift düz ek yapmak T ek yapmak Çift T ek yapmak Klemens bağlantı uygulaması yapmak Uzatma kablosu yapmak Taşınabilir seyyar lamba yapmak Fiş ve jak bağlantısı yapmak Anten kablosuna F konnektör bağlantısı yapmak İnternet (ağ) kablosu yapmak Rj-11 telefon kablosu yapmak Süreklilik ve izolasyon testleri yapmak İletken bağlantılarında arıza giderme çalışması yapmak",
+          "values": "D3.4, D16.1",
+          "literacy": "OB1, OB4"
+        },
+        {
+          "theme": "Kuvvetli Akım Tesisat Devreleri",
+          "hours": "24",
+          "D": "Kuvvetli akım tesisat devreleri yapabilme",
+          "E": "Kuvvetli Akım Tesisatı Devre Elemanları Aydınlatma Tesisatı Devreleri Priz Tesisatı Devreleri",
+          "steps": "Devre şemaları üzerinde sembol ve malzemeleri eşleştirmek Bir buton-bir zil tesisat devresi yapmak İki buton-bir zil tesisat devresi yapmak İki kat aşağıdan çağırmalı zil tesisat devresi kurmak Kapı otomatiği devresi yapmak Raylı sistem diyafon tesisat devresi yapmak Arıza tespit formu doldurmak Saha incelemesi yapmak (gerçek tesisat üzerinde gözlem) Teknik rapor ve bakım önerileri hazırlamak",
+          "skills": "SDB2.1, SDB2.2, SDB3.3",
+          "values": "D3.2, D12.3",
+          "literacy": "OB1, OB4"
+        },
+        {
+          "theme": "Elektriksel Büyüklükler",
+          "hours": "24",
+          "D": "Elektriksel büyüklükleri ölçebilme",
+          "E": "Temel Elektrik Devreleri Elektriksel Ölçü Aletlerinin Çalışması Elektrik Devresinde Akım Ölçme",
+          "steps": "Kuvvetli akım tesisatı devre elemanlarını eşleştirmek Adi anahtar tesisatı yapmak Komütatör anahtar tesisatı yapmak Vaviyen anahtar tesisatı yapmak İmpuls röleli lamba tesisatı devresi yapmak LED spot lamba tesisatı devresi yapmak Dimmer anahtar tesisatı yapmak Priz tesisatı devreleri yapmak Enerji verimliliği ölçümü yapmak (LED-dimmer-impuls sistemler üzerinde) Gerçek tesisat üzerinde saha incelemesi yapmak ve gözlem raporu hazırlamak Kuvvetli akım devrelerinde ölçüm, test ve bakım uygulamaları yapmak Arıza tespit ve giderme çalışması yapmak",
+          "skills": "SDB3.3",
+          "values": "D3.2, D16.3",
+          "literacy": "OB1, OB4"
+        },
+        {
+          "theme": "Analog Devre Elemanları ve Bağlantıları",
+          "hours": "32",
+          "D": "Analog devre elemanlarının bağlantılarını yapabilme",
+          "E": "Direnç Ölçümü ve Bağlantıları Kondansatör Ölçümü ve Bağlan- tıları Bobin Ölçümü ve Bağlantıları Diyot Ölçümü ve Bağlantıları Transistör Ölçümü ve Devreleri Elektronik Devrelerde Akım ve Gerilim Ölçme",
+          "steps": "Temel elektrik devresi kurmak AC ve DC akım çeşitlerini ayırt etmek Gerilim dönüşümlerini yapmak Akım birim dönüşümlerini yapmak Güç ve enerji hesaplaması yapmak Enerji birim dönüşümlerini yapmak Elektrik sayacı ile enerji ölçmek Frekans ve frekans bileşenlerini hesaplamak Basit elektrik devresi üzerinde lamba kontrolünü yapmak Ampermetre ile DC akım ölçmek Ampermetre ile AC akım ölçmek Pens ampermetre ile akım ölçmek Voltmetre ile DC gerilim ölçmek Voltmetre ile AC gerilim ölçmek Wattmetre ile güç ölçmek Frekansmetre ile frekans ölçmek Osiloskop ile gerilim ölçmek ve sonuçları değerlendirmek Osiloskop ile frekans ölçmek ve sonuçları değerlendirmek Periyot ölçerek frekans hesaplamak Elektrik devrelerinde elektriksel büyüklükleri ölçerek ölçümlerin sonuçlarını yorumlamak Elektriksel büyüklüklerde birim dönüşümü yapmak Enerji üretim ve dağıtım tesislerinde saha gözlemi yapmak",
+          "values": "D3.2",
+          "literacy": "OB1, OB2, OB4"
+        },
+        {
+          "theme": "Lehimleme ve Baskı Devre",
+          "hours": "24",
+          "D": "Lehimleme ve baskı devre işlemlerini yapabilme",
+          "E": "Lehimleme Elemanları",
+          "steps": "Dirençlerin değerlerini renk kodlarına göre belirlemek SMD direnç değerlerini hesaplamak Direnç birim dönüşümlerini yapmak Seri bağlantılı eş değer direnç hesaplamaları yapmak Paralel bağlantılı eş değer direnç hesaplamaları yapmak Karışık bağlantılı eş değer direnç hesaplamaları yapmak Ohm kanunu kullanarak akım, gerilim ve direnç hesaplamaları yapmak",
+          "values": "D3.3",
+          "literacy": "OB4"
+        }
+      ],
+      "hash": "267ad79bba81f24cf9e6f655914a1c2dcd3bee6fc8537451ac6102f71a0c0606",
+      "formDate": "07.09.2026",
+      "grade": "9",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/RAYLI SİSTEMLERDE TEMEL İŞLEMLER 9 (RAYLI SİSTEMLER TEKNOLOJİSİ).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "Raylı_Sistem_Araç_Mekanik_Atölyesi_Ders_Bilgi_Formu 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/rayli.rar",
+      "units": [
+        {
+          "theme": "İş Alma İşlemleri",
+          "hours": "9",
+          "E": "KiĢisel Hazırlık\nGünlük ÇalıĢma Çizelgeleri, ĠĢ Emirleri ve Tamirat Defteri\nAraç Teslim Alma",
+          "D": "KiĢisel hazırlık yapar.\nGünlük çalıĢma çizelgeleri, iĢ emirleri ve tamirat defterini teslim alır.\ntarife), iş emri ve tamirat defteri ( Dizel Elektrikli lokomotif için 2058 model, Elektrikli lokomotif için 2052 model vb. ) temin eder."
+        },
+        {
+          "theme": "Raylı Sistem Araçları Dizel Motorları",
+          "hours": "36",
+          "E": "Dizel Motorlarının Özellikleri\nDizel Motorun Sabit Parçaları\nDizel Motorun Hareketli Parçaları",
+          "D": "Dizel motorlarının özelliklerini izah eder.\nDizel motorun sabit parçalarının bakım, onarım ve kontrollerini yapar.\nDizel motorun hareketli parçalarının bakım, onarım ve kontrollerini yapar."
+        },
+        {
+          "theme": "Raylı Sistem Araçları Dizel Motor Yakıt ve Kumanda Sistemleri",
+          "hours": "54",
+          "E": "Dizel Motor Yakıt Sistemleri\nYakıt tankları ve yakıt seviyesinin kontrolü\nDizel Motor Yakıt Besleme ve enjeksiyon Pompaları\nDizel Motor Yakıt Enjektörleri\nYakıt sızdırmazlık kontrolleri\nLokomotif Dizel Motor Regülatörleri\nYeni nesil Dizel motorlarının yakıt sistemleri",
+          "D": "Dizel motor yakıt sistemlerinin bakım, onarım ve kontrollerini yapar.\nYakıt tankları ve yakıt seviyesinin kontrolünü yapar.\nDizel motor yakıt besleme ve enjeksiyon pompalarının bakım ve kontrollerini yapar."
+        },
+        {
+          "theme": "Raylı Sistem Araçları Dizel Motor Soğutma ve Hava Sistemleri",
+          "hours": "36",
+          "E": "Dizel Motor Soğutma Sistemleri\nDizel Motor Hava Emme Sistemleri\nDizel Motor Egzoz Sistemi\nDizel Motor AĢırı Doldurma Sistemleri",
+          "D": "Dizel motor soğutma sistemlerinin bakım, onarım ve kontrollerini yapar.\nDizel motor hava emme sistemlerinin bakım,"
+        },
+        {
+          "theme": "Raylı Sistem Araçları Dizel Motor Yağlama Sistemleri",
+          "hours": "27",
+          "E": "Raylı Sistem Araçlarında Kullanılan Yağlar\nDizel Motor Yağlama Sistemleri\nDizel Motor Yağlama Yağı Kontrol ve Testleri",
+          "D": "Raylı sistem araçlarında kullanılan yağların özelliklerini ve kullanıldıkları yerleri izah eder.\nDizel motor yağlama sistemlerinin bakım, onarım ve kontrollerini yapar.\nDizel motor yağlama yağı kontrol ve testlerini yapar."
+        },
+        {
+          "theme": "Raylı Sistem Araçları Mekanik Sistemleri",
+          "hours": "36",
+          "E": "Araç Mekanik Sistemleri ve ġase Üzerindeki Yardımcı Donanımlar\nKoĢum Takımları\nYürütme Takımları\nGüç ve Hareket Ġletim Organları",
+          "D": "Araç mekanik sistemleri ve Ģase üzerindeki yardımcı donanımların bakım, onarım ve kontrollerini yapar.\nKoĢum takımlarının bakım, onarım ve bakımlarını yapar.\nYürütme takımlarının bakım, onarım ve kontrollerini yapar\nGüç ve hareket iletim organlarının bakım, onarım ve kontrollerini yapar."
+        },
+        {
+          "theme": "Raylı Sistem Araçları Hidrolik Güç Aktarma Sistemleri",
+          "hours": "27",
+          "E": "Raylı Sistem Araçları Hidrolik Sistemleri\nVites Kutuları (ġanzımanlar)\nHidrolik Güç Aktarma Organları",
+          "D": "Raylı sistem araçlarının hidrolik sistemlerinin bakım, onarım ve kontrollerini yapar.\nVites kutularının çalıĢma prensibi ve kullanım amacını izah eder.\nHidrolik güç aktarma organları bakım, onarım ve kontrollerini yapar."
+        },
+        {
+          "theme": "Raylı Sistem Araçları Fren Sistemleri",
+          "hours": "54",
+          "E": "Fren Sistemleri\nÇeken Araç Basınçlı Hava Fren Sistemi\nÇeken Araçlarda Basınçlı Hava Kullanan Yardımcı Sistemler\nÇekilen Araç Basınçlı Hava Fren Sistemi\nÇekilen Araç Fren Sistemindeki Mekanik Parçalar",
+          "D": "Fren sistemlerinin önemini açıklar."
+        },
+        {
+          "theme": "Raylı Sistem Araçlarını Servise Hazırlama ve Kullanma",
+          "hours": "36",
+          "E": "Raylı Sistem Aracı ġase Altı ve Üstü Aksam Kontrolleri\nRaylı Sistem Araçları MarĢ ĠĢlemi\nRaylı Sistem Araçları Fren Denemesi\nRaylı Sistem Aracı Kumanda Kontrolleri ve Aracı Kullanma",
+          "D": "Raylı sistem araçlarının Ģase altı ve üstü aksam kontrollerini yapar.\nRaylı sistem araçlarının marĢ iĢlemlerini yapar.\nRaylı sistem araçlarının fren denemelerini yapar."
+        },
+        {
+          "theme": "Raylı Sistem Araçlarının Teslimat İşlemleri",
+          "hours": "9",
+          "E": "Acil Durum ĠĢlemleri\nAcil Durumda Raylı Sistem Aracını Ayırma ve BirleĢtirme\nTamirat Defteri ve Günlük Faaliyet Raporu\nRaylı Sistem Aracının Depoya /Görevliye Teslimi",
+          "D": "Acil durumlarda ihtiyaç analizi ve arıza tespiti yaparak aksaklıkları izah eder.\nAcil durumlarda raylı sistem araçlarının ayırma ve birleĢtirme iĢlemlerini yapar.\nTamirat defteri ve günlük faaliyet raporunu doldurur.\nRaylı sistem araçlarını depoya / görevliye teslim eder."
+        }
+      ],
+      "hash": "33b49c54c4d1b52e5b655e2d648a278d61e398f7758dac68ce3fba5085a6fd34",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "Raylı_Sistem_Bilgisi_Ders_Bilgi_Formu 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/rayli.rar",
+      "units": [
+        {
+          "theme": "Demiryolu Sektör Yapısı",
+          "hours": "9",
+          "E": "Raylı Sistemlerin Tarihsel GeliĢimi\nDemiryolu Sektör Yapısı\nDünya’da Demiryolu Örgütleri\nDünya’da Demiryolu Reformu\nAvrupa Birliği Demiryolu Politikaları",
+          "D": "Raylı sistemlerin Dünyadaki ve Türkiye’deki tarihsel geliĢimini açıklar.\nDemiryolu sektör yapısının iĢ adımlarını açıklar.\nDünya’da demiryoluna yön veren örgütleri açıklar.\nDünya’da demiryolu reform sürecini açıklar.\nAvrupa Birliği demiryolu politikalarını açıklar."
+        },
+        {
+          "theme": "Raylı Sistem ĠĢletmeciliği",
+          "hours": "18",
+          "E": "Raylı sistemler iĢletmeciliğinde kullanılan terimler\nRaylı Sistemlerde Kullanılan Trafik Sistemleri\nĠletiĢim ve Manevralar",
+          "D": "Raylı sistemler iĢletmeciliğinde kullanılan terimleri açıklar.\nRaylı sistemler trafiğinde güvenliğin sağlanması için kullanılan iĢaretleri açıklar."
+        },
+        {
+          "theme": "Raylı Sistem Yol Bilgisi",
+          "hours": "27",
+          "E": "Demiryolu ĠnĢaatı ile Ġlgili Teknik Kavramlar\nDemiryolu Alt yapı ve Üst Yapı\nDemiryolu Makasları\nDemiryolu Geometrisini OluĢturan Parametreler\nRaylı Sistemlerde Görülen Yol Arızaları ve Araçlara Uygulanan Seyir Kısıtlamaları",
+          "D": "Demir yolu inĢaatı ile ilgili teknik kavramları kullanarak çalıĢan personelin görev tanımlarını yapar.\nDemiryolu alt yapı ve üst yapı elemanlarınının önemini açıklar.\nDemiryolu makasların tanımı, bölümlerini ve çeĢitlerini açıklar.\nDemiryoluna etki eden kuvvetleri ve yolun geometrisini oluĢturan parametreler arasındaki iliĢkileri göz önünde bulundurup yolun durumunu değerlendirir.\nRaylı sistemlerde görülen yol arızalarına göre raylı sistem araçlarına uygulanacak seyir kısıtlamalarını açıklar"
+        },
+        {
+          "theme": "Raylı Sistem Elektrik-Elektronik Bilgisi",
+          "hours": "24",
+          "E": "Raylı Sistemlerdeki Sinyalizasyon Sistemleri\nRaylı Sistemlerdeki Telekomünikasyon Sistemleri\nRaylı Sistemlerdeki Elektrifikasyon Sistemleri",
+          "D": "Raylı sistemlerde sinyalizasyon sistemlerini açıklar.\nRaylı sistemlerde haberleĢme sistemlerini açıklar.\nRaylı sistemlerde elektrifikasyon sistemlerini açıklar.\nRay ve APS sistemlerini açıklar."
+        },
+        {
+          "theme": "Raylı Sistem Araç Bilgisi",
+          "hours": "30",
+          "E": "Raylı Sistem Araçlarının Özellikleri\nRaylı Sistem Çeken Araçlar\nRaylı Sistem Çekilen Araçlar\nKent Ġçi Raylı Sistem Araçları",
+          "D": "Ulusal ve uluslararası raylı sistem örgütlerinin standartlarına ve anlaĢmalara göre tren ve türlerini teĢhis eder.\nRaylı Sistemlerde çeken araçların türlerini ve çekiĢ sistemlerini sınıflandırarak numarasına göre aracın teknik bilgilerini tespit eder.\nRaylı Sistem Çekilen araçların numarasına göre aracın teknik bilgilerini tespit eder."
+        }
+      ],
+      "hash": "557876f6dca9dd6033c6322f1c30e9fe32cb9e59ffc3d2009525b194709af8a5",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "Teknik_Resim_Ders_Bilgi_Formu 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/rayli.rar",
+      "units": [
+        {
+          "theme": "Geometrik Çizimler",
+          "hours": "24",
+          "E": "Yazılar\nÇizgiler\nGeometrik Ģekiller",
+          "D": "Teknik resim kurallarına ve TS ISO EN standartlarına uygun olarak eğik ve dik norm yazı yazar.\nTeknik resim kurallarına uygun olarak serbest elle ve çizim takımlarıyla çizgi çalıĢmaları yapar.\nTeknik resim kurallarına uygun olarak teknik resim çizim takımlarıyla geometrik Ģekiller çizer."
+        },
+        {
+          "theme": "GörünüĢ Çıkarma",
+          "hours": "24",
+          "E": "GörünüĢler\nKesit görünüĢler",
+          "D": "Teknik resim kurallarına uygun olarak serbest elle ve çizim takımlarıyla çeĢitli iĢ parçalarına ait görünüĢleri çizer.\nTeknik resim kurallarına uygun olarak serbest elle ve çizim takımlarıyla çeĢitli iĢ parçalarına ait kesit görünüĢleri çizer."
+        },
+        {
+          "theme": "Ölçülendirme, Ölçekler ve Perspektif",
+          "hours": "24",
+          "E": "Ölçülendirme\nÖlçeklendirme\nPerspektifler",
+          "D": "Teknik resim kurallarına uygun olarak serbest elle ve çizim takımlarıyla çeĢitli iĢ parçalarına ölçülendirme yapar.\nTeknik resim kurallarına uygun olarak ölçek uygulamaları yapar.\nTeknik resim kurallarına uygun olarak serbest elle ve çizim takımlarıyla çeĢitli iĢ parçalarının perspektiflerini çizer."
+        }
+      ],
+      "hash": "1119adb3ac0a74d9f24e85e33f56a29734cefd9d254aec9d71576f0c8493880e",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "Elektrifikasyon_Atölyesi_Ders_Bilgi_Formu 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/rayli.rar",
+      "units": [
+        {
+          "theme": "Elektrik-Elektronik Esasları",
+          "hours": "72",
+          "E": "Elektriğin Temel Esasları\nDoğru Akımın Esasları\nAlternatif Akımın Esasları",
+          "D": "Elektriğin temel esasları ile ilgili uygulamaları yapar.\nDoğru akım esasları ile ilgili uygulamaları yapar.\nAlternatif akım esasları ile ilgili uygulamaları yapar."
+        },
+        {
+          "theme": "Demiryolu Elektrifikasyonu",
+          "hours": "36",
+          "E": "Elektrik Cer Sistemleri\nElektrik Sistemlerinde Besleme\nElektrifikasyon Sabit Tesisleri\nElektriksel ĠĢaret Levhaları ve Anlamları\nDemiryolu Transformatör Merkezleri",
+          "D": "Elektrik cer sistemini ve çeĢitlerini ayırt eder.\naçıklar.\nElektrik sistemlerinde besleme çeĢitlerini ve kullanım alanlarını ayırt eder."
+        },
+        {
+          "theme": "Trafo Merkezi ve Elemanları",
+          "hours": "126",
+          "E": "Dağıtım Transformatörleri\nGüç Transformatörleri",
+          "D": "Dağıtım transformatörlerinin bakım ve onarımını yapar."
+        },
+        {
+          "theme": "Enerji Ġletim Sistemleri",
+          "hours": "90",
+          "E": "Katener Sistemi\nRijit Katener Sistemi\nÜçüncü Ray Sistemi\nAPS (Otomatik Güç Kaynağı )Sistemi",
+          "D": "Projeye uygun olarak katener sistemi bileĢenlerinin bakımını ve montajını yapar.\nProjeye uygun olarak rijit katener sisteminin bakımını ve montajını yapar."
+        }
+      ],
+      "hash": "c3ddf1b7a0c1b2cdad655ce4e5a2a64dfbc09966ff3c75a1cabcf5604e54c815",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "Teknik_ve_Meslek_Resim_Ders_Bilgi_Formu 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/rayli.rar",
+      "units": [
+        {
+          "theme": "Teknik Resim",
+          "hours": "36",
+          "E": "Teknik Resim Araç Gereçleri\nYazılar ve Çizgiler\nTemel Geometrik Çizimler\nİzdüşümler\nGörünüş Çıkarma\nÖlçekler ve Ölçülendirmeler",
+          "D": "Teknik resim kurallarına uygun olarak teknik resim araç gereçlerini açıklar.\nTeknik resim kurallarına uygun olarak norm yazı ve temel çizim uygulamaları yapar.\nTeknik resim kurallarına uygun olarak temel geometrik çizim uygulamaları yapar."
+        },
+        {
+          "theme": "Meslek Resim",
+          "hours": "36",
+          "E": "Zayıf Akım Tesisat Devreleri\nKuvvetli Akım Tesisat Devreleri\nElektronik Devreler\nKumanda Devreleri\nSinyalizasyon ve Haberleşme Devre Şemaları\nElektrifikasyon Devre Şemaları",
+          "D": "Teknik resim kurallarına uygun olarak zayıf akım tesisatlarında kullanılan sembolleri ve devreleri çizer."
+        }
+      ],
+      "hash": "b793f656c59bd512b537d08b97b5830cb874d2ff9b4da1211ecf96ac8c93d199",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "Demiryolu_Altyapı_Atölyesi_Ders_Bilgi_Formu 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/rayli.rar",
+      "units": [
+        {
+          "theme": "Demiryolu Altyapı Atölyesinde ĠĢ Güvenliği",
+          "hours": "3",
+          "E": "Atölyede çalıĢma güvenliğini oluĢturmak.\nAtölyede kullanılan araç gereçleri kullanmak.",
+          "D": "Atölyede gerekli iĢ güvenliği levhalarını oluĢturur.\nAtölyedeki el aletlerini kullanır."
+        },
+        {
+          "theme": "Platform ve Tüneller",
+          "hours": "24",
+          "E": "Yarma ve dolguların teĢkili\nTünellerdeki deformasyonların kontrolü",
+          "D": "Yarma ve dolgu teĢkilini yapar.\nTünel en kesitini çizip tünelin muayene ve bakımını yapar."
+        },
+        {
+          "theme": "Köprüler",
+          "hours": "36",
+          "E": "Köprülerde tamirat\nKöprülerin kontrolünü yapmak",
+          "D": "Köprünün bakımını, tamiratını kurallarına uygun Ģekilde yapar.\nKöprünün muayenesini kurallarına uygun Ģekilde yapar."
+        },
+        {
+          "theme": "Geçitler ve Gabariler",
+          "hours": "36",
+          "E": "Hemzemin geçitlerin kontrol ve bakımı\nGabarilerin kontrolünü yapmak",
+          "D": "Hemzemin geçidin bakımını yapar.\nTünel, yük, yapı ve taĢıt gabarilerini görsellerle destekleyerek sunumunu yapar."
+        },
+        {
+          "theme": "Demiryolunda Tahkimat",
+          "hours": "36",
+          "E": "Demiryolunu yeryüzü sularına karĢı koruma\nDemiryolunu yeraltı sularına karĢı koruma",
+          "D": "Dolgu ve yarmalarda kültürel tahkimat uygulamasını yapar.\nYarma taramasını yapar."
+        },
+        {
+          "theme": "Karla Mücadele",
+          "hours": "18",
+          "E": "Kar siperleri teĢkili ve çalıĢmaları\nKar temizliği çalıĢmaları",
+          "D": "Seyyar kar siperinin montajını yapar."
+        },
+        {
+          "theme": "ĠstikĢaf",
+          "hours": "18",
+          "E": "ĠstikĢaf hazırlığı\nĠstikĢaf raporu hazırlama",
+          "D": "Demiryolunda UIC standartlarına uygun olarak istikĢaf yapar.\nDemiryolunda proje standartlarına uygun olarak istikĢaf raporu hazırlar."
+        },
+        {
+          "theme": "Demiryolu Etüdü",
+          "hours": "18",
+          "E": "Demiryolu etüd hazırlık çalıĢmaları\nEtüd paftası üzerinde güzergâh araĢtırması",
+          "D": "Demiryolu etüt hazırlık çalıĢması yaparak poligon noktalarının koordinatlarını hesaplar.\nEtüt paftası üzerinde güzergâh araĢtırması yaparak kesin güzergâhı çizer."
+        },
+        {
+          "theme": "Demiryolu Aplikasyonu",
+          "hours": "36",
+          "E": "Aplikasyon hazırlığı\nYatay kurpların aplikasyonu ve hesabı\nNivelman yapma",
+          "D": "Demiryolunda kesiĢen aliyman noktalarını belirtmek için aplikasyon hazırlığı yapar.\nKurp elemanlarının tespiti için yatay kurpların aplikasyonunu ve hesabını yapar.\nDemiryolunda nivelman yaparak en kesit noktalarının yüksekliklerini hesaplar."
+        },
+        {
+          "theme": "Demiryolu Projesi",
+          "hours": "36",
+          "E": "Kesit çizimi\nKesit Alan hesabı\nKesit Hacim hesabı",
+          "D": "Demiryolu projesi üzerinde en ve boy kesit çizimini çizim tekniklerine uygun olarak yapar.\nKesit çizimi üzerinde alan hesabı yapar."
+        },
+        {
+          "theme": "Kazı Metrajı ve KeĢfi",
+          "hours": "18",
+          "E": "Serbest kazı metrajı ve keĢfi\nDerin kazı metrajı ve keĢfi",
+          "D": "Demiryolu elemanları için serbest kazı metrajı ve keĢfini yapar\nDemiryolu elemanları için derin kazı metrajı ve keĢfini yapar"
+        },
+        {
+          "theme": "Demiryolu Üstyapı ve Altyapı Elemanlarının Metraj ve KeĢfi",
+          "hours": "45",
+          "E": "Ġstinat duvarı metrajı ve keĢfi\nKöprü, menfez vb. elemanların metraj ve keĢfi\nDemiryolu üstyapı elemanlarının metraj ve keĢfi",
+          "D": "Demiryolunda istinat duvarı metrajı ve keĢfi yapmak.\nDemiryolunda köprü, menfez vb. elemanların metrajı ve keĢfini yapar.\nDemiryolunda üstyapı elemanlarının metrajı ve keĢfini yapar."
+        }
+      ],
+      "hash": "6189d0997eb84d42d071867477f3b1c45c59f02ed0398850e8db19b7e321bee6",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "ARAÇLARDA_HİDROLİK_PNÖMATİK_SİSTEMLER_DBF 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/rayli.rar",
+      "units": [
+        {
+          "theme": "Hidrolik Prensipler",
+          "hours": "16",
+          "E": "Hidrolik\nHidrolik Prensipler\nHidrodinamik Prensipler\nHidrolik Akışkanlar ve Yağlar\nHidrolik Devrede Kullanılan Semboller\nHidrolik Devreler",
+          "D": "Kütle, kuvvet ve basınç ile ilgili hesaplamaları yapar.\nHidrostatik ile ilgili hesaplamaları yapar.\nHidrodinamik ile ilgili hesaplamaları yapar.\nHidrolik sistemlerde uygun hidrolik yağ seçimi yapar.\nHidrolik sembollerini seçip kullanır.\nBasit hidrolik devre çizer.\nHidrolik devre çeşitleri açıklanır.\nHidrolik devre üzerindeki hatlar ve devrelerin ana kısımları açıklanır."
+        },
+        {
+          "theme": "Hidrolik Sistemler",
+          "hours": "36",
+          "E": "Depolar ve donanım\nFiltreler\nHidrolik Pompalar\nHidrolik Motorlar\nValfler\nHidrolik Silindirler\nBorular ve Hortumlar\nHidrolik Akümülatör",
+          "D": "Hidrolik tank ve donanımını seçer.\nsoğutucuların görevi ve özellikleri açıklanır.\nHidrolik filtre ve donanımının seçimini yapar.\nHidrolik pompaları gerekli hesaplamaları yaparak seçer.\nHidrolik motorları gerekli hesaplamaları yaparak seçer.\nHidrolik valflerin seçimini yapar.\nHidrolik silindirleri gerekli hesaplamaları yaparak seçer."
+        },
+        {
+          "theme": "Pnömatik Sistemler",
+          "hours": "20",
+          "E": "Pnömatik Prensipler\nPnömatik Silindirler\nPnömatik Motorlar\nPnömatik Valfler\nPnömatik Devreler\nPnömatik Devrelerin Bakımı",
+          "D": "Havanın hazırlanmasında kullanılan devre elemanlarının kontrol ve hesaplarını yapar.\nMariotte kanunu ile ilgili hesaplamaların yapılması sağlanır.\nPnömatik silindirleri gerekli hesaplamaları yaparak seçer"
+        }
+      ],
+      "hash": "de4ac319f1594e90477a4ab4e948edd090e953f0cadbc22a8c2fbe5c8fccaeed",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "KENTİÇİ_RAYLI_SİSTEMLER_DBF 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/rayli.rar",
+      "units": [
+        {
+          "theme": "Kent içi Toplu Taşımacılığa Giriş",
+          "hours": "12",
+          "E": "Demiryolu Tarihi\nKent içi Raylı Sistemlerin Tarihi\nToplu Taşımacılığın Tanımı ve Gerekliliği\nKentsel Ulaşımda Çeşitlilikler",
+          "D": "Demiryolu tarihinin gelişimini açıklar.\nDünyadaki demiryolu gelişimi açıklanır.\nOsmanlı döneminde demiryolunun gelişimi açıklanır.\nCumhuriyet döneminde demiryolunun gelişimi açıklanır.\nKent içi raylı ulaşım sistemlerinin tarihsel gelişimini açıklar.\nTürkiye’deki kent içi raylı sistemlerin gelişimi açıklanır.\nKent içi raylı ulaşım sistemlerinin Türkiye'deki örnekleri açıklanır.\nKent içi raylı ulaşım sistemlerinin Dünya'daki örnekleri açıklanır.\nKent içi toplu taşımacılığın tanımı ve gerekliliğini açıklar.\nKent içi toplu taşımacılığın tanımı açıklanır.\nRaylı sistem taşımacılığının kentlerdeki önemi açıklanır.\nKentsel ulaşımda çeşitlilikleri açıklar.\nLastik tekerlekli taşımacılık (Özel Otomobil, Taksi-Dolmuş, Minibüs, Otobüs, Metrobüs, Troleybüs) açıklanır.\nDeniz yolu taşımacılığı açıklanır.\nRaylı sistem (Tramvay, Hafif Metro, Metro, Banliyö, Maglev, Monoray, Teleferik, Füniküler) taşımacılığı açıklanır.\nKent içi toplu taşıma araçları kıyaslanır ve üstünlükleri açıklanır."
+        },
+        {
+          "theme": "Kent İçi Raylı Sistemlerde Hat Bilgisi",
+          "hours": "18",
+          "E": "Demiryolu Unsurları\nDemiryolu Hat Geometrisi Terimleri\nDemiryolu Makasları\nTabela ve Yönlendirmeler",
+          "D": "Demiryolu altyapı ve üstyapı elemanlarının önemini açıklar.\nAltyapının tanımını ve altyapının unsurları açıklanır.\nÜstyapının tanımını yapar ve elemanları açıklanır.\nDemiryolunun geometrisini oluşturan parametreler arasındaki ilişkileri göz önünde bulundurup yolun durumunu değerlendirir.\nYola etki eden kuvvetler açıklanır.\nDemiryolu geometrisini oluşturan elemanlar arasındaki ilişkiler açıklanır."
+        },
+        {
+          "theme": "Kent İçi Raylı Sistemlerde Güç Temini",
+          "hours": "18",
+          "E": "Cer Gücü Temini ve Dağıtımı\nKatener Sistemi\n3.Ray Sistemi\nAPS Sistemi\nTrenlere Elektrik Enerjisi Aktarımı",
+          "D": "Raylı sistem araçlarının cer gücü temini ve dağıtımını açıklar.\nCer gücü temini ve dağıtımı açıklanır.\nOrta gerilim hücreleri açıklanır.\nDoğrultucu hücreler açıklanır.\nNegatif dönüş hücresi açıklanır.\nDC kesici hücreler açıklanır.\nAG dağıtım sistemleri açıklanır.\nSCADA sistemi açıklanır.\nJeneratörler açıklanır.\nKent içi raylı sistem araçlarının katener sistemini açıklar.\nKonvansiyonel katener sistemi açıklanır.\nRijit katener sistemi açıklanır.\nKent içi raylı sistemlerde\nrayın çalışmasını açıklar.\n3. rayın yapısı, çalışması ve özellikleri açıklanır.\nKent içi raylı sistemlerde APS sisteminin çalışmasını açıklar.\nAPS sisteminin yapısı, çalışması ve özellikleri açıklanır.\nTrenlere elektrik enerjisi aktarımını açıklar."
+        },
+        {
+          "theme": "Kent İçi Raylı Sistemlerde Sinyalizasyon",
+          "hours": "15",
+          "E": "Sinyalizasyonun Sisteminin Tarihçesi\nSinyalizasyon Türleri\nİnterloking Sistemini ve Kontrol Merkezi\nTren Koruma ve Kontrol Sistemleri",
+          "D": "Raylı sistemlerde sinyalizasyonun amacını ve önemini açıklar.\nRaylı sistemlerde sinyalizasyonun amacı açıklanır.\nSinyalizasyonun tarihsel gelişimi açıklanır.\nKent içi raylı sistemlerde kullanılan sinyal lambaları açıklanır.\nKent içi raylı sistemlerde kullanılan sinyalizasyon türlerini açıklar.\nMekanik sinyaller açıklanır.\nElektronik sinyaller açıklanır.\nİzole cebireli ray devreleri açıklanır.\nKodlu ray devreleri açıklanır.\nAks sayıcılı ray devreleri açıklanır.\nHareketli blok ray devreleri açıklanır.\nKent içi raylı sistemlerde interloking sistemini açıklar.\nİnterloking sistemin yapısı, çalışması ve özellikleri açıklanır.\nKent içi raylı sistemlerdeki tren koruma ve kontrol sistemlerini açıklar.\nATS sistemi açıklanır.\nATC sistemi açıklanır.\nATP sistemi açıklanır.\nATO sistemi açıklanır."
+        },
+        {
+          "theme": "Kent İçi Raylı Sistem İşletmeciliği",
+          "hours": "12",
+          "E": "Maliyet Hesapları\nİşletme Yapısı\nTren İşletmeciliği\nİstasyon Hizmetleri",
+          "D": "Kent içi raylı sistem maliyet hesabı yapar.\nKent içi toplu taşıma sistemlerinde altyapı maliyeti açıklanır.\nKent içi toplu taşıma sistemlerinde işletme maliyeti açıklanır.\nKent içi raylı sistem işletme yapısı ve organizasyon şemasını açıklar.\nRaylı sistem işletmeciliğinin tanımı açıklanır.\nBirimler hakkında bilgi verilir.\nKent içi raylı sistemlerde tren işletmeciliğini açıklar.\nKumanda merkezi yapısı ve çalışması açıklanır.\nSüpervisörün görevi açıklanır.\nİletişim operatörünün görevi açıklanır.\nScada operatörünün görevi açıklanır.\nTrafik operatörünün görevi açıklanır."
+        },
+        {
+          "theme": "Kent İçi Raylı Sistemlerde Eğitim",
+          "hours": "6",
+          "E": "Trafik İşletmesinde Eğitim\nTren Sürücüsü Eğitimi",
+          "D": "Kent içi raylı sistem trafik işletmesinde verilen temel eğitimi açıklar.\nOryantasyon eğitimi açıklanır.\nSistem emniyet bilgisi ve kurallar eğitimi açıklanır.\nGüç bilgisi eğitimi açıklanır.\nHat bilgisi eğitimi açıklanır.\nSinyalizasyon ve haberleşme eğitimi açıklanır.\nAraç bilgisi eğitimi açıklanır.\nKent içi raylı sistemlerde verilen tren sürücüsü eğitimini açıklar.\nTren sürücüsü adayı olma şartları açıklanır.\nTren sürücülerine uygulanan testler açıklanır.\nTren sürücüsü eğitimi açıklanır."
+        },
+        {
+          "theme": "Kent İçi Raylı Sistem Araçları",
+          "hours": "21",
+          "E": "Araç Numaraları, Araç Çeşitleri ve Araç Dizileri\nAraç Ekipmanları\nAracın Sistemleri\nTren Sürücüsü Kabini\nAracın Sevk ve İdaresi",
+          "D": "Kent içi raylı sistem araçlarının numaraları ve yerlerini açıklar.\nKent içi raylı sistemlerde araç numaraları açıklanır.\nKent içi raylı sitemlerde kullanılan araçların çeşitleri açıklanır.\nAraç dizisi oluşumu açıklanır.\nKent içi raylı sistem araçlarının ekipmanları açıklar.\nAraç üstü ekipmanlar açıklanır.\nAraç içi ekipmanlar açıklanır.\nAraç altı ekipmanlar açıklanır."
+        },
+        {
+          "theme": "Kent İçi Raylı Sistemlerde Sefer Hesaplama",
+          "hours": "6",
+          "E": "Sefer Tarifesi Hazırlama\nÇalışma Çizelgesinin Hazırlanması",
+          "D": "Kent içi raylı sistemlerde sefer tarifesi hazırlamasını yapar.\nSefer tarifesi hazırlanırken dikkat edilecek kriterleri açıklanır.\nDönemsel, hafta içi ve hafta sonu sefer tarifesi hazırlanırken nelere dikkat edileceği açıklanır.\nKent içi raylı sistemlerde çalışma çizelgesinin hazırlamasını yapar.\nOrer grafiğinin tanımını ve oluşturulması açıklanır.\nSefer tarifesi açıklanır.\nSeferlerin grafiği açıklanır.\nGörev numaraları açıklanır.\nMakinist çalışma çizelgesi açıklanır."
+        }
+      ],
+      "hash": "b14544bdff6380920a3b52ae4f49c413c8d2239df7d33e629b48f9420c735daf",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "RAYLI_SİSTEM_ARAÇ_ELEKTRİK_ATÖLYESİ_DBF 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/rayli.rar",
+      "units": [
+        {
+          "theme": "Raylı Sistem Araçlarına Elektrik Enerjisinin Aktarılması",
+          "hours": "27",
+          "E": "Pantografın kontrol ve bakımı\nYüksek gerilim geçiş elemanları\nAkım ve gerilim trafoları\nÜçüncü ray pabucu",
+          "D": "Pantografın kontrolünü ve bakımlarını yapar.\nPantografın görevini açıklar.\nPantografın parçalarını sıralar.\nPantograf devresi gösterge değerlerini izah eder.\nPantograf ayar yöntemlerini izah eder.\nYüksek gerilim geçiş elemanlarının kontrolünü ve bakımlarını yapar.\nYüksek gerilim geçiş elemanları parçalarını sıralar.\nYüksek gerilim geçiş elemanlarının görevlerini izah eder.\nYüksek gerilim geçiş elemanları gösterge değerlerini izah eder.\nAkım ve gerilim trafolarının kontrollerini yapar.\nAkım ve gerilim trafolarının görevlerini izah eder.\nAkım ve gerilim trafo uçlarını tespit eder.\nAkım ve gerilim trafosu üzerindeki etiket değerlerini açıklar.\nÜçüncü ray pabucunun kontrolünü ve bakımını yapar.\nÜçüncü rayın görevini ve elemanlarını izah eder.\nÜçüncü rayın topraklama ve yalıtımını yapar.\nÜçüncü rayın pabucunun kontrollerini ve bakımını yapar."
+        },
+        {
+          "theme": "Dizel Elektrikli Lokomotiflerde Elektrik Enerjisinin Üretilmesi",
+          "hours": "36",
+          "E": "Ana alternatör\nAna alternatör ikaz ve emniyet devreleri\nYardımcı alternatör",
+          "D": "Ana alternatörün kontrolünü ve bakımlarını yapar.\nAlternatörün çalışma prensibini ve parçalarını izah eder.\nRedresörün görevini ve parçalarını sıralarını izah eder.\nAna alternatör ile dizel motor bağlantı parçalarını bağlayarak Alternatör kontrollerini yapar.\nAna alternatör ikaz ve emniyet devrelerinin kontrolünü ve bakımlarını yapar.\nAna alternatör ikaz sisteminin önemini izah eder.\nİkaz redresörünün görevini izah eder.\nEmniyet (kaçak ve aşırı akım) sistemlerinin önemini izah eder.\nİkaz redresör ve regülatörünün testlerini yapar."
+        },
+        {
+          "theme": "Raylı Sistem Araçlarında Güç Devresi Elemanları",
+          "hours": "27",
+          "E": "Ana trafo\nAna konvertör\nCer akımı düzenleme üniteleri\nCer motorları",
+          "D": "Ana trafonun kontrolünü ve bakımını yapar.\nAna trafonun yapısını ve görevlerini izah eder.\nAna trafonun parçalarını sıralar.\nAna konvertörün kontrolünü ve bakımını yapar.\nAna konvertörün çalışma prensibini i ve görevini izah eder.\nAna konventör elemanlarını sıralar.\nCer akımı düzenleme ünitelerinin kontrolünü ve bakımlarını yapar.\nCer akımı düzenleme ünitesinin görevini izah eder.\nCer akımı düzenleme ünitesini oluşturan parçaları sıralar.\nCer akımı düzenleme ünitesini oluşturan donanımların görevlerini izah eder.\nCer akımı düzenleme ünitesi çalışma sistemini izah eder.\nCer motorlarının kontrolünü ve bakımlarını yapar.\nCer motorlarının çeşitlerine göre çalışma prensiplerini ve görevlerini izah eder.\nCer motorlarının parçalarını sıralar."
+        },
+        {
+          "theme": "Raylı Sistem Araçlarının Kumanda ve Kontrol Devreleri",
+          "hours": "27",
+          "E": "Taşıt ikaz sistemleri\nHız kontrol sistemleri\nÇoklu kumanda ve otomatik bağlantı sistemleri",
+          "D": "Taşıt ikaz sistemlerinin kontrolünü ve bakımlarını yapar.\nRaylı sistem aracı ikaz sistemlerini oluşturan parçaların çalışma prensiplerini izah eder.\nRaylı sistem aracı ikaz sistemlerini oluşturan parçaları sıralar.\nRaylı sistem aracı ikaz sistemlerini oluşturan parçaların görevlerini izah eder.\nHız kontrol sistemlerinin kontrolünü ve bakımlarını yapar.\nHız kontrol sayaçları ve göstergelerinin çalışma prensiplerini izah eder.\nTren denetim sistemini oluşturan parçaların görevlerini izah eder.\nOtomatik tren durdurma sistemlerinin çalışma prensibini izah eder.\nHız kontrol sistemleri elemanlarının taşıt üzerindeki yerlerini gösterir."
+        },
+        {
+          "theme": "Raylı Sistem Araçlarında Otomatik Kapılar",
+          "hours": "18",
+          "E": "Pnömatik tahrikli kapılar\nElektrik motoru tahrikli kapılar",
+          "D": "Pnömatik tahrikli kapıların kontrol, bakım ve onarımlarını yapar.\nOtomatik kapıların çalışma yerlerine ve yapılarına göre nerelerde kullanıldığını izah eder.\nElektrik kumanda ile pnömatik tahrikli otomatik kapıların pnömatik bağlantı ve çalışmasını elektro pnömatik bağlantı şemasını izah eder.\nOtomatik kapılarda kullanılan emniyet tedbirlerini izah eder.\nElektrik motoru tahrikli kapıların kontrol, bakım ve onarımlarını yapar.\nElektrik motoru tahrikli otomatik kapıların çalışma yerlerine ve yapılarına göre nerelerde kullanıldığını izah eder.\nElektrik motoru tahrikli otomatik kapıların kullanım yeri ve çeşidine göre mekanik yapı ve çalışma şemasını izah eder.\nElektrik motoru tahrikli otomatik kapılarda kullanılan emniyet tedbirlerini dikkate alarak elektriksel bağlantı şemasını izah eder."
+        },
+        {
+          "theme": "Raylı Sistem Araçlarının Yardımcı Devre Elektrik Sistemleri",
+          "hours": "27",
+          "E": "Yardımcı devre güç kaynakları\nYardımcı devre elektrik motor ve kumanda sistemleri\nTren kullanımına ait yardımcı devreler",
+          "D": "Yardımcı devre güç kaynaklarının kontrolünü ve bakımlarını yapar.\nYardımcı devre güç ünitesinin görevlerini izah eder.\nDizel raylı sistem araçlarındaki yardımcı devre güç ünitesinin parçalarını izah eder ve gösterir.\nElektrikli raylı sistem araçlarındaki yardımcı devre güç ünitesinin parçalarını izah eder ve gösterir.\nYardımcı devre güç ünitesi parçalarının taşıt üzerindeki yerlerini gösterir.\nYardımcı devre elektrik motorları ve kumanda sisteminin kontrolünü ve bakımlarını yapar.\nRaylı sistem araçlarındaki, yardımcı devre motorlarını gösterir.\nRaylı sistem araçlarındaki yardımcı devre motorlarının görevlerini izah eder.\nYardımcı devre motorları kumanda elemanlarının önemini izah eder.\nYardımcı devre motorlarının taşıt üzerindeki yerlerini gösterir."
+        },
+        {
+          "theme": "Raylı Sistem Araç İklimlendirme Sistemleri",
+          "hours": "27",
+          "E": "Rezistanslı ısıtma sistemler\nAraçlardaki havalandırma üniteleri ve yalıtımları\nKlima sistemlerindeki gazın ve kompresörün kontrolü\nKlima sistemlerindeki kondanser ve evaporatörlerin kontrolü",
+          "D": "Rezistanslı ısıtma sistemlerinin kontrolünü, bakımını ve onarımlarını yapar.\nAraçlarda bulunan elektrikli ısıtma paketlerinin yerlerini, bağlantılarını ve nasıl kontrol edildiklerini izah eder.\nIsıtma paketlerinde bulunan termostat, fan ve diğer ısı kontrol ve dağıtım ünitelerinin sistemdeki yerleri, görevleri ve çalışmalarını izah eder.\nAraç içerisindeki havalandırma kanallarının yerlerini ve havalandırmayı nasıl yaptığını gösterir.\nAraçlardaki havalandırma damperlerinin, kanallarının, kanal kontrol valf ve yalıtımlarının kontrolünü, bakımını ve onarımını yapar.\nAraçların havalandırma damperlerinin araçta bulunduğu yeri, görevini ve çalışmasını izah eder.\nHavalandırma, iklimlendirmeyi kontrol eden valf, pnömatik silindir ve elektrik motorlarının sistemdeki yerlerini, bağlantılarını gösterir ve görevlerini izah eder.\nAraç içerisindeki havalandırma kanallarında kullanılan yalıtım malzemesinin özelliklerini izah eder.\nKlima sistemlerindeki gaz ve kompresörün kontrolünü, bakımını ve onarımını yapar.\nKlima sisteminin çalışma prensibini ve çeşitlerini izah eder.\nKlima sisteminin parçalarını ve görevlerini izah eder.\nKlimada kullanılan kompresörün çalışma prensibini araçtaki yerini ve çeşitlerinin özelliklerini izah eder.\nKlimada kullanılan gazların özelliklerini izah eder.\nKlimaya gaz basarken ve gazı kontrol edilirken nelere dikkat edileceğini izah eder.\nKlima sistemlerindeki kondanser ve evaparatörlerin kontrolünü, bakımını ve"
+        },
+        {
+          "theme": "Raylı Sistem Araçlarının Aydınlatma, Haberleşme ve Görüntü Sistemleri",
+          "hours": "27",
+          "E": "Araçlara ait proje ve şemaları okumak\n220 V yolcu prizleri ve Wİ-Fİ üniteleri\nYemekli vagon elektrikli cihazları\nYataklı vagon elektrikli cihaz ve prizler\nTungsten, flüoresan ve LED'li aydınlatma sistemi\nAraçlardaki aydınlatma şiddeti ayarlarını yapan donanımlar\nAraç içi yolcu anons, müzik yayın ve video sistemleri\nAraçlarda donanım haberleşmesi ve iç haberleşme üniteleri\nAraçlardaki güvenlik CCTV kamera ve kayıt cihazları",
+          "D": "Araçlara ait proje ve şemaları okur.\nAraçlara ait elektrik şema ve projelerin nasıl okunması gerektiğini, sembollerin ve yanlarında verilen sayı ve harflerin anlamlarını izah eder.\nKabloların neden numaralandırılması gerektiğini ve numaraların anlamlarını izah eder.\nElektrik şema ve projelerde gösterilen elemanların araç üzerindeki yerlerini gösterir.\n220 V yolcu prizlerinin ve Wİ-Fİ ünitelerinin kontrolünü, bakımını ve onarımını yapar.\nYolcu priz sigortalarını, projelerdeki numaralarına göre araç üzerinde nasıl bulunduğunu izah eder.\nAraçlarda bulunan Wİ-Fİ üzerinden internete bağlayan ünitelerin bağlantılarını ve nasıl çalıştıklarını izah eder.\nYemekli vagon elektrikli cihazlarının kontrolünü, bakımını ve onarımlarını yapar.\nYemekli vagon mutfağında bulunan elektrikle çalışan cihazları gösterir.\nElektrikli cihazların çalışma şekilleri, güçlerini izah eder ve elektriksel bağlantılarını yapar.\nYataklı vagon elektrikli cihaz ve prizlerinin kontrolünü, bakımını ve onarımlarını yapar.\nYolcu priz sigortalarını, projelerdeki numaralarına göre araç üzerinde nasıl bulunduğunu izah eder.\nAraçlarda bulunan Wİ-Fİ üzerinden internete bağlayan ünitelerin bağlantılarını ve nasıl çalıştıklarını izah eder.\nTungsten, floresan ve LED'li aydınlatma sisteminin kontrolünü, bakımını ve onarımını yapar.\nTungsten, flüoresan ve LED’li armatürlerin yapısını izah eder ve araç içerisinde montajının nasıl yapıldığını gösterir."
+        },
+        {
+          "theme": "Raylı Sistem Araçlarındaki Elektrik Motorları ve Kontrolü",
+          "hours": "27",
+          "E": "Doğru akım motorları\nDoğru akım motorlarının devir sayısı ayarlama\nAlternatif akım motorları\nAlternatif akım motorlarının devir yönünü değiştirme\nAlternatif akım motorlarının devir sayısı",
+          "D": "Doğru akım motorlarının bağlantılarını yapar.\nDC elektrik motorlarının yapısını ve özelliklerini izah eder.\nDC elektrik motorlarının çalışma prensibini izah eder.\nRaylı sistem araçlarındaki kullanılan DC elektrik motorlarının kullanıldığı yerleri izah eder.\nDC motorun araç üzerinde mekanik ve elektriksel bağlantılarını yapar.\nDoğru akım motorlarının devir sayısını ayarlar.\nDC elektrik motorlarında devir sayısını ayarlamanın önemini izah eder.\nDC elektrik motorlarında devir sayısı ayarlama yöntemlerini yapar.\nAlternatif akım motorlarının bağlantılarını yapar.\nAC elektrik motorlarının yapısını ve özelliklerini izah eder.\nAC elektrik motorlarının çalışma prensibini izah eder.\nRaylı sistem araçlarındaki kullanılan AC elektrik motorlarının kullanıldığı yerleri izah eder.\nAC motorun araç üzerinde mekanik ve elektriksel bağlantılarını yapar.\nAlternatif akım motorlarının devir yönünü değiştirir.\nAC elektrik motorlarının devir yönünü değiştirmenin gereğini izah eder.\nAC elektrik motorlarının devir yönünü değiştirme yöntemlerini gösterir.\nAlternatif akım motorlarının devir sayısını ayarlar.\nAC elektrik motorlarında devir sayısını ayarlamanın gereğini izah eder.\nAC elektrik motorlarında devir sayısı ayarlama yöntemlerini gösterir."
+        },
+        {
+          "theme": "Dizel Elektrikli Raylı Sistem Araçlarının Batarya, Şarj ve Marş Sistemleri",
+          "hours": "27",
+          "E": "Aküler\nAkülerin bağlantısı\nŞarj sistemi\nMarş sistemi",
+          "D": "Akülerin kontrolünü ve bakımını yapar.\nAkünün görevini ve yapısını izah eder.\nAkü çeşitlerini izah eder.\nAkülerin bağlantısını yapar.\nAkü kutup başı ayırt etme yöntemlerini gösterir.\nAkülerin bağlantı yöntemlerini yapar.\nŞarj sisteminin kontrolünü ve bakımını yapar.\nŞarj sisteminin görevini ve çalışma prensibini izah eder.\nŞarj sistemi elemanlarını araç üzerindeki yerlerini göstererek bağlantılarını yapar.\nMarş sisteminin kontrolünü ve bakımını yapar.\nMarş sisteminin görevini ve parçalarını izah eder.\nMarş motorunun araç üzerinde elektriksel bağlantılarını yapar.\nKontaktörlerin elektriksel bağlantılarını yapar."
+        },
+        {
+          "theme": "Raylı Sistem Araçları Koruma Devreleri",
+          "hours": "27",
+          "E": "Koruma devre elemanları\nAlgılayıcılar\nDizel motor aşırı devir önleme devresi\nPatinaj ihbar ve önleme devreleri\nKızaklama tespit ve önleme devresi\nKumlama devresi\nMarş motoru koruma devresi",
+          "D": "Koruma devre elemanlarının kontrolünü ve bakımlarını yapar.\nRaylı sistem araçlarında ki koruma devresi elemanlarını gösterir.\nRaylı sistem araçlarında ki koruma devresi elemanlarının yapısını izah eder.\nRaylı sistem araçlarındaki koruma devresi elemanlarının test yollarını izah eder.\nKoruma devresi elemanlarının araç üzerindeki yerlerini gösterir.\nAlgılayıcıların kontrolünü ve bakımlarını yapar.\nKoruma devrelerindeki algılayıcıları gösterir.\nKoruma devrelerindeki algılayıcıların görevlerini izah eder.\nRaylı sistem araçlarındaki algılayıcıların test yollarını izah eder.\nDizel motor aşırı devir önleme devresinin kontrolünü ve bakımlarını yapar.\nAşırı devir önleme bekçisinin görevlerini izah eder.\nAşırı devir önleme bekçisinin test yollarını sıralar.\nAşırı devir önleme bekçisinin araç üzerindeki yerlerini gösterir.\nPatinaj ihbar önleme devrelerinin kontrolünü ve bakımlarını yapar.\nPatinaj ihbar ve önleme devresinin görevlerini izah eder."
+        },
+        {
+          "theme": "Dizel Motor Kumanda Kontrol Devreleri",
+          "hours": "27",
+          "E": "Kumanda panelindeki kontrol devre elemanları\nKumanda panelindeki ihbar, sesli ve ışıklı ikaz sistemleri\nCam rezistansları\nÖlü adam (totman) devresi\nYük reostası\nDizel motor devir regülatörünün elektriki bağlantıları",
+          "D": "Kumanda panelindeki kontrol devre elemanlarının kontrolünü ve bakımlarını yapar.\nKumanda panelindeki anahtar, buton ve sigortanın görevlerini izah eder.\nKumanda panelindeki şalter, motor devir kumanda kolu, yön tayin kolu, dinamik fren kolu gibi elemanların görevlerini izah eder.\nKumanda panelindeki analog zaman, hız gösterge ve kayıt cihazının görevlerini izah eder.\nKumanda panelindeki ihbar, sesli ve ışıklı ikaz sistemlerinin kontrolünü ve bakımlarını yapar.\nKumanda panelindeki aksamın tespit ve terminal bağlantılarını gösterir.\nBağlantı hata ve eksikliklerini sıralar.\nRaylı sistem araçlarında kullanılan sesli, ışıklı ikaz sistemlerinin bağlantılarını yapar.\nRaylı sistem araçlarındaki ikaz sistemlerinin test yollarını gösterir.\nRaylı sistem araçlarındaki kullanılan sesli, ışıklı ikaz sistemlerinin elemanlarının araç"
+        }
+      ],
+      "hash": "77baec9a56353c3d6e57b5ed423424fcdb75b43329846e6628af38651e0ec0a5",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "TRAFİK_YÖNETİM_SİSTEMLERİ_DBF 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/rayli.rar",
+      "units": [
+        {
+          "theme": "Tren Trafiği Planları",
+          "hours": "15",
+          "E": "Seyir planı (orer) ve grafikleri\nYük ve yolcu verilerine göre işletme planlaması",
+          "D": "Seyir planını (Orer), müşteri beklentilerini ve tren ilişkilerini göz önünde bulundurarak hazırlar.\nDemiryolunda kullanılan trenleri sınıflandırır.\nSeyir programının sağladığı faydaları söyler.\nOrerlerin tanıtımı ve amacını açıklar.\nOrer çeşitlerini izah eder.\nOrer grafiği çizimini açıklar.\nTren orerleri için yapılacak hazırlık çalışmalarını açıklar.\nKalkış varış tarifelerinde bulunacak bilgileri sıralar.\nİtinererde (Seyir Cetvelinde) bulunan bilgileri sıralar.\nTren cinslerine göre seyir süresini açıklar.\nSeyir süresine etki eden faktörleri izah eder.\nBuluşmalar, öne geçmeleri açıklar.\nGrafikte bulunan bilgileri açıklar.\nGrafiklerde kullanılan işaretleri çizerek açıklar.\nOrer ağına tren ilavesini izah eder.\nBilgisayarla orer çizimini anlatır.\nMetro ve hafif raylı sistemlerde tren tarifelerinin hazırlanmasını açıklar.\nYük ve yolcu verilerine göre işletme planlaması yapar.\nYük ve yolcu verilerine göre işletme planlaması yapmayı açıklar.\nGünlük vagon durumunu izah eder.\nYük telgraflarını izah eder.\nİstasyonların vagon girdi çıktı defteri kullanımını açıklar.\nYük ve yolcu vagonları için müşteri talebi alımını açıklar.\nYük, yolcu ve hizmet trenlerinde görevlendirilecek personeli listeler.\nTrende ve trende görevli personelde trafikle ilgili olarak bulunması gereken malzemeleri sıralar.\nBlok tren taşımacılığını açıklar.\nMetro ve hafif raylı sistem işletme planlarını açıklar."
+        },
+        {
+          "theme": "Trafik İşletim Sistemleri",
+          "hours": "45",
+          "E": "TMİ (Trafiğin Merkezden İdaresi) Sistemi\nTSİ (Trafiğin Sinyallerle İdaresi) Sistemi\nETCS Sistemi (Avrupa Tren",
+          "D": "Tren trafiğinin merkezden idaresini yapar.\nTMİ Sisteminde tren trafiğinin sevk ve idaresini açıklar.\nİstasyonların özelliklerini ifade eder.\nİstasyon sabit tesislerini sıralar.\nTrenlerin hareket saatlerini açıklar.\nTrenlerin kabul ve sevk yollarını açıklar.\nSevk emirlerinin verilmesini açıklar.\nTrafik kontrolörü grafiklerini açıklar.\nTrenlerin buluşması ve öne geçmesi işlemlerini izah eder."
+        },
+        {
+          "theme": "TMİ ve TSİ Sistemlerindeki Düzensizlikler",
+          "hours": "15",
+          "E": "TMİ ve TSI sisteminde olağan durumlarda trafik düzensizlikleri\nTMİ ve TSI sisteminde olağan dışı durumlarda trafik düzensizlikleri",
+          "D": "TMİ ve TSİ sisteminde trenlerin seyirlerinde oluşan olağan trafik düzensizliklerini giderir.\nTrenin seyri sırasında dikkat edilecek hususları açıklar.\nTrenlerin birleştirilmesi işlemlerini izah eder.\nÇok yollu hatlarda tren trafiği açıklar.\nÖzellik arz eden hatlarda tren trafiği açıklar\nTMİ ve TSİ sisteminde trenlerin seyirlerinde oluşan olağan dışı trafik düzensizliklerini giderir.\nAna yoldaki düzensizlikleri izah eder.\nDemiryolu ağı içerisinde trafiği özellik arz eden kısımlarda gerekli kuralları uygular.\nNormal hızını yapamayan trenleri açıklar.\nAnayolda arızalanan trenlerin korunmasını açıklar.\nLokomotif düdüğünün bozulmasında yapılacak işlemleri sıralar.\nGüç durumda kalan ve bölünerek götürülecek trenleri izah eder.\nKoşum takımı kopması ve tampon düşmesinde yapılacak işlemleri açıklar.\nVagon ve tren kaçmasını açıklar.\nTrenlerde ve yol boyunda yangın çıkması durumunda yapılacak işlemleri açıklar.\nYol kapanması durumunda İmdat istenmesini izah eder.\nSeyir sırasında yoldan çıkan lokomotif ve vagonlara (Deray) yapılacak işlemleri sıralar.\nHaberleşme ve sinyalizasyon sırasında oluşacak arızaların tren trafiğine etkilerini açıklar.\nElektrifikasyon sisteminde oluşacak arızaların tren trafiğine etkilerini açıklar."
+        },
+        {
+          "theme": "Tren Dizisinin Oluşturulması ve Kontrolü",
+          "hours": "12",
+          "E": "Çeken araçların planlaması\nÇekilen araçların planlaması",
+          "D": "Çeken araçların planlamasını işletme güvenlik talimatlarına uygun bir şekilde yapar.\nÇeken araçların planlamasını izah eder.\nÇeken araçları sıralar.\nTrenlerde dingil sayını listeleyerek açıklar.\nTrenin çalışacağı hat kapasitesi ile hat kesimini açıklar.\nÇekilecek tonaj hesabını örneklerle izah eder.\nLokomotiflerin trenlerdeki yeri ve konumunu açıklar.\nTrenlere önden arkadan destek verme durumlarını açıklar."
+        },
+        {
+          "theme": "Manevralar",
+          "hours": "21",
+          "E": "Manevraları yönetme\nManevra işlemlerinin kontrolü",
+          "D": "Manevra planlamasını yaparak yönetir.\nManevranın tanımını yapar ve çeşitlerini izah eder.\nManevraların yönetimi ve yapılışını açıklar.\nManevralarda yapılması gereken hızı açıklar.\nÇeken\nÇekilen araçlar ile D+J Kuplink (Jeneratör vagonu) ve aydınlatma kablolarının bağlanması ve çözülmesi konusunun işlem sırasını açıklar.\nManevra işlemlerini kontrol eder.\nManevra işlemlerini kontrol etme hususunda gereken yöntem ve teknikleri açıklar.\nTren teşkil manevralarına ait kuralları açıklar.\nTrenlerin hazırlanmasını izah eder.\nGrup ve yön manevralarını izah eder.\nManevralarda frenleri açıklar.\nManevraları özel önlem ve dikkat gerektiren vagonları izah eder.\nMakas hizmetlerini düzenlemeyi açıklar.\nManevra yollarının kontrolü ve gözlenmesini açıklar.\nManevralarda işaretlerin görevlilere ulaştırılmasını açıklar.\nManevra hareketi yapıldıktan sonra alınacak önlemleri sıralar.\nManevra personelinin korunması için yapılması gerekenleri açıklar."
+        }
+      ],
+      "hash": "27ccf793e137efb14e9b8cdad8c77f0044206452990824abe296e8735199f01d",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "BİLGİSAYARLA_DEVRE_DİZAYNI_DBF 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/rayli.rar",
+      "units": [
+        {
+          "theme": "BİLGİSAYARLA DEVRE ÇİZİMİ VE SİMÜLASYONU",
+          "hours": "36",
+          "E": "Simülasyon Yazılımı ve Menüleri\nSimülasyon Yazılımı ile Genel İşlemler\nSimülasyon Yazılımı Komponentleri ve Ölçü Aletleri\nSimülasyon Yazılımı Uygulamaları",
+          "D": "Elektronik devre simülasyon programını kullanır.\nSimülasyon yazılımının özellikleri açıklanır.\nSimülasyon yazılımının kurulum işlemleri açıklanır. Yazılım lisanslı veya demo sürümlü olmasına dikkat edilmelidir.\nSimülasyon yazılımının menüleri açıklanır.\nSimülasyon yazılımının araç çubukları açıklanır.\nElektronik devre simülasyon programında genel işlemler yapar.\nTasarım alanının oluşturulması açıklanır. Tasarım alanının kullanımı gösterilir.\nTasarım alanına eleman çağrılma işlemi açıklanır.\nTasarım alanına eleman yerleştirilme işlemi açıklanır.\nTasarım alanına yerleştirilen elemanın özelliklerinin değiştirilmesi açıklanır.\nTasarım alanına besleme ve toprak elemanlarının yerleştirilmesi bir devre şeması üzerinden açıklanır.\nTasarım alanında bir elemanın kopyalanma işlemi açıklanır.\nTasarım alanında bir elemanın taşınma işlemi açıklanır.\nTasarım alanında bir elemanın döndürülme işlemi açıklanır.\nTasarım alanında bir elemanın ayna görüntüsünün alınma işlemi açıklanır.\nTasarım alanın bir elemanın silinmesini ve geri alınması açıklanır.\nTasarım alanında blok işlemleri açıklanır.\nElemanlar arasında iletken bağlantıların yapılması açıklanır.\nİletken hattı bağlantı özelliklerinin değiştirilmesi açıklanır.\nİletkenlere bağlantı noktası ekleme ve düzenleme işlemleri açıklanır.\nBağlantısı yapılan elemanların taşınması ve döndürülmesi açıklanır.\nÇoklu yol (BUS) hattının açıklanır.\nBağlantı terminallerinin kullanılması açıklanır.\nTasarım alanında örnek bir devre oluşturarak çalışması açıklanır.\nTasarım alanına yazı (text) yazılması açıklanır.\nTasarım alanında devre üzerinde akım ve gerilimlerin gösterilmesi açıklanır.\nElektriksel hataların kontrolü açıklanır.\nDevre malzeme listesinin çıkarılma işlemleri açıklanır.\nDevre şemasının formatlarının değiştirilmesi açıklanır."
+        },
+        {
+          "theme": "BİLGİSAYARLA BASKI DEVRE ÇİZİMİ",
+          "hours": "36",
+          "E": "Elektronik Baskı Devre Yazılımı ve Menüleri\nElektronik Baskı Devre Yazılımı ile Genel İşlemler\nBaskı Devre Kütüphanesi ve Bileşenleri\nBaskı Devre Yazılımı Uygulamaları\nBaskı Devre Çıktısı",
+          "D": "Elektronik baskı devre programını kullanır.\nBaskı devre yazılımının özellikleri açıklanır. Açıklarken lisans durumuna dikkat edilir.\nBaskı devre yazılımının kurulum aşamaları görsellerle sıralanır.\nBaskı devre yazılımının menüleri açıklanır.\nBaskı devre yazılımının araç çubukları açıklanır.\nElektronik baskı devre programı ile genel işlemler yapar.\nBaskı devre tasarım ayarlarının önemi açıklanır.\nBaskı devre tasarımında dikkat edilecek hususlar sıralanır.\nBaskı devre tasarımında kart sınırlarının belirlenmesi açıklanır.\nTasarım alanında orijin (referans) noktasının değiştirilmesi açıklanır.\nTasarım alanı ölçü biriminin değiştirilmesi açıklanır.\nTasarım alanı boyut\nmesafe (dimension) belirlenmesi açıklanır.\nTasarım alanı grid ayarı açıklanır."
+        }
+      ],
+      "hash": "741d9dbe9d2e0b62ee7636bf7923cbb2256d66e7aa94192508ada70617533085",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "ENDÜSTRİYEL_ELEKTRONİK_DBF 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/rayli.rar",
+      "units": [
+        {
+          "theme": "Anahtarlama Devreleri",
+          "hours": "45",
+          "E": "Arıza Arama Yöntemleri\nRöleli Anahtarlama Devreleri\nTransistörlü Anahtarlama Devreleri\nFet ve Mosfetli Anahtarlama Devreleri\nIGBT’li Anahtarlama Devreleri\nTristörlü Anahtarlama Devreleri\nTriyaklı Anahtarlama Devreleri\nOptökuplörlü Anahtarlama Devreleri",
+          "D": "Arıza arama yöntemlerini açıklar.\nRöleli anahtarlama devreleri yapar.\nRölenin yapısı açıklanır.\nRölenin uçları tespit edilir.\nRöleli devrelerin arızalarının giderilmesi açıklanır.\nTransistörlü anahtarlama devreleri yapar.\nTransistör polarma çeşitleri açıklanır.\nTransistörün sağlamlık kontrolü yapılır.\nSchmitt trigger devresi açıklanır.\nTransistörlü anahtarlama devrelerinin arızalarının giderilmesi açıklanır.\nFET ve MOSFET’li anahtarlama devreleri yapar.\nFet ve mosfetin yapısı ve çeşitleri açıklanır.\nFet ve mosfetin sağlamlık kontrolü yapılır.\nFet ve mosfetli devrelerin arızalarının giderilmesini açıklanır.\nIGBT’li anahtarlama devreleri yapar.\nIGBT’nin yapısı açıklanır.\nIGBT’li devrelerin arızalarının giderilmesi açıklanır.\nTristörlü anahtarlama devreleri yapar.\nTristörün yapısı açıklanır.\nTristörün AC’de çalışması açıklanır.\nTristörün DC’de çalışması açıklanır.\nTristörün DC’de durdurma yöntemleri açıklanır.\nUJT’nin yapısı ve çalışması açıklanır.\nTristörlü devrelerin arızalarının giderilmesi açıklanır.\nTriyaklı anahtarlama devreleri yapar.\nTriyakın yapısı ve çalışması açıklanır.\nDiyağın yapısı ve çalışması açıklanır.\nTriyaklı devrelerin arızalarını giderilmesi açıklanır.\nDiyaklı devrelerin arızalarının giderilmesi açıklanır.\nOptökuplörlü anahtarlama devreleri yapar.\nOptökuplörün yapısı, çalışması ve çeşitleri açıklanır.\nOptoküplörlü devrelerin arızalarının giderilmesi açıklanır."
+        },
+        {
+          "theme": "Sensör Uygulamaları",
+          "hours": "39",
+          "E": "Sensör ve Transdüserlerin Özellikleri\nIsı Sensör Uygulamaları\nManyetik Sensör Uygulamaları\nBasınç Sensör Uygulamaları\nOptik Sensör Uygulamaları\nSes Sensör Uygulamaları",
+          "D": "Sensörlerin ve transdüserlerin özelliklerini açıklar.\nTransdüser ve sensör tanımlanır.\nTransdüser ve sensörlerin özellikleri açıklanır.\nTransdüserler ve sensörlerin çalışma prensipleri açıklanır.\nTransdüser ve sensörlerin kullanım alanları açıklanır.\nIsı sensör uygulamalarını yapar.\nIsı sensörlerin yapısı, çalışması ve çeşitleri açıklanır.\nIsı sensörlü devrelerin arızalarının giderilmesi açıklanır.\nManyetik sensör uygulamalarını yapar.\nManyetik sensörlerin yapısı, çalışması ve çeşitleri açıklanır.\nManyetik sensörlü devrelerin arızalarının giderilmesi açıklanır.\nBasınç sensör uygulamalarını yapar.\nBasınç sensörlerinin yapısı, çalışması ve çeşitleri açıklanır.\nBasınç sensörlü devrelerin arızalarının giderilmesi açıklanır.\nOptik sensör uygulamalarını yapar.\nOptik sensörlerinin yapısı, çalışması ve çeşitleri açıklanır.\nOptik sensörlü devrelerin arızalarının giderilmesi açıklanır.\nSes sensör uygulamalarını yapar.\nSes sensörünün yapısı, çalışması ve çeşitleri açıklanır.\nSes sensörlü devrelerin arızalarının giderilmesi açıklanır."
+        },
+        {
+          "theme": "İşlemsel Yükselteç Uygulamaları",
+          "hours": "24",
+          "E": "İşlemsel Yükselteçlerin Özellikleri\nİşlemsel Yükselteç Devreleri",
+          "D": "İşlemsel yükselteçlerin özelliklerini açıklar.\nİşlemsel yükselteç devre yapısı ve çalışması açıklanır.\nİşlemsel yükselteç devre uygulamaları yapar.\nİşlemsel yükselteç devre çeşitleri açıklanır.\nİşlemsel yükselteç devrelerinin arızalarının giderilmesi açıklanır."
+        }
+      ],
+      "hash": "d7980ec2c98251047a2afa81068abbfeb253609039572f57c3f5411cead76e79",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "SİNYALİZASYON_VE_HABERLEŞME_ATÖLYESİ_DBF 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/rayli.rar",
+      "units": [
+        {
+          "theme": "Haberleşme Teknikleri",
+          "hours": "45",
+          "E": "Haberleşmenin Temelleri\nAnalog Haberleşme\nSayısal Haberleşme",
+          "D": "Haberleşmenin temel özelliklerini açıklar.\nHaberleşme sisteminin temel kavramlarını açıklar.\nSinyallerin özelliklerini ve çeşitlerini açıklar.\nİletim ortamından kaynaklanan problemler (gürültüler) özellikleriyle ve hesaplamalarıyla açıklar.\nSinyallerde dürtü ve frekans tepkilerini örneklerle açıklar.\nSinyallerde bant genişliğini örneklerle açıklar.\nİstenilen modülasyon türüne uygun analog haberleşme devrelerini kurar.\nAnalog haberleşmenin temelleri ve haberleşmede kullanılan elemanları özellikleriyle açıklar.\nAnalog modülasyon çeşitlerini özellikleri ile açıklar.\nAnalog modülasyon devrelerini açıklar.\nAnalog demodülasyon çeşitlerini özellikleri ile açıklar.\nAnalog demodülasyon devrelerini açıklar.\nAnalog haberleşme hesaplamalarını örneklerle açıklar.\nİstenilen modülasyon türüne uygun sayısal haberleşme devrelerini kurar.\nSayısal haberleşmenin temelleri ve haberleşmede kullanılan elemanları özellikleriyle açıklar.\nSayısal modülasyon çeşitlerini özellikleri ile açıklar.\nSayısal modülasyon devrelerini açıklar.\nSayısal demodülasyon çeşitlerini özellikleri ile açıklar.\nSayısal demodülasyon devrelerini açıklar.\nSayısal haberleşme hesaplamalarını örneklerle açıklar."
+        },
+        {
+          "theme": "Haberleşme Yöntemleri",
+          "hours": "36",
+          "E": "Elektrik Hatlarından Haberleşme Sistemleri\nHaberleşme Kablo Bağlantısı\nFiberoptik Haberleşme Sistemleri\nKablosuz Haberleşme Sistemleri",
+          "D": "Elektrik hatlarından haberleşme sistemlerinin özelliklerini, çeşitlerini açıklar ve devresini yapar.\nElektrik hatlarından haberleşme sisteminin özellikleri ve çalışması açıklanır.\nElektrik hatlarından haberleşme sisteminin çeşitleri açıklanır.\nElektrik hatlarından haberleşme sisteminin kullanım alanları açıklanır.\nElektrik hatlarından haberleşme sisteminde kullanılan standartlar ve kuruluşlar açıklanır.\nElektrik hatlarından haberleşme sisteminin bileşenleri açıklanır.\nElektrik hatlarından haberleşme sisteminde kullanılan teknikler açıklanır.\nElektrik hatlarından haberleşme sisteminin avantaj ve dezavantajları açıklanır.\nElektrik ağı üzerinden internet işlemi açıklanır.\nElektrik hatlarından haberleşme sistemindeki problemler ve çözümler açıklanır.\nKuranportör sistemi ve özellikleri açıklanır."
+        },
+        {
+          "theme": "Bina İçi Haberleşme Tesisatı",
+          "hours": "36",
+          "E": "Bina İçi Haberleşme Tesisat Elemanları\nBina İçi Sistem Odası Kurulumu\nBina İçi Haberleşme Tesisat Projeleri\nBina İçi Haberleşme Tesisatı Montajı\nBina İçi Haberleşme",
+          "D": "Bina içi haberleşme tesisatında kullanılan elemanları açıklar.\nBina içi haberleşme sisteminin özellikleri açıklanır.\nBina içi haberleşme sisteminde kullanılan elemanlar açıklanır.\nBina içi sistem odasını kurar.\nBina içi sistem odası tasarlanır.\nBina içi sistem odası kurulur.\nBina içi haberleşme tesisatının projelerini çizer.\nBina içi haberleşme tesisatında kullanılan semboller ve işaretler açıklanır."
+        },
+        {
+          "theme": "Demiryolu Haberleşme Sistemleri",
+          "hours": "27",
+          "E": "Demiryolu Dispeçer Telefon Sistemi\nDemiryolu Telsis Haberleşme Sitemleri\nDemiryolu GSM-R Sistemi",
+          "D": "Dispeçer telefon sistemleri kullanır ve bakımını yapar.\nDispeçer telefon sistemini açıklanır.\nDispeçer kumanda konsolunu açıklanır.\nSes kayıt cihazını açıklanır.\nİstasyon telefonu ve alıcı ünitesini açıklanır.\nSes duyuru servisi açıklanır.\nSesli anons servisi sistemini açıklanır.\nDemiryolu haberleşme sistemlerinde kullanılan telsizleri kullanır ve bakımlarını yapar.\nTelsizin yapısı ve çalışması açıklanır.\nTelsizdeki ayarları açıklanır.\nTETRA ve APCO 25 Telsiz sistemi açıklanır.\nTelsiz cihazlarının arızalarını, bakım ve onarımları açıklanır.\nGSM-R sistemin bakımını yapar.\nGSM-R sisteminin tanımını ve yapısını açıklar.\nGSM-R sisteminin özelliklerini açıklar.\nGSM-R sistem mimarisi ve GSM-R ürün ailesi açıklanır.\nGSM-R sisteminin demiryollarına özgü özelliklerini açıklar."
+        },
+        {
+          "theme": "Ağ Yapıları",
+          "hours": "18",
+          "E": "Ağ Topolojileri\nIP Üzerinden Ses İletişimi (VoIP)",
+          "D": "Ağ topolojilerini açıklar.\nHaberleşme modeli açıklanır.\nHaberleşme protokolleri açıklanır.\nHaberleşme standartları açıklanır."
+        },
+        {
+          "theme": "Sinyalizasyon Sistemlerinin Gelişimi",
+          "hours": "18",
+          "E": "Sinyalizasyon Sistemlerinin Tarihçesi\nElektrikli Sinyal Sistemleri",
+          "D": "Sinyalizasyon sistemlerinin tarihsel gelişimini açıklar.\nDemiryolu sinyalizasyon sistemlerinin tarihsel gelişimi açıklanır.\nMekanik sinyal sistemleri ve ekipmanları açıklanır.\nSinyalizasyon sisteminde kullanılan elektrikli sinyal sistemlerinin montaj ve bakımlarını yapar.\nSinyalizasyon sistemi açıklanır.\nSinyal bildirileri açıklanır.\nKonvansiyonel hatlardaki sinyal tipleri açıklanır.\nYHT hattı sinyal tipleri açıklanır.\nKent içi raylı sistemlerinde kullanılan sinyaller açıklanır.\nİstasyon içlerinde sinyal bildirileri ve trenlerin ilerlemesi açıklanır.\nSinyal parçaları açıklanır.\nSinyallerin hat boyuna yerleşim uzaklıkları açıklanır.\nKesişme noktalarına sinyal yerleştirme açıklanır.\nSinyallerin bakımlarının nasıl yapılacağı sağlanır."
+        },
+        {
+          "theme": "Tren Algılama Sistemleri",
+          "hours": "27",
+          "E": "DC Ray Devreleri\nAC Ray Devreleri\nDingil (Aks) Sayıcılar\nRay Devrelerinde Balast Direnci",
+          "D": "Tren algılama sistemleri ve DC ray devresinin montajını, bakımını ve onarımını yapar.\nTren algılama sistemlerinin tanımı açıklanır.\nRay devreleri açıklanır.\nDC ray devrelerinin çalışma devresi açıklanır.\nDC ray devresi elemanları ve özellikleri açıklanır."
+        },
+        {
+          "theme": "Makas Kontrol Sistemleri",
+          "hours": "27",
+          "E": "Demiryolu Makasları\nMakas Isıtıcıları\nMakas Makineleri\nMakas Makinelerinin Bakımı",
+          "D": "Raylı sistemlerde kullanılan makasları ve makas çeşitlerini açıklar.\nBasit makasın yapısı ve bölümleri açıklanır.\nMakas ısıtıcılarının bakımını yapar.\nMakas ısıtıcıları açıklanır.\nMakas ve makas ısıtıcılarının bakım ve onarımı açıklanır.\nMakas makinelerinde kumanda ve kontrol devrelerini yapar.\nMakaslara kumanda şekilleri açıklanır.\nMakas çeşitleri ve özellikleri açıklanır.\nKonvansiyonel, YHT ve kent içi hatlardaki makas makineleri üzerinde durulur.\nMakas makinelerinin bakımını yapar.\nMakas makinelerinin bakım ve onarımı açıklanır."
+        },
+        {
+          "theme": "İnterloking ve Blok Sistemleri",
+          "hours": "18",
+          "E": "Sinyaller Arasındaki İnterloking\nSinyal- Makas Arasındaki İnterloking\nMakaslar Arasındaki",
+          "D": "Sinyaller arasındaki interloking devresinin bakım ve onarımını yapar.\nSinyalizasyon sistemlerinde interloking açıklanır.\nMekanik İnterloking açıklanır.\nSinyaller arasındaki interloking açıklanır.\nSinyal makas arasındaki interloking sisteminin bakım ve onarımını yapar."
+        },
+        {
+          "theme": "Tren Koruma ve Kontrol Sistemleri",
+          "hours": "18",
+          "E": "Otomatik Tren Durdurma Sistemi (ATS)\nOtomatik Tren Koruma Sistemi (ATP)\nOtomatik Tren İşletmesi Sistemi (ATO)\nOtomatik Tren Kontrol Sistemi (ATC)\nAvrupa Tren Kontrol Sistemi (ETCS)\nİletişim Tabanlı Tren Kontrol Sistemi (CBTC)",
+          "D": "Otomatik tren durdurma sisteminin (ATS) kontrolünü yapar.\nATS sisteminin yapısı ve çalışması açıklanır.\nATS sisteminin üniteleri açıklanır.\nOtomatik tren koruma sisteminin (ATP) kontrolünü yapar.\nATP sisteminin yapısı ve çalışması açıklanır.\nATP sisteminin üniteleri açıklanır.\nOtomatik tren işletmesi sisteminin (ATO) kontrolünü yapar.\nATO sisteminin yapısı ve çalışması açıklanır.\nATO sisteminin üniteleri açıklanır.\nOtomatik tren kontrol sisteminin (ATC) kontrolünü yapar.\nATC sistemi yapısı ve çalışması açıklanır.\nATC sisteminin üniteleri açıklanır.\nAvrupa Tren Kontrol sisteminin (ETCS) kontrolünü yapar.\nETCS sistemi yapısı ve çalışması açıklanır.\nETCS sisteminin sağladığı avantajlar açıklanır.\nETCS Seviyeleri açıklanır.\nİletişim tabanlı tren kontrol (CBTC) sisteminin kontrolünü yapar.\nCBTC sistemi yapısı ve çalışması açıklanır.\nCBTC sisteminin özellikleri açıklanır."
+        },
+        {
+          "theme": "Hemzemin Geçit Koruma Sistemleri",
+          "hours": "18",
+          "E": "Hemzemin Geçitler\nOtomatik Bariyerli Hemzemin Geçitler\nFlaşörlü Hemzemin Geçitler\nDedektörlü Hemzemin Geçitler",
+          "D": "Hemzemin geçitlerin tanımını ve çeşitlerini açıklar.\nKorumalı hemzemin geçit sistemi açıklanır.\nKorumasız hemzemin geçit sistemi açıklanır.\nOtomatik hemzemin geçitler açıklanır.\nBekçili hemzemin geçit sistemi çalışma şekilleri açıklanır.\nOtomatik bariyerli hemzemin geçit sisteminin bakımını yapar.\nOtomatik bariyerli hemzemin geçit sistemi çalışma şekilleri açıklanır.\nBariyer elektromekanik aksamı açıklanır.\nBariyer motorları açıklanır.\nHemzemin geçit güç kaynakları açıklanır.\nİkaz lambaları açıklanır.\nOtomatik bariyer sistemlerindeki çanlar (sesli ikaz) açıklanır.\nKontak gurupları açıklanır.\nOtomatik bariyerli hemzemin geçit koruma sistemlerinin bakımları sağlanır.\nFlaşörlü hemzemin geçit sistemlerinin bakımını yapar.\nFlaşörlü hemzemin geçit sistemi çalışma şekilleri açıklanır.\nİkaz lambaları açıklanır.\nFlaşörlü hemzemin geçit sistemlerindeki çanlar (sesli ikaz) açıklanır.\nKontak gurupları açıklanır.\nFlaşörlü hemzemin geçit koruma sistemlerinin bakımları sağlanır.\nDedektörlü hemzemin geçit koruma sistemlerinin bakımını yapar.\nDedektörlü hemzemin geçit sistemi çalışma şekilleri açıklanır.\nİkaz lambaları açıklanır.\nDedektörlü hemzemin geçit korum sistemlerindeki çanları (sesli ikaz) açıklanır.\nKontak gurupları açıklanır.\nHemzemin geçitlerde makinist uyarı sistemi açıklanır.\nDedektörlü hemzemin geçit koruma sistemlerinin bakımları sağlanır."
+        },
+        {
+          "theme": "Sinyalizasyon Sistemlerindeki Enerji Kaynakları",
+          "hours": "18",
+          "E": "Kesintisiz Güç Kaynakları\nRedresörler\nİnvertörler\nKonvertörler\nAkü Grupları\nJeneratörler",
+          "D": "Sinyalizasyon sistemlerindeki kesintisiz güç kaynaklarının bakımını yapar.\nKesintisiz güç kaynaklarının yapısı ve çalışması açıklanır.\nKesintisiz güç kaynaklarının bakımı sağlanır.\nSinyalizasyon sistemlerindeki redresörlerin bakımını yapar."
+        },
+        {
+          "theme": "Sinyalizasyon Merkez Tesisleri",
+          "hours": "18",
+          "E": "Kumanda Merkezi\nTren Tanıtım Ünitesi\nTrengraf\nProtokol Kayıt Sistemleri\nBilgi İletim Ünitesi\nMerkez Bilgi İşlem Sistemleri",
+          "D": "Raylı sistemlerdeki sinyalizasyon kontrol paneli ünitelerinin kontrolünü yapar.\nKumanda merkezi kontrol paneli (CCP) yapısı ve üniteleri açıklanır.\nKontrol panelinin çalışma prensibi açıklanır.\nKumada merkezi süpervizörün görev ve sorumlulukları açıklanır.\nKumanda merkezi iletişim operatörünün görev ve sorumlulukları açıklanır.\nKumanda merkezi trafik operatörünün görev ve sorumlulukları açıklanır.\nKumanda merkezi scada operatörünün görev ve sorumlulukları açıklanır.\nTren tanıtım ünitelerinin kontrolünü yapar.\nTren tanıtma numarası işletim ünitesi (TINP) yapısı açıklanır.\nTren tanıtma numarası işletim ünitesi (TINP) çalışması açıklanır.\nTrengraf ünitesinden aldığı çıktı ile bir trenin hareket saatlerinin kontrolünü yapar.\nTrengraf ünitesinin yapısı açıklanır.\nTrengraf ünitesinin çalışması açıklanır.\nProtokol kayıt sistemlerinin çalışmasını açıklar ve kontrolünü yapar.\nProtokol kayıt ünitesinin yapısı açıklanır.\nProtokol kayıt ünitesinin çalışması açıklanır.\nBilgi iletim ünitesinin çalışmasını açıklar ve"
+        }
+      ],
+      "hash": "c349e4815ecf0e25eaf7b687947e5e0bec3f21bd2683278a7591a5a8e96fdff7",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "DEMİRYOLU_APLİKASYONU_VE_HESAPLAMALARI_DBF 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/rayli.rar",
+      "units": [
+        {
+          "theme": "Temel Ölçme",
+          "hours": "24",
+          "E": "Araç Gereç ve Malzemeleri Hazırlama\nUzunluk Ölçme\nAçı ölçme\nYükseklik ölçme\nTrigonometrik yükseklik ölçümü\nKule yüksekliği ölçümü ve hesabı",
+          "D": "Arazi ölçüm uygulamaları için gerekli araç gereç ve malzemeleri hazırlayarak ölçümler yapar.\nUzunluk ölçüm aletlerini hazırlar.\nAçı ölçüm aletlerini hazırlar.\nYükseklik ölçüm aletlerini hazırlar.\nArazi ölçümü için gerekli olan yardımcı araç, gereç ve malzemeleri hazırlar.\nAletlerin temizlik ve bakımını yapar.\nUzunluk ölçümünde araç gereç ve ekipmanı kullanarak ölçüm yapar.\nUzunluk ölçmede doğruların aplikasyonunu açıklar.\nUzunluk ölçümünde hata sınırlarına göre karşılaştırmayı izah eder.\nÖlçüm araç gereç ve ekipmanı kullanır.\nÖlçü aletlerini kullanarak yatay ölçüm metoduyla ölçüm yapar.\nÖlçü aletlerini kullanarak dolaylı uzunlukların ölçümü metoduyla ölçüm yapar.\nDetay alım metoduyla ölçüm yapar.\nAlet bakımını titizlikle yapar.\nAçı ölçümünde teodolit ile yatay ve düşey açı ölçümünde hassas okuma yapar.\nAçı ölçmede teodolitin yapısı ve parçalarını açıklar.\nAçı ölçme işleminde dikkatli davranarak teodilitle yatay ve düşey açı ölçer.\nAraç gereç ve ekipmanı titiz kullanır.\nAçı okumasını hassasiyetle yapar.\nKarne düzenler.\nNivelman metodu ile yükseklik ölçme işlemini yapar.\nNivelman metodu ile yükseklik ölçümünü açıklar.\nNivelman metodunu kullanarak ölçme işlemi yapar.\nÖlçme işlemi ile ilgili hesap yapar.\nGrup içi ekip çalışması ile karne düzenler.\nÖlçme işlemini trigonometrik ve barometrik yükseklik ölçme metodu ile yapar.\nTrigonometrik ve barometrik yükseklik ölçme metodunu açıklar.\nTrigonometrik yükseklik ölçme işlemini yapar.\nBarometrik yükseklik ölçme işlemini yapar.\nÖlçme işlemi ile ilgili hesap yapar.\nHesaplama formülleri ile kule yükseklik hesabını ve ölçümünü yapar.\nKule yükseklik ölçümü ve hesabını açıklar.\nKule yükseklik ölçümü ve hesabını dikkatle yapar.\nUzaklığı bilinen kule yüksekliklerini ölçer ve hesaplar.\nUzaklığı bilinen kulenin deniz seviyesinden yüksekliğini hesaplar."
+        },
+        {
+          "theme": "Aplikasyon",
+          "hours": "28",
+          "E": "Noktanın aplikasyonu\nDoğruların aplikasyonu",
+          "D": "Bağlama, dik koordinat ve kutupsal yöntem ile noktanın aplikasyonunu yapar.\nAplikasyon kavramını açıklar."
+        },
+        {
+          "theme": "Alan Hesabı",
+          "hours": "12",
+          "E": "Elektronik hesap makinesi kullanma\nAlan hesapları",
+          "D": "Arazi ölçümünde hesap makinesi ile yapılabilecek bütün işlemleri yapar.\nHesap makinesiyle yapılabilecek işlemleri açıklar.\nHesap makinesiyle matematiksel işlemleri dikkatli yapar.\nHesap makinesinde programlama yapar.\nHesap makinesinde elde edilen verileri hafızaya alır.\nAlan hesabı yapmada kullanılan uygun yöntemlerle alan hesabı yapar.\nAlan hesabı yapmada uygun yöntemi tayin eder.\nÖlçü değerlerine göre alan hesabını dikkatli yapar.\nKoordinat değerine göre alan hesabını yapar.\nPlan değerine göre alan hesabı yapar.\nÖlçü ve plan değerlerine göre alan hesabı yapar.\nDiyagramlarla alan hesabı yapar.\nPlanimetreyle alan hesabı yapar."
+        },
+        {
+          "theme": "Kroki Çizimi",
+          "hours": "8",
+          "E": "Ölçek çeşitleri ve uygulamaları\nŞematik planlar",
+          "D": "Ölçek çeşitlerine göre kroki uygulamaları yapar.\nÖlçeğin tanımını açıklar.\nÖlçek çeşitlerini sıralar.\nÖlçeklerin uygulama aşamalarını açıklar.\nKroki çiziminde ölçek seçiminin çizim hassasiyeti üzerindeki etkisini açıklar.\nKroki çizimi yapmadan önce uygun ölçek seçimini yapar.\nÖlçeği kullanırken hesap makinesi kullanır.\nUygun ölçü birimini kullanır ve farklı birime dönüştürür.\nBelirlenen yapının kroki çizimini ve norm yazı çalışmalarını yapar.\nKroki çiziminde şematik plan çeşitlerini açıklar.\nŞematik planlar yapmanın önemini açıklar\nKroki çiziminde şematik planlar yapar.\nİstasyon vaziyet planları yapar.\nSerbest elle norm yazı ve rakamları yazar.\nUygun parametreler kullanır."
+        }
+      ],
+      "hash": "1deb754544681efe67f37f26e5c03ec61958cbc3e51687cea46ab6ed41690316",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "DEMİRYOLU_ÜSTYAPI_ATÖLYESİ_DBF 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/rayli.rar",
+      "units": [
+        {
+          "theme": "Atölye ve İş Güvenliği",
+          "hours": "3",
+          "E": "Atölyede çalışma güvenliğini oluşturmak.\nAtölyede kullanılan araç gereçleri kullanmak.",
+          "D": "Atölyede gerekli iş güvenliği levhalarını oluşturur.\nKişisel koruyucuların kullanılmasını sağlar.\nİş güvenliği levhalarını açıklar verilen levhaları çizer.\nAtölyedeki el aletlerini kullanır.\nİşin niteliğine uygun el aletini seçer ve kullanır.\nKullanılan el aletlerinin bakımını yapar."
+        },
+        {
+          "theme": "Raylar ve Bağlantıları",
+          "hours": "24",
+          "E": "Rayların teşkili\nRay bağlantıları",
+          "D": "Rayların teşkilini yapar.\nRayların üzerindeki teknik kavramları tespit eder.\nRayların naklini yapar.\nBirleşik rayların teşkilini yapar.\nEkipmanları dikkatli kullanıp ve temizliğine özen göstererek contaların düzenlemelerini yapar.\nKurplarda kısa ray hesabını yapar.\nRay bağlantılarını yapar.\nBağlantı malzemelerinde aranılacak özellikleri tespit eder.\nBağlantı malzemelerinin sınıflandırılmasını yapar.\nRayların birbirleriyle bağlantısını yapar.\nRayların traverslerle bağlantısını yapar."
+        },
+        {
+          "theme": "Balast ve Travers",
+          "hours": "27",
+          "E": "Balastın teşkili\nTraverslerin teşkili",
+          "D": "Balastın teşkilini yapar.\nMevcut balastın sondaj yöntemiyle ölçümünü yapar.\nMevcut balastın sondaj yöntemiyle hesabını yapar.\nTeslim edilen balastın figüre hesabını yapar.\nTraverslerin teşkili yapar.\nTraverslerin özelliklerini tespit eder.\nTraverslerin boyutları arasındaki farkları tespit eder.\nTravers çeşitlerine göre uygun bağlantı malzemesiyle rayla birleşimini sağlar."
+        },
+        {
+          "theme": "Makaslar",
+          "hours": "27",
+          "E": "Makasın nazari merkezinin hesabı\nMakasların aplikasyonu",
+          "D": "Makasın nazari merkezinin hesabını yapar.\nMakasın nazari merkezini hatasız hesaplar.\nMakas eğimini hatasız hesaplar.\nMakasların aplikasyonunu yapar.\nS makasta kupon hesabını hatasız yapar.\nMakas hüzmesinin teşkilini gabari ölçülerine riayet ederek yapar.\nLimit taşlarının yerlerini gabari standardına göre hesaplar.\nİstasyon faydalı yol uzunluklarının hesabını yapar.\nMakas (yol değiştiricilerin) yönlerini bulur.\nMakaslardaki ölçü ve toleransları hesaplar.\nMakaslardaki ölçü ve toleransları kontrol eder.\nMakas sicil fişi doldurur."
+        },
+        {
+          "theme": "Kurplar",
+          "hours": "36",
+          "E": "Merkezkaç kuvveti hesapları\nParabolde yarıçap hesabı",
+          "D": "Merkezkaç kuvveti ile ilgili hesaplamaları yapar.\nKurbun yarıçapını, tanjant noktasını, developman boyunu ve tebdili mevzi miktarını hesaplar.\nEğimlerin birleştirilmesini hesaplar.\nMerkezkaç kuvveti, merkezcil kuvveti ve devirme momentini hesaplar.\nDenge (muvazene) momentini, emniyet sayısını ve yanal ivmeyi hesaplar."
+        },
+        {
+          "theme": "Dever",
+          "hours": "27",
+          "E": "Kurplarda dever hesabı\nKurplarda dever kontrolü",
+          "D": "Kurplarda dever hesabını yapar.\nYolun kullanılma durumuna ve hıza göre dever hesabını yapar.\nUygun dever miktarını tespit ederek uygular.\nSürate göre olması gereken dever rampa eğimini ve boyunu hesaplar.\nDever rampasının herhangi bir noktasında dever hesabı yapar.\nParabolde dever taksimatını dikkatli yapar.\nMakaslarda, istasyon yollarında, kesişen hatlarda, Hemzemin geçitlerde özel durumlarda dever uygulamalarını yapar.\nKurplarda dever kontrolünü yapar.\nKurp yarıçapı ve tren hızına göre deverlerin hesabını yapar.\nDeverin az veya fazla olması sonucunda uygulanacak yöntemleri tespit ederek uygular.\nTenzili dever ve uygulandığı yerleri tespit ederek uygular.\nDever akortlarını dikkatli hesaplar."
+        },
+        {
+          "theme": "Fleş ve Ekartman",
+          "hours": "36",
+          "E": "Kurplarda fleş hesabı\nHat açıklığının kontrolü",
+          "D": "Kurplarda fleş hesabını yapar.\nFleş ölçümünü yapar.\nFleş formülünden yararlanarak yarıçapı belli olmayan bir kurbun yarıçapının hesabını yapar.\nParabolde fleş hesabını dikkatli yapar.\nParabolde herhangi bir noktada fleş hesabı yapar.\nKurplarda fleş hatalarını düzeltir.\nMakaslarda fleş ölçülmesinin hesabını yapar.\nHat açıklığı kontrolünü yapar.\nAplikasyon kazıklarının yerinde olup olmadığının tespitini yapar.\nAplikasyon kazıklarından ölçü alır.\nDever ve fleş ölçümünde kullanılan aletler ile dever ve fleş ölçümünü yapar.\nEkartman (yol açıklığı) ölçümünü dikkatli yapar.\nN ve K tipi yollar ile demir traversli yollarda kurplarda sürekartman kontrolünü iş ve işçi sağlığına dikkat ederek yapar.\nParabolde beton traverslerle sürekartmanı sağlamak için numaralı travers dağılımını yapar.\nDemir traverslerde ergolarla sürekartman verme işlemini yapar."
+        },
+        {
+          "theme": "Demiryolunda Hız",
+          "hours": "18",
+          "E": "Yola etki eden kuvvetler\nHız hesaplamaları",
+          "D": "Yola etki eden kuvvetlerin tespitini yapar.\nRaylı sistemlerde üst yapıya etki eden düşey kuvvetleri tespit eder.\nRaylı sistemlerde üst yapıya etki eden yatay kuvvetleri tespit eder.\nRaylı sistemlerde üst yapıya etki eden diğer kuvvetleri tespit eder.\nSeyir kısıtlamasında gerekli tedbirleri alır.\nYola intikal eden dingil basıncını dikkatli hesaplar.\nHız hesaplamalarını yapar."
+        },
+        {
+          "theme": "El ile Yol Tamiratı",
+          "hours": "18",
+          "E": "Yolun bakım ve tamiratı\nYoldaki nivelman arızaları",
+          "D": "Yolun bakım ve tamiratını yapar.\nİş güvenliği ve işçi sağlığı için çalışma alanının çevresinde bulunan kuru ot temizliğini yapar.\nBalast elemesi yapar.\nKüçük malzeme bakımını yapar.\nYolun mihverine getirilmesi (dresaj) için yapılan işlem sırasını iş güvenliği ve işçi sağlığına dikkat ederek uygular.\nYoldaki nivelman arızalarının tespitini yapar.\nYoldaki düşüklüğü oluşturan nedenleri tespit eder.\nDüşüklük zararlarının tespitini yapar.\nYolun kotuna getirilmesi için düşüklük noktasında yüksek raydan başlamak üzere rölevaj çalışmaları yapar.\nBuraj kontrolünü yapar.\nBurulma arızalarını tespit eder."
+        },
+        {
+          "theme": "Makine ile Yol Tamiratı",
+          "hours": "36",
+          "E": "Makineleri hazırlama\nYolda makineli tamirat çalışmaları\nBuraj makineleri için fleş ve dever hesaplamaları ile taksimatı\n“S” ve sepet kurplardaki geçişlerde fleş taksimatı\nMakineli tamirat için nivelman\nMakineli tamirat öncesinde, sırasında ve sonrasında yapılacak işlemler",
+          "D": "Makinelerin yol tamiratı için ön hazırlıklarını yapar.\nYol arızaları tespit makinelerini izah eder.\nMakine ile yol arızalarını tespit eder.\nİş otolarını ifade eder.\nYol yenileme makineleri ve trenini açıklar.\nYol tamirat makinelerinin görev tanımlarını yapar.\nBalast eleme makinelerini izah eder.\nBalast eleme makinelerinin verimli çalışabilmesi için ön hazırlıkları yapar.\nBuraj makinelerini ve çeşitlerini açıklar.\nBuraj makinelerinin verimli çalışabilmesi için yapılacak ön hazırlıkları yapar.\nBalast regülatörünü ifade eder.\nBalast tokmaklama makineleri ve dinamik hat stabilizatörünü açıklar.\nYolda makineli tamirat çalışmaları için hazırlık yapar.\nYol tamirat makinelerinin çalıştırılmasını sıralar ve makineli tamiratın faydalarını açıklar.\nMakineli tamirat öncesi makinelerin yapacakları işe göre sıralama işlemini yapıp makineleri işe hazırlar.\nMakineli tamirat öncesi yolda hazırlık yapar.\nBuraj makinesi ile makineli yol tamiratı yapım esaslarını belirler.\nMakinelere verilecek kurp bilgilerini ve hata toleranslarını tespit eder.\nBuraj makineleri için fleş ve dever hesaplamaları ile taksimatını yapar.\nTCDD’de kullanılan buraj makinelerinin kiriş uzunluklarını izah eder.\nBuraj makinelerindeki kiriş uzunluklarına göre fleş hesaplarını yapar.\nKiriş boyları eşit olan 08-16 ve 08-32 büyük buraj makineleri için kurplarda fleş hesabı ve taksimatları açıklar.\n“08–16 g” orta buraj makineleri için kurplarda fleş hesabı ve taksimatı izah eder.\n“08–275 sp” makas buraj makineleri için kurplarda fleş"
+        },
+        {
+          "theme": "Ray Arızalarının Bakım ve Tamiri",
+          "hours": "36",
+          "E": "Rayların aşınma hesapları\nRayların aşınmalarının nedenleri\nArızalı raylarda alınacak önlemler\nŞöminmanın önlenmesi için gerekli tedbirler",
+          "D": "Ray aşınmalarını hesaplarını yapar.\nRaylardaki aşınma değerlerini hesaplar.\nRaylardaki aşınma miktarının ölçme işlemini yapar.\nRaylardaki aşınmayı önlemeye yönelik tedbirlerin uygulamasını yapar.\nRaylardaki aşınmayı zimmerman metoduna göre hız mukavemet momenti tayinini yapar.\nAşınmayı ölçmeye yönelik araç-gereçleri talimatlarına uygun bir şekilde kullanıp-bakımını yapar.\nRay aşınmalarının nedenlerini tespit eder.\nRayların aşınmasına neden olan faktörleri açıklar.\nRaylardaki aşınmayı önlemeye yönelik önlemler alır.\nAşınmayı önlemeye yönelik araç-gereçleri talimatlarına uygun bir şekilde kullanıp bakımını yapar.\nArızalı raylarda önlem alır.\nRaylardaki kırılma meydana gelen bölgeyi tespit eder.\nRay kırılmalarını önlemeye yönelik tedbirler alır."
+        },
+        {
+          "theme": "Traverslerin ve Makasların Bakım ve Tamiratı",
+          "hours": "18",
+          "E": "Arızalı malzemelerin bakım ve tamiri\nMakasların tebdili ve tamiri",
+          "D": "Arızalı malzemelerin bakım ve tamirini yapar\nBeton traverslerde dübel değiştirilmesinde dikkat edilecek hususları açıklar ve değişimini yapar.\nAhşap traverste sabote yapar.\nTravers ekerlerinin tanziminde dikkat edilecek hususlar açıklar\nArızalı travers değişimini yapar.\nYedek traverslerin istiflenmesinde dikkat edilecek hususları açıklar ve yedek traversin istiflemesini yapar.\nKüçük malzeme istifini yapar.\nMakasların tebdili ve tamirini yapar.\nDeğiştirilecek makasta gerekli hazırlıkları yapar.\nDeğiştirilecek makasın sökümünü yapar.\nYeni makasın montesini yapar.\nMakasların bakım ve tamirini yapar.\nKilitleme arızası olan makasların ıslahını yapar."
+        },
+        {
+          "theme": "Yol Tamirinde Kullanılan Yardımcı İş Makineleri",
+          "hours": "18",
+          "E": "Yardımcı iş makineleri\nRay arızalarında kullanılan yardımcı iş makineleri",
+          "D": "El ile çalışan yardımcı iş makinelerini kullanır.\nArazide kullanılacak jeneratörün kullanılacak makineye bağlantısını yapar.\nEl bleyzleri ile rayda gerekli yerlerde ray taşlama yapar.\nTirfonöz\nblonöz makinelerini kullanarak gerekli yerlerde tirfon-bulon sıkma ya da sökme yapar.\nEl buraj makinesini yolda gerekli yerlerde kullanarak buraj yapar.\nTravers değiştirme makinelerini kullanarak gerekli yerlerde travers değişimini yapar.\nRayı kaldırmak için veya hizaya getirmek için gerekli yerlerde kriko kullanımı yapar.\nRay arızalarında kullanılan yardımcı iş makinelerini kullanır.\nRay profili taşlama makinesinin kullanımını anlatır ve rayda kullanımını yapar.\nRay kesme makinesinin kullanımını anlatır ve ray kesme işlemini yapar.\nRay delme makinesinin kullanımını anlatır ve ray delme işlemini yapar.\nRay kaydırma\ntaşıma apereylerini kullanarak rayda kaydırma ve taşıma yapar.\nRay preslerini kullanarak ray hizasına ve kotuna getirme işlemini yapar."
+        }
+      ],
+      "hash": "4532732f4da87b106600a66fed04f0553972497082ee7f13cbf6cdfc7dba558d",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "RAY_KAYNAĞI_DBF 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/rayli.rar",
+      "units": [
+        {
+          "theme": "Elektrikli Direnç Alın Kaynağı",
+          "hours": "36",
+          "E": "Elektrikli Direnç Alın Kaynağı öncesi yolda hazırlık\nRaylarda Elektrikli Direnç Alın Kaynağı sırasında ve sonrasında yapılacak çalışmalar\nRaylarda Elektrikli Ark Kaynağı yapılacak yerlerin tespiti\nRaylarda Elektrikli Ark Kaynağı\n5. Yapılan kaynakların kaba ve ince taşlaması",
+          "D": "Elektrik direnç alın kaynağı öncesi yolun kontrolünü yapar.\nElektrikli Direnç Alın Kaynağını tanımlar.\nRaylarda Elektrikli Direnç Alın Kaynağı öncesi yolda yapılacak hazırlık çalışmalarını izah eder.\nElektrik direnç alın kaynağı yapar.\nRaylarda Elektrikli Direnç Alın Kaynağı sırasında yapılacak çalışmaları izah eder.\nRaylarda Elektrikli Direnç Alın Kaynağı sonrasında yapılacak çalışmaları izah eder.\nDemiryolunda yapılacak dolgu kaynak yöntemini seçer.\nRaylarda Elektrikli Ark Kaynağı yapılacak yerleri tespit etme yöntemlerini açıklar.\nRay aşınma miktarını ölçme yöntemlerini açıklar.\nDemiryolunda elektrik ark kaynağı ile tozaltı dolgu kaynağını yapar.\nElektrikli Ark (Dolgu) Kaynağı ekipmanlarını sayar.\nElektrikli ark (dolgu) kaynağı yapılışını açıklar.\nDemiryolunda yapılan kaynaktan sonra mastarlamasını yapar.\nKaynakların kaba taşlama yöntemlerini açıklar.\nKaynakların ince taşlama yöntemlerini açıklar."
+        },
+        {
+          "theme": "Alüminotermit Ray Kaynağı",
+          "hours": "57",
+          "E": "Alüminotermit Ray Kaynağı için hazırlık\nAlüminotermit Ray Kaynağı\nAlüminotermit kaynakların kaba ve ince taşlaması\nKaynakların kontrolü\n5. Kaynakların yazışmaları",
+          "D": "Ray kesimini yapar.\nYol eksenini ve yol kotunu açıklar.\nYol açıklığını (ekartman) açıklar.\nYolun burajı ve oturması işlemlerini tarif eder.\nRay altı seletleri ve küçük bağlantı elemanlarının düzeltilmesini izah eder.\nKaynak için optimum sıcaklık değerlerini açıklar\nContaların hazırlanmasını izah eder.\nKaynak açıklığının ayarlanmasının önemini izah eder.\nMastarlama yapmanın önemini açıklar\nRay gerilimini izah eder.\nKaynak öncesi ray başlarında yapılacak temizlik işlemlerini sıralar.\nAlüminotermit ray kaynağı yapar.\nAlüminotermit Ray Kaynağı Çalışma Prensibi açıklar.\nAlüminotermit ray kaynağı ekipmanlarını sıralar.\nAlüminotermit ray kaynağı elemanlarını sıralar.\nAlüminotermit ray kaynağı için kalıp bağlamayı izah eder."
+        },
+        {
+          "theme": "Uzun Kaynaklı Ray (UKR)",
+          "hours": "15",
+          "E": "UKR’li yollarda gerilim alma\nUKR’li yolların kontrol ve bakımı",
+          "D": "UKR’li raylardaki ortalama optimum sıcaklığı hesaplayıp gerilim alma işlemlerini izah eder.\nUzun Kaynaklı Ray (UKR) ilk çalışmalarını açıklar.\nUKR Teşkil prosedürünü açıklar.\nUKR çalışmalarında kullanılan ekipmanlarını sıralar.\nUKR Yapılmadan önce yolda yapılacak işleri sıralar.\nRaylardaki optimum sıcaklık hesaplamasını açıklar.\nOptimum ray sıcaklığında rayların geriliminin alınmasının önemini açıklar.\nGerdirme cihazlarıyla rayların geriliminin alınması izah eder.\nIsıtmak suretiyle rayların geriliminin alınmasını izah eder.\nGerilim hesaplama işlemini açıklar.\nUKR’li yollarda bakım ve tamirat yaparak direnç levhalarını yerleştirir.\nUKR’ li Yollarda Bakım ve kontrolleri açıklar.\nUKR’ li Yollarda Bakım Ve Tamirat Esnasında Uyulması Gereken Hususları sıralar.\nUKR’lerin stabilitesini bozmayan bakımları izah eder.\nUKR’lerin stabilitesini bozan bakımları izah eder\nMakaslarda UKR yapılma işlemini açıklar.\nDirenç Levhalarının (Antidresaj Takozlarının) kullanılmasını açıklar."
+        }
+      ],
+      "hash": "7fc873f12857b8879830bdfd8d24f2547ffcd4556947813a35d81ee1d8a08ac3",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "1.MİKRODENETLEYİCİ VE KODLAMA-DBF 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/rayli.rar",
+      "units": [
+        {
+          "theme": "SAYI SİSTEMLERİ VE LOJİK KAPILAR",
+          "hours": "28",
+          "E": "Sayı Sistemleri\nSayı Sistemlerinin Dönüştürülmesi\nLojik Entegreler\nLojik Kapılar\nLojik Kapı Uygulamaları",
+          "D": "Sayı sistemlerini açıklar.\nOnlu sayı sistemi açıklanır.\nİkili sayı sistemi açıklanır.\nOnaltılı sayı sistemi açıklanır.\nSayı sistemleri ve kodlar açıklanır.\nSayı sistemleri arasında dönüştürme işlemlerini yapar.\nOnlu, ikili ve on altılı sayı sistemleri arasında dönüştürme yapılır.\nSayı sistemleri arasında dört işlemler yapılır.\nLojik entegreleri açıklar.\nTTL lojik entegreler açıklanır.\nCMOS lojik entegreler açıklanır.\nLow aktif, high aktif giriş ve çıkışlar açıklanır.\nLojik kapıları açıklar.\nLojik kapıların sembolleri ve doğruluk tablosu açıklanır.\nLojik kapıların elektriksel eşdeğeri açıklanır.\nLojik kapı uygulamaları yapar.\nBoolean matematiği ile lojik ifadelerin cebirsel gösterimleri ve açınımları açıklanır.\nLojik kapı entegrelerinin bacak bağlantıları açıklanır.\nLojik ifadeden lojik devre çizilir.\nLojik devreden lojik ifade yazılır.\nKarnough haritası ile devre sadeleştirilmesi yapılır."
+        },
+        {
+          "theme": "MİKRODENETLEYİCİ VE PROGRAMLAMA",
+          "hours": "64",
+          "E": "Mikroişlemciler ve Mikrodenetleyiciler\nMikrodenetleyici Kartının Donanım Yapısı ve Özellikleri\nMikrodenetleyici Editör Programı\nMikrodenetleyiciye Program Yükleme\nAlgoritma Hazırlama\nTemel Programlama İşlemleri\nDijital Giriş Çıkış İşlemleri",
+          "D": "Mikroişlemcileri ve mikrodenetleyicileri açıklar.\nMikroişlemcilerin özellikleri açıklanır.\nMikrodenetleyicilerin özellikleri açıklanır.\nMikroişlemciler ve mikrodenetleyiciler arasındaki farklar açıklanır.\nMikrodenetleyici kartının donanım yapısını ve özelliklerini açıklar.\nBesleme bağlantısı açıklanır.\nUSB bağlantısı açıklanır.\nPort yapısı açıklanır.\nMikrodenetleyicinin editör programını kullanır.\nEditör programının kurulumu gösterilir.\nEditör programının menüleri ve özellikleri tanıtılır.\nMikrodenetleyiciye program yükler.\nEditörde kart tanıtımı yapılır.\nEditörde port tanıtımı yapılır."
+        },
+        {
+          "theme": "MİKRODENETLEYİCİ UYGULAMALARI",
+          "hours": "52",
+          "E": "Kütüphane Dosyası Yükleme\nKeypad Uygulamaları\nSensör Uygulamaları\nLCD Ekran Uygulamaları\nElektrik Motor Uygulamaları\nHaberleşme Uygulamaları\nRobot Uygulamaları",
+          "D": "Kütüphane dosyalarını yükler.\nKütüphane dosyalarını yükleme çeşitleri ve aşamaları açıklanır.\nMikrodenetleyici ile keypad uygulamalarını yapar.\nMikrodenetleyici ile sensör uygulamalarını yapar.\nIsı sensörü kullanarak mikrodenetleyici ile uygulama yapımı açıklanır.\nIşık sensörü kullanarak mikrodenetleyici ile uygulama yapımı açıklanır.\nNem sensörü kullanarak mikrodenetleyici ile uygulama yapımı açıklanır.\nHareket sensörü kullanarak mikrodenetleyici ile uygulama yapımı açıklanır.\nUltrasonik sensörü kullanarak mikrodenetleyici ile uygulama yapımı açıklanır.\nLCD uygulamalarını yapar.\nLCD’nin pin yapısı açıklanır."
+        }
+      ],
+      "hash": "4c4db65fc9f8168e2f7e8bdc02a2fab767efdda7f36114e4c934390dcc7bbd21",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "10.RAYLI_SİSTEMLERDE_İLETİŞİM_DBF",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/rayli.rar",
+      "units": [
+        {
+          "theme": "İşletme İletişimi",
+          "hours": "36",
+          "E": "Telefon iletişimi\nTelsiz iletişimi\nAnons sistemi",
+          "D": "Telefon iletişimini sağlayarak, konuşmalarını kayıt kurallarına uygun olarak kayıt altına alır.\nTelefon iletişimini açıklar.\nHangi telefonun hangi amaç için kullanılacağını izah eder.\nTelefon çeşitlerini kategorize eder.\nÇağırma lambası ve zilini açıklar.\nTelefonla konuşma kurallarını söyler.\nTelefon konuşmalarının kayıt altına alınmasını izah eder.\nTelefon konuşmalarını kayıt altına alır.\nTelsiz iletişimini sağlayarak, konuşmalarını kayıt kurallarına uygun olarak kayıt altına alır.\nTelsiz iletişimini açıklar.\nTelsiz kullanımını açıklar.\nTelsizle konuşma kurallarını söyler.\nTrenlerde telsizle haberleşme işlemini açıklar.\nTelsizlerin bakım ve onarımını izah eder.\nEl, araç ve sabit telsizlerde genel muhafaza tedbirlerini söyler.\nTelsizle yapılan konuşmaların kayıt altına alınması işlemini açıklar.\nAnlaşılabilir dil ve iyi bir ses tonu ile anons sistemini kullanarak iletişimi sağlar.\nAnons sistemini açıklar.\nTrenlerin geliş gidiş saatlerini izah eder.\nYolcu trenlerinin tehir miktarını izah eder.\nYolcu trenlerinin kabul ve sevk edilecekleri yolları izah eder.\nYolculara iletilecek bilgileri sıralar.\nGenel uyarıcı bilgileri sıralar."
+        },
+        {
+          "theme": "Trafik Güvenliğini Sağlamada Kullanılan İşaret ve Donanımlar",
+          "hours": "36",
+          "E": "Trafik işaretleri ile anlamları\nMekanik güvenlik donanımları",
+          "D": "Tren trafik işaretlerini yerinde ve zamanında kullanır.\nTrafik işaret ve işaretçilerinin anlamlarını bilir.\nTren trafik işaretlerinin nerede ve nasıl kullanıldığını açıklar.\nİşaretin gereğinin yapılması için atılması gereken adımları sıralar.\nMekanik güvenlik donanımlarını yerinde ve zamanında kullanır.\nMekanik güvenlik donanımlarını açıklar.\nGiriş semaforlarını izah eder.\nÇıkış semaforlarını izah eder."
+        }
+      ],
+      "hash": "19796e4932122e6b9c551c422dde04e36c236968636b5568986a84546522c5ab",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "12.RAYLI_SİSTEM_TAŞIMACILIĞI_DBF",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/rayli.rar",
+      "units": [
+        {
+          "theme": "Taşıma Planları, Vagon Talep ve Tahsisi",
+          "hours": "24",
+          "E": "Taşıma plan ve programları\nVagon talebi\nGünlük vagon durumu\nVagon tahsisi",
+          "D": "TCDD İşletme talimat ve yönetmeliklerine göre taşıma plan ve programlarını hazırlar.\nYıllık taşıma planları yapılmasındaki amaçları açıklar.\nMevsimlik (Dönemlik) taşıma planları yapılmasındaki amaçları açıklar.\nGünlük Taşıma Planları yaparken dikkat edilecek hususları sıralar.\nVagon ihtiyaç hesabını örneklerle açıklar.\nBlok taşımacılığın özelliklerini açıklar.\nUluslararası ve yurt içi eşya taşımaları için vagon taleplerini alır.\nVagonlarının tipleri, kullanım sahaları, kapasiteleri ve teknik özelliklerini sıralar.\nVagon sipariş defterinin tutulmasını açıklar.\nEşya taşımacılığı ile ilgili uluslararası anlaşma ve sözleşmelerin uygunluğunu kontrol eder.\nGenel yazışma kuralları çerçevesinde \"Günlük Vagon Durumu\" telgraflarını yazar.\nGünlük vagon durumu telgraflarını açıklar.\nGVD telgraflarının bölümleri ve bilgilerin sırasını izah eder.\nGVD tellerinde bulunacak diğer bilgileri açıklar.\nRepartisyon bürosunun görevlerini açıklar.\nMüşterinin isteği ve yükün özelliğine göre vagon tahsisi yapar.\nVagon tahsisi işlem basamaklarını sıralar.\nDaimi, günlük, özel vagon tahsis emirlerini açıklar.\nÖncelikli tahsis emrini izah eder.\nYabancı demir yollarına ait vagonların tahsisini açıklar.\nVagon tahsisi ve taşımayla ilgili özel hususları ifade eder."
+        },
+        {
+          "theme": "Emniyet Elemanları ve Mühürleme",
+          "hours": "24",
+          "E": "Taşımada kullanılacak emniyet elemanları ve ekipmanları\nVagonları mühürleme ve etiketleme işlemleri",
+          "D": "Uluslararası ve yurt içi talimat ve yönetmeliklere göre taşımada kullanılacak emniyet elemanları ve ekipmanlarının tespitini yapar.\nTaşımada kullanılacak emniyet elemanları ve ekipmanlarını sıralar.\nYükleme ilgili sabit tesisleri izah eder.\nVagonları mühürleme ve etiketleme işlemlerini eksiksiz olarak yapar.\nVagonların mühürleme ve etiketleme işlemlerini açıklar.\nVagonlara yapıştırılacak etiketleri sınıflandırır.\nMühür çeşitlerini sıralar.\nVagonları mühürleme ile ilgili işlemleri açıklar.\nMühürlerin taşıma belgesine kaydını izah eder.\nMühürlü vagonları teslim alma işlemlerini izah eder.."
+        },
+        {
+          "theme": "Özel Eşyaların Taşınması ve Gabari",
+          "hours": "24",
+          "E": "Sonuçları müşteriyi ilgilendiren düzensizlikler\nSonuçları müşteriyi ilgilendirmeyen düzensizlikler",
+          "D": "Sonuçları müşteriyi ilgilendiren düzensizlikleri işletme talimatlarına uygun gidererek kayıtlarını tutar.\nSonuçları müşteriyi ilgilendiren düzensizlikleri (Noksanlıklar, Hasarlar) açıklar.\nTaşıma düzensizliklerine ait kavramları izah eder.\nSonuçları müşteriyi ilgilendirmeyen düzensizlikleri işletme talimatlarına uygun gidererek kayıtlarını tutar.\nSonuçları müşteriyi ilgilendirmeyen düzensizlikleri (kurşun kopması, vagonun arızalanması nedeniyle aktarılması, vagon derayı, vagon kapağı açılması vb.) açıklar.\nTaşıma düzensizliklerine ait teslim alma ve sevk etme tutanakları düzenlemeyi açıklar."
+        },
+        {
+          "theme": "Taşıma Düzensizlikleri",
+          "hours": "24",
+          "E": "Lojistik sektörü ve demiryolları\nYurt içi taşıma ücreti hesapları\nUluslararası taşıma ücreti hesapları\nTehlikeli madde taşımacılığı",
+          "D": "Demiryolu taşıma mevzuatına uygun olarak demiryolu taşıma organizasyonu yapar.\nLojistik sektörü ve demiryolu taşımacılığının yapısını açıklar.\nYurt içi taşıma ücretini, tarife ücreti tablolarına göre hatasız olarak hesaplar.\nYurt içi taşıma ücretlerini hesaplama işlemlerini açıklar.\nTaşıma belgelerinin düzenlenmesini izah eder.\nFatura düzenlemeyi açıklar.\nUluslararası taşıma ücretini, tarife ücreti tablolarına göre hatasız olarak hesaplar.\nUluslararası taşımaları açıklar.\nUluslararası taşıma ücretlerini hesaplama işlemlerini açıklar.\nUluslararası eşya taşımalarında yapılan işlemleri sıralar.\nUluslararası taşımalarda sık kullanılan belli başlı eşya cinsleri, kodları ve tarife sınıflarını açıklar.\nCIM Taşıma Belgesi düzenlemeyi izah eder."
+        },
+        {
+          "theme": "Yük Taşıma",
+          "hours": "24",
+          "E": "İstasyonlarda ve satış noktalarında seyahat belgelerinin düzenlenmesi ve satışı\nRaylı sistem araçları üzerinde seyahat belgelerinin kontrolü ve seyahat belgesinin düzenlenmesi\nYolcu sayısı ile ilgili veriler",
+          "D": "İstasyonlarda ve satış noktalarında seyahat belgelerini eksiksiz olarak düzenler.\nİstasyonlarda ve satış noktalarında seyahat belgelerinin düzenlenmesi ve satışını açıklar.\nBanliyö yolcu taşımacılığı kavramlarını izah eder.\nAna hat yolcu taşımacılığı kavramlarını izah eder.\nUluslararası yolcu taşımacılığı kavramlarını izah eder.\nÖzel yolcu tren taşımacılığı kavramlarını izah eder.\nBilet iade ve değiştirme işlemlerini açıklar.\nBagaj taşımalarına ait kavramlarını izah eder.\nSerbest geçiş kartları ve ücretsiz yolcu taşımacılığı kavramlarını izah eder.\nStok ve satış işlemlerine ait belgeleri gözden geçirir.\nYolcu ve bagaj kitansları düzenlemeyi açıklar.\nMetro ve hafif raylı sistemlerde ücret toplama işlemlerini açıklar.\nRaylı sistem araçları üzerinde seyahat belgelerini eksiksiz olarak düzenleyerek kontrolünü yapar.\nRaylı sistem araçları üzerinde seyahat belgelerinin düzenlenmesi ve kontrolünü açıklar.\nTrenlerde düzenlenen seyahat ve bagaj taşıma belgelerinin düzenlenmesini açıklar.\nTurnike sistemlerini sıralar.\nTCDD İşletme talimat ve yönetmeliklerine göre yolcu sayısı ile ilgili verileri toplar.\nYolcu sayısı ile ilgili verilerin toplanmasını açıklar.\nGünlük yevmiye, bilet, stok defteri, kasa, yevmiye defterinin tutulmasını izah eder."
+        },
+        {
+          "theme": "Yolcu Taşıma",
+          "hours": "24",
+          "E": "Yolcu Taşıma",
+          "D": "Yolcu Taşıma"
+        }
+      ],
+      "hash": "6201985bfdef961c727a29385faa6952406496a4ae3d2bd38b48f0d5a9354785",
+      "formDate": "10.07.2025",
+      "grade": "12",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "13.DEMİRYOLU_EMNİYET_YÖNETİM_SİSTEMİ_DBF 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/rayli.rar",
+      "units": [
+        {
+          "theme": "Emniyet Yönetim Sistemine (EYS) Giriş",
+          "hours": "36",
+          "E": "Emniyetle ilgili temel kavramlar\nEmniyet kültürü",
+          "D": "Emniyet Yönetim Sistemi'nin temel unsurlarını belirler.\nEmniyetle ilgili temel kavramları izah eder.\nEmniyet yönetiminin önemi ve hedeflerini açıklar.\nEmniyet yönetiminin kapsamını ifade eder.\nMesleği ile ilgili demiryolu Emniyet Yönetim Sistemi ilkelerine uygun davranır.\nEmniyet kültürünü açıklar.\nEmniyetli işletme faaliyetlerinin aşamalarını izah eder.\nEmniyet yönetim sisteminin kuruma ve personele kazançlarını sıralar."
+        },
+        {
+          "theme": "Demiryolu Emniyet Yönetim Sistemi Uygulamaları",
+          "hours": "36",
+          "E": "Tehlike analizi ve risk değerlendirme\nAcil durum eylem planı",
+          "D": "Demiryolu Emniyet Yönetim Sistemi işletme talimat ve yönetmeliklerine uygun olarak tehlikelerin analizini ve risk değerlendirmesi yapar.\nKaza ve olaylara ait temel kavramları izah eder.\nKaza ve olayların sınıflandırılmasını açıklar.\nTehlikenin ve kazanın ortaya çıkışını açıklar.\nRisk analiz sürecinin aşamalarını sayar.\nRisk analiz sürecinde yapılan iş ve işlemleri açıklar.\nMatris yöntemiyle risk analizini açıklar.\nİş almadan önce yapılması gereken hazırlıkları açıklar.\nİş güvenliğini etkileyen bireysel ve iş yeri şartlarını açıklar.\nKişisel koruyucu malzeme ve ekipmanları sıralar.\nAcil durum eylem planını, iş güvenliği ve emniyet tedbirlerini alarak uygular.\nAcil durum eylem planı temel kavramlarını açıklar.\nAcil durum eylem planlarının kapsamını açıklar.\nAcil durum eylem planlarında yer alan alanıyla ilgili prosedürleri açıklar."
+        }
+      ],
+      "hash": "ffdb9087375cf327d579a3a9b0db783391ed4731f4c501de8b2c524fc4af8bdb",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "2.PROGRAMLANABİLİR_KONTROL_SİSTEMLERİ_DBF 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/rayli.rar",
+      "units": [
+        {
+          "theme": "Endüstriyel Sensörler",
+          "hours": "27",
+          "E": "Endüstriyel Sensörler ve Özellikleri\nDijital Çıkışlı Sensörler\nAnalog Çıkışlı Sensörler\nSinyal Çeviriciler",
+          "D": "Endüstriyel sensörlerin özelliklerini açıklar.\nSensörlerin kullanıldıkları yerler açıklanır.\nSensörlerin tipleri (NPN-PNP) bağlantı şekli ile açıklanır.\nSensörlerin çeşitleri (2, 3 veya 4 kablolu) bağlantıları ile açıklanır.\nDijital çıkışlı sensörler ile devre uygulamaları yapar.\nDijital çıkışlı sensörlerin özellikleri açıklanır.\nEndüktif sensörlerin yapısı, çalışması, bağlantısı, avantaj ve dezavantajları açıklanır.\nKapasitif sensörlerin yapısı, çalışması, bağlantısı, avantaj ve dezavantajları açıklanır.\nManyetik sensörlerin yapısı, çalışması, bağlantısı, avantaj ve dezavantajları açıklanır.\nOptik sensörlerin yapısı, çalışması, bağlantısı, avantaj ve dezavantajları açıklanır.\nRenk sensörlerin yapısı, çalışması, bağlantısı, avantaj ve dezavantajları açıklanır.\nEnkoderlerin yapısı, çalışması, bağlantısı, avantaj ve dezavantajları açıklanır.\nAnalog çıkışlı sensörler ile devre uygulamaları yapar.\nAnalog çıkışlı sensörlerin özellikleri açıklanır.\nSıcaklık sensörlerin yapısı, çalışması, bağlantısı, avantaj ve dezavantajları açıklanır.\nBasınç sensörlerin yapısı, çalışması, bağlantısı, avantaj ve dezavantajları açıklanır.\nMesafe (ultrasonik ve lazer) sensörlerin yapısı, çalışması, bağlantısı, avantaj ve dezavantajları açıklanır.\nSeviye sensörlerin yapısı, çalışması, bağlantısı, avantaj ve dezavantajları açıklanır."
+        },
+        {
+          "theme": "Temel PLC Sistemleri",
+          "hours": "18",
+          "E": "PLC Özellikleri\nPLC Giriş Elemanları\nPLC Çıkış Elemanları\nPLC Giriş ve Çıkış Bağlantıları\nPLC Donanımları ve Seçimi",
+          "D": "PLC’nin özelliklerini açıklar.\nPLC’nin tanımı yapılır.\nPLC yapısı ve çalışması açıklanır.\nPLC kullanım alanları sıralanır.\nPLC giriş ve çıkış adreslemeleri açıklanır.\nPLC programının yürütülmesi açıklanır.\nPLC seçiminde dikkat edilecek hususlar sıralanır.\nPLC’nin giriş elemanlarını seçer.\nPLC’nin giriş elemanları sıralanır.\nButonların özellikleri ve bağlantıları açıklanır.\nAnahtarların özellikleri ve bağlantıları açıklanır.\nŞalterlerin özellikleri ve bağlantıları açıklanır.\nSensörlerin özellikleri ve bağlantıları açıklanır.\nPLC’nin çıkış elemanlarını seçer.\nPLC’nin çıkış elemanları sıralanır.\nSinyal lambaların özellikleri ve bağlantıları açıklanır.\nSelenoid valflerin özellikleri ve bağlantıları açıklanır.\nRölelerin özellikleri ve bağlantıları açıklanır.\nKontaktörlerin özellikleri ve bağlantıları açıklanır.\nMotorların özellikleri ve bağlantıları açıklanır.\nPLC’nin giriş ve çıkış bağlantılarını yapar.\nPLC devre sembollerinin çizimi açıklanır.\nPLC besleme bağlantısının çizimi açıklanır.\nPLC giriş eleman ve bağlantılarının çizimi açıklanır."
+        },
+        {
+          "theme": "PLC Programlama",
+          "hours": "30",
+          "E": "PLC Programlama Mantığı ve Yazılım Dilleri\nTemel Editör İşlemleri\nPLC Dijital İşlemleri\nPLC Analog İşlemleri",
+          "D": "PLC programlama mantığını ve yazılım dilini açıklar.\nPLC program işleme mantığı açıklanır.\nPLC program yazılım dilleri açıklanır.\nPLC programlamada hafıza alanları ve adreslemeleri açıklanır.\nPLC programlama editörünü kullanır.\nPLC programlama yazılımının kurulumu açıklanır.\nPLC programlama yazılımı menüleri ve araç çubukları açıklanır.\nPLC programlama yazılımı pençelerinin özellikleri kullanımı ile açıklanır.\nPLC programlama yazılımda PLC tipi seçimi açıklanır.\nPLC programlama yazılımında kullanılan program komutları sıralanır.\nPLC programlama yazılımında donanım ayarları açıklanır.\nPLC ile PC haberleşmesi açıklanır.\nPC’den PLC’ye program yüklenmesi açıklanır.\nPLC’den PC’ye program aktarılması (yedeklenmesi) açıklanır.\nPLC ile dijital işlemleri yapar.\nKomutların program alanına yerleştirilmesi açıklanır.\nKomutlarda adres yazım işlemleri açıklanır.\nKomutlarda etiketleme işlemleri açıklanır."
+        },
+        {
+          "theme": "Frekans İnvertörleri",
+          "hours": "15",
+          "E": "Frekans İnvertörlerinin Özellikleri ve Çeşitleri\nFrekans İnvertörlerinin Bağlantıları ve Ayarları\nPLC ile Frekans İnvertörlerinin Kontrolü",
+          "D": "Frekans invertörlerinin özelliklerini açıklar.\nFrekans invertörlerin özellikleri açıklanır.\nFrekans invertörlerin kullanım amaçları açıklanır.\nFrekans invertörlerin kullanıldığı yerler açıklanır.\nFrekans invertörlerin çeşitleri açıklanır.\nFrekans invertörlerinin bağlantılarını ve ayarlarını yapar.\nFrekans invertörlerin bağlantıları açıklanır.\nFrekans invertörlerin temel parametre ayarları açıklanır.\nPLC ile frekans invertörlerinin kontrolünü yapar.\nPLC programı yazılır."
+        },
+        {
+          "theme": "Operatör Panelleri",
+          "hours": "18",
+          "E": "Operatör Panellerin Özellikleri\nOperatör Panellerin Temel Editör İşlemleri\nOperatör Panellerin Programlanması",
+          "D": "Operatör panellerini açıklar.\nOperatör panelin yapısı açıklanır.\nOperatör panelin çalışması açıklanır.\nOperatör panelin çeşitleri açıklanır.\nOperatör panelin kullanım alanları açıklanır.\nOperatör panelin montajı ve besleme bağlantısı açıklanır.\nOperatör panelleri programlama editörünü kullanır.\nOperatör paneli programlamada kullanılacak temel editör yazılımın kurulumu açıklanır.\nProgram editörün menüleri ve araç çubukları açıklanır.\nEditör üzerinde yeni bir proje oluşturma işlemi açıklanır.\nEditör üzerinde ekran ayarı açıklanır.\nEditör üzerinde sayfa dizayn işlemleri açıklanır.\nEditör ekranında display oluşturma işlemleri açıklanır.\nEditör ekranında grafik ve yazı oluşturma işlemleri açıklanır.\nEditör ekranında buton ve sinyal lamba objeleri oluşturma işlemleri açıklanır.\nEditör ekranında animasyon oluşturma işlemleri açıklanır.\nEditör ekranında fonksiyon tuşu oluşturma işlemleri açıklanır.\nEditör ekranında görsel veri işlemleri açıklanır.\nEditörde veri gönderme işlemleri açıklanır.\nBirden çok sayfa arasında geçiş işlemleri açıklanır.\nProgramlama editöründe donanım ayarları ve işlemleri açıklanır.\nPC-operatör paneli-PLC haberleştirme işlemi açıklanır.\nEditör ekranında ekran ekleme, ayarları değiştirme ve isim değiştirme işlemleri açıklanır.\nEditör yazılımda ekranlar arası geçiş ayarları açıklanır."
+        }
+      ],
+      "hash": "995c5488c6a204dc970f61c8987de610b76daa269e3bcdead9a9230253c994ee",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "3.HABERLEŞME ŞEBEKE ALTYAPISI-DBF 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/rayli.rar",
+      "units": [
+        {
+          "theme": "ERİŞİM ŞEBEKESİ",
+          "hours": "48",
+          "E": "Erişim Şebekesi Alt Yapısı\nErişim Şebekesi Çevre Birimlerinin Montajı\nErişim Şebekesi Bakım ve Onarımı",
+          "D": "Erişim şebekesi alt yapısını açıklar.\nErişim şebekesinin özellikleri açıklanır.\nErişim şebekesinin alt yapısı açıklanır.\nErişim şebekesi çevre birimlerinin montajını yapar.\nErişim şebekelerinde kullanılan kablo çeşitleri sıralanır.\nErişim şebekelerinde kullanılan kabloların bağlantı yöntemleri açıklanır.\nErişim şebekelerinde kullanılan kablo ek çeşitleri açıklanır.\nRepertitör açıklanır.\nRepertitörde reglet çeşitleri sıralanır.\nSaha dolapları açıklanır.\nAbone dağıtım kutusu açıklanır.\nErişim şebekesi ile ilgili ölçümler sıralanır.\nKablo hat kontrolü açıklanır.\nErişim şebekesi bakımını ve onarımını yapar.\nErişim şebekesi bakımı açıklanır.\nRepertitör bakımı açıklanır.\nMenhol bakımı açıklanır.\nYer altı şebekesinin bakımı açıklanır.\nAktif sistem bakımı açıklanır.\nDiyafon kontrolü açıklanır.\nEk yeri iletkenliğinde meydana gelen olumsuzluklar sıralanır.\nHavai kablo şebekesinin bakımı açıklanır.\nSaha dolabı ve abone dağıtım kutularının bakımı açıklanır."
+        },
+        {
+          "theme": "TRANSMİSYON SİSTEMLERİ",
+          "hours": "48",
+          "E": "Transmisyon Sistemleri Ekipmanlarının Montajı\nTransmisyon Sistemlerinin Bakımı\nTransmisyon Sistemlerinin Arızasını Giderme",
+          "D": "Transmisyon sistemleri ekipmanlarının montajını yapar.\nTransmisyon sistemleri açıklanır.\nTransmisyon hiyerarşileri sıralanır.\nRadyo linki açıklanır.\nUydu sistemleri açıklanır.\nTransmisyon sistemleri montaj ekipmanları sıralanır.\nTransmisyonda kullanılan data ve santral kablo çeşitleri sıralanır.\nSistem montaj kontrolü yapılır.\nSistem testleri sıralanır.\nSistemi devreye alma işlemi açıklanır.\nFiberoptik kablonun çalışması açıklanır.\nTransmisyon sistemlerinin bakımını yapar.\nHata testi (Bit Error Ratio) açıklanır.\nYansıma sinyali açıklanır.\nTransmisyon sistemlerinin arızalarını giderir.\nTransmisyon sistemleri arızaları açıklanır.\nKart arızalarını giderme yöntemleri açıklanır.\nModül (Çekmece) arızaları giderme yöntemleri açıklanır."
+        },
+        {
+          "theme": "BAZ İSTASYONU MONTAJI",
+          "hours": "48",
+          "E": "Montaja Hazırlık\nServis Rack Montajı\nAC Enerji Montajı\nRF Anten ve Kablo Montajı\nBSS Sistemleri Montajı\nMontaj Kontrolü",
+          "D": "Montaj planlamasını yapar.\nSistem odası yerleşim planları açıklanır.\nBTSE (Baz istasyonu) merkezleri açıklanır.\nServis rack montajını yapar.\nServis rack montajı açıklanır.\nServis rack kablolaması açıklanır.\nSayaç panosu montajı açıklanır.\nSayaç panosu kablo bağlantıları açıklanır.\nAC enerji montajını yapar.\nAC dağıtım panosu montajı açıklanır.\nAC dağıtım panosu kablo bağlantıları açıklanır.\nRF anten ve kablo montajını yapar.\nRF anten montajı açıklanır.\nDuvar tipi anten montajı açıklanır.\nKonteyner üstünde anten montajı açıklanır.\nKuleye anten montajı açıklanır.\nRF kablo bağlantıları açıklanır.\nRF kablo çekilmesi açıklanır.\nRF kablo topraklaması açıklanır.\nGiriş çıkış izolasyonu açıklanır.\nBSS sistemleri montajını yapar.\nBSS sistemleri montajı açıklanır.\nBSS sistemleri montaj aşmaları sıralanır.\nBSS sistemleri ayarları açıklanır.\nMontaj kontrolünü yapar.\nMontaj kontrolü açıklanır.\nMontaj kontrolü sıralanır.\nMontaj kontrol formu açıklanır."
+        }
+      ],
+      "hash": "ea7ab67f04f4f25f3c99854042fe00d2f83f9db83a061ec087c9fece8d3819f1",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "4.DEMİRYOLU_GÜVENLİK_VE_İLETİŞİM_SİSTEMLERİ_DBF 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/rayli.rar",
+      "units": [
+        {
+          "theme": "Kapalı Devre Kamera Sistemleri (CCTV)",
+          "hours": "91",
+          "E": "Kapalı Devre Kamera Sistemleri\nKapalı Devre Kamere Sistemleri Arızaları",
+          "D": "Kapalı devre kamera sistemlerini kurar.\nKapalı devre kamera sistemlerinin yapısını, çalışmasını ve özelliklerini açıklanır.\nKapalı devre kamera sistemlerinde kullanılan ekipmanlarını ve malzeme çeşitlerini açıklanır.\nKapalı devre kamera sistemlerinin montajı açıklanır.\nKapalı devre kamera sistemleri arızalarını giderir.\nKapalı devre kamera sistemi arızalarının tespiti açıklanır."
+        },
+        {
+          "theme": "Erişim Kontrol Sistemi",
+          "hours": "35",
+          "E": "Erişim Kontrol Sistemleri\nErişim Kontrol Sistemleri Arızaları",
+          "D": "Erişim kontrol sistemlerini kurar.\nErişim kontrol sistemlerini, yapısını, çalışmasını ve özelliklerini açıklanır.\nErişim kontrol sistemlerinde kullanılan ekipmanlarını ve malzeme çeşitlerini açıklanır.\nErişim kontrol sisteminin montajını açıklanır.\nErişim kontrol sistemlerinin arızalarını giderir.\nErişim kontrol sistemi arızalarının tespiti açıklanır."
+        },
+        {
+          "theme": "Yangın İhbar Sistemi",
+          "hours": "28",
+          "E": "Yangın İhbar Sistemleri\nYangın İhbar Sistemleri Arızaları",
+          "D": "Yangın ihbar sistemlerini kurar.\nYangın ihbar sisteminin tanımını yapısını ve özelliklerini açıklanır.\nYangın ihbar sisteminde kullanılan cihazlar ve malzemeler açıklanır.\nYangın ihbar sistemlerinin arızalarını giderir.\nYangın alarm sisteminde kullanılan cihazların ve malzemelerin arıza tespiti açıklanır."
+        },
+        {
+          "theme": "Anons Sistemi",
+          "hours": "35",
+          "E": "Amplifikatörler\nAnons Sistemleri\nAnons Sistemlerii Arızaları",
+          "D": "Amplifikatör devrelerini yapar.\nAmplifikatörlerin tanımı, yapısı özellikleri açıklanır.\nGüç Amplifikatörlerin tanımı, yapısı ve çalışması açıklanır.\nEntegreli güç amplifikatörlerin yapısı ve çalışması açıklanır.\nAnons sistemini kurar.\nSes açıklanır."
+        },
+        {
+          "theme": "Merkezi Saat Sistemi",
+          "hours": "28",
+          "E": "Merkezi Saat Sistemleri\nMerkezi Saat Sistemleri Arızaları",
+          "D": "Merkezi saat sistemini kurar.\nMerkezi saat sisteminin tanımını yapısını ve özelliklerini açıklanır.\nMerkezi saat sisteminde kullanılan cihazlar ve malzemeler açıklanır.\nMerkezi saat sisteminin arızalarını giderir.\nMerkezi saat sisteminde kullanılan cihazların ve malzemelerin arıza tespiti açıklanır."
+        },
+        {
+          "theme": "Yolcu Bilgilendirme Sistemi",
+          "hours": "35",
+          "E": "Yolcu Bilgilendirme Sistemleri\nYolcu Bilgilendirme Sistemleri Arızaları",
+          "D": "Yolcu bilgilendirme sistemini kurar.\nYolcu bilgilendirme sisteminin tanımını, yapısını ve özelliklerini açıklanır.\nYolcu bilgilendirme sisteminde kullanılan cihazlar ve malzemeler açıklanır.\nYolcu bilgilendirme sisteminin arızalarını giderir.\nYolcu bilgilendirme sisteminde kullanılan cihazların ve malzemelerin arıza tespiti açıklanır."
+        }
+      ],
+      "hash": "475c7ade4c132fcb094a25ed1f613166bba1808021381401b106eb49424cfb13",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "5.YÜKSEK_GERİLİM_SİSTEMLERİ_DBF 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/rayli.rar",
+      "units": [
+        {
+          "theme": "YG Tesislerinde İş Güvenliği",
+          "hours": "7",
+          "E": "YG tesislerinde iş güvenliği riski oluşturan durumlar ve önleme yöntemleri\nYG tesislerinde meydana gelen iş kazaları ve nedenleri\nYG tesislerinde iş kazalarının sonuçları\nElektrik kazaları sonrasında yapılacak işlemler\nYG tesislerinde İş güvenliği malzemeleri",
+          "D": "YG tesislerinde gerekli iş güvenliği tedbirlerini alır.\n6331 sayılı iş sağlığı ve güvenliği kanununa uygun olarak tüm önlemlerin alınması sağlanmalıdır.\nYG tesislerinde iş güvenliği malzemelerini tekniğine uygun olarak kullanır.\nKullanılacak İSG malzemelerinin Standartlara uygun olmasının önemi vurgulanmalıdır."
+        },
+        {
+          "theme": "Elektrik Sayaçları",
+          "hours": "35",
+          "E": "Sayaçların İşlevi ve Sınıflandırılması\nMekanik Sayaçlar\nElektronik Sayaçlar\nSayaç Doğruluk Kontrolü\nÖlçü Devrelerinde Çarpan Hesabı\nSayaç Mühürleme\nSayaç Protokolleri\nSayaç Genel Kontrolleri\nAG ve YG Ölçü Devrelerinde Oluşabilecek Arızalar",
+          "D": "Sayaçların işlevi ve sınıflandırılmasını yapar.\nEKAT ve TEDAŞ malzeme yönetimi dairesi şartnamelerine uygunluğuna dikkat edilmelidir.\nMekanik sayaçların bağlantı ve kontrollerini yapar.\nEKAT ve TEDAŞ malzeme yönetimi dairesi şartnamelerine uygunluğuna dikkat edilmelidir.\nElektronik sayaçların bağlantı ve kontrollerini yapar.\nEKAT ve TEDAŞ malzeme yönetimi dairesi şartnamelerine uygunluğuna dikkat edilmelidir.\nSayaç doğruluk kontrolünü yapar.\nEKAT ve TEDAŞ malzeme yönetimi dairesi şartnamelerine uygunluğuna dikkat edilmelidir.\nÖlçü devrelerinde çarpan hesabını yapar.\nEKAT ve TEDAŞ malzeme yönetimi dairesi şartnamelerine uygunluğuna dikkat edilmelidir.\nSayaç mühürleme işlemlerini yapar.\nEKAT ve TEDAŞ malzeme yönetimi dairesi şartnamelerine uygunluğuna dikkat edilmelidir.\nSayaç protokollerini açıklar.\nEKAT ve TEDAŞ malzeme yönetimi dairesi şartnamelerine uygunluğuna dikkat edilmelidir.\nSayaç genel kontrollerini yapar.\nEKAT ve TEDAŞ malzeme yönetimi dairesi şartnamelerine uygunluğuna dikkat edilmelidir."
+        },
+        {
+          "theme": "AG Dağıtım ve YG Kumanda Panoları",
+          "hours": "35",
+          "E": "AG Panoları\nYG Panoları\nYardımcı Servis Panoları",
+          "D": "AG Pano bağlantılarını ve kontrollerini yapar.\nEKAT ve TEDAŞ malzeme yönetimi dairesi şartnamelerine uygunluğuna dikkat edilmelidir.\nYG Pano bağlantılarını ve kontrollerini yapar.\nEKAT ve TEDAŞ malzeme yönetimi dairesi şartnamelerine uygunluğuna dikkat edilmelidir.\nYardımcı Servis Panolarının bağlantılarını ve kontrollerini yapar.\nEKAT ve TEDAŞ malzeme yönetimi dairesi şartnamelerine uygunluğuna dikkat edilmelidir."
+        },
+        {
+          "theme": "Metal Muhafazalı Anahtarlama ve Kumanda Tesisleri",
+          "hours": "35",
+          "E": "Özellikleri ve Üstünlükleri\nMetal Muhafazalı Modüler Hücrelerin Sınıflandırılması\nMetal Muhafazalı Modüler Hücrelerde Kullanılan Ayırıcı Tipleri\nMetal Muhafazalı Hücrelerde Manevra\nTransformatör Köşkleri",
+          "D": "Metal muhafazalı anahtarlama ve kumanda tesislerinin özellikleri ve üstünlüklerini açıklar.\nEKAT ve TEDAŞ malzeme yönetimi dairesi şartnamelerine uygunluğuna dikkat edilmelidir.\nMetal muhafazalı modüler hücrelerin sınıflandırılmasını yapar.\nEKAT ve TEDAŞ malzeme yönetimi dairesi şartnamelerine uygunluğuna dikkat edilmelidir.\nMetal muhafazalı modüler hücrelerde kullanılan ayırıcı tiplerinin bakımını ve kontrollerini yapar.\nEKAT ve TEDAŞ malzeme yönetimi dairesi şartnamelerine uygunluğuna dikkat edilmelidir.\nMetal muhafazalı hücrelerde manevra işlemlerini yapar.\nEKAT ve TEDAŞ malzeme yönetimi dairesi şartnamelerine uygunluğuna dikkat edilmelidir.\nTransformatör köşklerinin bakımını yapar.\nEKAT ve TEDAŞ malzeme yönetimi dairesi şartnamelerine uygunluğuna dikkat edilmelidir."
+        },
+        {
+          "theme": "Manevralar",
+          "hours": "35",
+          "E": "Haberleşme Araçları\nManevra çeşitleri",
+          "D": "Çalışma ekibi içerisinde iş aktarımı, durum kontrolü ve geri bildirim için"
+        },
+        {
+          "theme": "Havai Hatlar",
+          "hours": "35",
+          "E": "Direk Bağlantı Elemanlarını seçer.\nDireklerin Yapısı, Çeşitleri Direk Bağlantı Elemanları\nDirek Temelleri ve Direk Dikme İşlemleri\nHavai Hat İletken Çeşitleri ve İletkenlere Ek Yapımı\nİzolatörlerin Yapısı, Çeşitleri, Montajı ve İletkenlerin İzolatöre Tutturulması",
+          "D": "Direk bağlantı elemanlarını seçer.\nEKAT ve TEDAŞ malzeme yönetimi dairesi şartnamelerine uygunluğuna dikkat edilmelidir.\nDirek temellerini hazırlar ve direk dikme işlemlerini yapar.\nEKAT ve TEDAŞ malzeme yönetimi dairesi şartnamelerine uygunluğuna dikkat edilmelidir.\nHavai hat iletken çeşitlerine göre iletkenlerin bağlantılarını yapar.\nEKAT ve TEDAŞ malzeme yönetimi dairesi şartnamelerine uygunluğuna dikkat edilmelidir."
+        },
+        {
+          "theme": "Yeraltı Kabloları ve Ekleri",
+          "hours": "35",
+          "E": "Yeraltı Kablolarının Tanımı, Yapısı ve Çeşitleri\nYer Altı Kablolarının Döşenmesi\nYeraltı Kablolarının Ek Donanımları ve Kablonun Eklenmesi\nYeraltı Kablolarının İzolasyon Testleri",
+          "D": "Yeraltı kablolarının tanımını, yapısını ve çeşitlerini açıklar.\nEKAT ve TEDAŞ malzeme yönetimi dairesi şartnamelerine uygunluğuna dikkat edilmelidir.\nYer altı kablolarının döşenmesini yapar.\nEKAT ve TEDAŞ malzeme yönetimi dairesi şartnamelerine uygunluğuna dikkat edilmelidir.\nYeraltı kablolarının ek donanımlarını açıklar ve kablo ekleri yapar.\nEKAT ve TEDAŞ malzeme yönetimi dairesi şartnamelerine uygunluğuna dikkat edilmelidir.\nYeraltı kablolarının izolasyon testlerini yapar.\nEKAT ve TEDAŞ malzeme yönetimi dairesi şartnamelerine uygunluğuna dikkat edilmelidir."
+        },
+        {
+          "theme": "YG Tesislerinde Topraklama",
+          "hours": "35",
+          "E": "YG Tesislerinde Topraklamanın Amacı ve Önemi\nYG Tesislerinde Topraklama Çeşitleri ve İşlevleri\nTopraklama Elemanları Ve Toprak Çukur Özellikleri",
+          "D": "YG tesislerinde topraklamanın amacını ve önemini açıklar.\nTopraklama teçhizatı ve yardımcı malzemeleri EN-IEC61230, EN-IEC 61138 standartlarına uygun olmalıdır.\nYG tesislerinde topraklama çeşitlerini ve işlevlerini açıklar."
+        }
+      ],
+      "hash": "858cdf98c86538fa277fb01b70fa7d9748537ba2acd2bfa24efe8f378b2506e2",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "6.RAYLI_SİSTEM_ARAÇ_ELEKTRONİĞİ_DBF 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/rayli.rar",
+      "units": [
+        {
+          "theme": "Raylı Sistem Araçlarındaki Elektrik Motorları",
+          "hours": "72",
+          "E": "Doğru Akım Motorları\nAlternatif Akım Motorları\nKumanda ve Güç Devre Elemanları\nKumanda ve Güç Devreleri\nCer Motorları",
+          "D": "Doğru akım motorlarının bağlantılarını yapar.\nDC elektrik motorlarının yapısını ve özelliklerini açıklar.\nDC elektrik motorlarının çalışma prensibini açıklar.\nRaylı sistem araçlarındaki kullanılan DC elektrik motorlarının kullanıldığı yerleri açıklar.\nDC motorun araç üzerinde mekanik ve elektriksel bağlantılarını yapar.\nDC elektrik motorlarında devir sayısı ayarlama yöntemlerini açıklar.\nAlternatif akım motorlarının bağlantılarını yapar\nAC elektrik motorlarının yapısını ve özelliklerini açıklar.\nAC elektrik motorlarının çalışma prensibini açıklar.\nRaylı sistem araçlarındaki kullanılan AC elektrik motorlarının kullanıldığı yerleri açıklar.\nAC motorun araç üzerinde mekanik ve elektriksel bağlantılarını açıklar.\nAC elektrik motorlarının devir yönünü değiştirme yöntemlerini açıklar.\nAC elektrik motorlarında devir sayısı ayarlama yöntemlerini açıklar.\nKumanda ve güç devre şemasına göre devre malzemelerini seçer.\nKumanda ve güç giriş ve çıkış devre elemanları detaylı olarak açıklanır.\nButonlar, sinyal lambaları, kontaktörler, paket şalterler, zaman röleleri, koruma röleleri, sınır anahtarları, sigortalar, aşırı akım röleleri, gerilim koruma rölesi, faz sırası rölesi, faz koruma rölesi, frekans koruma rölesi, termistör ve kaçak akım koruma rölesinin özellikleri, çalışması, bağlantıları ve devreleri açıklanır.\nKumanda ve güç devre şemasına göre elemanların montajını ve bağlantısını yapar.\nÇeşitli üç fazlı asenkron motor kumanda ve güç devreleri uygulamalarını açıklar.\nÇeşitli bir fazlı asenkron motor kumanda ve güç devre uygulamalarını açıklar.\nCer motorlarının kontrolünü ve bakımlarını yapar.\nCer motorlarının çeşitlerine göre çalışma prensiplerini ve görevlerini izah eder.\nCer motorlarının parçalarını sıralar."
+        },
+        {
+          "theme": "Raylı Sistem Araçlarına Elektrik Enerjisinin Aktarılması",
+          "hours": "20",
+          "E": "Pantografın Kontrol ve Bakımı\nYüksek Gerilim Geçiş Elemanları\nAkım ve Gerilim Trafoları\nÜçüncü Ray Pabucu",
+          "D": "Pantografın kontrolünü ve bakımlarını yapar\nPantografın görevini açıklamalıdır.\nPantografın parçalarını sıralamalıdır.\nPantograf devresi gösterge değerlerini anlamalıdır.\nPantograf ayar yöntemlerini bilmelidir.\nYüksek gerilim geçiş elemanlarının kontrolünü ve bakımlarını yapar.\nYüksek gerilim geçiş elemanları parçalarını sıralamalıdır\nYüksek gerilim geçiş elemanlarının görevlerini açıklamalıdır.\nYüksek gerilim geçiş elemanları gösterge değerlerini bilmelidir.\nAkım ve gerilim trafolarının kontrollerini yapar.\nAkım ve gerilim trafolarının görevlerini bilmelidir.\nAkım ve gerilim trafo uçlarını tespit edebilmelidir\nAkım ve gerilim trafosu üzerindeki etiket değerlerini açıklamalıdır.\nÜçüncü ray pabucunun kontrolünü ve bakımını yapar.\nÜçüncü rayın görevini ve elemanlarını bilmelidir.\nÜçüncü rayın topraklama ve yalıtımını yapmalıdır.\nÜçüncü rayın pabucunun kontrollerini ve bakımını yapmalıdır."
+        },
+        {
+          "theme": "Raylı Sistem Araçlarının Aydınlatma Sistemleri",
+          "hours": "11",
+          "E": "Araçlara Ait Proje ve Şemaları Okumak\nElektrik ve Aydınlatma Sistemi",
+          "D": "Raylı sistem araçlarına ait proje ve şemaları okur.\nAraçlara ait elektrik şema ve projelerin nasıl okunması gerektiğini, sembollerin ve yanlarında verilen sayı ve harflerin anlamlarını bilmelidir.\nKabloların neden numaralandırılması gerektiğini ve numaraların anlamlarını anlamalıdır.\nElektrik şema ve projelerde gösterilen elemanların araç üzerinde bulmalıdır.\nRaylı sistem araçlarına ait elektrik ve aydınlatma sistemlerinin bakımını ve onarımını yapar.\nYolcu priz sigortalarını, projelerdeki numaralarına göre araç üzerinde nasıl bulunduğunu bilmelidir.\nTungsten, flüoresan ve LED’li armatürlerin yapısını ve araç içerisinde montajının nasıl olduğunu bilmelidir.\nReflektörlerin aydınlatmaya etkisini bilmelidir.\nGün ışığının aracın aydınlatılmasına etkisini ve sınırlayan faktörleri bilmelidir.\nAraç içinde dengeli, ayarlanabilir aydınlatma için lambaların araç içine nasıl dağıtılacağını ve gruplara halinde nasıl yakılacağını ve devre şemalarını anlamalıdır.\nYemekli vagon mutfağında bulunan elektrikle çalışan cihazları bilmelidir.\nElektrikli cihazların çalışma şekilleri, güçleri, elektriksel bağlantılarını yapabilmelidir.\nYolcu priz sigortalarını, projelerdeki numaralarına göre araç üzerinde nasıl bulunduğunu bilmelidir."
+        },
+        {
+          "theme": "Raylı Sistem Araçlarının Haberleşme Sistemleri",
+          "hours": "10",
+          "E": "Anons, Müzik Yayın ve Video Sistemleri\nHaberleşme sistemleri",
+          "D": "Araç içi yolcu anons, müzik yayın ve video sistemlerinin kontrolünü, bakımını ve onarımlarını yapar.\nAnons hoparlörlerinin en etkili seslendirme için araç içine nasıl yerleştirileceğini bilmelidir.\nAmplifikatör, preamplifikatör ve ton kontrol devrelerinin özelliklerini anlamalıdır.\nSeslendirme amplifikatörünün katlarını ve her bir katın görevlerini bilmelidir.\nYolcu müzik dinleme ünitelerinin çalışma, kanal seçme ve bağlantılarının nasıl olduğunu yapmalıdır.\nAraç içi video monitörünün, yolcu müzik dinleme ünitelerinin, müzik yayın ve video oynatıcısı ünitesine nasıl bağlanacaklarını bilmelidir.\nAraçlardaki yolcu ikaz lamba ve bilgi ekranlarını bilmelidir.\nAraçlarda donanım haberleşmesi ve iç haberleşme ünitelerinin kontrol, bakım ve onarımlarını yapar Araçlarda donanım haberleşmesi ve iç haberleşme ünitelerinin kontrolünü, bakımını ve onarımlarını yapar.\nRaylı sistem işletme sahalarında ve seyir sırasında telsizin nasıl ve nasıl bir konuşma protokolü ile kullanıldığını bilmelidir.\nYolcu vagonları arasında haberleşmeyi sağlayan kuplaj bağlantısını bilmelidir.\nTam otomatik koşum takımlarının kısımlarını ve elektriksel kuplaj ünitesinin yapısını bilmelidir.\nAraçlarda bulunan Wİ-Fİ üzerinden internete bağlayan ünitelerin bağlantılarını ve nasıl çalıştıklarını bilmelidir."
+        },
+        {
+          "theme": "Raylı Sistem Araçlarının Görüntü Sistemleri",
+          "hours": "11",
+          "E": "Güvenlik ve Kamera Sistemleri\nYolcu İkaz Lamba ve Bilgi Ekranları",
+          "D": "Araçlardaki güvenlik, CCTV ve kayıt cihazlarının kontrolünü, bakımlarını yapar.\nGüvenlik kamera sistemlerinin nasıl çalıştığını anlamalıdır.\nGüvenlik kameralarının kayıt cihazlarına nasıl bağlandığını ve çalıştırıldığını bilmelidir.\nGüvenlik kamera görüntülerinin nasıl güvenlik merkezlerine aktarıldığını yapabilmelidir.\nAraçlardaki yolcu ikaz lamba ve bilgi ekranlarının kontrolünü, bakımını ve onarımlarını yapar.\nAraçlardaki WC meşgul, yemekli vagon yön ve sigara içilmez ikaz lambalarının gerilimleri, güçleri ve lamba türlerini açıklar.\nAraçlardaki WC meşgul, yemekli vagon yön ve sigara içilmez ikaz lambalarının aracın neresinden hangi anahtar ve switchlerle yapıldığını elektriksel bağlantı şekillerini çizerek açıklar.\nSet ve hafif raylı sistem araçlarındaki bir sonraki durak bilgisi veren ekranların ve kontrol ünitelerinin nasıl bağlandığını ve çalıştığını açıklar."
+        },
+        {
+          "theme": "Raylı Sistem Araçlarında Konvertörler",
+          "hours": "20",
+          "E": "PWM ile Devri Kontrol Edilen DC Motor Sürücülerinin Bakım ve Onarımları\nSoft Start ile Sürülen AC Motorlar ve Sürücüleri\nTek Gerilimli EBU Konvertör\nÇok Gerilimli EBU Konvertör\nAküler ve Şarj Üniteleri",
+          "D": "Araçlardaki PWM ile devri kontrol edilen DC motor sürücülerinin bakımını ve onarımlarını yapar.\nPWM mantığını blok şema çizerek açıklar.\nDC besleme kaynağından güç alan PWM motor kontrol devre uygulamasını çizerek çalışmasını açıklar.\nAC besleme kaynağından güç alan PWM motor kontrol devre uygulamasını çizerek çalışmasını açıklar.\nAraçtaki soft start ile sürülen AC motorları kontrol eden sürücülerin kontrolünü, bakımını ve onarımlarını yapar.\nÜç fazlı asenkron motorun PWM ile sürülmesini blok devre şeması çizerek açıklar.\nSoft start’ın gerekliliğini hesaplamalar üzerinden açıklar.\nDC besleme kaynağından güç alan PWM üç fazlı asenkron motor kontrol devre uygulamasını çizerek çalışmasını açıklar.\nAC besleme kaynağından güç alan PWM üç fazlı asenkron motor kontrol devre uygulamasını çizerek çalışmasını açıklar.\nTek gerilimli EBU konvertörün kontrolünü, bakımını ve onarımını yapar.\nTek gerilimli EBU konvertörü oluşturan katların blok şemalarını çizerek görevlerini açıklar.\nEBU yüksek voltaj trafo çıkış gerilimlerini ve kullanıldığı yerleri sıralar.\nKapaklarda bulunan sürücüyü oluşturan katlara ait kartların blok şemalarını çizerek çalışmalarını açıklar.\nSniper kondansatörlerin ve tranzillerin görevlerini ve önemini açıklar.\nSürücü ünitesindeki elektriksel yalıtımın önemini, kullanılan malzemenin özelliklerini açıklar.\nSürücülerin neden yedekli çalıştıklarını açıklar.\nSürücüleri kontrol eden kartın (KSC) görevini ve çalışmasını açıklar.\nÇok gerilimli EBU konvertörün kontrolünü, bakımını ve onarımını yapar.\nÇok gerilimli EBU konvertörü oluşturan katları çizerek görevlerini açıklar.\nYVK’yı oluşturan katlara ait kartların şemalarını çizerek çalışmalarını açıklar.\nAşırı gerilim katının (AGK) görevini ve önemini açıklar.\nYüksek voltaj trafosunun çıkış gerilimlerini ve kullanıldıkları yerleri sayar.\nOperatör panelinden çok gerilimli EBU konvertöre ait gerilim ve akım değerlerinin nasıl okunacağını açıklar.\nAkülerin ve şarj ünitelerinin kontrolünü, bakımını"
+        }
+      ],
+      "hash": "88e9da2f4bdb6e889d2a8c6eed123357815ded696034b75c6e0496f890ec9680",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "7.BİLGİSAYAR_DESTEKLİ_ÇİZİM_DBF 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/rayli.rar",
+      "units": [
+        {
+          "theme": "İki Boyutlu Çizim",
+          "hours": "32",
+          "E": "Çizim öncesi ayarlar\nÇizim sayfası\nÇizim komutları\nDüzenleme komutları\nGörüntü kontrol komutları",
+          "D": "CAD programında çizim öncesi ayarları yapar.\nCAD programları ile alakalı araştırma yapmaları istenir.\nCAD programını kurulumu aşamasını mutlaka öğrenci ile beraber yapar.\nProgramın nasıl açılacağı açıklanır.\nProgram ara yüzü tanıtılır.\nBilgisayar ortamında çizim sayfası oluşturur.\nÇizim alanını sınırlama işlemi açıklanır.\nDevamlı kullanılacak araç çubuklarının açılması ve yerlerine yerleştirilmesi sağlanır\nAçılan yeni çizim sayfası ve ayarları mutlaka kaydedilir.\nDosya kayıt işlemi açıklanır.\nİki boyutlu çizim komutlarını kullanır.\nÇizim komutlarına ulaşma yöntemleri açıklanır.\nÇizim komutları ve görevleri anlatılır.\nÇizimi hızlandırmak için kısa yolları mutlaka anlatılır.\nBir komutun kullanımı öğretilmeden diğer komuta geçilmez.\nKomutlar anlatılırken mutlaka örneklendirme yapılır.\nÖrnek çizimler yapılırken işlem sırasına dikkat etmeleri sağlanır.\nÇizimler önce çizilerek gösterilir sonra öğrencilerin yapması istenir.\nSeçilen örneklerin çizimi yaptırılarak öğrencilerin komutları pekiştirmesine fırsat verilir.\nÖğrencinin çizdiği her örnek bir port folyo dosyasına kaydedilir ve bir örneğini öğretmen alır.\nÇizim düzenleme komutlarını kullanır.\nDüzenleme işlemleri açıklanır.\nÇizim düzenleme komutları ayarlarını sırası ile anlatılır.\nÇizimi hızlandırmak için kısa yollar mutlaka anlatılır.\nDüzenleme komutları anlatılırken örneklendirme yapılır.\nÇizimler ve çizimler üzerindeki düzenlemeler önce çizilerek gösterilir sonra öğrencilerin yapması sağlanır.\nÖğrencinin çizdiği her örnek bir port folyo dosyasına kaydedilir ve bir örneğini öğretmen alır.\nGörüntü kontrol komutlarını kullanır.\nGörüntü kontrol komutları ve ayarları sırası ile anlatılır.\nÇizimi hızlandırmak için kısa yolları mutlaka anlatılır.\nGörüntü kontrol komutları örnekler üzerinde önce gösterilir sonra öğrencilerin uygulaması istenir.\nÖğrencilerin kendi seçtikleri bir resim üzerinde uygulama yapmasına fırsat verilir.\nÖğrencinin çizdiği her örnek bir port folyo dosyasına kaydedilir ve bir örneğini öğretmen alır."
+        },
+        {
+          "theme": "Özellik ve Tanımlama",
+          "hours": "28",
+          "E": "Resimlere yazı ekleme\nResimleri ölçülendirme\nÖzellik ve sorgulama komutları\nKatmanlar, renkler ve çizgiler",
+          "D": "Resimlere yazı ekler.\nYazı yazma komutlarının kullanımı açıklanır.\nYazı yazma komutlarının ayarları açıklanır.\nYazı düzenleme komutları açıklanır.\nYazı yazma ve düzenleme komutları örnekler üzerinde önce gösterilir sonra öğrencilerin yapması istenir.\nÖğrencinin çizdiği her örnek bir port folyo dosyasına kaydedilir ve bir örneğini öğretmen alır\nResimleri ölçülendirir.\nÖlçülendirme araç çubuğu üzerindeki komutlar sırası ile açıklanır.\nÖlçülendirme işlemleri önce çizilerek gösterilir sonra öğrencilerin yapması sağlanır.\nÖlçülendirme ayarları açıklanır.\nÖğrencinin daha önce çizmiş olduğu resimler üzerinde ölçülendirme komutlarını uygulamasına fırsat verilir.\nÖğrencinin çizdiği her örnek bir port folyo dosyasına kaydedilir ve bir örneğini öğretmen alır.\nÖzellik ve sorgulama komutlarını kullanır.\nObjelerin özellikleri tanımlanır.\nHesaplama komutları örnekler üzerinde açıklanır.\nÖğrencilere çizdirilen resimler üzerinde hesaplama komutları uygulatılmalıdır.\nÖğrencinin çizdiği her örnek bir port folyo dosyasına kaydedilir ve bir örneğini öğretmen alır\nKatmanlar, renkler ve çizgileri yönetir.\nProgramın katman özellikleri açıklanır.\nDaha önce çizilmiş bir resim katman komutları ile tekrar çizilerek uygulama yapılmalıdır.\nKatmanlar ve katman düzenleme komutları önce uygulanarak gösterilir sonra öğrencilerin yapması istenir.\nÖğrencinin çizdiği her örnek bir port folyo dosyasına kaydedilir ve bir örneğini öğretmen alır"
+        },
+        {
+          "theme": "Perspektif Çizimi ve Kütüphane",
+          "hours": "28",
+          "E": "Çizim kütüphanesi oluşturma\nPerspektif çizme\nÇıktı alma",
+          "D": "Çizim kütüphanesi oluşturur.\nÇizim programında blok oluşturma işleminin gereği ve önemi açıklanır.\nÇizim kütüphanesi oluşturmanın önemi açıklanır.\nÖnce blok oluşturma işlemleri öğrencilere gösterilir sonra öğrencilerin yapması istenir.\nÖğrencinin çizdiği her örnek bir port folyo dosyasına kaydedilir ve bir örneğini öğretmen alır.\nPerspektif çizer.\nİzometrik perspektif çizim ayarları açıklanır.\nKısa yol fonksiyon tuşları açıklanır.\nİzometrik perspektifte elips komutu kullanılarak daire çizme işlemi mutlaka anlatılır.\nPerspektifleri ölçülendirmek için kullanılacak eğik ölçülendirme komutları mutlaka anlatılmalıdır.\nÖnce perspektif çizme işlemleri öğrencilere gösterilir sonra öğrencilerin yapması istenir.\nİzometrik çizimleri ölçülendirilir.\nÖğrencinin çizdiği her örnek bir port folyo dosyasına kaydedilir ve bir örneğini öğretmen alır.\nÇizimlerin çıktısını alır."
+        },
+        {
+          "theme": "Katıların Model Çizimleri ve Montajı",
+          "hours": "36",
+          "E": "Katıların Model Çizimleri ve Montajı",
+          "D": "Katıların Model Çizimleri ve Montajı"
+        },
+        {
+          "theme": "Katıların Teknik Resmini Alma",
+          "hours": "20",
+          "E": "Katıların Teknik Resmini Alma",
+          "D": "Katıların Teknik Resmini Alma"
+        }
+      ],
+      "hash": "5dc848694a13c84a4f6bb041b7c039c9462d09ee889601248522e8e7143c061d",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "8.CİSİMLERİN_DAYANIMI_DBF 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/rayli.rar",
+      "units": [
+        {
+          "theme": "Kuvvet ve Moment",
+          "hours": "36",
+          "E": "Kuvvetlerin bileşkesi\nKuvvetlerin bileşenleri\nMoment hesaplama\nCisimlerin ve yüzeylerin ağırlık merkezleri",
+          "D": "Kuvvetlerin bileşkesi ilgili hesaplamaları yapar.\nKuvvet kavramını tanımlaması sağlanır.\nBirim sistemlerini açıklaması sağlanır.\nKuvvetler sistemini açıklaması sağlanır\nKuvvetlerin bileşkesini paralel kenar metodu ile bulması sağlanır.\nKuvvetlerin bileşkesini paralel kenar metodu ile bulması sağlanır.\nKuvvetlerin bileşkesini analitik metot ile bulması sağlanır.\nKuvvetlerin bileşenleri ile ilgili hesaplamaları yapar.\nBileşen kuvvetler kavramını açıklaması sağlanır\nGrafik metotla bileşen bulmayı açıklaması sağlanır.\nAnalitik metotla bileşen bulmayı açıklaması sağlanır.\nKuvvetlerin bileşenlerini grafik metoduyla bulması sağlanır.\nKuvvetlerin bileşenlerini iç Lami metoduyla bulması sağlanır.\nKuvvetlerin bileşenlerini dış Lami metoduyla bulması sağlanır.\nKuvvetlerin bileşenlerini izdüşüm metoduyla bulması sağlanır.\nMoment ile ilgili hesaplamaları yapar.\nMoment kavramını tanımlaması sağlanır.\nMoment hesaplama yöntemlerini açıklaması sağlanır.\nMoment hesabını noktaya göre yapması sağlanır.\nMoment hesabını denge sistemine göre yapması sağlanır.\nMesnetlerde oluşan kuvvetlerin yönlerini bulması sağlanır.\nMesnetlerde oluşan kuvvetleri hesaplaması sağlanır.\nMoment hesabını dolaylı yüklere göre bulması sağlanır.\nMoment hesabını açılı yüklere göre yapması sağlanır.\nCisimlerin ve yüzeylerin ağırlık merkezleri ile ilgili hesaplamaları yapar.\nAğırlık merkezi kavramını açıklaması sağlanır\nAğırlık merkezi bulma yöntemlerini açıklaması sağlanır\nYüzeylerin ağırlık merkezinin bulunma yöntemlerini açıklaması sağlanır\nCisimlerin ağırlık merkezini analitik yöntemle bulması sağlanır\nCisimlerin ağırlık merkezini kuvvet poligonu metoduyla bulması sağlanır.\nCisimlerin ağırlık merkezini ip poligonu metoduyla bulması sağlanır.\nÇeşitli yüzeylerin ağırlık merkezini bulması sağlanır."
+        },
+        {
+          "theme": "Dayanım Bilgisi",
+          "hours": "36",
+          "E": "Basılma dayanımı\nÇekilme dayanımı\nKesilme dayanımı\nEğilme dayanımı\nBurulma dayanımı\nBurkulma dayanımı\nBirleşik dayanım",
+          "D": "Basılma dayanımı ile ilgili hesaplamaları yapar.\nDayanımı tanımlaması sağlanır.\nCisimlere uygulanan dış yükleri sınıflandırması sağlanır.\nGerilimi tanımlaması sağlanır.\nBasılma dayanımını tanımlar sağlanır.\nEmniyetli gerilme hesabını yapması sağlanır.\nBasılma dayanımı hesaplarını direk yüklere göre yapması sağlanır.\nBasılma dayanımı hesaplarını dolaylı yüklere göre yapması sağlanır.\nÇekilme dayanımı ile ilgili hesaplamaları yapar.\nÇekilme dayanımını tanımlaması sağlanır.\nHooke kanununu açıklaması sağlanır.\nÇekilmeye zorlanan elemanları tanımlaması sağlanır.\nÇubukların çekme gerilimini hesaplaması sağlanır.\nZincirlerin çekme gerilimini hesaplaması sağlanır.\nHalatların çekme gerilimini hesaplaması sağlanır.\nCıvataların çekme gerilimini hesaplaması sağlanır.\nKesilme dayanımı ile ilgili hesaplamaları yapar.\nKesilme dayanımını tanımlaması sağlanır.\nKesilmeye zorlanan makine elemanlarını sınıflandırması sağlanır.\nCıvataların kesilme dayanımını hesaplaması sağlanır.\nPerçinlerin kesilme dayanımını hesaplaması sağlanır.\nKamaların kesilme dayanımını hesaplaması sağlanır.\nPimlerin kesilme dayanımını hesaplaması sağlanır.\nSacların kesilme dayanımını hesaplaması sağlanır.\nEğilme dayanımı ile ilgili hesaplamaları yapar.\nEğilme dayanımını tanımlaması sağlanır.\nEğilme ile ilgili kavramları açıklaması sağlanır.\nEğilmede atalet ve dayanım momentini tanımlaması sağlanır.\nEğilme diyagramını tanımlaması sağlanır.\nEğilmeye zorlanan makine elemanlarını sınıflandırması sağlanır.\nYüzeylerin atalet momentini hesaplaması sağlanır.\nBirleşik yüzeylerin atalet momentini hesaplaması sağlanır.\nYüzeylerin dayanım momentini hesaplaması sağlanır.\nKesme kuvveti diyagramını çizmesi sağlanır.\nBurulma dayanımı ile ilgili hesaplamaları yapar\nBurulmayı tanımlaması sağlanır.\nBurulmaya zorlanan makine elemanlarını sınıflandırması sağlanır.\nMakine parçalarının burulma dayanımını hesaplaması sağlanır.\nMakine parçalarının polar atalet ve dayanım momenti hesaplaması sağlanır.\nMillerin burulma dayanımı hesaplaması sağlanır.\nBurkulma dayanımı ile ilgili hesaplamaları yapar"
+        }
+      ],
+      "hash": "8f795d2df4618541e58948a2c59184967956edab6b82f0e251e7fc2c2c69ef89",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "9.RAYLI_SİSTEM_ARAÇLARI_MESLEK_RESMİ_DBF",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/rayli.rar",
+      "units": [
+        {
+          "theme": "Yüzey İşaretleri ve Toleranslar",
+          "hours": "54",
+          "E": "Birleştirme Elemanları\nAlıştırma ve Tolerans\nYüzey İşleme İşaretleri",
+          "D": "Teknik resim kurallarına göre birleştirme elemanlarının resmini çizer.\nStandardizasyonun önemi ve TS kuralları açıklanır.\nBirleştirmelerin tanımı, önemi ve çeşitleri açıklanır.\nBirleştirmeleri resim ile gösterilmesi sağlanır.\nBirleştirme elemanlarının resimlerini çizilmesini sağlar.\nTeknik resim kurallarına göre alıştırma ve tolerans değerlerini resim üzerine ekler.\nMakine parçalarına tolerans verme gereği açıklanır.\nBoşluk-sıkılık, Alıştırma toleransı (AT) ve Alıştırma sistemleri kavramları açıklanır.\nSayısal toleransın resimde gösterilmesi açıklanır.\nŞekil ve konum toleransları açıklanır.\nÖlçüsü ve toleransı verilen parçanın çizilmesi sağlanır.\nMil ve delik çapının tespiti sağlanır.\nMil ve delik çapına göre tolerans değerlerinin verilmesi sağlanır.\nResim üzerine şekil ve konum tolerans değerlerinin verilmesi sağlanır.\nTeknik resim kurallarına göre yüzey işleme işaretlerini resim üzerine ekler.\nParça görevine uygun yüzey işleme işareti koyma gereği açıklanır.\nYüzey pürüzlülüğü açıklanır.\nÖzel işlemlerin resimde gösterilmesi açıklanır.\nMakine parçalarının resminin çizilmesini sağlar.\nResim üzerine yüzey işleme işaretlerinin çizilmesi sağlanır."
+        },
+        {
+          "theme": "Yapım ve Montaj Resimleri",
+          "hours": "54",
+          "E": "Yapım Resimleri\nMontaj Resimleri\nKataloglar",
+          "D": "Teknik resim kurallarına göre yapım resimlerini çizer.\nYapım resimlerinde yeterli görünüşleri seçme örneklerle açıklanır.\nEksiksiz ölçülendirme örneklerle açıklanır.\nTolerans ve yüzey işleme işaretleri açıklanır.\nYapım resimlerinin gerekli görünüşlerinin seçimi sağlanır.\nYapım resminin çizilmesi ve ölçülendirilmesi sağlanır.\nDetay resimlerinin çizilmesi sağlanır.\nTolerans değerlerinin verilmesi sağlanır.\nYüzey işleme işaretlerinin verilmesi sağlanır.\nYapım resmi altına antet çizilmesi sağlanır.\nTeknik resim kurallarına göre montaj resimlerini çizer.\nMontaj resimleri açıklanır.\nNumaralandırma işlemi, yeterli görünüşleri seçme ve gerekli kesiti almayı işlemleri örneklerle açıklanır.\nMontaj resminde yazı alanını hazırlama açıklanır.\nÇeşitli makine ve raylı sistem araçlarında kullanılan parçaların montaj resminin çizilmesi ve ölçülendirilmesi sağlanır.\nKatalog üzerinden montaj, yapım ve devre şemalarını okuyup yorumlar.\nÇeşitli araç kataloglarından montaj, yapım, devre şemalarını okuma ve yorumlama örneklerle açıklanır.\nÇeşitli araç katalog CD’lerinden montaj, yapım, devre şemalarını okuma ve yorumlama örneklerle açıklanır.\nÇeşitli araç kataloglarından montaj, yapım, devre şemalarını okuyup yorumlanması sağlanır.\nÇeşitli araç kataloglarının dijital ortamındaki montaj, yapım, devre şemalarını okuyup yorumlanması sağlanır."
+        }
+      ],
+      "hash": "6c87ab0cbed6da59cf760dae38bb8c7eec437f8ce46e8415ca8e739abbd08f59",
+      "formDate": "10.07.2025",
+      "grade": "9",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "Temel Raylı Sistemler Atölyesi_Ders_Bilgi_Formu 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/rayli.rar",
+      "units": [
+        {
+          "theme": "ĠĢ Sağlığı ve Güvenliği",
+          "hours": "9",
+          "E": "Atölye Kuralları ve ÇalıĢma Güvenliği\nMekanikte ĠĢ Sağlığı ve Güvenliği\nElektrikte ĠĢ Sağlığı ve Güvenliği",
+          "D": "Atölye kuralları ve çalıĢma güvenliği tedbirlerini alır.\nMekanikte iĢ sağlığı ve güvenliği tedbirlerini alır.\nElektrikte iĢ sağlığı ve güvenliği tedbirlerini alır."
+        },
+        {
+          "theme": "Temel El ĠĢlemleri",
+          "hours": "72",
+          "E": "Mekanik El Aletleri\nĠĢlemler Öncesi hazırlık\nEğeleme Yapmak\nÖlçme\nMarkalama\nElle Kesme",
+          "D": "Mekanik el aletlerini kullanır.\nĠĢlemler öncesi çalıĢma ortamını hazırlar.\nYapım resimlerine uygun eğeleme iĢlemleri yapar.\nÖlçü aletleri ile ölçme yapar."
+        },
+        {
+          "theme": "Delme ve Vida ĠĢlemleri",
+          "hours": "27",
+          "E": "Delik Delme\nElle Kılavuz Çekme\nElle Pafta Çekme",
+          "D": "Yapım resimlerine uygun delik delme iĢlemleri yapar.\nUygun ölçülerdeki deliklere elle kılavuz çekme iĢlemleri yapar.\nUygun çaptaki millere elle pafta çekme iĢlemleri yapar."
+        },
+        {
+          "theme": "Makine Elemanları ve Uygulamaları",
+          "hours": "27",
+          "E": "Cıvata Somunlu Bağlantı\nPernolu ve Gupilyalı Bağlantı\nPimli Bağlantı\nKamalı Mil Bağlantı\nPerçinleme",
+          "D": "Cıvata somunlu bağlantı iĢlemleri yapar.\nPernolu ve gupilyalı bağlantı iĢlemleri yapar.\nPimli bağlantı iĢlemleri yapar.\nKamalı mil bağlantısı yapar.\nPerçinleme iĢlemleri yapar."
+        },
+        {
+          "theme": "Temel Kaynak ĠĢlemleri",
+          "hours": "27",
+          "E": "Elektrik Arkı OluĢturmak\nElektrik Arkı Ġle Yatayda Düz DikiĢ\nElektrik Arkı Ġle Yatayda Küt Ek Kaynak\nElektrik Arkı Ġle Yatayda KöĢe Kaynak\nElektrik Arkı Ġle Yatayda Bindirme Kaynak",
+          "D": "Elektrik ark kaynağında ark oluĢturma iĢlemleri yapar.\nElektrik arkı ile yatayda düz dikiĢ iĢlemleri yapar.\nElektrik arkı ile yatayda küt ek kaynak iĢlemleri yapar.\nElektrik arkı ile yatayda köĢe kaynak iĢlemleri yapar.\nElektrik arkı ile yatayda bindirme kaynak iĢlemleri yapar."
+        },
+        {
+          "theme": "Ġletken Bağlantıları",
+          "hours": "9",
+          "E": "Ġletkenler\nĠletken Bağlantı Yöntemleri",
+          "D": "Elektrik devresinde kullanılan iletkenleri açıklar.\nĠletken bağlantılarını yapar."
+        },
+        {
+          "theme": "Zayıf Akım Tesisat Devreleri",
+          "hours": "18",
+          "E": "Zayıf Akım Tesisat Devre Elemanları\nZil Tesisat Devreleri\nDiyafon Tesisat Devreleri",
+          "D": "Zayıf akım tesisat devre elemanlarını seçer.\nZil tesisat devrelerini yapar.\nDiyafon tesisat devrelerini yapar."
+        },
+        {
+          "theme": "Kuvvetli Akım Tesisat Devreleri",
+          "hours": "18",
+          "E": "Kuvvetli Akım Tesisat Devre Elemanları\nAydınlatma Tesisat Devreleri\nPriz Tesisat Devreleri",
+          "D": "Kuvvetli akım tesisat devre elemanlarını seçer."
+        },
+        {
+          "theme": "Elektriksel Büyüklükler ve Ölçülmesi",
+          "hours": "36",
+          "E": "Temel Elektrik Devresi\nElektriksel Ölçü Aletleri\nElektrik Devresinde Akım Ölçme\nElektrik Devresinde Gerilim Ölçme\nElektrik Devresinde ĠĢ ve Güç Ölçme\nElektrik Devresinde Frekans Ölçme\nOsiloskop ile Sinyal Ölçme",
+          "D": "Temel elektrik devrelerini kurar.\nElektriksel ölçü aletlerinin çalıĢmasını açıklar.\nElektrik devresinde akım ölçer.\nElektrik devresinde gerilim ölçer.\nElektrik devresinde iĢ ve güç ölçer.\nElektrik devresinde frekans ölçer."
+        },
+        {
+          "theme": "Analog Devre Elemanları ve Bağlantıları",
+          "hours": "36",
+          "E": "Direnç Ölçümü ve Bağlantıları\nKondansatör Ölçümü ve Bağlantıları\nBobin Ölçümü ve Bağlantıları\nDiyot Ölçümü ve Devreleri\nTransistör Ölçümü ve Devreleri\nElektronik Devrelerde Akım ve Gerilim Ölçme",
+          "D": "Dirençlerin ölçümü ve bağlantılarını yapar.\nKondansatörlerin ölçümü ve bağlantılarını yapar.\nBobinlerin ölçümü ve bağlantılarını yapar."
+        },
+        {
+          "theme": "Lehimleme ve Baskı Devre",
+          "hours": "27",
+          "E": "Lehimleme Elemanları\nLehimleme Uygulamaları\nBaskı Devre Elemanları\nBaskı Devre Paterni Çıkarma\nBaskı Devre Plaketi Çıkarma",
+          "D": "Lehimleme elemanlarını açıklar.\nLehimleme uygulamaları yapar.\nBaskı devre elemanlarını açıklar."
+        },
+        {
+          "theme": "Doğrultmaçlar ve Regüle Devreleri",
+          "hours": "18",
+          "E": "Doğrultma ve Filtre Devreleri\nRegüle Devreleri\nGerilim Çoklayıcılar",
+          "D": "Doğrultma ve filtre devre uygulamaları yapar.\nRegüle devre uygulamaları yapar.\nGerilim çoklayıcıları yapar."
+        }
+      ],
+      "hash": "8308630750f9ab0e3d14d37a6bb844b29bcb7bf9385bc275dabf273367221b98",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    }
+  ]
+}

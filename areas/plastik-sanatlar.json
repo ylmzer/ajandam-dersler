@@ -1,0 +1,791 @@
+{
+  "schema": 1,
+  "version": 1,
+  "area": "Plastik Sanatlar",
+  "courses": [
+    {
+      "name": "TEMEL DESEN 9",
+      "model": "maarif",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9/plastiksanatlar.rar",
+      "units": [
+        {
+          "theme": "Desen İlkeleri ve Ögeleri",
+          "hours": "36",
+          "D": "Desen ilkeleri ve ögelerini uygulayabilme",
+          "E": "Desende Form, Oran-Orantı İlkeleri Desende Ritim, Denge, Bütünlük ve Hareket İlkeleri Desende Tek Kaçışlı Perspektif Desende İki Kaçışlı Perspektif",
+          "steps": "Desende form, oran-orantı ilkeleriyle çizim yapmak Desende ritim, denge, birlik, bütünlük ve hareket ilkelerine göre çizim yapmak Desende tek kaçışlı perspektif kurallarına uygun olarak çizim yapmak Desende iki kaçışlı perspektif kurallarına uygun olarak çizim yapmak",
+          "skills": "SDB2.1",
+          "values": "D17.2",
+          "literacy": "OB1, OB4"
+        },
+        {
+          "theme": "Basit Geometrik Formlar",
+          "hours": "36",
+          "D": "Basit geomet- rik formlar çizebilme",
+          "E": "Serbest Çizgi Çalışmaları Köşeli Formların Çizimi Yuvarlak Formların Çizimi Geometrik Formları Hacimlendirme",
+          "steps": "Farklı çizim malzemelerini tekniğine uygun kullanarak çizgi çeşitlerini serbest elle çizmek Köşeli formları tek kaçış ve iki kaçış noktasına göre serbest elle çizmek Daireyi, küreyi ve silindiri perspektif kurallarına uygun olarak serbest elle çizmek Geometrik formları resim kalemiyle ışığın yönü ve şiddetine göre etüt etmek",
+          "skills": "SDB2.1",
+          "values": "D17.2",
+          "literacy": "OB4"
+        },
+        {
+          "theme": "Cansız Modelden Çizimler",
+          "hours": "36",
+          "D": "Cansız model- den çizimler yapabilme",
+          "E": "Desen İlke ve Ögelerine Uygun Olarak Kompozisyon Oluşturma Kompozisyonun Geometrik Analizi Kompozisyonun Detaylı Çizimi Desen İlkelerine Uygun Olarak Karakalem Tekniğiyle Kompozisyon Hacimlendirme",
+          "steps": "Ön ve arka plan kurgusu yaparak çizimi yapılacak formları kompozisyon kurallarına göre yerleştirmek Oran-orantı ile parça-bütün ilişkisini kurarak kompozisyonu değişik bakış noktalarından çizmek Cansız objelerden oluşan kompozisyonu ışığın yönü ve şiddetine göre etüt etmek Cansız objeleri hacimlendirmek",
+          "skills": "SDB2.1",
+          "values": "D3.1, D12.3",
+          "literacy": "OB4"
+        },
+        {
+          "theme": "Tors",
+          "hours": "36",
+          "D": "Tors çizimleri yapabilme",
+          "E": "Torsun Ölçülü Taslak Çizimi Torsun Geometrik Formlarla Eskiz Çizimi Torsun Detaylı Çizimi Torsu Hacimlendirme",
+          "steps": "Torsu kompozisyon kurallarına göre kâğıda yerleştirmek Farklı bakış açılarından torsun geometrik yapısını eskiz çizgileriyle aks, ölçü-oran kurallarına uygun olarak çizmek Torsu ışığın yönü ve şiddetine göre etüt etmek Tors çizimini hacimlendirmek",
+          "values": "D16.3, D17.2",
+          "literacy": "OB4"
+        }
+      ],
+      "hash": "0d27d171579264fa0485edb8d3aa1bf38a02df233114c9cdda953da1bfc6e5f6",
+      "formDate": "07.09.2026",
+      "grade": "9",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/TEMEL DESEN 9 (PLASTİK SANATLAR).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "TEMEL TASARIM 9",
+      "model": "maarif",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9/plastiksanatlar.rar",
+      "units": [
+        {
+          "theme": "Nokta-Çizgi",
+          "hours": "25",
+          "D": "Nokta-çizgiyle yüzey düzenlemeleri yapabilme",
+          "E": "Nokta-Çizgiyle Yüzey Düzenleme Paspartu",
+          "steps": "Nokta-çizginin bir arada kullanıldığı özgün yüzey düzenlemeleri yapmak",
+          "values": "D16.1, D16.3, D18.2, D18.3",
+          "literacy": "OB4.2, OB9.1"
+        },
+        {
+          "theme": "Tasarı İlkeleri",
+          "hours": "30",
+          "D": "Tasarı ilkeleriyle yüzey düzenleme yapabilme",
+          "E": "Biçim Oluşturma Yüzey Düzenleme Form Oluşturma",
+          "steps": "Oluşturulan biçimlerle tasarı ilkelerine uygun iki boyutlu yüzey düzenlemeleri yapmak Geometrik şekillerle tasarı ilkelerine uygun üç boyutlu formlar oluşturarak kaide üzerinde düzenleme yapmak",
+          "skills": "SDB3.3",
+          "values": "D7.1, D12.3"
+        },
+        {
+          "theme": "Açık ve Koyu",
+          "hours": "15",
+          "D": "Açık ve koyuyla yüzey düzenleme yapabilme",
+          "E": "Açık ve Koyuyla Hacimlendirme Açık ve Koyuyla Yüzey Düzenlemesi",
+          "steps": "Oluşturulan özgün formları açık ve koyu ile hacimlendirerek yüzey düzenlemek",
+          "skills": "SDB1.2",
+          "values": "D7.2",
+          "literacy": "OB4.2"
+        },
+        {
+          "theme": "Renk",
+          "hours": "30",
+          "D": "Renkli yüzey düzenleme yapabilme",
+          "E": "Renk Bilgisi Renk Kontrastları",
+          "steps": "Renk kontrastları kullanarak soyut düzenlemelerler yapmak",
+          "values": "D16.1, D16.3"
+        },
+        {
+          "theme": "Doku ve Strüktür",
+          "hours": "30",
+          "D": "Doku ve strüktürle yüzey düzenleme yapabilme",
+          "E": "Doku Doku Yorumlama Strüktür",
+          "steps": "Yüzey üzerine doku yorumları yapmak ve renklendirmek Yüzey üzerine strüktür çalışması yapmak",
+          "skills": "SDB3.3",
+          "values": "D7.2"
+        },
+        {
+          "theme": "Grafiksel Yorumlar",
+          "hours": "50",
+          "D": "Grafiksel yorumlar yapabilme",
+          "E": "Stilizasyon Deformasyon Transformasyon",
+          "steps": "Nesneyi yapısal özelliğine uygun stilize ederek yüzey düzenlemek Nesneyi karakteristik özelliğine uygun deforme ederek yüzey düzenlemek Nesneyi yapısal ve karakteristik özelliklerinden hareketle transformasyon yöntemi ile yeni bir ürüne dönüştürmek",
+          "values": "D3.1, D3.2"
+        }
+      ],
+      "hash": "a9af85e601a944dae5636c424e2c0a5c6b9063ee9d78e35c206a4109215a41d5",
+      "formDate": "07.09.2026",
+      "grade": "9",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/GELENEKSEL TÜRK SANATLARINDA TEMEL TASARIM 9 (GELENEKSEL TÜRK SANATLARI).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "BİGİSAYARDA İKİ BOYUTLU ÇİZİM_DBF 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/plastiksanatlar.rar",
+      "units": [
+        {
+          "theme": "Vektörel Çizim",
+          "hours": "18",
+          "E": "Vektörel çizim programı\nBoyutlandırma ve yönlendirme araçları\nMetin düzenleme",
+          "D": "Vektörel tabanlı programda geometrik çizimler yapar.\nVektörel tabanlı programda geometrik formların tasarı ilkelerine göre düzenlemelerini yapar.\nVektörel tabanlı programda basit metin düzenlemeleri yapar."
+        },
+        {
+          "theme": "Tipografik Düzenlemeler",
+          "hours": "18",
+          "E": "Tipografi\nKelime ve Form ilişkisi\nTipografik düzenlemeler",
+          "D": "Tipografik elemanlarla kompozisyon ilkelerine uygun yüzey düzenlemesi yapar.\nSeçilen bir nesnenin yalın formu içine nesnenin adını okunaklı biçimde deforme ederek tipografik düzenleme yapar.\nTipografik elemanları görsel hiyerarşiyi dikkate alarak tipografik sistemlere göre yüzey üzerinde düzenler."
+        },
+        {
+          "theme": "Amblem Ve Logo",
+          "hours": "18",
+          "E": "Kurum sembolü\nVektörel çizim programında amblem/logo/logotype oluşturma\nAmblem/logo/logotype’ı kurumsal kimlik kılavuzuna yerleştirme",
+          "D": "Kurumun özelliklerine göre siyah-beyaz ve renkli amblem/logo eskiz çalışmaları yapar.\nBelirlenen amblem/logo eskizini sayısal(dijital) ortama aktararak istenilen sürede baskıya hazırlar.\nKurumsal kimlik kılavuzunda amblem ve logonun kullanım şekillerini gösteren bölümlerini hazırlar."
+        },
+        {
+          "theme": "Görüntü Düzenleme",
+          "hours": "18",
+          "E": "Görüntü düzenleme programı\nFotoğraf düzenleme (rötuşlama)\nRenk ayarları yapma",
+          "D": "Piksel tabanlı programda işin özelliğine göre görselin boyutlarını ayarlar ve kaydeder.\nPiksel tabanlı programda görseli rötuşlar ve kaydeder.\nGörsellerin orijinal çözünürlüklerini düşürmeden renk ve ışık ayarlarını yapar."
+        },
+        {
+          "theme": "Afiş Tasarımı",
+          "hours": "18",
+          "E": "Afiş Tasarımı\nBaşkalaştırma (Manipülasyon)\nBilgisayarda Afiş oluşturma",
+          "D": "Konu özelliğine göre afiş tasarımı için eskiz çalışması yapar.\nPixel tabanlı programda fotoğraf başkalaştırma (manipülasyon) çalışmaları yapar.\nBelirlenen afiş eskizinin sayısal (dijital) ortama aktararak istenilen sürede baskıya hazırlar."
+        },
+        {
+          "theme": "Ambalaj",
+          "hours": "18",
+          "E": "Konuya uygun ön hazırlık yapmak\nKonuya uygun eskiz çalışmaları yapmak\nBilgisayarda ambalaj hazırlamak",
+          "D": "Ambalaj tasarımı maketi için gerekli ön hazırlıkları yapar.\nAmbalaj tasarımı için eskiz çalışmaları yapar ve maketini hazırlar.\nElle yaptığı eskiz çalışmalarından uygun olanı bilgisayara aktarır ve gerekli programları kullanarak ambalaj üzeri düzenlemeleri yapar."
+        }
+      ],
+      "hash": "49e3b7696274b937c8971eedeb8e1776b4b1f68847ac03fb73601e3c2a1c8673",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "RESİM UYGULAMALAR ATÖLYESİ_DBF  - 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/plastiksanatlar.rar",
+      "units": [
+        {
+          "theme": "Objelerden Desen",
+          "hours": "18",
+          "E": "Doğal Obje Deseni Yapma\nEşya Deseni Yapma",
+          "D": "Doğal obje deseni yapar.\nEşya deseni yapar."
+        },
+        {
+          "theme": "Mekân Desenleri",
+          "hours": "24",
+          "E": "İç Mekân Etüt Yapma\nDış Mekân Etüdü Yapma",
+          "D": "İç mekân etüt yapar.\nDış mekân etüdü yapar."
+        },
+        {
+          "theme": "Antik Modelden Desen",
+          "hours": "18",
+          "E": "Antik Model Portre (büst) Detayları Etüdü Yapma\nAntik Modelden Figür Etüdü Yapma\nSütun Başlığı Modeli Deseni Yapmak",
+          "D": "Antik model portre (büst) detayları etüdü yapar.\nAntik modelden figür etüdü yapar.\nSütun başlığı modeli deseni çizer."
+        },
+        {
+          "theme": "Portre",
+          "hours": "24",
+          "E": "Portre Çizme\nYüzün Ayrıntılarını Çizme\nPortre Etüt Etme",
+          "D": "Portre çizer.\nYüzün ayrıntılarını etüt eder."
+        },
+        {
+          "theme": "İnsan Figürü ve Detayları",
+          "hours": "30",
+          "E": "İnsan Figürünü Ölçü-Oranları\nEl-Kol Etüdü\nAyak-Bacak Etüdü\nHareketli İnsan Figürleri",
+          "D": "İnsan figürünü ölçü-oranları çizimi yapar.\nEl ve kol çizimleri yapar.\nAyak ve bacak çizimleri yapar.\nKısa süreli duruşlarda hareketli insan figürü çizimi yapar."
+        },
+        {
+          "theme": "Desen Teknikleri",
+          "hours": "30",
+          "E": "Füzen / Sangin Tekniği\nKuru Boya Çizim Tekniği\nYağlı Pastel Boya Tekniği\nMürekkepli Kalem (Tükenmez / Pilot) Çizim Tekniği",
+          "D": "Füzen / sangin (kuru pastel) tekniği ile figür, portre, kumaş, natürmort vb. uygulaması yapar\nKuru boya teknikleriyle figür, portre, nesne, natürmort, drape (kumaş) çizim analizleri yapar.\nYağlı pastel boya tekniği ile figür, portre, nesne, natürmort, drape (kumaş) uygulamalar yapar."
+        },
+        {
+          "theme": "Su Bazlı Boya Teknikleri",
+          "hours": "30",
+          "E": "Sulu Boya Tekniği\nLavi Tekniği\nGuaş Boya Tekniği\nAkrilik Boya Tekniği",
+          "D": "Sulu boya tekniği ile seçilen konuya uygun resim yapar.\nSeçilen konuya uygun lavi tekniği ile resim yapar.\nGuaş boya tekniği seçilen konuya uygun resim yapar.\nAkrilik boya tekniği ile röprodüksiyon resim çalışmaları yapar."
+        },
+        {
+          "theme": "İmgesel Kompozisyon Çizimi",
+          "hours": "24",
+          "E": "Bir Figürlü Kompozisyon\nİki Figürlü Kompozisyon\nFigürleri Mekân İçinde Yerleştirme\nÇok Figürlü İmgesel Kompozisyon",
+          "D": "Bir figürlü hayalden kompozisyon çizer."
+        },
+        {
+          "theme": "Storyboard (Hikâye Panosu)",
+          "hours": "18",
+          "E": "Karakter Oluşturma\nStoryboard (Hikâye Panosu) Hazırlama\nStoryboard (Hikâye Panosu) Renklendirme",
+          "D": "Karakter araştırmaları ve ifadeleri oluşturur.\nSenaryoya uygun görüntüleri (görsel, tipografik unsurlar, logo vb.) ve metin alanlarını çizer.\nMetinleri yazarak storyboard çalışmasını farklı tekniklerle renklendirir."
+        }
+      ],
+      "hash": "3452953b70339b0530ad269981e2dd89162107c6487f62b652d5aed022f5a69e",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "TEKNİK RESİM_DBF 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/plastiksanatlar.rar",
+      "units": [
+        {
+          "theme": "Geometrik Çizimler",
+          "hours": "27",
+          "E": "Eğik ve Dik Standart Yazı\nÇizgi Çalışmaları\nGeometrik Şekiller",
+          "D": "Teknik resim kurallarına (TS EN ISO standartlarına) uygun olarak eğik ve dik standart yazı yazar.\nSerbest elle ve çizim takımlarıyla çizgi çalışmaları yapar.\nTeknik resim kurallarına uygun olarak geometrik şekiller çizer."
+        },
+        {
+          "theme": "Görünüş Çıkarma",
+          "hours": "27",
+          "E": "Teknik Resim Görünüşler\nKesit Görünüşler",
+          "D": "Serbest elle ve çizim takımlarıyla çeşitli iş parçalarına ait görünüşleri çizer.\nSerbest elle ve çizim takımlarıyla çeşitli iş parçalarına ait kesit görünüşleri çizer."
+        },
+        {
+          "theme": "Ölçülendirme Ve Yüzey İşlemleri",
+          "hours": "27",
+          "E": "Ölçülendirme\nYüzey Pürüzlülük İşlemleri\nTolerans İşlemleri",
+          "D": "Resmini çizdiği iş parçalarının ölçülendirme işlemini yapar.\nResmini çizdiği iş parçalarına ait yüzey pürüzlülük değerlerini uygun sembolleri kullanarak resim üzerinde gösterir.\nResmini çizdiği iş parçalarına ait tolerans değerlerini uygun sembolleri kullanarak resim üzerinde gösterir."
+        },
+        {
+          "theme": "Kroki, Perspektif Ve Yapım Resmi",
+          "hours": "27",
+          "E": "Kroki Çizimi\nPerspektif Çizimi\nİmalat Resmi Çizimi",
+          "D": "Standart resim kâğıtlarına çeşitli iş parçalarının kroki resimlerini çizer.\nStandart resim kâğıtlarına çeşitli iş parçalarının perspektif resimlerini çizer.\nStandart resim kâğıtlarına çeşitli iş parçalarının imalat resimlerini çizer."
+        }
+      ],
+      "hash": "85a66d36af77701f03e3e372e79e70e935d3e99a655a565ab5291ef4c3c0a917",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "TEMEL SANAT TARİHİ_DBF 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/plastiksanatlar.rar",
+      "units": [
+        {
+          "theme": "Sanat Tarihi Dönemleri",
+          "hours": "36",
+          "E": "Tarih Öncesi Çağlar\nMısır Sanatı\nMezopotamya Sanatı\nAnadolu Uygarlıkları Sanatı\nYunan Sanatı\nRoma Sanatı",
+          "D": "Prehistorik (Tarih Öncesi) dönem çağlarını sıralar.\nMısır sanatını ve döneme ait eserleri açıklar.\nMezopotamya uygarlığı sanatını ve eserlerini açıklar.\nAnadolu uygarlıklarını, kültür ve sanat özelliklerini, döneme ait sanat eserlerini inceler."
+        },
+        {
+          "theme": "Batı Sanatı Tarihi",
+          "hours": "16",
+          "E": "Erken Ortaçağ/Ortaçağ Avrupa Sanatı\nRönesans Dönemi Avrupa Sanatı\nManiyerizm, Barok ve Rokoko Dönemleri Sanatları\nNeo Klasik, Romantizm Dönemleri Sanatı",
+          "D": "Erken Ortaçağ ve Ortaçağ Avrupa sanatı özelliklerini sıralar.\nRönesans Dönemi Avrupa sanatları ve sanatçılarını sıralar.\nManiyerizm, Barok ve Rokoko Dönemleri’ nin sanat özelliklerini açıklar."
+        },
+        {
+          "theme": "Çağdaş Sanat Akımları",
+          "hours": "20",
+          "E": "Empresyonizm\nEkspresyonizm\nFovizm\nKübizm\nFütürizm\nDadaizm\nSürrealizm\nSoyut Sanat\n1970 Sonrası Kavramsal Sanat",
+          "D": "Empresyonizm akımına ait eser incelemesi yapar.\nEkspresyonizm akımının özelliklerine dikkate alarak eser analizi eder.\nFovizm sanat akımına ait eser incelemesi yapar.\nKübizm sanat akımına ait eser incelemesi yapar."
+        }
+      ],
+      "hash": "f2021cdf861e06fba72a6d678d33adfd51a8af08755acddccf38bcb9acedb5ea",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "3 BOYUTLU YAZICI VE TARAYICI 11-12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/plastiksanatlar.rar",
+      "units": [
+        {
+          "theme": "Tarama ve Sayısallaştırma Cihazı",
+          "hours": "14",
+          "E": "Tarama Sisteminin Kurulması\nÖlçü Ayarları",
+          "D": "Tarama sistemini kurar.\nKablo bağlantıları ve jaklar açıklanır.\nKontrol kutusu açıklanır.\nKamera ve projektör açıklanır.\nTarama sisteminin kurulması sağlanır.\nÖlçü ayarlarını yapar.\nKalibrasyon ayarları açıklanır.\nLensler açıklanır.\nKamera konumları açıklanır.\nKalibrasyon plakası açıklanır.\nÖlçü ayarlarının yapılması sağlanır."
+        },
+        {
+          "theme": "Ürün Tarama",
+          "hours": "14",
+          "E": "Ürün Taraması\nVerileri Birleştirme",
+          "D": "Ürün taramasını başlatır.\nÜrün taraması açıklanır.\nTarama parametreleri açıklanır.\nMatlaştırma boyaları ve spreyleri açıklanır.\nIşık ve mesafe ölçümleri açıklanır.\nTarama parametrelerini kullanarak ürünün taranması sağlanır.\nPaket programlardaki menüleri kullanarak verileri birleştirir.\nVerileri birleştirme açıklanır.\nFill holes yöntemi açıklanır.\nSmooth yöntemi açıklanır.\nDecimate yöntemi açıklanır.\nAlligment yöntemi açıklanır.\nPaket programlardaki menüleri kullanarak verilerin birleştirilmesi sağlanır."
+        },
+        {
+          "theme": "Tarama Cihazı ile Yüzey Oluşturma",
+          "hours": "14",
+          "E": "Yüzeylerin Kontrolü\nYüzeylerin Düzenlenmesi",
+          "D": "Koordinat sistemine uygun şekilde koordinat düzlemleri oluşturup yüzeyleri kontrol eder.\nKoordinatlar açıklanır.\nYüzeyler açıklanır.\nDüzlemler açıklanır.\nKoordinat sistemi kullanılarak ürün yüzeylerinin kontrolü sağlanır.\nPaket programlardaki menüler kullanılarak yüzeyleri düzenler\nYüzey düzenleme açıklanır.\nTasarım programları açıklanır.\nSketch komutu açıklanır.\nExtrude komutu açıklanır.\nSweep komutu açıklanır.\nLoft komutu açıklanır.\nPaket programlar kullanılarak yüzeylerin düzenlemesi sağlanır."
+        },
+        {
+          "theme": "Katı Model Revizyonu",
+          "hours": "14",
+          "E": "Yüzeyden Katı Oluşturma\nYeni Form",
+          "D": "Paket programlardaki menüleri kullanarak yüzeyden katıyı oluşturur.\nYüzeyden katı oluşturma açıklanır.\nYüzey patlaklıkları ve yama açıklanır.\nPaket programları ve komutları kullanarak yüzeyden katı oluşturulması sağlanır.\nPaket programlardaki menüleri kullanarak katı modele yeni form verir.\nYüzeydeki patlaklara yamalama yapma açıklanır.\nSketchleri birleştirme açıklanır.\nYeni katıyı oluşturması sağlanır.\nPaket programlardaki menüleri kullanarak katı modele yeni form vermesi sağlanır."
+        },
+        {
+          "theme": "Hızlı Prototipleme",
+          "hours": "16",
+          "E": "Tezgâh Ayarı\nModeli İşleme\nModele Üst Yüzey İşlemleri Uygulama",
+          "D": "Tezgâhı talimatlara uygun şekilde çalışmaya hazırlar.\nTezgâh hazırlık işlemleri açıklanır.\nKullanılan ham maddelerin özellikleri açıklanır.\nTezgâhın çalışma sistemi açıklanır.\nYapılan işle ilgili doğabilecek kazalar ve korunma yolları açıklanır.\nTezgâhı çalışmaya hazırlaması sağlanır.\nModeli prototip tezgâhında işler.\nPrototip tezgâhları ve çalışma sistemleri açıklanır.\nTezgâh yazılımının özellikleri açıklanır.\nTezgâh parametreleri açıklanır.\nYapılan işle ilgili doğabilecek kazalar ve korunma yolları açıklanır.\nModeli prototip tezgahında işlemesi sağlanır.\nModele üst yüzey işlemlerini uygular.\nArdıl işlemler açıklanır.\nArdıl işlemde kullanılan araç-gereçler açıklanır.\nYapılan işle ilgili doğabilecek kazaları ve korunma yolları açıklanır.\nModele üst yüzey işlemleri uygulaması sağlanır."
+        }
+      ],
+      "hash": "8525ee805d569e7437c72d76e32448bd026ac98800dfed961e4d8525800a8a0d",
+      "formDate": "10.07.2025",
+      "grade": "11-12",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/3 BOYUTLU YAZICI VE TARAYICI 11-12 (Plastik Sanatlar).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "DEKORATİF SANATLAR 11-12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/plastiksanatlar.rar",
+      "units": [
+        {
+          "theme": "Tiffany Vitray",
+          "hours": "72",
+          "E": "Vitray\nTiffany Vitray Hazırlığı\nTiffany Vitray Uygulama Aşamaları",
+          "D": "Vitrayın tarihçesi, teknik özellikleri ve çeşitlerini açıklar.\nTiffany vitray tekniğinde desen çizer.\nTiffany vitray tekniğinde karton kalıp hazırlar.\nTiffany vitray tekniğinde cam kesimi yapar.\nKesilen camlara rodaj ve bakır kaplama yapar.\nVitray parçalarının birleştirmesini yapar.\nVitray montajını yapar."
+        },
+        {
+          "theme": "Kurşunlu Vitray",
+          "hours": "54",
+          "E": "Kurşunlu Vitray Hazırlığı\nKurşunlu Vitray Uygulama Aşamaları",
+          "D": "Kurşunlu vitray desen hazırlığı renklendirmesini yapar.\nDesen sabitleme ve camların kesimini yapar.\nCamların kurşuna yerleştirilmesini yapar.\nKurşunla birleştirmesini ve lehimleme işlemlerini yapar.\nTemizleme yapar."
+        },
+        {
+          "theme": "Boyama Vitray",
+          "hours": "24",
+          "E": "Boyama Vitray Hazırlığı\nBoyama Vitray Uygulama Aşamaları",
+          "D": "Vitray eskiz çizimi ve şablon hazırlığı yapar.\nŞablona cam yerleştirme ve cam üzerine desenin kontur çizgilerini çizer.\nDesene uygun renklerle cam boyama yapar."
+        },
+        {
+          "theme": "Alçılı Vitray",
+          "hours": "24",
+          "E": "Alçılı Vitray Hazırlığı\nAlçılı Vitray Uygulama Aşamaları",
+          "D": "El ve bilgisayarda alçı vitray desenini hazırlar.\nAlçılı vitray cam şablonu ve alçı kalıp şablonu hazırlar.\nAlçılı vitray cam kesimi yapar.\nAlçılı vitray tekniğinde döküm yapar.\nAlçılı vitray montajını yapar."
+        },
+        {
+          "theme": "Yapıştırma Tekniği ile Vitray",
+          "hours": "54",
+          "E": "Macunlu Vitray Uygulama Aşamaları\nMozaik Vitray Uygulama Aşamaları\nYığma Vitray Uygulama Aşamaları",
+          "D": "Macunlu vitray tekniği ile uygulama yapar.\nMozaik vitray uygulamaları yapar.\nYığma vitray tekniği ile vitray yapar."
+        },
+        {
+          "theme": "Füzyon",
+          "hours": "24",
+          "E": "Füzyon Hazırlığı\nFüzyon Uygulama Aşamaları",
+          "D": "Desen hazırlama ve renklendirme yapar.\nRenkli camların desene uygun kesimi yapar.\nCam plaka üzerine desene uygun cam parçalarının dizimini yapar.\nFüzyon fırınlama yapar."
+        }
+      ],
+      "hash": "4faed738cd1a7158096c517e41ef7d847b8a338bcd9478cd77e8821fbcaf12de",
+      "formDate": "10.07.2025",
+      "grade": "11-12",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/DEKORATİF SANATLAR 11-12 (Plastik Sanatlar).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "HEYKEL SANATI ATÖLYESİ 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/plastiksanatlar.rar",
+      "units": [
+        {
+          "theme": "Plastik Şekillendirme",
+          "hours": "24",
+          "E": "Baskı Rölyef, Negatif\nPozitif Doku Baskısı\nYaprak Modeli\nTemel Geometrik Formlar\nDeniz Kabuğu Modeli",
+          "D": "Baskı rölyef, negatif\npozitif doku baskısı yapar.\nObjedeki plastikiyet dokusu kavramı açıklanır.\nÇamurun özellikleri, türleri (seramik çamuru, şamotlu çamur, heykel çamuru, döküm tipi vb.) tanıtılır.\nŞekillendirmede kullanılan el aletleri modelleme gereçleri (merdane, modelaj kalemleri, çekiçler, şasiler vb.) ve işlevleri, nasıl kullanıldıkları açıklanır.\nKilden plaka açması sağlanır.\nAlçının kimyasal olarak yapısı, donma süreci vb. özellikleri açıklanır.\nAlçının hazırlanma şekli ile ilgili açıklamalar yapılır.\nTahta şasilerle plaka kenarlarına bariyer oluşturulması sağlanır.\nAlçı karışımın dökülmesi sağlanır.\nÇıkan pozitif baskı formunun patine işleminden geçirilmesi sağlanır.\nYaprak modeli yapar.\nÇalışma sürecinde doğal kuru yaprak kullanımına (daha az deforme olur/ şekli bozulamaz)değinilir.\nAltlık için yaprak ölçüsünden biraz büyük bir plaka açması gerektiğine değinilir.\nTemel geometrik Formların modeli yapar.\nModelaj aşamasında (kil, kilin yumuşaklığı, merdane yardımıyla plaka açılması, modelaj kalemleri vb.) kullanılan malzemelerin özelliklerine uygun kullanım yöntemleri hakkında bilgi verilir.\nKütle olarak kilin yoğurularak hazır hale getirilmesi sağlanır.\nBasit geometrik formlar tanıtılır.\nBasit geometrik formların şekillendirilmesi sağlanır.\nDeniz kabuğu modeli yapar.\nDeniz kabuğu ile kısa süreli eskiz yapması sağlanır.\nDeniz kabuğu ile kısa süreli analiz yapması sağlanır.\nDeniz kabuğu formunun model ve doku kazanması için oyma yapması sağlanır.\nDeniz kabuğu formunun model ve doku kazanması için kabartma yapması sağlanır."
+        },
+        {
+          "theme": "Rölyef",
+          "hours": "30",
+          "E": "Geleneksel Geometrik Rölyef Yapım Resmi\nGeleneksel Geometrik Rölyef Model Modelajı\nGeleneksel Bitkisel Rölyef Yapım Resmi\nGeleneksel Bitkisel Rölyef Modeli",
+          "D": "Geleneksel geometrik rölyef yapım resmi çizer.\nUygulanacak motifin yapım resmi (şablon) yüzeye aktarılacak şekilde çizmesi sağlanır.\nGeleneksel geometrik rölyef modelinin modelajını yapar.\nKil plaka üzerine aktarılan desenin modelaj kalemleri ile kabartma yapması sağlanır.\nKil plaka üzerine aktarılan desenin modelaj kalemleri ile çukurlaştırma yapması sağlanır.\nKil plaka üzerine aktarılan desenin geometrik rölyef model modelajı anlatılır.\nGeleneksel bitkisel rölyef yapım resmi çizer.\nGeleneksel bitkisel (rumi, hatayi, münhani vb.) motifin yapım resmi (şablon) yüzeye aktarılacak şekilde çizmesi sağlanır.\nBitkisel rölyef modelajını yapar.\nKil plaka üzerine bitkisel motif yapım resminin aktarılması anlatılır."
+        },
+        {
+          "theme": "Rölyef Kalıplama",
+          "hours": "12",
+          "E": "Rölyef Kalıplama\nRölyef Kalıba Döküm\nRölyef Restorasyonu ve Patine",
+          "D": "Rölyef modelin kalıbını yapar.\nRölyef modelinin (geometrik, bitkisel ve/veya klasik kopya rölyef) kalıplamaya hazırlığı açıklanır.\nRölyef modeli yapması sağlanır.\nRölyef modelini (geometrik, bitkisel ve/veya klasik kopya rölyef) çevresine kalınlıklar göz önüne alınarak şasilerle (tahta çıtalarla) çerçeve yapılması gösterilir.\nAlçı karışım hazırlama, döküm ve donma süreci ile ilgili aşamalar anlatılır.\nAçının modelinde kabarcık kalmaması için yapılacaklara değinilir.\nAlçı kalıbın çıkarılması sağlanır.\nAlçı kalıbın temizlenmesi anlatılır.\nRölyef kalıba döküm yapar.\nAlçı kalıba döküm malzemesine göre (alçı, polyester, reçine vb.) izolasyon malzemesi (arapsabunu-yağ, wax vb.) hazırlaması sağlanır.\nDöküm malzemesinin (alçı vb.) kalıba dökümünü yapması sağlanır.\nDonma süresi tamamlanan dökümü yapılan rölyef pozitifi kalıptan sökülerek temizlenmesi anlatılır.\nRölyef modellenin yüzey restorasyon ve patine yapar.\nKalıptan çıkarılan rölyefin yüzey temizliğini yapması sağlanır.\nYüzeydeki pürüzlerin zımpara, kazıma vb. restorasyon işlemleri ile yapması sağlanır.\nPatine türleri (Toprak patine, Metal patine vb.) ve malzeme özellikleri örneklerle anlatılır.\nToprak patine yapılacak malzemeler (kil suyu, su bazlı boya, sünger, bez vb.) açıklanır.\nToprak patine yapılacak malzemelerin kullanımı açıklanır.\nRölyefte modele patine uygulamada açık-koyu değerlerin önemi vurgulanır.\nMetal patine; plastik boya ile koyu tonda neden ve nasıl astar boya sürüleceği anlatılır.\nMetal patine işleminde yaldız boyanın fazla sürülmemesine değinilir."
+        },
+        {
+          "theme": "Sütun Başlığı",
+          "hours": "18",
+          "E": "Stilistik Analiz ve Yapım Resmi\nSütun Başlığı Modeli",
+          "D": "Sütun başlığı stilistik analiz ve yapım resmi yapım resmi (şablon) yapar.\nMısır sanatından, Yunan, Roma sütun başlıklarının özellikleri örneklerle açıklanır.\nSeçilen bir antik sütun başlığı örneğinin (iyon, dor, korint) ölçülü olarak yapım resmi çizim aşamaları yaptırılır.\nSütun başlığı modeli yapar.\nSütün başlığının gerçek ölçülerden küçük olacak şekilde ölçeklendirme yöntemleri anlatılır.\nSeçilen sütun nizamı (iyon, dor, korint) Sütün gövdesi"
+        },
+        {
+          "theme": "Antik Figür Modeli ve Detayları",
+          "hours": "36",
+          "E": "Antik Büst Örnek Araştırması ve Kafa İskeleti\nAntik Baş Modelajı\nGöz, Kulak ve Ağız- Burun Detayı Modeli\nTors Modeli\nEl Modeli\nAyak Detay Modeli",
+          "D": "Antik büst örnek çizgisel araştırma ve kafa modeli konstrüksiyonu yapar.\nAntik büst / büst eskizi çizmesi sağlanır.\nBüst için iskelet / konstrüksiyon yapması sağlanır.\nAntik baş modelin modelajını yapar.\nKafa iskeletine kilin tutundurması açıklanır.\nBüst formunda kütlesel şekillendirmeyi kil üzerine çizmesi sağlanır.\nGöz, kulak ve ağız-burun detayı modeli yapar.\nGöz, kulak, ağız ve burunun ölçülerek oranlanması açıklanır.\nGöz, kulak, ağız ve burun yerleştirilmesi sağlanır.\nTors modeli yapar.\nTorsonun geometrik(orantısal) ve anatomik (kadın, erkek) analizi kütlesel olarak açıklanır.\nEl modeli yapar.\nEl detayının anatomik ve plastikiyet analizi açıklanır.\nAyak detay modeli yapar.\nAyak model detayının anatomik ve plastikiyet analizi açıklanır."
+        },
+        {
+          "theme": "İki Parçalı Kalıp ve Model Dökümü",
+          "hours": "12",
+          "E": "İki Parçalı Model (Kafa, Tors, Sütün Başlığı vb.) Kalıplama\nİki Parçalı Kalıba Model Dökümü",
+          "D": "Kafa modeline iki parçalı kalıp yapar.\nModelinin kalıp parçalarının(ön ve arka) ayrım çizgisiyle nasıl belirleneceği anlatılır.\nModelin herhangi bir yerinde maça kalmamasına değinilir.\nAyırım çizgisi üzerine kil veya metal levhayla set yapması sağlanır.\nModelin ön yüzüne alçıyı yayma ve sıvama şekli açıklanır.\nKil set çıkarıldığında ön kalıp parçasına izolasyon malzemesi(arap sabunu) sürmenin önemi açıklanır.\nModelin arka yüzüne alçıyı yayarak sıvaması sağlanır.\nAyırım çizgisini ıspatula ile temizlemesi sağlanır.\nAlçının donma süresi ile ilgili detaylara değinilir.\nAyırım çizgisinden ıspatula ile kalıbı çıkartması sağlanır.\nKalıp sökülmesi işlemi anlatılır.\nKalıp sökülmesi işleminde kalıp arasına su dökülmesi sağlanır.\nKalıba model dökümü yapar.\nKalıp parçaları ıslatması sağlanır.\nKalıptaki suyu kurutması sağlanır.\nİzolasyon sıvısını(kalıp ayrıştırıcı) fırçayla sürerek kalıp parçaların alçıyla birleştirmesi sağlanır.\nKendir iplerini hazırlaması sağlanır.\nAlçı harç hazırlaması sağlanır.\nKendir ipi kullanımının sağlamlık ve izolasyon açısından önemini vurgulanır.\nAkışkan alçı harcı model kalıba birinci kat olarak sıvaması sağlanır.\nKendir iplerini alçıya bulayarak ikinci kat olarak"
+        },
+        {
+          "theme": "Figüratif Heykel",
+          "hours": "30",
+          "E": "Bir Figürlü Kompozisyon Tasarımı ve Modelajı\nHayvan Figür Çizim Analizi ve İskeleti\nHayvan Figür Modeli\nÇok Figürlü Kompozisyon Tasarımı ve Modelaj",
+          "D": "Bir figürlü konulu kompozisyon tasarımı ve modelajı yapar.\nBelirli bir konu konsepti içerisinde figür hareketini tasarlaması gerektiği anlatılır.\nTasarlanan konu uyumuna dikkat ederek figür modelajı yapması sağlanır.\nModeli tel ile iki parçaya ayırması sağlanır.\nModelin içini modelaj kalemleriyle boşaltması sağlanır.\nBulamaç çamurla iki parçanın tekrar birleştirilmesi sağlanır.\nDüzeltme-rötuş yapması sağlanır.\nFırınlama öncesi kurutma sürecinde dikkat edilecek konular anlatılır.\nHayvan figür eskiz çizim analizi ve/veya iskeleti yapar.\nFarklı hayvanlar ile anatomik figür çizimi yapması sağlanır.\nHayvan figür modeli yapar.\nFigürün anatomik yapısına uygun iskelet/konstrüksiyon hazırlaması sağlanır.\nEskiz çizimlere bakarak, hayvan figür modelajı yapması sağlanır.\nÇok figürlü kompozisyon tasarımı ve modelajı yapar.\nİnsan, obje ve/veya hayvan figürlerinden oluşan konu kompozisyonu tasarımını yapması sağlanır.\nKonulu çoklu figür heykel kompozisyonunda oran- orantı ölçülerine dikkat edilerek modelaj yapılışı anlatılır.\nFigürlerin içleri boşaltılıp birleştirilerek fırınlama kurutma sürecine hazırlığı anlatılır."
+        },
+        {
+          "theme": "Teksir Kalıptan Model Dökümü",
+          "hours": "12",
+          "E": "Teksir (Çok Parçalı) Kalıplama\nTeksir (Çok Parçalı) Kalıbı Modelden Sökme",
+          "D": "Modelden teksir (çok parçalı) kalıplama yapar.\nModele fırçayla izolasyon malzemesi uygulaması sağlanır.\nTeksir kalıp parçalarını çizerek parçalar arası set hazırlığı yapması sağlanır.\nAlçı harç hazırlayarak tüm kalıp parçalarının dökümünü sıralı ve doğru şekilde yapması sağlanır.\nTeksir kalıp açma toplama sistemine bağlı olarak bağlantı elemanları yapılışı gösterilir.\nTeksir (çok parçalı) kalıbı modelden söker.\nKalıp ayırım çizgisini temizlemesi sağlanır.\nIspatulayla bütün kalıp parçalarını kırmadan ayrılması anlatılır.\nKalıplardaki kili fırça ve su ile yıkayarak temizlemesi"
+        },
+        {
+          "theme": "Soyut Plastik Form Modeli",
+          "hours": "24",
+          "E": "Soyut Plastik Form Model Tasarımı\nTeknik Malzemeyle Uygulama",
+          "D": "Üç boyutlu soyut form modeli tasarımı yapar.\nDeformasyon, stilizasyon ilkeleri açıklanır.\nKaynaklardan soyut plastik form hakkında yapılmış örnekleri incelemesi sağlanır.\nEskizlerle üç boyutlu soyut form kompozisyon taslağı geliştirmesi sağlanır.\nDeformasyon, stilizasyon ilkelerine uygun olarak İnsan, hayvan, nesne, soyut kavramlar vb. konulardan yaralanarak soyut form tasarımı yapması sağlanır.\nSeçtiği formların geometrik çizgisel ve plastik analizleri yapması sağlanır.\nHazırladığı kompozisyonu çevre ve mekânla ilişkilerini projelendirilmesi sağlanır.\nTasarımın farklı açılardan çizmesi(teknik çizim) sağlanır.\nTasarımı resim tekniklerine göre renklendirmesi sağlanır.\nTeknik malzemeyle soyut form uygulaması yapar.\nTasarıma uygun malzeme ve biçimlendirilecek malzemenin özelliklerine uygun araç-gereçler tanıtılır.\nTasarımı malzeme üzerine aktarması sağlanır.\nMalzemeye (kil, ahşap, metal, taş, mum, vb.) uygun biçimlendirme tekniğiyle uygulama yapması sağlanır.\nŞekillendirme işleminden sonra yüzey restorasyon, temizleme ve patine işlemi yapması sağlanır."
+        },
+        {
+          "theme": "Metal Heykel",
+          "hours": "18",
+          "E": "Model Tasarım ve Modelajı\nMumdan Model\nMetal Döküm\nMetal Toparlama\nMetal Yüzeyin Restorasyonu",
+          "D": "Model tasarım ve modelajı yapar.\nKonuya uygun model tasarımı yapması sağlanır.\nTasarımı yapılan modelin kil modelajı yapması sağlanır.\nMumdan model yapar.\nİş sağlığı ve güvenliği tedbirlerini alarak mum malzemeyi kullanarak döküm kalıp yöntemiyle mumdan model yapması sağlanır.\nMetal döküm yapar.\nİş sağlığı ve güvenliği tedbirlerini alarak modeli kuma sıkıştırma tekniğiyle metal döküm yapması sağlanır.\nMetal toparlama yapar.\nİş sağlığı ve güvenliği tedbirlerini alarak kalıptan çıkarılmış parçaların birleştirme sistemiyle metal toparlama yapması sağlanır.\nMetal heykelin restorasyonunu yapar.\nMetal yüzeyin yapısına uygun el aletleriyle elektrikli aletler yardımıyla (zımparalama, temizleme, bakım- onarım) restorasyon yapması sağlanır."
+        }
+      ],
+      "hash": "0c4deb8ea498c4c795f3d84347d5a56fbb70c37ea41021e78a483c003e181843",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/HEYKEL SANATI ATÖLYESİ 11 (Plastik Sanatlar).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "MESLEKİ RESİM 11-12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/plastiksanatlar.rar",
+      "units": [
+        {
+          "theme": "Baskı Resim",
+          "hours": "63",
+          "E": "Baskı Resim Tekniğinin Kullanım Alanları ve Türleri\nŞablon Baskı Tekniği\nLinol / Ağaç Baskı Tekniği\nExlibris",
+          "D": "Baskı resim tekniğinin kullanım alanları ve türlerini açıklar.\nŞablon baskı tekniğini uygular.\nLinol\nağaç baskı tekniğini uygular.\nExlibris yapar."
+        },
+        {
+          "theme": "Yağlı Boya",
+          "hours": "63",
+          "E": "Sanat Tarihinde Yağlı Boya Resim Tekniği\nFigüratif Özgün Resim\nSoyut Resim",
+          "D": "Sanat tarihinde yağlı boya resim tekniğini uygular.\nFigüratif özgün resim yapar."
+        },
+        {
+          "theme": "Duvar Resimleri",
+          "hours": "63",
+          "E": "Duvar Resimleri Türleri ve Uygulama Yöntemleri\nYüzey Hazırlığı/Restorasyon\nDuvar Resmi Yapma\nIslak Sıva Üstüne Fresko, Sgrafitto Resim Uygulamaları",
+          "D": "Duvar resimleri türleri ve uygulama yöntemlerini açıklar.\nUygulama yüzey hazırlığı ve restorasyonu yapar.\nDuvar resmi uygulaması yapar.\nIslak sıva üstüne fresko, sgrafitto, teknikler ile duvar resim analiz ve uygulamaları yapar."
+        },
+        {
+          "theme": "Mozaik resim",
+          "hours": "63",
+          "E": "Mozaik Tekniğinin Tarihsel ve Sanatsal Özellikleri\nMozaik Malzemeleri Hazırlama\nMimari Yüzey Restorasyonu\nMimari Yüzey Mozaik Uygulamaları\nDekoratif Ürün Yüzey Restorasyonu\nDekoratif Ürünlerde Mozaik\nMozaik Derzi Uygulama",
+          "D": "Mozaik tekniğinin tarihsel ve sanatsal özelliklerini açıklar.\nMozaik Malzemelerini hazırlar.\nMimari yüzey restorasyonu yapar.\nMimari yüzeylerde mozaik pano uygulaması yapar.\nDekoratif ürün yüzey restorasyonu yapar.\nDekoratif Ürünlerde mozaik taş/cam dizimi yapar.\nMozaik Derzi hazırlayarak uygular."
+        }
+      ],
+      "hash": "03e79c3c5a2b3c58b61210133107445c41c543145c4e40ae38161e1c5439ceec",
+      "formDate": "10.07.2025",
+      "grade": "11-12",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/MESLEKİ RESİM 11-12 (Plastik Sanatlar).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "SANAL MODELLEME 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/plastiksanatlar.rar",
+      "units": [
+        {
+          "theme": "Temel Çizim Komutları",
+          "hours": "12",
+          "E": "Çizim Sayfası ve Çizim Komutları\nDüzenleme ve Görüntü Kontrol Komutları\nDosya Açma ve Kaydetme",
+          "D": "Çizim sayfası ve çizim komutlarını kullanır.\nGörünüm ekranları top (üstten görünüş), front (önden görünüş), left (soldan görünüş) ve perspective (perspektif görünüş) seçme yöntemi anlatılır.\nEkran menülerini kullanabilmesi sağlanır.\nBaşlık Çubuğu (CAPTION BAR), Ana Araç Çubuğu (MAIN TOOLBAR) kullanabilmesi sağlanır.\nFarklı ekranlar seçebilmesi sağlanır.\nKomut Panelinde (COMMAND PANEL) bulunan komutları kullanabilmesi sağlanır.\nGörüntü Kontrol Araçlarında (VIEWPORT CONTROLS) bulunan komutları kullanabilmesi sağlanır.\nÖlçü birim ayarları (unıts setap) kullanabilmesi sağlanır.\nAraç çubuklarını ekrana getirebilmesi sağlanır.\nAraç çubuklarını ekrandan kaldırabilmesi sağlanır.\nDüzenleme ve görüntü kontrol komutlarını kullanır.\nIzgara ve nokta yakalama araçların ayarlarını yapması sağlanır.\nEkranda çizili bulunan objelerin uç noktaları, köşe noktaları, orta noktaları, merkez noktası, çeyrek noktaları, kesişim noktaları gibi yakalama noktaları (SNAPS) çizim denemeleri yapması sağlanır.\nObjeleri gizleme ve dondurma (Hide and Display) işlemi yapması sağlanır.\nSeçme metotları ve silme (selections and delete) komutları denemeleri yapması sağlanır.\nÇizim sayfasında düzenleme komutlarının kullanımı anlatılır.\nKomut panelinin kullanımı anlatılır.\nÇalışma ekranında dosya açma ve kaydetme yapar.\nYeni çalışma sayfası ve dosya açması sağlanır."
+        },
+        {
+          "theme": "3D Form Modelleme",
+          "hours": "39",
+          "E": "Geometrik Formlar\n2D Obje\n2D Objeleri 3D Objelere Dönüştürme\nKombine Objeleri Birleştirme",
+          "D": "Standart ve genişletilmiş temel geometrik form çizimleri yapar.\nKutu, koni, küre, piramit vb. temel geometrik formlar oluşturması sağlanır.\n2D Obje çizimleri yapar.\n2D Çizgi-doğru, dikdörtgen, daire, elips, çokgen vb. çizimler ve düzenlemeler yapması sağlanır.\n2D Objeleri 3D objelere dönüştürür.\n2 boyutlu çizim elemanlarına kalınlık (yükseklik) verilerek 3 boyutlu obje çizmesi sağlanır.\nKombine objeleri birleştirir.\n3D objeler arsında birbiri içinden çıkarma, birleştirme ve bağlama işlemlerini yapması"
+        },
+        {
+          "theme": "Yüzey / Doku Modelleme",
+          "hours": "18",
+          "E": "2D Yüzey Doku Kaplama\n3D Yüzey Doku Kaplama",
+          "D": "2D yüzey doku kaplamak yapar.\n2D çizimin yapısına uygun gerekli yüzey kaplama komutlarını kullanarak yüzeye doku kazandırması sağlanır.\n3D yüzey doku kaplamak yapar.\n3D objeye dönüştürülen yüzeye uygun komutlar kullanarak yüzeye doku kazandırılması sağlanır."
+        },
+        {
+          "theme": "Özgün Tasarım ve Figüratif Karakter Modelleme",
+          "hours": "39",
+          "E": "Figür Tasarımı\nFigürün Tasarımını Basit Formlar/Primitifler Kullanılarak Modelleme\nÖzgün Form Tasarımı\nÖzgün Tasarımı Modelleme\nFormun Figürün / Tasarımına Uygun Yüzeye Doku Kaplama",
+          "D": "Figür tasarımını bilgisayar ortamında düzenleme yapar.\nBelirli konu çerçevesinde figür tasarımı ve serbest elle çizimi yapması sağlanır.\nFigür tasarımını 2D çizim ortamında çizmesi sağlanır.\nFigür tasarımın basit formlar/primitifler kullanılarak modelleme yapar.\n2D çizimi 3D forma dönüştürebilmesi sağlanır.\nÖzgün form tasarımı yaparak bilgisayar ortamına aktarma yapar.\nBelirli konu çerçevesinde özgün form/karakter tasarımı yapması sağlanır.\nÖzgün tasarımı bilgisayar ortamında uygun çizim programıyla 2D çizimi yapması sağlanır.\nÖzgün tasarımın basit formlar/primitifler kullanılarak modelleme yapar.\n2D çizimi yapılan özgün tasarımın 3D çizime dönüştürülmesi sağlanır.\nFormun uygun modelleme programı ve komutlar ile modelleme yapması sağlanır.\nFormun figürün / tasarımına uygun yüzeye doku kaplama yapar.\nTasarımın orijinaline bağlı kalarak yüzey kaplaması ve doku kazandırma işlemlerini yapması sağlanır."
+        }
+      ],
+      "hash": "2c8924092658a831b874384105988080a3411e5cbd1919c496c40ac5b5deac99",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/SANAL MODELLEME 11 (Plastik Sanatlar).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "TASARIM UYGUMALAR ATÖLYESİ 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/plastiksanatlar.rar",
+      "units": [
+        {
+          "theme": "Kartonpiyer",
+          "hours": "32",
+          "E": "Modüler Kompozisyon Tasarımı\nModül Modelajı\nModelden Kalıp\nKalıptan Seri Döküm",
+          "D": "Modüler kartonpiyer kompozisyon tasarımı yapar.\nKartonpiyer tekniği ve kartonpiyercilik mesleği tanıtılır.\nTarihi mimari yapılardaki kartonpiyer örneklerini çizmesi sağlanır.\nTasarı ilkeleri ile Kartonpiyer Modül tasarımı yapması sağlanır.\nModüler kompozisyon çizmesi sağlanır.\nModüler kompozisyonun etüdü sağlanır.\nKartonpiyer modül modelajı yapar.\nKullanımına göre kil türleri; seramik çamuru, seramik hamuru, şamotlu çamur, döküm çamuru, heykel çamuru vb. özellikleri açıklanır.\nModelaj malzemeleri, malzemelerin özellikleri ve kullanım amaçları açıklanır.\nKili yoğurarak kıvama getirmesi sağlanır.\nKilden modül boyutunda plaka hazırlaması sağlanır.\nKartonpiyer tasarım şablonu plaka üzerine çizmesi sağlanır.\nKabartma şekillendirmesini yapması sağlanır.\nDetay doku modelajı ve Rötuş yapması sağlanır.\nModelden kalıp yapar.\nModeli izole etmesi sağlanır.\nModele set yaparak kalıp kalınlığını belirlemesi sağlanır.\nAlçı harç hazırlaması sağlanır.\nAlçı harcı modelin üzerine sıvaması sağlanır.\nAlçının donması beklenerek kalıbı kil modelinden ayırma açıklanır.\nKalıbı fırça veya sünger ile temizlemesi sağlanır.\nKalıptan seri döküm yapar.\nKalıba ayrıştırıcı sürmesi(arapsabunu-yağ) sağlanır.\nKalıbın izolasyonunu yapması sağlanır.\nKalıba döküm seti yapması sağlanır.\nAlçı harç hazırlaması sağlanır.\nAlçı harcı sıvaması sağlanır.\nKalıbı sökmesi ve temizlemesi sağlanır.\nTüm parçaların seri dökümünü aynı işlemler ile yapması sağlanır.\nElde edilen alçı modülleri zımparalayarak kompozisyonu birleştirmesi sağlanır.\nPatine yapması sağlanır."
+        },
+        {
+          "theme": "Biblo",
+          "hours": "24",
+          "E": "Model Tasarım ve Modelaj\nModele Kalıp",
+          "D": "Biblo tasarımı ve modelajı yapar.\nBiblo yapımının tarihçesi açıklanır.\nFarklı toplumlara ait biblo örneklerine değinilir.\nBiblonun yapım amacı açıklanır.\nBiblo Tasarımları yapması sağlanır.\nTaslağa göre seramik kili ve şekillendirme araç-gereçlerini hazırlaması sağlanır.\nKil ile tasarımın şekillendirmesini yapması sağlanır.\nBiblonun detaylarını yapması sağlanır.\nModele kalıp yapar.\nAtölye ortamını kalıp alma işlemine hazır hale getirmesi sağlanır.\nKalıp malzemelerini hazırlaması sağlanır.\nFormun yapısına göre kil bibloya kalıp ayırma plakalarını yerleştirmesi sağlanır."
+        },
+        {
+          "theme": "Oyuncak",
+          "hours": "32",
+          "E": "Metal Rölyef Resmi\nResmin Yüzeye Aktarımı\nModel Üzerinden Folyo Çökertme- Kabartma\nEskitme Patine/Restorasyon\nÇerçeveleme",
+          "D": "Metal rölyef yapım resmi yapar.\nMetal kabartama tekniğinin tarihçesi açıklanır.\nBakırcılık mesleğinin kültürümüzdeki yerine değinilir.\nMetal folyo malzemeye(işlenebilirliğine göre/seçilen konuya uygun) metal rölyefin taslağını (desenini) hazırlaması sağlanır.\nResmin folyo yüzeye aktarımını yapar.\nResmi folyoya ters şekilde yapıştırması sağlanır.\nHazırlanan resmi ölçeklendirerek karbon kâğıdı ile metal folyo üzerine çizmesi sağlanır.\nModel üzerinden folyo çökertme-kabartma yapar.\nModel üzerinden folyoyu negatif-pozitif prensiplere göre kabartma kalemleri ile çökertme ve kabartmasını yapması sağlanır.\nEskitme patine/ restorasyon yapar.\nİş sağlığı ve güvenliği tedbirlerini alarak sentetik boya malzemeleri veya zift koruma önlemlerini alıp eskitme patine yapması sağlanır.\nÇerçeveleme yapar.\nKabartmanın özelliklerine ve ölçülerine uygun çerçeve paspartu yapması sağlanır."
+        },
+        {
+          "theme": "Metal Kabartma",
+          "hours": "24",
+          "E": "İç Dış Sıvama Tekniği\nSucuk Tekniği\nPlaka Tekniği",
+          "D": "İç ve dış sıvama yaparak seramik şekillendirme yapar.\nSeramik/ seramik şekillendirme tekniğinin tarihçesi açıklanır.\nKalıp almak için kâsenin/tabağın içine poşet, kâğıt veya bez sermesi sağlanır.\nSeramik çamurundan eşit büyüklükte bilyeler yapması sağlanır.\nKalıba çamur ile iç ve dış sıvama yapması sağlanır.\nDekoratif kâse formunu yapması sağlanır.\nSucuk tekniğini kullanarak kalemlik, aydınlatma elemanı vb. dekoratif ürünler yapar.\nTasarlanan forma uygun kalınlıkta sucuklar hazırlaması sağlanır.\nSucuk tekniği ile tasarım formuna uygun şekillendirme yapması sağlanır.\nFormun yüzeyine dekorlama yapması sağlanır.\nPlaka tekniği ile dekoratif kutular/kaplar yapar.\nMerdane ile tasarım formuna ve ölçülerine uygun plakalar yapması sağlanır.\nPlakaları birleştirerek yapıştırması sağlanır."
+        },
+        {
+          "theme": "Seramik Şekillendirme",
+          "hours": "24",
+          "E": "Mekân Krokisi\nYapım Resim\nŞablon Yapımı\nModelaj Yapımı",
+          "D": "Ölçüye uygun mekân krokisi yapar.\nMekân ölçüsü alması sağlanır.\nÖlçüleri krokiye yazması sağlanır.\nYapım resim yapar.\nUygulanacak mekâna göre kompozisyon araştırması yapması sağlanır.\nKompozisyonu resim teknikleriyle çizerek detay etüdü yapması sağlanır.\nMekâna uygun tasarıma renklendirme yapması sağlanır.\nTeknik resim standartlarına uygun yapım resmi çizmesi sağlanır.\nŞablon yapar.\nEskiz deseni büyütmesi sağlanır.\nMekân ölçülerine çalışılacak panonun şablonunu yapması sağlanır.\nTekniğine uygun modelaj yapar.\nBelirlenen ölçülerde şamotlu çamurdan kil plakalar hazırlaması sağlanır.\nŞablon ile plakalar üzerine resim aktarması sağlanır.\nPano modelajı yapması sağlanır."
+        },
+        {
+          "theme": "Pano",
+          "hours": "28",
+          "E": "Fırın Hazırlama\nFormun Bisküvi Pişirimi\nSırlı Pişirim",
+          "D": "Fırına çalışmaları yerleştirilerek hazırlar.\nFırının içine tamamen kuruyan seramik ürünleri yerleştirmesi sağlanır.\nFormun bisküvi pişirimi yapar.\nİş sağlığı güvenliği önlemlerini alarak fırının çalışma prensibine göre bisküvi pişirim yapması sağlanır.\nSırlama ve sırlı pişirim yapar.\nBisküvi pişirimi yapılmış ürünün üzerine formun özellikline göre sırlama yapması sağlanır."
+        },
+        {
+          "theme": "Seramik Pişirim",
+          "hours": "12",
+          "E": "Cansız Manken Araştırma ve Tasarımları\nFigür İskeleti ve Stilistik Modelleme\nModeli Kalıplama\nDöküme Hazırlık ve Polyester Döküm\nToparlama Yapımı",
+          "D": "Cansız manken araştırma ve tasarımları yapar.\nVitrin mankeni(amaç, işlev, form-biçim, malzeme, hedef kitle, yapım yöntemleri) açıklanır.\nModa duruşları ve anatomik ölçülere göre figüratif model taslak çizimleri yapması sağlanır.\nAmaca göre (sektör ihtiyacı, insan, hayvan, nesne vb.) belirtilen bir konuda sitilizasyon yöntemlerini kullanarak vitrin ve manken tasarımı yapması sağlanır.\nVitrin mankeni tasarımlarını seçtiği boyama tekniğiyle eskizleri renklendirme/hacimlendirme yapması sağlanır.\nFigür iskeleti ve stilistik modelleme yapar.\nModelaj malzemeleri, araç-gereçleri ve çalışma alanı açıklanır.\nTasarıma göre model iskeleti malzemesini keserek, konstrüksiyon yapması sağlanır.\nModelaj prensiplerine göre vitrin mankeni temel formunu ekspresif (dışavurumcu, anlamlı, ifadeli, etkileyici, dokunaklı, canlı) özellikleriyle şekillendirmesi sağlanır.\nModeli seri kalıplama aşamasına hazır hale getirmesi sağlanır.\nModeli parçalara ayırma ve kalıp alır.\nVitrin mankeni modelinin boyutuna göre alçı kalıplama işlemine hazırlaması sağlanır.\nVitrin mankeni modelinin hareketli kısımlarını (baş, gövde, kollar, bacaklar, eller, ayaklar vb.) ayırması sağlanır.\nModelin her bir parçasının ön-arka kesit ayrımlarından çift parçalı alçı ile kalıplama işlemi yapması sağlanır.\nParçaları döküme hazırlama ve polyester/silikon döküm yapar.\nMankenin döküm hazırlığını yapması sağlanır.\nAlçı kalıp parçalarına (alçı, polyester, silikon, epoksi vb.) yardımcı malzeme seçimi yapması sağlanır.\nPolyester model dökümünde kullanılan malzemeleri gereken miktarda hazırlaması sağlanır.\nDökümden önce kalıpları ayrıştırıcı ile izole etmesi sağlanır.\nDökülen parçanın hareket aksamını yerleştirme işlemlerini planlaması sağlanır.\nVitrin mankeni parçalarının dökümünü yapması sağlanır.\nTüm parça kalıplarına sıralı olarak döküm yapoılmasına değinilir.\nToparlama yapar.\nModel parçalarının birleştirilmesinde model duruşu ve hareket ekseni doğrultusunda genel formu bozmadan planlama yapması sağlanır.\nBirleşme çizgilerindeki çapakları (metal testere, taşlama"
+        },
+        {
+          "theme": "Ahşap Taş Oyma",
+          "hours": "32",
+          "E": "Özgün Dekor/Sahne/ Kostüm Tasarımı\nDekor Konstrüksiyonu\nDekoru Birleştirme",
+          "D": "Özgün dekor, sahne ve kostüm tasarımı yapar.\nDekor yapımı tarihçesi açıklanır.\nDekor ürünleri, konstrüksiyon ve sahne dekorları özellikleri açıklanır.\nÖzgün dekor ürünleri, konstrüksiyon, sahne dekorları, stantlar, kostüm, figüratif dekorlar tasarlaması sağlanır.\nKonstrüktif form tasarımı yapım tekniğine göre belirtilen bir formun (oturma elemanı, tiyatro dekoru, sahne dekoru, figüratif dekor vb.) teknik çizimle görünüş resimlerini çizmesi sağlanır.\nTeknik çizimde temel konstrüksiyona göre önemli parçaların detay çizimlerini yapması sağlanır.\nPerspektif kurallarına göre formun üç boyutlu (bilgisayar ve/veya serbest el ile) resmini çizmesi sağlanır.\nResme renk ve doku kazandırması sağlanır.\nTeknik malzemeyle dekor konstrüksiyonu yapar.\nKonstrüktif formların (dekoratif, işlevsel kullanım eşyaları) fonksiyonel özellikleri ve yapım sistemleri açıklanır.\nMalzemeyi (demir, ahşap, strafor kütle vb.) tasarıma uygun ölçmesi sağlanır.\nMalzemenin üzerinde tasarım parçalarının kesim yerlerini işaretlemesi sağlanır.\nİşaretlenen parçaları dekorun ölçülerine göre kesmesi sağlanır.\nOluşturulan parçaların monte-de montesi için kullanacağı aparatları hazırlaması sağlanır.\nHazırlanan parçalara yüzey çalışmaları (yüzey üzeri renklendirme, doku oluşturma, yüzey kaplama vb.) yapması sağlanır..\nDekorun montaj-de montaj ve birleştirme yapar.\nDekorun parçalarını malzemeye göre birleştirmesi sağlanır.\nDekorun parçaların montaj-de montajlarını yapması sağlanır.\nHazırladığı dekoru mekân içinde gösteren çizim ve malzeme detaylarıyla birlikte sunuma hazırlaması sağlanır."
+        },
+        {
+          "theme": "Vitrin Mankeni",
+          "hours": "32",
+          "E": "Metal Süsleme ve Demir İşleme Mesleği\nStrüktürel Ağ Tasarımı\nFerforje Uygulama",
+          "D": "Metal süsleme ve demir işleme mesleği ile ilgi araştırma yapar.\nFerforje tekniği açıklanır.\nTarihi mimari yapılardaki ferforje örnekleri ile mesleğin tarihçesi ve kültürümüzdeki önemi açıklanır.\nMetal(ferforje) heykel, çerçeve, kapı, pencere vb. dekor ürünleri ve ferforje süsleme strüktürel ağ örneklerine değinilir.\nMetal süsleme heykel, çerçeve, kapı, pencere vb. dekor ürünleri için strüktürel ağ yapar.\nFerforje süsleme tasarım ön eskizlerini hazırlaması sağlanır.\nFerforje tasarımı detaylarıyla çizmesi sağlanır.\nFerforje tasarımı renklendirmesi sağlanır."
+        },
+        {
+          "theme": "Dekor",
+          "hours": "32",
+          "E": "Dekor",
+          "D": "Dekor"
+        },
+        {
+          "theme": "Metal Süsleme (Ferforje)",
+          "hours": "16",
+          "E": "Metal Süsleme (Ferforje)",
+          "D": "Metal Süsleme (Ferforje)"
+        }
+      ],
+      "hash": "fb1490772f9d82c2c2fd100e849bae747a208547d31c9d1d6bfd74168cd7445b",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "TÜRK PLASTİK SANATLAR TARİHİ 11-12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/plastiksanatlar.rar",
+      "units": [
+        {
+          "theme": "Türk İslam Sanatı Tarihi",
+          "hours": "16",
+          "E": "İslamiyet Öncesi Türk Sanatı\nSelçuklu Mimari ve El Sanatları\nOsmanlı Mimari ve El Sanatları",
+          "D": "İslamiyet öncesi Türk toplumlarının sanat özelliklerini açıklar.\nTürkistan coğrafyas, Türklerin ana yurdu ve hazırlık kültürleri açıklanır.\nİskitlerin sanat eserleri, Hun kültürü ve sanatı açıklanır.\nKurganlar açıklanır.\nGöktürk sanatı açıklanır.\nUygur sanat ve mimarisinin genel özellikleri açıklanır.\nSelçuklu mimari ve el sanatlarını açıklar.\nAnadolu Selçuklu sanatı, mimari sanatları ve gelişim süreçleri açıklanır.\nAnadolu Selçuklu mimari (dini mimari, sivil mimari vb.) örnekleri açıklanır.\nAnadolu Selçuklularında el sanatları (seramik, dokuma, cam sanatları, hat vb.) açıklanır.\nOsmanlı mimari ve el sanatlarını açıklar.\nOsmanlı sanatı mimari özellikleri ve örnekleri açıklanır.\nOsmanlı dönemi ahşap ve taş işlemeciliği sanatı açıklanır.\nOsmanlı dönemi dokumacılık açıklanır.\nOsmanlı dönemi çinicilik sanatı açıklanır.\nOsmanlı dönemi hat sanatı açıklanır."
+        },
+        {
+          "theme": "Türk Resim Tarihi",
+          "hours": "10",
+          "E": "Türklerde Minyatür (Nakış ve Tasvir) Resim Sanatı\nOsmanlı Dönemi Resim Sanatı",
+          "D": "Türklerde minyatür (nakış ve tasvir) resim sanatını ve özelliklerini açıklar.\nMinyatür sanatının doğuşu ve gelişim süreci açıklanır.\nTürklerde minyatür sanatı ve örnekleri açıklanır.\nOsmanlı dönemi resim sanatı özelliklerin açıklar.\nOsmanlı minyatür sanatı ve tasvirciler sanatı açıklanır\nOsmanlı resim sanatında şehnamecilik sanatı açıklanır."
+        },
+        {
+          "theme": "Türk Heykel Sanatı Tarihi",
+          "hours": "12",
+          "E": "Türklerde Kurganlar\nTürklerde Runik Yazıtlar\nTürklerde Taş Heykel Ve Balballar",
+          "D": "Türklerde kurganların, kullanım amaçlarını özelliklerini açıklar.\nKurganların tanımı ve önemi açıklanır.\nTürk kültüründe kurganlar ve özellikleri açıklanır.\nKurgan örnekleri açıklanır.\nRunik yazıtların amaç ve özelliklerini açıklar.\nRunik yazıtların tanımı ve önemi açıklanır.\nTürk toplumlarda Runik yazıtların türleri, özellikleri ve işlenen konular açıklanır.\nTunik yazıt örnekler incelemesi sağlanır.\nTaş heykeller ve balbalların özelliklerini açıklar.\nBalbal tanımı ve yapılış amaçları açıklanır.\nTürk kültüründe balbalların özellikleri ve önemi açıklanır.\nTürk toplumlarda taş heykelciliği, yapım amaçları ve özellikleri açıklanır.\nTürk tarihinde heykel ve balbal örnekler incelemesi sağlanır."
+        },
+        {
+          "theme": "Çağdaş Türk Sanatı",
+          "hours": "34",
+          "E": "Cumhuriyet öncesi çağdaş sanatlar\nCumhuriyet ve Batılılaşma Dönemi Türk Geleneksel",
+          "D": "Cumhuriyet Öncesi Çağdaş Türk Sanat yaklaşımlarını açıklar.\nTanzimat sonrası ve meşrutiyet dönemi plastik sanatların değişim süreçleri açıklanır.\nSanayi-i nefise mektebi kuruluşu ve sanat hareketleri açıklanır."
+        }
+      ],
+      "hash": "166e9f6f65698f0205d2d488e6a09386db57d9bf53bf2e267ca66837318b6164",
+      "formDate": "10.07.2025",
+      "grade": "11-12",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "ÜÇ BOYUTLU PROJE VE ANIT TASARIMI 11-12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/plastiksanatlar.rar",
+      "units": [
+        {
+          "theme": "Model ve Maket",
+          "hours": "24",
+          "E": "Maketin Tarihi\nMaket Türleri\nMaket Kullanım Alanları",
+          "D": "Maketin tarihi gelişimini açıklar.\nMaketin tarihçesi açıklanır.\nAntik dönem maket ve model örneklerine değinilir.\n19. yy. sonrası mimaride ve sanatta maket/model yaklaşımları açıklanır.\n19. yüzyıl sonrasında yapılan anıtların (üçüncü enternasyonal anıtı vb.) sanat ve mimari tarihindeki yerine(yapılış amaçları/süreçleri) değinilir.\nMaket türleri ve malzeme özelliklerini açıklar.\nÖlçekli/ölçeksiz taslak maket özellikleri açıklanır.\nSunum maketinde planlanan eserin renk, doku, fiziksel özellikler ışık-gölge değerleri oranları ve ölçeği açıklanır.\nEndüstri, mimari ve tıp alanlarında işlevsel prototip maket özellikleri açıklanır.\nTürlerine göre maket yapım malzemeleri tanıtılır.\nMaket kullanım alanları açıklar.\nSahne tasarımı maketleri açıklanır.\nSinema set tasarımı ve prodüksiyon maketleri açıklanır.\nStop Motion animasyon maketleri açıklanır.\nMimari maketler açıklanır.\nİç Mimari maketleri açıklanır.\nHeykel maketleri açıklanır.\nGrafik tasarımı maketleri açıklanır."
+        },
+        {
+          "theme": "Üç Boyutlu Yazı ve Logo",
+          "hours": "36",
+          "E": "Metin Kompozisyonu\nÜç Boyutlu Yazı Maketi\nLogo Tasarım Resmi\nTeknik Malzemeyle Üç Boyutlu Logo Maketi",
+          "D": "Metin kompozisyonu yapar.\nÜç boyutlu yazıların kulanım alanları açıklanır.\nReklam ve tabelacılık sektörüne değinilir.\nKullanım amaçlarına ve sektörüne göre yazı tasarım örnekleri ile ilgili araştırma dosyası hazırlaması sağlanır.\nBelirli bir konu/konsept çerçevesinde tipografik kurallara uygun üç boyutlu yazı tasarımı yapması sağlanır.\nTeknik malzemeyle (strafor, karton, mukavva, maket malzemeleri, pleksi vb.) üç boyutlu yazı maketi uygulaması yapar.\nTeknik malzemeler (strafor, karton, mukavva, maket malzemeleri, pleksi vb.) özelliklerine göre açıklanır.\nTeknik malzemeyle (strafor, karton, mukavva, maket malzemeleri, pleksi vb.) üç boyutlu yazı maketi yapması sağlanır.\nLogo tasarım resmi çizimi yapar.\nSimgesel ve işlevsel olarak logonun kullanım alanlarını açıklanır.\nKurumsal kimliklerle ilgili örneklere değinilir.\nBir konu/konsept çerçevesinde logo tasarımı yapması sağlanır.\nTeknik malzemeyle (strafor, karton, mukavva, maket malzemeleri, pleksi vb.) üç boyutlu logo maketi uygulaması yapar.\nTeknik malzemeler (strafor, karton, mukavva, maket malzemeleri, pleksi vb.) özelliklerine göre açıklanır."
+        },
+        {
+          "theme": "Ölçekli Anıt Proje",
+          "hours": "36",
+          "E": "Monumental Proje Tasarım\nTasarımı Modellemeye Ön Hazırlık\nMonumental (Anıt) Proje Modellemesi\nÖlçekli Modele İskelet\nTeknik Malzemeyle Anıt Maketi",
+          "D": "Anıtsal (monumental) proje tasarım yapar.\nBelirli konu çerçevesinde monumental proje ve mekân araştırması yapması sağlanır.\nÇevre koşullarına ve konuya uygun monumental proje tasarımı yapması sağlanır.\nTasarımı modellemeye ön hazırlık yapar.\nYapılan tasarımı elde /bilgisayar ortamında modellemek için gerekli atölye ortamı, malzeme temini ve ön hazırlıkları yapması sağalnır.\nAnıtsal (monumental) proje modellemesi yapar.\nTasarımı bilgisayar ortamına aktarması sağlanır.\nUygun modelleme programıyla anıtsal projenin bilgisayar ortamında üç boyutlu mekân modellemesini yapması sağlanır.\nUygun modelleme komutlarını kullanarak çizilen mekâna anıtsal projenin modellemesini yapması sağlanır.\nÖlçekli modele iskelet yapar.\nAnıtsal projenin ölçülerine uygun olarak ölçekli prototipi için taşıyıcı iskelet ve altyapısını yapması sağlanır.\nTeknik malzemeyle anıt maketi uygulaması yapar.\nTemin edilen teknik malzemeyle uygun atölye koşullarında ölçekli anıt projenin prototipi/modeli yapması sağlanır."
+        },
+        {
+          "theme": "Sunum",
+          "hours": "12",
+          "E": "Sunum Materyallerini Sınıflandırma\nProje Sunumu Gerçekleştirme",
+          "D": "Sunum materyallerini sınıflandırmalarını yapar.\nProje çeşitleri açıklanır.\nTam maket ve kısmi maket uygulamaları açıklanır.\nHeykel sanatı, mimari, resim sanatı, özgün tasarımlar proje uygulama alanları açıklanır.\nAlbüm, arşiv oluşturması sağlanır.\nSözel tanıtım metni hazırlaması sağlanır.\nGörsel tanıtım albüm hazırlaması sağlanır.\nArşiv ve sunum hazırlığı yapması sağlanır.\nSunum mekânını düzenlemesi sağlanır.\nTeknik gereçleri düzenlemesi sağlanır.\nProje görsel ve sözel sunumunu yapar.\nSözel tanıtım sunumu yapması sağlanır.\nGörsel tanıtım sunum yapması sağlanır."
+        }
+      ],
+      "hash": "69fe0933e34b543d103e657e9cbde8608a9f87dbff6a3502133e9bc9d792078b",
+      "formDate": "10.07.2025",
+      "grade": "11-12",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "TEMEL DESEN 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/plastiksanatlar.rar",
+      "units": [
+        {
+          "theme": "BASİT GEOMETRİK FORMLAR",
+          "hours": "36",
+          "E": "Serbest Elle Çizgi Çalışmaları\nSerbest Elle Köşeli Formların Çizimi\nSerbest Elle Yuvarlak Formların Çizimi\nTonlama",
+          "D": "Serbest Çizgi Alıştırmaları Yapar\nDeseni tanımı yapılarak örnek çizimler gösterilir.\nGörsel eleman olarak çizginin desendeki yeri ve önemini açıklanır.\nKullanılan araç gereçleri ve özelliklerini açıklanır.\nPerspektif kurallarına göre Köşeli Formların Çizimini Yapar\nTek kaçış noktasına perspektife göre serbest elle Köşeli formları (küp, dikdörtgen prizma vb.) çizimi anlatılır.\nİki kaçış noktasına perspektife göre serbest elle Köşeli formları (küp, dikdörtgen prizma vb.) çizimi anlatılır.\nYuvarlak Formların Çizimini Yapar\nDaireyi perspektif kurallarına uygun serbest elle çizilerek uygulama yaptırılır.\nKüreyi perspektif kurallarına uygun serbest elle çizilerek uygulama yaptırılır.\nSilindiri perspektif kurallarına uygun serbest elle çizilerek uygulama yaptırılır.\nGeometrik Formları Hacimlendirir\nDoğal ve Yapay ışık kaynakları özellikleriyle sıralanır.\nPlastik sanatlarda ışık-gölgenin önemini anlatılır.\nEtüdü tanımlayarak, Deseni gölgelemede dikkat edilecek noktalar açıklanır\nGeometrik formları resim kalemiyle ışığın yönü ve şiddetine göre etüt etme yöntemleri gösterilerek uygulaması sağlanır."
+        },
+        {
+          "theme": "CANSIZ MODELDEN ÇİZİMLER",
+          "hours": "36",
+          "E": "Desende Kompozisyon\nCansız Model Çizimi\nNesnelerin Hacimlendirilmesi",
+          "D": "Kompozisyonu Hazırlar\nCansız model çizimleri ile ilgili kavramları açıklanır.\nDesende kompozisyonun önemi açıklanır.\nKompozisyon türleri ve kompozisyon öğeleri açıklanır.\nKompozisyon oluşturma kuralları açıklanır.\nKompozisyonda model hazırlarken dikkat edilecek noktaları sıralanır.\nKompozisyonun Geometrik Formlarla Eskizini Çizer\nDesende nesnelerin oran-orantı kavramı anlatılır\nDesende ölçü alma tekniği gösterilerek uygulaması sağlanır.\nDesende Boyut ve proporsiyon kavramını"
+        },
+        {
+          "theme": "TORS",
+          "hours": "36",
+          "E": "Tors Çizimi\nTorsun Hacimlendirilmesi",
+          "D": "Torsun Geometrik Formlarla Eskizini Çizer\nTorsu ve Heykeli tanımlayarak özellikleri açıklanır.\nKadın ve erkek torsu anatomik özellikleri anlatılır.\nTors çiziminde ölçü-oranı gösterilerek uygulaması sağlanır.\nTors, zemin (kaide), fonu kompozisyon kurallarına göre düzenletilir.\nTorsu kompozisyon kurallarına göre kâğıda nasıl yerleştireceği gösterilerek uygulaması sağlanır.\nFarklı bakış açılarından, torsun geometrik yapısı, eskiz çizgileri ile aks, ölçü-oran kurallarına uygun olarak çizdirilir.\nTorsu Karakalem ile Hacimlendirir\nışığın yönü ve şiddetine göre Torsu etüt etmesi sağlanır."
+        }
+      ],
+      "hash": "d9a94a008f8aac8d496dfe957480663b22bd0512e7fd6b7a575b2472374c968c",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "TEMEL TASARIM 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/plastiksanatlar.rar",
+      "units": [
+        {
+          "theme": "Nokta Çizgi",
+          "hours": "42",
+          "E": "Temel Tasarım Elemanı Olarak Nokta\nTemel Tasarım Elemanı Olarak Çizgi\nNokta ve Çizgi\nPaspartu",
+          "D": "Nokta ile yüzey düzenlemeleri yapar.\nTemel tasarım eğitiminin önemini açıklanır.\nNokta tanımlanarak plastik sanatlardaki önemi açıklanır.\nÇizgi ile yüzey düzenlemeleri yapar.\nÇizgiyi tanımlanarak plastik sanatlardaki önemi açıklanır.\nÇizgin çeşitlerini açıklayarak çizginin psikolojik ve karakteristik etkileri üzerinde durur.\nNokta ve çizgiyi birlikte kullanarak yüzey düzenlemeleri yapar.\nÇalışmaya uygun malzeme ve renk seçimini yaparak paspartulama yapar.\nPaspartulama yöntemleri açıklanır"
+        },
+        {
+          "theme": "Tasarı İlkeleri",
+          "hours": "36",
+          "E": "Form ve Kompozisyon\nÜç Boyutlu Formlar",
+          "D": "Oluşturduğu geometrik formlarla tasarı ilkelerine uygun iki boyutlu yüzey düzenler.\nKompozisyonun önemini açıklanarak, iki boyut ve üç boyut kavramı üzerinde durulur.\nKompozisyon öğeleri açıklanır ve zemin biçim ilişkisini üzerinde durulur.\nTasarı ilkeleri açıklanarak örnekler gösterilir.\nForm kavramı açıklanır, geometrik formlardan hareketle (eksiltme, çoğaltma, bölme işlemlerini kullanarak) yeni formlar oluşturmaları istenir.\nOluşturduğu üç boyutlu geometrik formlarla tasarı ilkelerine uygun yüzey düzenler.\nSanat eğitiminde üç boyutlu çalışmalar yapmanın önemi açıklanır.\nÜç boyutlu formlar oluşturulması sağlanır."
+        },
+        {
+          "theme": "Açık Koyu",
+          "hours": "24",
+          "E": "Açık-koyu İle İlgili Kavramlar\nAçık-koyu İle Yüzey Düzenlemesi",
+          "D": "Işığa dikkat ederek açık-koyu ile geometrik formları hacimlendirir.\nAçık-koyu, ton, ton çubuğu (valör) kavramları açıklanır.\nVerilen ölçülerde ton çubuğu uygulatılır.\nGeometrik form hacimlendirmelerini en fazla 20x20cm ölçülerinde yapar.\nAçık-koyu ile hacim verilen geometrik formlardan yüzey düzenlemesi yapar.\nYüzey düzenleme yaparken dikkat edilecek hususlar üzerinde durulur.\nHacimlendirilen özgün geometrik formlarla yüzey düzenleme yaptırılır."
+        },
+        {
+          "theme": "Renk",
+          "hours": "54",
+          "E": "Renk Bilgisi\nRenk Kontrastları\nRenk analizi\nKolaj Tekniği",
+          "D": "Renk tonlarını doğru yerlerde kullanarak renk çemberi yapar.\nRenk bilgisi üzerinde durulur.\nGuaj boya tekniğinin özelliklerini açıklar.\nAna ve ara renkleri doğru yerlerde kullanarak renk çemberi uygulatılır.\nAna ve ara renkler guaj boyanın kıvamına dikkat ederek hazırlatılır.\nRenk kontrastlıkları ile ilgili yüzey düzenlemeleri yapar.\nRenk kontrastlıkları açıklanır.\nRenklerin psikolojik etkileri üzerinde durulur.\nYalın renk, açık-koyu, sıcak–soğuk, tamamlayıcı, yanıltıcı, kalite, miktar kontrastını uygulatır.\nRenk analizi yapar.\nRenkli fotoğraf üzerinde yer alan renklerin analizini yapar.\nKolaj tekniği ile yüzey düzenler.\nKolaj tekniği açıklanır.\nFotoğrafta bazı bölümleri gelişigüzel kesilip yırttırılır.\nÇıkarılan yerler fotoğrafa sadık kalarak farklı tekniklerle tamamlatılır."
+        },
+        {
+          "theme": "Doku ve Strüktür",
+          "hours": "60",
+          "E": "Doku Etüdü\nÖzgün Doku Yorumları\nStrüktür",
+          "D": "Objeleri, doku / tekstür yapısını dikkate alarak karakalem ve guaj boya tekniği ile etüt eder.\nDoku ile ilgili kavramlar; doku, biçim, birim biçim (modül), bağ elemanı, sistem, strüktür (iç doku), tekstür (dış doku), açıklanır.\nOluşumlarına ve duyumlarına göre doku çeşitleri örneklerle açıklanır.\nKarakteristik doku yapısı belirgin olan doğal bir objenin, tekstür (dış doku) yapısı dikkate alınarak karakalemle etüd edilmesi sağlanır.\nAynı objenin doku etüdü, guaj tekniği ile uygulatılır.\nDokulu objelerden yola çıkarak özgün doku yorumları ile yüzey düzenleme çalışması yapar ve renklendirir.\nDoku yorumunda dikkat edilecek hususlar açıklanır.\nDokulu objelerden hareketle, karakalem tekniğini kullanarak özgün doku yorumları yaptırılır.\nÖzgün doku yorumlarını kullanarak tasarı ilkelerine uygun yüzey düzenleme çalışması yapması ve renklendirmesi sağlanır.\nFarklı malzemelerle kabartma (rölyef) özgün doku yorumları yapılabileceği örneklerle açıklanır.\n-Yüzey üzerinde ve mekânda tasarı ilkelerine uygun strüktür çalışmaları yapar.\nStrüktür ve tasarım ilişkisi açıklanır.\nStrüktürel düzenlemede kompozisyon öğelerinin öneminden bahsedilir. (ritim, yön, oran, vb.)\nBirim (modül) ve bağ eleman oluşturmaları sağlanır.\nİki boyutlu yüzey üzerinde, tasarı ilkelerine uygun strüktürel düzenleme çalışmaları yaptırılır.\nMekân içinde üç boyutlu özgün strüktür uygulamaları yaptırılır."
+        }
+      ],
+      "hash": "7d0117fb5632e2016d86e5e2a80ea361e193397dcf9b0452314ecec2fa7ecc7e",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/TAKIDA TEMEL TASARIM 10 (Kuyumculuk Teknolojisi).pdf",
+      "bookDate": "14.09.2026"
+    }
+  ]
+}

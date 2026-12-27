@@ -1,0 +1,947 @@
+{
+  "schema": 1,
+  "version": 1,
+  "area": "Uçak Bakım",
+  "courses": [
+    {
+      "name": "ELEKTRİK DEVRE ANALİZİ 9",
+      "model": "maarif",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9/ucak.rar",
+      "units": [
+        {
+          "theme": "Farklı Yöntemlerle Elektrik Üretimi",
+          "hours": "16",
+          "D": "Farklı yöntemlerle üretilen elektriği test edebilme",
+          "E": "Emniyet Tedbirlerini Alma",
+          "steps": "Elektrik atölyesinde uyulması gereken emniyet tedbirlerini almak ve elektrik kazalarında ilk müdahale ve ilk yardım uygulamalarını yapmak Çeşitli iletken, yalıtkan ve yarı iletken maddelerin atom şemalarını çizmek Elektroskop kullanarak statik elektrik ölçümü yapmak Manyetik etki ile bobin kullanarak elektrik elde etmek Farklı pilleri seri-paralel bağlayarak eşdeğer iç direnci ve eşdeğer gerilimi ölçmek",
+          "skills": "SDB2.2",
+          "values": "D16.3",
+          "literacy": "OB4"
+        },
+        {
+          "theme": "Elektriksel Büyüklükler",
+          "hours": "16",
+          "D": "Elektriksel büyüklükleri ölçebilme",
+          "E": "Avometreyle Akım Ölçme",
+          "steps": "Avometreyi devreye bağlayarak akım ölçmek Avometreyi devreye bağlayarak gerilim ölçmek Direnç değerlerini avometre ile ölçmek Avometre ile akım-gerilim-direnç ölçmek İş, güç ve enerji ile ilgili hesaplama ve ölçümleri yapmak",
+          "values": "D3.3"
+        },
+        {
+          "theme": "Dirençli Devrelerde Elektrik Kanunları",
+          "hours": "24",
+          "D": "Dirençli devrelerde elektrik kanunlarını uygulayabilme",
+          "E": "Direnç Renk Kodlarıyla Direnç Değeri Okuma Dirençleri Bağlama Potansiyometre ve Reosta Bağlantılarını Yapma Wheatstone Köprüsü Bağlantısını Yapma",
+          "steps": "Renk kodu ile bulunan direnci, avometreyle de ölçerek karşılaştırmak Bağladığı dirençlerin avometre ile toplamını ölçerek hesap yoluyla bulduğu değer ile karşılaştırmak Potansiyometre ve reostadaki direnç değişimini sağlayarak akım-gerilimdeki değişikliği tespit etmek Wheatstone köprüsüne bilinmeyen direnci bağlayarak ölçme işlemini yapmak Ohm kanunu deneyini yapmak ve deney ölçümleri ile ohm kanunu hesaplamalarını karşılaştırmak Ohm ve Kirchhoff’un akım ve gerilim kanunlarına göre karışık bağlı devre kurmak, teorik hesaplamalar yapmak ve kurulan devrede akım ve gerilim ölçümleri gerçekleştirmek Deney sonuçları ile hesaplama sonuçlarını karşılaştırmak ve Ohm ile Kirchhoff kanunlarının doğruluğunu değerlendirmek",
+          "values": "D3.4",
+          "literacy": "OB2, OB4"
+        },
+        {
+          "theme": "Kondansatörler",
+          "hours": "12",
+          "D": "Kondansatörlerle ilgili işlemleri yapabilme",
+          "E": "Kondansatörün Yapısı ve Kapasitesi Kondansatör Seçme Kondansatör Renk ve Rakam Kodları",
+          "steps": "Kapasite, gerilim değeri ve çeşidine göre kondansatör kapasitesini etkileyen faktörleri listeleyerek devre özelliklerine uygun kondansatör seçmek Kondansatörlerin renk bantlarına ve yapısına göre kondansatör kapasitesini ve çalışma gerilimini tespit etmek",
+          "skills": "SDB2.2",
+          "values": "D3.3, D17.2",
+          "literacy": "OB4"
+        },
+        {
+          "theme": "Kablo ve Konnektörler",
+          "hours": "28",
+          "D": "Kablo ve konnektör ile ilgili işlemleri yapabilme",
+          "E": "Kablo Demetleme Sıkıştırılmış, Bükülmüş ve Demetlenmiş Kablo Testi Konnektörlere Pin Sökme- Takma Süreklilik, Yalıtım ve Bağlama (Bonding) Teknikleriyle Kablo Testi",
+          "steps": "Elektrik kabloları ve kablo değerlerini listeleyerek crimp aletlerini çeşitli kablo ve kablo demetlerinde kullanmak Uygun yöntemlerle kablo demetleme işlemi yapmak Sıkıştırılmış, bükülmüş ve demetlenmiş kablo ve konnektör örneklerini inceleyerek bunların süreklilik, izolasyon ve temas durumunu test etmek Pin takma ve sökme işlemlerini yapmak Test aletlerini kullanarak basit arıza tespit tekniklerinin uygulanmasıyla süreklilik, yalıtım, bonding işlem ve testlerini yapmak EWIS işlemlerini yapmak",
+          "skills": "SDB2.2"
+        },
+        {
+          "theme": "Aydınlatma Bağlantıları",
+          "hours": "16",
+          "D": "Aydınlatma bağlantılarını yapabilme",
+          "E": "Elektrikle Çalışan Ünite Sembolleri Elektrik Diyagramları Zayıf Akım Devreleri",
+          "steps": "Elektrikle çalışan ünite sembollerini listeleyerek tipik elektrik diyagramlarını ve sistem şemalarını yorumlamak Zayıf akım devrelerini çalıştırmak Aydınlatma devrelerini çalıştırmak Uçaktaki haricî ve dâhilî aydınlatmaları listeleyerek uçaktaki haricî ve dâhilî lamba bağlantılarını yapmak Lamba-flament değişimlerini yapmak",
+          "skills": "SDB2.2",
+          "values": "D3.2, D17.2",
+          "literacy": "OB2"
+        },
+        {
+          "theme": "Yarı İletkenler",
+          "hours": "16",
+          "D": "Yarı iletkenleri devreye bağlayabilme",
+          "E": "Yarı İletken Devre Elemanları Diyot Çeşitleri ve Karakteristikleri Diyotların Sağlamlık Kontrolü Diyotların Devreye Seri ve Paralel Bağlantısı Transistörlerin Sağlamlık Kontrolü Transistörleri Devreye Bağlama",
+          "steps": "Yarı iletken devre elemanlarının çalışma prensiplerini listeleyerek test edilen transistörleri devreye bağlamak Çeşitli entegre devreleri çalıştırmak Elektrik alanında kullanılan yarı iletkenlerin geri dönüşüm ve çevresel etkilerini de araştırarak tablo hazırlamak",
+          "skills": "SDB3.1",
+          "values": "D16.3"
+        },
+        {
+          "theme": "Nitelikli Baskı Devre",
+          "hours": "16",
+          "D": "Nitelikli baskı devre hazırlayabilme",
+          "E": "Lehim Teli Seçme Havya Çeşitleri ve Havya Uçları Lehimleme İşlemi Baskı Devre Çıkarma",
+          "steps": "Yapı ve çeşitlerine göre lehim teli seçimini yapmak İşe uygun havya ve havya ucunu seçmek Çeşitli malzemelerin lehimleme ve lehim sökme işlemini yapmak Tipik elektrik diyagramlarını ve sistem şemalarını yorumlayarak bunların baskı devrelerini yapmak",
+          "values": "D16.3"
+        }
+      ],
+      "hash": "73778253a4dde790bf297d98fa8cb797b7673c7e385c514909ab27cabe8e42ac",
+      "formDate": "07.09.2026",
+      "grade": "9",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/ELEKTRİK DEVRE ANALİZİ 9 (UÇAK BAKIM).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "TEKNİK RESİM 9",
+      "model": "maarif",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9/ucak.rar",
+      "units": [
+        {
+          "theme": "Teknik Resim Temel Kavramları",
+          "hours": "8",
+          "D": "Teknik resmin temel kavramlarını açıklayabilme",
+          "E": "Teknik Resim ve Önemi Teknik Resimde Kullanılan Kalem ve Silgiler Teknik Resimde Kullanılan Cetveller Teknik Resimde Kullanılan Gönyeler Teknik Resimde Kullanılan Pergel ve Şablonlar Teknik Resimde Kullanılan Resim Kâğıtları Teknik Resimde Kullanılan Çizim Araçlarının Saklanması",
+          "steps": "Teknik resmin tarihsel gelişimine yönelik pano hazırlamak. Teknik resimde var olan standartların listesini yapmak. Teknik resimde kullanılan kalemler, silgiler ve bunların kullanıldığı yerlerin listesini / tablosunu yapmak. Teknik resimde kullanılan cetvel ve gönyelerin listesini yapmak. Teknik resimde kullanılan pergel ve şablon listelerini yapmak. Kâğıt çeşitlerinin dosyalama uygulamalarını yapmak.",
+          "skills": "SDB3.1, SDB3.3",
+          "values": "D3.2, D17.2",
+          "literacy": "OB1, OB4"
+        },
+        {
+          "theme": "Geometrik Çizimler",
+          "hours": "10",
+          "D": "Geometrik çizimler Yapabilme",
+          "E": "Eğik ve Dik Standart Yazı",
+          "steps": "Eğik ve dik standart yazı ile alfabe uygulaması yapmak. Eğik ve dik standart yazı ile çeşitli metin uygulamaları yapmak . Serbest elle çizgi çizme uygulaması yapmak. Teknik resim çizim araçları ile çeşitli çizgiler çizmek. Paralel ve dik doğruların çizimini yapmak. Doğru parçalarının bölünmesine ilişkin uygulamalar yapmak. Daire içine çokgen çizmek. Teğet çizim uygulamaları yapmak.",
+          "skills": "SDB3.3",
+          "values": "D3.1",
+          "literacy": "OB4"
+        },
+        {
+          "theme": "Görünüş Çıkarma ve Kesit Görünüşler",
+          "hours": "30",
+          "D": "Görünüş çıkarma ve kesit işlemini yapabilme",
+          "E": "Görünüş Çıkarma Kesit Görünüşler",
+          "steps": "Noktanın izdüşümünü çizmek. Doğrunun izdüşümünü çizmek. Düzlemlerin izdüşümünü çizmek. Cisimlerin izdüşümünü çizmek. Serbest el Teknik resim çizim araçları kullanarak üç görünüş çizmek. Teknik resim çizim araçları kullanarak tek görünüşün yeterli olduğu çizim uygulaması yapmak. Teknik resim çizim araçları kullanarak iki veya daha fazla görünüş çizmek. Yardımcı, detay ve özel görünüş uygulamaları yapmak. Serbest el ve çizim takımlarıyla parçanın özelliğine uygun türde kesit alma uygulamaları yapmak.",
+          "skills": "SDB3.3",
+          "values": "D3.1",
+          "literacy": "OB4"
+        },
+        {
+          "theme": "Ölçülendirme, Yüzey İşlemleri ve Tolerans",
+          "hours": "14",
+          "D": "Ölçülendirme, Yüzey ve Tolerans İşlemlerini Yapabilme",
+          "E": "Ölçülendirme Yüzey İşlemleri Tolerans",
+          "steps": "Teknik resim kurallarına göre çizilen iş parçasının ölçülendirme uygulamalarını yapmak. Teknik resim kurallarına göre çizilen iş parçası resmi üzerine uygun yüzey işleme işaretleri çizmek.",
+          "skills": "SDB3.3",
+          "values": "D12.1",
+          "literacy": "OB4"
+        },
+        {
+          "theme": "Kroki, Perspektif ve Yapım Resmi",
+          "hours": "10",
+          "D": "Kroki, Perspektif ve Yapım Resmi Çizebilme",
+          "E": "Kroki Çizimi Perspektif Çizimi İmalat Resmi Çizimi",
+          "steps": "Kroki çizimi uygulamaları yapmak. Perspektif çizimi uygulamaları yapmak. Yapım resmi çizim uygulamaları yapmak.",
+          "skills": "SDB3.3",
+          "values": "D6.2, D16.1",
+          "literacy": "OB4"
+        }
+      ],
+      "hash": "32f4bdc57a957a71209e633e66b6ed42db490c21461ebf04050224a4be06a355",
+      "formDate": "07.09.2026",
+      "grade": "9",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/TEKNİK RESİM 9 ORTAK (MAKİNE VE TASARIM TEKNOLOJİSİ).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "UÇAK MALZEME VE DONANIM 9",
+      "model": "maarif",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9/ucak.rar",
+      "units": [
+        {
+          "theme": "Uçak Malzemeleri",
+          "hours": "36",
+          "D": "Uçak mal- zemeleri ile ilgili işlemleri yapabilme",
+          "E": "Malzemeleri Sınıflandırma",
+          "steps": "Malzeme tiplerinin analizini yapmak Demir cinsi malzemeye (alaşımlı çeliklere) hamlaç ile ısıl işlem yapmak Demir dışı (non-ferro) malzemeye hamlaç ile ısıl işlem yapmak Sertlik testlerini yapmak Çekme mukavemeti testini yapmak Yorulma mukavemeti testini yapmak Darbe direnci testini yapmak",
+          "skills": "SDB2.2",
+          "values": "D3.4, D17.2",
+          "literacy": "OB2, OB4"
+        },
+        {
+          "theme": "Korozyon",
+          "hours": "28",
+          "D": "Korozyonla ilgili işlemleri yapabilme",
+          "E": "Korozyon Değerlendirme İşlemi Korozyonu Temizleme İşlemi Korozyonu Önleme İşlemleri",
+          "steps": "Korozyona uğramış bir malzemenin korozyon türünü belirlemek ve düzeyini ölçmek Sıvı, kimyasal ve gazlarla çalışırken gerekli özel emniyet tedbirlerini alarak korozyonu temizlemek Alüminyum levha üzerindeki korozyonu giderme ve levha üzerine korozyona karşı koruyucu uygulamak Anodize kaplama işlemi (anodized) yapmak Alodin kaplama işlemi (alodyn) yapmak",
+          "skills": "SDB2.2",
+          "values": "D3.3, D17.2",
+          "literacy": "OB4"
+        },
+        {
+          "theme": "Sökülebilir Bağlantılar",
+          "hours": "24",
+          "D": "Sökülebilir bağlantılarda kontrol işlemlerini yapabilme",
+          "E": "Hassas Ölçü Aletlerini Kullanarak Ölçüm Yapılması Uçak Vidalarında Diş Ölçümü Cıvata, Somun, Saplama Ve Trifon Vidalar Kilitleme Tertibatları",
+          "steps": "Hassas ölçü aletlerini kullanarak ölçüm yapmak Vidaları standartları ve özelliklerine uygun sökmek, takmak ve kontrol etmek Cıvata ve somunları standartları ve özelliklerine uygun sökmek, takmak ve torkmetre ile torklarını kontrol etmek Vida dişinin ölçümünü yapmak Saplamaların takılması ve sökülmesi işlemlerini yapmak Sökülebilir bağlantılarda tel emniyetleme yapmak Kolay sökülen bağlayıcıları (kamalar, sekmanlar) sökerek kontrol etmek",
+          "skills": "SDB2.2",
+          "values": "D3.2, D17.2",
+          "literacy": "OB2"
+        },
+        {
+          "theme": "Tahribatsız Muayene",
+          "hours": "28",
+          "D": "Tahribatsız muayene işlemlerini yapabilme",
+          "E": "Tahribatsız Muayene Çeşitleri Penetrant Yöntemiyle Süreksizlik Tespiti Manyetik Parçacık Yöntemiyle Süreksizlik Tespitii Eddy Current Yöntemiyle Süreksizlik Tespiti Ultrasonik Kontrol Yöntemiyle Süreksizlik Tespiti",
+          "steps": "Bir uçak parçasının temizlik ve kirlilik kontrolünü yapmak Kuru penetrant ya da kuru floresan tip tahribatsız muayene yöntemlerini uygulamak Demir bir parça üzerinde manyetik parçacık yöntemi ile süreksizlik kontrolü yapmak Eddy Current yöntemiyle malzeme üzerinde süreksizlik kontrolü yapmak Kompozit malzemeler üzerindeki süreksizlikleri Phased Array yöntemi ile tespit etmek Radyografik kontrol filmini gözle değerlendirmek",
+          "values": "D16.1",
+          "literacy": "OB2"
+        },
+        {
+          "theme": "Hareket İletim Elemanları",
+          "hours": "28",
+          "D": "Hareket iletim elemanlarının kontrol işlemlerini yapabilme",
+          "E": "Yayların Testi Yatakların Bakımı ve Onarımı Transmisyonların Bakımı ve Onarımı Boru Ve Bağlantı- larının Bakımı ve Onarımı",
+          "steps": "Bir yayın süspansiyon testini yapmak Motor yataklarını gözle kontrol etmek Yatakların bakımlarını yapmak Kayış ve kasnakların bakımını yapmak Zincir ve zincir dişlilerin bakımını yapmak Hava araçlarının hidrolik, yakıt, yağ, pnömatik ve hava sistemi borularındaki, standart rekorların bakımını yapmak Aksesuar dişli kutusunu sökmek ve kontrol etmek Boru kesme ve boru bükme işlemi yapmak Kumanda kablolarında gerginlik ölçmek",
+          "skills": "SDB2.2",
+          "values": "D16.3",
+          "literacy": "OB4"
+        }
+      ],
+      "hash": "776d1b27f27991e536c245c899cd05eca6d20428ee50cd8cc5ed5b51554ce7ff",
+      "formDate": "07.09.2026",
+      "grade": "9",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/UÇAK MALZEME VE DONANIM 9 (UÇAK BAKIM).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "ANALOG ELEKTRONİK ATÖLYESİ 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/ucak.rar",
+      "units": [
+        {
+          "theme": "Diyotlu Devreler",
+          "hours": "42",
+          "E": "Temel yarıiletken bağlantılarını yaparak ölçme.\nÇeşitli diyot devrelerini çalıştırma.",
+          "D": "PN bağlantı kurallarına göre temel yarıiletken bağlantılarını yapıp ölçer.\nÇeşitli diyot devrelerini çalıştırır."
+        },
+        {
+          "theme": "Transistörlü Devreler",
+          "hours": "42",
+          "E": "Transistörleri test ederek transistörlü yükselteç devrelerini kurma.\nTransistörlü osilatör devreleri kurma.",
+          "D": "Transistörleri test ederek transistörlü yükselteç devrelerini kurar.\nTransistörlü osilatör devreleri kurar."
+        },
+        {
+          "theme": "İşlemsel Yükselteçler ve Entegreler",
+          "hours": "66",
+          "E": "İşlemsel yükselteç parametrelerini ölçerek bağlantılarını yapma.\nİşlemsel yükselteç devrelerini tasarlayarak uygulamalarını yapma.\nEntegre devre uygulamaları yapma.",
+          "D": "Op-amp parametrelerini ölçerek katalog değerleriyle karşılaştırır.\nİşlemsel yükselteç devrelerini tasarlayarak uygulamalarını yapar.\nEntegre devre uygulamaları yapar."
+        },
+        {
+          "theme": "Modülasyon",
+          "hours": "66",
+          "E": "Genlik modülasyonlu sinyali oluşturma.\nFrekans modülasyonlu sinyali oluşturma.\nDarbe modülasyonlu sinyali oluşturma.",
+          "D": "Genlik modülasyonlu sinyali oluşturur.\nFrekans modülasyonlu sinyali oluşturur.\nDarbe modülasyonlu sinyali oluşturur."
+        }
+      ],
+      "hash": "311559363a0043353cf1c3219421d3912209db364af35a93ce20c65ca8aa34d3",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/ANALOG ELEKTRONİK ATÖLYESİ 10 (Uçak Bakım).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "DİJİTAL UYGULAMALARI ATÖLYESİ 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/ucak.rar",
+      "units": [
+        {
+          "theme": "Sayı Sistemleri ve Data Çeviriciler",
+          "hours": "16",
+          "E": "Dijital devreler için sayı sistem dönüşümlerini yapma\nLojik kapı devrelerini çalıştırma\nAnalog bilgiyi dijital bilgiye çevirme\nDijital bilgiyi analog bilgiye çevirme",
+          "D": "Dijital devreler için sayı sistemi dönüşümlerini yapar.\nLojik kapı devrelerini çalıştırır.\nAnalog bilgiyi dijital bilgiye çevirir.\nDijital bilgiyi analog bilgiye çevirir."
+        },
+        {
+          "theme": "Displayler ve Kokpit Aletleri",
+          "hours": "18",
+          "E": "Aviyonik genel test ekipmanlarını çalıştırma.\nÇeşitli tipteki ekranları çalıştırma.\nElektronik alet sistemlerinin tipikkokpit yerleşimlerini inceleme.\nKokpitteki elektronik alet sistemlerini çalıştırarak test etme.",
+          "D": "Aviyonik genel test ekipmanlarını çalıştırır.\nÇeşitli tipteki ekranları çalıştırır.\nElektronik alet sistemlerinin tipik kokpit yerleşimlerini inceler."
+        },
+        {
+          "theme": "Elektrostatik Deşarj ve Elektromanyetik Çevre",
+          "hours": "6",
+          "E": "Elektrostatik deşarjlara karşı koruma ünitelerini kullanma.\nElektromanyetik girişime karşı önlem alma.",
+          "D": "Elektrostatik deşarjlara karşı koruma ünitelerini kullanır.\nElektromanyetik girişime karşı önlem alır."
+        },
+        {
+          "theme": "Dijital Uçak Sistemleri",
+          "hours": "18",
+          "E": "1.Dalga hareketini analiz etme.\n2.Uçak sistemlerindeki veri yollarının bakımını yapma.\nTipik elektronik hava aracı sistemlerini çalıştırarak test etme.\n4.Entegre modüler aviyonikleri çalıştırma.\nKabin sistemlerinin bakım onarımını yapma.\nEnformasyon sistemlerinin bakım onarımını yapma.",
+          "D": "Dalga hareketini analiz eder.\nUçak sistemlerindeki veriyollarının bakımını yapar.\nTipik elektronik hava aracı sistemlerini çalıştırarak test eder.\nEntegre modüler aviyonikleri çalıştırır.\nKabin sistemlerinin bakım onarımını yapar.\nEnformasyon sistemlerinin bakım onarımını yapar."
+        },
+        {
+          "theme": "Fiber Optik",
+          "hours": "8",
+          "E": "Optik sistemleri inceleyerek çalıştırma.\nFiber optik bağlantıları yapma.\nFiber optik sistemleri hava aracı üzerinde kullanma.",
+          "D": "Formül ve kavramları doğru kullanarak optik sistemleri inceleyip çalıştırır.\nFiber optik bağlantıları yapar.\nFiber optik sistemleri hava aracı üzerinde kullanır."
+        },
+        {
+          "theme": "Kabin Bakım",
+          "hours": "6",
+          "E": "Temel bilgisayar yapılarını çalıştırarak test etme.\nYerleşik bakım sistemlerinin bakım onarımını yapma.",
+          "D": "Temel bilgisayar yapılarını çalıştırıp test eder.\nYerleşik bakım sistemlerinin bakım onarımını yapar."
+        }
+      ],
+      "hash": "4357a2fccf2fcb9300c0c1d76715345dcb4893fbd5348660e32973f27a8a9dc3",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "UÇAK ELEKTRİK SİSTEMLERİ ATÖLYESİ 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/ucak.rar",
+      "units": [
+        {
+          "theme": "DC Motor ve Jeneratörler",
+          "hours": "12",
+          "E": "Manyetizma ve endüksiyon hesaplarını yapma.\nİndüksiyon hesaplamalarını yapma\nDC jeneratör çıkış değerlerini alma.\nDC motor çeşitlerini çalıştırma.",
+          "D": "Manyetizma prensiplerini açıklayarak manyetizma hesaplamalarını yapar.\nManyetizma ve endüksiyon prensiplerini kavratır.\nElektromanyetik endüksiyon yöntemi ile gerilim oluşturarak ölçme işlemlerini yapar.\nRLC metre ile bobin ölçümlerini yapar.\nİndüksiyon prensiplerini açıklayarak indüksiyon hesaplamalarını yapar.\nDC jeneratörleri tekniğine uygun çalıştırarak çıkış değerlerini alır.\nDC jeneratörlerin genel prensibini, çalışma prensiplerini, parçalarını kavratır.\nDC jeneratör bağlantı çeşitlerini uygulayarak, çıkış değerlerine etki eden faktörleri ölçer.\nStarter jeneratörü çalıştırarak, çıkış değerlerini ölçer.\nDC, seri, şönt, kompunt motoru ve starter jeneratörü tekniğine uygun devreye bağlayarak çalıştırır.\nDC motorların genel prensibini, çalışma prensiplerini, parçalarını kavratır.\nDC motor bağlantı çeşitlerini uygulayarak, çıkış değerlerine etki eden faktörleri ölçer."
+        },
+        {
+          "theme": "AC Devrelerde Elektriki Büyüklükleri Ölçme",
+          "hours": "32",
+          "E": "Osiloskopla faz frekans peryot gerilim ölçümleri yapma.\nÜçgen ve kare dalga elde etme.\nSeri RLC devrelerde hesaplama yapma.\nParalel RLC devrelerde hesaplama yapma.\nSeri paralel RLC devrelerde hesaplama yapma.",
+          "D": "Osiloskopla sinüsoidal dalganın faz, periyot ve frekansı tekniğine uygun olarak ölçüp ani, ortalama-etkin değer hesaplamaları ve ölçmeleri hatasız olarak yapar.\nOsiloskopların genel prensibini, çalışma prensiplerini, ölçme ve kalibrasyon yöntemlerini kavratır.\nAlternatif terimleri ve büyüklükleri tanımlayarak, hesaplatır.\nOsiloskop ve alternatif akım ölçü aletleri ile alternatif büyüklükleri ölçer.\nÜçgen ve kare dalga büyüklüklerini hatasız olarak hesaplar.\nOsiloskopta üçgen ve kare dalga görüntüsünü oluşturarak değerlerini ölçer.\nSeri R-L-C devrelerde empedans, faz açısı, güç faktörü ve akım hesaplamalarını hatasız olarak yapar."
+        },
+        {
+          "theme": "Transformatörler ve Filtreler",
+          "hours": "8",
+          "E": "Transformatörleri yüklü ve yüksüz çalıştırma.\nFiltreleri devrelerde kullanma.",
+          "D": "Transformatörü tekniğine uygun olarak devreye bağlayarak yüklü ve yüksüz çalıştırır.\nTransformatörlerin yapısını, çalışmasını, özelliklerini kavratır.\nTransformatör ve oto transformatörlerin boş ve yüklü çalışma deneylerini yaptırır.\nFiltreleri devrelerde tekniğine uygun olarak kullanır.\nFiltrelerin özelliklerini, çeşitlerini, çalışmasını kavratır, devre çizimlerini yaptırır.\nFiltre çeşitlerinin giriş çıkış eğrilerini osiloskopta elde ederek karşılaştırır."
+        },
+        {
+          "theme": "AC Jeneratör ile Alternatif EMK Elde Etme",
+          "hours": "16",
+          "E": "Tek ve çok fazlı AC jeneratörleri çalıştırma.\nÜç fazlı sistemlerde yıldız ve üçgen bağlantıları yaparak akım,gerilim,güç hesaplarını yapma.\nSabit/doğal mıknatıslı jeneratörleri çalıştırmak",
+          "D": "Tek ve çok fazlı AC jeneratör bağlantılarını tekniğine uygun yaparak çalıştırır.\nEndüksiyon yöntemi ile emk elde etme prensibini ve AC jeneratörün çalışmasını kavratır.\nTek fazlı AC jeneratörü yüklü ve yüksüz çalıştırarak, çıkış değerlerini ölçer.\nÜç fazlı AC jeneratörü yüklü ve yüksüz çalıştırarak, çıkış değerlerini ölçer.\nÜç fazlı sistemlerde yıldız ve üçgen bağlantılarını yaparak, hat akımı, faz akımı ve güç değerlerini hesaplar.\nÜç faz özelliklerini ve terimlerini kavratır.\nÜç fazlı yıldız bağlantı prensiplerini, akım, gerilim, güç bağıntılarını kavratır."
+        },
+        {
+          "theme": "AC Motorlar",
+          "hours": "16",
+          "E": "Bir fazlı AC senkron motorları çalıştırma.\nBir fazlı AC asenkron motorları çalıştırma.\nÜç fazlı AC senkron motorları çalıştırma.\nÜç fazlı AC asenkron motorları çalıştırma.\nÇeşitli yöntemlerle döner alan oluşturma. (b) Aşağıdaki terimlerin anlaşılması: Açık ve kapalı çevrim, takip, servomekanizma, analog, güç çevirici, sıfırlama, sönümleme, geri besleme, ölü bant; Aşağıdaki senkro sistem bileşenlerinin/özelliklerinin yapısı ve işleyişi: Çözücüler, diferensiyal, kontrol ve tork, E ve I transformatörleri, endüktans ileticileri, kapasitans ileticileri, senkronize ileticiler; Servomekanizma kusurları, senkron ayaklarının ters bağlanması, arıza yakalama,",
+          "D": "Bir fazlı AC senkron motorları tekniğine uygun olarak çalıştırır.\nBir fazlı senkron motorun özelliklerini, çeşitlerini, çalışmasını kavratır.\nBir fazlı senkron motoru çalıştırır.\nBir fazlı AC asenkron motorları tekniğine uygun olarak çalıştırır.\nBir fazlı asenkron motorun özelliklerini, çeşitlerini, çalışmasını kavratır.\nBir fazlı asenkron motoru çalıştırır.\nÜç fazlı AC senkron motorları tekniğine uygun olarak çalıştırır.\nÜç fazlı senkron motorun özelliklerini, çeşitlerini, çalışmasını kavratır.\nÜç fazlı senkron motoru çalıştırır.\nÜç fazlı AC asenkron motorları tekniğine uygun olarak çalıştırır.\nÜç fazlı asenkron motorun özelliklerini, çeşitlerini, çalışmasını kavratır.\nÜç fazlı asenkron motoru çalıştırır.\nDöner alan üretme yöntemlerini tekniğine uygun olarak kavrar.\nDöner alan oluşturma yöntem ve gereklerini kavratır.\nKondansatör ve endüksiyon bobininin döner alan oluşturmadaki rolünü kavratır.\nKondansatör ve endüksiyon bobininin döner alan oluşturduğu bir fazlı AC motoru çalıştırır."
+        },
+        {
+          "theme": "Servomekanizma Sisteminin Analizi",
+          "hours": "8",
+          "E": "Servomekanizma sistemlerine ait temel terimleri açıklama.\nServomekanizma sistemlerini çalıştırma.\nServomekanizma sistemlerindeki hataları giderme.",
+          "D": "Servomekanizma sistemlerinde geçen temel terimleri açıklar.\nServomekanizma, açık ve kapalı çevrim kavramlarını, elemanlarını kavratır.\nAçık ve kapalı çevrimli devreleri çalıştırır.\nÇeşitli geri beslemeli servomekanizma devrelerini çalıştırır.\nServomekanizma sistemlerini çalıştırır.\nSenkro sistem elemanlarını, çeşitlerini, özelliklerini kavratır.\nAkım, gerilim transformatörlerinin devre bağlantısını ve ölçme işlemlerini gerçekleştirir.\nServomekanizma sistemlerinde oluşan hataları giderir.\nSenkro sistem hatalarını ve doğabilecek problemleri tanıtır.\nHata bulma ve sorun giderme yöntemlerini kavratır."
+        },
+        {
+          "theme": "Uçak Elektriksel Güç Ünitelerinin Bakımı",
+          "hours": "16",
+          "E": "Uçakta AC ve DC güç oluşturma.\nElektriksel güç sistem elemanlarının bakım onarımını yapma.",
+          "D": "Uçak Bakım El Kitabı (AMM) ve ATA 24‘e göre AC ve DC güç kaynaklarının bakımını yapar\nAC-DC güç kaynaklarını, özelliklerini, bakım ve kontrol yöntemlerini kavratır.\nUçaklarda bulunan AC-DC güç kaynaklarını çalıştırır.\nUçaklarda bulunan TR- İnvertör-Acil durum jeneratörü gibi kaynak ve dönüştürücüleri çalıştırır, test ve kontrol işlemlerini gerçekleştirir.\nUçak Bakım El Kitabı (AMM) ve ATA 24‘e göre elektriksel güç sistem elemanlarının bakımını yapar.\nBataryaların kontrol, bakım, şarj ve test yöntemlerini kavratır.\nBatarya kontrol ve şarj işlemini yapar.\nUçaklarda bulunan TR- İnvertör-Acil durum jeneratörü gibi kaynak ve dönüştürücüleri çalıştırır, test ve kontrol işlemlerini gerçekleştirir.\nHarici güç kaynaklarını kavratır ve uçağa bağlatır.\nUçak üzerindeki elektriksel güç devrelerinde bulunan sigorta, şalter röle, kablo donanımı gibi unsurların kontrol, test, bakım, onarım işlerini yapar."
+        }
+      ],
+      "hash": "e4ad81cf7d436e8dddc00719366981d98f82d3c0ab4330572df6411e2657b786",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "UÇAK TEKNİK RESMİ DERSİ 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/ucak.rar",
+      "units": [
+        {
+          "theme": "Geometrik Çizimler",
+          "hours": "18",
+          "E": "Eğik ve Dik Standart Yazı\nÇizgi Çalışmaları\nGeometrik Şekiller",
+          "D": "Teknik resim kurallarına (TS EN ISO standartlarına) uygun olarak eğik ve dik standart yazı yazar.\nSerbest elle ve çizim takımlarıyla çizgi çalışmaları yapar.\nTeknik resim kurallarına uygun olarak geometrik şekiller çizer."
+        },
+        {
+          "theme": "Görünüş Çıkarma",
+          "hours": "18",
+          "E": "Teknik Resim Görünüşler\nKesit Görünüşler",
+          "D": "Serbest elle ve çizim takımlarıyla çeşitli iş parçalarına ait görünüşleri çizer.\nSerbest elle ve çizim takımlarıyla çeşitli iş parçalarına ait kesit görünüşleri çizer."
+        },
+        {
+          "theme": "Perspektif ve Ölçülendirme",
+          "hours": "24",
+          "E": "Perspektif resimler\nGörünüşleri ölçülendirme",
+          "D": "Teknik resim kurallarına uygun olarak resmini çizdiği iş parçalarının perspektif resimlerini çizer.\nTeknik resim kurallarına uygun olarak resmini çizdiği iş parçalarının ölçülendirme işlemini yapar."
+        },
+        {
+          "theme": "Uçak Meslek Resmi",
+          "hours": "12",
+          "E": "Teknik resim iletişim araçları\nDevre şemaları",
+          "D": "Teknik resim çizimlerinin gösteriminde kullanılan iletişim araçlarını hazırlayıp kullanır.\nTeknik resim kurallarına uygun olarak devre şemalarını çizme ve okuma işlemlerini yapar."
+        }
+      ],
+      "hash": "f2662ccf1f2a21a3b4eaf103e4dc010b38ec4feeeee95bc6f7cd33560b770190",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "GAZ TÜRBİNLİ MOTORLAR ATÖLYESİ 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/ucak.rar",
+      "units": [
+        {
+          "theme": "Termodinamik Hesaplamalar",
+          "hours": "21",
+          "E": "Termodinamik birim hesaplamaları\nTermodinamik kanun hesaplamaları\nİdeal gaz kanunu hesaplamaları\nSoğutucular ve ısı pompaları hesaplamaları\nBuharlaşma hesaplamaları",
+          "D": "Termodinamik birim hesaplamalarını yapar.\nTermodinamik kanun hesaplamalarını yapar.\nTermodinamik kanunlarına uygun olarak ideal gaz kanunu hesaplamalarını yapar.\nTermodinamik kanunlarına uygun olarak soğutucular ve ısı pompaları hesaplamalarını yapar.\nTermodinamik kanunlarına uygun olarak buharlaşma hesaplamalarını yapar."
+        },
+        {
+          "theme": "Performans Hesabı",
+          "hours": "15",
+          "E": "Dinamiğin temel esasları ile ilgili hesaplamalar\nMotor performans hesaplamaları",
+          "D": "Dinamiğin temel esasları ile ilgili hesaplamaları yapar.\nMotor performans hesaplamalarını yapar."
+        },
+        {
+          "theme": "Turbofan Motorlar ve Kısımları",
+          "hours": "18",
+          "E": "Hava giriş kısmı kontrolleri\nKompresör kısmının bakımı\nYanma odası kısmının bakımı\nTürbin kısmının bakımı\nEgzoz kısmının bakımını yaparak test etme",
+          "D": "İlgili Uçak bakım el kitabı (AMM) talimatlarına uygun olarak, hava giriş kısmı kontrollerini yapar.\nİlgili Uçak bakım el kitabı (AMM) talimatlarına uygun olarak kompresör kısmının bakımını yapar.\nİlgili Uçak bakım el kitabı (AMM) talimatlarına uygun olarak yanma odası kısmının bakımını yapar.\nİlgili Uçak bakım el kitabı (AMM) talimatlarına uygun olarak türbin kısmının bakımını yapar.\nİlgili Uçak bakım el kitabı (AMM) talimatlarına uygun olarak egzoz kısmının bakımını yapıp test eder."
+        },
+        {
+          "theme": "Turboprop Motorlar",
+          "hours": "18",
+          "E": "Gaz kuplajlı /serbest türbinlerin bakım onarımını yapma\nDişli kuplajlı türbinlerin bakım onarımını yapma\nRedüksiyon dişlilerinin bakım onarımını yapma\nPervane kumandalarının bakım onarımını yapma\nAşırı hız emniyet tertibatının bakım onarımını yapma",
+          "D": "İlgili Uçak bakım el kitabı (AMM) talimatlarına uygun olarak, gaz kuplajlı /serbest türbinlerin bakım onarımını yapar.\nİlgili Uçak bakım el kitabı (AMM) talimatlarına uygun olarak, dişli kuplajlı türbinlerin bakım onarımını yapar.\nİlgili Uçak bakım el kitabı (AMM) talimatlarına uygun olarak, redüksiyon dişlilerinin bakım onarımını yapar.\nİlgili Uçak bakım el kitabı (AMM) talimatlarına uygun olarak, pervane kumandalarının bakım onarımını yapar."
+        },
+        {
+          "theme": "Yardımcı Güç Ünitesi (APU)",
+          "hours": "18",
+          "E": "Yardımcı güç ünitesini (APU) uçaktan sökme\nYardımcı güç ünitesi (APU) kısımlarının kontrollerini yapma\nYardımcı güç ünitesi (APU) sistemlerinin kontrollerini yapma\nYardımcı güç ünitesini (APU) uçağa takma",
+          "D": "İlgili Uçak bakım el kitabı (AMM) talimatlarına uygun olarak yardımcı güç ünitesini (APU) uçaktan söker.\nİlgili Uçak bakım el kitabı (AMM) talimatlarına uygun olarak yardımcı güç ünitesi kısımlarının kontrollerini yapar.\nİlgili Uçak bakım el kitabı (AMM) talimatlarına uygun olarak yardımcı güç ünitesi sistemlerinin kontrollerini yapar.\nİlgili Uçak bakım el kitabı (AMM) talimatlarına uygun olarak yardımcı güç ünitesini uçağa takar."
+        },
+        {
+          "theme": "Turboshaft Motorlar",
+          "hours": "18",
+          "E": "Turboshaft motor kısımlarının bakımını yapma\nRedüksiyon dişlilerini kontrol ederek bakımını yapma\nTurboshaft motor bağlantılarını kontrol ederek bakımını yapma\nTurboshaft motor sistemlerinin bakımını yapma",
+          "D": "İlgili uçak bakım el kitabı (AMM) talimatlarına uygun olarak turboshaft motorun kısımlarının bakımını yapar.\nİlgili uçak bakım el kitabı (AMM) talimatlarına uygun olarak turboshaft motorun redüksiyon dişlilerini kontrol edip bakımını yapar.\nİlgili uçak bakım el kitabı (AMM) talimatlarına uygun olarak turboshaft motorun bağlantılarını kontrol edip bakımını yapar."
+        }
+      ],
+      "hash": "56de1f55c9220182015e112164be0228262e69421cd794672bb2f48082b5e4d1",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/GAZ TÜRBİNLİ MOTORLAR ATÖLYESİ 10 (Uçak Bakım).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "UÇAK GÖVDE VE YAPILARI ATÖLYESİ 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/ucak.rar",
+      "units": [
+        {
+          "theme": "Metal Olmayan Uçak Malzemeleri",
+          "hours": "15",
+          "E": "Kompozit malzemelerdeki hataları tamir etme\nTahta yapılardaki hataları tamir etme\nKumaş kaplamalardaki hataları tamir etme",
+          "D": "Ulusal ve uluslararası mevzuatlara göre kompozit malzemelerdeki hataları tamir eder.\nUlusal ve uluslararası mevzuatlara göre tahta yapılardaki hataları tamir eder.\nUlusal ve uluslararası mevzuatlara göre kumaş kaplamalardaki hataları tamir eder."
+        },
+        {
+          "theme": "Sac Metal İşlemleri",
+          "hours": "55",
+          "E": "Sac metal işlemlerindeki el aletlerini kullanma\nHassas ölçü aletlerini kullanarak ölçüm yapma\nSac metallerde kesme işlemi yapma\nSac metallerde eğeleme işlemi yapma\nSac metallerde markalama işlemi yapma\nSac metallerde delme işlemi yapma\nSac metallere kılavuz ve pafta çekme\nSac metallerde eğme ve bükme işlemi yapma\nSac metal işlemlerini kontrol etme",
+          "D": "Ulusal ve uluslararası mevzuatlara göre sac metal işlemlerindeki el aletlerini kullanır.\nUlusal ve uluslararası mevzuatlara göre hassas ölçü aletlerini kullanarak ölçüm yapar.\nUlusal ve uluslararası mevzuatlara göre sac metallerde kesme işlemi yapar.\nUlusal ve uluslararası mevzuatlara göre sac metallerde eğeleme yapar.\nUlusal ve uluslararası mevzuatlara göre sac metallerde markalama yapar.\nUlusal ve uluslararası mevzuatlara göre sac metallerde delme işlemi yapar.\nUlusal ve uluslararası mevzuatlara göre sac metallere kılavuz ve pafta çeker.\nUlusal ve uluslararası mevzuatlara göre sac metallerde eğme ve bükme yapar.\nUlusal ve uluslararası mevzuatlara göre sac metal işlemlerini kontrol eder."
+        },
+        {
+          "theme": "Uçak Perçinleri",
+          "hours": "35",
+          "E": "Perçin seçme\nPerçinleri sökerek takma\nPerçin bağlantılarının kontrolünü yapma",
+          "D": "Ulusal ve uluslararası mevzuatlara göre perçin seçer.\nUlusal ve uluslararası mevzuatlara göre perçinleri sökme ve takma işlemlerini yapar.\nUlusal ve uluslararası mevzuatlara göre perçin bağlantılarının kontrolünü yapar."
+        },
+        {
+          "theme": "Birleştirme İşlemleri",
+          "hours": "25",
+          "E": "Sert lehimleme yapma\nOksijen kaynağı yapma\nElektrik kaynağı yapma\nYapıştırma ile birleştirme yapma",
+          "D": "Ulusal ve uluslararası mevzuatlara göre sert lehimleme yapar.\nUlusal ve uluslararası mevzuatlara göre oksijen kaynağı yapar.\nUlusal ve uluslararası mevzuatlara göre elektrik kaynağı yapar.\nUlusal ve uluslararası mevzuatlara göre yapıştırma ile birleştirme yapar."
+        },
+        {
+          "theme": "Uçak Gövde Yapısı",
+          "hours": "35",
+          "E": "Hasarlı bölge ve istasyonları bulma\nİskelet yapılarını oluşturan elemanların yapısal onarımını yapma\nYüzey koruma yöntemleri uygulama\nAyar metotları ile",
+          "D": "Ulusal ve uluslararası mevzuatlara göre hasarlı bölge ve istasyonları tespit eder."
+        },
+        {
+          "theme": "Kanat ve Kuyruk (Empennage) Kısmı",
+          "hours": "15",
+          "E": "Kanat üzerindeki bağlantıların kontrolünü yapma\nUçuş kumanda yüzeylerini sökerek takma\nEmpennage (Uçak kuyruğu) bağlantılarını kontrol etme",
+          "D": "Ulusal ve uluslararası mevzuatlara göre kanat üzerindeki bağlantıları kontrol eder.\nUlusal ve uluslararası mevzuatlara göre uçuş kumanda yüzeylerini sökme takma işlemlerini yapar.\nUlusal ve uluslararası mevzuatlara göre uçak kuyruğu (empennage) bağlantılarını kontrol eder."
+        }
+      ],
+      "hash": "07cd814ee57421f8cee8954eae66413f63ccb393ef6390aeef083b9c8ce91776",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/UÇAK GÖVDE VE YAPILARI ATÖLYESİ 10 (Uçak Bakım).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "1-GAZ TÜRBİNLİ MOTOR SİSTEMLERİ ATÖLYESİ 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/ucak.rar",
+      "units": [
+        {
+          "theme": "Yağlama Sistemi",
+          "hours": "24",
+          "E": "Motor yağları\nYağlama sistemi\nYataklar ve contalar",
+          "D": "Uçak bakım el kitabına (AMM) göre uygun yağı seçerek yağ ikmalini yapar.\nUçak bakım el kitabına (AMM) göre yağlama sisteminin parçalarının bakımını yapar.\nUçak bakım el kitabına (AMM) göre yatakların ve contaların bakım onarımını yapar."
+        },
+        {
+          "theme": "Motor Yakıt Sistemi",
+          "hours": "24",
+          "E": "Güç sistemi kurulumu\nSistemde kullanılan yardımcı elemanların konfigürasyonu\nKaldırma noktalarının ve dreynlerin konfigürasyonu\nMotor ve aksesuar sistemlerinin korunması",
+          "D": "Uçak bakım el kitabına (AMM) göre güç sistemlerini kontrol ederek kurulumunu yapar.\nUçak bakım el kitabına (AMM) göre sistemde kullanılan yardımcı elemanların bakımını ve onarımını yapar.\nUçak bakım el kitabına (AMM) göre motor kaldırma yöntemlerini uygular.\nUçak bakım el kitabına (AMM) göre motor ve aksesuar sistemlerinin koruma işlemlerini yapar."
+        },
+        {
+          "theme": "Hava Sistemi",
+          "hours": "24",
+          "E": "Hava Sistemi",
+          "D": "Hava Sistemi"
+        },
+        {
+          "theme": "İlk Hareket",
+          "hours": "24",
+          "E": "İlk Hareket",
+          "D": "İlk Hareket"
+        },
+        {
+          "theme": "Ateşleme Sistemleri",
+          "hours": "24",
+          "E": "Ateşleme Sistemleri",
+          "D": "Ateşleme Sistemleri"
+        },
+        {
+          "theme": "Güç Artırma Sistemleri",
+          "hours": "18",
+          "E": "Güç Artırma Sistemleri",
+          "D": "Güç Artırma Sistemleri"
+        },
+        {
+          "theme": "Motor Çalıştırma ve Bremze",
+          "hours": "36",
+          "E": "Motor Çalıştırma ve Bremze",
+          "D": "Motor Çalıştırma ve Bremze"
+        },
+        {
+          "theme": "Motor Gösterge Sistemleri",
+          "hours": "18",
+          "E": "Motor Gösterge Sistemleri",
+          "D": "Motor Gösterge Sistemleri"
+        },
+        {
+          "theme": "Motor Yerleşimi ve Koruma",
+          "hours": "24",
+          "E": "Motor Yerleşimi ve Koruma",
+          "D": "Motor Yerleşimi ve Koruma"
+        }
+      ],
+      "hash": "e7bfd601016eb725d0e56acde4aeda1cfe9d9f95e2b72c9dddbda100a01af982",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "3-PERVANE ATÖLYESİ 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/ucak.rar",
+      "units": [
+        {
+          "theme": "Pervane Yapısı",
+          "hours": "36",
+          "E": "Pervane çalışma parametreleri\nPervane bağlantı elemanları\nHız kumanda ve pitch değiştirme sistemleri\nPervanenin senkronizasyon ayarları",
+          "D": "Uçak Bakım El Kitapları’na (AMM) göre pervane çalışma parametrelerini kontrol eder.\nUçak Bakım El Kitapları’na (AMM) göre pervane bağlantı elemanlarını kontrol eder.\nUçak Bakım El Kitapları’na (AMM) göre hız kumanda ve pitch değiştirme sistemlerini kontrol eder.\nUçak Bakım El Kitapları’na (AMM) göre pervanenin senkronizasyon ayarlarını yapar."
+        },
+        {
+          "theme": "Pervane Bakımı",
+          "hours": "36",
+          "E": "Statik ve dinamik balans kontrolleri\nBladetracking kontrolü\nBlade hasarları ve korozyon kontrolleri\nPervane muhafaza işlemleri\nPervanenin çalışması kontrolü",
+          "D": "Uçak Bakım El Kitapları’na (AMM) göre statik ve dinamik balans kontrollerini yapar.\nUçak Bakım El Kitapları’na (AMM) göre blade tracking (pervane iz takibi) kontrolünü yapar.\nUçak Bakım El Kitapları’na (AMM) göre blade"
+        }
+      ],
+      "hash": "cc6495662ab3b6b3c2b2a2910b93b4be6663a3e7bb467d0771f524b2d6b088ff",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "4-UÇAK SİSTEMLERİ ATÖLYESİ 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/ucak.rar",
+      "units": [
+        {
+          "theme": "Pnömatik Sistemler",
+          "hours": "20",
+          "E": "Hava kaynakları\nKlima (İklimlendirme) sistemi\nBasınçlandırma sistemi",
+          "D": "Uçak Bakım El Kitabı ve görsel parça kataloğuna göre hava kaynaklarının bakımını ve onarımını yapar.\nUçak Bakım El Kitabı ve görsel parça kataloğuna göre klima sisteminin bakımını yapar.\nUçak Bakım El Kitabı ve görsel parça kataloğuna göre basınçlandırma sisteminin bakımını yapar."
+        },
+        {
+          "theme": "Hidrolik Sistemler",
+          "hours": "30",
+          "E": "Hidrolik sistemler\nİniş takımları\nTekerlekler ve lastikler\nFrenler, oto frenleme, kayma ve kazıklamayı önleme\nSteering (Dümen) sistemi\nHava yer algılaması ve kuyruk tamponu",
+          "D": "Uçak Bakım El Kitabı ve görsel parça kataloğuna göre hidrolik sistem elemanlarının bakımını yapar.\nUçak Bakım El Kitabı ve görsel parça kataloğuna göre iniş takımlarının bakımını yapar.\nUçak Bakım El Kitabı ve görsel parça kataloğuna göre tekerlekler ve lastiklerin bakımını ve onarımını yapar.\nUçak Bakım El Kitabı ve görsel parça kataloğuna göre frenlerin bakımını ve onarımını yapar.\nUçak Bakım El Kitabı ve görsel parça kataloğuna göre steering sisteminin bakımını yapar.\nUçak Bakım El Kitabı ve görsel parça kataloğuna göre hava-yer algılayıcı sistemin bakımını yaparak test eder."
+        },
+        {
+          "theme": "Aletler ve Aviyonik Sistemler",
+          "hours": "15",
+          "E": "Alet sistemleri\nUçak Aviyonik sistemleri",
+          "D": "Uçak Bakım El Kitabı ve görsel parça kataloğuna göre alet sistemleri göstergelerinin bakımını ve onarımını yapar.\nUçak Bakım El Kitabı ve görsel parça kataloğuna göre aviyonik sistemleri test eder."
+        },
+        {
+          "theme": "Yangından Koruma Sistemleri",
+          "hours": "15",
+          "E": "Yangın, duman algılama ve uyarı sistemleri\nYangın söndürme sistemleri",
+          "D": "Uçak Bakım El Kitabı ve görsel parça kataloğuna göre yangın algılama ve uyarı sistemlerini test eder.\nUçak Bakım El Kitabı ve görsel parça kataloğuna göre yangın söndürme sistemi testlerini yapar."
+        },
+        {
+          "theme": "Oksijen Sistemi",
+          "hours": "15",
+          "E": "Oksijen sistemi, depolanması ve emniyet tedbirleri\nUçuş ekibi oksijen sistemi yerleşimi\nYolcu oksijen sistemi yerleşimi\nTaşınabilir oksijen sistemi",
+          "D": "Uçak Bakım El Kitabı ve görsel parça kataloğuna göre oksijen sisteminde çalışırken gerekli iş sağlığı ve güvenliği tedbirlerini alır.\nUçak Bakım El Kitabı ve görsel parça kataloğuna göre uçuş ekibi oksijen sisteminin bakımını ve onarımını yapar.\nUçak Bakım El Kitabı ve görsel parça kataloğuna göre yolcu oksijen sisteminin bakımını ve onarımını yapar."
+        },
+        {
+          "theme": "Buzlanmayı Önleme ve Yağmurdan Koruma Sistemleri",
+          "hours": "15",
+          "E": "Buzlanmayı önleme sistemi\nBuz temizleme tipleri (De-icing)\nYağıştan korunma sistemi",
+          "D": "Uçak Bakım El Kitabı ve görsel parça kataloğuna göre buz önleme sistemi komponentlerinin bakımını yapar.\nUçak Bakım El Kitabı ve görsel parça kataloğuna göre buz önleme yöntemlerinin uçak üzerinde uygulamasını yapar.\nUçak Bakım El Kitabı ve görsel parça kataloğuna göre yağıştan korunma sisteminin bakımını yapar."
+        },
+        {
+          "theme": "Su ve Atık Su Sistemleri",
+          "hours": "15",
+          "E": "Su sistemi\nAtık su sistemi",
+          "D": "Uçak Bakım El Kitabı ve görsel parça kataloğuna göre su sisteminin servis işlemlerini yapar.\nUçak Bakım El Kitabı ve görsel parça kataloğuna göre atık su sisteminin servis işlemlerini yapar."
+        },
+        {
+          "theme": "Mefruşat ve Ekipman",
+          "hours": "30",
+          "E": "Emergency (Acil durum) ekipman gereksinimleri\nEkipman yerleşimi ve kabin mefruşat yerleşimi\nHava merdivenleri\nKabin eğlendirme ekipmanı\nMutfak (Galley) yerleşimi\nKargo taşıma (Handling) ve muhafaza ekipmanı",
+          "D": "Uçak Bakım El Kitabı ve görsel parça kataloğuna göre acil durum donanımlarının kontrolünü yapar.\nUçak Bakım El Kitabı ve görsel parça kataloğuna göre kabin içi donanım ve mefruşatlarının yerleşim kontrollerini yapar.\nUçak Bakım El Kitabı ve görsel parça kataloğuna göre hava merdivenlerinin kontrolünü yapar.\nUçak Bakım El Kitabı ve görsel parça kataloğuna göre kabin eğlendirme ekipmanlarını test eder.\nUçak Bakım El Kitabı ve görsel parça kataloğuna göre galley yerleşimlerini kontrol eder.\nUçak Bakım El Kitabı ve görsel parça kataloğuna göre kargo taşıma ve muhafaza ekipmanlarının bakım onarımını yapar."
+        },
+        {
+          "theme": "Uçak Yakıt Sistemi",
+          "hours": "25",
+          "E": "Alçak basınç yakıt sisteminin (uçak yakıt sistemi)yapısı\nUçak yakıt sistemi işlemleri ve bakımı",
+          "D": "Uçak Bakım El Kitabı ve görsel parça kataloğuna göre alçak basınç yakıt sistemi ekipmanlarının yerleşimini kavrar.\nUçak Bakım El Kitabı ve görsel parça kataloğuna göre uçak yakıt sistemi parçalarının bakımını ve onarımını yapar."
+        }
+      ],
+      "hash": "883780ba8bc53591a5f7e6294a061c5a9434e33e72857267edb2b153fbf7f599",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "5-HAVA ARACI AERODİNAMİĞİ 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/ucak.rar",
+      "units": [
+        {
+          "theme": "Aerodinamik Hesaplamalar",
+          "hours": "24",
+          "E": "ISA birimlerini kullanarak aerodinamik hesaplamalar\nAkışkanlar dinamiği ile ilgili hesaplamalar\nAerodinamik terimler için rüzgâr tüneli deneyleri",
+          "D": "ISA birimlerini kullanarak aerodinamik hesaplamalar yapar.\nAkışkanlar dinamiği ile ilgili hesaplamaları yapar.\nAerodinamik terimlerle ilgili rüzgâr tüneli deneyleri yapar."
+        },
+        {
+          "theme": "Uçuş Teorisi Hesaplamaları",
+          "hours": "24",
+          "E": "Uçağa etki eden kuvvetleri hesaplama.\nStabilite hesapları\nYüksek hız uçuşlarının hesaplamaları",
+          "D": "Uçağa etki eden kuvvetleri hesaplar.\nStabilite hesaplarını yapar.\nYüksek hız uçuşlarının hesaplamalarını yapar."
+        },
+        {
+          "theme": "Uçuş Kumandaları ve Kontrol Sistemleri Bakımı",
+          "hours": "24",
+          "E": "Uçuş kumanda yüzeylerinin bakımı\nUçuş kumandaları kontrol sistemlerinin bakımı ve onarımı\nÇevresel etkileri giderici sistemlerin bakım ayarları",
+          "D": "Uçuş kumanda yüzeylerinin bakımını yapar.\nUçuş kumandaları kontrol sistemlerinin bakımını ve onarımını yapar.\nÇevresel etkileri giderici sistemlerin bakımını ayarlarını yapar."
+        }
+      ],
+      "hash": "ba0e13f1c705974b4b26c858ce1baf0b9b7c4ba7f153e6a5d292a3aa541de11e",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "AVİYONİK SİSTEMLER ATÖLYESİ 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/ucak.rar",
+      "units": [
+        {
+          "theme": "Otomatik Uçuş Sistemi",
+          "hours": "42",
+          "E": "Otomatik uçuş kumandalarını test etme\nKontrol sinyallerinin işlenmesini test etme\nÇalışma modlarını test etme\nYaw damperleri çalıştırma\nHelikopterde stabilite artırıcı sistemin bakımı\nOtomatik trim kontrol ayarı\nOto pilot navigasyon sistemlerinin çalışması\nOtomatik gaz sisteminin bakımı\nOtomatik iniş sisteminin bakım onarımı",
+          "D": "İş sağlığı ve güvenliği önlemlerini alarak ilgili doküman ve referanslara göre otomatik uçuş kumandalarını test eder.\nİş sağlığı ve güvenliği önlemlerini alarak ilgili doküman ve referanslara göre kontrol sinyallerinin işlenmesini test eder.\nİş sağlığı ve güvenliği önlemlerini alarak ilgili doküman ve referanslara göre çalışma modlarını test eder.\nİş sağlığı ve güvenliği önlemlerini alarak ilgili doküman ve referanslara göre yaw damperleri çalıştırır.\nİş sağlığı ve güvenliği önlemlerini alarak ilgili doküman ve referanslara göre helikopterde stabilite artırıcı sistemin bakımını yapar.\nİş sağlığı ve güvenliği önlemlerini alarak ilgili doküman ve referanslara göre otomatik trim kontrol ayarını yapar.\nİş sağlığı ve güvenliği önlemlerini alarak ilgili doküman ve referanslara göre oto pilot navigasyon sistemlerini çalıştırır.\nİş sağlığı ve güvenliği önlemlerini alarak ilgili doküman ve referanslara göre otomatik gaz sisteminin bakımını yapar.\nİş sağlığı ve güvenliği önlemlerini alarak ilgili doküman ve referanslara göre otomatik iniş sisteminin bakım onarımını yapar."
+        },
+        {
+          "theme": "Temel Alet Sistemleri",
+          "hours": "42",
+          "E": "Bakım işlemi yapılan Pitot- statik sistemleri test etme\nBakımı yapılan hava veri bilgisayarını test etme\nBakımı yapılan aletli pnömatik sistemi test etme\nBakımı yapılan direkt okumalı basınç ve sıcaklık göstergelerini test etme\nIsı gösterge sistemlerinin bakımı\nYakıt miktar göstergelerinin bakımı",
+          "D": "İş sağlığı ve güvenliği önlemlerini alarak ilgili doküman ve referanslara göre bakım işlemi yapılan pitot-statik sistemleri test eder.\nİş sağlığı ve güvenliği önlemlerini alarak ilgili doküman ve referanslara göre bakımı yapılan hava veri bilgisayarını test eder.\nİş sağlığı ve güvenliği önlemlerini alarak ilgili doküman ve referanslara göre bakımı yapılan aletli pnömatik sistemi test eder.\nİş sağlığı ve güvenliği önlemlerini alarak ilgili doküman ve referanslara göre bakımı yapılan direkt okumalı basınç ve sıcaklık göstergelerini test eder.\nİş sağlığı ve güvenliği önlemlerini alarak ilgili doküman ve referanslara göre ısı gösterge sistemlerinin bakımını yapar.\nİş sağlığı ve güvenliği önlemlerini alarak ilgili doküman ve referanslara göre yakıt miktar göstergelerinin bakımını yapar."
+        },
+        {
+          "theme": "İleri Alet Sistemleri",
+          "hours": "42",
+          "E": "Jiroskopik aletlerin bakımı\nGPWS sistemin bakımı\nPusula sisteminin bakımı\nFDR ve CVR sisteminin bakım testi\nElektronik uçuş gösterge sistemlerinin bakım testi\nAletli uyarı sistemlerinin bakımı",
+          "D": "İş sağlığı ve güvenliği önlemlerini alarak ilgili doküman ve referanslara göre cayroskopik aletlerin bakımını yapar.\nİş sağlığı ve güvenliği önlemlerini alarak ilgili doküman ve referanslara göre GPWS sistemin bakımını yapar."
+        },
+        {
+          "theme": "Komünikasyon Sistemleri",
+          "hours": "24",
+          "E": "Radyo dalgalarının yayılımı\nAntenlerin bakımı\nTransmisyon hatları\nAlıcı ve vericiler\nVHF komünikasyon sisteminin bakım onarımı\nHF komünikasyon sisteminin bakım onarımı\nAudio sistemlerinin bakım testi\nEmergency locator transmitterin bakımı\nCochpit ses kaydedicisinin bakımı",
+          "D": "İş sağlığı ve güvenliği önlemlerini alarak ilgili doküman ve referanslara göre radyo dalgalarının yayılımını açıklar.\nİş sağlığı ve güvenliği önlemlerini alarak ilgili doküman ve referanslara göre antenlerin bakımını yapar.\nİş sağlığı ve güvenliği önlemlerini alarak ilgili doküman ve referanslara göre transmisyon hatlarını açıklar.\nİş sağlığı ve güvenliği önlemlerini alarak ilgili doküman ve referanslara göre alıcı ve vericileri çalıştırır."
+        },
+        {
+          "theme": "Temel Navigasyon Sistemleri",
+          "hours": "24",
+          "E": "VOR sisteminin bakımı\nADF sisteminin bakımı\nILS sisteminin bakımı\nMLS sisteminin bakımı\nFDR sisteminin bakımı\nDME sisteminin bakımı\nVLF ve hiperbolik navigasyon sisteminin test işlemleri",
+          "D": "İş sağlığı ve güvenliği önlemlerini alarak ilgili doküman ve referanslara göre VOR sisteminin bakımını yapar.\nİş sağlığı ve güvenliği önlemlerini alarak ilgili doküman ve referanslara göre ADF sisteminin bakımını yapar.\nİş sağlığı ve güvenliği önlemlerini alarak ilgili doküman ve referanslara göre ILS sisteminin bakımını yapar."
+        },
+        {
+          "theme": "İleri Navigasyon Sistemleri",
+          "hours": "42",
+          "E": "FMS sisteminin bakımı\nGPS sisteminin bakım testi\nGNSS sisteminin bakımı\nINS sisteminin bakımı\nATC transponder sisteminin bakımı\nİkincil gözetim radar sisteminin bakımı\nHava korunma radar sisteminin bakımı\nRadyo altimetre bakım testi\nARINC sistemini test etme",
+          "D": "İş sağlığı ve güvenliği önlemlerini alarak ilgili doküman ve referanslara göre FMS sisteminin bakımını yapar.\nİş sağlığı ve güvenliği önlemlerini alarak ilgili doküman ve referanslara göre GPS sisteminin bakımını ve testini yapar.\nİş sağlığı ve güvenliği önlemlerini alarak ilgili doküman ve referanslara göre GNSS sisteminin bakımını yapar.\nİş sağlığı ve güvenliği önlemlerini alarak ilgili doküman ve referanslara göre INS sisteminin bakımını yapar."
+        }
+      ],
+      "hash": "9c524e200c509c831412f072ef3b339cd38d40c9e9d4257d9ae4d1ff6c80a858",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "İLERİ DİJİTAL TEKNİKLERİ ATÖLYESİ 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/ucak.rar",
+      "units": [
+        {
+          "theme": "Lojik Devre Dizaynı",
+          "hours": "36",
+          "E": "Boolean kuralları ile işlem sadeleştirme\nKarnaugh haritaları ile lojik ifadeleri sadeleştirme\nLojik diyagram tasarımı\nAritmetik devreleri tasarlama\nUçak sistemlerinde kullanılan lojik şemaları okuma",
+          "D": "Boolean kuralları ile işlem sadeleştirmesini kurallarına göre hatasız olarak yapar.\nKarnaugh haritaları ile lojik ifadeleri hatasız olarak sadeleştirir.\nLojik diyagram tasarımını tekniğine uygun olarak yapar.\nAritmetik devreleri tekniğine uygun şekilde tasarlayarak yapar.\nUçak sistemlerinde kullanılan lojik şemaları hatasız olarak okur."
+        },
+        {
+          "theme": "Bilişimsel Devreler",
+          "hours": "36",
+          "E": "Kod çevirici devreler\nKodlayıcı devreler\nKod çözücü devreler\nEntegrasyon büyüklüğüne göre entegre devreleri sınıflandırma\nÇoğullayıcı devreler\nDemultiplexer devreler",
+          "D": "Kod çevirici devreleri tekniğine uygun yapar.\nKodlayıcı devreleri tekniğine uygun yapar.\nKod çözücü devreleri tekniğine uygun yapar.\nEntegrasyon büyüklüğüne bağlı devreleri hatasız yapar.\nMultiplexer devrelerini hatasız olarak yapar."
+        },
+        {
+          "theme": "Sayıcılar ve Kaydediciler",
+          "hours": "18",
+          "E": "Flip-flop yapma\nSayıcı tasarlama\nBilginin depolanması ve transfer edilmesi yöntemleri",
+          "D": "Tekniğine uygun olarak flip-flop yapar.\nTekniğine uygun olarak sayıcı tasarlar.\nBilginin depolanması ve transfer edilmesi yöntemlerini kurallarına göre uygular."
+        },
+        {
+          "theme": "Mikroişlemciler",
+          "hours": "18",
+          "E": "Mikroişlemciyi çalıştırma\nMikroişlemci programlayarak sistemin kontrolü",
+          "D": "Mikroişlemciyi tekniğine uygun olarak çalıştırır.\nMikroişlemciyi hatasız programlayarak sistemi kontrol eder."
+        }
+      ],
+      "hash": "655aafb9d0933a6c6e1965e136597d2c14575fde514d540785346a20ec5d9d6b",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "İTME KUVVETİ ATÖLYESİ 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/ucak.rar",
+      "units": [
+        {
+          "theme": "Termodinamik Hesaplamalar",
+          "hours": "30",
+          "E": "Termodinamik birim hesaplamaları\nTermodinamik kanun hesaplamaları\nİdeal gaz kanunu hesaplamaları\nSoğutucular ve ısı pompaları hesaplamaları\nBuharlaşma hesaplamaları",
+          "D": "Termodinamik birim hesaplamalarını yapar.\nTermodinamik kanun hesaplamalarını yapar.\nTermodinamik kanunlarına uygun olarak ideal gaz kanunu hesaplamalarını yapar.\nTermodinamik kanunlarına uygun olarak soğutucular ve ısı pompaları hesaplamalarını yapar.\nTermodinamik kanunlarına uygun olarak buharlaşma hesaplamalarını yapar."
+        },
+        {
+          "theme": "Motor Gösterge Sistemleri",
+          "hours": "18",
+          "E": "Motor bölgesel sıcaklıkları ve basınçları\nMotor hızı ve torku",
+          "D": "Uçak bakım el kitabına (AMM) göre motor bölgesel sıcaklık ve basınç sistemi göstergelerinin bakım onarımını yapar.\nUçak bakım el kitabına (AMM) göre motor hız ve tork sistemi göstergelerinin bakım onarımını yapar."
+        },
+        {
+          "theme": "Uçak Motorları",
+          "hours": "60",
+          "E": "Uçak motoru çeşitleri\nElektronik motor kontrolü ve yakıt ölçüm sistemleri (FADEC)\nMotor çalıştırma/başlatma ve ateşleme sistemleri",
+          "D": "Uçak motoru çeşitlerinin yapısal düzenlemelerini ve çalışma prensiplerini kavrar.\nUçak bakım el kitabına (AMM) göre FADEC sisteminin bakımını ve onarımını yapar.\nUçak bakım el kitabına (AMM) göre uçak motorunu çalıştırarak motor çalışma parametrelerini test eder."
+        }
+      ],
+      "hash": "b540abd3255176e0833d672857fc0f1e7badbd4141bceddc4f09e4a168d389a7",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "MEKANİK SİSTEM UYGULAMALARI ATÖLYESİ 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/ucak.rar",
+      "units": [
+        {
+          "theme": "Temel Uçak Sistemleri",
+          "hours": "60",
+          "E": "Pnömatik sistem\nKlima ve basınçlandırma sistemi\nDonanımlar ve mefruşat\nYangın koruma sistemi\nUçak yakıt sistemleri\nHidrolik sistemler\nBuzlanmayı önleme ve yağmurdan koruma sistemleri\nOksijen sistemi\nSu ve atık su sistemi",
+          "D": "İş sağlığı ve güvenliği tedbirlerini alarak Uçak bakım el kitabına (AMM) göre pnömatik sistemin kontrolünü yapar.\nİş sağlığı ve güvenliği tedbirlerini alarak Uçak bakım el kitabına (AMM) göre klima ve basınçlandırma sisteminin kontrolünü yapar.\nİş sağlığı ve güvenliği tedbirlerini alarak Uçak bakım el kitabına (AMM) göre ekipman ve mefruşatların kontrolünü yapar.\nİş sağlığı ve güvenliği tedbirlerini alarak Uçak bakım el kitabına (AMM) göre yangından koruma sisteminin kontrolünü yapar.\nİş sağlığı ve güvenliği tedbirlerini alarak Uçak bakım el kitabına (AMM) göre uçak yakıt sisteminin kontrolünü yapar."
+        },
+        {
+          "theme": "Motorun Toplanması",
+          "hours": "26",
+          "E": "Motor yerleşimi\nMotor depolama ve korunması\nMotor monitoring (izleme) ve yerde çalıştırma",
+          "D": "İş sağlığı ve güvenliği tedbirlerini alarak Uçak bakım el kitabına (AMM) göre motor bağlantı elemanlarını ve komponentlerini söküp takar.\nİş sağlığı ve güvenliği tedbirlerini alarak Uçak bakım el kitabına (AMM) göre motor ve motor sistemlerinin kontrolünü yapar.\nİş sağlığı ve güvenliği tedbirlerini alarak Uçak bakım el kitabına (AMM) göre motor monitoring değerlerini test eder."
+        },
+        {
+          "theme": "Temel Pervane",
+          "hours": "22",
+          "E": "Uçak pervaneleri\nPervane yapısı\nPervane ‘’Pitch’’ kumandası\nDöner kanat aerodinamiği",
+          "D": "İş sağlığı ve güvenliği tedbirlerini alarak Uçak Bakım El Kitabı’na (AMM) göre uçak pervane terimlerini kavrar.\nİş sağlığı ve güvenliği tedbirlerini alarak Uçak Bakım El Kitabı’na (AMM) göre pervane yapısını kavrar."
+        }
+      ],
+      "hash": "0d7cdadaaf22d2c2a85b885c4b4fd146d8403b089d5da4fb264978643aa95a1c",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "1- UÇAK MALZEME VE DONANIM ATÖLYESİ 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/ucak.rar",
+      "units": [
+        {
+          "theme": "Uçak Malzemeleri",
+          "hours": "30",
+          "E": "Malzeme seçimi\nDemir cinsi malzemelerde ısıl işlemleri\nDemir cinsi olmayan malzemelerde ısıl işlemler",
+          "D": "İş sağlığı ve güvenliği tedbirlerini alarak ulusal ve uluslararası mevzuatlara göre madensel malzemeler üzerinde ısıl işlem ve mekanik testleri yapar.\nİş sağlığı ve güvenliği tedbirlerini alarak ulusal ve uluslararası mevzuatlara göre demir cinsi malzemelerde ısıl işlemler yapar.\nİş sağlığı ve güvenliği tedbirlerini alarak ulusal ve uluslararası mevzuatlara göre demir cinsi olmayan malzemelerde ısıl işlemleri yapar."
+        },
+        {
+          "theme": "Korozyon",
+          "hours": "25",
+          "E": "Korozyonu değerlendirme\nKorozyonu temizleme\nKorozyonu önleme",
+          "D": "Ulusal ve uluslararası mevzuatlara göre korozyonu değerlendirme işlemini yapar.\nİş sağlığı ve güvenliği tedbirlerini alarak ulusal ve uluslararası mevzuatlara göre korozyonu temizleme işlemini yapar.\nİş sağlığı ve güvenliği tedbirlerini alarak ulusal ve uluslararası mevzuatlara göre korozyonu önleme işlemlerini yapar."
+        },
+        {
+          "theme": "Tahribatsız Muayene",
+          "hours": "35",
+          "E": "Tahribatsız muayene tanımlarını kavrama\nMalzeme üzerindeki süreksizlikleri penetrant kontrolü ile tespit etme\nMalzeme üzerindeki süreksizlikleri manyetik parçacık kontrolü ile tespit etme\nMalzeme üzerindeki süreksizlikleri eddy current yöntemi ile tespit etme\nMalzeme üzerindeki süreksizlikleri ultrasonik kontrol ile tespit etme\nMalzeme üzerindeki süreksizlikleri radyoaktif kontrol ile tespit etme",
+          "D": "Ulusal ve uluslararası mevzuatlara göre tahribatsız muayene tanımlarını açıklar.\nİş sağlığı ve güvenliği tedbirlerini alarak ulusal ve uluslararası mevzuatlara göre malzeme üzerindeki süreksizlikleri penetrant yöntemi ile tespit eder.\nUlusal ve uluslararası mevzuatlara göre malzeme üzerindeki süreksizlikleri manyetik parçacık yöntemi ile tespit eder.\nUlusal ve uluslararası mevzuatlara göre malzeme üzerindeki süreksizlikleri eddy current yöntemi ile tespit eder.\nUlusal ve uluslararası mevzuatlara göre malzeme üzerindeki süreksizlikleri ultrasonik kontrol yöntemi ile tespit eder."
+        },
+        {
+          "theme": "Sökülebilir Bağlantılar",
+          "hours": "50",
+          "E": "Uçak vidalarını sökerek kontrol etme\nCıvata ve somunları kontrol etme\nKilitleme tertibatlarını sökerek kontrol etme",
+          "D": "Ulusal ve uluslararası mevzuatlara göre uçak vidalarını sökerek kontrol eder.\nUlusal ve uluslararası mevzuatlara göre cıvata ve somunları kontrol eder.\nUlusal ve uluslararası mevzuatlara göre kilitleme tertibatlarını sökerek kontrol eder."
+        },
+        {
+          "theme": "Hareket İletim Elemanları",
+          "hours": "40",
+          "E": "Yayları test etme\nYatakların bakım onarımını yapma\nTransmisyonların bakım onarımını yapma\nBoru ve bağlantılarının bakım onarımını yapma\nKumanda kablolarının bakım onarımını yapma",
+          "D": "İş sağlığı ve güvenliği tedbirlerini alarak ulusal ve uluslararası mevzuatlara göre yayların testini yapar.\nİş sağlığı ve güvenliği tedbirlerini alarak ulusal ve uluslararası mevzuatlara göre yatakların bakımını ve onarımını yapar.\nİş sağlığı ve güvenliği tedbirlerini alarak ulusal ve uluslararası mevzuatlara göre transmisyonların bakımını ve onarımını yapar.\nİş sağlığı ve güvenliği tedbirlerini alarak ulusal ve uluslararası mevzuatlara göre boru ve bağlantılarının bakımını ve onarımını yapar.\nİş sağlığı ve güvenliği tedbirlerini alarak ulusal ve uluslararası mevzuatlara göre kumanda kablolarının bakımını ve onarımını yapar."
+        }
+      ],
+      "hash": "6e471a3e2ba9f6a7ac129ec529275f1767182c7ef863d1972643c96f19e156ab",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "2- ELEKTRİK DEVRE ANALİZİ ATÖLYESİ 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/ucak.rar",
+      "units": [
+        {
+          "theme": "Çeşitli Yöntemlerle Elde Edilen Elektriği Test Etme",
+          "hours": "8",
+          "E": "Emniyet tedbirlerini alma\nElektron dağılımlarını hesaplama\nStatik yük hesabı yapma\nÇeşitli yöntemlerle elektrik elde etme\nPil bağlantılarını yapma",
+          "D": "İş sağlığı ve güvenliği önlemlerini alır.\nUygun formül ve ifadeleri kullanarak elektron dağılımlarını hesaplar.\nUygun formül ve ifadeleri kullanarak statik yük hesaplarını yapar.\nİş sağlığı ve güvenliği tedbirlerini alarak çeşitli yöntemlerle elektrik elde eder."
+        },
+        {
+          "theme": "Elektriksel Büyüklükleri Ölçme",
+          "hours": "20",
+          "E": "Ampermetre ile akım ölçme\nVoltmetre ile gerilim ölçme\nOhmmetre ile direnç ölçme\nAvometre ile akım-gerilim- direnç ölme\nGüç ve iş ölçümlerini yapma",
+          "D": "İş sağlığı ve güvenliği tedbirlerini alarak ampermetre ile akım ölçer.\nİş sağlığı ve güvenliği tedbirlerini alarak voltmetre ile gerilim ölçer.\nİş sağlığı ve güvenliği tedbirlerini alarak ohmmetre ile direnç ölçer.\nİş sağlığı ve güvenliği tedbirlerini alarak avometre ile akım- gerilim- direnç ölçer.\nİş sağlığı ve güvenliği tedbirlerini alarak güç ve iş ölçümlerini yapar."
+        },
+        {
+          "theme": "Dirençli Devrelerde Elektrik Kanunları",
+          "hours": "28",
+          "E": "Direnç renk tablosunu doğru kullanarak direnç değeri okuma\nDirençleri bağlama\nPotansiyometre ve reosta bağlantılarını yapma\nWheastone köprüsü bağlantısını yapma\nOhm kanunu hesaplamalarını yapma\nKirşof kanunları hesaplamalarını yapma",
+          "D": "Direnç renk tablosunu doğru kullanarak direnç değeri okur.\nİş sağlığı ve güvenliği tedbirlerini alarak dirençleri bağlar.\nİş sağlığı ve güvenliği tedbirlerini alarak potansiyometre ve reosta bağlantılarını yapar.\nİş sağlığı ve güvenliği tedbirlerini alarak wheastone köprüsü bağlantısını yapar.\nFormülleri doğru kullanarak Ohm kanunu hesaplamalarını yapar."
+        },
+        {
+          "theme": "Kondansatörler",
+          "hours": "16",
+          "E": "Uygun kablo seçme\nSıkıştırılmış ve bükülmüş yerleri test etme\nPin sökme takma işlemini yapma\nSüreklilik, yalıtım ve bağlama (bonding) tekniklerini uygulayarak kabloları test etme\nElektrik hatlarında koruma tekniklerini uygulama",
+          "D": "İlgili prosedür sayfalarına göre kablo seçer.\nİlgili prosedür sayfalarına göre sıkıştırılmış ve bükülmüş yerleri test eder.\nİlgili prosedür sayfalarına göre pin sökme takma işlemlerini yapar.\nİlgili prosedür sayfalarına göre süreklilik, yalıtım ve bağlama (bonding) tekniklerini uygulayarak kabloları test eder.\nİş sağlığı ve güvenliği tedbirlerini alarak elektrik hatlarında koruma tekniklerini uygular."
+        },
+        {
+          "theme": "Kablo ve Konnektör Bağlantıları ve Test Etme",
+          "hours": "20",
+          "E": "Zayıf akım devrelerini kurma\nAydınlatma devrelerini kurma\nUçaktaki harici ve dâhili lamba bağlantılarını yapma, lamba-flament değişimlerini yapma ve arızalarını giderme",
+          "D": "İş sağlığı ve güvenliği tedbirlerini alarak zayıf akım devrelerini kurar.\nİş sağlığı ve güvenliği tedbirlerini alarak aydınlatma devrelerini kurar.\nUçaktaki harici ve dâhili lamba bağlantılarını yapıp, lamba-flament değişimlerini yapar arızalarını giderir."
+        },
+        {
+          "theme": "Aydınlatma Bağlantıları ve Arıza Giderme",
+          "hours": "12",
+          "E": "Test edilen diyotları devreye bağlama\nTest edilen transistörleri devreye bağlama\nÇeşitli entegre devreleri çalıştırma",
+          "D": "İş sağlığı ve güvenliği tedbirlerini alarak test edilen diyotları devreye bağlar.\nİş sağlığı ve güvenliği tedbirlerini alarak test edilen transistörleri devreye bağlar.\nİş sağlığı ve güvenliği tedbirlerini alarak çeşitli entegre devrelerini çalıştırır."
+        },
+        {
+          "theme": "Yarı İletkenleri",
+          "hours": "20",
+          "E": "Lehim teli seçme\nHavya ve havya ucu seçme\nLehimleme ve lehim sökme işlemlerini yapma\nBaskı devre çıkarma",
+          "D": "İlgili prosedür sayfalarına göre lehim teli seçer.\nİlgili prosedür sayfalarına göre havya ve havya ucu seçer.\nİş sağlığı ve güvenliği tedbirlerini alarak lehimleme ve lehim sökme işlemlerini yapar.\nİş sağlığı ve güvenliği tedbirlerini alarak baskı devre çıkarır."
+        },
+        {
+          "theme": "Nitelikli Lehim Yapma ve Baskı Devre Hazırlama",
+          "hours": "20",
+          "E": "Nitelikli Lehim Yapma ve Baskı Devre Hazırlama",
+          "D": "Nitelikli Lehim Yapma ve Baskı Devre Hazırlama"
+        }
+      ],
+      "hash": "cd849d9179d751d28bcb0769779b6e0e85149eb26c66da4364f91eb0e5e614b1",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    }
+  ]
+}
