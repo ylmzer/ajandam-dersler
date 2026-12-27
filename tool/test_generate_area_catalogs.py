@@ -263,6 +263,43 @@ class GenerateAreaCatalogsTest(unittest.TestCase):
         self.assertIn("weights", u)
         self.assertEqual(len(u["weights"].split(",")), len(e_lines))
 
+    def test_shard_and_rebuild_index_only(self) -> None:
+        all_areas = sorted(gen.load_area_courses().keys())
+        shards = [gen.apply_shard(all_areas, f"{i}/4") for i in range(4)]
+        combined = [a for s in shards for a in s]
+        self.assertEqual(len(combined), 61)
+        self.assertEqual(len(set(combined)), 61)
+        with self.assertRaises(ValueError):
+            gen.apply_shard(all_areas, "4/4")
+
+        sample_course = {
+            "name": "DENEME 10",
+            "model": "classic",
+            "source": "https://meslek.meb.gov.tr/upload/dbf10/adalet.rar",
+            "units": [{"theme": "Ünite 1", "hours": "10", "E": "Konu", "D": "Açıklar"}],
+            "hash": SAMPLE_HASH,
+            "formDate": "10.07.2025",
+            "grade": "10",
+            "schoolType": "MTAL",
+            "year": "2026-2027",
+            "revision": 1,
+        }
+        with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp)
+            (out / "areas").mkdir(parents=True)
+            (out / "muhasebe.json").write_text(
+                json.dumps({"schema": 1, "version": 1, "area": "Muhasebe ve Finansman", "courses": [sample_course]}),
+                encoding="utf-8",
+            )
+            (out / "areas" / "adalet.json").write_text(
+                json.dumps({"schema": 1, "version": 2, "area": "Adalet", "courses": [sample_course]}),
+                encoding="utf-8",
+            )
+            idx = gen.rebuild_index_from_dir(out)
+            self.assertEqual([a["slug"] for a in idx["areas"]], ["adalet", "muhasebe-ve-finansman"])
+            self.assertEqual(idx["areas"][0]["version"], 2)
+            self.assertEqual(idx["areas"][1]["file"], "muhasebe.json")
+
 
 if __name__ == "__main__":
     unittest.main()

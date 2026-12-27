@@ -8,6 +8,11 @@ on:
         required: true
         default: 'all'
         type: string
+      exclude_areas:
+        description: 'Comma-separated areas to skip'
+        required: false
+        default: 'Pazarlama ve Perakende'
+        type: string
       version:
         description: 'Catalog version number to publish'
         required: true
@@ -29,46 +34,53 @@ on:
         default: true
         type: boolean
       workers:
-        description: 'Parallel worker count'
+        description: 'Parallel worker count per shard'
         required: false
         default: '4'
         type: string
 
-permissions:
-  contents: write
-
 jobs:
-  generate:
+  build:
     runs-on: ubuntu-latest
-    timeout-minutes: 180
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3]
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
 
       - name: Set up Python 3.12
+        if: inputs.areas == 'all' || matrix.shard == 0
         uses: actions/setup-python@v5
         with:
           python-version: '3.12'
 
       - name: Install system and Python dependencies
+        if: inputs.areas == 'all' || matrix.shard == 0
         run: |
           sudo apt-get update
           sudo apt-get install -y p7zip-full
           pip install --no-cache-dir pdfplumber
 
       - name: Run generator unit tests
+        if: matrix.shard == 0
         run: python -m unittest tool/test_generate_area_catalogs.py -v
 
-      - name: Generate MEB catalogs
+      - name: Generate MEB catalogs for shard ${{ matrix.shard }}
+        if: inputs.areas == 'all' || matrix.shard == 0
         env:
           INPUT_AREAS: ${{ inputs.areas }}
+          INPUT_EXCLUDE_AREAS: ${{ inputs.exclude_areas }}
           INPUT_VERSION: ${{ inputs.version }}
           INPUT_ENRICH: ${{ inputs.enrich_subtopics }}
           INPUT_NO_PAGES: ${{ inputs.no_pages }}
           INPUT_PRESERVE_MUHASEBE: ${{ inputs.preserve_muhasebe }}
           INPUT_WORKERS: ${{ inputs.workers }}
+          SHARD_INDEX: ${{ matrix.shard }}
         run: |
-          ARGS=(--out . --work-dir /tmp/meb_cache --version "$INPUT_VERSION" --workers "$INPUT_WORKERS")
+          ARGS=(--out ./shard_out --work-dir /tmp/meb_cache --version "$INPUT_VERSION" --workers "$INPUT_WORKERS")
           if [ "$INPUT_ENRICH" = "true" ]; then
             ARGS+=(--enrich-subtopics)
           fi
@@ -78,8 +90,17 @@ jobs:
           if [ "$INPUT_PRESERVE_MUHASEBE" = "true" ]; then
             ARGS+=(--preserve-muhasebe)
           fi
+          if [ -n "$INPUT_EXCLUDE_AREAS" ]; then
+            IFS=',' read -ra EXCL_LIST <<< "$INPUT_EXCLUDE_AREAS"
+            for excl in "${EXCL_LIST[@]}"; do
+              trimmed="$(echo "$excl" | xargs)"
+              if [ -n "$trimmed" ]; then
+                ARGS+=(--exclude-area "$trimmed")
+              fi
+            done
+          fi
           if [ "$INPUT_AREAS" = "all" ] || [ -z "$INPUT_AREAS" ]; then
-            ARGS+=(--all)
+            ARGS+=(--all --shard "${SHARD_INDEX}/4")
           else
             IFS=',' read -ra AREA_LIST <<< "$INPUT_AREAS"
             for area in "${AREA_LIST[@]}"; do
@@ -91,30 +112,42 @@ jobs:
           fi
           python tool/generate_area_catalogs.py "${ARGS[@]}"
 
-      - name: Validate all catalog files against schema
-        run: |
-          python - <<'PY'
-          import json, sys
-          from pathlib import Path
-          sys.path.insert(0, "tool")
-          import generate_area_catalogs as gen
+      - name: Upload shard output artifact
+        if: always() && (inputs.areas == 'all' || matrix.shard == 0)
+        uses: actions/upload-artifact@v4
+        with:
+          name: catalog-shard-${{ matrix.shard }}
+          path: shard_out/areas/*.json
+          if-no-files-found: ignore
 
-          idx = json.loads(Path("index.json").read_text(encoding="utf-8"))
-          errors = []
-          total_courses = 0
-          for entry in idx["areas"]:
-              fp = Path(entry["file"])
-              data = json.loads(fp.read_text(encoding="utf-8"))
-              errs = gen.validate_catalog(data, expected_area=entry["area"])
-              if errs:
-                  errors.append(f"{entry['file']}: {errs}")
-              total_courses += len(data["courses"])
-          print(f"Validated {len(idx['areas'])} area(s), {total_courses} course(s).")
-          if errors:
-              for e in errors:
-                  print("ERROR:", e, file=sys.stderr)
-              sys.exit(1)
-          PY
+  publish:
+    needs: build
+    if: always()
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Download all shard artifacts
+        uses: actions/download-artifact@v4
+        with:
+          pattern: catalog-shard-*
+          merge-multiple: true
+          path: areas
+
+      - name: Preserve muhasebe.json if requested
+        if: inputs.preserve_muhasebe
+        run: git checkout -- muhasebe.json
+
+      - name: Validate all catalogs and rebuild index.json
+        run: python tool/generate_area_catalogs.py --rebuild-index-only --out .
 
       - name: Commit and push updated catalogs
         run: |
@@ -124,6 +157,6 @@ jobs:
           if git diff --staged --quiet; then
             echo "No catalog changes to commit."
           else
-            git commit -m "Update MEB catalogs (v${{ inputs.version }})"
+            git commit -m "Update MEB catalogs (v${{ inputs.version }}) via GitHub Actions"
             git push origin HEAD:main
           fi

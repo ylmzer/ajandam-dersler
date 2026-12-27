@@ -707,7 +707,7 @@ def _parse_classic_rows(
     return name, units, all_unit_bullets
 
 
-def download_book_pdf(book_path: str, cache_dir: Path, timeout: int = 180, retries: int = 3) -> Path:
+def download_book_pdf(book_path: str, cache_dir: Path, timeout: int = 60, retries: int = 2) -> Path:
     cache_dir.mkdir(parents=True, exist_ok=True)
     safe_name = Path(book_path).name
     dest = cache_dir / safe_name
@@ -1197,6 +1197,68 @@ def _fetch_meb_index_cached(
     return html
 
 
+def rebuild_index_from_dir(out_dir: Path) -> dict:
+    """Scan <out>/muhasebe.json and <out>/areas/*.json, validate each, and write a fresh index.json."""
+    now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    entries: dict[str, dict] = {}
+    muhasebe_slug = area_slug(DEFAULT_AREA_NAME)
+    muhasebe_path = out_dir / "muhasebe.json"
+    if muhasebe_path.exists():
+        m_data = json.loads(muhasebe_path.read_text(encoding="utf-8"))
+        errs = validate_catalog(m_data)
+        if errs:
+            raise ValueError(f"Invalid muhasebe.json: {'; '.join(errs)}")
+        entries[muhasebe_slug] = {
+            "area": m_data.get("area") or DEFAULT_AREA_NAME,
+            "slug": muhasebe_slug,
+            "version": int(m_data.get("version") or 1),
+            "courseCount": len(m_data["courses"]),
+            "file": "muhasebe.json",
+            "updatedAt": now_iso,
+        }
+
+    areas_dir = out_dir / "areas"
+    if areas_dir.exists():
+        for area_file in sorted(areas_dir.glob("*.json")):
+            data = json.loads(area_file.read_text(encoding="utf-8"))
+            errs = validate_catalog(data)
+            if errs:
+                raise ValueError(f"Invalid {area_file.name}: {'; '.join(errs)}")
+            slug = area_slug(data["area"])
+            if slug == muhasebe_slug and muhasebe_slug in entries:
+                continue
+            entries[slug] = {
+                "area": data["area"],
+                "slug": slug,
+                "version": int(data["version"]),
+                "courseCount": len(data["courses"]),
+                "file": f"areas/{area_file.name}",
+                "updatedAt": now_iso,
+            }
+
+    index_payload = {
+        "schema": SCHEMA_VERSION,
+        "generatedAt": now_iso,
+        "areas": [entries[k] for k in sorted(entries)],
+    }
+    out_dir.mkdir(parents=True, exist_ok=True)
+    (out_dir / "index.json").write_text(
+        json.dumps(index_payload, ensure_ascii=False, indent=2),
+        encoding="utf-8",
+    )
+    return index_payload
+
+
+def apply_shard(targets: list[str], shard_spec: str) -> list[str]:
+    m = re.fullmatch(r"(\d+)/(\d+)", shard_spec.strip())
+    if not m:
+        raise ValueError(f"Invalid --shard '{shard_spec}', expected format k/n (e.g. 0/4).")
+    k, n = int(m.group(1)), int(m.group(2))
+    if n < 1 or not (0 <= k < n):
+        raise ValueError(f"Invalid --shard '{shard_spec}': require 0 <= k < n and n >= 1.")
+    return [a for i, a in enumerate(sorted(targets)) if i % n == k]
+
+
 def write_catalog_outputs(
     out_dir: Path,
     area_catalogs: list[dict],
@@ -1551,6 +1613,8 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--no-pages", action="store_true", help="Do not emit pages or topicPages fields on units.")
     parser.add_argument("--book-cache-dir", type=Path, default=None, help="Directory for cached textbook PDFs (default: <work-dir>/_books).")
     parser.add_argument("--skip-existing", action="store_true", help="Skip areas whose output JSON already exists.")
+    parser.add_argument("--shard", default=None, help="Process only shard k/n of target areas (0-indexed, e.g. 0/4).")
+    parser.add_argument("--rebuild-index-only", action="store_true", help="Validate existing JSON files under --out and rebuild index.json.")
     parser.add_argument("--workers", type=int, default=4, help="Parallel worker count for multi-area builds (default: 4).")
     parser.add_argument("--dry-run", action="store_true", help="Discover/validate without writing output files.")
     parser.add_argument("--version", type=int, default=1, help="Catalog version integer (default: 1).")
@@ -1567,8 +1631,14 @@ def main(argv: list[str] | None = None) -> int:
             print(f"  {area_slug(name):<42} {name} ({len(unique_courses)} ders)")
         return 0
 
+    if args.rebuild_index_only:
+        idx = rebuild_index_from_dir(args.out)
+        total_courses = sum(e["courseCount"] for e in idx["areas"])
+        print(f"Rebuilt index.json: {len(idx['areas'])} area(s), {total_courses} course(s).", flush=True)
+        return 0
+
     if not args.all and not args.area:
-        parser.error("Specify --list-areas, --all, or at least one --area.")
+        parser.error("Specify --list-areas, --rebuild-index-only, --all, or at least one --area.")
 
     grades = [int(g.strip()) for g in args.grades.split(",") if g.strip()]
     if any(g not in (9, 10, 11, 12) for g in grades):
@@ -1580,6 +1650,12 @@ def main(argv: list[str] | None = None) -> int:
         excluded.add(area_slug(DEFAULT_AREA_NAME))
     if excluded:
         targets = [t for t in targets if area_slug(t) not in excluded]
+    if args.shard:
+        try:
+            targets = apply_shard(targets, args.shard)
+        except ValueError as exc:
+            parser.error(str(exc))
+        print(f"Shard {args.shard}: {len(targets)} target area(s).", flush=True)
     if args.local_dbf_dir is not None and len(targets) != 1:
         parser.error("--local-dbf-dir requires exactly one --area.")
     if args.skip_existing:
