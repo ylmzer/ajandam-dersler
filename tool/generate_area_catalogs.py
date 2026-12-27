@@ -72,8 +72,16 @@ def repo_root() -> Path:
     return Path(__file__).resolve().parents[1]
 
 
-def load_area_courses(path: Path | None = None) -> dict[str, dict[str, list[str]]]:
-    target = path or (repo_root() / "assets" / "area_courses.json")
+def load_area_courses(
+    path: Path | None = None,
+    school_type: str = "MTAL",
+) -> dict[str, dict[str, list[str]]]:
+    if path is not None:
+        target = path
+    elif school_type.upper() == "MESEM":
+        target = repo_root() / "assets" / "mesem_areas.json"
+    else:
+        target = repo_root() / "assets" / "area_courses.json"
     data = json.loads(target.read_text(encoding="utf-8"))
     if not isinstance(data, dict):
         raise ValueError(f"Expected JSON object in {target}")
@@ -138,7 +146,7 @@ def _extract_bold_title(anchor_inner: str) -> str | None:
 def parse_dbf_list_html(html: str, grade: int) -> list[MebLink]:
     """Extract DBF archive/PDF links and update dates from dbflistele.aspx HTML."""
     pattern = re.compile(
-        r'href=["\'](?P<href>(?:https?://[^"\']*?)?/?upload/dbf\d+/[^"\']+\.(?:rar|zip|pdf))["\'][^>]*>(?P<label>.*?)</a>',
+        r'href=["\'](?P<href>(?:https?://[^"\']*?)?/?upload/dbf\d+(?:_mem)?/[^"\']+\.(?:rar|zip|pdf))["\'][^>]*>(?P<label>.*?)</a>',
         re.IGNORECASE | re.DOTALL,
     )
     by_path: dict[str, MebLink] = {}
@@ -1197,44 +1205,66 @@ def _fetch_meb_index_cached(
     return html
 
 
-def rebuild_index_from_dir(out_dir: Path) -> dict:
-    """Scan <out>/muhasebe.json and <out>/areas/*.json, validate each, and write a fresh index.json."""
+def rebuild_index_from_dir(out_dir: Path, school_type: str = "MTAL") -> dict:
+    """Scan catalog files under <out>, validate each, and write index.json or index_mesem.json."""
     now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     entries: dict[str, dict] = {}
-    muhasebe_slug = area_slug(DEFAULT_AREA_NAME)
-    muhasebe_path = out_dir / "muhasebe.json"
-    if muhasebe_path.exists():
-        m_data = json.loads(muhasebe_path.read_text(encoding="utf-8"))
-        errs = validate_catalog(m_data)
-        if errs:
-            raise ValueError(f"Invalid muhasebe.json: {'; '.join(errs)}")
-        entries[muhasebe_slug] = {
-            "area": m_data.get("area") or DEFAULT_AREA_NAME,
-            "slug": muhasebe_slug,
-            "version": int(m_data.get("version") or 1),
-            "courseCount": len(m_data["courses"]),
-            "file": "muhasebe.json",
-            "updatedAt": now_iso,
-        }
+    is_mesem = school_type.upper() == "MESEM"
 
-    areas_dir = out_dir / "areas"
-    if areas_dir.exists():
-        for area_file in sorted(areas_dir.glob("*.json")):
-            data = json.loads(area_file.read_text(encoding="utf-8"))
-            errs = validate_catalog(data)
+    if is_mesem:
+        areas_dir = out_dir / "areas" / "mesem"
+        if areas_dir.exists():
+            for area_file in sorted(areas_dir.glob("*.json")):
+                data = json.loads(area_file.read_text(encoding="utf-8"))
+                errs = validate_catalog(data)
+                if errs:
+                    raise ValueError(f"Invalid mesem/{area_file.name}: {'; '.join(errs)}")
+                slug = area_slug(data["area"])
+                entries[slug] = {
+                    "area": data["area"],
+                    "slug": slug,
+                    "version": int(data["version"]),
+                    "courseCount": len(data["courses"]),
+                    "file": f"areas/mesem/{area_file.name}",
+                    "updatedAt": now_iso,
+                }
+        index_name = "index_mesem.json"
+    else:
+        muhasebe_slug = area_slug(DEFAULT_AREA_NAME)
+        muhasebe_path = out_dir / "muhasebe.json"
+        if muhasebe_path.exists():
+            m_data = json.loads(muhasebe_path.read_text(encoding="utf-8"))
+            errs = validate_catalog(m_data)
             if errs:
-                raise ValueError(f"Invalid {area_file.name}: {'; '.join(errs)}")
-            slug = area_slug(data["area"])
-            if slug == muhasebe_slug and muhasebe_slug in entries:
-                continue
-            entries[slug] = {
-                "area": data["area"],
-                "slug": slug,
-                "version": int(data["version"]),
-                "courseCount": len(data["courses"]),
-                "file": f"areas/{area_file.name}",
+                raise ValueError(f"Invalid muhasebe.json: {'; '.join(errs)}")
+            entries[muhasebe_slug] = {
+                "area": m_data.get("area") or DEFAULT_AREA_NAME,
+                "slug": muhasebe_slug,
+                "version": int(m_data.get("version") or 1),
+                "courseCount": len(m_data["courses"]),
+                "file": "muhasebe.json",
                 "updatedAt": now_iso,
             }
+
+        areas_dir = out_dir / "areas"
+        if areas_dir.exists():
+            for area_file in sorted(areas_dir.glob("*.json")):
+                data = json.loads(area_file.read_text(encoding="utf-8"))
+                errs = validate_catalog(data)
+                if errs:
+                    raise ValueError(f"Invalid {area_file.name}: {'; '.join(errs)}")
+                slug = area_slug(data["area"])
+                if slug == muhasebe_slug and muhasebe_slug in entries:
+                    continue
+                entries[slug] = {
+                    "area": data["area"],
+                    "slug": slug,
+                    "version": int(data["version"]),
+                    "courseCount": len(data["courses"]),
+                    "file": f"areas/{area_file.name}",
+                    "updatedAt": now_iso,
+                }
+        index_name = "index.json"
 
     index_payload = {
         "schema": SCHEMA_VERSION,
@@ -1242,7 +1272,7 @@ def rebuild_index_from_dir(out_dir: Path) -> dict:
         "areas": [entries[k] for k in sorted(entries)],
     }
     out_dir.mkdir(parents=True, exist_ok=True)
-    (out_dir / "index.json").write_text(
+    (out_dir / index_name).write_text(
         json.dumps(index_payload, ensure_ascii=False, indent=2),
         encoding="utf-8",
     )
@@ -1263,10 +1293,13 @@ def write_catalog_outputs(
     out_dir: Path,
     area_catalogs: list[dict],
     dry_run: bool = False,
+    school_type: str = "MTAL",
 ) -> dict:
-    """Write <out>/areas/<slug>.json (+ muhasebe.json) and merge into <out>/index.json."""
+    """Write area catalog JSON files and merge into index.json (or index_mesem.json)."""
     now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-    index_path = out_dir / "index.json"
+    is_mesem = school_type.upper() == "MESEM"
+    index_name = "index_mesem.json" if is_mesem else "index.json"
+    index_path = out_dir / index_name
     existing_entries: dict[str, dict] = {}
     if index_path.exists():
         try:
@@ -1280,7 +1313,7 @@ def write_catalog_outputs(
 
     muhasebe_slug = area_slug(DEFAULT_AREA_NAME)
     muhasebe_path = out_dir / "muhasebe.json"
-    if muhasebe_slug not in existing_entries and muhasebe_path.exists():
+    if not is_mesem and muhasebe_slug not in existing_entries and muhasebe_path.exists():
         try:
             m_data = json.loads(muhasebe_path.read_text(encoding="utf-8"))
             if isinstance(m_data.get("courses"), list) and m_data["courses"]:
@@ -1302,17 +1335,21 @@ def write_catalog_outputs(
                 f"Invalid catalog for '{catalog.get('area')}': " + "; ".join(errors)
             )
         slug = area_slug(catalog["area"])
-        rel_file = (
-            "muhasebe.json"
-            if slug == muhasebe_slug
-            else f"areas/{slug}.json"
-        )
+        if is_mesem:
+            rel_file = f"areas/mesem/{slug}.json"
+            area_path = out_dir / "areas" / "mesem" / f"{slug}.json"
+        else:
+            rel_file = (
+                "muhasebe.json"
+                if slug == muhasebe_slug
+                else f"areas/{slug}.json"
+            )
+            area_path = out_dir / "areas" / f"{slug}.json"
         encoded = json.dumps(catalog, ensure_ascii=False, indent=2)
         if not dry_run:
-            area_path = out_dir / "areas" / f"{slug}.json"
             area_path.parent.mkdir(parents=True, exist_ok=True)
             area_path.write_text(encoded, encoding="utf-8")
-            if slug == muhasebe_slug:
+            if not is_mesem and slug == muhasebe_slug:
                 muhasebe_path.write_text(encoded, encoding="utf-8")
         existing_entries[slug] = {
             "area": catalog["area"],
@@ -1460,10 +1497,11 @@ def build_area_catalog(
         seen_archive_sizes: set[str] = set()
         books_by_grade: dict[int, list[MebLink]] = {}
         if not skip_books:
+            # Textbooks on meslek.meb.gov.tr are indexed under kurum_id=1 for both MTAL and MESEM.
             for g in (9, 10, 11, 12):
                 try:
                     books_by_grade[g] = parse_book_list_html(
-                        _fetch_meb_index_cached("book", g, kurum_id, work_dir), g
+                        _fetch_meb_index_cached("book", g, "1", work_dir), g
                     )
                 except Exception as exc:
                     print(f"  [warn] Could not read book index for grade {g}: {exc}", file=sys.stderr)
@@ -1620,11 +1658,11 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--version", type=int, default=1, help="Catalog version integer (default: 1).")
     args = parser.parse_args(argv)
 
-    area_courses = load_area_courses()
+    area_courses = load_area_courses(school_type=args.school_type)
     all_areas = sorted(area_courses.keys())
 
     if args.list_areas:
-        print(f"Total areas: {len(all_areas)}")
+        print(f"Total {args.school_type} areas: {len(all_areas)}")
         for name in all_areas:
             grades_map = area_courses[name]
             unique_courses = {c for lst in grades_map.values() for c in lst}
@@ -1632,9 +1670,10 @@ def main(argv: list[str] | None = None) -> int:
         return 0
 
     if args.rebuild_index_only:
-        idx = rebuild_index_from_dir(args.out)
+        idx = rebuild_index_from_dir(args.out, school_type=args.school_type)
         total_courses = sum(e["courseCount"] for e in idx["areas"])
-        print(f"Rebuilt index.json: {len(idx['areas'])} area(s), {total_courses} course(s).", flush=True)
+        index_name = "index_mesem.json" if args.school_type.upper() == "MESEM" else "index.json"
+        print(f"Rebuilt {index_name}: {len(idx['areas'])} area(s), {total_courses} course(s).", flush=True)
         return 0
 
     if not args.all and not args.area:
@@ -1699,7 +1738,12 @@ def main(argv: list[str] | None = None) -> int:
         if catalog is None:
             return False
         with write_lock:
-            write_catalog_outputs(args.out, [catalog], dry_run=args.dry_run)
+            write_catalog_outputs(
+                args.out,
+                [catalog],
+                dry_run=args.dry_run,
+                school_type=args.school_type,
+            )
         return True
 
     workers = max(1, min(args.workers, total_targets))

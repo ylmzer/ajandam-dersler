@@ -3,6 +3,14 @@ name: Update MEB Annual Plan Catalogs
 on:
   workflow_dispatch:
     inputs:
+      school_type:
+        description: 'School type: MTAL or MESEM'
+        required: true
+        default: 'MTAL'
+        type: choice
+        options:
+          - MTAL
+          - MESEM
       areas:
         description: 'Area name/slug (comma-separated) or "all"'
         required: true
@@ -11,7 +19,7 @@ on:
       exclude_areas:
         description: 'Comma-separated areas to skip'
         required: false
-        default: 'Pazarlama ve Perakende'
+        default: ''
         type: string
       version:
         description: 'Catalog version number to publish'
@@ -71,6 +79,7 @@ jobs:
       - name: Generate MEB catalogs for shard ${{ matrix.shard }}
         if: inputs.areas == 'all' || matrix.shard == 0
         env:
+          INPUT_SCHOOL_TYPE: ${{ inputs.school_type }}
           INPUT_AREAS: ${{ inputs.areas }}
           INPUT_EXCLUDE_AREAS: ${{ inputs.exclude_areas }}
           INPUT_VERSION: ${{ inputs.version }}
@@ -80,7 +89,7 @@ jobs:
           INPUT_WORKERS: ${{ inputs.workers }}
           SHARD_INDEX: ${{ matrix.shard }}
         run: |
-          ARGS=(--out ./shard_out --work-dir /tmp/meb_cache --version "$INPUT_VERSION" --workers "$INPUT_WORKERS")
+          ARGS=(--school-type "$INPUT_SCHOOL_TYPE" --out ./shard_out --work-dir /tmp/meb_cache --version "$INPUT_VERSION" --workers "$INPUT_WORKERS")
           if [ "$INPUT_ENRICH" = "true" ]; then
             ARGS+=(--enrich-subtopics)
           fi
@@ -117,7 +126,10 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: catalog-shard-${{ matrix.shard }}
-          path: shard_out/areas/*.json
+          path: |
+            shard_out/areas/**/*.json
+            shard_out/areas/*.json
+            shard_out/muhasebe.json
           if-no-files-found: ignore
 
   publish:
@@ -140,23 +152,46 @@ jobs:
         with:
           pattern: catalog-shard-*
           merge-multiple: true
-          path: areas
+          path: ./incoming_shards
 
-      - name: Preserve muhasebe.json if requested
-        if: inputs.preserve_muhasebe
-        run: git checkout -- muhasebe.json
+      - name: Merge shard files into repository
+        env:
+          INPUT_PRESERVE_MUHASEBE: ${{ inputs.preserve_muhasebe }}
+          INPUT_SCHOOL_TYPE: ${{ inputs.school_type }}
+        run: |
+          if [ -d "./incoming_shards/areas" ]; then
+            mkdir -p areas
+            cp -r ./incoming_shards/areas/* areas/
+          fi
+          if [ "$INPUT_SCHOOL_TYPE" = "MTAL" ] && [ "$INPUT_PRESERVE_MUHASEBE" != "true" ] && [ -f "./incoming_shards/muhasebe.json" ]; then
+            cp ./incoming_shards/muhasebe.json ./muhasebe.json
+          fi
 
-      - name: Validate all catalogs and rebuild index.json
-        run: python tool/generate_area_catalogs.py --rebuild-index-only --out .
+      - name: Validate all catalogs and rebuild index
+        env:
+          INPUT_SCHOOL_TYPE: ${{ inputs.school_type }}
+        run: python tool/generate_area_catalogs.py --rebuild-index-only --school-type "$INPUT_SCHOOL_TYPE" --out .
 
       - name: Commit and push updated catalogs
+        env:
+          INPUT_SCHOOL_TYPE: ${{ inputs.school_type }}
+          INPUT_PRESERVE_MUHASEBE: ${{ inputs.preserve_muhasebe }}
+          INPUT_VERSION: ${{ inputs.version }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add index.json areas/
+          if [ "$INPUT_SCHOOL_TYPE" = "MESEM" ]; then
+            git add index_mesem.json areas/mesem/ 2>/dev/null || true
+          else
+            git add index.json areas/
+            if [ "$INPUT_PRESERVE_MUHASEBE" != "true" ]; then
+              git add muhasebe.json
+            fi
+          fi
           if git diff --staged --quiet; then
             echo "No catalog changes to commit."
           else
-            git commit -m "Update MEB catalogs (v${{ inputs.version }}) via GitHub Actions"
+            git commit -m "Update ${INPUT_SCHOOL_TYPE} MEB catalogs (v${INPUT_VERSION}) via GitHub Actions"
+            git pull --rebase origin main
             git push origin HEAD:main
           fi

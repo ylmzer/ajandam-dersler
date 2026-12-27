@@ -300,6 +300,25 @@ class GenerateAreaCatalogsTest(unittest.TestCase):
             self.assertEqual(idx["areas"][0]["version"], 2)
             self.assertEqual(idx["areas"][1]["file"], "muhasebe.json")
 
+            mesem_html = '<a href="upload/dbf9_mem/bilisim_mem9.rar"><img alt="Bilişim Teknolojileri" /></a>'
+            mesem_links = gen.parse_dbf_list_html(mesem_html, 9)
+            self.assertEqual(len(mesem_links), 1)
+            self.assertEqual(mesem_links[0].path, "/upload/dbf9_mem/bilisim_mem9.rar")
+
+            (out / "areas" / "mesem").mkdir(parents=True)
+            (out / "areas" / "mesem" / "bilisim-teknolojileri.json").write_text(
+                json.dumps({
+                    "schema": 1,
+                    "version": 1,
+                    "area": "Bilişim Teknolojileri",
+                    "courses": [{**sample_course, "schoolType": "MESEM"}],
+                }),
+                encoding="utf-8",
+            )
+            m_idx = gen.rebuild_index_from_dir(out, school_type="MESEM")
+            self.assertEqual(m_idx["areas"][0]["file"], "areas/mesem/bilisim-teknolojileri.json")
+            self.assertTrue((out / "index_mesem.json").exists())
+
 
 if __name__ == "__main__":
     unittest.main()
