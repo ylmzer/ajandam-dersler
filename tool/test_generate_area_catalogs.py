@@ -319,6 +319,84 @@ class GenerateAreaCatalogsTest(unittest.TestCase):
             self.assertEqual(m_idx["areas"][0]["file"], "areas/mesem/bilisim-teknolojileri.json")
             self.assertTrue((out / "index_mesem.json").exists())
 
+    def test_parse_mesem_docx_formats_and_grade_path(self) -> None:
+        self.assertEqual(
+            gen.infer_grade_from_path(Path("bilisim_mem9/11.sınıf/1.AÇIK KAYNAK.docx"), "9"),
+            "11",
+        )
+        self.assertFalse(gen._is_valid_course_doc(Path("11.sınıf/~$TABELA.docx")))
+        self.assertTrue(gen._is_valid_course_doc(Path("11.sınıf/TABELA.docx")))
+        self.assertTrue(gen._is_valid_course_doc(Path("12.sınıf/MALİYET.doc")))
+
+        # Format A: MODÜLLER + KAZANIM/BAŞARIM ÖLÇÜTLERİ
+        modul_tables = [
+            [
+                ["MUHASEBEYE GİRİŞ"],
+                ["MODÜLLER", "KONULAR", "KAZANIM SAYISI", "SÜRE"],
+                ["", "", "Modülün", "Dersin", "Ders Saati", "Ağırlık (%)"],
+                ["İş Güvenliği", "Temel kavramlar\nMeslek hastalıkları", "3", "2", "40/8", "11,1"],
+                ["Defter ve Belgeler", "Ticari defterler\nTasdik işlemleri", "3", "1", "40 / 14", "88,9"],
+                ["TOPLAM", "6", "3", "80/22", "100"],
+            ],
+            [
+                ["KAZANIM", "BAŞARIM ÖLÇÜTLERİ"],
+                ["A", "BİLGİ", "İş sağlığı kavramlarını açıklar."],
+                ["", "BECERİ", "Güvenlik tedbirlerini alır."],
+            ],
+            [
+                ["KAZANIM", "BAŞARIM ÖLÇÜTLERİ"],
+                ["A", "BİLGİ", "Ticari defterleri sınıflandırır."],
+            ],
+        ]
+        course_a = gen.parse_docx_tables(
+            modul_tables,
+            doc_name="MUHASEBEYE GİRİŞ",
+            source_url="https://meslek.meb.gov.tr/upload/dbf9_mem/muhasebe_mem9.rar",
+            grade="9",
+            file_hash=SAMPLE_HASH,
+            form_date="10.07.2025",
+            school_type="MESEM",
+        )
+        self.assertEqual(course_a["name"], "MUHASEBEYE GİRİŞ 9")
+        self.assertEqual(course_a["schoolType"], "MESEM")
+        self.assertEqual(len(course_a["units"]), 2)
+        self.assertEqual(course_a["units"][0]["hours"], "8")
+        self.assertEqual(course_a["units"][1]["hours"], "14")
+        self.assertIn("İş sağlığı kavramlarını açıklar.", course_a["units"][0]["D"])
+
+        # Format B: DERSİN ADI + KAZANIM SAYISI VE SÜRE TABLOSU
+        classic_docx_tables = [
+            [
+                ["DERSİN ADI", "GRAFİK VE CANLANDIRMA"],
+                ["DERSİN SINIFI", "11. Sınıf"],
+                ["KAZANIM SAYISI VE SÜRE TABLOSU", "ÖĞRENME BİRİMİ", "KAZANIM SAYISI", "DERS SAATİ", "ORAN (%)"],
+                ["", "Görüntü İşleme", "10", "32", "50"],
+                ["", "Maskeleme Teknikleri", "3", "32", "50"],
+                ["TOPLAM", "13", "64", "100"],
+            ],
+            [
+                ["ÖĞRENME BİRİMİ", "KONULAR", "ÖĞRENME BİRİMİ KAZANIMLARI"],
+                ["Görüntü İşleme", "Temel Komutlar\nBoyutlandırma", "Temel komutları uygular.\nBoyut ayarı yapar."],
+                ["Maskeleme Teknikleri", "Yeşil Perde\nRoto Brush", "Maskeleme katmanı oluşturur."],
+                ["UYGULAMA FAALİYETLERİ/TEMRİNLER"],
+                ["Görüntü İşleme", "1. Dosya yükler."],
+            ],
+        ]
+        course_b = gen.parse_docx_tables(
+            classic_docx_tables,
+            doc_name="Grafik ve Canlandırma",
+            source_url="https://meslek.meb.gov.tr/upload/dbf9_mem/bilisim_mem9.rar",
+            grade="11",
+            file_hash=SAMPLE_HASH,
+            form_date="10.07.2025",
+            school_type="MESEM",
+        )
+        self.assertEqual(course_b["name"], "GRAFİK VE CANLANDIRMA 11")
+        self.assertEqual(course_b["grade"], "11")
+        self.assertEqual(len(course_b["units"]), 2)
+        self.assertIn("Temel Komutlar", course_b["units"][0]["E"])
+        self.assertIn("Maskeleme katmanı oluşturur.", course_b["units"][1]["D"])
+
 
 if __name__ == "__main__":
     unittest.main()

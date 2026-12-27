@@ -29,6 +29,7 @@ import threading
 import time
 import urllib.parse
 import urllib.request
+import xml.etree.ElementTree as ET
 import zipfile
 
 MEB_HOST = "meslek.meb.gov.tr"
@@ -297,11 +298,27 @@ def infer_grade_from_name(pdf_stem: str, fallback_grade: str) -> str:
     return m.group(1) if m else fallback_grade
 
 
+def infer_grade_from_path(file_path: Path, fallback_grade: str) -> str:
+    """Infer grade from parent folder (e.g. '11.sınıf') or filename, falling back to fallback_grade."""
+    for part in reversed(file_path.parts[:-1]):
+        m = re.search(r"(?<!\d)(9|10|11|12)\s*\.?\s*s[ıi]n[ıi]f", part, re.IGNORECASE)
+        if m:
+            return m.group(1)
+    return infer_grade_from_name(file_path.stem, fallback_grade)
+
+
+def _is_valid_course_doc(path: Path) -> bool:
+    name = path.name
+    if name.startswith("._") or name.startswith("~$") or "__MACOSX" in path.parts:
+        return False
+    return path.suffix.lower() in (".pdf", ".docx", ".doc")
+
+
 def extract_archive(archive_path: Path, out_dir: Path) -> list[Path]:
-    """Extract .zip via stdlib or .rar via 7z/unrar/bsdtar/rarfile."""
+    """Extract .zip via stdlib or .rar via 7z/unrar/bsdtar/rarfile and return .pdf/.docx/.doc files."""
     out_dir.mkdir(parents=True, exist_ok=True)
     suffix = archive_path.suffix.lower()
-    if suffix == ".pdf":
+    if suffix in (".pdf", ".docx", ".doc"):
         return [archive_path]
     if suffix == ".zip":
         with zipfile.ZipFile(archive_path) as zf:
@@ -333,7 +350,349 @@ def extract_archive(archive_path: Path, out_dir: Path) -> list[Path]:
                 rf.extractall(out_dir)
     else:
         raise ValueError(f"Unsupported archive format: {archive_path}")
-    return sorted(out_dir.rglob("*.pdf"))
+    return sorted(p for p in out_dir.rglob("*") if p.is_file() and _is_valid_course_doc(p))
+
+
+def convert_doc_to_docx(doc_path: Path, out_dir: Path) -> Path | None:
+    """Convert legacy binary .doc to .docx via LibreOffice headless when installed."""
+    exe = shutil.which("soffice") or shutil.which("libreoffice")
+    if not exe:
+        return None
+    out_dir.mkdir(parents=True, exist_ok=True)
+    proc = subprocess.run(
+        [exe, "--headless", "--convert-to", "docx", "--outdir", str(out_dir), str(doc_path)],
+        capture_output=True,
+        text=True,
+        timeout=90,
+    )
+    if proc.returncode != 0:
+        return None
+    dest = out_dir / (doc_path.stem + ".docx")
+    return dest if dest.exists() and dest.stat().st_size > 0 else None
+
+
+def read_docx_tables(docx_path: Path) -> list[list[list[str]]]:
+    """Extract tables from a .docx file using stdlib zipfile + ElementTree (paragraphs joined by '\\n')."""
+    ns = {"w": "http://schemas.openxmlformats.org/wordprocessingml/2006/main"}
+    with zipfile.ZipFile(docx_path) as zf:
+        xml_bytes = zf.read("word/document.xml")
+    root = ET.fromstring(xml_bytes)
+    tables: list[list[list[str]]] = []
+    for tbl in root.findall(".//w:tbl", ns):
+        tbl_rows: list[list[str]] = []
+        for tr in tbl.findall("./w:tr", ns):
+            cells: list[str] = []
+            for tc in tr.findall("./w:tc", ns):
+                paras: list[str] = []
+                for p in tc.findall("./w:p", ns):
+                    txt = "".join(t.text or "" for t in p.findall(".//w:t", ns))
+                    txt = re.sub(r"\s+", " ", txt).strip()
+                    if txt:
+                        paras.append(txt)
+                cells.append("\n".join(paras))
+            if any(c for c in cells):
+                tbl_rows.append(cells)
+        if tbl_rows:
+            tables.append(tbl_rows)
+    return tables
+
+
+def _parse_module_hours(cell_text: str) -> int | None:
+    """Parse '40 / 36' or '40/8' or '36' -> course hour count."""
+    s = re.sub(r"\s+", "", cell_text)
+    m_pair = re.fullmatch(r"(\d+)/(\d+)", s)
+    if m_pair:
+        val = int(m_pair.group(2))
+        return val if 1 <= val <= 10000 else None
+    m_single = re.fullmatch(r"(\d+)", s)
+    if m_single:
+        val = int(m_single.group(1))
+        return val if 1 <= val <= 10000 else None
+    return None
+
+
+def _clean_doc_course_title(raw: str, fallback: str) -> str:
+    s = re.sub(r"\s+", " ", raw).strip()
+    if not s:
+        s = fallback.strip()
+    # Strip trailing "DERSİ" / "DBF" artifacts from title rows.
+    s = re.sub(r"\s+DERS[İI]\s*$", "", s, flags=re.IGNORECASE).strip()
+    s = re.sub(r"\s*[-_]*\s*DBF\s*$", "", s, flags=re.IGNORECASE).strip()
+    # Strip leading numeric index prefixes like "1." or "4-"
+    s = re.sub(r"^\d+\s*[.\-_]\s*", "", s).strip()
+    return s or fallback.strip()
+
+
+def _extract_mesem_module_outcomes(tables: list[list[list[str]]]) -> list[list[str]]:
+    """Extract concise BİLGİ/BECERİ outcomes per KAZANIM table following the MODÜLLER table."""
+    outcomes_list: list[list[str]] = []
+    for tbl in tables[1:]:
+        hdr = " ".join(tbl[0]).upper() if tbl else ""
+        if "KAZANIM" not in hdr and "BAŞARIM" not in hdr:
+            continue
+        items: list[str] = []
+        seen: set[str] = set()
+        for r in tbl[1:]:
+            if not r:
+                continue
+            cand = r[-1].strip()
+            if not cand:
+                continue
+            for ln in cand.splitlines():
+                cleaned = re.sub(r"^[\uf0b7•\-–*\s]*(?:\d+\s*[.)\-]\s*)?", "", ln).strip()
+                if len(cleaned) < 8:
+                    continue
+                if cleaned.upper() in {"BİLGİ", "BECERİ", "KAZANIM", "BAŞARIM ÖLÇÜTLERİ"}:
+                    continue
+                key = normalize_match_key(cleaned)
+                if key not in seen:
+                    seen.add(key)
+                    items.append(cleaned)
+        outcomes_list.append(items)
+    return outcomes_list
+
+
+def _parse_mesem_modul_docx(
+    tables: list[list[list[str]]],
+    doc_name: str,
+    fallback_grade: str,
+) -> tuple[str, str, list[dict[str, str]]]:
+    t0 = tables[0]
+    raw_title = t0[0][0] if t0 and t0[0] else doc_name
+    course_name = _clean_doc_course_title(raw_title, doc_name)
+
+    start_idx = 0
+    for idx, r in enumerate(t0):
+        joined = " ".join(r).upper()
+        if "MODÜL" in joined and "KONU" in joined:
+            start_idx = idx + 1
+            break
+    # Skip subheader row ("Modül | Ders | Ders Saati | Ağırlık %")
+    if start_idx < len(t0) and any(
+        tok in " ".join(t0[start_idx]).upper()
+        for tok in ("DERS SAAT", "AĞIRLIK", "MODÜL")
+    ):
+        start_idx += 1
+
+    units: list[dict[str, str]] = []
+    for raw_r in t0[start_idx:]:
+        r = list(raw_r)
+        while r and not r[-1].strip():
+            r.pop()
+        if not r:
+            continue
+        joined = " ".join(r).upper()
+        if "TOPLAM" in joined:
+            break
+        theme = re.sub(r"\s+", " ", r[0]).strip()
+        if not theme:
+            # Handle continuation rows that place the previous module's topics underneath.
+            if units:
+                non_empty = [c.strip() for c in r if c.strip()]
+                if non_empty:
+                    extra_topics = [
+                        re.sub(r"^[\uf0b7•\-–*\s]*(?:\d+\s*[.)]\s*)?", "", ln).strip()
+                        for ln in non_empty[0].splitlines()
+                        if ln.strip()
+                    ]
+                    if extra_topics:
+                        prev_e = units[-1]["E"]
+                        if prev_e == units[-1]["theme"]:
+                            units[-1]["E"] = "\n".join(extra_topics)
+                        else:
+                            units[-1]["E"] = prev_e + "\n" + "\n".join(extra_topics)
+                        if units[-1]["D"] == units[-1]["theme"]:
+                            units[-1]["D"] = units[-1]["E"]
+            continue
+        if len(r) < 3:
+            continue
+        hours: int | None = None
+        # Prefer explicit "40 / 36" ratio cell before falling back to trailing integers.
+        for col in reversed(r[1:]):
+            if "/" in col:
+                parsed_h = _parse_module_hours(col)
+                if parsed_h is not None:
+                    hours = parsed_h
+                    break
+        if hours is None:
+            for col in (r[-2], r[-1]):
+                parsed_h = _parse_module_hours(col)
+                if parsed_h is not None:
+                    hours = parsed_h
+                    break
+        if hours is None:
+            continue
+        raw_topics = r[1] if len(r) >= 4 else ""
+        topics = [
+            re.sub(r"^[\uf0b7•\-–*\s]*(?:\d+\s*[.)]\s*)?", "", ln).strip()
+            for ln in raw_topics.splitlines()
+            if ln.strip()
+        ]
+        if not topics:
+            topics = [theme]
+        units.append({
+            "theme": theme,
+            "hours": str(hours),
+            "E": "\n".join(topics),
+            "D": "\n".join(topics),
+        })
+
+    if not units:
+        raise ValueError(f"MESEM MODÜLLER units not found in {doc_name}")
+
+    mod_outcomes = _extract_mesem_module_outcomes(tables)
+    for idx, unit in enumerate(units):
+        if idx < len(mod_outcomes) and mod_outcomes[idx]:
+            unit["D"] = "\n".join(mod_outcomes[idx][:12])
+    return course_name, fallback_grade, units
+
+
+def _parse_classic_docx_tables(
+    tables: list[list[list[str]]],
+    doc_name: str,
+    fallback_grade: str,
+) -> tuple[str, str, list[dict[str, str]]]:
+    course_name = _clean_doc_course_title(doc_name, doc_name)
+    inferred_grade = fallback_grade
+    units: list[dict[str, str]] = []
+
+    t0 = tables[0]
+    in_hours_table = False
+    for r in t0:
+        first_up = r[0].upper() if r else ""
+        if "DERSİN ADI" in first_up and len(r) >= 2 and r[-1].strip():
+            course_name = _clean_doc_course_title(r[-1], doc_name)
+        elif "DERSİN SINIFI" in first_up and len(r) >= 2:
+            if re.search(r"11\s*[-–]\s*12", r[-1]):
+                inferred_grade = "11-12"
+            else:
+                gm = re.search(r"(?<!\d)(9|10|11|12)(?!\d)", r[-1])
+                if gm:
+                    inferred_grade = gm.group(1)
+        joined = " ".join(r).upper()
+        if "KAZANIM SAYISI VE SÜRE" in joined or ("ÖĞRENME BİRİMİ" in joined and "DERS SAATİ" in joined):
+            in_hours_table = True
+            continue
+        if in_hours_table:
+            if "TOPLAM" in joined:
+                break
+            if len(r) >= 4:
+                # Row format: ['', theme, kaz_count, hours, weight] or [theme, kaz_count, hours, weight]
+                non_empty = [c.strip() for c in r if c.strip()]
+                if len(non_empty) >= 3:
+                    theme = re.sub(r"\s+", " ", non_empty[0]).strip()
+                    hours = _parse_module_hours(non_empty[-2])
+                    if theme and hours is not None:
+                        units.append({
+                            "theme": theme,
+                            "hours": str(hours),
+                            "E": theme,
+                            "D": theme,
+                        })
+
+    if not units:
+        raise ValueError(f"Classic DOCX unit table not found in {doc_name}")
+
+    # Match detail rows from table 1 (or subsequent table with ÖĞRENME BİRİMİ + KONULAR).
+    detail_rows: list[list[str]] = []
+    for tbl in tables[1:]:
+        hdr = " ".join(tbl[0]).upper() if tbl else ""
+        if "KONULAR" in hdr and ("BİRİMİ" in hdr or "KAZANIM" in hdr):
+            for r in tbl[1:]:
+                joined = " ".join(r).upper()
+                if "UYGULAMA FAALİYETLERİ" in joined or "DERSİN UYGULANMASINA" in joined:
+                    break
+                if len(r) >= 3:
+                    detail_rows.append(r)
+            break
+
+    for idx, unit in enumerate(units):
+        d_row = detail_rows[idx] if idx < len(detail_rows) else None
+        if d_row is None:
+            continue
+        topics = [
+            re.sub(r"^[\uf0b7•\-–*\s]*(?:\d+\s*[.)]\s*)?", "", ln).strip()
+            for ln in d_row[1].splitlines()
+            if ln.strip()
+        ]
+        raw_outcomes = [
+            re.sub(r"^[\uf0b7•\-–*\s]*(?:\d+\s*[.)]\s*)?", "", ln).strip()
+            for ln in d_row[2].splitlines()
+            if ln.strip()
+        ]
+        if topics:
+            unit["E"] = "\n".join(topics)
+        if raw_outcomes:
+            unit["D"] = "\n".join(raw_outcomes[:14])
+    return course_name, inferred_grade, units
+
+
+def parse_docx_tables(
+    tables: list[list[list[str]]],
+    doc_name: str,
+    source_url: str,
+    grade: str,
+    file_hash: str,
+    form_date: str,
+    year: str = "2026-2027",
+    school_type: str = "MESEM",
+    revision: int = 1,
+    enrich_subtopics: bool = False,
+) -> dict:
+    """Parse tables extracted from a MEB .docx DBF file into a validated course dict."""
+    if not tables:
+        raise ValueError(f"No tables found in {doc_name}")
+    t0_text = " ".join(c for r in tables[0] for c in r).upper()
+    flat_rows = [
+        [re.sub(r"\s+", " ", c).strip() for c in r if c.strip()]
+        for tbl in tables
+        for r in tbl
+    ]
+    if "İÇERİK ÇERÇEVESİ" in " ".join(c for r in flat_rows for c in r).upper():
+        return parse_dbf_rows(
+            rows=flat_rows,
+            pdf_name=doc_name,
+            source_url=source_url,
+            grade=grade,
+            pdf_hash=file_hash,
+            form_date=form_date,
+            year=year,
+            school_type=school_type,
+            revision=revision,
+            enrich_subtopics=enrich_subtopics,
+        )
+    if "MODÜLLER" in t0_text and "KONULAR" in t0_text:
+        course_name, inferred_grade, units = _parse_mesem_modul_docx(tables, doc_name, grade)
+    elif "DERSİN ADI" in t0_text and ("KAZANIM SAYISI" in t0_text or "ÖĞRENME BİRİMİ" in t0_text):
+        course_name, inferred_grade, units = _parse_classic_docx_tables(tables, doc_name, grade)
+    else:
+        return parse_dbf_rows(
+            rows=flat_rows,
+            pdf_name=doc_name,
+            source_url=source_url,
+            grade=grade,
+            pdf_hash=file_hash,
+            form_date=form_date,
+            year=year,
+            school_type=school_type,
+            revision=revision,
+            enrich_subtopics=enrich_subtopics,
+        )
+
+    if not re.search(r"\b(9|10|11|12)\b", course_name):
+        course_name = f"{course_name} {inferred_grade}"
+    return {
+        "name": course_name,
+        "model": "classic",
+        "source": source_url,
+        "units": units,
+        "hash": file_hash,
+        "formDate": form_date,
+        "grade": inferred_grade,
+        "schoolType": school_type,
+        "year": year,
+        "revision": revision,
+    }
 
 
 def _require_pdfplumber():
@@ -1544,30 +1903,55 @@ def build_area_catalog(
             except Exception as exc:
                 print(f"  [warn] Failed archive {matched.url}: {exc}", file=sys.stderr)
                 continue
-            for pdf in pdfs:
-                if pdf.name.startswith("._") or "__MACOSX" in pdf.parts:
+            for doc_file in pdfs:
+                if not _is_valid_course_doc(doc_file):
                     continue
                 try:
-                    pdf_bytes = pdf.read_bytes()
-                    pdf_hash = hashlib.sha256(pdf_bytes).hexdigest()
-                    if pdf_hash in seen_hashes:
+                    file_bytes = doc_file.read_bytes()
+                    file_hash = hashlib.sha256(file_bytes).hexdigest()
+                    if file_hash in seen_hashes:
                         continue
-                    seen_hashes.add(pdf_hash)
-                    inferred_grade = infer_grade_from_name(pdf.stem, str(grade))
-                    rows, _ = read_pdf_tables_and_text(pdf)
-                    course = parse_dbf_rows(
-                        rows=rows,
-                        pdf_name=pdf.stem,
-                        source_url=matched.url,
-                        grade=inferred_grade,
-                        pdf_hash=pdf_hash,
-                        form_date=matched.date or today,
-                        year=year,
-                        school_type=school_type,
-                        enrich_subtopics=enrich_subtopics,
-                    )
+                    seen_hashes.add(file_hash)
+                    inferred_grade = infer_grade_from_path(doc_file, str(grade))
+                    suffix = doc_file.suffix.lower()
+                    if suffix == ".pdf":
+                        rows, _ = read_pdf_tables_and_text(doc_file)
+                        course = parse_dbf_rows(
+                            rows=rows,
+                            pdf_name=doc_file.stem,
+                            source_url=matched.url,
+                            grade=inferred_grade,
+                            pdf_hash=file_hash,
+                            form_date=matched.date or today,
+                            year=year,
+                            school_type=school_type,
+                            enrich_subtopics=enrich_subtopics,
+                        )
+                    else:
+                        docx_path = doc_file
+                        if suffix == ".doc":
+                            converted = convert_doc_to_docx(doc_file, extract_dir / "_converted")
+                            if converted is None:
+                                print(
+                                    f"  [skip] [{area}] {doc_file.name}: LibreOffice required for .doc",
+                                    file=sys.stderr,
+                                )
+                                continue
+                            docx_path = converted
+                        tables = read_docx_tables(docx_path)
+                        course = parse_docx_tables(
+                            tables=tables,
+                            doc_name=doc_file.stem,
+                            source_url=matched.url,
+                            grade=inferred_grade,
+                            file_hash=file_hash,
+                            form_date=matched.date or today,
+                            year=year,
+                            school_type=school_type,
+                            enrich_subtopics=enrich_subtopics,
+                        )
                 except Exception as exc:
-                    print(f"  [skip] [{area}] {pdf.name}: {exc}", file=sys.stderr)
+                    print(f"  [skip] [{area}] {doc_file.name}: {exc}", file=sys.stderr)
                     continue
 
                 # Match textbook from the inferred grade first, then fall back to archive grade.
@@ -1698,8 +2082,9 @@ def main(argv: list[str] | None = None) -> int:
     if args.local_dbf_dir is not None and len(targets) != 1:
         parser.error("--local-dbf-dir requires exactly one --area.")
     if args.skip_existing:
+        areas_subdir = (args.out / "areas" / "mesem") if args.school_type == "MESEM" else (args.out / "areas")
         targets = [
-            t for t in targets if not (args.out / "areas" / f"{area_slug(t)}.json").exists()
+            t for t in targets if not (areas_subdir / f"{area_slug(t)}.json").exists()
         ]
     if not targets:
         print("All target areas already generated.", flush=True)
@@ -1712,7 +2097,7 @@ def main(argv: list[str] | None = None) -> int:
             try:
                 _fetch_meb_index_cached("dbf", g, kurum_id, args.work_dir)
                 if not args.skip_books:
-                    _fetch_meb_index_cached("book", g, kurum_id, args.work_dir)
+                    _fetch_meb_index_cached("book", g, "1", args.work_dir)
             except Exception as exc:
                 print(f"[warn] Pre-warm grade {g} failed: {exc}", file=sys.stderr, flush=True)
 
@@ -1762,7 +2147,8 @@ def main(argv: list[str] | None = None) -> int:
                 except Exception as exc:
                     print(f"[error] {area}: {exc}", file=sys.stderr, flush=True)
 
-    index_path = args.out / "index.json"
+    index_name = "index_mesem.json" if args.school_type == "MESEM" else "index.json"
+    index_path = args.out / index_name
     idx_count = 0
     if index_path.exists():
         try:
