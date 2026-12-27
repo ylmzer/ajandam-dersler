@@ -4,7 +4,7 @@
   "area": "Bilişim Teknolojileri",
   "courses": [
     {
-      "name": "Bilişim Teknolojileri_Bilgisayarlı Tasarım Uygulamaları 9",
+      "name": "Bilişim Teknolojileri_Bilgisayarlı Tasarım Uygulamaları 10",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/bilisim_mem9.rar",
       "units": [
@@ -29,13 +29,13 @@
       ],
       "hash": "3bb5ed50eb835b5918501e4bc7998e35dddfc043c7d9daecb6c9f0dd3353599d",
       "formDate": "10.07.2025",
-      "grade": "9",
+      "grade": "10",
       "schoolType": "MESEM",
       "year": "2026-2027",
       "revision": 1
     },
     {
-      "name": "Bilişim Teknolojileri_Bilişim Teknolojilerinin Temelleri1 9",
+      "name": "Bilişim Teknolojileri_Bilişim Teknolojilerinin Temelleri1 10",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/bilisim_mem9.rar",
       "units": [
@@ -84,13 +84,13 @@
       ],
       "hash": "f71169f87b7965d8332f706dd2ef455ac5ff7eb9377a8a3702b952a2d75adfce",
       "formDate": "10.07.2025",
-      "grade": "9",
+      "grade": "10",
       "schoolType": "MESEM",
       "year": "2026-2027",
       "revision": 1
     },
     {
-      "name": "Bilişim Teknolojileri_Programlama Temelleri 9",
+      "name": "Bilişim Teknolojileri_Programlama Temelleri 10",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/bilisim_mem9.rar",
       "units": [
@@ -150,6 +150,623 @@
         }
       ],
       "hash": "112b4ff7edaae151c21cc7913757af21c2a3f54ca18174a2ad544d5306ad0bf6",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "AÇIK KAYNAK İŞLETİM SİSTEMİ 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/bilisim_mem9.rar",
+      "units": [
+        {
+          "theme": "Açık Kaynak İşletim Sistemi Kurulumu",
+          "hours": "36",
+          "E": "Help Komutu / Apropos Komutu\nUname Komutu / Who-Whoami Komutu\nZamansal Komutlar (Uptime, Date, Cal, Time)\nStat ve Vmstat Komutu / ls (List Directory Contents) Komutu\nMkdir (Make Directory) Komutu\nCat (Concatenate Files) Komutu / Echo Komutu\nMore Komutu / Nl Komutu\nSort Komutu / Diff Komutu\nCmp Komutu / Grep Komutu\nFind Komutu / Mv (Move) Komutu\nShred Komutu / Zcat-Zgrep ve Bzcat-Bzgrep Komutları\nZip-Unzip Komutları / Chattr ve Lsattr Komutları",
+          "D": "Açık kaynak işletim sisteminin temel kavramlarını açıklar.\nAçık kaynak işletim sisteminin tarihçesini ve gelişimi açıklar.\nAçık kaynak kodlu işletim sisteminin kurulum aşamalarını listeler.\nAçık kaynak kodlu işletim sisteminin kurulumunu yapar.\nAçık kaynak işletim sistemi kurulum ayarlarını yapar.\nX-window terimini açıklar.\nSisteme giriş ekranını açıklar.\nTemel masaüstü ayarlarını açıklar.\nMasaüstü bileşenlerini listeler.\nMasaüstü kısa yollarını açıklar.\nSistemden çıkış seçeneklerini açıklar.\nKurulum sırasında oluşturduğu kullanıcı adı ve parola ile sisteme giriş yapar.",
+          "weights": "5,4,5,7,6,5,5,6,6,5,7,7"
+        },
+        {
+          "theme": "Açık Kaynak İşletim Sistemi Yönetimi",
+          "hours": "36",
+          "E": "Açık kaynak kodlu işletim sistemi kullanıcı ve grup işlemleri\nAçık kaynak kodlu işletimi programları kurulumları ve güncellemeler",
+          "D": "Kullanıcı ve grup kavramlarını açıklar\n-Temel kullanıcı ve grup işlemlerini (oluşturmak, silmek, değiştirmek) açıklar\nKullanıcı ve grup haklarını açıklar.\nKullanıcı oluşturur, siler ve yapılandırır.\nGrup oluşturur, siler ve yapılandırır.\nKullanıcı ve gruplara haklar verir.\nProgram kurma işlem basamaklarını açıklar.\nProgram kaldırma işlem basamaklarını açıklar.\nProgram güncelleme işlem basamaklarını açıklar.\nAçık kaynak kodlu işletim sistemine program kurar.\nAçık kaynak kodlu işletim sistemine kurulmuş bir programı kaldırır.\nAçık kaynak kodlu işletim sistemine kurulmuş bir programı günceller."
+        }
+      ],
+      "hash": "eae75ee59436b2a3d8a7e8947e570510b59fc4f6817fa500449abbd00435d95e",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/AÇIK KAYNAK İŞLETİM SİSTEMİ 11-12 (Bilişim Teknolojileri).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "BİLGİSAYAR DESTEKLİ UYGULAMALAR 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/bilisim_mem9.rar",
+      "units": [
+        {
+          "theme": "Bilgisayarla Devre Çizimi ve Simülasyonu",
+          "hours": "36",
+          "E": "Simülasyon Yazılımının Kurulması / Tasarım Alanı Oluşturma\nTasarım Alanına Devre Elemanı Çağırma\nElemanlar Arasında İletken Bağlantıları Yapma\nTasarım Alanındaki Elemanı Döndürme\nTasarım Alanındaki Elemanlar Üzerinde Blok Hâlinde İşlemler Yapma\nBağlantısı Yapılan Elemanları Taşıma ve Döndürme\nTasarım Alanına Yazı Ekleme / Devre Üzerindeki Gerilimleri Gösterme\nElektriksel Hataların Kontrolünü Denetleme\nŞematik Çizimi Yazdırma\nSimülasyon Yazılımında Yeni Eleman Oluşturma\nDirençli Devre Uygulamaları / Tristörlü Devre Uygulamaları\nOPAMP’lı Devre Uygulamaları",
+          "D": "Devre simülasyon programı kurulumunu açıklar.\nDevre simülasyon programı ana menü seçeneklerini açıklar.\nDevre simülasyon programı araç çubuklarını açıklar.\nDevre simülasyon programını menüleri ile kullanır.\nDevre simülasyon programı araç çubuklarını kullanır.\nSimülasyon programında analog test cihazlarının kullanımını açıklar.\nSimülasyon programında analog elamanların kullanımını açıklar.\nSimülasyon programında analog devre elemanlarının yerleştirilmesi ve düzenlenmesini açıklar.\nSimülasyon programında analog test cihazlarının bağlantısını açıklar.\nSimülasyon programda analog test cihazlarını kullanır.\nAnalog test cihazlarından aldığı verileri yorumlar.\nSimülasyon programda seçtiği analog elemanlarla devreyi kurar."
+        },
+        {
+          "theme": "Bilgisayarla Baskı Devre Çizimi",
+          "hours": "36",
+          "E": "Baskı Devre Yazılımının Özellikleri\nBaskı Devre Yazılımının Tasarım Ayarlarının Önemi\nKart Sınırlarının Belirlenmesi / Dimension (Boyut-Mesafe) Belirlenmesi\nGrid (Izgaranın) Ayarı / Farklı Segmentte Trace (Yol) Yerleştirilmesi\nTrace (Yol) Özelliklerinin Değiştirilmesi ve Ayarlanması\nTasarım Alanında Pad Ölçülerinin ve Şeklinin Değiştirilmesi\nTasarım Alanında Taşıma İşlemleri / Tasarım Alanındaki Silme İşlemleri\nTasarım Alanındaki Döndürme İşlemleri\nTasarım Alanında Bakır Alanın Oluşturulması\nBaskı Devre Yazılımı Kütüphanesi Yönetici Özellikleri\nOtomatik Çizim ile PCB Şemanın Çizilmesi\nÇıktı Nesnelerinin Belirlenmesi / CADCAM Dosyalarının Oluşturulması",
+          "D": "Elektronik baskı devre program kurulumunu açıklar.\nElektronik baskı devre program ana menülerini açıklar.\nProgram tasarım ekranını açıklar.\nTasarım ekranı menülerini açıklar.\nElektronik baskı devre programının kurulumunu yapar.\nElektronik baskı devre program menülerini kullanır.\nDosya kaydetme işlemini açıklar.\nPad ekleme işlemini açıklar.\nÇizgi hat ekleme işlemini açıklar.\nÇizim alanına yazı eleme işlemini açıklar.\nÇizim alanına sembol ekleme işlemini açıklar.\nBaskılı devre (PCB) şemasının çizimini açıklar."
+        }
+      ],
+      "hash": "c4edaec642a79b5d49f505ec5e9111743653ac8f10d4d9d9ed32b87daf1ac0cd",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/BİLGİSAYAR DESTEKLİ UYGULAMALAR 11-12 (Biyomedikal Cihaz Teknolojileri).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "ELEKTRONİK UYGULAMALARI 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/bilisim_mem9.rar",
+      "units": [
+        {
+          "theme": "Analog Devre Elemanları",
+          "hours": "24",
+          "E": "Direnç ve Öz direnç Kavramları\nDirenç Çeşitleri / Direnç Renk Kodları\nKondansatör\nKondansatör Çeşitleri / Kondansatör Harf ve Rakam Kodları\nLCR Metre ile Kondansatör Değerinin Ölçümü\nBobin / Bobin Çeşitleri\nDiyot / Diyot Çeşitleri\nDijital AVOmetre ile Diyot Sağlamlık Kontrolünün Yapılması\nTransistörlerin Yapısı\nNPN ve PNP Transistörlerin Doğru Kutuplaması\nBJT Transistörlerin Sağlamlık Kontrollerinin Yapılması\nTransformatör / Kullanım Amacına Göre Transformatör Çeşitleri",
+          "D": "Direnç tipini ayırt eder.\nDirenç renk kodlarını sıralar.\nDirenç değerini açıklar.\nDirenç renklerine göre direnç değerini okur.\nKullanılacak devre gücüne göre direnç gücünü seçer.\nKondansatörün özelliklerini açıklar.\nKondansatörün tipini ayırt eder.\nKondansatörün gerilim değerini sıralar.\nKondansatörün kapasite değerini kontrol eder.\nDevrede kullanılacak gerilime göre kondansatör secimi yapar.\nKullanılacak devre gücüne göre kondansatör seçer.\nBobinin özelliklerini açıklar.",
+          "weights": "1,7,2,4,2,3,4,3,3,1,5,5"
+        },
+        {
+          "theme": "Temel Devre Uygulamaları",
+          "hours": "24",
+          "E": "Seri Bağlı Devrelerin Elektronik Çizim Programında Çizilmesi\nParalel Bağlı Devrelerin Elektronik Çizim Programında Çizilmesi\nSeri-Paralel Bağlı Devrelerin Elektronik Çizim Programında Çizilmesi",
+          "D": "Seri devrede kullanılacak elemanlarını açıklar.\nSeri devre elemanlarının üzerindeki değerleri tabloya aktarmayı izah eder.\nSeri devre giriş/çıkış ölçüm değerlerini tabloya aktarır.",
+          "weights": "5,3,3"
+        },
+        {
+          "theme": "Doğru Akım Devreleri",
+          "hours": "24",
+          "E": "Doğru Akım Devrelerinde Devre Elemanlarının Bağlantılarını Yapma\nDoğru Akım Devrelerinde Devre Elemanlarının Değerlerini Ölçme\nDoğru Akım Devresi Devre Çıkış Sinyalinin Osilaskop ile Ölçülmesi\nDoğru Akım Devresi Elemanlarının Ölçümü Esnasında Devre ve Kendisinin Güvenli\nDoğru Akım Devresinde Kullanılacak Elemanların Ölçümlerini Yapma",
+          "D": "Doğru akım devresi için devre elemanlarını ayırt eder.\nDoğru akım devresi diyot ve kondansatörün görevlerini açıklar.\nDoğru akım devresine transformatör, direnç, kondansatör, diyot gibi devre elemanlarını bağlantılarını yapar.\nDijital ve Analog ölçü aletlerinin özellikleri ayırt eder.\nDoğru akım devresinde seri ve paralel ölçüm tekniklerini açıklar."
+        },
+        {
+          "theme": "Lehimleme",
+          "hours": "24",
+          "E": "Devrenin Niteliğine Göre Lehim Telini Seçme\nHavya Çeşitleri\nLehim Yapma\nLehim Sökme",
+          "D": "Lehim teli alaşımını açıklar.\nİşe uygun lehim teli kalınlığını açıklar.\nHavya özelliklerini açıklar.\nİşin niteliğine göre havya seçer.",
+          "weights": "1,7,11,11"
+        },
+        {
+          "theme": "Baskı Devre",
+          "hours": "16",
+          "E": "Baskı Devre Plaketi\nElektronik Devre Elemanları Kılıf Çeşitleri\nBaskı Devre Kalemi Metodu\nElektronik Çizim Programı ile Baskı Devre Hazırlama\nFotorezist Yöntemi Kullanarak Baskı Devre Hazırlama\nSerigrafi Yöntemi Kullanarak Baskı Devre Hazırlama\nTuz Ruhu ve Perhidrol Karışımı ile Baskı Devre Plaketi Eritme\nDemir Üç Klorür (FeCl3) Kullanarak Baskı Devre Plaketi Eritme\nDelik Delme Makineleri\nMatkap Ucu (Delik Delme Ucu)\nBaskı Devre Plaketi Delinmesi\nDevre Elemanlarını Baskı Devre Plaketi Yerleştirme ve Lehimleme",
+          "D": "Devre şemasına göre baskı devre şeklini açıklar.\nBaskı devre şemasını pertinaks üzerine aktarmayı açıklar\nPertinaks çözeltisi hazırlamayı açıklar.\nBaskı devrenin yüzeyini temizleyerek lehimlemeyi açıklar\nDevre şemasına göre baskı devre şeklini çizer.\nPertinaks çözeltisi hazırlar.\nBaskı devre elemanlarını açıklar.\nBaskı devre örnek çizimini açıklar\nBaskı devreyi pertinak üzerine aktarmayı açıklar.\nPertinak üzerindeki yolların kalınlıklarını açıklar.\nBaskı devre örnek çizimlerini yapar.\nPertinak üzerine devreyi aktarır.",
+          "weights": "1,1,4,2,1,3,3,2,1,1,1,1"
+        },
+        {
+          "theme": "Güç Kaynağı",
+          "hours": "16",
+          "E": "Baskı Devre Plaketinin Çıkarılması\nBaskı Devre Plaketinin Eritilmesi\nEleman Bacak Deliklerinin Matkap ile Delinmesi\nDevre Elemanlarını Baskı Devre Plaketine İsimlerini Yazarak Yerleştirme ve Lehimleme\nDevre Elemanlarının Güç Kaynağı Kutusuna Yerleştirilmesi\nGüç Kaynağını Test Etme – Statik Ölçüm\nGüç Kaynağını Test Etme – Dinamik Ölçüm",
+          "D": "Güç Kaynağı elemanlarının baskı devresini çıkartmayı izah eder.\nGüç Kaynağı elemanlarına göre pertinaks büyüklüğünü seçmeyi izah eder.\nGüç Kaynağı elemanlarının bacak deliklerinin mesafelerini ve yerleşim noktalarını izah eder.\nGüç Kaynağı elemanların yerleştirme yönünü izah eder.\nGüç Kaynağı devresini sade ve küçük baskı devre çıkarır.\nGüç Kaynağı devresi için plaket eritme işlemi sırasında maske takar.\nGüç Kaynağı plaketi üzerinde elaman isimlerini anlaşılacak şekilde yazar.",
+          "weights": "4,2,2,3,4,4,4"
+        },
+        {
+          "theme": "SMD Elemanlar ve Çipsetler",
+          "hours": "24",
+          "E": "Sıcak Havalı Havya ile SMD Elemanın Sökülmesi\nSıcak Havalı Havya ile SMD Elemanın Lehimlenmesi\nSıcak Havalı Havya ile Küçük Paket Yapılı Entegrelerin Sökülmesi\nSıcak Havalı Havya ile Küçük Paket Yapılı Entegrelerin Lehimlenmesi\nSıcak Havalı Havya ile Çipsetlerin Sökülmesi\nSıcak Havalı Havya ile Çipsetlerin Lehimlenmesi",
+          "D": "SMD elemanlarının çalışma ısısı katalog değerlerini açıklar.\nLehimleme işlemi için SMD elemanın yerleşim yüzeyine uygun lehim vermeyi izah eder.\nSıcak havalı havyayı kullanarak SMD elemanını yüzeyden söker.\nKüçük paket yapılı entegrelerin çalışma ısısı değerlerini katalog değerlerini açıklar.\nLehimleme işlemi için küçük paket yapılı entegrelerin yerleşim yüzeyine uygun lehim vermeyi açıklar.\nPlaket üzerindeki küçük paket yapılı entegrelerin bacak yerlerine uygun lehim vererek sıcak havalı havya ile entegreyi montajını yapar.",
+          "weights": "4,6,4,5,4,4"
+        },
+        {
+          "theme": "Temel Mantık Devreleri",
+          "hours": "32",
+          "E": "Sayı Sistemleri\nSayı Sistemleri Arasındaki Dönüştürmeler\nMantıksal Kapılar\nMantıksal Kapı Entegresini Katalogdan Bulma\nMantıksal Kapıların Girişlerine Anahtarlama Elemanı Takma\nMantıksal Kapıların Çıkışına LED ve Röle Bağlantısı Yapma\nEntegrenin Enerji Bağlantılarını Yapma\nMantıksal Kapı Devresini Çalıştırma / Mantıksal Devreyi Sadeleştirme\nSadeleştirilen İfadenin Dalga Diyagramını Çizme\nSadeleştirilen İfadenin Doğruluk Tablosunu Hazırlama\nİki Değişkenli Karno Haritası\nÜç Değişkenli Karno Haritası / Dört Değişkenli Karno Haritası",
+          "D": "Onlu(decimal) sayı sistemlerini izah eder.\nikili(binary) sayı sistemlerini izah eder.\nİkili (binary) sayı sistemini onlu(decimal) sayı sistemine çervirmeyi açıklar.\nİkili (binary) sayı sistemini onaltılı (hexadesimal) sayı sitemine çevirmeyi açıklar.\nOnaltılı (hexadesimal) sayı sistemini İkili (binary ) sayı sitemine çevirmeyi açıklar.\nİkili sayı sisteminde toplama işlemini açıklar.\nİkili sayı sisteminde çıkarma işlemini açıklar.\nİkili (binary) sayı sistemini onlu(decimal) sayı sistemine çevirir.\nOnlu(decimal) sayı sistemini İkili (binary) sayı sistemine çevirir\nİkili (binary) sayı sistemini onaltılı (hexadesimal) sayı sitemine çevirir.\nOnaltılı (hexadesimal) sayı sistemini İkili (binary ) sayı sitemine çevirir.\nMantıksal kapı devresinin entegresini katalogdan bulmayı izah eder.",
+          "weights": "1,6,1,3,3,1,3,10,2,4,1,1"
+        },
+        {
+          "theme": "Tümleşik Devreler",
+          "hours": "32",
+          "E": "BCD Kodlayıcı (8421 Kodlayıcı)\nSekizli Kodlayıcı (Oktal Kodlayıcı)\nOn Altılı Kodlayıcı (Hexadecimal Kodlayıcı)\nYedi Segment Display Kod Çevirici\nİkiden Dörde Kod Çözücü\nBCD Kod Çözücü\nDörtten On Altıya Kod Çözücü\nDörtten Bire Çoklayıcı (4 x 1 Multiplexer)\nSekizden Bire Çoklayıcı (8 x 1 Multiplexer)\nOn Altıdan Bire Çoklayıcı (16 x 1 Multiplexer)\nBirden Dörde Azaltıcı (1 : 4 Demultiplexer)\nBirden Sekize Azaltıcı (1 : 8 Demultiplexer)",
+          "D": "Kodlayıcı özelliklerini açıklar.\nBCD kodlayıcıların özelliklerini açıklar.\nSekizli kodlayıcıların özelliklerini izah eder.\nOnaltı’lık kodlayıcıların özelliklerini izah eder.\nBinary’den BCD kod çeviricisinin çalışmasını açıklar.\nBCD den binary kod çeviricisinin çalışmasını izah eder.\nYedi parçalı ledin kod çeviricisinin çalışmasını izah eder.\nBCD kodlayıcı devresini çalıştırır.\nSekizli kodlayıcı devresini çalıştırır.\nOnaltılı kodlayıcı devresini çalıştırır.\nYedi parçalı ledin kod çeviricisinin devresini çalıştırır.\nKod (dekoder)çözücülerin özelliklerini izah eder.",
+          "weights": "3,3,3,3,3,3,3,3,3,3,2,2"
+        },
+        {
+          "theme": "Flip - Floplar",
+          "hours": "24",
+          "E": "İşlemsel Yükselteç (OPAMP) ile Kare Dalga Osilatör Devresi\nOsilatör Seçme – Multivibratör\nKristal Osilatör\n555 Entegresinin Osilatör Olarak Kullanılması\nRS Flip-Flop\nJK Flip-Flop\nD Flip-Flop\nT Flip-Flop",
+          "D": "Osilatör özelliklerini açıklar.\nOsilatör çeşitlerini izah eder.\nMultivibratör çeşitlerini izah eder.\nOsilatör devresini çalıştırır.\nKristal Osilatör özelliklerini açıklar.\n555 Osilatör entegresinin özelliklerini açıklar.\n555 Osilatör entegresini devresini çalıştırır.\nFlip-flop özelliklerini açıklar.",
+          "weights": "3,4,3,4,4,3,1,1"
+        },
+        {
+          "theme": "Sayıcılar",
+          "hours": "16",
+          "E": "Asenkron Sayıcılar\nSenkron Sayıcılar\nİkili (Binary) Sayıcı\nBCD (Binary Code Decimal, İkili kodlanmış onlu) Sayıcı\nMod Sayıcı\nKaskat Sayıcı\nHalka(Ring) Sayıcı\nJohnson Sayıcı",
+          "D": "Sayıcı özelliklerini açıklar.\nAsenkron sayıcıları açıklar.\nSayıcı devresini tasarlar.\nİleri geri sayıcı yapar.\nSenkron ileri geri sayıcı devresini çalıştırır.\nİkili sayıcı özelliklerini açıklar.\nMod sayıcının özelliklerini açıklar.\nKaskat, halka, Johnson sayıcıların özelliklerini açıklar.",
+          "weights": "11,12,2,3,2,2,2,2"
+        },
+        {
+          "theme": "Kaydediciler",
+          "hours": "32",
+          "E": "Paralel Girişli Kaydediciler\nSeri Girişli Kaymalı Kaydediciler\nSeri Giriş- Seri Çıkışlı (SISO) Kaydediciler\nSeri Giriş- Paralel Çıkışlı (SIPO) Kaydediciler\nParalel Giriş- Paralel Çıkışlı (PIPO) Kaydediciler\nParalel Giriş- Seri Çıkışlı (PISO) Kaydediciler",
+          "D": "Paralel girişli kaydedici özelliğini açıklar.\nParalel girişli kaydedici devresini çalıştırır.\nSeri giriş - seri çıkış kaymalı kaydedicinin özelliğini açıklar.\nParalel giriş-seri çıkışlı kaymalı kaydedici özelliğini açıklar.\nSeri giriş - seri çıkış kaymalı kaydedicinin özelliğini çalıştırır.\nParalel giriş-seri çıkışlı kaymalı kaydedici özelliğini çalıştırır.",
+          "weights": "3,7,2,2,2,2"
+        }
+      ],
+      "hash": "b95b9b7388b00be404ee8f3afd46fbc75496e57343ec5e55bec3a728826242a7",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/ELEKTRONİK UYGULAMALARI 11-12 (Bilişim Teknolojileri).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "GRAFİK VE CANLANDIRMA 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/bilisim_mem9.rar",
+      "units": [
+        {
+          "theme": "Görüntü İşleme",
+          "hours": "32",
+          "E": "Program Kurulumu / Araçlar\nTemel Komutlar – Seçim Araçları (Selection Tools)\nRötuş Araçları / Katman Oluşturmak, Silmek, Çoğaltmak\nKatmanların Sırasını Değiştirmek / Katmanları Birleştirmek\nKatman Grupları / Neural Filters\nFiltreler (fılters) – Filter Gallery / Lens Correction\nFiltreler (fılters) – Liqufy / Blur\nFiltreler (fılters) – Blur Gallery / Render\nFiltreler (fılters) – Sharpen / Other\nBiçimli Yazılar Tasarlamak – Yazı Araçları Özellikleri / Metni Şekle Dönüştürmek\nBiçimli Yazılar Tasarlamak – Metni Maskelemek / Metne Filtre Uygulamak\nWeb Arayüzü İçin Yeni Belge Oluşturmak / Web Sayfası Olarak Kaydetmek",
+          "D": "Görüntü işleme programlarının kurulumunu yapar.\nProgram kurulumu yaptırılır.\nTemel komutları gruplandırır.\nTemel komutlar listelenir.\nKesme dilimleme araçları gösterilir.\nYazı araçları gösterilir.\nBoyama araçları gösterilir.\nBoyut ve çözünürlük ayarlarını yapar.\nTemel terimler anlatılır.\nBoyutlandırmada dikkat edilecek hususları anlatılır.\nDosya boyut orantısı ayarlanır.\nDosya yeniden boyutlandırılır.",
+          "weights": "8,5,11,4,10,2,1,2,5,9,8,8"
+        },
+        {
+          "theme": "Görsel Efekt Yazılımında Temel Düzenlemeler",
+          "hours": "20",
+          "E": "Çalışma Sahnesi Ayarları – Görsel Efekt Programında Açılış Ayarları\nÇalışma Alanı\nÇalışma Sahnesi Ayarları – Paneller\nÇalışma Alanını Kişiselleştirmek\nÇalışma Sahnesi Ayarları – Klavye Kısayolları\nMateryal Eklemek – Dosya Aktarmak (Import)\nMateryal Eklemek – Paneldeki Dosyaları Düzenlemek\nMateryal Eklemek – Kompozisyon Oluşturmak\nMateryal Eklemek – Araç Çubuğu (Toolbar)\nÇıktı (render) – Görsel Efekt Programıyla Render İşlemi\nÇıktı (render) – Media Encoder Programıyla Render İşlemi",
+          "D": "Gerekli programların kurulumunu yapar.\nProgram kurulumu yaptırılır.\nGörsel efekt yazılımında açılış ayarlarını yapar.\nÇalışma alanı ve paneller üzerinde kişiselleştirme ayarları yaptırılır.\nGörsel efekt yazılımına materyal ekler.\nMateryal ekleme seçeneklerini gösterilir.\nGörsel efekt yazılımına fotoğraf, video,ses dosyalarını (import) ekleme gerçekleştirilir.\nProject bölümünde dosyalama ve düzenin önemi vurgulanır(her tür dosya kendi katmanında yer almalıdır.)\nShape (şekil) eklendiğinde iç dolgu ve çizgi renklerinin/kalınlığının ayarlanması gösterilir.\nDönüştürme işlemlerini (transform) uygular.\nMateryallerin dönüştürme (transform) özellikleri gösterilir.",
+          "weights": "2,1,3,1,2,2,1,3,14,2,2"
+        },
+        {
+          "theme": "Hareketli Görüntüler",
+          "hours": "44",
+          "E": "Kompozisyona Nesne Eklemek / Kompozisyona Şekil Eklemek\nKompozisyona Dışarıdan Dosya Eklemek\nKompozisyonda Nesnelerin Görünüm Sırası / Kompozisyonun Ön İzlemesi\nKompozisyona Anahtar Kare Eklemek\nKompozisyonda Anahtar Kareleri Taşımak\nKatmanlar – Layer Menüsünden Katman Özelliklerini Değiştirmek\nPre-composition Oluşturmak / Zaman Cetvelinin İşlevleri\nKompozisyona Yazı Katmanı Eklemek / Text Açılır Menüsü\nTransform Açılır Menüsü\nTemel Şekil Araçlarıyla Şekil Oluşturmak\nÇizilen Şekle Yeni Köşeler Eklemek ve Köşeleri Silmek\nKukla Aracı (Puppet Pin Tool)",
+          "D": "Materyallerin kompozisyon zaman çizelgesi panelinde dönüştürme işlemlerini yapar.\nZaman çizelgesine nesne ekleme (shape,resim video,ses), sıraya dizme,kompozisyona uygun konumlandırma,dönüştürme işlemleri yapması sağlanır.\nAnahtar karelerle dönüştürme ve hareketin hız ve zaman ayarlarını yapar.\nAnahtar karelerin eklenmesi, timeline üzerinde taşıma silme kopyalama yapıştırma işlemlerinin özellikleri açıklanır.\nGrafik editörü kullanarak hareketin hız ve zaman ayarlarını yapma sağlanır.\nBirden fazla materyali kullanarak katman düzenlemesi yapabilir.\nMateryallerin katman(layer)panelini kullanarak ayarlama sağlanır.\nKatmanların renk karışımlarını belirleyerek farklı görüntüler oluşturabilir.\nMateryallerin etiketlerini(label) kompozisyon süresine göre uzatır, kısaltır.\nEtiketlerin(label)süresini katman paneline göre uzatıp kısaltma açıklanır.\nKompozisyona uygun hazırlanan yazıları dönüştürme işlemleriyle uygular.\nYazı karakter ve biçimsel özelliklerinin kullanılma sağlanır.",
+          "weights": "2,3,4,3,7,12,8,2,15,5,16,16"
+        },
+        {
+          "theme": "Maskeleme Teknikleri",
+          "hours": "28",
+          "E": "Shape Nesnesi Kullanarak Maskelemek\nPen Aracını Kullanarak Maskelemek\nTrack Matte Yöntemiyle Maskelemek",
+          "D": "Farklı katmanlarda oluşturulan maskeleme alanları birleştirerek görüntüler oluşturur.\nMaskenin path özellikleri kullanılarak maskeyi animasyonlarda kullanma açıklanır.\nRenk ayrıştırmayla yapılmış görüntülerle yeni görüntüler oluşturma sağlanır.",
+          "weights": "9,5,5"
+        },
+        {
+          "theme": "Görüntü Efekti Oluşturma",
+          "hours": "20",
+          "E": "Efektlerin Nesnelere Eklenmesi\nEfektler – Effect Control Paneli\nEfektler – Adjusment Layer ve Efekt Kontrolü\nEfektler – Plugin Eklemek",
+          "D": "Belirlenen efektlerin oluşturulan alana göre sıralama ve ayarlarını yapar.\nEfektlerde komut satırları kullanma açıklanır.\nKamera çeşitleri ve kameranın lens özelliklerinin ayarlanması açıklanır.\nÇalışmaya uygun ışık tipini belirleyerek hareketlendirir.",
+          "weights": "1,1,2,2"
+        }
+      ],
+      "hash": "8c265249db43c0a153444a2dfbe4e4520ee1b7c7b657cccca3c8aa3accb3a911",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/GRAFİK VE CANLANDIRMA 11 (Bilişim Teknolojileri).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "NESNE TABANLI PROGRAMLAMA 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/bilisim_mem9.rar",
+      "units": [
+        {
+          "theme": "Çalışma Ortamı ve Temel İşlemler",
+          "hours": "30",
+          "E": "Nesne tabanlı programlama çalışma ortamı\nİsim uzayları (Namespace)\nDeğişkenler ve temel veri türleri\nAritmetiksel operatörler",
+          "D": "Yazım hatalarını dikkate alarak nesne tabanlı programlama çalışma ortamını kullanır.\nNesne tabanlı programlama yazılımı arayüz menülerini yerleştirir ve yer değiştirir.\nForm uygulaması yaptırır.\nForm uygulaması nesne ekletir.\nForm uygulamasında nesneye kod yazdırır.\nForm uygulamasını çalıştırılmasını sağlar.\nYazım hatalarını dikkate alarak isim uzaylarını kullanır.\nİsim uzaylarını programda tanımlatıp kullandırır.\nUsing ifadesini kullandırır.\nTanımlama kurallarını dikkate alarak değişkenleri ve temel veri türlerini kullanır.\nDeğişkenleri tanımlatır.\nTemel veri türlerini kod yazarken doğru kullanılmasını sağlar.\nDeğişkenlerin kapsam aralığı belirlenir.\nİşlem önceliğine göre aritmetiksel operatörleri kullanır."
+        },
+        {
+          "theme": "Karar ve Döngü Yapıları",
+          "hours": "40",
+          "E": "Karar ifadeleri\nMantıksal operatörler\nDöngüler\nHata Ayıklama",
+          "D": "Yazım kurallarına dikkat ederek şart ifadelerini kullanır.\nŞart ifadesi yazım kurallarını açıklar.\nŞart ifadesini kullanacağı yerleri örneklemleri ile belirtir.\nBloklar kullanarak gruplama yaptırır.\nİç içe şart ifadeleri ile uygulama yaptırır.\nSwitch-Case ifadesi ile ilgili yazım kuralına uygun uygulama yaptırır.\nMantıksal operatörleri öncelik sırasına uygun kullanır.\nMantıksal değişken tanımlayarak programda kullandırır.\nMantıksal operatörleri uygulamada kullandırır.\nOperatör öncelik sırasına uygun uygulama yaptırır.\nYazım formatına dikkat ederek döngü yapılarını kullanır.\nDöngü yapıları yazım kuralına göre basitten karmaşığa doğru uygulama yaptırır.\nDöngüyü kesme ve devam ettirme ile ilgili örnekler yaptırır.\nProgramda hata ayıklaması yapar."
+        },
+        {
+          "theme": "Sınıflar (Class)",
+          "hours": "80",
+          "E": "Sınıflar ve nesneler\nSınıf özellikleri\nMetot oluşturma ve çağırma\nMetotları Aşırı Yükleme\nErişim belirleyiciler\nKapsülleme, kalıtım ve çok biçimlilik\nArayüzler\nSoyut sınıflar,\nStatik,\nİsimsiz,\nMühürlü ve Parçalı sınıflar",
+          "D": "İhtiyaca uygun sınıf tanımlaması yapar.\nİhtiyaca uygun sınıf tanımlatır.\nSınıfa ait özellikleri açıklar.\nSınıfa ait özellikler açıklanır.\nTanımlama adımlarına dikkat ederek metotları tanımlar.\nMetot tanımlatır.\nOluşturulan metodun nasıl kullanılacağı açıklanır.\nFarklı metot imzaları tanımlayarak metotları aşırı yükler.\nFarklı metot imzaları tanımlatarak metotları aşırı yükler.\nSınıfların erişim türünü belirler.\nSınıfların erişim türleri açıklanır.\nStatik (static) sınıfları açıklanır.\nMühürlü (sealed) sınıfları açıklanır.\nKapsülleme (Encapsulation), Kalıtım (Inheritance) ve Çok biçimlilik (Polymorphism) prensiplerini kullanır."
+        },
+        {
+          "theme": "Diziler (Arrays) ve Koleksiyonlar (Collections)",
+          "hours": "40",
+          "E": "Diziler\nKoleksiyonlar",
+          "D": "Dizi tanımlama kurallarına dikkat ederek dizileri kullanır.\nDizi tanımlama kuralları açıklanır.\nÇok boyutlu diziler açıklanır.\nİhtiyaca uygun olarak dizileri kullandırır.\nKoleksiyon sınıflarının farklarına göre kullanır.\nProgram akışında uygun olan koleksiyon sınıf seçimini yaptırır.\nÇeşitli koleksiyon türleri oluşturarak program içerisinde kullandırır."
+        },
+        {
+          "theme": "Form Uygulamaları",
+          "hours": "80",
+          "E": "Formlar ve özellikleri\nForm elemanları\nİletişim kutuları",
+          "D": "Form oluşturur.\nForm oluşturmayla ilgili özellikleri içeren uygulamayı yaptırır.\nİstenilen özellik ve içerikteki iletişim kutularıyla çalışır.\nUygulamada iletişim kutularını kullandırır."
+        },
+        {
+          "theme": "Veri Tabanı İşlemleri",
+          "hours": "90",
+          "E": "Veri tabanı yazılımı kurulumu\nVeri tabanı oluşturma\nTablolar ve özellikleri\nAnahtar alan ve indeks oluşturma\nTablolar arası ilişkiler\nSQL komutları\nVeri tabanına bağlantı sağlama\nVerilere erişim işlemleri\nVeri ekleme, silme, güncelleme işlemleri\nORM aracını kullanma",
+          "D": "Açık kaynak veri tabanı yazılımını kurar.\nAçık kaynak veri tabanı yazılımının kurulumu açıklanır.\nVeri tabanı oluşturur.\nVeri tabanı oluşturma işlemleri açıklanır.\nVeri tabanında tabloları kullanır.\nOluşturulan veri tabanında tablo kullanımı açıklanır.\nTabloda gerekli Birincil anahtar, Indeks alanları açıklanır.\nSQL komutlarını kullanır.\nSQL komutları kullanımı açıklanır.\nSQL komutları ile veri listeleme, filtreleme işlemleri açıklanır.\nSQL komutları ile veri ekleme işlemleri açıklanır.\nSQL komutları ile veri güncelleme işlemleri açıklanır.\nSQL komutları ile veri silme işlemleri açıklanır.\nForm uygulamasında veri tabanı kullanımı açıklanır."
+        }
+      ],
+      "hash": "1779b27b703bced8cf2ff0e872f85cdbf523fce6bfb94e7e390e80493a62efa5",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "ROBOTİK VE KODLAMA 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/bilisim_mem9.rar",
+      "units": [
+        {
+          "theme": "Robotik için Mikrodenetleyici kart",
+          "hours": "8",
+          "E": "Mikrodenetleyici Kart Yapısı ve Çeşitleri\nRobot Türleri ve Eğitsel Amaçlı Robotlar\nRobotta Mekanik/Elektromekanik Bileşenler\nRobotta Elektronik Bileşenler",
+          "D": "Mikrodenetleyici kart yapısı ve çeşitlerini açıklar.\nMikrodenetleyici kartın fiziksel yapısını açıklar.\nMikrodenetleyici kart çeşitlerini listeler.\nOnline çizim ve simülasyon programına giriş yapar.\nOnline çizim ve simülasyon programının menülerini kullanır.\nOnline çizim ve simülasyon programında Blink uygulamasını yapar.\nRobot türleri ve eğitsel amaçlı robotları açıklar.\nRobot kavramını açıklar.\nRobot çeşitlerini açıklar.\nEğitsel robotlarla ilgili kapsamlı bilgi verir.\nOnline çizim ve simülasyon programında düğme (buton) uygulamasını yapar.\nRobotta mekanik/elektromekanik bileşenleri açıklar.\nOnline çizim ve simülasyon programında LED uygulamalarını yapar.\nRobotta elektronik bileşenleri açıklar."
+        },
+        {
+          "theme": "Mikrodenetleyici kart Uygulamaları",
+          "hours": "80",
+          "E": "Sistem Gereksinimlerine Uygun Mikrodenetleyici Kart\nMikrodenetleyici Kartın Bilgisayarla Bağlantısının Gerçekleştirilmesi\nGeliştirme Ortamının Kullanılması\nSeri İletişim Yöntemleri\nGeliştirme Ortamında Operatörlerin Kullanılması\nGeliştirme Ortamında Değişkenlerin Kullanılması\nGeliştirme Ortamında Fonksiyonların Kullanılması\nOrtam Kütüphaneleri",
+          "D": "Sistem gereksinimlerine uygun mikrodenetleyici kart yazılımı kurulumunu yapar.\nMikrodenetleyici kart yazılımını açıklar ve kurulumunu yapar.\nBilgisayarla mikrodenetleyici kart arasında uygun yöntemlerle bağlantı oluşturur.\nBilgisayar ile mikrodenetleyici arasında bağlantı oluşturmak için gerekli olan adımları anlatır.\nBlink örnek uygulamasının program kodlarını anlatır.\nMikrodenetleyici kart çeşitlerini ve bağlantı portunun seçilmesini anlatır.\nMikrodenetleyici karta programın yüklenmesini anlatır ve uygular.\nGeliştirme ortamı söz dizimi kurallarını programa uygun şekilde kullanır.\nLED yapısını anlatır.\nBreadboard kullanımını anlatır.\nMikrodenetleyici IDE programında söz dizim kurallarını anlatır.\nMikrodenetleyici kart ve Breadboard’a gerekli devre elemanlarının takılmasını gösterir.\nMikrodenetleyici kart ile 1 LED’li uygulamanın çalışma mantığını anlatır ve uygulamasını yapar.\nMikrodenetleyici kart ile 2, 5 ve 7 LED’li uygulamalarını yapar."
+        },
+        {
+          "theme": "Robot Uygulamaları",
+          "hours": "56",
+          "E": "Özgün Proje Çalışması\nProjenin Sunumu",
+          "D": "Bireysel veya toplumsal soruna çözüm üreten özgün bir proje geliştirir.\nEğitsel robot bileşenlerini anlatır ve gösterir.\nRobot gövdesini anlatır ve gösterir.\nMotorlar konusunu anlatır ve gösterir.\nTekerlekler konusunu anlatır ve gösterir.\nMotor Sürücüleri anlatır ve gösterir.\nMesafe sensörünü anlatır ve gösterir.\nÇizgi izleme sensörünü anlatır ve gösterir.\nIR alıcıları anlatır ve gösterir.\nEnerji kaynağı konusunu anlatır ve gösterir.\nEğitsel robotun devre şemasını anlatır.\nEğitsel robotun montajını anlatır ve uygulamasını yapar.\nEğitsel robotun programlanmasını anlatır ve uygulamasını yapar.\nProje sunumu yapar."
+        }
+      ],
+      "hash": "4bcca876fcf7b76dd347f136346a2bf54a9f571b57ae6d00ad5aa91264810347",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/ROBOTİK VE KODLAMA 11-12 (Biyomedikal Cihaz Teknolojileri).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "MİKRODENETLEYİCİ 12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/bilisim_mem9.rar",
+      "units": [
+        {
+          "theme": "Sayısal İşlemler",
+          "hours": "36",
+          "E": "Sayı sistemleri ile sayısal işlemler\nTemel lojik kapılarla mantıksal işlemler\nTemel lojik entegrelerle devreler",
+          "D": "Sayı sistemleri ile sayısal işlemler\nTemel lojik kapılarla mantıksal işlemler\nTemel lojik entegrelerle devreler"
+        },
+        {
+          "theme": "Mikrodenetleyiciyi Programlama",
+          "hours": "36",
+          "E": "Mikro İşlemci / Programlama Yazılımının Kurulumu\nDDRx Kaydedicisi / Bitwise Operatörler\nMikrodenetleyiciyle Buton Kontrolü / Matris LED Display\nKarakter LCD / Step Motorlar\nSPI Haberleşmesi / ADC’nin İç Yapısı\nDAC / Z/S0 Çalışma Modları\nÖn Ölçekleyici (Prescaler) Kullanımı\nZ/S0 Modülünde Z/S Kesmelerinin Etkinleştirilmesi\nZ/S1 PWM Çalışma Modları / Z/S1 Modülü Z/S Kaydedicileri\nZ/S1 Çıkış Karşılaştırma Kaydedicileri\nZ/S2 Modülü / Z/S2 Modülünde Çıkış Karşılaştırma Kaydedicileri\nZ/S2 Modülünde Z/S Kesmelerinin Etkinleştirilmesi",
+          "D": "Mikrodenetleyiciyi ve programı\nMikrodenetleyiciyi ve programı\nMikrodenetleyiciyi ve programı\nMikrodenetleyiciyi ve programı\nMikrodenetleyici ile giriş - çıkış kontrolü\nMikrodenetleyici ile giriş - çıkış kontrolü\nMikrodenetleyici ile giriş - çıkış kontrolü\nMikrodenetleyici ile giriş - çıkış kontrolü\nMikrodenetleyiciye programı yükleyerek test etme\nMikrodenetleyiciye programı yükleyerek test etme\nMikrodenetleyiciye programı yükleyerek test etme\nMikrodenetleyiciye programı yükleyerek test etme",
+          "weights": "30,19,30,30,30,12,4,11,7,10,5,5"
+        },
+        {
+          "theme": "Mikrodenetleyici ile Çevre Birimlerini Bağlama",
+          "hours": "36",
+          "E": "Mikro denetleyici ile tuş takımından veri okuma\nMikro denetleyici ile display kontrolü\nMikro denetleyici ile röle kontrol uygulamaları\nMikro denetleyici ile motor kontrol uygulamaları\nMikro denetleyici ile haberleşme uygulamaları",
+          "D": "Mikro denetleyici ile tuş takımından veri okuma\nMikro denetleyici ile display kontrolü\nMikro denetleyici ile röle kontrol uygulamaları\nMikro denetleyici ile motor kontrol uygulamaları\nMikro denetleyici ile haberleşme uygulamaları"
+        },
+        {
+          "theme": "Mikrodenetleyici ile Analog İşlemler",
+          "hours": "36",
+          "E": "Mikrodenetleyici ADC, DAC çevrim kontrolü\nMikrodenetleyici ile sıcaklık kontrolü",
+          "D": "Mikrodenetleyici ADC, DAC çevrim kontrolü\nMikrodenetleyici ile sıcaklık kontrolü"
+        }
+      ],
+      "hash": "c114adb9ca3d90d76fbcc76fb2d2b77e6b6d291513b1376ef27f4b44a0b2799d",
+      "formDate": "10.07.2025",
+      "grade": "12",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/MİKRODENETLEYİCİ 11-12 (Bilişim Teknolojileri).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "SİSTEM BAKIM VE ONARIM 12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/bilisim_mem9.rar",
+      "units": [
+        {
+          "theme": "Sistem Koruyucu Bakım",
+          "hours": "10",
+          "E": "Gerekli koruyucu bakım işlemini yapma\nElektrostatik yükü boşaltma",
+          "D": "Koruyucu bakımın gerekliliğini açıklar.\nKoruyucu bakım için kullanılan araç gereçleri listeler.\nÇevresel yönergeleri listeler.\nZararlı maddelerin güvenli şekilde elden çıkarılmasını açıklar.\nMalzeme güvenliği veri sayfalarını içeriğini açıklar.\nBakım yapılacak ortamın uygun duruma getirir.\nOrtamda bulunan zararlı maddeleri güvenli şekilde imha eder.\nElektrostatik yük boşaltma (ESD Elektrostatik Deşarj) işlemini açıklar.\nAnti statik ve elektro statik malzemeleri açıklar.\nTopraklama bağlantılarını yapar.\nElektro statik malzemeleri kullanılabilir duruma getirir."
+        },
+        {
+          "theme": "Güç Kaynağı(Power Supply) Bakımı",
+          "hours": "20",
+          "E": "Güç kaynağı özelliklerinin tespiti\nGüç kaynağı arıza türlerinin tespiti",
+          "D": "Güç Kaynağının (PowerSupply) maksimum çıkış gücü (Watt) kademelerini açıklar.\nGüç Kaynağının çıkış kablo renk standartlarını açıklar.\nGüç Kaynağının çıkış kablo soketlerinin çeşitlerini açıklar.\nGüç Kaynağının üzerinde maksimum çıkış gücünü tespit eder\nGüç Kaynağını çıkış kablolarının renklerinin özelliklerini ayırt eder.\nGüç Kaynağının çıkış kablo soketlerini ayırt eder.\nGüç Kaynağı enerji dengesizliği arızalarını açıklar.\nGüç Kaynağının tetikleme işlemini açıklar.\nGüç Kaynağının (110/220) anahtarının kullanımını açıklar.\nGüç Kaynağı çıkış kablolarındaki enerji seviyelerini açıklar.\nGüç Kaynağı üzerinde biriken tozlarının temizleme yöntemlerini açıklar.\nGüç Kaynağı giriş voltaj dengesizliğini ayarlar."
+        },
+        {
+          "theme": "Anakartlar",
+          "hours": "20",
+          "E": "Anakart özelliklerini tespit etme\nAnakart arıza türlerini tespit etme",
+          "D": "Anakart çalışma sistemini açıklar.\nAnakart üretici kullanıcı kitapçığından faydalanmasını açıklar.\nAnakart üzerindeki yonga setlerini açıklar.\nAnakart genişleme yuvalarını açıklar.\nAnakart üzerindeki bağlantı noktalarını izah eder.\nÜretici kullanım kılavuzunu kullanır.\nAnakart üzerindeki model numarasını gösterir.\nAnakart üzerindeki yonga setlerini gösterir.\nAnakart üzerindeki genişleme yuvalarını gösterir.\nAnakart üzerindeki bağlantı noktalarını gösterir\nAnakart üzerinde oluşan arızaları sıralar.\nAnakart üzerindeki yüzeysel tozları temizlemeyi açıklar."
+        },
+        {
+          "theme": "İşlemciler",
+          "hours": "20",
+          "E": "İşlemci çalışma performansını etkileyen faktörleri tespit etme\nİşlemci soğutucu bakımı",
+          "D": "Power Supply İşlemci güç kablosunun önemini açıklar.\nBios işlemci fan hızını ve çalışma ısısını kontrol etmeyi açıklar.\nArızalı işlemciyi anakart üzerinde ikaz sesine göre açıklar.\nİşlemci güç kablosunu takar.\nBios işlemci fan hızını ve çalışma ısısını kontrol eder\nAnakart ikaz sesi ile işlemci arızasını tespit eder.\nİşlemci fan temizliğinin önemini açıklar.\nİşlemci ile soğutucu arasındaki termal macunun önemini açıklar.\nPower Supply’in İşlemci güç kablosunun önemini açıklar.\nİşlemci soğutucu bakımı yapma yöntemlerini açıklar.\nİşlemci fanını temizler\nİşlemci termal macununu kullanır."
+        },
+        {
+          "theme": "Bellek Birimleri",
+          "hours": "20",
+          "E": "Bellek biriminin çeşitleri\nBellek birimlerinin bakımları",
+          "D": "Bellek çeşitlerini listeler.\nAnakart ve bellek uyum ilkelerini açıklar.\nAnakart çeşidine göre kullanılacak bellek çeşidini açıklar.\nRam belleklerin çalışma hızlarını açıklar.\nAnakartın özelliğine göre kullanılacak ram bellek seçer.\nAnakart üzerine ram belleği takar.\nBios ekranından ram bellek çalışma frekanslarını ayarlar/değiştirir\nBellek biriminde oluşabilecek arızları sıralar.\nAnakart üzerindeki ram soket yapısını açıklar.\nRam bellek soketinin temizliğinin önemini açıklar.\nArızalı bellek biriminin anakart üzerinde verilen ikaz sesi ile tespit etmeyi açıklar.\nBellek birimi arızasını tespit eder."
+        },
+        {
+          "theme": "Disk Sürücüleri",
+          "hours": "20",
+          "E": "Sabit diskin bağlantı arızaları\nOptik sürücülerin bağlantı arızaları",
+          "D": "Sabit diskin çeşitlerini listeler.\nSabit diskin bağlantı soketlerini listeler.\nSabit disk data bağlantı noktalarını ve enerji bağlantı kablolarını açıklar.\nBirden fazla sabit disk bağlantısını açıklar.\nArızalı data veya enerji kabloları açıklar.\nSabit diskten gelen mekanik arıza seslerini açıklar.\nSabit diskin bağlantılarını söker.\nSabit diskin bağlantı kablolarını test eder.\nBirden fazla sabit disk bağlantısını yapar.\nSabit disk arızalarını tespit eder.\nSabit disk mekanik sesleri neden kaynaklandığını gösterir.\nSabit diskin arızalarını giderir."
+        },
+        {
+          "theme": "Donanım Kartları",
+          "hours": "30",
+          "E": "Ekran kartının ve ek donanım kartlarının çeşitlerini tespit etme\nEkran kartının bakımını yapma\nEk donanım kartlarının bakımını yapma",
+          "D": "Ekran kartının çeşitlerini listeler.\nAnakart üzerindeki ekran kartı soketlerini açıklar.\nEkran kartının dış birim bağlantı noktalarını açıklar.\nEkran kartı fan çalışmasını açıklar.\nEkran kartı bellek yapısını açıklar.\nSes Kartının özelliklerini açıklar.\nTv Kartının özelliklerini açıklar.\nEkran kartının anakart üzerindeki yuvalarını gösterir.\nEkran kartı çıkış portlarını ve çeşitlerini gösterir.\nSes kartının anakart üzerindeki yuvasını gösterir.\nTV kartının anakart üzerindeki yuvasını gösterir.\nEkran kartının anakart üzerindeki yuvalarının tozların temizliğinin önemini açıklar."
+        },
+        {
+          "theme": "Post (İlk Açılış)",
+          "hours": "30",
+          "E": "Klavye, fare, barkod okuyucu ve güç kablosunun bakımları\nBIOS yapılandırması\nİlk açılış esnasında oluşabilecek hataları giderme",
+          "D": "Klavye çeşitlerini listeler.\nFare çeşitlerini listeler.\nBarkod okuyucu çeşitleri listeler.\nKlavye bakımının önemini açıklar\nFare bakımının önemini açıklar.\nKlavye bakımını yapar.\nFare bakımını yapar.\nBarkod okuyucu bakımını yapar.\nGüç kablosu sağlamlık testini yapar.\nBIOS çeşitlerini listeler.\nBIOS pilinin önemini açıklar.\nBIOS ayarlarının yapılmasının önemini açıklar."
+        },
+        {
+          "theme": "Görüntü İşleme Cihazları",
+          "hours": "30",
+          "E": "LED, LCD ekranları bağlama\nPlazma ekranları bağlama\nYansıtma (Projeksiyon) ekranları bağlama",
+          "D": "LED, LCD ekranların özelliklerini listeler.\nLED, LCD soket bağlantı tiplerini listeler.\nLED, LCD soket bağlantılarından kaynaklanan kullanıcı hatalarını açıklar.\nLED, LCD ekranların bağlantı noktalarını tespit eder.\nLED, LCD ekranların soket tiplerini gösterir.\nPlazma ekranları özelliklerini listeler.\nPlazma soket bağlantı tiplerini listeler.\nPlazma soket bağlantılarından kaynaklanan kullanıcı hatalarını açıklar.\nPlazma ekranların bağlantı noktalarını tespit eder.\nPlazma ekranların soket tiplerini gösterir.\nProjeksiyon ekranları özelliklerini listeler.\nProjeksiyon soket bağlantı tiplerini listeler."
+        },
+        {
+          "theme": "Yazıcılar",
+          "hours": "30",
+          "E": "Nokta vuruşlu yazıcının sisteme tanıtımı ve bakımı\nMürekkep püskürtmeli yazıcının sisteme tanıtımı ve bakımı\nLazer yazıcıların sisteme tanıtımı ve bakımı\nTermal yazıcıların sisteme tanıtımı ve bakımı",
+          "D": "Nokta vuruşlu yazıcının sisteme tanıtımı ve bakımı\nMürekkep püskürtmeli yazıcının sisteme tanıtımı ve bakımı\nLazer yazıcıların sisteme tanıtımı ve bakımı\nTermal yazıcıların sisteme tanıtımı ve bakımı"
+        },
+        {
+          "theme": "Dizüstü Bilgisayarlar",
+          "hours": "50",
+          "E": "Laptop klavye bakımı ve arızaları\nLaptop ram arızlarını giderme\nLaptop optik sürücü bakımını yapma\nLaptop fan arızalarını tespit etme ve bakımını yapma\nLaptop batarya arızalarını tespit etme",
+          "D": "Dizüstü bilgisayar klavye sökme yöntemini açıklar.\nDizüstü bilgisayar klavye tuşlarının sökme biçimini açıklar.\nDizüstü bilgisayar klavye soket bağlantılarının şerit uçlarını açıklar\nDizüstü bilgisayar klavye sökme işlemini gösterir.\nDizüstü bilgisayar klavye tuşlarını söker ve takar.\nDizüstü bilgisayar klavye soket bağlantılarının şerit uçlarını gösterir.\nDizüstü bilgisayarın ana kartından gelen ram bellek hata ikaz sesine göre ram belleğin arızasını açıklar.\nDizüstü bilgisayarın ram bellek bakım işlemini açıklar.\nDizüstü bilgisayar ram belleğinin ikaz sesinin sebebini gösterir.\nDizüstü bilgisayarda ram belleğinin yuvasının bakım işlemlerini yapar.\nDizüstü bilgisayarın optik sürücü sökme ve takma işlemini açıklar.\nDizüstü bilgisayar optik sürücünün kızak üzerindeki bağlantı noktasını açıklar."
+        },
+        {
+          "theme": "Tabletler",
+          "hours": "20",
+          "E": "Tablet bilgisayarın temel bakım işlemlerini yapma\nTablet bilgisayarlardaoluşan sorunları giderme",
+          "D": "Tablet bilgisayarın kullanıcı kılavuzuna uygun bakım işlemlerini açıklar.\nTablet bilgisayarın giriş/çıkış soket yuvalarının temizliğinin önemini açıklar.\nTablet bilgisayarın kullanıcı kılavuzuna uygun bakım işlemlerini yapar.\nTablet bilgisayarın giriş/çıkış soket yuvalarının temizliğini yapar.\nTablet bilgisayarın yazılım sorunlarını açıklar.\nTablet bilgisayarların harici ortam bağlantı sorunlarını açıklar.\nTablet bilgisayarların batarya sorunlarını açıklar.\nTablet bilgisayarın yazılım problemlerini giderir.\nTablet bilgisayarların harici ortam bağlantı problemlerini giderir.\nTablet bilgisayarların batarya arızalarını yapar."
+        },
+        {
+          "theme": "Sistem Koruyucu Yazılımları",
+          "hours": "20",
+          "E": "Bilgisayarın çevre birimleri için koruyucu bakımını yapma\nKoruyucu bakım için bilgisayar yazılımlarını kullanma\nKoruyucu bakım için güç kaynağı bağlantılarını yapma",
+          "D": "Bilgisayarın çevre birimlerin koruyucu bakımın önemini açıklar.\nKoruyucu bakım yapılacak çevre birimlerini listeler.\nBilgisayar çevre birimlerini bakım için hasar vermeden söker.\nBakımı yapılacak malzemeye uygun bakım malzemesini seçer.\nKoruyucu bakım için gerekli bilgisayar yazılımlarını açıklar.\nKullanıcının dosya yedeklerinin alınmasının önemini açıklar.\nVirüslerin bulaşma yöntemlerini açıklar.\nAnti-virüs programlarının çalışma özelliklerini açıklar.\nGüvenlik duvarı(Firewall) özelliklerini açıklar.\nDosya kurtarma işlemlerini açıklar.\nBilgisayarda bulunan kullanıcıya ait dosyaların yedeklerini alır.\nAnti-virüs programlarının ayarlarını yapar."
+        },
+        {
+          "theme": "Yazılım Sorunlarını Giderme",
+          "hours": "20",
+          "E": "Sorun gidermenin temel işlemlerini gerçekleştirme\nSistem açılış sorunlarını giderme\nVeri yedekleme ve kurtarma",
+          "D": "Kullanıcıdan bilgi alma ve değerlendirmenin önemini açıklar\nYazılım değişiklikleri saptamayı açıklar.\nYazılım hatasını saptamayı ve düzeltmeyi açıklar\nYazılımda tespit ettiği hatayı gösterir.\nYazılımda hata düzeltme işlemlerini yapar.\nİşletim sistemi ilk açılış dosyaları hatalarını açıklar.\nBios ilk açılış sürücüsünü açıklar.\nSistem açılışında tespit ettiği hatalı dosyaları düzeltir.\nBios ilk açılış programı(cd, flashdisk, vb.) hazırlar.\nYazılımların yedek almanın önemini açıklar.\nYazılımların veri sorunlarında yedeklerin geri alınmasının önemini açıklar.\nYazılımın yedek alma işlemini yapar"
+        },
+        {
+          "theme": "İşletim Sistemi Sorunlarını Giderme",
+          "hours": "20",
+          "E": "Genel işletim sistemi sorunları\nSunucu işletim sistemi sorunları",
+          "D": "İşletim sisteminin genel özelliklerini açıklar.\nİşletim sistemi genel sorunlarını açıklar.\nİşletim sistemi donanımsal çakışmaları açıklar.\nİşletim sisteminin genel özelliklerini gösterir.\nİşletim sistemi genel sorunlarını çözer.\nİşletim sistemi donanımsal çakışmaları giderir.\nSunucu işletim sisteminin genel özelliklerini açıklar.\nSunucu işletim sistemi genel sorunlarını açıklar.\nSunucu işletim sistemi donanımsal çakışmaları açıklar.\nSunucu işletim sisteminin genel özelliklerini gösterir.\nSunucu işletim sistemi genel sorunlarını giderir.\nSunucu işletim sistemi donanımsal çakışmaları giderir."
+        }
+      ],
+      "hash": "49b11819b3a83db80eef65e999a78ef6431c43c6df069908ad9a516e4239c9f7",
+      "formDate": "10.07.2025",
+      "grade": "12",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "MOBİL UYGULAMALAR 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/bilisim_mem9.rar",
+      "units": [
+        {
+          "theme": "Mobil Uygulamaya Giriş",
+          "hours": "10",
+          "E": "İşletim sistemine uygun uygulama geliştirme\nUygulama geliştirme ortamını kullanarak proje oluşturma",
+          "D": "İşletim sistemine uygun uygulama geliştirme ortamını kurar.\nJava geliştirme paketinin kurulumunu yaptırır.\nUygulama geliştirme ortamının kurulumunu yaptırır.\nSanal makineyi yapılandırmasını gösterir.\nUygulama geliştirirken farklı tasarım yapılarını kullanır.\nUygulamada kullanılacak farklı aktivity ekranlarına ulaştırır.\nGeliştirilen uygulama için en uygun aktivity ekranını seçtirir.\nUygulama geliştirme ortamını kullanarak proje oluşturur.\nYeni bir proje oluşturma adımlarını gösterir.\nKütüphane ekleme komutlarını kullanarak harici kütüphaneleri ekletir."
+        },
+        {
+          "theme": "Temel Komutlar",
+          "hours": "20",
+          "E": "Veri tipi isimlendirme kurallarına ve ihtiyaca uygun veri tipleri ve sabitleri kullanma\nOperatörleri kullanma",
+          "D": "Veri tipi isimlendirme kurallarına ve ihtiyaca uygun veri tipleri ve sabitleri kullanır.\nİhtiyaca uygun yapıda veri tipi tanımını gösterir.\nİhtiyaca uygun yapıda sabit tanımını gösterir.\nVeri tipine uygun veri atama işleminin yaptırır.\nKlavyeden veri tipine değer atama işlemini uygulatır.\nKod bloklarına açıklama satırları ekletir.\nİşlem önceliğini dikkate alarak operatörleri kullanır.\nTekli operatörleri kullanarak aritmetiksel işlemleri yaptırır.\nİkili aritmetiksel operatörleri kullanarak aritmetiksel işlemleri yaptırır.\nAritmetiksel operatörleri kullanarak aritmetiksel işlemleri yaptırır.\nMantıksal operatörleri kullanarak koşul ifadeleri oluşturulmasını sağlar."
+        },
+        {
+          "theme": "Kontrol İfadeleri",
+          "hours": "20",
+          "E": "Algoritmaya uygun karar kontrol yapıları\nAlgoritmaya uygun döngü kontrolleri",
+          "D": "Algoritmaya uygun karar kontrol yapılarını kullanır.\nAlgoritmaya uygun karar kontrol yapısını yaptırır.\nMantıksal operatörleri kullanarak birden fazla şartı karar kontrol yapısı içinde yaptırır.\nAlgoritmaya uygun döngü kontrollerini kullanır.\nAlgoritmaya uygun döngü komutunu seçtirir.\nİç içe döngüleri uygulatır.\nBelirli şarta göre döngünün sonlandırılması veya devam edilmesi işlemini yaptırır."
+        },
+        {
+          "theme": "Gelişmiş Komutlar",
+          "hours": "40",
+          "E": "Algoritma yapısına ve kod okunabilirliğine uygun sınıflar\nMetot yapıları\nHazır metotları kullanma.\nDizilerle çalışma",
+          "D": "Algoritma yapısına ve kod okunabilirliğine uygun sınıflar ile çalışır.\nİstenen özelliklere göre sınıf tanımlama işleminin yaptırır.\nBelirtilen sınıftan yeni bir nesne oluşturulmasını sağlatır.\nSınıflarda kapsülleme, kalıtım, çok biçimlilik işlemlerini yaptırır.\nTekrarlanan kodları engellemek için metotlar ile çalışır.\nTekrarlayan kodlar için metot yapısı oluşturulmasını sağlar.\nOluşturulan metotları proje içinde kullandırır.\nParametreleri doğru girerek hazır metotları kullanır.\nYapılacak işe uygun metinsel metotları kullandırır.\nYapılacak işe uygun tarih metotlarını kullandırır.\nİhtiyaca uygun dizileri tanımlar ve kullanır.\nYapılacak işe uygun dizileri tanımlattırır.\nProje içinde oluşturulan dizilere kullandırır."
+        },
+        {
+          "theme": "Uygulama Tasarımı",
+          "hours": "25",
+          "E": "Yapılandırma bilgilerinin doğruluğunda proje oluşturma\nGörsel elemanları kullanarak ara yüz tasarlama",
+          "D": "Yapılandırma bilgilerinin doğruluğuna dikkat ederek proje oluşturur.\nUygulama projesi hazırlatır.\nÖnceden oluşturulmuş projeyi geliştirme ortamına ekletir.\nProjenin sanal makine üzerinde çalışmasını sağlatır.\nGörsel elemanları kullanarak arayüz tasarlar.\nGörsel elemanlarını kullanarak projeye uygun arayüz tasarımını yaptırır.\nLayout elemanlarını kullanarak projeye uygun arayüz tasarımını yaptırır.\nArayüz elemanlarının yapacağı iş ile ilgili kodlarını yazdırır.\nÇoklu Aktiviteler kullanarak uygulama tasarımını yaptırır.\nFragments kullanarak uygulama tasarımını yaptırır."
+        },
+        {
+          "theme": "Gelişmiş Uygulama Tasarlama",
+          "hours": "50",
+          "E": "Farklı uygulamalar ile etkileşime geçen uygulama tasarlama.\nUygulamada kullanılacak sensörler ile çalışma.\nUygulamadan gelen verileri veritabanına kaydetme",
+          "D": "Farklı uygulamalar ile etkileşime geçen uygulama tasarlar.\nYeni bir activity başlatma işlemini gerçekleştirtir\nIntent'leri kullanarak uygulamalar ile etkileşim kurdurur.\nServisleri kullanarak arka plan uygulamaları oluşturtur.\nYayın alıcılarını kullanarak sistemden gelen bildirimleri işletir.\nİçerik sağlayıcıları kullanarak farklı veri kaynaklarını kullandırır.\nUygulamada e-posta ve sms kullanımını yaptırır.\nUygulamada kullanılacak sensörlerin varlığını kontrol eder ve doğru şekilde kullanır.\nSensörleri kullanarak uygulama geliştirme işlemini yaptırır.\nSensörleri yazılım ile uyumlu olarak çalışmasını gösterir.\nUygulamadan elde edilen verileri veritabanına kaydeder.\nUygulama için uygun veritabanı oluşturma işlemini yaptırır.\nOluşturulan veritabanına uygulamadan veri aktarma işlemini yaptırır.\nUygulamada yerel veritabanı işlemlerini yaptırır."
+        },
+        {
+          "theme": "Uygulama Paylaşımı",
+          "hours": "15",
+          "E": "Uygulamayı güvenli hale getirerek paketleme\nUygulamayı markette yayınlama",
+          "D": "Sensörleri kullanarak uygulama geliştirme işlemini yapar.\nUygulama güvenliği prosedürlerini uygulatır.\nUygulama için manifesto dosyasını oluşturulmasını gösterir.\nUygulamayı paketleyerek dağıtım için hazırlatır.\nSensörleri yazılım ile uyumlu olarak çalıştırır.\nMarket üzerinde geliştirici hesabı tanımlatır.\nUygulamayı markete yükletir.\nMarket üzerindeki uygulamayı güncelleştirmeyi gösterir."
+        }
+      ],
+      "hash": "0b0699fea47f8c8d4524146fec935cf33c021f7d15fccd0cc2306029f8950129",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "YAPAY ZEKÂ VE MAKİNE ÖĞRENMESİ 11-12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/bilisim_mem9.rar",
+      "units": [
+        {
+          "theme": "Yapay Zekâya Giriş",
+          "hours": "12",
+          "E": "Yapay Zekâ Geliştirme Ortamlarının Kurulumu\nYapay Zekâ Kavramları – Geliştirme Ortamına Paket Yükleme ve Kaldırma\nYapay Zekâ Çevrimiçi Geliştirme Ortamları\nVeri Seti\nAçık Veri Setleri\nVeri Seti Kavramları – NumPy Kütüphanesi\nVeri Seti Kavramları – Pandas Kütüphanesi\nVeri Görselleştirme",
+          "D": "Yapay zekâ kavramlarını açıklar.\nYapay zekâ tanımı açıklanır.\nYapay zekâ ile insan zekâsı arasındaki farklar anlatılır.\nYapay zekânın tarihsel gelişimi anlatılır.\nRobot etiği açıklanır.\nOlası yapay zekâ problemleri açıklanır.\nVeri seti kavramlarını açıklar.\nVeri seti deposunun ne amaçla kullanıldığı açıklanır.",
+          "weights": "6,1,3,1,3,13,11,11"
+        },
+        {
+          "theme": "Makine Öğrenmesi",
+          "hours": "48",
+          "E": "Makine Öğrenmesi Türleri / Makine Öğrenmesi Temel Kavramlar\nMakine Öğrenmesi Süreci / Makine Öğrenmesinde Performansın Ölçülmesi\nMakine Öğrenmesi için Gerekli Yazılımlar / SciPy Kütüphanesi\nSeaborn Kütüphanesi / Scikit-learn\nDenetimli (Gözetimli) Öğrenme Algoritmaları\nDenetimsiz (Gözetimsiz) Öğrenme Algoritmaları / K-Means Kümeleme\nDoğrusal ve Doğrusal Olmayan Regresyon / Basit Doğrusal Regresyon\nÇoklu Doğrusal Regresyon\nLojistik Regresyon (Lojistic Regression)\nEşikleme ve Yarışmalı Sınıflandırma\nRegresyon Uygulamaları / K En Yakın Komşu (K-Nearest Neighbors-K-NN)\nKarar Ağacı (Decision Tree) / Topluluk Öğrenmesi (Ensemble Learning)",
+          "D": "Makine öğrenmesi kavramını ve temellerini tanımlar.\nMakine öğrenmesi, tahmin, kestirim ve sınıflandırma kavramları açıklanır.\nMakine öğrenmesi türleri (denetimli, denetimsiz, yarı denetimli ve pekiştirmeli öğrenme) açıklanır.\nMakine öğrenmesi için kullanılacak yazılımlar ve bunların kurulumu açıklanır.\nMakine öğrenmesi için kullanılacak programlama diline ait temel uygulamalar yapılır.\nSistem başarısı ölçme yöntemleri açıklanır.\nMakine öğrenmesi uygulamaları için gerekli kütüphaneleri tanır.\nMakine öğrenmesi için geliştirilmiş kütüphaneler açıklanır.\nMakine öğrenmesi için geliştirilmiş kütüphaneleri kurulumu ve ekleme işlemleri yaptırılır.\nVeri hazırlama kavramı açıklanır.\nSınıflandırma veya tahmin için veri kümesi hazırlama işlemi yaptırılır.\nMakine öğrenmesi kütüphanelerine ilişkin temel işlemler açıklanır.",
+          "weights": "4,8,4,30,1,5,1,1,1,1,16,16"
+        },
+        {
+          "theme": "Yapay Sinir Ağları",
+          "hours": "48",
+          "E": "Yapay Sinir Ağı\nYapay Sinir Ağının Avantajları / Yapay Sinir Ağının Dezavantajları\nBiyolojik Sinir Ağı / Yapay Sinir Ağının Yapısı\nSinir Hücresinin Matematiksel Modeli\nMatematiksel Model Hesap İşlemi / Yapay Sinir Hücresi Bölümleri\nBiyolojik Sinir Sistemi Elemanları ve Yapay Sinir Sisteminde Karşılıkları\nTek Katmanlı Algılayıcılar\nÇok Katmanlı Algılayıcılar / İleri Beslemeli Yapay Sinir Ağları\nGeri Beslemeli Yapay Sinir Ağları / Derin Öğrenme Nedir?\nDerin Öğrenmenin Diğer Yöntemlerden Farkları\nYapay Sinir Ağları Uygulamaları İçin Gerekli Donanımlar\nGoogle Colaboratory Kullanımı / Uygulamalar",
+          "D": "Yapay Sinir Ağları\nYapay Sinir Ağları\nYapay Sinir Ağları\nYapay Sinir Ağları\nYapay Sinir Ağları\nYapay Sinir Ağları\nYapay Sinir Ağları\nYapay Sinir Ağları\nYapay Sinir Ağları\nYapay Sinir Ağları\nYapay Sinir Ağları\nYapay Sinir Ağları",
+          "weights": "2,1,2,2,7,2,2,2,1,1,1,1"
+        }
+      ],
+      "hash": "e76563fe4903e81ae173a00a3b1c9bb11e01349861556bd6bc13c4cc0614413b",
+      "formDate": "10.07.2025",
+      "grade": "11-12",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/YAPAY ZEKÂ VE MAKİNE ÖĞRENMESİ 11-12 (Bilişim Teknolojileri).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "WEB TABANLI UYGULAMA GELİŞTİRME 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/bilisim_mem9.rar",
+      "units": [
+        {
+          "theme": "Temel Kavramlar",
+          "hours": "8",
+          "E": "Web Sayfası Yayınlamada Temel Kavramlar\nWeb Yazılımcısı rolleri\nİşaretleme Dili(HTML)\nBasamaklı Stil Şablonu (CSS)\nWhat You See İs What You Get (WYSIWYG) Editör",
+          "D": "Web Sayfası yayınlama ile ilgili temel kavramları açıklar.\nWeb sayfası kavramı açıklanır.\nWeb sitesi kavramı açıklanır.\nAlan adı(domain) kavramı açıklanır.\nAlan adı uzantıları açıklanır.\nAlan adı alma işlemi açıklanır.\nHosting(web sitesi barındırma)kavramı açıklanır.\nWeb yazılımcısı rollerini açıklar.\nFront-end yazılımcı rolü açıklanır.\nBack-end yazılımcı rolü açıklanır.\nFull-stack yazılımcı rolü açıklanır.\nİşaretleme Dili(HTML) kodlarının kullanılabileceği editörlere örnek verir.\nHTML kavramı açıklanır.\nHTML kodlarının kullanılabileceği editörler açıklanır."
+        },
+        {
+          "theme": "Web Tasarım İlkeleri",
+          "hours": "8",
+          "E": "İçerik\nTasarım\nBiçimsellik\nİşlevsellik ve Kullanılabilirlik\nGüncellik\nUygunluk ve Güvenilirlik\nUyumluluk",
+          "D": "Tasarım açısından içeriğin önemini açıklar.\nTasarım açısından içeriğin önemi açıklanır.\nİçerikte kullanılacak resim ve metinlerin belirlenmesi açıklanır.\nTasarımda yerleşim planını uygun bir şekilde olmasını sağlar.\nYerleşim planının uygunluğunun sağlanması gerektiği açıklanır.\nSitede kullanılacak logo ve menü gibi site bileşenlerinin nasıl kullanılacağı açıklanır.\nRenk düzeni, okunabilirlik, içerik - tasarım ilişkisini kurar.\nSitenin renk ve tipografi düzeninin nasıl olacağı açıklanır.\nİçerik-tasarım ilişkisinin kurdurulması ile ilgili detaylar anlatılır.\nUyumlu renk düzeni yaptırılır.\nOkunaklı yazı seçimi yaptırılır.\nWeb sitesinin kullanıcı dostu olmasını ve erişim kolaylığını sağlar.\nWeb sitesinin nasıl kullanıcı dostu olacağı açıklanır.\nWeb sitesine erişimin nasıl kolay olacağı açıklanır."
+        },
+        {
+          "theme": "HTML5",
+          "hours": "48",
+          "E": "HTML5 belge yapısı\nBaşlık elemanları\nParagraflar ve metin biçimlendirme\nYerleşim elemanları\nResim, video ve ses (medya) elemanları\nBağlantı elemanları\nForm elemanları",
+          "D": "HTML5 belge yapısını kullanarak basit bir web sayfası hazırlar.\nHTML kavramı açıklanır.\nEtiket (Tag) kavramı açıklanır.\nHTML5 kavramı açıklanır.\nHTML5 belge yapısı açıklanır.\nHTML sayfasında bulunması gereken standart etiketler açıklanır.\nDOCTYPE kavramı açıklanır\nTemel meta etiketleri açıklanır.\nHTML’de açıklama satırı kullanmanın gerekliliği açıklanır.\nHTMl5’deki yeni özellikler açıklanır.\nHTML5 belge yapısı kullanılarak basit bir web sayfası hazırlatılır.\nH1-H6 elemanlarını web sayfasında uygun bir şekilde kullanır.\nem kavramı açıklanır.\nH1-H6 elemanlarının özellikleri açıklanır."
+        },
+        {
+          "theme": "Basamaklı Stil Şablonu (CSS)",
+          "hours": "40",
+          "E": "CSS Ekleme Yönemleri\nKutu Modeli Özellikleri ve Çalışma Prensipleri\nRenk kullanımı ve Tipografi\nDuyarlılık (Responsivity)",
+          "D": "Stil uygulanacak olan elemanların seçimini yapar.\nStil uygulanacak elemanların seçiminin nasıl yapılacağı açıklanır.\nKutu modeli özelliklerini açıklar.\nKutu modeli özellikleri ve çalışma prensipleri açıklanır.\nGörünüm ve pozisyon ayarlarının nasıl yapıldığı açıklanır.\nGörünüm ve pozisyon ayarları yaptırılır.\nRGB (Red, Green, Blue / Kırmızı, Yeşil, Mavi) değerleri ile renk tanımı yapar.\nWeb sayfasında kullanılacak renk tanımlamasını yaptırır.\nTipografi özellikleri açıklanır.\nTipografi kullanımı açıklanır.\nDuyarlılık (Responsivity) kavramının önemini açıklar.\nDuyarlılık kavramı açıklanır.\nFarklı ortamlar için medya sorguları (media query) oluşturulur.\nPopüler frameworkler listelenir.(Bootstrap, UI Kit, Materialize, vd.)"
+        },
+        {
+          "theme": "Etkileşim (Javascript)",
+          "hours": "40",
+          "E": "Javascript kod yapısı ve Değişkenler\nOlaylar ve Fonksiyonlar\nKontrol yapıları\nDiziler\nDöngüler, Zamanlayıcılar, ve Popüler Javascript Kütüphanaleri",
+          "D": "Değişkenler ve veri tiplerini kullanarak etkileşimli sayfalar geliştirir.\nJavascript kod yazım kurallarını açıklar.\nJavascript eleman seçicilerini sıralar.\nDeğişken ve veri tipleri açıklanır\nOperatörlerin kullanımı ve kullanım yerleri açıklanır\nFonksiyon türlerini kullanarak etkileşimli sayfa geliştirir.\nOlayların kullanımını açıklar\nOlay çeşitlerini sıralar.\nFonksiyon kullanımı açıklanır.\nKontrol yapılarını kullanarak etkileşimli sayfa geliştirir.\nKoşullu ifadelerin kullanımı açıklanır.\nDizileri kullanarak etkileşimli sayfa geliştirir.\nDizilerin kullanımı açıklanır.\n."
+        },
+        {
+          "theme": "Arka Uç Yazılım Geliştirme",
+          "hours": "144",
+          "E": ".Net Core teknolojisi\nMVC tasarım deseni\nStandart klasör ve sayfalar\nAra katman (Middleware)\nYönlendirme (Routing)\nForm İşlemleri\nEtiket yardımcıları (Tag Helpers)\nDoğrulama İşlemleri\nPaket yöneticisi (Nuget)\nEntity framework core ile veri tabanı işlemleri\nWeb servisleri\nYayınlama (Publish) İşlemleri",
+          "D": ".Net Core özelliklerini açıklar.\n.Net Core teknolojisi ile ilgili özellikler açıklanır.\nDiğer teknolojilerden farkları açıklanır.\nMVC tasarım desenini kullanarak web uygulamaları geliştirir\nModel katmanı kullanımı açıklanır.\nView katmanı kullanımı açıklanır.\nController katmanı kullanımı açıklanır.\nRazor sayfaları özellikleri açıklanır.\nMVC ve Razor sayfaları aralarındaki ilişki açıklanır.\nStandart klasör ve sayfaları kullanarak web uygulamaları geliştirir.\nStandart klasör ve sayfaların kullanımıyla ilgili özellikler açıklanır.\nKonfigürasyon yöntemlerinin özellikleri açıklanır.\nAra katman (Middleware) yapısını kullanır.\nAra katman yapısının kullanımı açıklanır."
+        }
+      ],
+      "hash": "078b37c52080826f5e294474d2ba82e94cd1cde7cc49c925cd5a7d001ac9d3cc",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "BİLİŞİM SİSTEMLERİ 9",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/bilisim_mem9.rar",
+      "units": [
+        {
+          "theme": "İş Sağlığı ve Güvenliği",
+          "hours": "8",
+          "E": "İş yerinde sağlık ve güvenliği tehdit eden unsurlar\nMeslek hastalıkları\nKaza ve yangın önlemleri\nİş kazalarında uygulanacak hukuki işlemler",
+          "D": "İş güvenliği kavramını açıklar.\nİş güvenliğinin amaçlarını sıralar.\nİşçi sağlığını açıklar.\nTüm araç gereçlerle ilgili alınması gereken ortak güvenlik önlemlerini açıklar.\nAlanıyla ilgili koruyucu araçları sıralar.\nBinalarda güvenliği tehdit eden durumları açıklar.\nKullanılan araç-gereçlerle ilgili alınması gereken ortak güvenlik tedbirleri ile ilgili bir araştırma yapar.\nAlanıyla ilgili koruyucu tedbirler için örnekler verir.\nBinalarda güvenliği tehdit eden durumlar için okul binası içinde sınıf grubuyla birlikte keşif yapar.\nMeslek hastalıklarını açıklar.\nMeslek hastalıklarına karşı alınacak önlemleri sıralar.\nMeslek hastalıklarına örnekler verir."
+        },
+        {
+          "theme": "Bilişim Etiği",
+          "hours": "12",
+          "E": "Etik ve bilişim etiği kavramları\nBilgi güvenliği yönetimi\nTemel Güvenlik Prensipleri\nFikri Mülkiyet",
+          "D": "Etik kavramı açıklar.\nEtik ilkeleri açıklar.\nBilişim Etiği ile ilgili bilgi verir.\nBilişimde Temel hak ve özgürlükler kavramları ile ilgili bilgi verir.\nKod yazımında Etik kavramları ile ilgili bilgi verir.\nİnternet Etiği kavramları ile ilgili bilgi verir.\nSosyal Medya Etiği kavramları ile ilgili bilgi verir.\nEtik ilkelerle ilgili poster çalışması yapar.\nBilişim etiği ile ilgili karikatür çalışması yapar.\nBilişimde Temel hak ve özgürlükler kavramları ile ilgili hukuki zemini araştırır.\nKod yazımı etik kavramlarla ilgili örnekler verir.\nİnternet etiği kavramları ile ilgili sunum yapar."
+        },
+        {
+          "theme": "Teknolojinin Doğru Kullanımı",
+          "hours": "12",
+          "E": "Dijital yaşam ve bağımlılık\nSosyal medya\nSiber zorbalık",
+          "D": "Dijital Yaşam kavramını açıklar.\nDijital yaşamdaki diğer bireylere karşı sorumluluklarımız hakkında bilgi verir.\nDijital yaşam bağımlılığı ile dijital yaşamda etkin olma arasındaki farkları açıklar.\nDijital yaşama yaklaşımın ve günlük yaşamdaki yerinin sınırlarıyla ilgili bilgi verir.\nDijital yaşam kavramı ve diğer bireylere karşı sorumluluklarımızla ilgili bir karikatür çalışması yapar.\nDijital yaşam bağımlılığı ve çareleri ile ilgili araştırma yaparak sunum haline getirir.\nYaş grupları arasında dijital yaşamın günlük yaşamdaki yerini tespit eder ve arkadaşlarına bilgi verir.\nSosyal medya kavramını ve araçlarını açıklar.\nSosyal medyayı kullanırken temel hak ve özgürlükler kapsamında etik kurallara uygun paylaşım yapar.\nKimlik gizlenmeden hukuki kuralların sorumluluklarını göze alarak sosyal medya kullanır.\nSosyal medyayı kullanırken siber şiddete karşı kendini korur.\nSosyal Medyanın hukuki sonuçlar doğurabileceğini bilir."
+        },
+        {
+          "theme": "Kurumsal Bilişim",
+          "hours": "8",
+          "E": "Kurumsal bilişim sistemleri\nKurumsal bilişim altyapısı",
+          "D": "Kurumsal bilişim sistemlerinin tanımlar.\nKurumların bilişim sistemlerine neden ihtiyaç duyduğunu açıklar\nKurumların ihtiyaçları ve bilişim sistemlerinin bileşenleri arasındaki ilişkiyi bilir\nKurumların bilişim sistemlerine entegrasyon sürecini bilir.\nKurumsal bilişim sistemlerini ve neden ihtiyaç duyulduğunu araştırır ve metin belgesine yazar.\nKurumların ihtiyaçları ve bilişim sistemlerinin bileşenleri arasındaki ilişkiyi SmartArt ile çizer.\nKurumların bilişim sistemlerine entegrasyonu için örnekler verir.\nKurumsal kaynak yazılımı tanımını yapar.\nKurumsal kaynak yazılımların faydalarını açıklar.\nKurumsal kaynak yazılımlarına örnekler verir ve kelime bulutu yapar.\nEn sık kullanılan kurumsal kaynak yazılımlarını ve nedenleri ilgili araştırma yaparak bilgi verir."
+        },
+        {
+          "theme": "Dijital Dönüşüm ve Endüstri 4.0 Teknolojileri",
+          "hours": "20",
+          "E": "Sanayi devrimleri\nDijital dönüşüm kavramları\nBüyük veri teknolojileri\nArttırılmış gerçeklik ve sanallaştırma\nOtomasyon ve sensör teknolojileri\nBulut bilişim sistemleri\nSiber Güvenlik Sistemleri",
+          "D": "Sanayi (Endüstri) kavramını açıklar.\nSanayinin tarihsel gelişimini açıklar.\nDünyanın geleceğini şekillendiren akımları açıklar.\nSanayi devrimlerine neden olan gelişme ve olayların ne olduğunu söyler.\nSanayi devrimlerinin Türkiye’deki etkilerini açıklar.\nSanayi devrimlerinin dünyadaki etkilerini açıklar.\nEndüstri 1.0 kavramını dünyada ve Türkiye’de etkilerini araştırır ve poster hazırlar.\nEndüstri 2.0 kavramını dünyada ve Türkiye’de etkilerini araştırır ve poster hazırlar.\nEndüstri 3.0 kavramını dünyada ve Türkiye’de etkilerini araştırır ve poster hazırlar.\nEndüstri 4.0 kavramını dünyada ve Türkiye’de etkilerini araştırır ve poster hazırlar.\nDijital dönüşümü açıklar.\nDijital dönüşümün dünyada ve ülkemizdeki etkisini açıklar."
+        },
+        {
+          "theme": "Kariyer Fırsatları ve Sertifikasyon",
+          "hours": "12",
+          "E": "Bilişim sektöründe kariyer fırsatları\nSertifikasyon",
+          "D": "Bilgisayar endüstrisinin çeşitli alanlarındaki kariyer fırsatlarını açıklar.\nBir Bilgi Teknolojisi departmanındaki görev ve fonksiyonlarını açıklar.\nMezuniyet sonrasında değişen teknolojiden haberdar olur.\nÖzel sektör ve kamu kurumlarında bulunan bilgi işlem birimlerini bilir.\nBilgisayar endüstrisinin çeşitli alanlarındaki kariyer fırsatlarını araştırır ve sunum hazırlar.\nBilgi Teknolojisi departmanında çalışanların görev tanımlarını araştırır ve poster hazırlar.\nÖzel sektör ve kamu kurumlarında çalışmak için CV doldurmayı öğrenir ve nereye başvurulacağını araştırır.\nÇalışanların sertifika sahibi olmasının bilişim iş olanaklarına ulaşmasındaki önemini açıklar.\nÜrünlerin sertifikasyon süreçlerini açıklar.\nSertifikaya yönelik endüstri eğilimleri ve teknoloji ile ilgili gelişmeleri takip etme ve yeni beceriler edinmenin önemini bilir.\nSertifika çeşitlerini ve derecelerini bilir.\nSertifikaya yetkili kurumları bilir."
+        }
+      ],
+      "hash": "73d3bc55fc78730e91246214433f7b65d0c9c2afb8c251e05346ee585d2d55ce",
       "formDate": "10.07.2025",
       "grade": "9",
       "schoolType": "MESEM",

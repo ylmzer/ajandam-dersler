@@ -1,0 +1,542 @@
+{
+  "schema": 1,
+  "version": 1,
+  "area": "Denizcilik",
+  "courses": [
+    {
+      "name": "TEMEL DENİZCİLİK 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/denizcilik_mem9.rar",
+      "units": [
+        {
+          "theme": "Oşinografi",
+          "hours": "22",
+          "E": "Fiziksel oşinografik ölçümler\nDinamik oşinografik ölçümler",
+          "D": "Sıcaklık ve denizdeki değişimini açıklar.\nTuzluluk ve denizdeki değişimlerini açıklar.\nYoğunluk ve denizdeki değişimlerini açıklar.\nBulanıklık ve denizdeki değişimlerini açıklar.\nDeniz ortamında sıcaklığın değişimini ölçümler.\nDeniz ortamında tuzluluğun değişimini ölçümler.\nDeniz ortamında yoğunluğu ölçümler.\nDeniz ortamında bulanıklığı ölçümler.\nDeniz ortamında tanımlar.\nDeniz ortamlarının dinamik özelliklerini açıklar.\nDeniz ortamında akıntı ölçümü yapar.\nDeniz ortamında med-cezir akıntılarını etkilerini takip eder."
+        },
+        {
+          "theme": "Gemici Bağları",
+          "hours": "36",
+          "E": "Kazık bağı\nSancak bağı\nAnele bağı\nPiyan\nYoma bağı\nİzbarço bağı",
+          "D": "Halat burgatalarını açıklar.\nHalat kısımlarını açıklar.\nKazık bağının kullanım amacını izah eder.\nKazık bağı atar.\nÇifte kazık bağı atar.\nForalı kazık bağı atar.\nSancak bağının kullanım amacını açıklar.\nSancak bağı çeşitlerini sınıflandırır.\nSancak bağı atar.\nÇifte sancak bağı atar.\nForalı sancak bağı atar.\nAnele bağı kullanım amacını açıklar."
+        },
+        {
+          "theme": "Temel Seyir",
+          "hours": "68",
+          "E": "Haritada kullanılan aletler.\nSeyir haritaları\nManyetik pusula ve cayro pusula\nPusula değerlerini dönüştürme.\nKerteriz alma\nSeyir yardımcıları (fener, şamandıra vs.)\nSeyir yardımcı aygıtları (GPS, otopilot vb.)",
+          "D": "Koordinat sistemini oluşturan enlem boylam kavramlarını açıklar.\nSeyirde kullanılan araç gereçleri sıralar.\nHarita çeşitlerini sıralar.\nHaritaların tanıtım bilgilerini açıklar.\nHarita üzerinde paralel cetvel ve minkale ile yön ölçümü yapar.\nHarita üzerinde kör pergel ile mesafe ölçümü yapar.\nHarita kitabesini okur.\nEnlemi ve boylamı verilen bir noktanın mevkiini haritaya işler.\nHaritadaki bir noktanın enlem ve boylamını bulur.\nDünyada bir yerin konumunu derece, dakika ve saniye olarak bulur.\nManyetik kuzey ve manyetik meridyeni açıklar.\nManyetik pusulanın yön gösterme özelliğini tarif eder."
+        },
+        {
+          "theme": "Ölçü Sistemleri ve Aletleri",
+          "hours": "26",
+          "E": "Kumpas\nMikrometre\nKomparatör",
+          "D": "Uzunluk ölçü birimlerini açıklar.\nUluslararası uzunluk ölçü sistemlerini sınıflandırır.\nÇelik cetvel ve kumpasın özelliklerini açıklar.\nMakine parçasının durumuna göre kumpasın kısımlarını kullanır.\nMetrik ve inç çelik cetveller ile parça üzerinden ölçü alır.\nMetrik ve inç kumpaslarla ölçü alır.\nMikrometrenin kullanım alanlarını açıklar.\nMikrometrenin özelliklerini açıklar.\nMakine parçasının durumuna göre mikrometre çeşitlerini kullanır.\nMetrik ve inç mikrometreler ile parça üzerinden dış çap ölçüsü alır.\nİç çap mikrometresi ile silindir içinden ölçü alır.\nMikrometrede sıfırlama ayarını yapar."
+        },
+        {
+          "theme": "Teknik Resim",
+          "hours": "36",
+          "E": "Temel Geometrik şekiller\nGörünüş çıkartma\nPerspektif\nÖlçülendirme ve ölçeklendirme\nKesit görünüşler",
+          "D": "Teknik resim araç ve gereçlerini listeler.\nTeknik resim kurallarını tanımlar.\nTeknik resimde kullanılan yazı normlarını ifade eder.\nTeknik resimde çizgi çeşitlerini sınıflandırır.\nGeometrik şekilleri tanımlar.\nGeometrik çizim yöntemlerini açıklar.\nParalel ve dik çizgiler çizer.\nPergel yardımı ile daire çizer.\nNorm yazı yazar.\nDaireyi değişik sayılarda bölme çizimleri yapar.\nTemel geometrik çizimleri yapar.\nGörünüş çeşitlerini tanımlar."
+        },
+        {
+          "theme": "El ve Güç Aletleri",
+          "hours": "34",
+          "E": "Kontrol kalemleri\nÖlçüm cihazları\nBasit kesici ve şekillendirici aletler\nAnahtar takımları",
+          "D": "Faz kontrol kalemini tarif eder.\nDijital faz kontrol kalemini tarif eder.\nDüz tornavidayı tarif eder.\nYıldız uçlu tornavidayı tarif eder.\nSaatçi tornavidası tarif eder.\nFaz kontrol kalemi kullanır.\nDijital faz kontrol kalemini kullanır.\nDüz tornavida kullanır.\nYıldız uçlu tornavida kullanır.\nİki ağızlı tornavida kullanır.\nSaatçi tornavidası takımını kullanır.\nŞerit metreyi ifade eder."
+        },
+        {
+          "theme": "Temel Gemi Elektriği",
+          "hours": "32",
+          "E": "Elektrik devreleri\nElektrik ölçü aletleri\nAydınlatma, priz ve güç tesisatı uygulama devreleri",
+          "D": "Elektrik işlerinde kullanılan takımları açıklar.\nTemel elektrik prensiplerini açıklar.\nTemel elektrik kavramlarını açıklar. (akım, gerilim, direnç, iş)\nGerilim kaynaklarını ve türlerini tanımlar.\nElektrik işlemleri sırasında alınan güvenlik önlemlerini sıralar.\nİletkenlere ek yapma yöntemlerini sıralar.\nElektrik devresi kurma işleminin temel ilkelerini açıklar.\nAnahtar takımlarını kullanır.\nGüvenlik ekipmanlarını kullanır.\nİletkenleri ve yalıtkanları seçerek eklerini yapar.\nElektrik devreleri kurar.\nDevre üzerindeki akım değerlerini ölçer."
+        },
+        {
+          "theme": "DC Kaynaklar",
+          "hours": "34",
+          "E": "Doğru akım kaynakları\nBataryalar\nTransformatörler",
+          "D": "Pilin yapısını tanımlar.\nAkümülatörün yapısını tanımlar.\nPil, akü ve bataryaların bağlantılarını tanımlar.\nDinamonun yapısını tanımlar.\nYarım dalga-tam dalga ve köprü tipi doğrultucu devrelerini tanımlar.\nPil gerilim-akım değerlerini ölçer.\nDinamo bağlantısı yapar.\nYarım dalga-tam dalga ve köprü tipi doğrultma devresi yapar.\nAkümülatör bataryalarının ve şarj cihazının yapısını, çalışmasını ve özelliklerini açıklar.\nAkümülatör bataryalarının ve şarj cihazlarının çeşitlerini açıklar.\nŞarj cihazının kontrolünü yapar.\nŞarj cihazı şarj akımı kontrolünü yapar."
+        }
+      ],
+      "hash": "fad525cc88821fdfbebfc86973006bd107ff73822318ef281bf9fdbff96eb442",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "DENİZDE EMNİYET 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/denizcilik_mem9.rar",
+      "units": [
+        {
+          "theme": "Personel Emniyeti ve Sosyal Sorumluluk",
+          "hours": "18",
+          "E": "Acil Durum\nEmniyetli Çalışma",
+          "D": "Genel güvenlik tedbirlerini açıklar.\nÇalışma ekibini oluşturur ve görev dağılımı yapar.",
+          "weights": "4,4"
+        },
+        {
+          "theme": "Yangın Önleme ve Yangınla Mücadele Temel Eğitimi",
+          "hours": "18",
+          "E": "Yangın önleme\nYangınla mücadele",
+          "D": "Yangın oluşumunu açıklar.\nYangın türlerini sınıflandırır.\nYanıcı maddeleri listeler.\nGemide yangına neden olan faktörleri açıklar.\nGemide yapılan önleyici tedbirleri açıklar.\nGemi inşasında önleyici tedbirleri açıklar.\nYangın ihbar sistemlerini açıklar.\nYangınla mücadele organizasyonunu açıklar.\nYangın önleme araç ve gereçlerin bakım tutumunu yapar.\nBakım tutum kartını doldurur.\nYangın söndürücüleri uygun yerlere koyar.\nYangınla mücadele teçhizatlarını açıklar."
+        },
+        {
+          "theme": "Denizde Kişisel Canlı Kalma Teknikleri",
+          "hours": "18",
+          "E": "Denize Atlama\nSuda Hareket Tarzı\nSu İçinden Can Salına Çıkış",
+          "D": "Kişisel can kurtarma araçlarını listeler.\nYüzdürücü giysinin (immersion suit) özelliklerini açıklar.\nKişisel can kurtarma araçlarının kontrol kartlarını doldurur.",
+          "weights": "2,2,2"
+        },
+        {
+          "theme": "Can Kurtarma Araçlarını Kullanma",
+          "hours": "18",
+          "E": "Kişisel Can Kurtarma Donanımı\nCan Kurtarma Vasıtaları\nPayroteknik Malzemeler\nDiğer Can Kurtarma Teçhizatı",
+          "D": "Can salları ve can kurtarma filikalarının özelliklerini açıklar.\nCan salları ve can kurtarma filikalarının gemiye alınma yöntemlerini tanımlar.\nBakım ve tutum yöntemlerini açıklar.\nCan salları ve can kurtarma donanımı bakım tutumunu yapar kontrol listelerini doldurur.",
+          "weights": "2,2,2,2"
+        }
+      ],
+      "hash": "daa2a6ac57c0f520c1f7258df9dfc10ed28530d5148e33c004753b25a86f2170",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/DENİZDE EMNİYET 10 (Denizcilik).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "YÜZME 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/denizcilik_mem9.rar",
+      "units": [
+        {
+          "theme": "Serbest Yüzme",
+          "hours": "36",
+          "E": "Isınma hareketleri\nSerbest yüzme",
+          "D": "Isınma hareketlerinin gerekliliğini açıklar.\nEmniyet tedbirlerini izah eder.\nIsınma çeşitlerini açıklar.\nYüzme öncesi ısınma hareketlerini yapar.\nYüzme sırasındaki emniyet tedbirlerini alır.\nSerbest yüzme ile ilgili tanımları açıklar.\nYüzme için gereken fiziki koşulları izah eder.\nYüzme çeşitlerini ve tercih sebeplerini açıklar.\nSerbest yüzme tekniğini uygular.\nDengesini kurar."
+        },
+        {
+          "theme": "Yüzme Stilleri",
+          "hours": "36",
+          "E": "Sırt üstü yüzme\nKurbağalama yüzme\nYan yüzme\nYanan denizde yüzme",
+          "D": "Sırt üstü yüzme tekniğini izah eder.\nSırt üstü yüzme tekniğinin tercih sebeplerini açıklar.\nSırt üstü yüzer.\nSırt üstü teknik ve stili geliştirmek için gerekenleri yapar.\nKurbağalama yüzme tekniğini izah eder.\nKurbağalama yüzme tekniğinin tercih sebeplerini açıklar.\nKurbağalama yüzer.\nKurbağalama teknik ve stili geliştirmek için gerekenleri yapar.\nYan yüzme tekniğini izah eder.\nYan yüzme tekniğinin tercih sebeplerini açıklar.\nYan yüzer.\nYan yüzme teknik ve stili geliştirmek için gerekenleri yapar."
+        }
+      ],
+      "hash": "45a1414e529010936747e6270c677b1cb20a86e69e5aa3be4fb7b583f261b11a",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "KÜLTÜR BALIKÇILIĞI 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/denizcilik_mem9.rar",
+      "units": [
+        {
+          "theme": "Ekolojik ve Biyolojik Faktörler",
+          "hours": "24",
+          "E": "Tatlı su ortamının fiziksel ve kimyasal özellikleri\nDeniz ortamının fiziksel ve kimyasal özellikleri\nAbiyotik faktörler\nBiyotik faktörler\nPlanktonik, nektonik, bentik, neustonik organizmalar",
+          "D": "Tatlı su ortamlarını açıklar.\nTatlı su ortamlarının fiziksel özelliklerini açıklar.\nTatlı su ortamının kimyasal özelliklerini açıklar.\nTatlı su ortamlarının fiziksel ve kimyasal özelliklerini belirler.\nTatlı su ortamının kimyasal özelliklerini belirler.\nDeniz ortamı açıklar\nDeniz ortamların fiziksel özelliklerini açıklar.\nDeniz ortamın kimyasal özelliklerini açıklar.\nDeniz ortamın fiziksel özelliklerini belirler.\nDeniz ortamın kimyasal özelliklerini belirler.\nAbiyotik faktörleri açıklar.\nAbiyotik faktörlerin ölçümünde kullanılan araç ve gereçlerin özelliklerini açıklar."
+        },
+        {
+          "theme": "Balık Biyolojisi",
+          "hours": "24",
+          "E": "Balıkların morfolojik oluşumları\nBalıklarda deri ve deri ile ilgili oluşumları\nBalıklarda kas, sindirim, solunum, dolaşım, boşaltım, üreme ve sinir sistemlerini oluşturan organların yapı ve işlevleri",
+          "D": "Balıkların morfolojik yapılarını açıklar.\nBalıkların morfolojik yapılarına bakarak tür ayrımı yapar.\nBalıklarda derinin yapısını açıklar.\nBalıklarda deri ile ilgili oluşumları açıklar.\nDeri ile ilgili oluşumları tespit eder.\nBalıkların fizyolojik yapılarını açıklar.\nBalıklarda kas, sindirim, solunum, dolaşım, boşaltım, üreme ve sinir sistemlerini tespit eder."
+        },
+        {
+          "theme": "Alabalık Yetiştiriciliği",
+          "hours": "54",
+          "E": "Yetiştirilecek balık miktarına uygun anaç stoku oluşturma\nAlabalık anaçlarından yumurta alımı ve dölleme\nDöllenmiş yumurtaları kuluçkalama\nAlabalık yavrularında yemleme\nYavruları yetiştirme kafes/havuzlarına taşıma\nKafes/havuzlarda besleme programı",
+          "D": "Alabalıkta anaç özelliklerini açıklar.\nAlabalıkta anaç elde etme yöntemlerini sıralar.\nAlabalıklarda stok yoğunluğunu açıklar.\nAlabalıkta elde edilebilecek yumurta miktarını hesaplar.\nAnaç balıklarda erkek dişi ayrımını yapar.\nGerekli olan anaç balık miktarını tespit eder.\nAlabalıkta sağım yöntemlerini açıklar.\nAlabalıklarda sağım sırasında kullanılan malzemeleri sıralar.\nAlabalıkta yumurta dölleme yöntemlerini açıklar.\nSağım yapılacak anaçları tespit eder.\nYumurtaların olgunluk durumunu kontrol eder.\nYumurta ve sperm sağar"
+        },
+        {
+          "theme": "Sazan Yetiştiriciliği",
+          "hours": "32",
+          "E": "Yetiştirilecek balık miktarına uygun anaç stoku oluşturma\nSazanda yumurta alımı ve dölleme\nDöllenmiş yumurtaları kuluçkalama\nSazan yavrularını yemleme\nSazan yavrularını yetiştirme havuzlarına taşıma\nSazanlarda besleme programını",
+          "D": "Sazanda anaç özelliklerini açıklar.\nSazanda anaç elde etme yöntemlerini sıralar.\nSazanlarda stok yoğunluğunu açıklar.\nSazanda elde edilebilecek yumurta miktarını hesaplar.\nAnaç balıklarda erkek dişi ayrımını yapar.\nGerekli olan anaç balık miktarını tespit eder.\nSazanda sağım yöntemlerini açıklar.\nSazanlarda sağım sırasında kullanılan malzemeleri sıralar.\nSazanda yumurta dölleme yöntemlerini açıklar.\nSağım yapılacak anaçları tespit eder.\nYumurtaların olgunluk durumunu kontrol eder.\nYumurta ve sperm sağar"
+        },
+        {
+          "theme": "Çipura Yetiştiriciliği",
+          "hours": "54",
+          "E": "Yetiştirilecek balık miktarına uygun anaç stoku oluşturma\nÇipura anaçlarından döllenmiş yumurta alımı\nÇipura yumurtalarını kuluçkalama\nÇipura yavrularını yemleme programı\nÇipura yavrularını yetiştirme kafes/havuzlarına taşıma\nÇipuralara besleme programını uygulama",
+          "D": "Çipurada anaç özelliklerini açıklar.\nÇipurada anaç elde etme yöntemlerini sıralar.\nÇipuralarda stok yoğunluğunu açıklar.\nÇipurada elde edilebilecek yumurta miktarını hesaplar.\nAnaç balıklarda erkek dişi ayrımını yapar.\nGerekli olan anaç balık miktarını tespit eder.\nÇipurada yumurta ve sperma alım yöntemlerini açıklar.\nÇipuralarda döllenmiş yumurta alımı sırasında kullanılan malzemeleri sıralar.\nÜreme olgunluğuna ulaşmış anaçları tespit eder.\nYumurtaların olgunluk durumunu kontrol eder.\nDişi ve erkek anaçları yumurtlatma tankına alır.\nDöllenmiş yumurtaları toplar."
+        },
+        {
+          "theme": "Levrek Yetiştiriciliği",
+          "hours": "54",
+          "E": "Yetiştirilecek balık miktarına uygun anaç stoku oluşturma\nLevrek anaçlarından döllenmiş yumurta alımı\nLevrek yumurtalarını kuluçkalama\nLevrek yavrularını yemleme programı\nLevrek yavrularını yetiştirme kafes/havuzlarına taşıma\nLevreklere besleme programını uygulama",
+          "D": "Levrekte anaç özelliklerini açıklar.\nLevrekte anaç elde etme yöntemlerini sıralar.\nLevrekte stok yoğunluğunu açıklar.\nLevrekte elde edilebilecek yumurta miktarını hesaplar.\nAnaç balıklarda erkek dişi ayrımını yapar.\nGerekli olan anaç balık miktarını tespit eder.\nLevrekte yumurta ve sperma alım yöntemlerini açıklar.\nLevreklerde döllenmiş yumurta alımı sırasında kullanılan malzemeleri sıralar.\nÜreme olgunluğuna ulaşmış anaçları tespit eder.\nYumurtaların olgunluk durumunu kontrol eder.\nDişi ve erkek anaçları yumurtlatma tankına alır.\nDöllenmiş yumurtaları toplar."
+        },
+        {
+          "theme": "Somon Yetiştiriciliği",
+          "hours": "18",
+          "E": "Yetiştirilecek balık miktarına uygun anaç stoku oluşturma\nSomon anaçlarından yumurta alımı ve dölleme\nDöllenmiş yumurtaları kuluçkalama\nSomon yavrularında yemleme programı\nSomon yavrularını yetiştirme kafeslerine taşıma\nBesleme programı uygulama",
+          "D": "Somonda anaç özelliklerini açıklar.\nSomonda anaç elde etme yöntemlerini sıralar.\nSomonlarda stok yoğunluğunu açıklar.\nSomonda elde edilebilecek yumurta miktarını hesaplar.\nAnaç balıklarda erkek dişi ayrımını yapar.\nGerekli olan anaç balık miktarını tespit eder.\nSomonda sağım yöntemlerini açıklar.\nSomonlarda sağım sırasında kullanılan malzemeleri sıralar.\nSomonda yumurta dölleme yöntemlerini açıklar.\nSağım yapılacak anaçları tespit eder.\nYumurtaların olgunluk durumunu kontrol eder.\nYumurta ve sperm sağar"
+        },
+        {
+          "theme": "Midye Yetiştiriciliği",
+          "hours": "16",
+          "E": "Doğadan yavru toplar.\nYavruları büyütme sistemlerine yerleştirme\nGelişmiş midyeleri hasat",
+          "D": "Midye biyolojisini açıklar.\nYavru midyeleri doğadan toplama yöntemlerini açıklar.\nDoğadan yavru midye toplama araçlarını açıklar.\nDoğadan yavru toplama araçlarını hazırlar.\nDoğadan yavru midye toplama yöntemlerini uygular.\nMidye yetiştiriciliğine uygun çevre koşullarını açıklar.\nMidye yetiştiriciliğinde kullanılan sistemleri açıklar.\nYavru midyeleri büyütme sistemlerine yerleştirir.\nMidyelerde gelişim sürecini açıklar.\nMidye hasat ve taşıma işlemlerini açıklar.\nDoğadan toplanan yavru midyeleri yetiştirmek için uygun ortamı belirler.\nHasat boya ulaşan midyelerde hasat işlemini yapar."
+        },
+        {
+          "theme": "Hastalık Yapan Etmenler",
+          "hours": "24",
+          "E": "Bakterilerin yapısı ve özellikleri\nMantarların yapısı ve özellikleri\nVirüslerin yapısı ve özellikleri\nParazitleri yapısı ve özellikleri\nHastalık yapıcı diğer etmenler\nProfilaktif önlemler",
+          "D": "Bakterilerin anatomik özelliklerini tanımlar.\nBakterilerin morfolojik yapılarını açıklar.\nHazırlanmış preparatlardan mikroskop yardımıyla bakteri yapılarını ayırt eder.\nMantarların anatomik özelliklerini açıklar.\nMantarların morfolojik yapılarını açıklar.\nHazırlanmış preparatlardan mikroskop yardımıyla mantar yapılarını ayırt eder.\nVirüsleri anatomik özelliklerini açıklar.\nVirüslerin oluşturduğu patolojileri açıklar.\nElektron mikroskobu görüntülerinden virüsleri ayırt eder.\nParazitleri anatomik özelliklerini açıklar.\nParazitleri oluşturduğu patolojileri listeler.\nParazitleri konak üzerindeki konumlarına göre isimlendirir."
+        },
+        {
+          "theme": "Su Canlılarında Hastalık Tespiti (Su Ürünlerinde Hastalık Tespiti)",
+          "hours": "24",
+          "E": "Davranış bozuklukları\nMorfolojik değişimler\nKarantina uygulaması",
+          "D": "Balıkların normal davranış şekillerini açıklar.\nBalıklarda normal olmayan davranış şekillerini açıklar.\nYumuşakçaların normal davranış şekillerini açıklar.\nKabuklu ve eklem bacaklıların normal davranış şekillerini açıklar.\nSu ürünlerinin normal olmayan davranışlarını gözlemleyerek tespit eder.\nBalıkların morfolojik özellikleri açıklar.\nYumuşakçaların morfolojik özelliklerini açıklar.\nKabuklu ve eklem bacalıların morfolojik özelliklerini açıklar.\nSu ürünlerinde türlerin morfolojik farklılıkları ayırt eder.\nSu ürünlerinde meydana gelecek morfolojik değişimleri tespit eder.\nKarantina tedbirlerinin hangi koşullarda uygulanacağını sıralar.\nKarantina tedbirlerinin neler olduğunu açıklar."
+        }
+      ],
+      "hash": "b3b566d7c65b91b7a875c97e899bdbddcf6922edcd3bdb82904902a99334512c",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "AKVARYUM BALIKLARI YETİŞTİRİCİLİĞİ 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/denizcilik_mem9.rar",
+      "units": [
+        {
+          "theme": "Akvaryum Yapımı",
+          "hours": "32",
+          "E": "Akvaryum imalatı\nAkvaryum sistemleri\nAkvaryum ekosistemi koşulları",
+          "D": "Akvaryum yapımında kullanılan malzemeleri sıralar.\nAkvaryum yapımında kullanılacak araç ve gereçlerin özelliklerini bilir.\nYapıştırılacak yüzeylere silikon uygulama yöntemini açıklar.\nCam ölçülerini hesaplar.\nCam kenarlarını taşlar.\nSilikon çekerek camları yapıştırır.\nKullanım amacına göre akvaryum çeşitlerini sıralar.\nİçindeki suyun yapısına göre akvaryum çeşitlerini sıralar.\nAkvaryumda kullanılan sistemleri açıklar.\nAkvaryumları yerleştirileceği ortamı seçer.\nAkvaryumun iç ortamını dekore eder.\nAkvaryuma havalandırma, aydınlatma ve filtre sistemlerini kurar."
+        },
+        {
+          "theme": "Akvaryum BitkileriSu Bitkileri",
+          "hours": "16",
+          "E": "Akvaryum bitkilerinin biyolojik özellikleri\nAkvaryum bitkilerinin sınıflandırması\nAkvaryum bitkilerini üretme",
+          "D": "Su bitkilerinin tanımlanması açıklar.\nSu bitkilerinin sınıflandırılmasını açıklar.\nSu bitkilerinin morfolojik, anatomik ve fizyolojik özelliklerini açıklar.\nSu bitkilerinden örnekler toplar\nÖrnekleri uygun şekilde saklar.\nsu bitkilerinin biyoekolojik özelliklerini açıklar.\nsu bitkilerinin tanımını ve sınıflandırılmasını açıklar\nSu bitkilerini tür özelliklerine göre gruplandırır.\nSu bitkilerinde üremeyi açıklar.\nSu bitkilerini çoğaltır."
+        },
+        {
+          "theme": "Canlı Doğuran Akvaryum Balıkları",
+          "hours": "24",
+          "E": "Anaç seçimi\nÜretim ortamı\nYavru temini\nTüre uygun besleme faaliyetleri",
+          "D": "Canlı doğuran balık türlerinin biyolojisini açıklar.\nCanlı doğuran balık türlerini açıklar.\nCanlı doğuran akvaryum balıklarında anaç özelliklerini açıklar.\nCanlı doğuran balıklarda tür özelliklerini taşıyan sağlıklı balıkları anaç olarak seçer.\nCanlı doğuran balıklarda tür özelliklerini taşıyan sağlıklı balıkları anaç olarak ayırır.\nCanlı doğuran akvaryum balıklarının biyolojisini açıklar.\nCanlı doğuran akvaryum balıklarının türlerini açıklar.\nCanlı Doğuran Akvaryum Balıklarının Üretim Ortamının özelliklerini açıklar.\nAkvaryumda Canlı Doğuran Akvaryum Balıklarını için gerekli ortam koşullarını oluşturur.\nCanlı doğuran balıkların biyolojisini açıklar.\nCanlı doğuran balıklarda yavru alma tekniklerini açıklar.\nCanlı doğuran balıklarda yavru bakımı ve beslenmesini açıklar."
+        },
+        {
+          "theme": "Yumurta Döken Akvaryum Balıkları",
+          "hours": "24",
+          "E": "Anaç seçimi\nÜretim ortamı\nYavru temini\nTüre uygun besleme faaliyetleri",
+          "D": "Yumurta döken akvaryum balığı türlerini sıralar.\nYumurta döken akvaryum balıklarında anaç özelliklerini açıklar.\nYumurta döken akvaryum balıklarında saf tür özelliklerini taşıyan sağlıklı balıkları anaç olarak ayırır.\nYavrularını büyüten akvaryum balıklarının üretim ortamı özelliklerini açıklar.\nKöpük yuva yapan akvaryum balıklarının üretim ortamı özelliklerini açıklar.\nYumurta döken akvaryum balıklarının üretim ortamı özelliklerini açıklar.\nYumurta döken akvaryum balıklarının üretim ortamında kullanılan araç-gereçleri sıralar.\nAkvaryum koşullarını yavrularını büyüten türlere uygun hazırlar.\nAkvaryum koşullarını köpük yuva yapan türlere uygun hazırlar.\nAkvaryum koşullarını yumurta döken türlere uygun hazırlar.\nYumurta döken akvaryum balıklarının biyolojisini açıklar.\nYumurta döken akvaryum balıklarından yavru alma tekniklerini açıklar."
+        },
+        {
+          "theme": "Köpük Yuva Yapan Akvaryum Balıkları",
+          "hours": "24",
+          "E": "Anaç seçimi\nÜretim ortamı\nYavru temini\nTüre uygun besleme faaliyetleri",
+          "D": "Köpük yuva yapan balık türlerinin biyolojisini açıklar.\nKöpük yuva yapan balık türlerini açıklar.\nKöpük yuva yapan akvaryum balıklarında anaç özelliklerini açıklar.\nKöpük yuva yapan balıklarda tür özelliklerini taşıyan sağlıklı balıkları anaç olarak seçer.\nKöpük yuva yapan balıklarda tür özelliklerini taşıyan sağlıklı balıkları anaç olarak ayırır.\nKöpük yuva yapan akvaryum balıklarının biyolojisini açıklar.\nKöpük yuva yapan akvaryum balıklarının türlerini açıklar.\nKöpük yuva yapan akvaryum balıklarının üretim ortamının özelliklerini açıklar.\nAkvaryumda köpük yuva yapan akvaryum balıkları için gerekli ortam koşullarını oluşturur.\nKöpük yuva yapan balıkların biyolojisini açıklar.\nKöpük yuva yapan balıklarda yavru alma tekniklerini açıklar.\nKöpük yuva yapan balıklarda yavru bakımı ve beslenmesini açıklar."
+        },
+        {
+          "theme": "Yavrularını Büyüten Akvaryum Balıkları",
+          "hours": "24",
+          "E": "Anaç seçimi\nÜretim ortamı\nYavru temini\nTüre uygun besleme faaliyetleri",
+          "D": "Yavrularını büyüten akvaryum balığı türlerinin biyolojisini açıklar.\nYavrularını büyüten akvaryum balığı türlerini açıklar.\nYavrularını büyüten akvaryum balıklarında anaç özelliklerini açıklar.\nYavrularını büyüten akvaryum balığı tür özelliklerini taşıyan sağlıklı balıkları anaç olarak seçer.\nYavrularını büyüten akvaryum balığı tür özelliklerini taşıyan sağlıklı balıkları anaç olarak ayırır.\nYavrularını büyüten akvaryum balığı Üretim Ortamının özelliklerini açıklar.\nYavrularını büyüten akvaryum balığı için gerekli ortam koşullarını oluşturur.\nYavrularını büyüten akvaryum balığında yavru alma tekniklerini açıklar.\nYavrularını büyüten akvaryum balığında yavru bakımı ve beslenmesini açıklar.\nYavrularını büyüten akvaryum balığında anacı yavruların bulunduğu ortamdan ayırır.\nTüre uygun yem çeşitlerini sıralar.\nTüre uygun yemin içerik yönünden özelliklerini açıklar."
+        }
+      ],
+      "hash": "631c4832fe39b2d5523c4f8fab90bbccba6f625a6d5b1b22dde73809cf26eeb0",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "CANLI YEM ÜRETİMİ 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/denizcilik_mem9.rar",
+      "units": [
+        {
+          "theme": "Canlı Yem Üretimine Hazırlık ve Üretim",
+          "hours": "54",
+          "E": "Üretim malzemelerinin ve ortamın hazırlığı\nÜretiminde kullanılacak suyun hazırlığı\nFitoplankton kültürü\nRotifer kültürü\nArtemia kültürü\nDaphnia kültürü",
+          "D": "Canlı yem üretiminde kullanılan malzemeleri açıklar.\nLaboratuvar malzemelerinin işlevlerini açıklar.\nCanlı yem üretiminde üretilen türe uygun ortam koşullarını açıklar.\nCanlı yem üretiminde kullanılan sistemleri açıklar.\nLaboratuvar malzemelerini sınıflandırır.\nCanlı yem üretim ortamını oluşturur.\nCanlı yem üretimine uygun kullanılacak suyu açıklar.\nSuyun sterilizasyon işlemini açıklar.\nCanlı yem kültüründe kullanılacak besleyici elementleri açıklar.\nCanlı yem üretiminde kullanılacak suyun sterilizasyonunu yapar.\nCanlı yem ortamına gereken zenginleştiricileri ilave eder.\nKültür ortamı için gerekli olan sistemleri kurar."
+        },
+        {
+          "theme": "Su Ürünlerinde Yemleme Uygulamaları",
+          "hours": "54",
+          "E": "Beslenme metabolizması\nBesin öğelerinin sınıflandırılması\nBalık yemi çeşitleri\nHazırlanmış yemleme programının uygulanması",
+          "D": "Balıkların beslenme özelliklerini ifade eder.\nBalıkların beslenme alışkanlıklarını açıklar.\nBalıklarda metabolizmayı açıklar.\nBalıklarda sindirim fizyolojisini açıklar.\nBiyolojik özelliklerine göre balıkların besleme faaliyetlerini yürütür.\nBalıkların metabolizmasını inceler.\nKarbonhidratları açıklar.\nYağları açıklar.\nProteinleri açıklar.\nVitaminleri ve vitaminleri açıklar.\nYem katkı maddelerini sıralar.\nTüre uygun besleme yapar."
+        }
+      ],
+      "hash": "b952ca902760b0205a7909e84a4577006fbd23c2d1a66c9ffe163b2722430e7a",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "SU ÜRÜNLERİ MEVZUATI VE MEKANİZASYONU 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/denizcilik_mem9.rar",
+      "units": [
+        {
+          "theme": "Su Ürünleri Genel Mevzuatı",
+          "hours": "36",
+          "E": "Mesleki kanun ve yönetmelikler\nMesleki yönerge ve tüzükler",
+          "D": "Mesleki kanunları açıklar.\nMesleki yönetmelikleri açıklar.\nMesleki kanun ve yönetmelikleri uygular.\nMesleki yönergeleri açıklar.\nMesleki tüzükleri açıklar.\nMesleki yönerge ve tüzükleri uygular."
+        },
+        {
+          "theme": "Canlı Balık Nakli",
+          "hours": "24",
+          "E": "Taşımada yardımcı donanımlar\nBalık yumurtası nakli\nYavru balık nakli\nCanlı balık nakli",
+          "D": "Balık taşırken sağlanması gereken ortam koşullarını açıklar.\nBalık taşıma kaplarını sıralar.\nBalık taşıma kaplarını tasnif eder.\nBalık taşıma kaplarını düzenler.\nBalık taşıma kapları ile balık nakleder.\nBalık taşımada gerekli yardımcı donanımları koşullarını açıklar.\nYardımcı donanımların kullanım amacını açıklar.\nBalık taşımada kullanılan yardımcı donanımları hazırlar.\nBalık taşırken yardımcı donanımları kullanır.\nTürlere göre gözlü balık yumurtasının yapı ve özelliklerini açıklar.\nTürlere göre gözlü balık yumurtası için gerekli çevresel koşulları açıklar.\nGözlü balık yumurtası taşımaya uygun taşıma kaplarını düzenler."
+        },
+        {
+          "theme": "Avlanan Su Ürünlerinin Tasnif ve Nakli",
+          "hours": "24",
+          "E": "Avlanan ve hasat edilen su ürünlerinin tasnifi ve kasalaması\nÖn soğutması yapılan su ürünlerinin nakli",
+          "D": "Su ürünlerinin türlere göre yetişkin boy ölçülerini açıklar.\nBalık boylama aracının kullanım amacını ve biçimini açıklar.\nSu ürünlerini kasalamada kullanılan kasa türlerini açıklar.\nBalık boylama aracında balık boylama işlemlerini uygular.\nAynı boydaki balıkları aynı kasalara kasalar.\nSu ürünlerinde kullanılan koruyucu kimyasalları açıklar.\nKoruyucu kimyasalların kullanım miktarını açıklar.\nSu ürünleri için gerekli koruyucu kimyasal miktarını hesaplar.\nSu ürünlerine koruyucu kimyasal uygulaması yapar.\nKoruyucu kimyasal uygulanmış su ürünlerini uygun şartlarda yerine ulaştırır."
+        },
+        {
+          "theme": "Su Ürünleri Tesis Proje",
+          "hours": "18",
+          "E": "Su ürünlerinin türüne göre havuz sistemleri.\nSu ürünlerinin türüne göre kafes sistemleri.",
+          "D": "Havuz tiplerini açıklar.\nKullanılan havuz tiplerinin çizimini yapar.\nYapım malzemesine göre havuzları sınıflandırır.\nKafes tiplerini açıklar.\nKullanılan kafes tiplerinin çizimini yapar.\nKullanım amacına göre kafesleri sınıflandırır."
+        },
+        {
+          "theme": "Su Temini Ve Deşarjında Mekanizasyon Uygulamaları",
+          "hours": "18",
+          "E": "Su temini için mekanizasyon uygulamaları\nSu kalitesini iyileştirme için mekanizasyon uygulamaları\nSu deşarjı için mekanizasyon uygulamaları",
+          "D": "Su temini için uygulanan mekanizasyon yöntemlerini açıklar.\nSu temininde kullanılan araç ve malzemeleri sıralar.\nSu temini için uygulanan mekanizasyon yöntemlerinde kullanılan araç ve malzemeleri hazırlar.\nSu temini için uygun mekanizasyon şeklini seçer ve uygular.\nFiltre çeşitleri (biyolojik, fiziksel ve kimyasal) açıklar.\nSuda istenmeyen ve zararlı maddeleri açıklar.\nHavalandırma sistemleri ve istenmeyen gazların uzaklaştırılması için yapılması gerekenleri açıklar.\nDeşarj kıstaslarını açıklar.\nDeşarj ortamları açıklar.\nFiltre çeşitlerini (biyolojik, fiziksel ve kimyasal) sınıflandırır.\nSuda istenmeyen ve zararlı maddeleri sıralar.\nHavalandırma sistemleri ve istenmeyen gazların uzaklaştırılması için sistemleri kurar."
+        },
+        {
+          "theme": "Yetiştiricilikte Mekanizasyon İşlemleri",
+          "hours": "24",
+          "E": "Balık boylama, sayma araçları\nİşletme içi balık nakil araçları\nBalık yemleme araçları",
+          "D": "Balık boylama ve sayma araçlarını açıklar.\nBalık nakil araçlarını açıklar.\nNakil işlemlerinde uygulanan sakinleştiricileri açıklar.\nAraçları kullanarak balık boylar ve sayar.\nBalık nakil araçlarını hazırlar.\nBalık yem çeşitlerini açıklar.\nBalık yemleme araçlarını açıklar.\nBalık yemleme yöntemlerini açıklar.\nUygun yemleme yöntemini belirler.\nYemleme araçlarını hazırlar ve yemleme işlemini uygular."
+        }
+      ],
+      "hash": "41cd6c2330adac45ba1a2b6a543600d9ba1ed621a2a3dd084c28d4ffb5b97237",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "SU ÜRÜNLERİ İŞLEME TEKNOLOJİSİ 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/denizcilik_mem9.rar",
+      "units": [
+        {
+          "theme": "Su Ürünlerini İşlemeye Hazırlık",
+          "hours": "18",
+          "E": "Su ürünlerindeki kalite ve tazelik değişimleri\nSu ürünlerini işlemeye hazırlamak",
+          "D": "Su ürünlerinde kaliteyi etkileyen faktörleri açıklar.\nSu ürünlerinde tazeliği etkileyen faktörleri açıklar.\nSu ürünlerinde ölüm sonrası gelişen reaksiyonları açıklar.\nSu ürününü gözle dış muayene ederek tazeliğindeki değişimleri tespit eder.\nSu ürünlerinden örnek alarak laboratuvarda kalitesindeki değişimleri tespit eder.\nSu ürünlerini işlemeye hazırlık işlem basamaklarını açıklar.\nSu ürünlerini işleme hazırlık işlem basamaklarını uygular."
+        },
+        {
+          "theme": "Su Ürünleri İşleme",
+          "hours": "36",
+          "E": "Tuzlama yapmak\nKurutma yapmak\nDumanlama yapmak\nKonserve yapmak\nMarinat yapmak",
+          "D": "Balık tuzlama yöntemlerini açıklar.\nBalık-tuz oranlarını hesaplar.\nSeçilen tuzlama yöntemine uygun kaplar kullanır.\nTuz ve balık katmanlarını uygun kalınlıklarda sıralar.\nSu ürünleri kurutma yöntemlerini açıklar.\nBalık kurutma yönteminin balığa etkilerini açıklar.\nKurutma yöntemlerini uygular.\nDumanlama yöntemlerini açıklar.\nDumanlamada kullanılan ağaç çeşitlerini açıklar.\nDumanlamanın su ürünlerine etkilerini açıklar.\nSu ürünleri dumanlama yöntemlerini uygular.\nKonserve yapmanın önemini açıklar."
+        },
+        {
+          "theme": "Su Ürünlerinin Muhafazası",
+          "hours": "18",
+          "E": "Su ürünlerini dondurma\nSu ürünlerinin depolanması",
+          "D": "Su ürünlerini dondurmanın önemini açıklar.\nSu ürünlerini dondurma yöntemlerini açıklar.\nSu ürünlerini dondurmanın meydana getirdiği değişimleri açıklar.\nSu ürünlerini dondurma işlemine hazırlar.\nSu ürünleri dondurma işlemini uygular.\nSu ürünlerini depolamaya uygun depo özelliklerini açıklar.\nSu ürünlerinin depolanmasında sırasında oluşan değişimleri açıklar.\nSu ürünlerinin depolandığı depolarda sıcaklığın önemini açıklar.\nSu ürünlerinde depolama esnasında oluşan değişimleri tespit eder.\nSu ürünlerinin depolarında sıcaklık ayarlamasını yapar."
+        }
+      ],
+      "hash": "0d97ae992bb0ed5d21554f25a5b0fab7d8ccbd9ae4eae9b6ad0db04acdfe60a4",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "AHİLİK KÜLTÜRÜ VE GİRİŞİMCİLİK 12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/denizcilik_mem9.rar",
+      "units": [
+        {
+          "theme": "Ahilik Kültürü ve Meslek Etiği",
+          "hours": "12",
+          "E": "Etkili İletişim\nAhilik Kültürü ve Meslek Etiği",
+          "D": "İletişim türlerini ve araçlarını açıklar.\nİnsan ilişkilerini düzenleyen kuralları açıklar.\nKurum içi/dışı iletişimi etkileyen temel faktörleri açıklar.\nİş hayatında uyulması gereken kuralları sıralar.\nİş ve sosyal yaşamında kendini geliştirme yollarını açıklar.\nEtkili iletişim kurabilmek için gerekli iletişim araçlarını kullanır.\nİnsan ilişkilerini düzenleyen kurallara örnek verir.\nİş hayatında uyulması gereken kurallarla ilgili drama yapar.\nKurum içi/dışı iletişimin temel faktörleri ile ilgili sunum yapar.\nMillî ve manevi değerler ile ahilik kültürünün önemini açıklar.\nAhiliğin tarihsel gelişimini açıklar.\nAhilik kültürünün Türk toplumundaki yerini açıklar."
+        },
+        {
+          "theme": "Girişimcilik",
+          "hours": "24",
+          "E": "Girişimci Fikirler Geliştirme\nMeslek Grubuyla İlgili Örnek İş Kurma Modelleri\nPazarlama Planı\nFikrî ve Sınai Mülkiyet Hakları Tescil Süreçleri",
+          "D": "Girişimci Fikirler Geliştirme\nMeslek Grubuyla İlgili Örnek İş Kurma Modelleri\nPazarlama Planı\nFikrî ve Sınai Mülkiyet Hakları Tescil Süreçleri"
+        }
+      ],
+      "hash": "0160829468a52a9d2dc9629dbad68ed5fdb4847488b2554a46414909f9304e51",
+      "formDate": "10.07.2025",
+      "grade": "12",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/AHİLİK KÜLTÜRÜ VE GİRİŞİMCİLİK 12 (Ortak).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "AV ARAÇLARI VE AVLANMA TEKNİKLERİ 12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/denizcilik_mem9.rar",
+      "units": [
+        {
+          "theme": "Ağ Bakımı Onarımı",
+          "hours": "30",
+          "E": "Ağ örme işlemi\nAğ kesimi\nAğ donanımı",
+          "D": "Ağ ipliklerini kimyasal ve fiziksel yapılarına göre sıralar.\nAğ örmede kullanılan düğüm çeşitlerini açıklar.\nKullanım amacına uygun olan ağ ipliğini seçer.\nDüğümlere bakarak ağın yönünü belirler.\nAğın yapısına uygun düğüm çeşidi ile ağı örer.\nKol kesimini açıklar.\nGöz kesimini açıklar.\nDüğüm kesimini açıklar.\nİstenen sayıda kol kesimi yapar.\nİstenen sayıda göz kesimi yapar.\nİstenen sayıda düğüm kesimi yapar.\nAğda bir açı oluşturacak biçimde verilen kol, göz, düğüm kesimlerini birlikte uygular."
+        },
+        {
+          "theme": "Ağlarla Avcılık",
+          "hours": "30",
+          "E": "Uzatma ağları ile avcılık\nÇevirme ağları ile avcılık\nSürütme ağları ile avcılık",
+          "D": "Sade ağları (galsama) açıklar.\nFanyalı ağları açıklar.\nÇatılı ağları açıklar.\nSade ağlar (galsama) ile avcılık yapar.\nFanyalı ağlar ile avcılık yapar.\nÇatılı ağlar ile avcılık yapar.\nGırgır ağlarının kullanımını açıklar.\nAlamana ile avcılığı açıklar.\nGırgır ağları ile avcılık yapar.\nAlamana ile avcılık yapar.\nTrol ağlarıyla yapılan avcılığı açıklar.\nDreç (algarna), kankava, beam trol ile yapılan avcılığı açıklar."
+        },
+        {
+          "theme": "Tuzak ve Kapanla Avcılık",
+          "hours": "12",
+          "E": "Sepetler, kapanlar, çömleklerle avcılık\nSabit tuzaklar (dalyanlar)\nPinterler",
+          "D": "Sepetler, kapanlar ve ahtapot çömlekleri ile avcılığı açıklar.\nAvcılıkta kullanılan araç ve gereçleri açıklar.\nAvcılıkta kullanılan yemleri sıralar.\nAv aracını kullanıma hazırlar.\nAv aracını kullanır.\nYakalanan avları toplar.\nSabit tuzaklar ile avcılığı açıklar.\nSabit tuzaklarda kullanılan araç ve gereçleri açıklar.\nSabit tuzakları avcılığa hazırlar.\nSabit tuzaklarla avcılık yapar.\nYakalanan türleri toplar.\nPinteri ve çeşitlerini açıklar."
+        },
+        {
+          "theme": "Olta Avcılığı",
+          "hours": "24",
+          "E": "Basit oltalar ile avcılık\nHareketli oltalar ile avcılık\nÇaparilerle avcılık yapar.\nParaketalar ile avcılık",
+          "D": "Basit olta çeşitlerini açıklar.\nBasit olta malzemelerini açıklar.\nBasit olta avcılığında kullanılan yemleri açıklar.\nBasit oltayı avcılık için hazırlar.\nBasit olta ile avcılık yapar.\nHareketli olta çeşitlerini açıklar.\nHareketli olta malzemelerini açıklar.\nHareketli olta avcılığında kullanılan yemleri açıklar.\nHareketli oltayı avcılık için hazırlar.\nHareketli olta ile avcılık yapar.\nÇapari çeşitlerini açıklar.\nÇapari malzemelerini sıralar."
+        },
+        {
+          "theme": "Balıkçı Tekneleri",
+          "hours": "12",
+          "E": "Avcılık yapan tekneler\nTaşıma yapan tekneler",
+          "D": "Motorlu teknelerin özelliklerini açıklar.\nMotorsuz teknelerin özelliklerini açıklar.\nAvcılığa uygun tekne tipini belirler.\nBalıkçı teknelerini tiplerine göre açıklar.\nBalıkçı teknelerini ölçülerine göre açıklar.\nAvcılığa uygun balıkçı teknelerini ölçülerine göre belirler."
+        }
+      ],
+      "hash": "8600d687147b898a76decdb0896c280043f4223fa914123052420f59066bf705",
+      "formDate": "10.07.2025",
+      "grade": "12",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "BALIKÇI GEMİSİNDE SEYİR 12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/denizcilik_mem9.rar",
+      "units": [
+        {
+          "theme": "Pusula Hataları",
+          "hours": "8",
+          "E": "Manyetik pusla hataları\nCayro pusla hataları",
+          "D": "Manyetik puslanın tanımını yapar.\nManyetik puslanın kullanım amacını açıklar.\nPusla hatalarının oluşum nedenlerini sıralar.\nManyetik pusla ile yön tayini yapar.\nPusla hatasını hesaplar.\nPusla düzeltmesi uygular.\nCayro puslada hata oluşum nedenlerini açıklar.\nCayro pusla hatalarının tespit yöntemlerini açıklar.\nCayro puslada hata oluşum nedenlerini sıralar.\nCayro pusla düzetmelerini uygular."
+        },
+        {
+          "theme": "Haritalar",
+          "hours": "12",
+          "E": "Semboller ve kısaltmalar\nHarita düzeltmeleri\nLiman haritaları\nSeyir ile ilgili yayınlar",
+          "D": "Haritalarda yer alan sembolleri ve kısaltmaları açıklar.\nHaritalarda yer alan semboller ve kısaltmaları gerekli yerlerde kullanır.\nHaritalarda yapılan düzeltmeleri sıralar.\nGerekli düzeltmeleri haritaya işler.\nHarita çeşitlerini sınıflandırır.\nLiman haritalarını belirler.\nSeyirle ilgili yayın çeşitlerini sıralar.\nSeyirle ilgili yayın yapan birimleri sıralar.\nDenizcilere ilanları takip eder.\nSeyirle ilgili yapılan yayınlara karşı gerekli tedbirleri alır.\nSeyirle ilgili yayınları dosyalar.\nYapılan ilanlara uygun tedbirleri alır."
+        },
+        {
+          "theme": "Balıkçı Gemisinde Kıyı Seyri",
+          "hours": "24",
+          "E": "Kılavuz seyri\nMevki koyma yöntemleri",
+          "D": "Kılavuz seyrini açıklar.\nKılavuz seyri yaparak tekneyi bir yeden başka bir yere götürür.\nMevki koyma çeşitlerini açıklar.\nKılavuz seyir yardımcıları kullanarak mevki koyar."
+        },
+        {
+          "theme": "Seyir Cihazları",
+          "hours": "8",
+          "E": "İskandil kullanımı\nRadarla kullanımı\nGPS ve Akıntıölçer kullanımı",
+          "D": "İskandilin kullanım alanlarını açıklar.\nİskandil kullanarak derinlikleri ölçer.\nRadarın çalışma prensibini açıklar.\nRadarı kullanıma hazırlar.\nRadarda hedefleri işaretler.\nRadarda alınan bilgileri kullanır.\nGPS çalışma prensibini açıklar.\nAkıntıölçerin çalışma prensibini açıklar.\nGPS ile mevki koyarak hızı hesaplar.\nAkıntıölçerle akıntı hızını ölçerek gerçek hızı hesaplar."
+        },
+        {
+          "theme": "Denizde Çatışmayı Önleme",
+          "hours": "12",
+          "E": "Manevra ve seyir\nFenerler ve işaret şekilleri\nSes ve ışık işaretleri",
+          "D": "Manevra kurallarını açıklar.\nSeyir kurallarını açıklar.\nManevra kurallarını uygular.\nSeyir kurallarını uygular.\nFener tip ve özelliklerini açıklar.\nKıyı seyrinde kullanılan işaret şekillerini açıklar.\nFenerlerden yararlanarak mevki koyar.\nİşaret şekillerinden yararlanarak gerekli tedbirleri alır.\nSes ve ışık işaret araçlarını açıklar.\nSes ve ışık işaret araçlarının kullanıldığı durumları açıklar.\nSes ve ışık işaret araçları ile uyarı ve ikaz verir."
+        },
+        {
+          "theme": "Gemide Bakım-Tutum İşlemleri",
+          "hours": "30",
+          "E": "Geminin sabit ve hareketli donanımlarının bakım tutumu\nGeminin ambar ve tanklarının bakım tutumu\nYaşam mahallinin bakım tutumu\nGeminin havuzda bakım tutumu",
+          "D": "Hareketli donanımları sınıflandırır.\nSabit donanımları sınıflandırır.\nBakım tutum işlemlerini açıklar.\nPalanga sistemlerinin bakım tutumlarını yapar.\nSabit donanım bakım tutumlarını yapar.\nHareketli donanımların bakım tutumlarını yapar.\nAmbarın kısımlarını açıklar.\nTankın kısımlarını açıklar.\nAmbar ve tank netasını açıklar.\nAmbarın ve kısımlarının bakım tutum ve temizliğini yapar.\nTankın bakım tutum ve temizliğini yapar.\nTank iskandilini alır."
+        },
+        {
+          "theme": "Güverte Donanımı",
+          "hours": "8",
+          "E": "Balıkçılık donanımları\nDonanımların bakım tutumu",
+          "D": "Balıkçı gemisinin güverte donanımlarını sıralar.\nBalıkçı gemisi güverte donanımlarının kullanım amaçlarını açıklar.\nIrgat kullanır.\nVinçleri kullanır.\nMakara sistemlerini kullanır.\nTeknelere yapılan bakım çeşitlerini açıklar.\nBakımda kullanılan malzemeleri açıklar.\nBakımda uygulanan yöntemleri açıklar.\nRaspa yapar.\nBoya yapar.\nTamirat yapar."
+        },
+        {
+          "theme": "Halatlar ve Halat İşleri",
+          "hours": "30",
+          "E": "Halat çeşitleri\nHalat dikişi ve örgüler\nHalatın kullanımı",
+          "D": "Halatları sınıflandırır.\nHalat manevrasında dikkat edilecek hususları açıklar.\nManevrada kullanılan halatların isimlerini listeler.\nManevra komutlarını sıralar.\nHalatları, yapıları ve kullanım yerlerine göre sınıflandırır.\nİşe uygun halatı kullanır.\nHalatı manevrada kullanır.\nBurgata ve kesilme gücü hesabı hesaplar.\nHalatı (babaya, usturmaçaya, fırdöndüye vs.) bağlar.\nBağları sınıflandırarak açıklar.\nBağların kullanım amaçlarını açıklar.\nBağları amacına uygun yapar."
+        },
+        {
+          "theme": "VHF Haberleşmesi",
+          "hours": "12",
+          "E": "Gemiden gemiye haberleşme\nGemiden kıyıya haberleşme",
+          "D": "VHF (Very high frequency), Radyo Telefon ve DSC (Digital Selective Call) frekanslarını sıralar.\nVHF, Radyo Telefon ve DSC haberleşmesinin yapılışını açıklar.\nMeteorolojik verileri temin etme yöntemlerini açıklar.\nVHF’ le haberleşme yapar.\nRadyo telefonla haberleşme yapar\nDSC tekniğini kullanarak haberleşme yapar.\nMeteorolojik verileri alarak tahminde kullanır.\nGemiden- kıyıya haberleşme tekniklerini açıklar.\nHangi durumda VHF, Radyo Telefon ve DSC tekniklerini kullanılacağını açıklar\nVHF, Radyo Telefon ve DSC tekniği ile kıyı haberleşmesi yapar.\nUlusal ve uluslararası mevzuata uygun haberleşme uygular."
+        }
+      ],
+      "hash": "373a5999c47ec099f9fcdeb2c168c7d960e52bdf9664614200d741666cea7239",
+      "formDate": "10.07.2025",
+      "grade": "12",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "DENİZCİLİĞE GİRİŞ 9",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/denizcilik_mem9.rar",
+      "units": [
+        {
+          "theme": "İş Sağlığı ve Güvenliği",
+          "hours": "8",
+          "E": "İş sağlığı ve güvenliği, çalışanların hak ve sorumlulukları\nMeslek hastalıkları ve korunma yöntemlerini.\nİş kazaları ve önlemleri",
+          "D": "İş sağlığı ve güvenliği temel kavramlarını açıklar.\nÇalışanların yasal hak ve sorumluklarını açıklar.\nİş yeri tertip ve çalışma düzeni hakkında açıklama yapar.\nİş kazasını ve kaza sonrası uygulanacak resmi prosedürleri açıklar.\nİş sağlığı ve güvenliği ile ilgili kavramları listeler.\nÇalışma ortamında alınması gereken güvenlik tedbirlerini alır.\nİş kazası sonrası resmi prosedürleri yerine getirir.\nMeslek hastalıklarını açıklar.\nMeslek hastalıklarına karşı alınacak önlemleri sıralar.\nÇalışma ortamında biyolojik ve psikososyal risk etmenlerini açıklar.\nTütün ürünlerinin zararlarını ve pasif etkilerini açıklar.\nMeslek hastalıklarına karşı koruyucu ve önleyici kişisel tedbirleri alır."
+        },
+        {
+          "theme": "İlkyardım Temel Eğitimi",
+          "hours": "18",
+          "E": "Kendi güvenliğine yönelik kaza ve tehditler.\nVücut yapısı ve işlevleri\nAcil durumlarda alınması gereken önlemler\nKazazedenin durumuna uygun ilk yardım müdahaleleri",
+          "D": "Kendi emniyetine yönelik kazaları açıklar.\nKendi emniyetine yönelik tehditleri açıklar.\nKendi emniyetini sağlamada kullanılan ekipmanları sınıflandırır.\nKendi emniyetine yönelik kazalara karşı tedbir alır.\nKendi emniyetine yönelik tehditlere karşı tedbir alır.\nVücut yapısını açıklar.\nVücut sistemlerinin çalışmasını açıklar.\nTemel yaşam desteklerini kontrol eder.\nHastaya moral verici konuşma yapar.\nHangi durumda kazazedenin hareket ettirilebileceğini açıklar.\nHangi durumda kazazedenin taşınabileceğini açıklar.\nKazazedenin taşınma yöntemlerini açıklar."
+        },
+        {
+          "theme": "Gemi Adamlığı",
+          "hours": "12",
+          "E": "Gemi adamı olmak için müracaat\nGemi düzenine uyma",
+          "D": "Gemi adamı olma şartlarını açıklar.\nGemi adamı yeterliklerini tanımlar.\nİş sözleşmesinin hukuki gereklerini açıklar.\nGemideki hiyerarşiyi açıklar.\nGemiye çalışma düzenini açıklar.\nGemide yaşam koşullarını açıklar.\nGemiye katılma ve ayrılma işlemlerini açıklar."
+        },
+        {
+          "theme": "Gemi Yapısı",
+          "hours": "18",
+          "E": "Gemi boyutları ve kısımları\nGemi yapı elemanları ve donanımları",
+          "D": "Gemi boyutlarını açıklar.\nGemiyi oluşturan kısımları sınıflandırır.\nTonaj ve özel tonajları tanımlar.\nGemi baş ve kıç formlarını sınıflandırır.\nSehim, siyer, borda çalımını tanımlar.\nGemi planları ana, yardımcı makineleri ve güverte makinelerini belirtir.\nGemi maketi üzerinde gemi boyutlarını gösterir.\nGemi maketi üzerinde yapıyı oluşturan temel elemanları gösterir.\nGemi planları üzerinde geminin kısımlarını bulur.\nGemi planları üzerinde ana, yardımcı makineleri ve güverte makinelerini bulur.\nTekne kaplama saclarını tanımlar.\nOmurga ve dip yapısını tanımlar."
+        },
+        {
+          "theme": "Balıklar",
+          "hours": "16",
+          "E": "Ekonomik Tatlısu balıkları\nEkonomik Deniz balıkları\nEkonomik Akvaryum balıkları",
+          "D": "İç su balık türlerini sıralar.\nİç su balık türlerinin biyolojik özelliklerini açıklar.\nİç su balık türlerinin ekolojik özelliklerini açıklar.\nDeniz balıkları türlerini sıralar.\nDeniz balıkları türlerinin biyolojik özelliklerini açıklar.\nDeniz balıkları türlerinin ekolojik özelliklerini açıklar.\nAkvaryum balığı türlerini sıralar.\nAkvaryum balığı türlerinin biyolojik özelliklerini açıklar.\nAkvaryum balığı türlerinin ekolojik özelliklerini açıklar."
+        }
+      ],
+      "hash": "b8d5e44cad1b996034d1aa4c5dd11ab80c46cfee8fc1b798771aa50bb0bb2b42",
+      "formDate": "10.07.2025",
+      "grade": "9",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    }
+  ]
+}

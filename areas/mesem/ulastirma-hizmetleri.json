@@ -1,0 +1,365 @@
+{
+  "schema": 1,
+  "version": 1,
+  "area": "Ulaştırma Hizmetleri",
+  "courses": [
+    {
+      "name": "DAĞITIM 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/ulastirma_mem9.rar",
+      "units": [
+        {
+          "theme": "Dağıtım Planlaması",
+          "hours": "28",
+          "E": "Sevkiyatı planlaması\nTicari belgeler\nAraçlara yükleme",
+          "D": "Sevkiyatı planlaması\nTicari belgeler\nAraçlara yükleme"
+        },
+        {
+          "theme": "Dağıtım Süreci",
+          "hours": "22",
+          "E": "Yurt içi dağıtım sözleşmesi\nYurt dışı dağıtım sözleşmesi",
+          "D": "Yurtiçi dağıtım sözleşmesini açıklar.\nKarayolu Taşıma Yönetmeliğini açıklar.\nMesleğe giriş kriterlerini sıralar.\nDağıtım ve kargo (p ve m) yetki belgelerini açıklar.\nNakliyat ambarı işletmecisi yetki belgelerini açıklar.\nEşya taşımacılığı (c ve k) yetki belgelerini açıklar.\nYurtiçi dağıtım sözleşmesi hazırlar.\nMesleğe giriş kriterlerine göre örnek işletme kurar.\nUluslararası ticarette kullanılan teslim şekillerini tanımlar.\nIncotermsi açıklar.\nExworks(Exw) fabrikada teslim; free carrier (Fca) taşıma vasıtasının yanında teslim; free alongside ship(Fas) geminin yanında teslim; free on board(Fob) gemiye yükleyerek teslim.\nCost and freight (Cfr) mal bedeli ve navlun ödenmiş olarak teslim; carriage paid to(Cpt) navlun ödenmiş olarak; cost insurance freight(Cif) mal bedeli,navlun ve sigorta ödenmiş olarak teslim."
+        },
+        {
+          "theme": "Dağıtım Maliyetleri ve Fiyatlandırma",
+          "hours": "22",
+          "E": "Dağıtım maliyetleri\nFiyatlandırmaya etki eden faktörlere göre maliyet hesaplaması\nFiyatlandırma işlemleri",
+          "D": "Dağıtım maliyetleri\nFiyatlandırmaya etki eden faktörlere göre maliyet hesaplaması\nFiyatlandırma işlemleri"
+        }
+      ],
+      "hash": "c70d31135fa1f3e384596fd7f2ea55642c8ea4d2e3cfbf664d05ebc56a85a744",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "DEPO YÖNETİMİ 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/ulastirma_mem9.rar",
+      "units": [
+        {
+          "theme": "Depo İşlemleri",
+          "hours": "28",
+          "E": "Temel depo kavramları\nÜrün kabul işlemleri\nÜrün yerleştirme işlemleri",
+          "D": "Depoyu açıklar.\nDeponun önemini açıklar.\nDepo çeşitlerini ve özelliklerini açıklar.\nDepolarda yapılan işlemleri açıklar.\nTemel depo terminolojisini açıklar.\nDeponun işletmedeki diğer departmanlarla olan ilişkisini açıklar.\nTerminolojiyi içeren sunum hazırlar.\nİnternet araştırması yaparak güncel depo sunumları hazırlar.\nÜrün çeşidine göre depo giriş aşamalarını sıralar.\nMalların depoya giriş aşamalarını sınıflandırır.\nDepoda ürün teslim tesellümü açıklar.\nFiziksel depolamayı açıklar."
+        },
+        {
+          "theme": "Depo Araç Malzemeleri",
+          "hours": "16",
+          "E": "Ambalajlama malzemeleri\nPalet ve konteynerler\nForklift, transpalet ve vinçler ile sevkiyat işlemleri",
+          "D": "Ambalajlama malzemeleri\nPalet ve konteynerler\nForklift, transpalet ve vinçler ile sevkiyat işlemleri"
+        },
+        {
+          "theme": "Barkodlama İşlemleri",
+          "hours": "36",
+          "E": "Barkodlama\nStandart barkod uygulamaları\nEl terminali ile ürün tanımlaması\nDepo yazılım programları üzerinden ürün takibi",
+          "D": "Barkodlama\nStandart barkod uygulamaları\nEl terminali ile ürün tanımlaması\nDepo yazılım programları üzerinden ürün takibi"
+        },
+        {
+          "theme": "Stok Yönetimi",
+          "hours": "36",
+          "E": "Stok işlemleri\nStok kontrol metotları\nYükleme ve sevkiyat işlemleri\nSoğuk zincir faaliyetleri",
+          "D": "Stok işlemleri\nStok kontrol metotları\nYükleme ve sevkiyat işlemleri\nSoğuk zincir faaliyetleri"
+        },
+        {
+          "theme": "Depo Gümrük İşlemleri",
+          "hours": "16",
+          "E": "Antrepo giriş işlemleri\nAntrepo eşya takibi",
+          "D": "Antrepoyu açıklar.\nAntrepo çeşitlerini sıralar.\nÜrünlerin antrepoya alınma sürecini açıklar.\nÖzet beyanı açıklar.\nEşyanın antrepoya giriş sürecini gerçekleştirir.\nFiili eşya listesini sistem üzerinden veya operasyon biriminden yazılı olarak alır.\nÖzet beyan ile fiili eşya listesinde kap-kilo, marka-konteyner numarası tutarlılığını kontrol eder.\nÖzet beyan ile fiili eşya listesini karşılaştırır.\nGelen mallar için eksiklik/fazlalık tutanağını hazırlar.\nTutanakları kendisiyle beraber yetkili birimlere imzalatır.\nGümrüklü eşya giriş listesini gümrüğe verir.\nAmbar bekleme süresini açıklar."
+        },
+        {
+          "theme": "Depo Tasarımı",
+          "hours": "12",
+          "E": "Depo tasarımı\nDepo yerleştirme işlemleri",
+          "D": "Depo tasarımını açıklar.\nDepo tasarımında dikkat edilecek hususları açıklar.\nDepoda zorunlu yerleşke kavramını açıklar.\nDepo tasarımında gerekli unsurları açıklar.\nDepo tasarım işlemlerini yapar.\nDepo içinde ast ve üstleri ile iletişim kurar.\nTasarım için gereken personel ve ekipmanları ilgili birimlere iletir.\nDepo yerleştirme işlemlerini açıklar.\nDepo yatırımının gerekliliklerini açıklar.\nDepo yerleştirmede gerekli olan donanımı açıklar.\nDepo yerleştirmede dikkat edilecek risk faktörlerini açıklar.\nDepo içerisinde yerleştirme işlemlerini yapar."
+        }
+      ],
+      "hash": "3c572376c3db8248f233fc651972126be3bf5ceb5045ed2cc3ff420e88d66a58",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/DEPO YÖNETİMİ 10 (Ulaştırma Hizmetleri).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "TEMEL LOJİSTİK 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/ulastirma_mem9.rar",
+      "units": [
+        {
+          "theme": "Lojistik Yönetimi",
+          "hours": "30",
+          "E": "Temel lojistik faaliyetleri\nLojistik planlama işlemleri",
+          "D": "Lojistiğin tanımını ve önemini açıklar.\nTarihteki örnek lojistik uygulamalarını açıklar.\nTarihteki örnek lojistik uygulamalarını sıralar.\nTemel lojistik uygulamalarını sıralar.\nTaşıma, ambalajlama, depolama, gümrük, sigorta, elleçleme, paketleme, kargo, ithalat, ihracat, tedarik, transit gibi kavramları açıklar.\nLojistikte hizmet alma ve hizmet verme sürecini açıklar.\nTemel lojistik terimlerini sıralar.\nÜretim lojistiği, tüketim lojistiği, geri dönüş lojistiği, abc analizi, dış kaynak kullanımını açıklar.\nGüncel lojistik uygulamalarını sıralar.\nDünya üzerinde yapılan lojistik uygulamalarını açıklar.\nLojistikte özelde ve devlette ilgili kuruluşları sıralar.\nStandart lojistik uygulamalarını gerçekleştirir."
+        },
+        {
+          "theme": "Tedarik Zinciri Yönetimi",
+          "hours": "26",
+          "E": "Temel tedarik zinciri faaliyetleri\nTedarik zinciri yönetim faaliyetleri",
+          "D": "Farklı özellikteki lojistik uygulamalarını sıralar.\nYüksek hacimli ve ağır makine-ekipman lojistiğini açıklar.\nTehlikeli madde lojistiğini açıklar.\nElektronik ürün lojistiğini açıklar.\nOtomotiv ve yedek parça lojistiğini açıklar.\nMaden ürünleri lojistiğini, hastane lojistiğini açıklar.\nCanlı hayvan (koyun, inek, tavuk vb.evcil hayvan) lojistiğini açıklar.\nPaket, posta, kurye lojistiğini açıklar.\nTekstil ve askılı ürünler lojistiğini açıklar.\nAkaryakıt ve madeni yağ lojistiğini açıklar.\nFarklı uzmanlık gerektiren lojistik faaliyetleri araştırır.\nFarklı uzmanlık gerektiren lojistik faaliyetleri içeren görsel materyaller hazırlar."
+        },
+        {
+          "theme": "Filo Takip Programı",
+          "hours": "52",
+          "E": "Filo yönetimi veri giriş işlemleri\nFilo yönetimi süreci",
+          "D": "Etkin filo yönetimini açıklar.\nAraç bakım, sefer sonrası bakım sürecini açıklar.\nYükleme güvenliği ve sürücü eğitimini açıklar.\nFilo yazılımlarını açıklar.\nDepo otomasyon programının kurulumunu açıklar.\nSistem tanımlamalarını açıklar.\nFilo yazılımlarını kullanırken dikkat edilmesi gereken hususları sıralar.\nFilo operasyonlarını ve iş akışlarını açıklar.\nYazılım programının genel özelliklerini açıklar.\nYazılım programının teknik detaylarını açıklar.\nFilo programını açar, kapatır.\nFilo programı üzerinde ayarlama yapar."
+        }
+      ],
+      "hash": "5c8f5a0bf247add7ea1980f57424a7f2f690a19cffe11c23ab6581594a6d5430",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "LOJİSTİK SATIN ALMA 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/ulastirma_mem9.rar",
+      "units": [
+        {
+          "theme": "Satın Alma Yönetimi",
+          "hours": "36",
+          "E": "Lojistik satın alma işlemleri\nFirma uygulamalarına göre tedarikçi işlemleri",
+          "D": "Lojistik işletmesinin departmanlarını sıralar.\nSatın almayı açıklar.\nSatın almanın işletme içindeki rolünü açıklar.\nSatın almanın amaçlarını açıklar.\nSatın alma elemanının özelliklerini açıklar.\nSatın alma sürecindeki evrakları açıklar.\nSatın almanın iç organizasyonunu açıklar.\nLojistik alanında satın alınan malları sıralar.\nSatın almada evrak akışını takip eder.\nGerekli takip işlemini yapar.\nPiyasa araştırması yapar.\nSatın alınan malların sayım işlemini yapar."
+        },
+        {
+          "theme": "Satın Alma Teknikleri",
+          "hours": "36",
+          "E": "Satın alma işlemlerini gerçekleştirme\nTedarikçi performans ölçümü",
+          "D": "Satın alma sürecinde evrak ve iş akışını açıklar.\nMalzeme yönetimini açıklar.\nSatın alma planlamasını açıklar.\nBütçe kavramını açıklar.\nMalzeme yönetimi yapar.\nSatın alma planlaması yapar.\nBütçeleme yapar.\nPerformans değerlendirme kriterlerini sıralar.\nSatın alma bölümünün faaliyetlerini açıklar.\nSatın almada maliyet düşürme yollarını sıralar.\nPareto analizini açıklar.\nSwot analizini açıklar."
+        }
+      ],
+      "hash": "8045f6190cf92418396464b7b48776e0a5948acbe4d027019db17c4bc8194a0f",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/LOJİSTİK SATIN ALMA 11 (Ulaştırma Hizmetleri).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "OFİS PROGRAMLARI 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/ulastirma_mem9.rar",
+      "units": [
+        {
+          "theme": "Kelime İşlemci",
+          "hours": "22",
+          "E": "Belge oluşturma işlemleri\nBelgedeki metni düzenleme işlemleri\nBelge denetim işlemleri\nBelgeye tablo ekleme işlemleri\nBelgeye nesne ekleme işlemleri",
+          "D": "Sayfa yapısı ayarlarını açıklar.\nBelge üzerinde yapılabilecek biçimlendirmeleri sıralar.\nSayfa numarası biçimlendirme penceresini açıklar.\nİsimlendirme kurallarını açıklar.\nYeni bir sayfa oluşturur.\nİstenilen özelliklerde sayfa yapısını düzenler.\nİstenilen özellik veya şekle göre sayfa üzerinde belge biçimlendirme işlemlerini gerçekleştirir.\nBelgeye istenilen biçimde sayfa numarası ekler.\nOluşturulmuş bir belgeyi isimlendirme kurallarına dikkat ederek kayıt eder.\nYazı biçimlendirme menüsünü açıklar.\nParagraf biçimlendirme menüsünü açıklar.\nStil oluşturma penceresindeki biçim menüsü seçeneklerini açıklar."
+        },
+        {
+          "theme": "Elektronik Tablolama",
+          "hours": "34",
+          "E": "Elektronik tablo oluşturma işlemleri\nFormül işlemleri\nGrafik işlemleri\nBelge çıktısı alma işlemleri",
+          "D": "Yeni sayfa açma seçeneklerini sıralar.\nSayfa yapısı ayarlarını açıklar.\nHücre isimlendirmesini açıklar.\nHücre veri tiplerini açıklar.\nHücre hizalama seçeneklerini açıklar.\nSayfa yapısı ile ilgili düzenlemeleri yapar.\nÇalışma sayfa sekmeleri üzerinde işlemler yapar.\nVerinin hücre içindeki hizalama/yönlendirme işlemlerini gerçekleştirir.\nHücrenin satır yüksekliği/sütun genişliğini istenilen ölçülere göre ayarlar.\nHücre birleştirme işlemlerini yapar.\nHücreye istenen özellikte kenar çizgisi uygular.\nİstenilen satır/sütunların sabitleme işlemini yapar."
+        },
+        {
+          "theme": "Sunu Hazırlama",
+          "hours": "16",
+          "E": "Sunu oluşturma işlemleri\nGelişmiş sunu oluşturma işlemleri\nFotoğraf albümü oluşturma işlemleri",
+          "D": "Yeni sunu oluşturma seçeneklerini açıklar.\nAlt/üst bilgi penceresi seçeneklerini açıklar.\nSayfa yapısı özelliklerini açıklar.\nTema özelliklerini açıklar.\nYazdır penceresi özelliklerini açıklar.\nSunuya slayt ekleme/silme işlemlerini gerçekleştirir.\nSlaytlara alt/üst bilgi ekler.\nSlayta resim ekler.\nSlaytlara tema uygular.\nSlaytlara geçiş animasyonları ekler.\nSunuyu gösteri formatında kayıt eder.\nHazırlanan sunuyu istenilen formata uygun çıktısını alır."
+        }
+      ],
+      "hash": "2c532817c5f26c2a441ea1921d816f067fb2cd809be95685c0018f1c68478189",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "TAŞIMA MODELLERİ 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/ulastirma_mem9.rar",
+      "units": [
+        {
+          "theme": "Kara Yolu Taşımacılığı",
+          "hours": "98",
+          "E": "Kara yolu terminolojisi\nKara yolu eşya taşımacılık organizasyonu\nUlusal kara yolu yolcu taşımacılığında yasal çerçeve\nUlusal kara yolu eşya taşımacılığında yasal çerçeve\nUluslar arası kara yolu taşımacılığında yasal çerçeve",
+          "D": "Genel taşıma türlerini açıklar.\nUlusal ve uluslararası uygulanan güncel taşıma şekillerini açıklar.\nKara yolu taşımacılığının genel yapısını açıklar.\nKara yolu taşımacılığının diğer taşımacılık türlerine göre avantajlarını ve dezavantajlarını açıklar.\nTürkiye'nin karayolundaki ana güzergâhlarını sıralar.\nKara yolu taşımacılığında terminolojide geçen kavramları sıralar.\nFreight Forwarder (komisyoncu) kavramını açıklar.\nTerminolojide geçen kavramları açıklar.\nTreyler, semi treyler kavramlarını açıklar.\nÇekici, kamyon kavramlarını açıklar.\nFrigorifik aracı tanımlar.\nKing pin kavramını açıklar."
+        },
+        {
+          "theme": "Demir Yolu Taşımacılığı",
+          "hours": "21",
+          "E": "Demir yolu taşıma organizasyonu\nDemir yolu taşıma süreci",
+          "D": "Demir yolu taşımacılığının genel yapısını açıklar.\nDemir yolu taşımacılığının dünyada ve Türkiye’de gelişimini açıklar.\nDemir yolu taşımacılığının diğer taşımacılık türlerine göre avantajlarını ve dezavantajlarını sıralar.\nTürkiye'nin demir yolu taşımacılığının ana yapısını açıklar.\nTürkiye'nin demir yolundaki ana güzergâhlarını sıralar.\nDemir yolu taşıma maliyetlerini açıklar.\nRo-la taşımacılığı açıklar.\nDemir yolu taşıma güzergâhlarının analizini yapar.\nRo-la taşımacılığının analizini gerçekleştirir.\nDemir yolu taşımacılığının güzergâh haritasını oluşturur.\nTürkiye'de demiryolunun yasal çerçevesini düzenleyen mevzuatı listeler.\nDemir yolu taşıma yönetmeliğini açıklar."
+        },
+        {
+          "theme": "Deniz Yolu Taşımacılığı",
+          "hours": "28",
+          "E": "Deniz yolu taşıma organizasyonu\nGümrükten eşya çekimi ve faturalama işlemleri\nLiman operasyonları",
+          "D": "Deniz yolu taşımacılığının genel yapısını açıklar.\nDeniz yolu taşımacılığının diğer taşımacılık türlerine göre avantajlarını ve dezavantajlarını sıralar.\nTürkiye'nin denizyolu taşıma politikalarını açıklar.\nTaşıma ekipmanlarını açıklar.\nYükleme organizasyonunu açıklar.\nDeniz yolu konşimentosunu açıklar.\nDeniz yolu konşimentosunda dikkat edilmesi gereken hususları sıralar.\nDeniz yolu taşıma araçlarını seçer.\nDeniz yolu taşıma güzergâhlarının planını yapar.\nDeniz yolu taşıma sözleşmesini yapar.\nPlanlanan teslim alma, çıkış, varış ve teslim etme tarihlerini alır.\nYurt içi veya uluslararası taşıma bilgisini alır."
+        },
+        {
+          "theme": "Hava Yolu Taşımacılığı",
+          "hours": "28",
+          "E": "Hava yolu taşımacılığında yasal çerçeve\nKargo türlerine göre yükleme\nTaşıma üniteleri ve uçak çeşitlerine göre yükleme\nHavalimanı yer hizmetleri uygulamaları",
+          "D": "Hava yolu taşımacılığını açıklar.\nHava yolu taşımacılığının avantajlarını ve dezavantajlarını açıklar.\nSivil havacılığın yasal çerçevesini açıklar.\nUluslararası hava yolu kargo taşımacılığının yasal çerçevesini açıklar.\nHava yolu kargo taşımacılığında uluslararası örgütleri sıralar.\nUluslararası hava yolu taşımacılığı birliğinin (IATA) görevlerini ve kurallarını açıklar.\nIATA üyesi kargo acentelerinin görevlerini açıklar.\nHava yolu taşımacılığının avantajları ile dezavantajlarını analiz eder.\nIATA üyesi kargo acentelerinin görevlerini tespit eder.\nEşya taşımaları için taşıma senedi düzenler.\nAcente ve şubeler ile koordinasyonu sağlar.\nTaşınacak eşyanın özelliğine göre araç seçimini yapar."
+        },
+        {
+          "theme": "Kombine Taşımacılık",
+          "hours": "28",
+          "E": "Kombine taşımacılık organizasyonu\nKombine taşıma süreci",
+          "D": "Kombine taşımacılığın genel hatlarını açıklar.\nKombine taşımacılığın yasal çerçevesini açıklar.\nTaşıma modlarını açıklar.\nKombine taşımacılığın avantajlarını açıklar.\nKombine taşımacılığın dezavantajlarını açıklar.\nMüşteriden gerekli bilgileri alır.\nTaşıma modlarının maliyetlerini hesaplar.\nMaliyetler doğrultusunda seçim yapar.\nBirimler arası bilgi akışını sağlar.\nVerilen hizmetlere göre ücret tarifelendirilmesini yapar.\nYükleme ve boşaltmaya uygun taşıma ünitelerini seçer.\nKombine taşımacılıkta taşıma araçlarını açıklar."
+        },
+        {
+          "theme": "Tehlikeli Madde Taşımacılığı",
+          "hours": "28",
+          "E": "Kara yolu tehlikeli madde taşımacılığı\nDiğer taşıma modlarında tehlikeli madde taşımacılığı",
+          "D": "Ulusal tehlikeli madde taşımacılığı ile ilgili mevzuatı açıklar.\nUluslararası ADR anlaşmasını açıklar.\nTehlikeli maddeleri sınıflandırır.\nTehlikeli maddelerin genel özelliklerini açıklar.\nTehlikeli maddelerin yükleme ve boşaltma kurallarını açıklar.\nTaşımada bulundurulması gereken belgeleri açıklar.\nTehlikeli maddelerin ambalajlama ilkelerini açıklar.\nTehlikeli maddeleri içeren sunum hazırlar.\nTehlikeli madde işaretlerini gösteren broşürler hazırlar.\nAmbalajlamanın destekleme malzemeleri konularak yapılmasını sağlar.\nHavayolunda tehlikeli madde taşımacılığını açıklar.\nDenizyolunda tehlikeli madde taşımacılığını açıklar."
+        },
+        {
+          "theme": "Taşımada Sigorta İşlemleri",
+          "hours": "21",
+          "E": "Nakliyat sigortaları işlemleri\nSigorta hasar süreci ve tazmin işlemleri",
+          "D": "Sigortayı açıklar.\nRiziko kavramını açıklar.\nNakliyatta sorumluluk kavramını açıklar.\nUlusal mevzuatta yasal sorumlulukları açıklar.\nKarayolu taşımacılığında sigortayı açıklar.\nHavayolu taşımacılığında sigortayı açıklar.\nDenizyolu taşımacılığında sigortayı açıklar.\nDemiryolu taşımacılığında sigortayı açıklar.\nUluslararası nakliyat sigorta sözleşmelerini açıklar.\nCmr sözleşmesinde tarafların sorumluluklarını açıklar.\nÖrnek olay eşliğinde sigorta vaka çalışması yapar.\nNakliyat sigortalarında fiyatlandırma işlemlerini yapar."
+        }
+      ],
+      "hash": "444a2306963d45608605cb8406aadadc0e88849a63625210b88b82f063577379",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "AHİLİK KÜLTÜRÜ VE GİRİŞİMCİLİK 12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/ulastirma_mem9.rar",
+      "units": [
+        {
+          "theme": "Ahilik Kültürü ve Meslek Etiği",
+          "hours": "12",
+          "E": "Etkili İletişim\nAhilik Kültürü ve Meslek Etiği",
+          "D": "İletişim türlerini ve araçlarını açıklar.\nİnsan ilişkilerini düzenleyen kuralları açıklar.\nKurum içi/dışı iletişimi etkileyen temel faktörleri açıklar.\nİş hayatında uyulması gereken kuralları sıralar.\nİş ve sosyal yaşamında kendini geliştirme yollarını açıklar.\nEtkili iletişim kurabilmek için gerekli iletişim araçlarını kullanır.\nİnsan ilişkilerini düzenleyen kurallara örnek verir.\nİş hayatında uyulması gereken kurallarla ilgili drama yapar.\nKurum içi/dışı iletişimin temel faktörleri ile ilgili sunum yapar.\nMillî ve manevi değerler ile ahilik kültürünün önemini açıklar.\nAhiliğin tarihsel gelişimini açıklar.\nAhilik kültürünün Türk toplumundaki yerini açıklar."
+        },
+        {
+          "theme": "Girişimcilik",
+          "hours": "24",
+          "E": "Girişimci Fikirler Geliştirme\nMeslek Grubuyla İlgili Örnek İş Kurma Modelleri\nPazarlama Planı\nFikrî ve Sınai Mülkiyet Hakları Tescil Süreçleri",
+          "D": "Girişimcilik ile ilgili kavramları açıklar.\nBaşarılı girişimcilerin nitelik ve becerilerini açıklar.\nGirişimcilikte başarıyı etkileyen faktörleri açıklar.\nGirişimcilik sürecini açıklar.\nGünümüzde başarılı olan girişimcilerin sahip olduğu özellikleri tespit eder.\nMesleğine yönelik iş modeli hazırlar.\nİş planına uygun gerekli maddi kaynakları tespit eder.\nİş fikri geliştirir.\nKaynaklar (finansal kaynaklar) açıklar.\nMüşteri kavramını açıklar.\nGirişimci düşünme yöntemlerini açıklar.\nTrendleri açıklar."
+        }
+      ],
+      "hash": "6bbbd51fc2bfbcbb1f891ea3a3ead0aa21b07b32e49d519d7213d5b1d0fd85f8",
+      "formDate": "10.07.2025",
+      "grade": "12",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/AHİLİK KÜLTÜRÜ VE GİRİŞİMCİLİK 12 (Ortak).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "GÜMRÜK 12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/ulastirma_mem9.rar",
+      "units": [
+        {
+          "theme": "Temel Gümrük İşlemleri",
+          "hours": "54",
+          "E": "Gümrük Mevzuatı\nGümrük işlemleri",
+          "D": "Gümrük kavramını açıklar.\nGümrüğün hukuki altyapısını açıklar\nGümrük ile ilgili kurum ve kuruluşları açıklar.\nTemel gümrük terim ve deyimlerini açıklar.\nTemel gümrük uygulamalarını açıklar.\nGümrük vergileri ve cezalarını sınıflandırır.\nGümrüklerde beyan ve muayeneyi açıklar.\nKişilerin hak ve yükümlülüklerini açıklar\nGümrük muafiyet ve istisna durumlarını açıklar.\nTemel gümrük uygulamalarını yapar.\nGümrük beyanı ve muayene işlemlerinin takibini yapar.\nGümrük vergi ve cezalarına ilişkin işlemlerin takibini yapar."
+        },
+        {
+          "theme": "Araca ve Eşyaya Yönelik Gümrük İşlemleri",
+          "hours": "72",
+          "E": "Araca ve eşyaya yönelik gümrük işlemleri\nTaşıma araçları için gerekli olan belge ve dokümanlar\nGümrük sahasında eşya ile ilgili işlemler",
+          "D": "Araca ve eşyaya yönelik gümrük işlemleri\nTaşıma araçları için gerekli olan belge ve dokümanlar\nGümrük sahasında eşya ile ilgili işlemler"
+        },
+        {
+          "theme": "Antrepo ve Serbest Bölge İşlemleri",
+          "hours": "48",
+          "E": "Antrepoya giriş çıkış işlemleri\nSerbest bölgeye giriş çıkış işlemleri",
+          "D": "Antrepoyu açıklar.\nAntrepo işleticisinin yükümlülüklerini açıklar.\nAntrepo eşya giriş çıkış sürecini açıklar.\nAntrepo stok kayıt işlemlerini açıklar.\nEşyanın boşaltılmasını, depolanmasını açıklar.\nAntrepoda evrak takibini açıklar.\nYıllık sayımları açıklar.\nEşya giriş için depoya ve gümrük müşavirine gerekli bilgiyi verir.\nAntrepo giriş çıkış evraklarını düzenler.\nGelen ürünleri antrepo stok kayıt defterine kayıt eder.\nGünlük haftalık aylık gerçekleşen giriş-çıkış işlem sayılarının raporlarını alır.\nYapılan işlemler ile alakalı fotokopi ve fax makinelerini kullanır."
+        },
+        {
+          "theme": "Kaçakçılıkla Mücadele",
+          "hours": "42",
+          "E": "Usulsüzlük ve ceza işlemleri\nNitelikli haller",
+          "D": "Usulsüzlük sayılan halleri açıklar.\nUsulsüzlük sayılan hallere ait cezaları sınıflandırır.\nUsulsüzlüklere ait itiraz işlemlerini açıklar.\nİtirazın düşmesini ve cezada indirim düzenlemelerini açıklar.\nCezaların ödenmesi ile ilgili işlemleri sıralar.\nUsulsüzlük halleri ile ilgili örnek vaka çalışması yapar.\nUsulsüzlük sayılan hallere ilişkin işlemleri düzenler.\nUsulsüzlük sayılan hallere ait yazılan cezaların işlemlerini takip eder.\nCezanın ödenmesi ile ilgili işlemleri yapar.\nKaçakçılık hallerini açıklar.\nKaçakçılıkla mücadele kanununa göre nitelikli halleri açıklar.\nKaçakçılıkla mücadele kanununa göre etkin pişmanlık durumunu açıklar."
+        }
+      ],
+      "hash": "d7d1f8a56dfad2580cee64e577b292d4f13c5702212b3a731add0464a20c2dd3",
+      "formDate": "10.07.2025",
+      "grade": "12",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "LOJİSTİK PAKET PROGRAMLARI 12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/ulastirma_mem9.rar",
+      "units": [
+        {
+          "theme": "Stok Paket Programı",
+          "hours": "60",
+          "E": "Stok veri girişi\nStok veri takibi",
+          "D": "Stok programını yüklemeyi açıklar.\nStok programında kısayol oluşturma işlemlerini yapar.\nStok program süreçlerini açıklar.\nStok programının kurulumunu gerçekleştirir.\nPaket programa giriş çıkış işlemlerini yapar.\nCari kart tanımlaması yapar.\nSatıcı kartını program üzerinde açar.\nStok kartlarını sisteme tanımlar.\nStok programında faturalamayı açıklar.\nStok programında çıkış işlemlerini açıklar.\nStok programında rapor almayı açıklar.\nİrsaliye ve fişlerin faturalamasını gerçekleştirir."
+        },
+        {
+          "theme": "El Terminali ve Depo Yazılımları",
+          "hours": "60",
+          "E": "El terminali ile ürün tanımlaması\nDepo yazılımları programları ile ürün takibi",
+          "D": "El terminali kullanımını açıklar.\nEl terminali etiket ribon, yazıcı arasındaki uyumu açıklar.\nEl terminalinin programa entegre edilmesini açıklar.\nEl terminali giriş işlemlerini açıklar.\nEl terminali ürün tanımlaması işlemlerini açıklar.\nEl terminali lokasyon tanımlamasını açıklar.\nEl terminali ile ürün tanımlamasını yapar.\nEl terminalleri ile lokasyon tanımlamasını yapar.\nEl terminalleri ile sisteme girdiği bilgilerin kontrolünü gerçekleştirir.\nRaflar arasında transfer işlemini gerçekleştirir.\nDepolar arasında transfer işlemini yapar.\nÜrün-raf zimmetleme işlemini yapar."
+        },
+        {
+          "theme": "Gümrük Paket Programı",
+          "hours": "60",
+          "E": "Gümrük veri girişi\nGümrük veri takibi",
+          "D": "Gümrük paket programını kullanmayı açıklar.\nGümrük programına veri girişini açıklar.\nGümrük süreçlerini açıklar.\nGümrük paket programında evrak hazırlama işlem süreçlerini açıklar.\nGümrük paket programının kurulumunu gerçekleştirir.\nGümrük paket programında evrak kayıt işlemlerini gerçekleştirir.\nGümrük paket programında veri girişini gerçekleştirir.\nGümrük giriş-çıkış işlemlerini açıklar.\nGümrük işlemlerinde raporlamayı açıklar.\nGümrük işlemlerinde faturalama işlemlerini açıklar.\nGümrük giriş çıkış işlemlerini gerçekleştirir.\nGümrük işlemini raporlamayı gerçekleştirir."
+        }
+      ],
+      "hash": "54d423e288a2174465fd9a9b09097bda2f291379664270907164cc82d737128b",
+      "formDate": "10.07.2025",
+      "grade": "12",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "ULAŞTIRMAYA GİRİŞ 9",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/ulastirma_mem9.rar",
+      "units": [
+        {
+          "theme": "İş Sağlığı ve Güvenliği",
+          "hours": "8",
+          "E": "İş sağlığı ve güvenliği, çalışanların yasal hak ve sorumlulukları ile iş kazalarından doğabilecek hukuki sonuçlar\nMeslek hastalıkları ve korunma yöntemleri\nİş yerinde oluşabilecek iş kazalarına karşı gerekli tedbirler",
+          "D": "İş sağlığı ve güvenliği temel kavramlarını açıklar.\nÇalışanların yasal hak ve sorumluklarını açıklar.\nİş yeri tertip ve çalışma düzeni hakkında açıklama yapar.\nİş kazasını ve kaza sonrası uygulanacak resmi prosedürleri açıklar.\nİş sağlığı ve güvenliği ile ilgili kavramları listeler.\nÇalışma ortamında alınması gereken güvenlik tedbirlerini alır.\nİş kazası sonrası resmi prosedürleri yerine getirir.\nMeslek hastalıklarını açıklar.\nMeslek hastalıklarına karşı alınacak önlemleri sıralar.\nÇalışma ortamında biyolojik ve psikososyal risk etmenlerini açıklar.\nTütün ürünlerinin zararlarını ve pasif etkilerini açıklar.\nMeslek hastalıklarına karşı koruyucu ve önleyici kişisel tedbirleri alır."
+        },
+        {
+          "theme": "Lojistik Sektöründe İş Sağlığı ve Güvenliği",
+          "hours": "4",
+          "E": "Depoda uyulması gereken iş sağlığı ve güvenliği kuralları\nTehlikeli madde taşımacılığında uyulması gereken iş sağlığı ve güvenliği kuralları",
+          "D": "İş sağlığı ve güvenliği önlemlerine göre depo tasarımını açıklar.\nDepo bina yapısı ile ilgili alınması gereken güvenlik önlemlerini açıklar.\nTemizlik ve depo düzeni ile ilgili alınması gereken güvenlik önlemlerini açıklar.\nTüm araç gereçlerle ilgili alınması gereken ortak güvenlik önlemlerini açıklar.\nAlanıyla ilgili koruyucu araçları sıralar.\nDepolarda güvenliği tehdit eden durumları açıklar.\nİş sağlığı ve güvenliği önlemleri işaret, levha ve sembollerini açıklar.\nİş sağlığı ve güvenliği önlemlerine gore depo tasarımını oluşturur.\nKişisel iş güvenliği önlemlerini alır.\nİş sağlığını etkileyecek unsurlara gore çalışma ortamını düzenler.\nAlanıyla ilgili araçları işsağlığı ve güvenliği kurallarına uygun olarak kullanır.\nTehlikeli maddelerin genel özelliklerini açıklar."
+        },
+        {
+          "theme": "Ulaştırmanın Tarihsel Gelişimi",
+          "hours": "32",
+          "E": "Dünyada ve Türkiye’de ulaştırmanın tarihi\nDünyada ve Türkiye’de taşıma türleri\nUlaştırma meslek haritası",
+          "D": "Ulaştırma meslek haritasında yer alan tüm dallarda yapılan tarihsel lojistik uygulamaları açıklar.\nAnadolu’da gerçekleştirilen lojistik projelerini açıklar.\nAnadolu ve Mezopotamya başta olmak üzere eski medeniyetlerin ulaştırmaya kazandırdığı örnekleri açıklar.\nHava, kara, deniz ve demir yolu ulaştırmasının tarihteki örneklerini sıralar.\nTarihi İpek yolu ve Baharat yolunun önemini açıklar.\nDünyada ve Türkiye’de ticaretin yapıldığı başlıca ulaşım koridorlarını açıklar.\nDünyada ve Türkiye’de ticaretin yapıldığı başlıca ulaşım koridorlarını içeren bir sunum çalışması yapar.\nGünümüze kadar yapılan ulaşım projelerini anlatan sunu hazırlar.\nKarayolu taşımacılığının tarihsel gelişimini açıklar.\nRoma, Bizans, Selçuklu, Osmanlı ve Cumhuriyet dönemi karayolu gelişimini açıklar.\nDemiryolunun tarihsel gelişimini açıklar.\nDünyada ve Türkiye’de karayolu-demiryolu tarihini açıklar."
+        },
+        {
+          "theme": "Türkiye ve Dünya Lojistik Coğrafyası",
+          "hours": "28",
+          "E": "Türkiye’deki lojistik faaliyet alanlarının coğrafi bölge özellikleri\nDünya’daki lojistik faaliyet alanları ülkelerin coğrafi ve bölgesel özellikleri",
+          "D": "Türkiye’nin jeopolitik konumunu açıklar.\nTürkiye’nin komşu ülkelerini açıklar.\nTürkiye’ deki önemli limanları açıklar.\nTürkiye’ deki önemli hava limanlarını açıklar.\nTürkiye’deki önemli sınır kapılarını açıklar.\nHarita üzerine Türkiye ve komşu ülkeleri yerleştirir.\nHarita üzerine Türkiye'nin dış ticaretinde öne çıkan Avrupa ülkelerini yerleştirir.\nTürkiye’de lojistik alanında öne çıkan liman, havalimanı gibi merkezleri harita üzerine yerleştirir.\nTürkiye haritası üzerine önemli sınır kapılarını yerleştirir.\nAvrupa haritasını ve Türkiye’nin konumunu açıklar.\nDünya’daki önemli limanları açıklar.\nDünya’daki önemli havalimanlarını açıklar."
+        }
+      ],
+      "hash": "6b633b58e872455c502c95e9b66a98a10b0656ac2fc8339d8541457031fdd7bc",
+      "formDate": "10.07.2025",
+      "grade": "9",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    }
+  ]
+}

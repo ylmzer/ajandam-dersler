@@ -1,0 +1,1311 @@
+{
+  "schema": 1,
+  "version": 1,
+  "area": "Tesisat Teknolojisi ve İklimlendirme",
+  "courses": [
+    {
+      "name": "BORU KAYNAKÇILIĞI 9",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/tesisat_mem9.rar",
+      "units": [
+        {
+          "theme": "Oksi-Asetilen Kaynağı ile İş Parçalarını Birleştirme",
+          "hours": "32",
+          "E": "Basınç regülatörlerinin takılması ve sökülmesi\nÜfleç yakma ve söndürme\nAlev ayarının yapılması\nİş parçasının hazırlanması\nİş parçasının puntalanması\nTelsiz dikiş çekme\nTelli dikiş çekme\nSac parçaları yatay birleştirme\nSac parçaları dikey birleştirme",
+          "D": "Asetilen tüpleri ve özelliklerini açıklar.\nOksijen tüpleri ve özelliklerini açıklar.\nBasınç regülatörleri ve montaj kurallarını açıklar.\nÇalışma basıncı ayarını açıklar.\nOksijen ve asetilen hortumlarını açıklar.\nSızdırmazlık testi yapmayı açıklar.\nTüplerin bakımını yapmayı açıklar.\nİşleme uygun malzeme ve takımları hazırlar.\nAsetilen basınç regülatörünü ve hortumunu takar.\nOksijen basınç regülatörünü ve hortumunu takar.\nBağlantılarını yapar.\nÇalışma basıncını ayarlar."
+        },
+        {
+          "theme": "Oksi-Asetilen Kaynağı ile Çelik Boruları Birleştirme",
+          "hours": "24",
+          "E": "Boruların kaynağa hazırlanması\nSiyah borularda çap daraltması yapma\nSiyah borularda kol alma\nÇelik boruları yatay konumda birleştirme\nÇelik boruları düşey konumda birleştirme\nSıcak büküm",
+          "D": "Boruyu markalamayı açıklar.\nBoru kesmeyi açıklar.\nBoru temizlemeyi açıklar.\nBoru alıştırmayı açıklar.\nKaynak ağzı açmayı açıklar.\nUygun çapta boru seçer.\nBoruları ölçer.\nBoruyu eksenine dik keser.\nUygun açıda kaynak ağzı açar.\nÖrs ve çekiçleri açıklar.\nOksi-asetilen takım postasını açıklar.\nBoru çapına göre tav boyunu açıklar."
+        },
+        {
+          "theme": "Tig Kaynağı Yapma",
+          "hours": "16",
+          "E": "Koruyucu gazların kaynağa hazırlanması\nTİG kaynak makinesini kaynağa hazırlama\nÇelik boruların kaynağı",
+          "D": "Koruyucu gazların tanımını açıklar.\nBasınç düşürücüleri açıklar.\nBasınca dayanıklı tüpleri açıklar.\nHortumları açıklar.\nKaynağın cinsine uygun korucu gaz seçimi yapar.\nKoruyucu gazları kaynağa hazırlar.\nBasınç düşürücü manometre takar.\nBasınca dayanıklı hortum seçimi yaparak montajını yapar.\nTig kaynak makinelerini açıklar.\nKaynak torçlarını açıklar.\nTungsten elektrotları açıklar.\nKoruyucu gaz ünitelerini açıklar."
+        },
+        {
+          "theme": "Elektrik Ark Kaynağı ile Sac Parçaları Birleştirme",
+          "hours": "20",
+          "E": "İş parçasını hazırlama\nElektrot tutuşturma\nPuntalama\nDüz dikiş çekme",
+          "D": "Markalamayı açıklar.\nEğe ve çeşitlerini açıklar.\nEğeleme kurallarını açıklar.\nKaynak ağzı açmayı açıklar.\nKullanılan takımların bakımını açıklar.\nUygun malzeme seçer.\nÖlçme yapar.\nKesim yapar.\nKaynak ağzı açar.\nKaynak makinelerinin çeşitlerini sıralar.\nElektrik kazalarına karşı alınacak tedbirleri açıklar.\nAmper ayarı yapmayı açıklar."
+        },
+        {
+          "theme": "Elektrik Ark Kaynağı ile Çelik Boruları Birleştirme",
+          "hours": "32",
+          "E": "Elektrot seçimi yaparak malzemeyi kaynağa hazırlama\nÇelik boruları kaynağa hazırlama\nÇelik boruları puntalama\nÇelik Boruları elektrik ark kaynağı ile birleştirme\nYatay konumda iş parçasını birleştirme\nDikey konumda iş parçasını birleştirme",
+          "D": "Malzeme et kalınlığına göre elektrot seçimini açıklar.\nKaynak pozisyonuna göre elektrot seçimini açıklar.\nMalzeme et kalınlığını belirler.\nKaynak pozisyonunu belirler.\nElektrot seçimi yapar.\nÇelik boruları kaynağa hazırlama dikkat edilecek kuralları açıklar.\nKaynak ağzı açma yaparken dikkat edilecek kuralları açıklar.\nUygun çapta boru seçer.\nBoruları ölçer.\nBoruyu eksenine dik keser.\nUygun açıda kaynak ağzı açar.\nÇelik boruları puntalama ve önemini açıklar."
+        },
+        {
+          "theme": "Mig-Mag Kaynağı Yapma",
+          "hours": "20",
+          "E": "Mig-Mag kaynak makinesini hazırlama\nMig-Mag ile küt ek kaynağı\nMig-Mag ile flanş kaynağı\nMig-Mag ile çelik boruların kaynağı",
+          "D": "Gazaltı kaynağının tanımını ve önemini açıklar.\nMIG ile MAG kaynağı arasındaki farkı açıklar.\nEndüstrideki yeri ve önemini açıklar.\nKoruyucu gaz ünitelerini açıklar.\nTel ünitesini (Elektrot Membaı) açıklar.\nMIG-MAG kaynağında kullanılan tel çeşitlerini sıralar.\nKaynak torçlarını açıklar.\nBasınç düşürücüleri açıklar.\nHortumları açıklar.\nMIG-MAG kaynak makinelerini ayarlar.\nKaynağın cinsine uygun korucu gaz seçimi yapar.\nKoruyucu gaz tüpünü makineye, regülatörü (manometre) tüpe bağlar"
+        }
+      ],
+      "hash": "3d72e100ab20e49592b152fa56079d32f7d0831764ac4e3446ec7dad85659289",
+      "formDate": "10.07.2025",
+      "grade": "9",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "TESİSAT ELEKTRİĞİ 9",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/tesisat_mem9.rar",
+      "units": [
+        {
+          "theme": "Elektriksel Büyüklüklerin Ölçülmesi",
+          "hours": "30",
+          "E": "Devre bileşenleri\nDirenç ölçme\nAkım ve gerilim ölçme\nElektriksel güç ölçme",
+          "D": "Elektrik enerjisini açıklar.\nElektriksel ölçüm aletlerini sıralar.\nElektrik devre bileşenlerini açıklar.\nÖlçüm cihazlarını açıklar.\nÖlçme tekniklerini açıklar.\nElektriksel ölçüm aletlerini hazırlar.\nÖlçüm cihazlarıyla değerleri tespit eder.\nDirenci açıklar.\nDirence etki eden fiziksel büyüklükleri sıralar.\nDirenç birimlerini sıralar.\nDirenç ölçüm tekniklerini sıralar.\nÖlçü aletini devreye bağlar."
+        },
+        {
+          "theme": "İletkenleri Birleştirme",
+          "hours": "24",
+          "E": "Düz ve T ek\nKlemensle birleştirme\nFiş, priz ve soketli bağlantılar yapma",
+          "D": "İletkenlerin sınıflandırılmasını açıklar.\nKablolar ve çeşitlerini açıklar.\nİletkenleri düz “T” ek ile birleştirmeyi açıklar.\nEl takımlarını kullanarak iletkenleri soyar.\nİletkenleri düz “T” ek ile bağlantılarını yapar.\nKlemens ve çeşitlerini açıklar.\nİletkenleri klemens kullanarak birleştirmeyi açıklar.\nİletkenleri lehimleyerek birleştirmeyi açıklar.\nİletkenleri klemens kullanarak birleştirir.\nİletkenleri lehim yaparak birleştirir.\nElektrik malzemelerinden fişleri açıklar.\nElektrik malzemelerinden prizleri açıklar."
+        },
+        {
+          "theme": "Basit Elektrik Devreleri",
+          "hours": "24",
+          "E": "Seri ve paralel devre kurma\nAydınlatma tesisatı yapma\nPriz tesisatı\nTopraklama hattı çekme",
+          "D": "Seri devre kavramını açıklar.\nParalel devre kavramını açıklar.\nElektrik devresi elemanlarını açıklar.\nElektriksel değerleri ifade eder.\nUyumlu elektrik devre elemanlarını tasarlar.\nParalel elektrik devresini kurar.\nSeri elektrik devresini kurar.\nAdi anahtar tesisat malzemelerini açıklar.\nKomütatör anahtar tesisat malzemelerini açıklar.\nVaviyen anahtar tesisat malzemelerini açıklar.\nAydınlatma tesisatında kullanılan malzemeleri seçer.\nBağlantı şemasını çizer."
+        },
+        {
+          "theme": "Basit Otomatik Kontrol Devreleri",
+          "hours": "30",
+          "E": "Otomatik / Mekanik kontrollü devre kurma\nTermostat kontrollü devre kurma\nBasınç prosestatlı devre kurma\nKontaktör ile 1-3 fazlı motora direkt yol verme\nYıldız üçgen bağlantı ile motora yol verme\nZaman rölesi ile motora yol verme",
+          "D": "Otomatik kontrol devrelerini açıklar.\nMekanik şalterler/butonları açıklar.\nElektromekanik kumanda devrelerini açıklar.\nOtomatik devre kurar.\nOtomatik/mekanik kontrollü devreyi çalıştırır.\nTermostatik kontrolü açıklar.\nTermostatları açıklar.\nTermostatik kumanda devrelerini açıklar.\nTermostat kontrollü devre kurar.\nTermostatik kontrollü devreyi çalıştırır.\nHidrolik / Pnömatik kontrol devrelerini açıklar.\nAlçak ve yüksek basınç prosestatları açıklar."
+        }
+      ],
+      "hash": "020c015f2a243c99663ba6b5b5b6b2acab9f7e94e66147bbf6c4eb7ed56b8b17",
+      "formDate": "10.07.2025",
+      "grade": "9",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "TESİSAT TEKNİK RESMİ 9",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/tesisat_mem9.rar",
+      "units": [
+        {
+          "theme": "Geometrik Çizimler",
+          "hours": "36",
+          "E": "Yazılar\nÇizgiler\nGeometrik şekiller",
+          "D": "Teknik resmin amacı ve önemini ifade eder.\nÇizimde kullanılacak malzeme araç gereçlerinin görevlerini açıklar.\nÇizim araç gereçlerini sınıflandırır.\nÇizim tekniklerini ve işlem sırasını açıklar.\nAraç gereçleri görevlerine uygun olarak tatbik eder.\nÇizim tekniklerini uygular.\nResim kâğıtlarını ölçülerine göre sınıflandırır.\nStandart yazı yazmanın teknik resimdeki önemini açıklar.\nTeknik resimde kullanılan yazıların özelliklerini açıklar.\nTeknik resimde kullanılan çizgilerin özelliklerini açıklar.\nTeknik resimde kullanılan çizgi tiplerinin kullanıldığı yerleri açıklar.\nÇizime uygun standart kâğıt seçer."
+        },
+        {
+          "theme": "Görünüş Çıkarma",
+          "hours": "36",
+          "E": "Görünüşler\nKesit görünüşler",
+          "D": "İzdüşüm kavramını açıklar.\nGörünüş çeşitlerini sıralar.\nÖn görünüş için bakış yönünü belirleme ölçütlerini sıralar.\nGörünüş sayısı belirleme ölçütlerini sayar.\nYardımcı görünüş çizilecek durumları açıklar.\nDetay görünüş çizilecek kısımları örneklerle açıklar.\nÖzel görünüşler çizme sebeplerini açıklar.\nİzdüşüm çizme çalışmaları yapar.\nTek görünüşle ifade edilebilen parça çizer.\nİki ve daha fazla görünüşle ifade edilen parçaları çizer.\nYardımcı görünüş çizer.\nAra kesitli görünüşler çizer."
+        },
+        {
+          "theme": "Ölçülendirme ve Perspektif Çizimleri",
+          "hours": "36",
+          "E": "Resmi ölçülendirme\nPerspektif resim",
+          "D": "Ölçülendirme yapmanın gerekliliğini açıklar.\nÖlçülendirmenin önemini açıklar.\nÖlçülendirme elemanlarının isimlerini ve görevlerini sıralar.\nÖlçülendirme sistemlerini açıklar.\nÖlçülendirme çeşitlerini açıklar.\nÖlçülendirme yöntemlerini açıklar.\nÖlçek türlerinin kullanılma amaçlarını açıklar.\nÖlçek oranlarını listeler.\nÖlçülendirme elemanlarını kurallarına uygun çizer.\nİş parçasının özelliğine göre çizimler üzerinde ölçülendirme yapar.\nParçaya ve kâğıda uygun ölçek seçer.\nKroki çiziminin gerekliliğini açıklar."
+        }
+      ],
+      "hash": "266d0e05d05ee67a9975ed01518353fbd07d1c10ab783eb5c48c0c6e7811bd04",
+      "formDate": "10.07.2025",
+      "grade": "9",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "TESİSAT 9",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/tesisat_mem9.rar",
+      "units": [
+        {
+          "theme": "Sacları Birleştirme",
+          "hours": "24",
+          "E": "Sacların kesilmesi\nSacların perçinlenmesi\nSacların kenetlenmesi\nSacların puntalanması\nSacların lehimlenmesi",
+          "D": "Sac çeşitlerini sıralayarak özelliklerini açıklar.\nSacların ölçülmesi ve markalanmasında kullanılan takımların özelliklerini açıklar.\nSac kesmede kullanılan araç gereç ve malzemelerin özelliklerini açıklar.\nSac keserken yapılması gereken faaliyetleri sıralar.\nSac keserken uyulacak kuralları açıklar.\nİşe uygun malzeme takımları hazırlar.\nKullanılacak malzemeyi ölçülendirir.\nMalzemeyi ölçülerinde keser.\nKesilen malzemenin yüzey temizliğini yapar.\nSacların delme şekillerini açıklar.\nSacların delmede kullanılacak takımları belirler.\nPerçinlemede kullanılan araçları açıklar."
+        },
+        {
+          "theme": "Çelik Boruları Montaja Hazırlama",
+          "hours": "24",
+          "E": "Çelik boruların kesilmesi\nÇelik borulara diş açılması\nBağlantı parçası (fittings) sıkılma\nSiyah çelik boruların soğuk bükülmesi",
+          "D": "Tesisatta kullanılan boruları ve kullanım alanlarını açıklar.\nÖlçme yöntemleri belirler.\nÇelik boru kesme aletlerini seçer.\nÇelik boru çapak temizleme aletlerini açıklar.\nBoruyu ölçülendirir.\nBoruyu mengeneye bağlar.\nKesme takımlarını hazırlar.\nBoru kesme işlemini yapar.\nBoru ağzında oluşan çapakları temizler.\nÇelik borulara diş açma tekniğini tarif eder.\nÇelik borulara diş açmada kullanılan takımları açıklar.\nÇelik boru çaplarını tanımlar."
+        },
+        {
+          "theme": "Çelik Boruların Montajı",
+          "hours": "24",
+          "E": "Çelik boru işçiliğinde montaj elemanlarının hazırlanması\nSıva üstü tesisatın döşenmesi\nSıva altı (Ankastre) tesisatın yapılması",
+          "D": "Boruların döşenmesinde dikkat edilecek hususlar açıklar.\nÇelik borularda ölçü alma tekniklerini sınıflandırır.\nÇelik boru montaj elemanlarını listeler.\nÇelik boru montaj elemanını ölçülendirir.\nÇelik boru montaj elemanını yapacak malzeme takımları hazırlar.\nÇelik boru montaj elemanını hazırlar.\nYapılacak sıva üstü tesisatı çeşitlerini açıklar.\nSıva üstü tesisatı planlar.\nTest tulumbasını tarif eder.\nİşe uygun takım ve aletleri hazırlar.\nBoru geçiş yerlerini işaretler.\nKelepçe yerini işaretler."
+        },
+        {
+          "theme": "Bakır ve Alüminyum Boruları Montaja Hazırlama",
+          "hours": "16",
+          "E": "Bakır ve alüminyum boruların kesilmesi\nBakır ve alüminyum boruları raybalama\nBakır borulara muf açılması\nBakır ve alüminyum borulara havşa açma\nBakır ve alüminyum boruların bükülmesi",
+          "D": "Bakır ve alüminyum boruları açıklar.\nBoruların kullanım alanlarını ve ölçülerini açıklar.\nBakır boru kesme aletlerini açıklar.\nBoruyu ölçülendirir.\nBoruyu mengeneye bağlar.\nKesme takımlarını hazırlar.\nBoru kesme işlemini yapar.\nRaybalamayı tanımlar.\nRaybalama aletlerini açıklar.\nBakır boruların temizlenmesi ve temizliğinde kullanılan araçları açıklar.\nRaybalamak için gerekli takımı seçer.\nBoru raybası kullanarak raybalar."
+        },
+        {
+          "theme": "Bakır ve Alüminyum Boruların Montajı",
+          "hours": "16",
+          "E": "Bakır ve alüminyum boruların sert lehimle birleştirilmesi\nBakır ve alüminyum boruların rakor ile birleştirilmesi\nAlüminyum boruların plastik hortuma presli birleştirilmesi",
+          "D": "Bakır ve alüminyum borularda sert lehimlemede kullanılan araç-gereçleri açıklar.\nBakır ve alüminyum boruların sert lehime hazırlama tekniğini açıklar.\nBakır ve alüminyum borularda sert lehim uygulamasındaki aksilikleri belirler.\nKullanılacak takımları ve boruları ayarlar.\nLehimle yapılacak yüzeye temizlik pastası sürer.\nSert lehimleme yapar.\nTemizliği yapar.\nRakorlu birleştirme tekniğini açıklar.\nRakorun kullanım amacını tanımlar.\nBakır boru birleştirilmesinde kullanılan rakorları tarif eder.\nUygun takım seçer.\nUygun havşa ağzını açar."
+        },
+        {
+          "theme": "Plastik Boruları Montaja Hazırlama",
+          "hours": "20",
+          "E": "Plastik boruların kesilmesi\nPlastik boruları füzyon kaynağı ile birleştirilmesi\nPlastik PVC boruların kesilmesi\nPVC borulara muflu bağlantı yapılması\nPEX boruların rakorla birleştirilmesi\nKanalizasyon borularını kesilmesi ve birleştirilmesi\nPolietilen boruların birleştirilmesi",
+          "D": "Plastik polipropilen (PP) borular ve çeşitlerini açıklar.\nPolipropilen boru ek parçalarını seçer.\nPlastik Boru kesme aletleri tanır.\nPlastik boru kesme kurallarını bilir.\nPlastik polipropilen boruyu ölçülendirir.\nPlastik polipropilen kesme takımlarını hazırlar.\nPlastik polipropilen boru kesme işlemini yapar.\nFüzyon kaynağı ile birleştirme tekniğini açıklar.\nFüzyon kaynak makinesi ve parçalarını açıklar.\nFüzyon kaynak makinesi ayarlarını yapar.\nBoru ve ara bağlantı parçasını birleştirmesini yapar.\nPVC borular ve çeşitlerini açıklar."
+        },
+        {
+          "theme": "Plastik Boruların Montajı",
+          "hours": "20",
+          "E": "Sıva üstü plastik boru tesisatının döşenmesi\nSıva altı montaj yerinin hazırlanması\nSıva altı boru tesisatının döşenmesi",
+          "D": "Sıva üstüne işlenecek plastik boruları açıklar.\nSıva üstü kullanılan takımları tarif eder.\nKelepçeleri sınıflandırır.\nİşe uygun takım ve aletleri hazırlar.\nBoru geçiş yerlerini işaretler.\nKelepçe yerini işaretler.\nİşaretlenen yerleri matkap ile deler\nDelik çapına uygun dübeli takar.\nBoru çapına uygun kelepçeyi takar.\nBoruları hazırlar.\nBoruların kelepçeye bağlantısını yapar.\nBina bölümlerini tarif eder."
+        }
+      ],
+      "hash": "f7d493570ff4cbc504b1ffc12c09ead5547c95b42637c3ed03d68cef2fa69553",
+      "formDate": "10.07.2025",
+      "grade": "9",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/TEMEL TESİSAT İŞLEMLERİ 9 (TESİSAT TEKNOLOJİSİ VE İKLİMLENDİRME).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "ALTERNATİF ENERJİ KAYNAKLARI 9",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/tesisat_mem9.rar",
+      "units": [
+        {
+          "theme": "Güneş enerjisi sistemleri",
+          "hours": "24",
+          "E": "Güneş Panelleri\nGüneşli Isıtma Sistemleri",
+          "D": "Düz yüzeyli panelleri açıklar.\nOdaklamalı panelleri açıklar.\nIsı borulu panelleri açıklar.\nDüz yüzeyli panellerinin montajını yapar.\nOdaklamalı panellerinin montajını yapar.\nIsı borulu panellerinin montajını yapar\nGüneşle sıcak su hazırlama sistemini açıklar.\nGüneş enerjisi ile ısıtma sistemini açıklar.\nGüneş enerjisi ile soğutma sistemini açıklar.\nGüneşle sıcak su hazırlama sisteminin kurulumu yapar.\nGüneş enerjisi ile ısıtma sisteminin kurulumu yapar.\nGüneş enerjisi ile soğutma sisteminin kurulumu yapar."
+        },
+        {
+          "theme": "Isı Pompaları",
+          "hours": "42",
+          "E": "Hava Kaynaklı Isı Pompası\nToprak Kaynaklı Isı Pompası\nSu Kaynaklı Isı Pompası",
+          "D": "Hava kaynaklı ısı pompası önemini ve kullanım alanını açıklar.\nHava kaynaklı ısı pompası çalışma prensibini açıklar.\nMono blok ısı pompasını çalışma prensibini açıklar.\nAyrık tip ısı pompasını çalışma prensibini açıklar.\nHava kaynaklı Isı pompası montaj kurallarını sıralar\nHava kaynaklı Isı pompası montajında kullanılan takımları sıralar\nHava kaynaklı Isı pompası sistem tasarımı yapar.\nHava kaynaklı Isı pompası yeri belirler.\nİşe uygun takım ve aletleri hazırlar.\nIsı pompası montajını yapar.\nIsı pompası boru bağlantılarını yapar\nIsı pompası sızdırmazlık testini yapar."
+        },
+        {
+          "theme": "Temiz enerji kaynakları",
+          "hours": "42",
+          "E": "Rüzgâr Enerjisi\nJeotermal Enerji\nBiokütle Enerjisi Hidroelektrik Enerjisi\nDeniz Kökenli Yenilenebilir Enerji\nHidrojen Enerjisi",
+          "D": "Rüzgâr enerjisini açıklar.\nRüzgâr enerjisini avantaj ve dezavantajlarını sıralar.\nJeotermal enerjiyi açıklar.\nJeotermal enerjinin avantaj ve dezavantajlarını sıralar.\nBiokütle enerjisini açıklar.\nBiokütle enerjisinin avantaj ve dezavantajlarını sıralar.\nHidroelektrik enerjisini açıklar.\nHidroelektrik enerjisinin avantaj ve dezavantajlarını sıralar.\nDeniz kökenli yenilenebilir enerjiyi açıklar.\nDeniz kökenli yenilenebilir enerjinin avantaj ve dezavantajlarını sıralar.\nHidrojen enerjisini açıklar.\nHidrojen enerjisinin avantaj ve dezavantajlarını sıralar."
+        }
+      ],
+      "hash": "210cad0e23394806ea959361df74e02629ce07cec631255a06d71fdd65d80f73",
+      "formDate": "10.07.2025",
+      "grade": "9",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "BACALAR VE YANMA VERİMLİLİĞİ 9",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/tesisat_mem9.rar",
+      "units": [
+        {
+          "theme": "Bacanın tanımı ve sınıflandırılması",
+          "hours": "24",
+          "E": "Bacaların tanımı\nBacaların sınıflandırılması\nBaca tipleri ve özellikleri",
+          "D": "Tesisatta kullanılan bacaların tanımını yapar.\nBaca problemlerini açıklar.\nBaca hesabını yapar.\nAdi bacaları açıklar.\nOrtak bacaları açıklar.\nMüstakil bacaları açıklar.\nMetal bacaları açıklar.\nKullanım alanlarına göre uygun metal bacayı tespit eder.\nMetal bacanın paslanması engellemek için gerekli tedbirleri sıralar.\nHermetik cihaz bacalarını açıklar.\nHermetik cihaz bacalarının uygun uzunlukta olmasını sağlar.\nHermetik cihaz bacasının eğim yönünü tespit eder."
+        },
+        {
+          "theme": "Bacaların montajı, devreye alınması çekiş testi",
+          "hours": "42",
+          "E": "Baca montajı\nBacaların devreye alınması\nBaca çekiş ölçümü ve gaz analizi yapılması",
+          "D": "İyi bir bacada bulunması gereken hususları açıklar..\nBaca bağlantılarında dikkat edilecek hususları açıklamasını sağlar.\nBacanın merkezlenmesi için baca elemanlarını belirler.\nBaca girişinin yönünü ve konumunu belirler.\nTemizleme ve yoğuşma için gerekli açıklıklarının yerini belirler.\nBaca montajını yapar.\nTemizleme için gerekli açıklıkları ve yoğuşma noktalarını bırakır.\nTesisat bacasındaki fiziksel kontrolleri açıklar.\nKurulumun projeye göre yapılışını açıklar.\nBacanın yakıcı cihaza uygunluğunu açıklar.\nBacaya herhangi bir harici eleman bağlanıp bağlanmayacağını açıklar.\nBacanın işletmeye alınma işlemini açıklar."
+        },
+        {
+          "theme": "Baca bakımları",
+          "hours": "42",
+          "E": "Bacaların bakımı\nBacaların temizlenmesi",
+          "D": "Baca bakımının önemini açıklar.\nBaca bakımında yapılacakları sıralar.\nBaca bakımında kullanılacak alet edevatları sıralar.\nBaca bakımında kullanılacak alet edevatları hazırlar.\nBaca bakımını yapar.\nBaca temizliğinin önemi açıklanır.\nBaca temizliği işleminde yapılacakları sıralar.\nBaca temizliğinde kullanılacak alet edevatları sıralar.\nBaca temizliğinde kullanılacak alet edevatları hazırlar.\nBaca temizliği yapar."
+        }
+      ],
+      "hash": "238275da93d695874beb5bc7f829656cb6131bab1a363d25910c9ef269c8003e",
+      "formDate": "10.07.2025",
+      "grade": "9",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "BASİT SOĞUTMA DEVRELERİ 9",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/tesisat_mem9.rar",
+      "units": [
+        {
+          "theme": "Montaj Kabini Hazırlama",
+          "hours": "12",
+          "E": "Montaj projesine göre Soğutma devre elemanları\nDevre elemanlarına uygun montaj iskeleti\nSoğutma kabininin İzolasyonu",
+          "D": "Soğutma kabini projesini açıklar.\nSoğutma ile ilgili temel kavramları açıklar.\nSoğutma devre elemanlarını açıklar.\nSoğutma kabin projesini okur.\nSoğutma devre elemanlarının seçimini yapar.\nSoğutucularda kullanılan iskelet ve gövde malzemelerini sıralar.\nİskeleti korozyona ya da çürümeye karşı alınan önlemler açıklar.\nİskeletin perspektif resimleri ve ölçülerini açıklar.\nİskelet montaj bağlantı elemanlarını sıralar.\nSoğutucu iskeletin tasarımını yapar.\nSoğutucu iskeleti montajını yapar.\nSoğutmada izolasyonun önemini açıklar."
+        },
+        {
+          "theme": "Soğutma Devre Elemanlarının Montajı",
+          "hours": "36",
+          "E": "Kompresör montajı\nKondenser montajı\nFiltre/Drayer montajı\nGözetleme camı montajı\nGenleşme / kılcal elemanı montajı\nEvaporatör montajı\nBasma ve emme hattı üzerine iğneli valf montajı",
+          "D": "Kompresörleri açıklar.\nKompresör montaj şekillerini sıralar.\nKompresör montajında dikkat edilecek hususları sıralar.\nKompresör montaj yerini belirler.\nKompresör montajı için gerekli malzeme ve ekipmanı seçer.\nKompresörü montajını yapar.\nKondenserleri açıklar.\nKondenser montaj şekillerini sıralar.\nKondenser montajında dikkat edilecek hususları sıralar.\nKondenser montaj yerini belirler.\nKondenser montajını yapar.\nFiltre/Drayerin soğutma devresi üzerindeki yerini açıklar."
+        },
+        {
+          "theme": "Soğutma Elektrik Devre Elemanlarının Montajı",
+          "hours": "36",
+          "E": "Röle montajı\nTermik montajı\nTerminal / klemens montajı\nKapı butonu montajı\nAydınlatma lambası montajı\nTermostat montajı\nTermostatla sıcaklık ayarı",
+          "D": "Kompresör rölesinin görevi ve çeşitlerini sıralar.\nKompresör rölesinin arızalarını açıklar.\nRöle montaj şekillerini sıralar.\nRöle arızasını tespit eder.\nRöle montajı için gerekli malzeme ve takımları seçer.\nRöle montajını yapar.\nTermiğin görevini ve çeşitlerini açıklar.\nTermik arızalarını açıklar.\nTermik montaj yöntemlerini sıralar.\nSistemde Termik arızasını tespit eder.\nTermik montajını yapar.\nKompresör terminalleri ve çeşitlerini sıralar."
+        },
+        {
+          "theme": "Soğutma Devresini Vakumlama",
+          "hours": "24",
+          "E": "Basınç / kaçak testi\nVakum pompasının devreye bağlanması\nDevreyi vakumlama",
+          "D": "Basınçlandırma testi için kullanılan gazları sıralar.\nSoğutma tesisatlarında basınçlandırma işlemlerini sıralar.\nYeni monte edilen soğutma tesisatında kaçak arama yöntemlerini sıralar.\nSoğutma devresinde kullanılacak basınçlandırma gazının seçimini yapar.\nSoğutma tesisatını basınçlandırmasını yapar.\nKaçak arama testini yapar.\nGaz manifoldları ve vakum manometrelerini sıralar.\nGaz hortumlarını sıralar.\nVakum pompalarını sıralar.\nManifolt cihaz bağlantısı yapar.\nManifolt vakum pompası bağlantısı yapar.\nVakumun soğutma sistemlerindeki önemini açıklar."
+        },
+        {
+          "theme": "Soğutma Devresine Soğutucu Akışkan Şarjı",
+          "hours": "24",
+          "E": "Soğutucu akışkanı buhar halde şarjı\nSoğutucu akışkanın sıvı halde şarjı",
+          "D": "Soğutucu akışkanı sisteme sevk etme yöntemlerini açıklar.\nSoğutucu akışkanı gaz fazında sisteme sevk etme esnasında dikkat edilecek unsurları açıklar.\nSoğutma sistemine azot testi yapar.\nSoğutma sistemini temizler.\nSoğutma sistemine vakum yapar.\nSoğutma sistemine gaz fazında soğutucu akışkan şarjı yapar.\nSoğutucu akışkanı sıvı fazında sisteme sevk etme esnasında dikkat edilecek unsurları açıklar.\nSoğutma sistemine sıvı fazında soğutucu akışkan şarjı yapar."
+        },
+        {
+          "theme": "Devre Performansının Testi",
+          "hours": "12",
+          "E": "Sıcaklık değerlerini ölçme ve değerlendirme\nBasınç değerlerini ölçme ve değerlendirme\nAkım değerlerini ölçme ve değerlendirme",
+          "D": "Termometrenin görevini ve çeşitlerini açıklar.\nTermostatla kabin içi sıcaklık ayarını açıklar.\nKompresör çıkış sıcaklığını açıklar.\nKondanser çıkış sıcaklığını açıklar.\nEvaparatör giriş ve çıkış sıcaklıklarını açıklar.\nOrtam sıcaklığını açıklar.\nKabin içi sıcaklığını açıklar.\nTermometreyi doğru okur.\nGeçen süre ile dolap içi sıcaklık arasında bağıntı kurar.\nSıcaklık performansını değerlendirir.\nEmme hattı basınç değerinin ölçülmesini açıklar.\nBasma hattı basınç değerinin ölçülmesini açıklar."
+        }
+      ],
+      "hash": "9ef34e794e8841a109bd359748877a2e52b369d36b425223166b15a5721a819d",
+      "formDate": "10.07.2025",
+      "grade": "9",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "BİYOGAZ SİSTEMLERİDERSİ 9",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/tesisat_mem9.rar",
+      "units": [
+        {
+          "theme": "Biyogaz sistemi atölyesi donanımları",
+          "hours": "12",
+          "E": "Doğal kaynakların tüketiminde tasarruflu hareket etme\nİşe ait kalite gereklilikleri\nİş organizasyonu\nÇevre güvenlik önlemleri",
+          "D": "Doğal kaynakların daha az kullanılması için planlama yapması sağlanır.\nDoğal kaynakların daha verimli kullanılması için planlama yapması sağlanır.\nYapılan çalışmaların kalitesini denetim altında tutar.\nProseslerde saptanan hata ve arızaları engelleme çalışmalarını açkılar\nİş için gerekli olan malzemelerin daha verimli bir şekilde kullanması sağlanır.\nHata ve arıza gidermeyle ilgili temel uygulama ve yöntemlerini yapar\nİşlem formlarında yer alan talimatlara ve planlara göre kalite gerekliliklerini açıklar.\nMakine, alet ve donanımları çalışma talimatlarına uyulması sağlanır.\nMakine, alet ve donanımları kalite gerekliliklerine uyulması sağlanır..\nMakine, alet ve donanımı amacına uygun kullanır.\nMakine, alet ve donanımları gerekliliklerine uygun kullanır.\nÇalışma alanının özelliklerine göre hangi makinenin çalıştırılacağını bilir."
+        },
+        {
+          "theme": "Biyogaz sistemi kurulumu",
+          "hours": "24",
+          "E": "Tesisin ana birleşenleri\nBoru tesisatı kurulumu\nDöşenecek boruların korozyona karşı önlemleri",
+          "D": "Projeye üzerinde hangi tankın kullanacağını belirler.\nProjeye uygun seçilen tankın malzemelerini belirler.\nSeçilen tankın montajını yapar.\nTank için gerekli olan malzemelerin montajını yapar.\nProje üzerinde gerekli olan boruları belirler.\nSeçilen borulara uygun birleştirme seçeneklerini belirler.\nSeçilen boruların montajını yapar.\nBoruların korozyondan nasıl korunacağını açıklar.\nBoruları darbelere karşı nasıl korunacağını açıklar.\nBoruları korozyondan korumak için boya yaptırılır.\nBoruların fiziksel zarar görmemesi için koruma yaptırılır."
+        },
+        {
+          "theme": "Taşıma ve aktarım sistemleri",
+          "hours": "24",
+          "E": "Karıştırma pompalarının montajı\nElektriksel bağlantıları\nSızdırmazlık kontrolleri",
+          "D": "Projeye uygun pompayı seçer.\nProjeye uygun seçilen pompanın yerini belirler.\nSeçilen pompanın montajını yapar.\nProje üzerinde elektrik bağlantı noktaları tespit edilir.\nProjeye uygun elektriksel bağlantılar yaptırılır.\nTesisattaki kaçaklar için sızdırmazlık yöntemi belirlenir.\nSistemde mukavemet testinin nasıl yapılacağını açıklar.\nAşınmış boruları ve sızıntı yapan boru bağlantılarının değişimlerinde gerekli olan işlemleri doğru şekilde bilir.\nBorulardaki tıkanıklığın giderilmesi konusunda gerekli olan prosedürlerin uygulanmasını denetler.\nSızdırmazlık testini yapar.\nMukavemet testini yapar."
+        },
+        {
+          "theme": "Reaktör ısıtma tesisatı",
+          "hours": "24",
+          "E": "Projeye uygun reaktör ve ısıtma kazanı montajı\nReaktör ve ısıtma kazanı bağlantıları\nKontrol elemanlarının bağlantıları",
+          "D": "Reaktör ve ısıtma kazanlarının konumlandırılacağı yerler belirlenir.\nReaktör ve ısıtma kazanına bağlanacak borularının geçeceği yerler belirlenir.\nReaktör ve ısıtma kazanlarının montaj yerini hazırlar.\nReaktör ve ısıtma kazanlarının borularının montajını yapar.\nHangi boru bağlantılarının kullanılacağını açıklar.\nBoru bağlantılarının nasıl kontrol yapılacağını bilir.\nBoru bağlantılarının montajını yapar.\nYapılan boru bağlantılarının kontrollerini yapar.\nProje üzerinde kullanılacak kontrol elemanlarının yerlerini belirler.\nProje üzerinde kullanılacak kontrol elemanlarını tespit eder.\nKontrol elemanlarını hazırlar.\nKontrol elemanlarının montajını yapar."
+        },
+        {
+          "theme": "Gaz yakma sistemi montajı",
+          "hours": "24",
+          "E": "Gaz tesisatı montajı\nHava yakıt ayarları\nSistemi devreye alma",
+          "D": "Gaz tesisatında kullanılacak borularıbelirler.\nGaz tesisatında kullanılacak malzemeleri belirler.\nGaz tesisatında kullanılacak malzemeleri hazırlar.\nGaz tesisatının montajını yapar.\nKatalog değerlerine uygun değerlerini tespit eder.\nHava yakıt ayarının hangi eleman üzerinde yapılacağını bilir.\nHava yakıt ayarını yapar.\nSistem bağlantılarının nasıl kontrol edeceğini bilir.\nÖlçme cihazlarının yerlerini tespit eder.\nSistemi devreye alır.\nSistemin çalışma kontrollerini yapar."
+        }
+      ],
+      "hash": "0906d1f1f8d32b4986270df5c8d621048904d5a15fb9e5ae787e22b00b359fb3",
+      "formDate": "10.07.2025",
+      "grade": "9",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "DOĞALGAZ BİNA İÇİ TESİSATI 9",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/tesisat_mem9.rar",
+      "units": [
+        {
+          "theme": "Doğalgaz Bina Bağlantı Hattı",
+          "hours": "30",
+          "E": "Bina bağlantı toprak üstü hattının döşenmesi\nBina bağlantı toprak altı hattının döşenmesi\nAna kesme vanası montajı\nServis kutusu ve regülatör bağlantıları",
+          "D": "Doğalgazın özelliklerini açıklar.\nBina bağlantı toprak üstü hattını döşemeyi açıklar.\nServis kutusu çeşitlerini sıralar.\nRegülâtörlerin çalışma prensibini açıklar.\nBina bağlantı hattı Kanal ( tranşe ) içine döşeme açıklar.\nİzolatör mufu özelliklerini sıralar.\nGalvanik anot ve çeşitlerini sıralar.\nGalvanik anot montaj çeşitlerini açıklar.\nTopraklama elamanlarını sıralar.\nBina bağlantı hatlarını toprak üstüne döşemeyi yapar.\nİzolatör mufu montajı yapar.\nBir doğalgaz tesisatında topraklama uygulamasını yapar."
+        },
+        {
+          "theme": "Doğalgaz Kolon Tesisatı",
+          "hours": "30",
+          "E": "Bina dağıtım hattı montajı\nDeprem sensörü montajı\nDoğalgaz kolon hattının döşenmesi\nKolon Tesisatın mukavemet ve sızdırmazlık testinin yapılması",
+          "D": "Bina dağıtım hattını açıklar.\nDoğalgaz borular ve birleştirme parçalarını açıklar.\nÇelik boru birleştirme tekniklerini sıralar.\nDağıtım ana borusunun döşenmesi açıklar.\nTemel, döşeme, duvar ve dilatasyon derzlerinden boru geçirme tekniklerini açıklar.\nDoğalgaz Borusu montaj elemanlarını açıklar.\nBoru montaj elemanlarını seçer ve hazırlar.\nDoğalgaz borusu ve montaj elemanlarını kullanarak bina dağıtım hattını usullere uygun olarak yapar.\nGaz tesisatında kullanılan deprem sensörleri çeşitlerini açıklar.\nSelenoid vana çeşitlerini açıklar.\nSelenoid vana montaj kurallarını sıralar.\nDeprem sensörü montajını yapar."
+        },
+        {
+          "theme": "Doğalgaz İç Tesisatı",
+          "hours": "30",
+          "E": "Sayaç montajının yapılması\nDoğalgaz tüketim hattının döşenmesi\nGaz kaçak detektörü montajı\nDış pencere ve duvara fan/menfez takılması",
+          "D": "Bina dağıtım hattını açıklar.\nDoğalgaz borular ve birleştirme parçalarını açıklar.\nÇelik boru birleştirme tekniklerini sıralar.\nDağıtım ana borusunun döşenmesi açıklar.\nSayaç çeşitlerini açıklar.\nSayaç montaj aşamalarını açıklar.\nSayaca montajı yaparken dikkat edilecek hususları sıralar.\nSayaç montaj elemanlarını seçerek hazırlar.\nSayaç montajını şartnameye uygun olarak yapar.\nDaire içi doğalgaz tesisatını açıklar.\nDaire içerisine döşenecek boruların montaj kurallarını sıralar.\nGaz yakıcı cihazlarının kullanım ağızlarının önemini açıklar."
+        },
+        {
+          "theme": "Doğalgaz Yakıcı Cihazların Montajı",
+          "hours": "30",
+          "E": "Kazan gaz besleme hattının döşenmesi\nMutfaklarda kullanılan gaz yakıcı cihazların montajı\nKombi Montajı\nDoğalgaz sobası montajı\nKat kaloriferi kazan montajı\nBaca bağlantılarının yapılması",
+          "D": "Gaz tüketim cihazlarının çeşitlerini açıklar.\nCihaz bağlantılarını açıklar.\nCihaz bağlantı hattı montaj aşamalarını açıklar.\nCihaz montaj yerinin tespitini yapar.\nCihaz bağlantı hattının montajını yapar.\nMutfaklarda kullanılan gaz yakıcı cihazlarını sınıflandırır.\nMutfaklarda kullanılan cihazların montaj kurallarını açıklar.\nMutfaklarda kullanılacak cihazların kapasitelerine göre seçimini açıklar.\nMutfaklarda kullanılacak cihazların kapasitelerini hesaplar.\nCihaz gaz bağlantısını yapar.\nCihaz bağlantısı gaz kaçak testini yapar.\nCihazları devreye alarak sistem çalışmasını yapar."
+        },
+        {
+          "theme": "Kazan Dairesi Doğalgaz Tesisatı",
+          "hours": "30",
+          "E": "Kazan gaz besleme hattının planlanması ve döşenmesi\nGaz yolu armatürlerinin montajı\nDoğalgazlı kazan dairesi emniyet elemanlarının montajı\nGaz hattının testinin yapılması",
+          "D": "Kazan dairesi standartlarını açıklar.\nKazan gaz besleme hattının montajında dikkat edilecek hususları sıralar.\nKazan gaz besleme sayaç montaj şekillerini açıklar.\nKazan gaz besleme hattının döşenmesi işlem sırasını açıklar.\nKazan gaz besleme hattının bağlantısını yapar.\nKazan gaz besleme sayaç montajını yapar.\nGaz yolu armatürlerini açıklar.\nGaz yolu armatürleri çeşitlerini sıralar.\nGaz yolu armatürleri montajında dikkat edilecek hususları sıralar.\nMontaj aşamasında izlenecek sırayı açıklar.\nGaz yolu armatürlerini seçerek hazırlar.\nGaz yolu armatürlerinin montajını yapar."
+        },
+        {
+          "theme": "Doğalgazlı Kazan ve Brülör Montajı",
+          "hours": "30",
+          "E": "Duvar tipi kazan (Kaskad) montajı\nMerkezi sistem kazan montajı\nDoğalgaz brülörlerinin montajı",
+          "D": "Duvar tipi kazan (kaskad) özelliklerini açıklar.\nKaskad sistemin yapısını açıklar.\nDenge tankının çalışma prensibi açıklar.\nKaskad sistem montajı kurallarını açıklar.\nUygun kazan seçimi yapar.\nSistemin araç ve gereç takımlarını hazırlar.\nKaskad sisteminin montajını yapar.\nMerkezi sistem kazan montajını açıklar.\nGaz yakıtlı merkezi kazan çeşitlerini sıralar.\nGaz Yakıtlı kazan dairesi yerleştirme kurallarını sıralar.\nKazan üzerinde kullanılan aksesuarları açıklar.\nKazan havalandırma yöntemlerini sıralar."
+        }
+      ],
+      "hash": "c220303776a5154d65b35cef8dd7bf2835af3f385f1d8554d39668e845809544",
+      "formDate": "10.07.2025",
+      "grade": "9",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "HAVALANDIRMA SİSTEMLERİ 9",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/tesisat_mem9.rar",
+      "units": [
+        {
+          "theme": "Havalandırma Tesisat Elemanları",
+          "hours": "24",
+          "E": "Kanal kesit hesabı\nSantral için fan hesabı, seçimi ve değişken devir ayarı yapma\nMenfez ve damperlerin seçimi\nSusturucu ve titreşim kesicilerin seçimi\nYalıtım malzemelerinin seçimi\nKanal tespit elemanlarının seçimi",
+          "D": "Konfor klimasında hava kanalı özelliklerini açıklar\nKonfor klimasında hava kanalı hesabını açıklar.\nKonfor kliması için hava özelliklerini belirler.\nHava kanalı hesabı yapar.\nSantral için fan seçimi hesabını açıklar.\nFanlarda değişken devir kullanımını açıklar\nFan Hesabını yapar\nFan seçimini yapar.\nFanlarda değişken devir ayarı yapar.\nBirim mahal için gerekli hava miktarını açıklar.\nİklimlendirme sistemlerinde kullanılan menfez ve damperleri açıklar.\nBirim mahal için gerekli hava miktarını hesaplar."
+        },
+        {
+          "theme": "Havalandırma Sistemi Kontrol Elemanları",
+          "hours": "16",
+          "E": "Kullanılan sensörlerin seçimi\nDebi kontrol elemanlarının seçimi",
+          "D": "Hava akış sensörlerini açıklar.\nNem sensörlerini açıklar.\nHız sensörlerini açıklar.\nSıcaklık sensörlerini açıklar.\nBasınç sensörlerini açıklar.\nHava akış sensörlerinin seçimini yapar.\nNem sensörlerinin seçimini yapar.\nHız sensörlerinin seçimini yapar.\nSıcaklık sensörlerinin seçimini yapar.\nBasınç sensörlerinin seçimini yapar.\nDamper servo-motorları açıklar.\nYönlendirici servo-motorları açıklar."
+        },
+        {
+          "theme": "Havalandırma Kanalı İmalatı",
+          "hours": "24",
+          "E": "Dikdörtgen / kare kesitli hava kanalı imalatı\nSilindirik hava kanalı imalatı\nRedüksiyon imalatı\nEtaj parçası imalatı\nDirsek imalatı\nKol alma parçası imalatı\nPantolon paçası imalatı\nEsnek kanal imalatı",
+          "D": "Dikdörtgen kesitli hava kanallarını açıklar.\nKare kesitli hava kanallarını açıklar.\nKare / dikdörtgen kesitli hava kanalı imalatında kullanılan malzemeleri açıklar.\nİmalat aşamasında dikkat edilecek hususları sıralar\nSacları uygun şekilde markalar.\nSacı keser, büker.\nKenet yapar.\nKare / dikdörtgen kesitli hava kanalı imalatı yapar.\nSilindirik kesitli hava kanallarını açıklar.\nSilindirik kanal imalatında kullanılan malzemeleri açıklar.\nSilindirik kesitli kanal hesabı yapar\nSacları markalar."
+        },
+        {
+          "theme": "Havalandırma Kanallarının Montajı",
+          "hours": "24",
+          "E": "Dikdörtgen kesitli hava kanalı montajı\nSilindirik hava kanalı montajı\nEsnek kanal bağlantısı\nHava kanallarının askıya alınması\nKanalların duvar ve döşeme geçişleri\nKanalların ekleme parçaları ile birleştirmesi\nHavalandırma kanalı uygulamaları\nKanalın topraklamasını",
+          "D": "Hazır dikdörtgen hava kanalı montajını açıklar.\nHazır kare hava kanalı montajını açıklar.\nBirleştirme yöntemlerini açıklar.\nİmalat aşamasında dikkat edilecek hususları sıralar\nDikdörtgen ve kare hava kanalı montaj resmini çizer.\nDikdörtgen hava kanalı montajını yapar.\nKare hava kanalı montajını yapar.\nHazır silindirik hava kanalı montajını açıklar.\nSilindirik hava kanalı montaj resmini çizer.\nSilindirik hava kanalı montajını yapar.\nEsnek kanal bağlantısını açıklar.\nEsnek boru çeşitleri ve kullanım yerlerini açıklar."
+        },
+        {
+          "theme": "Havalandırma Kanallarının Yalıtımı",
+          "hours": "24",
+          "E": "Kanalların buhar difüzyonuna karşı yalıtımı\nKanalların ısıya karşı yalıtımı\nKanalların sese karşı yalıtımı\nKanalları yangına karşı yalıtımı",
+          "D": "Hava kanalları buhar difüzyonu yalıtımını açıklar.\nHava kanalları buhar difüzyonunda kullanılan yalıtım malzemelerini açıklar.\nUygun buhar yalıtım malzemesi seçer.\nBuhar yalıtım işlemini yapar.\nHava kanallarının ısı iletimine karşı yalıtım malzemelerini açıklar.\nHava kanallarının ısı iletimine karşı yalıtımını açıklar.\nUygun yalıtım malzemesi seçer.\nYalıtım işlemini yapar.\nHava kanallarının ses iletimine karşı yalıtım malzemesini açıklar.\nHava kanallarının ses iletimine karşı yalıtımını açıklar.\nUygun ses yalıtım malzemesi seçer.\nHava kanallarında yangına karşı kullanılan yalıtım malzemelerini açıklar."
+        },
+        {
+          "theme": "Havalandırma Sistemlerinde Koruyucu Bakım",
+          "hours": "16",
+          "E": "Filtrelerin bakımı\nMenfez ve damperlerin bakımı\nHissedicilerin (Sensör) bakımı\nFanların bakımı\nSusturucuların bakımı\nYalıtım arızaları ve bakımı",
+          "D": "Filtrelerin bakımını açıklar.\nFiltrelerin değişiminde izlenecek yolu açıklar.\nFiltrelerin bakımını yapar.\nFiltre değişimini yapar.\nMenfezlerin bakımını açıklar.\nDamperlerin bakımını açıklar.\nBakım yaparken alınacak önlemleri sıralar\nMenfezlerin bakımını yapar.\nDamperlerin bakımını yapar.\nHissedicilerin bakımını açıklar.\nHissedicilerin değişimini açıklar.\nKontrol ve ölçme elemanlarını açıklar."
+        },
+        {
+          "theme": "Havalandırma Sistemlerinin Testi",
+          "hours": "16",
+          "E": "Havalandırma kanallarında test\nHavalandırma sistemlerinde ayar ve dengeleme",
+          "D": "Hava kanallarında test işlemini açıklar.\nHava kanallarında kullanılan test cihazlarını açıklar.\nHava kanallarında ölçme yapar.\nHava kanallarının testini yapar.\nVerileri değerlendirir.\nKanallarda hava debisi ayarını açıklar.\nMenfezlerde hava debi ayarını açıklar.\nFan devir ayarı ve kontrolünü açıklar.\nHava debisi ölçer.\nFan ayarı yapar."
+        }
+      ],
+      "hash": "86cfb5dfbbb5ece88cea5381aeddf4d94a4de74dab7b17d6b44d3868c7fdf60a",
+      "formDate": "10.07.2025",
+      "grade": "9",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "ISITMA SİSTEMLERİ SERVİSİ 9",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/tesisat_mem9.rar",
+      "units": [
+        {
+          "theme": "Kazan ve kontrol üniteleri",
+          "hours": "12",
+          "E": "Kazan bakım onarımı\nKontrol ünitesinin yararları",
+          "D": "Kazan limit termostatını açıklar.\nKazan ayar termostatını açıklar.\nKazan sirkülasyon pompası dönüş yerini tespit eder.\nKazan sızıntılarının sebeplerini açıklar.\nKazan limit ve ayar termostatı değişimini yapar.\nKazan sızıntılarını tamir eder.\nDöküm kazanlarda arızalı dilim ve bağlantı elemanlarını değiştirir.\nKontrol ünitesinin enerji beslemesinin uygunluğunu açıklar.\nKontrol ünitesinin fonksiyonelliğini açıklar.\nKontrol ünitesinin parametre ayarlarını açıklar.\nKontrol ünitesinde kullanılan sensörleri açıklar.\nKontrol ünitesinin enerji beslemesini ve fonksiyonelliğini test eder."
+        },
+        {
+          "theme": "Brülör ve kombi bakımı",
+          "hours": "24",
+          "E": "Brülör bakım onarımı\nKombi/yoğuşmalı kombi/kat kaloriferi bakım onarımı\nÖngörülemeyen arızalar",
+          "D": "Brülör enerji besleme hattı kontrolünü açıklar.\nBrülör yakıt ve yanma ayarlarını açıklar.\nYakıt basınç değerlerini açıklar.\nFan, türbülatör, ateşleme ve iyonizasyon elektrodu ve hava prosestatlarını açıklar\nBrülör enerji besleme hattının avometre ile kontrolünü yaparak, tespit edilen arızanın sonlandırılmasını sağlar.\nBrülör yakıt ve yanma ayarlarını manometre ile kontrol ve onarımını yapar.\nFan, türbülatör, ateşleme ve iyonizasyon elektrodu ve hava prosestatlarının ayarlarını yapar.\nCihaz yanma basınç değerleri ile fabrika değerlerini karşılaştırarak ayarlar.\nEnerji besleme hattı kontrolünü açıklar.\nYakıt ayarlarının manometre ile kontrolünü açıklar\nYoğuşmalı kombi ve kazanlarda yanma ayarlarını açıklar.\nGenleşme tankı ön basınç kontrolü açıklar."
+        },
+        {
+          "theme": "Isıtma tesisatı bakım onarımı",
+          "hours": "36",
+          "E": "Tesisat ekipmanlarının onarımı\nHavalandırma kontrolü\nDevridaim (sirkülasyon) pompasının onarımı\nGenleşme tankı bakım onarımı\nBoyler ve akümülsayon tankının bakım ve onarımı\nEşanjörlerin bakım onarımını yapmak\nMevcut bacanın kontrolü\nTesisat boru bakım onarımı",
+          "D": "Filtre ve emniyet ventilini açıklar.\nManometre ve termometreyi açıklar.\nÜç ve iki yollu vanaları açıklar.\nKullanılan fittings ve vanaları açıklar.\nGenleşme tankındaki membranın görevini açıklar.\nFiltre temizliğini yapar.\nEmniyet ventilinin uygunluğunu kontrol eder.\nManometre ve termometrenin doğru değer gösterdiğini test eder.\nFittings ve vanalarının sızdırmazlık kontrolünü yapar.\nGenleşme elemanındaki membranın sağlamlık kontrolünü yapar.\nSistemin kurulu olduğu yerdeki hava akımını açıklar.\nYetersiz hava akışında oluşacak sorunları açıklar."
+        },
+        {
+          "theme": "Isı ölçerler",
+          "hours": "36",
+          "E": "Keşfe göre radyatör cinsi ve sayısı\nUzunluğuna göre takılacak pay ölçer sayısı\nIsıtıcı türüne göre ısı ölçer takma\nDonanımların çalışabilirliğini izleme\nIsı sayacı takıldıktan sonra sızdırmazlık testi\nIsı sayacını mühürleme",
+          "D": "Mahale takılacak radyatör sayısını belirler.\nRadyatör boyutlarını tespit eder.\nRadyatör markasını ve tipini kayıt altına alır.\nBelirlenen radyatörlerin montajını yapar.\nUzunluğu 3 metre ve daha kısa radyatörlerde takılacak ısı ölçer adetini söyler.\nUzunluğu 3 metre ve daha uzun radyatörlerde takılacak ısı ölçer adetini söyler.\nUzunluğu 3 metre ve daha kısa radyatörlerde 1 adet ısı ölçer montajını yapar.\nUzunluğu 3 metre ve daha uzun radyatörlerde 2 adet ısı ölçer montajını yapar.\nIsı ölçer bağlantı saçının panel radyatöre takılmasını açıklar.\nIsı ölçer bağlantı saçının döküm radyatöre takılmasını açıklar.\nIsı ölçer bağlantı saçının panel ve döküm radyatöre montajını yapar.\nIsı ölçeri sökme takma esnasındaki işlemlerini sıralar."
+        }
+      ],
+      "hash": "63fafe745c7970ae775c184f34d714420af7ee26f1ea3e84e03883205b7c289b",
+      "formDate": "10.07.2025",
+      "grade": "9",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "ISITMA TESİSATI 9",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/tesisat_mem9.rar",
+      "units": [
+        {
+          "theme": "Kat Isıtma Sistemleri Devre Elemanları",
+          "hours": "20",
+          "E": "Birim mahal için ısı kaybı hesabı\nKatı-sıvı-gaz yakıtlı cihaz seçimi\nIsıtıcı seçimi\nTesisata uygun boru seçimi",
+          "D": "Isı birimini tanımlar.\nIsı geçiş yöntemlerini açıklar.\nBina ısı kayıp alanlarını açıklar.\nYapı bileşenlerini açıklar.\nBina yönünü açıklar.\nIsı iletim katsayılarını sıralar.\nIsı kaybı hesabını açıklar.\nBina yön tespitini yapar.\nYapı bileşenlerini seçimini yapar.\nBina Isı kaybı alanlarını hesaplar.\nSıcaklık farklılıklarını hesaplar.\nIsı kaybını hesaplar."
+        },
+        {
+          "theme": "Kat Kaloriferi Tesisatı Montajı",
+          "hours": "30",
+          "E": "Yakıcı cihaz montaj yerini hazırlama\nBoru tesisatı montajı\nIsıtıcı montajı\nKombi montajı\nKat kaloriferi kazanı montajı\nBaca bağlantısı ve menfez açma\nKat kaloriferi tesisatını test etme",
+          "D": "Kat kaloriferi çeşitlerini açıklar.\nKat kaloriferi emniyet elemanlarını açıklar.\nDolaşım pompasını açıklar.\nKat kaloriferi montaj yerlerini açıklar.\nKat kalorifer seçimini yapar.\nKat kalorifer yerinin tespitini yapar.\nEmniyet mesafelerini ayarlar.\nGenleşme deposu seçer.\nGenleşme deposu yerini hazırlar.\nDolaşım pompası seçer.\nYakıt deposu yerini belirler.\nIsıtma tesisatında kullanılan takımları açıklar."
+        },
+        {
+          "theme": "Döşemeden Isıtma Tesisatı",
+          "hours": "30",
+          "E": "Döşenecek tesisatın planlaması\nKolektör montajı\nDöşemeden ısıtma tesisatı boru montajı\nMobil sistem tesisatı\nDöşemeden ısıtma sistemini testi",
+          "D": "Yerden ısıtma tesisatını açıklar.\nYerden ısıtma tesisatında kullanılan malzemelerin özelliklerini açıklar.\nIsı yalıtım malzemelerini ve özelliklerini açıklar.\nYüzey yalıtım malzemesini döşemeye montajını yapar.\nYalıtım malzemesi üst örtüsünü örter.\nBoru yüzey bağlantısı kelepçelerinin montajını yapar.\nKolektörleri tanımlar.\nKolektör dolaplarını ve özelliklerini açıklar.\nYerden ısıtma tesisatı açma kapama araçlarını açıklar.\nKolektör yer tespitini yapar.\nKolektör dolap montaj yerini hazırlar.\nKolektör dolap montajını yapar."
+        },
+        {
+          "theme": "Merkezi Sistem Kazan Montajı",
+          "hours": "30",
+          "E": "Kazan montaj yerini hazırlama\nKazan montajı yapma\nKazan duman kanalı baca bağlantısını yapma\nKazan havalandırma menfezi açma\nSıcak sulu kazan emniyet ve kontrol elemanlarının bağlantıları\nGenleşme deposu montajı yapmak\nKaskad kazan sistemleri montajı\nKorozyona karşı yalıtım yapma\nIsı kaybına karşı yalıtım yapma",
+          "D": "Kazan dairesi özelliklerini açıklar.\nKazan dairesi yerleşiminde dikkat edilecek hususları açıklar.\nKazan dairesi emniyet kurallarını açıklar.\nKazan montaj yerini tespit eder.\nKazan kaidesini hazırlar.\nKazanı tanımınlar.\nKazanlar çeşitlerini sıralar.\nKazan malzeme özelliklerini açıklar.\nKazan montaj tekniklerini sıralar.\nKazan seçimini yapar.\nKazan montajını yapar.\nBacaları tanımlar."
+        },
+        {
+          "theme": "Merkezi Sistem Tesisat Montajı",
+          "hours": "30",
+          "E": "Ana dağıtım borularının montajı\nGidiş ve dönüş kolektörleri flanş bağlantıları\nPompa / by-pass montajı\nDöşeme ve duvar geçişlerine kovan koyma\nKolon borularını çekme\nBranşman hattı çekme\nBoyler bağlantısı\nEşanjör bağlantısı",
+          "D": "Merkezi ısıtma sistemi ana dağıtım borularını açıklar.\nMerkezi ısıtma sistemi ana dağıtım boruları montaj aparatları sıralar.\nMerkezi ısıtma sistemi ana dağıtım boruları montaj kurallarını sıralar.\nMerkezi sistem ana dağıtım boruların yerini belirler.\nBoru kelepçeleri hazırlar.\nBoru bağlantıları yapar.\nGidiş ve dönüş kolektörleri açıklar.\nGidiş ve dönüş kolektörü kazan dairesindeki yerini açıklar.\nFlanşların özelliklerini açıklar.\nKolektör flanşları montaj kurallarını sıralar.\nAçma kapama aygıtlarını açıklar.\nGidiş ve dönüş kolektörü yerini belirler."
+        },
+        {
+          "theme": "Yakıcı Sistemlerin Montajı",
+          "hours": "20",
+          "E": "Sıvı yakıtlı brülör montajı\nYakıt tankı montajı\nBrülör yakıt tankı bağlantısı yapma\nStoker montajı",
+          "D": "Sıvı yakıtlı brülörü açıklar.\nSıvı yakıtlı brülör çeşitlerini açıklar.\nSıvı yakıtlı brülör kısımlarını ve görevlerini açıklar.\nSıvı yakıtlı brülör ve kazan bağlantısını açıklar.\nSıvı yakıtlı brülör elektrik ve otomatik kumanda bağlantılarını açıklar.\nBrülör flanşını hazırlar.\nBrülör montajını yapar.\nBrülör elektrik bağlantılarını yapar.\nYakıt türlerini açıklar.\nYakıt tankını açıklar.\nYakıt tankı çeşitlerini sıralar.\nYakıt tankı montaj kurallarını sıralar."
+        },
+        {
+          "theme": "Merkezi Sistem Tesisatını İşletmeye Alma",
+          "hours": "20",
+          "E": "Ön hazırlık\nTesisata su basma\nMerkezi sistem kalorifer tesisatını testi\nKatı yakıtlı kazanı yakma\nKatı yakıtlı kazanı uyutma\nKatı yakıtlı kazanı söndürme\nKatı yakıtlı kazanı temizleme\nStokerli kazanın ayarlarını yapma\nBuhar kazanı yakma\nKızgın yağ kazanı yakma",
+          "D": "Merkezi sistem kalorifer tesisatını açıklar.\nMerkezi sistem kalorifer tesisatı çeşitlerini sıralar.\nMerkezi sistem kalorifer tesisatı elemanlarını sıralar.\nMerkezi sistem kalorifer tesisatı boru bağlantı kontrolünü yapar.\nMerkezi sistem kalorifer tesisatı elemanlarının montaj kontrolünü yapar.\nMerkezi sistem kalorifer tesisatı su basma yöntemlerini açıklar.\nTesisat su basınç hesabını açıklar.\nMerkezi sistem kalorifer tesisatını su ile doldurur.\nMerkezi sistem kalorifer tesisatı su basınç kontrolünü yapar.\nMerkezi sistem kalorifer tesisatı test etmeyi açıklar.\nTesisatın hava alma yöntemlerini açıklar.\nIsıtıcıların hava alma yöntemlerini açıklar."
+        }
+      ],
+      "hash": "b5c64adc00c8a7414e67bf0f947ec7f17508964e2028e417cc718c43cb75ee2b",
+      "formDate": "10.07.2025",
+      "grade": "9",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "KAZAN YAKMA TEKNİĞİ 9",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/tesisat_mem9.rar",
+      "units": [
+        {
+          "theme": "ISITMA TESİSATI EKİPMANLARI",
+          "hours": "18",
+          "E": "İş sağlığı ve güvenlik tedbirleri ve kişisel koruyucu donanımları\nIsıtma tesisatı ekipman ve elemanları\nAçma-kapama ve güvenlik elemanları",
+          "D": "Çalışma esnasında iş sağlığı ve güvenlik tedbirlerini sıralar.\nÇalışma esnasında iş sağlığı ve koruyucu donanımları sıralar.\nÜretim sürecinde kişisel koruyucu donanımların önemini açıklar\nÇalışma esnasında iş sağlığı ve güvenlik tedbirlerini alır.\nÇalışma esnasında iş sağlığı ve koruyucu donanım tedbirlerini alır.\nÜretim sürecinde kişisel koruyucu donanımları kullanır.\nBoruları açıklar.\nBağlantı parçalarını açıklar.\nKelepçe ve konsolları açıklar.\nGenleşme depolarını açıklar.\nPompaları açıklar.\nKompansatörler (uzama elemanları) açıklar."
+        },
+        {
+          "theme": "enerji eldesine göre ısıtma tesisatI",
+          "hours": "18",
+          "E": "Sıcak sulu ısıtma tesisat\nBuharlı ısıtma tesisat\nKaynar su ile ısıtma (uzaktan ısıtma)\nIsıtma tesisatının izolasyonu",
+          "D": "Tabii dolaşımlı ısıtma tesisat sistemini açıklar.\nPompalı ısıtma tesisat sistemini açıklar.\nSıcak sulu ısıtma tesisatının emniyet elemanlarını sıralar.\nSıcak sulu ısıtma tesisat sistemini kullanır.\nTabii dolaşımlı ısıtma tesisatı ve sulu ısıtma tesisatını kullanır.\nBuharın özellikleri ve elde edilme yöntemlerini açıklar.\nBuhar basıncı, alçak ve yüksek basınçlı ısıtma tesisatını açıklar.\nBuharlı tesisatta kullanılan emniyet sifonlarının görevlerini sıralar.\nBuharın özellikleri ve elde edilmesi açıklar.\nBuharlı ısıtma tesisat sistemini kullanır.\nBuharlı ısıtma tesisatı emniyet sifonlarının kontrolünü yapar.\nPompanın yerini belirler."
+        },
+        {
+          "theme": "YAKIT TÜRLERİNE GÖRE KALORİFER KAZANLARI",
+          "hours": "18",
+          "E": "Sıvı yakıtla çalışan kazanlar\nKatı yakıtla çalışan kazanlar\nDoğal gazla çalışan kazanlar",
+          "D": "Sıvı yakıtlı kazanı yakmak için ön hazırlık işlemini sıralar.\nTesisata su verme işlemini açıklar.\nSıvı yakıt yakıcılar ( brülörler) ve yakıt tanklarını kontrol yöntemini açıklar.\nSıvı yakıtlı merkezi ısıtma sistemlerini çalışma prensiplerini açıklar.\nSıvı yakıtlı kazanı yakmak için ön hazırlık yapar.\nSıvı yakıtlı kazanı yakmak için ön hazırlık raporlama işlemi yapar.\nKatı yakıtlı kazanı yakmak için ön hazırlık işlemini sıralar.\nKatı yakıtlı kazanı yakma işlem sırasını açıklar.\nKatı yakıtlı kazanı uyutulmasını açıklar.\nKatı yakıtlı kazanı söndürülme işlemini açıklar.\nKatı yakıtlı merkezi ısıtma sistemlerinin temizlik ve bakımı işlemlerini sıralar.\nStokerli kazanın ayar işlem sırasını açıklar."
+        },
+        {
+          "theme": "BRÜLÖRLER",
+          "hours": "18",
+          "E": "Brülörlerin çalışma ilkeleri\nBrülörlerin elemanları\nBrülör türleri\nAtmosferik brülörler",
+          "D": "Brülörlerleri tanımlar.\nBrülörlerin çalışma ilkelerini açıklar.\nBrülörlerini bakımını yapar.\nBrülörlerin kontrolünü yapar.\nBrülörlerin elemanlarını sıralar.\nBrülörlerin elemanların görevlerini açıklar.\nBrülör elemanlarının kontrolünü yapar.\nBrülör elemanlarını kullanır.\n1 Kademeli brülörlerleri açıklar.\n2 Kademeli brülörlerleri açıklar.\nOransal brülörlerleri açıklar.\nBrülör çeşitlerine göre kontrol raporlarını hazırlar."
+        },
+        {
+          "theme": "ISITMA TESİSATI KAZANLARININ YAKILMASI",
+          "hours": "18",
+          "E": ".\nSıvı yakıtlı kazanların yakılması\nKatı yakıtlı kazanların yakılması\nDoğal gazlı yakıtlı kazanların yakılması",
+          "D": "Sıvı yakıtla çalışan kazanları açıklar.\nSıvı yakıtla çalışan kazanları devreye alma işlemlerini sıralar.\nSıvı yakıtlı kazanı yakmak için ön hazırlık yapar.\nTesisata su verir.\nSıvı yakıt yakıcılar ( brülörler) ve yakıt tanklarını kontrol eder.\nSıvı yakıtlı merkezi ısıtma sistemlerini çalıştırır.\nKatı yakıtla çalışan kazanları açıklar\nKatı yakıtla çalışan kazanları devreye alma işlemlerini sıralar.\nKatı yakıtlı kazanı yakmak için ön hazırlık yapar.\nKatı yakıtlı kazanı yakar.\nKatı yakıtlı kazanı uyutur.\nKatı yakıtlı kazanı söndürür."
+        },
+        {
+          "theme": "ISITMA TESİSATI KAZANLARININ SÖNDÜRÜLMESİ VE TEMİZLİĞİ",
+          "hours": "18",
+          "E": "Kazanların söndürülmesi\nKazanların temizliği",
+          "D": "Katı Yakıtın Üstünün Islatılmış Kül İle Örtülmesi işlemini açıklar.\nHava Klapesi ve Küllük Kapağının Kapatılma işlemini açıklar.\nBrülörü devreden çıkarma işlemini açıklar.\nKazan suyu istenilen sıcaklığına düşünce sirkülasyon pompalarını kapatma işlemini açıklar.\nKazan soğuma işlemini açıklar.\nSıvı yakıtlı kazanların söndürülme işlemini yapar.\nKatı yakıtlı kazanların söndürülme işlemini yapar.\nDoğal gazlı yakıtlı kazanların ssöndürülme işlemini yapar.\nTemizlik ve bakım günlük bakım işlemlerini açıklar.\nAylık bakım işlemlerini açıklar.\nYıllık bakım işlemlerini açıklar.\nBakım ve temizlemeişlemlerini açıklar."
+        }
+      ],
+      "hash": "c16a61917882093e60281cb24135b77839c598f352e81af978fcc617ed5f620e",
+      "formDate": "10.07.2025",
+      "grade": "9",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "SIHHİ TESİSAT 9",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/tesisat_mem9.rar",
+      "units": [
+        {
+          "theme": "Temiz Su Tesisatı",
+          "hours": "36",
+          "E": "Priz kolye montajı hazırlanması\nBina içi sıcak-soğuk temiz su tesisatını döşenmesi\nMobil sıcak –soğuk temiz su tesisat sistemi döşenmesi\nTemiz su boru tesisatlarının kaçak testinin yapılması\nSu arıtma cihazlarının seçimi ve montajı\nSu deposu ve Hidrofor seçimi ve montajı",
+          "D": "Sıhhi tesisat ve önemi tanımlar.\nSuyun özelliklerini sıralar.\nPriz kolye montajı yapmayı açıklar.\nPriz kolye montajı işlem basamaklarını sıralar.\nŞehir suyunun bina tesisatına bağlanmasını açıklar.\nBinalarda suyun dağıtım sistemlerini açıklar.\nUygun çapta boru kolyesi ile borudan kol alma işlemini uygular.\nSızdırmazlık işlemini uygular.\nTemiz su tesisatında kullanılan boruları sıralar.\nTemiz su tesisatı boru çapı hesap yöntemlerini açıklar.\nTemiz su tesisatı montaj kurallarını sıralar.\nIslak mekânlara temiz su tesisatının döşenmesinin önemini açıklar."
+        },
+        {
+          "theme": "Atık Su Tesisatı",
+          "hours": "24",
+          "E": "Bina içi atık su tesisatı borularının döşenmesi\nAtık su tesisat ağızlarının ayarlanması\nYer süzgeci montajı\nBina atık su tesisatının test edilmesi\nAtık su tesisatının rögar ve kanalizasyonu bağlantısı",
+          "D": "Bina içi atık su tesisatının tanımlar.\nBina içi atık su tesisatı kısımlarını açıklar.\nBina atık su tesisatı boru çapının belirlenmesini sıralar.\nAtık su tesisatı montaj kurallarını sıralar.\nAtık su borularının sabitlenmesini açıklar.\nAtık su arıtma tesislerini tanımlar.\nAtık su tesisatı boru çaplarını belirler.\nAtık su tesisat borularının montajını yapar.\nHavalık borusu montajını yapar.\nTesisat bacasında ve daire içerisinde atık su tesisatı borularının kelepçe ile montajını yapar.\nAtık su tesisatı bağlantı ağızlarını açıklar.\nAtık su tesisatı bağlantı ağızlarının montaj kurallarını sıralar."
+        },
+        {
+          "theme": "Banyo Vitrifiye /Armatür Aksesuar Montajı",
+          "hours": "24",
+          "E": "Banyo vitrifiye montajı yapılacak tesisatın ölçülerinin kontrolünün yapılması\nLavabo – sifon / batarya montajı\nKlozet / kada / ara musluk / rezervuar montajı\nAnkastre (gömme) rezervuar ve asma klozet montajı\nDuş teknesi – sifon / batarya montajı\nKüvet - sifon / batarya montajı\nJakuzi elektrik devresi – sifon batarya montajı\nBide – sifon / batarya montajı",
+          "D": "Kullanılacak ölçü aletlerini sıralar.\nKullanılacak malzemeleri sıralar.\nÖlçü alma metotlarını sıralar.\nTemiz su bağlantı ağızlarının ölçümünü yapar.\nPis su gider ağızlarının ölçümünü yapar.\nKullanılacak mekânın yapısına göre uygun vitrifiye malzemesini seçer.\nLavaboların çeşitlerini sıralar.\nLavabo montaj kurallarını sıralar.\nLavabo bataryası çeşitlerini sıralar.\nLavabo bataryası montaj kurallarını sıralar.\nSifon çeşitlerini sıralar.\nSifon montaj kurallarını sıralar."
+        },
+        {
+          "theme": "Mutfak - Wc Vitrifiye / Armatür Aksesuar Montajı",
+          "hours": "24",
+          "E": "Evye – sifon / batarya montajı\nHelâ taşı montajı\nAsma rezervuar iç takımlarının montajı\nPisuar – sifon / ara musluk montajı\nFotoselli batarya montajı\nTermostatik batarya montajı",
+          "D": "Eviye montajını sıralar.\nMutfaklarının düzenlenmesini tanımlar.\nEviye çeşitlerini sıralar.\nEviye montaj kurallarını sıralar.\nÇöp Öğütücüleri tanımlar.\nPis su ve temiz su bağlantı ağızlarının ölçüye uygunluğunu kontrol eder.\nEviye montajı yapar.\nSızdırmazlık sağlar.\nÇöp öğütücü montajı yapar.\nPis su boru bağlantısı yapar.\nHelâ taşı çeşitlerini sıralar.\nHelâ taşı montaj kurallarını sıralar."
+        },
+        {
+          "theme": "Sıcak Su Hazırlama Cihazlarının Montajı",
+          "hours": "24",
+          "E": "Gazlı şofben montajını\nElektrikli termosifon montajı\nGüneş ile su ısıtma sistemi montajını",
+          "D": "Ev tipi sıcak su hazırlama sistemlerini açıklar.\nEv tipi sıcak su hazırlayıcı cihazları sıralar.\nŞofbeni tanımlar.\nŞofben çeşitlerini sıralar.\nŞofben montaj kurallarını açıklar.\nŞofben açma kapama ve güvenlik elemanlarını açıklar.\nŞofben yerini tespit eder.\nŞofbenin montajını yapar.\nŞofben boru bağlantılarını tesisata bağlar.\nVana bağlantısı yapar.\nGaz bağlantısını yapar.\nBaca bağlantısını yapar."
+        },
+        {
+          "theme": "Yangın Tesisatı",
+          "hours": "18",
+          "E": "Yangın boru tesisatının döşenmesi\nYangın dolabı montajı\nYangın springlerinin takılması\nYangın deposu montajı\nYangın hidroforu bağlantısı",
+          "D": "Yangın tesisatının önemi açıklar.\nYangın tesisatı çeşitlerini sıralar.\nYangın tesisatları montaj kurallarını sıralar.\nYangın tesisatı malzeme listesini sıralar.\nYangın tesisatı takımlarını ve malzemesini hazırlar.\nYangın tesisatı kelepçelerini montajını yapar.\nYangın tesisatı borularını döşer.\nYangın tesisatını test eder.\nYangın dolabını açıklar.\nYangın dolabı montaj kurallarını sıralar.\nYangın vanası, hortum ve lans bağlantılarını açıklar.\nYangın dolabı yerini tespit eder."
+        },
+        {
+          "theme": "Pompa Montajı",
+          "hours": "24",
+          "E": "Kullanılacak yere göre pompa seçimi\nPompa hesabı\nPompa montajı\nPompayı çalıştırma / test etme",
+          "D": "Pompa özelliklerini açıklar.\nPompa çeşitlerini sıralar.\nPompa çalışma prensibini açıklar.\nSisteme uygun pompayı seçer.\nPompaların kullanım alanlarını sıralar.\nİhtiyaca uygun pompayı seçer.\nDebi kavramını açıklar.\nBasınç kavramını açıklar.\nPompa verimini açıklar.\nPompa debisini hesaplar.\nSistemin basınç gereksinimini hesaplar.\nPompa verimini hesaplar."
+        },
+        {
+          "theme": "Bahçe Sulama Sistemleri",
+          "hours": "24",
+          "E": "Sulama sisteminin tekniklerinin tespit edilmesi\nUygun sulama sisteminin seçiminin yapılması\nSulama tesisatı ve ekipmanlarının montajının yapılması",
+          "D": "Su kaynağı hakkında bilgi sahibi olur.\nSulama sistemlerinde kullanılan pompa çeşitlerini sıralar.\nKontrol birimi kavramını açıklar.\nBoru hattını tanımlar.\nSulama için gerekli suyu seçer.\nSulama sistemi için uygun pompa seçimini yapar.\nSulama sistemi için kontrol birimini kurar.\nSulama sistemlerinde kullanılan boruları sıralar.\nToprak nem sabitlerini açıklar.\nSulama çeşitlerini sıralar.\nToprağın yapısına göre su miktarını belirler.\nUygun sulama sistemi seçimini yapar."
+        },
+        {
+          "theme": "Sıhhi Tesisat Arızalarını Tespit Etme ve Giderme",
+          "hours": "18",
+          "E": "Temiz su tesisat arızalarının tespiti ve giderilmesi\nAtık su tesisatı arızalarının tespiti ve giderilmesi\nArmatür arızalarının tespiti ve giderilmesi\nRezervuar arızalarını giderilmesi",
+          "D": "Temiz su tesisatında olabilecek arızaları açıklar.\nArıza giderme tekniklerini açıklar.\nArıza gidermede kullanılacak takım ve aletleri sıralar.\nArızayı gidermek için uygun takım ve aletleri seçer.\nSistemdeki suyu keser.\nAçma-kapama elemanlarını sökerek takar.\nArızalı bölgeyi tespit eder.\nArıza için gerekli aletleri kullanarak arızayı giderir.\nAtık su tesisatında olabilecek arızaları açıklar.\nSıhhi tesisat armatürlerinde oluşabilecek arızaları açıklar.\nAçma-kapama-kontrol elemanlarında olabilecek arızaları açıklar.\nFotoselli armatür arızalarını açıklar."
+        }
+      ],
+      "hash": "4e1d70b245b1a0f8869e3ab8432677de8149543c524db33964234ee24fb8d9fd",
+      "formDate": "10.07.2025",
+      "grade": "9",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "SOĞUK ODA MONTAJI 9",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/tesisat_mem9.rar",
+      "units": [
+        {
+          "theme": "Soğuk Oda Montaj Öncesi Hazırlık",
+          "hours": "24",
+          "E": "Ürün miktarına göre oda ölçülerinin hesaplanması\nSoğutma yükü hesabı\nIsı yüküne uygun soğutma devre elemanlarının seçimi",
+          "D": "Ürün miktarına göre depo ölçülerini sıralar.\nSoğuk depo yapı bileşenlerinin özelliklerini açıklar.\nSoğuk odalarda ürün istifleme faktörünü açıklar.\nAmbalajsız ürünleri sıralar.\nAmbalajlı ürünleri sıralar.\nSoğuk oda ölçülerini belirlemeyi açıklar.\nSoğuk oda çalışma şartlarını belirler.\nYerin özeliğine göre oda ölçülerini hesaplar.\nYapı bileşenlerini sıralar.\nİnfiltrasyon ısısını açıklar.\nSoğuk oda ürün saklama sıcaklıklarını sıralar.\nİstiflenecek toplam ürün miktarını açıklar."
+        },
+        {
+          "theme": "Soğuk Oda Panellerinin Montajı",
+          "hours": "24",
+          "E": "Soğuk oda montaj yerinin belirlenmesi\nSoğuk oda yapı bileşenlerinin montajı\nSoğuk oda kapı montajı",
+          "D": "Soğuk oda çeşitlerini açıklar.\nSoğuk oda yerini seçiminde dikkat edilecek hususları açıklar.\nSoğuk oda montaj yerini belirler.\nSoğuk oda zemini tesviyesini yapar.\nSoğuk oda dış ünite yerini belirler.\nSandviç panel malzemelerini açıklar.\nTaban döşeme montajını açıklar.\nYan duvarların montajını açıklar.\nTavan montajını açıklar.\nPoliüretan dolgulu sandviç panelleri kullanarak soğuk oda duvar malzemelerini ölçüsünde hazırlar.\nSoğuk oda taban döşeme montajı yapar.\nSoğuk oda duvar montajı yapar."
+        },
+        {
+          "theme": "Soğuk Oda Soğutma Devresi",
+          "hours": "36",
+          "E": "Kompresör montajı\nYağ separatörü montajı\nKondenser montajı\nFiltre / Kurutucu montajı\nSıvı tankı (Receiver) montajı\nGenleşme elemanı montajı\nEvaporatör montajı\nEmme akümülatörü montajı",
+          "D": "Hermetik kompresörlerin yapısını açıklar.\nHermetik kompresörleri dönüş basınçlarına göre sınıflandırılmasını açıklar.\nHermetik kompresörlerin teknik özelliklerini sıralar.\nHermetik kompresörlerin kullanıldığı yerleri sıralar.\nHermetik kompresörün montajını açıklar.\nHermetik kompresörü devreye almayı açıklar.\nMontaj konstrüksiyonunu hazırlar.\nKompresör montajı yapar.\nYağ separatörü kullanmanın gereğini açıklar.\nSisteme uygun yağ separatörü seçimini açıklar.\nYağ separatörü montaj kurallarını sıralar.\nYağ separatörü seçimi yapar."
+        },
+        {
+          "theme": "Soğuk Oda Elektrik Devresi",
+          "hours": "36",
+          "E": "Kompresör elektrik kumanda devresi\nDefrost devresi elektrik bağlantısı\nAydınlatma devresi bağlantısı\nKapı açık ikaz devresi ve sıcaklık alarm devresi\nKapı rezistansı bağlantısı\nElektrik panosu elemanlarının montajı",
+          "D": "Soğuk oda kompresörü tek fazlı elektrik devresini açıklar.\nSoğuk oda kompresörü tek fazlı elektrik devresi elemanlarını sıralar.\nSoğuk oda kompresörü üç fazlı faz koruma röleli elektrik devresini açıklar.\nSoğuk oda tek fazlı kompresör elektrik devresi bağlantısı yapar.\nSoğuk oda üç fazlı kompresör elektrik devresi bağlantısı yapar.\nTermostop (Termik sigorta) bağlantısını açıklar.\nDefrost rezistansı bağlantısını açıklar.\nDefrost devresi termostop (Termik sigorta) bağlantısını yapar.\nDefrost devresi defrost rezistansı bağlantısını yapar.\nAç / kapa anahtar - terminal bağlantısını açıklar.\nOda içi aydınlatma için akkor lamba bağlantısını açıklar.\nAydınlatma devresi aç / kapa anahtar - terminal bağlantısını yapar."
+        },
+        {
+          "theme": "Soğuk Odanın Devreye Alınması",
+          "hours": "24",
+          "E": "Kompresör çalışma kontrolleri\nKoruma devre elemanlarının kontrolü/ ayarı\nSistem ayarları\nServis formları ve teknik raporlar",
+          "D": "Kompresör elektriksel kontrollerini açıklar.\nKompresör ısı ve basınç kontrollerini açıklar.\nKompresör yağ seviyesinin kontrolünü açıklar.\nKompresör elektriksel kontrollerini yapar.\nKompresör ısı ve basınç kontrollerini yapar.\nKompresör yağ seviyesinin kontrolünü yapar.\nKompresör kalkış için ayarlanmış gecikme süresini açıklar.\nKompresör basınç ve sıcaklığı ölçülmesini sıralar.\nKompresör ve fan motorlarının akımlarının ölçülmesini açıklar.\nYüksek/Alçak emniyet basınç anahtarlarının emniyet kesme noktası ayarını sıralar.\nKondenser fanlarında emniyet basınç anahtarlarının devreye girme/çıkma basıncı ayarını sıralar.\nKompresör yağ basınç anahtarı, alçak ve yüksek basınç testi ayarını sıralar."
+        }
+      ],
+      "hash": "7ae8d14ccbf4b6358015e5086a9d868df263059892ec12a6ab7c4af5fe3dc864",
+      "formDate": "10.07.2025",
+      "grade": "9",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "SU ARITMA VE ATIK SU 9",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/tesisat_mem9.rar",
+      "units": [
+        {
+          "theme": "Su Arıtma Sistemi Üniteleri",
+          "hours": "24",
+          "E": "Ham su ünitesi işletimi\nHavalandırma ünitesi işletimi\nKimyasal madde dozlama ünitesi işletimi",
+          "D": "Su arıtma sistemini açıklar.\nSu arıtma ünitelerini sıralar.\nHam su ünitesini açıklar.\nÜnite su seviyesi uygunluğunu kontrol eder\nHam su ünitesi elektrik panoları kontrollerini yapar.\nKontroller esnasında tespit ettiği arızaları ilgili birime bildirir.\nHavalandırma ünitesini açıklar.\nHavalandırma ünitesi çalışma kurallarını açıklar.\nHavalandırma ünitesine ait ekipmanları (vana, klape ve benzeri) kontrol eder.\nGerektiğinde havalandırma ünitesini devre dışına alarak deşarj işlemlerini uygular.\nKimyasal madde dozlama ünitesini açıklar.\nDozaj pompalarını açıklar"
+        },
+        {
+          "theme": "Dozlama ve Kompresör Ekipmanları",
+          "hours": "24",
+          "E": "Dozlama noktaları işletimi\nKompresör ve ekipmanları işletimi",
+          "D": "Dozlama noktalarını açıklar\nArıtma kimyasallarını açıklar.\nArıtma kimyasallarının akışını kontrol eder.\nHatların kaçak ve basınç kontrollerini yapar.\nKontroller esnasında tespit ettiği arızaları ilgili birime iletir.\nKompresörün görevini açıklar.\nKompresörün çalışma kurallarını sıralar.\nKompresörleri sisteme uygun olarak çalıştırır.\nKompresörde bulunan göstergelerin (manometre, sıcaklık, basınç ve benzeri) değerlerini kontrol eder\nKompresörleri periyodik olarak sırasına göre devreye alır.\nKompresör ve ekipmanların kontrollerini yapar."
+        },
+        {
+          "theme": "Pompaların İşletimi",
+          "hours": "24",
+          "E": "Pompa ünitelerin işletimi\nÇökertme havuzu işletimi\nTeknik galeri ve galeri sahaları kontrolü",
+          "D": "Su arıtma sistemindeki pompaları açıklar.\nPompa çalışma prensiplerini açıklar.\nPompa montaj kurallarını sıralar.\nPompaların çalışma kontrollerini teknik talimatlara göre yapar\nPompaların üzerinde ve hatlarda bulunan göstergelerin değerlerini kontrol eder.\nPompa ve ekipmanların (vana, klape, çekvalf, filtre ve benzeri) kontrollerini yapar.\nÇökertme havuzunu açıklar.\nPnömatik ve hidrolik hatları açıklar\nHavuz deşarj işlemlerini sıralar.\nÇöktürme havuzlarının çöktürme performansını gözlemler.\nÇöktürme havuzlarına ait ekipmanları (vana, redüktör, valf ve benzeri) kontrol eder.\nPnömatik ve hidrolik hatların kontrolünü yapar."
+        },
+        {
+          "theme": "Filtrelerin İşletimi",
+          "hours": "24",
+          "E": "Filtrelerin işletimi\nFiltre iyileştirme havuzu işletimi\nFiltre dengeleme havuzu işletimi",
+          "D": "Filtreleri açıklar.\nFiltre ekipmanlarını tanımlar.\nFiltre otomasyonunu açıklar.\nFiltrelerin otomasyonda çalışmasını sağlar..\nOtomasyon devre dışında kaldığında elle kontrole alarak yıkama yapar\nFiltrelere ait ekipmanların (servis, yıkama, hava vanaları ve benzeri) kontrollerini yapar.\nKontroller esnasında tespit ettiği arızaları ilgili birim amirine iletir.\nFiltre iyileştirme havuzlarını açıklar.\nDalgıç pompaları açıklar.\nHavuzlara ait ekipmanları (vana, dalgıç pompa, valf ve benzeri) kontrol eder.\nDalgıç pompaları çalıştırır.\nGerektiğinde havuzu devre dışına alarak, deşarj işlemlerini uygular."
+        },
+        {
+          "theme": "Su Arıtma Ünitesi Acil Müdahale",
+          "hours": "24",
+          "E": "Elektrikli ekipmanlara acil müdahale\nMekaniki ekipmanlara acil müdahale",
+          "D": "Su arıtma ünitesi elektrikli ekipmanları açıklar.\nSu arıtma ünitesi elektrikli ekipmanları sıralar.\nSistemde arıza veren elektrikli ekipmanların görsel ve işitsel kontrollerini yapar.\nArızanın giderilmesinde bakım onarım ekibine destek verir.\nArıza otomasyonda ise sistemi elle kontrole alarak, devreye alıp çalıştırır.\nSisteme bağlı yedek hat veya motorları devreye alır.\nBakım ve onarımı için sistemi devre dışına alır.\nArızanın giderilmesi sonrası üniteyi devreye alır.\nSu arıtma ünitesi mekanik ekipmanları açıklar.\nSu arıtma ünitesi mekanik ekipmanları sıralar\nSistemde arıza veren mekanik ekipman kaynağını tespit eder."
+        },
+        {
+          "theme": "Kanal Hattı İmalatı",
+          "hours": "24",
+          "E": "Atık su ve yağmur suyu kanal hattı imalatı\nİçme suyu kanal hattı imalatı",
+          "D": "Atık su kanallarını açıklar.\nKanal imalatı kurallarını sıralar.\nKanal imalatı ekipmanları sıralar.\nAtık su ve yağmur suyu kanal imalatına ait yerin hazırlanmasını sağlar.\nAtık su ve yağmur suyu kanal imalatın yapılmasını sağlar.\nİçme suyu kanallarını açıklar.\nİşe uygun malzeme ve ekipmanı hazırlar.\nİçme suyu kanal imalatına ait yerin hazırlanmasını sağlar.\nİçme suyu kanal imalatın yapılmasını sağlar"
+        }
+      ],
+      "hash": "d1da2a0917d573291f8d95c533abd9f0c899b5bdff00de74bea544a749ea04b5",
+      "formDate": "10.07.2025",
+      "grade": "9",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "YAKITLAR VE YANMA TEKNOLOJİSİ 9",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/tesisat_mem9.rar",
+      "units": [
+        {
+          "theme": "Enerji Kaynakları",
+          "hours": "32",
+          "E": "Enerji, Enerjinin Sınıflandırılması ve Önemi\nEnerji Kaynakları ve Potansiyeli\nYenilenebilir Enerji\nYenilenemeyen (Tükenebilir) Enerji",
+          "D": "Enerjiyi tanımlar.\nEnerjinin sınıflandırılmasını ve önemini bilir.\nFosil yakıtları açıklar.\nGeleneksel enerji kaynaklarının dünyadaki rezervlerini açıklar.\nGeleneksel enerji kaynaklarının Türkiye rezervlerini açıklar.\nIsı enerjisi,kavramlarını açıklar\nMekanik enerji kavramlarını açıklar\nElektrik enerji kavramlarını açıklar\nKimyasal enerji kavramlarını açıklar\nNükleer enerji kavramlarını açıklar\nYenilenebilir enerji kaynaklarını açıklar.\nYenilenebilir enerji kaynaklarının kullanım alanlarını açıklar."
+        },
+        {
+          "theme": "Yakıtlar",
+          "hours": "32",
+          "E": "Yakıtlarda Aranan Genel Özellikler\nYakıtların Kullanım Alanları\nKatı Yakıtlar\nSıvı Yakıtlar\nGaz Yakıtlar",
+          "D": "Birim gram başına verdikleri enerjiyi açıklar.\nYakıtın bünyesindeki kimyasal enerji hızlı bir şekilde ısıl enerjiye dönüşümünü açıklar.\nHava ile kolayca karıştırılmayı açıklar.\nYandıktan sonra atık malzemeyi açıklar.\nIsınmada işlemlerinde kullanım alanlarını açıklar.\nElektrik üretiminde kullanım alanlarını açıklar.\nUlaşımda kullanım alanlarını açıklar.\nKatı yakıtların neler olduğunu açıklar.\nKatı yakıtların fiziksel özelliklerini belirtir.\nKatı yakıtların kimyasal özellikleri belirtir.\nSıvı yakıtları açıklar.\nSıvı yakıtlardan beklenen özellikleri sıralar."
+        },
+        {
+          "theme": "Yanma Teknolojisi",
+          "hours": "32",
+          "E": "Yanmanın tanımı\nYanma Çeşitleri\nYanmayı Etkileyen Faktörler\nYakıtların Isıl Değerleri",
+          "D": "Yanmanın tanımını yapar.\nYanma olayı ve yakıcı sistemleri açıklar.\nSürdürülebilir yanma koşullarını açıklar.\nYanma Çeşitleri açıklar.\nYanmanın şartlarını açıklar.\nYetersiz hava Yetersiz hava-yakıt karışımı (yerel hava eksikliği) açıklar.\nYetersiz pulverizasyonu (katı ve sıvı yakıtlar için) açıklar.\nYanma odası duvarlarında yanma gazlarının ani soğuması (soğuk duvar etkisi) açıklar.\nYüksek sıcaklıkta düşük kalma süresini açıklar.\nYakıtların Isıl Değerlerini açıklar.\nYakıtların kalorifik değerini açıklar.\nAlt ısıl değer kavramını açıklar."
+        },
+        {
+          "theme": "Yanma Ürünleri",
+          "hours": "32",
+          "E": "Yanmanın Çevreye Etkisi\nHava Oranının Yanma Verimliliğine Etkisi\nKarbonmonoksit Oluşumu\nYanma Kaynaklı Kirleticiler\nYanma Sonu Ürünlerinin Analizini Yapma",
+          "D": "Yanmanın çevreye etkisi ve çevre kirliliği için alternatif önerileri açıklar.\nYakıtların çevre ve sağlık üzerindeki etkileri hakkında bilgi sahibi olur.\nHava oranının fazla olmasının yanma verimliliğine etkisini açıklar.\nHava oranının eksik olmasının yanma verimliliğine etkisini açıklar.\nYanma tepkime sonuçlarını açıklar.\nKarbonmonoksit oluşumunun sebeplerini açıklar.\nYanma kaynaklı kirleticileri açıklar.\nKirleticilerin çevre ve sağlık üzerindeki etkilerini açıklar..\nBaca gazı analiz cihazının görevini açıklar.\nYanma ürünlerini analiz eder ve yorumlar.\nYanma veriminde yakıt hava oranın önemini açıklar."
+        }
+      ],
+      "hash": "41456a9e937bee18068b141d031c61945068bf9e38d729827f79400de5b0ff27",
+      "formDate": "10.07.2025",
+      "grade": "9",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "AHİLİK KÜLTÜRÜ VE GİRİŞİMCİLİK 9",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/tesisat_mem9.rar",
+      "units": [
+        {
+          "theme": "Ahilik Kültürü ve Meslek Etiği",
+          "hours": "12",
+          "E": "Etkili İletişim\nAhilik Kültürü ve Meslek Etiği",
+          "D": "İletişim türlerini ve araçlarını açıklar.\nİnsan ilişkilerini düzenleyen kuralları açıklar.\nKurum içi/dışı iletişimi etkileyen temel faktörleri açıklar.\nİş hayatında uyulması gereken kuralları sıralar.\nİş ve sosyal yaşamında kendini geliştirme yollarını açıklar.\nEtkili iletişim kurabilmek için gerekli iletişim araçlarını kullanır.\nİnsan ilişkilerini düzenleyen kurallara örnek verir.\nİş hayatında uyulması gereken kurallarla ilgili drama yapar.\nKurum içi/dışı iletişimin temel faktörleri ile ilgili sunum yapar.\nMillî ve manevi değerler ile ahilik kültürünün önemini açıklar.\nAhiliğin tarihsel gelişimini açıklar.\nAhilik kültürünün Türk toplumundaki yerini açıklar."
+        },
+        {
+          "theme": "Girişimcilik",
+          "hours": "24",
+          "E": "Girişimci Fikirler Geliştirme\nMeslek Grubuyla İlgili Örnek İş Kurma Modelleri\nPazarlama Planı\nFikrî ve Sınai Mülkiyet Hakları Tescil Süreçleri",
+          "D": "Girişimcilik ile ilgili kavramları açıklar.\nBaşarılı girişimcilerin nitelik ve becerilerini açıklar.\nGirişimcilikte başarıyı etkileyen faktörleri açıklar.\nGirişimcilik sürecini açıklar.\nGünümüzde başarılı olan girişimcilerin sahip olduğu özellikleri tespit eder.\nMesleğine yönelik iş modeli hazırlar.\nİş planına uygun gerekli maddi kaynakları tespit eder.\nİş fikri geliştirir.\nKaynaklar (finansal kaynaklar) açıklar.\nMüşteri kavramını açıklar.\nGirişimci düşünme yöntemlerini açıklar.\nTrendleri açıklar."
+        }
+      ],
+      "hash": "ff66a42065c10e5a3445bd7ff134a0531fe4d9f9a1726e083f711dc0b5ad28d3",
+      "formDate": "10.07.2025",
+      "grade": "9",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "BİLGİSAYAR DESTEKLİ SOĞUTMA MESLEK RESMİ 9",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/tesisat_mem9.rar",
+      "units": [
+        {
+          "theme": "Bilgisayar Destekli Çizim",
+          "hours": "24",
+          "E": "Programın çizim başlangıç ayarları\nÇizim komutları/ koordinatları\nGeometrik şekiller\nÇizimleri ölçülendirilmesi\nÇizimlere yazı eklenmesi",
+          "D": "Programın çizim başlangıç ayarlarını sıralar.\nÇizim programlarını açıklar.\nÇizime uygun programı açıklar.\nÇizim alanını açıklar.\nÇizim alanının sınırının belirlenmesini açıklar.\nÇizim programını seçer.\nProgramı çalıştırır.\nÇizim alanı ayarlarını hazırlar.\nÇizim ekranının kontrol eder.\nÇizim komutları / koordinatlarını açıklar.\nKomut verme şekillerini açıklar.\nKomut satırından komut vermeyi açıklar."
+        },
+        {
+          "theme": "Çizim Uygulamaları",
+          "hours": "24",
+          "E": "Şablon çerçevesi çizimi\nAntet çizimi\nGörünüş çizimi\nFlanş çizimi\nKesit alma",
+          "D": "Şablon çerçeve çizim komutlarını açıklar.\nÇerçeve çizgilerini kalınlaştırma komutlarını açıklar.\nÇizimlerin kayıt edilmesini açıklar.\nAraç çubuklarını hazırlar.\nÇizim alanını ayarlamasını yapar.\nÇizim şablonu oluşturur.\nÇizgi özelliklerini değiştirme komutunu uygular.\nYapılan çizimlerin kaydını yapar.\nAntet çiziminde kullanılan komutlarını açıklar\nKatman oluşturma tekniklerini açıklar.\nÇizim süresini belirler.\nÇizim için katmanlar oluşturur."
+        },
+        {
+          "theme": "Üç Boyutlu Çizim Uygulamaları",
+          "hours": "24",
+          "E": "Perspektif çizimi\nYüzey modelleme\nKatı modelleme",
+          "D": "Perspektif çizim çeşitlerini sıralar.\nPerspektifi tanımlar.\nPerspektif çizim yöntemlerini sıralar.\nYüzey modelleme komutlarını uygular.\nÇizim alanını uygular.\nYüzey modelleme şeklini çizer.\nParalel perspektifi çizer.\nOluşturulan çizimi kayıt eder.\nÜç boyutlu modellemeyi açıklar.\nÜç boyutlu modelleme komutları sıralar.\nÜç boyutlu modelleme komut uygulamalarını sıralar.\nYüzey modelleme komutlarını kullanarak modeli çizer."
+        },
+        {
+          "theme": "Soğutma Devre Elemanlarının Sembolleri",
+          "hours": "12",
+          "E": "Soğutma ana devre elemanları sembolleri\nSoğutma yardımcı devre elemanları sembolleri",
+          "D": "Kompresör sembollerini açıklar.\nKondenser sembollerini açıklar.\nEvaporatör sembollerini açıklar.\nGenleşme sembollerini açıklar.\nKompresör sembollerini çizer.\nKondenser sembollerini çizer.\nEvaporatör sembollerini çizer.\nGenleşme sembollerini çizer.\nSoğutma yardımcı devre elemanlarının sembollerini açıklar.\nSoğutma kontrol elemanlarının sembollerini açıklar.\nSoğutma yardımcı elemanlarının sembollerini çizer.\nSoğutma kontrol elemanlarının sembollerini çizer."
+        },
+        {
+          "theme": "Elektrik Devre Elemanlarının Sembolleri",
+          "hours": "16",
+          "E": "Elektrik tesisat sembolleri\nTermik, röle kapasitör ve rezistans sembolleri\nMotor, arıza lambaları ve terminal sembolleri\nElektriksel ölçme, kontrol ve ayar cihazları sembolleri\nKompresörlere yol verme şemaları",
+          "D": "Elektrik devre sembollerini açıklar.\nElektrik tesisat sembollerini açıklar\nElektrik devre sembollerini çizer.\nElektrik tesisat sembollerini çizer.\nTermik, röle kapasitör sembollerini açıklar.\nRezistans sembollerini açıklar.\nTermik sembollerini çizer.\nRöle sembollerini çizer.\nKapasitör sembollerini çizer.\nDirenç sembollerini çizer.\nMotor ve aydınlatma sembollerini açıklar.\nArıza lambaları ve terminal sembollerini açıklar."
+        },
+        {
+          "theme": "Ev Tipi Soğutucuların Devre Şemaları",
+          "hours": "24",
+          "E": "Ev tipi soğutucuların soğutma devre şemaları\nEv tipi soğutucuların elektrik devre şemaları",
+          "D": "Tek kapılı buzdolabı soğutma devre şemasını açıklar.\nÇift kapılı buzdolabı soğutma devre şemasını açıklar.\nNo-frost buzdolabı soğutma devre şemasını açıklar.\nGardırop tipi no-frost soğutucu soğutma devre şemasını açıklar.\nDerin dondurucu soğutma devre şemasını açıklar.\nŞerbetlik / sebil soğutma devre şemasını açıklar.\nVitrin tipi soğutucuların soğutma devre şemasını açıklar.\nBuz makinesi soğutma devre şemasını açıklar.\nTek kapılı buzdolabı soğutma devre şemasını çizer.\nÇift kapılı buzdolabı soğutma devre şemasını çizer.\nNo-frost buzdolabı soğutma devre şemasını çizer.\nGardırop tipi no-frost soğutucu soğutma devre şemasını çizer."
+        },
+        {
+          "theme": "Ticari Tip Soğutucuların Devre Şemaları",
+          "hours": "20",
+          "E": "Ticari tip soğutucuların soğutma devre şemaları\nTicari tip soğutucuların elektrik devre şemaları",
+          "D": "Market tipi buzdolabı soğutma devre şemalarını açıklar.\nSu soğutucusu (sebil) soğutma devre şemalarını açıklar.\nSüt Su soğutucusu soğutma devre şemalarını açıklar.\nMeyve suyu (şerbetlik) soğutucusu soğutma devre şemalarını açıklar.\nVitrin tipi buzdolabı soğutma devre şemalarını açıklar.\nDondurma makineleri soğutma devre şeması\nBuz makineleri soğutma devre şemalarını açıklar.\nMarket tipi buzdolabı soğutma devre şemalarını çizer.\nSu soğutucusu (sebil) soğutma devre şemalarını çizer.\nSüt Su soğutucusu soğutma devre şemalarını çizer.\nMeyve suyu (şerbetlik) soğutucusu soğutma devre şemalarını çizer.\nVitrin tipi buzdolabı soğutma devre şemalarını çizer."
+        }
+      ],
+      "hash": "edc830a8f4c893eec2e0843e98b8b07bfdb18b4468846ef0b444a84fe7bea69d",
+      "formDate": "10.07.2025",
+      "grade": "9",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "BİLGİSAYAR DESTEKLİ TESİSAT MESLEK RESMİ 9",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/tesisat_mem9.rar",
+      "units": [
+        {
+          "theme": "Bilgisayar Destekli Çizim",
+          "hours": "24",
+          "E": "Programın çizim başlangıç ayarları\nÇizim komutları/ koordinatları\nGeometrik şekiller\nÇizimlerin ölçülendirilmesi\nÇizimlere yazı eklenmesi",
+          "D": "Programın çizim başlangıç ayarlarını sıralar.\nÇizim programlarını açıklar.\nÇizime uygun programı açıklar.\nÇizim alanını açıklar.\nÇizim alanının sınırının belirlenmesini açıklar.\nÇizim programını seçer\nProgramı çalıştırır.\nÇizim alanı ayarlarını hazırlar.\nÇizim ekranının kontrol eder.\nÇizim komutları / koordinatlarını açıklar.\nKomut verme şekillerini açıklar.\nKomut satırından komut vermeyi açıklar."
+        },
+        {
+          "theme": "Çizim Uygulamaları",
+          "hours": "24",
+          "E": "Çizim şablon çerçevesi\nAntet çizimi\nGörünüşlerin çizimi\nFlanş çizimi\nKesit alma",
+          "D": "Şablon çerçeve çizim komutlarını açıklar.\nÇerçeve çizgilerini kalınlaştırma komutlarını açıklar.\nÇizimlerin kayıt edilmesini açıklar.\nYazdırma komutunu açıklar.\nAraç çubuklarını hazırlar.\nÇizim alanını ayarlamasını yapar.\nÇizim şablonu oluşturur.\nÇizgi özelliklerini değiştirme komutunu uygular.\nYapılan çizimlerin kaydını yaparak yazıcıdan çıktı alır.\nAntet çiziminde kullanılan komutlarını açıklar.\nKatman oluşturma tekniklerini açıklar.\nÇizim için katmanlar oluşturur."
+        },
+        {
+          "theme": "Üç Boyutlu Çizim Uygulamaları",
+          "hours": "24",
+          "E": "Perspektif çizimi\nYüzey modelleme\nKatı modelleme",
+          "D": "Perspektif çizim çeşitlerini sıralar.\nPerspektifi tanımlar.\nPerspektif çizim yöntemlerini sıralar.\nPerspektif çizim aşamalarını sıralar.\nYüzey modelleme komutlarını uygular.\nÇizim alanını tatbik eder.\nYüzey modelleme şeklini çizer.\nParalel perspektifi çizer.\nOluşturulan çizimi kayıt eder ve yazıcıdan çıktı alır.\nÜç boyutlu modellemeyi açıklar.\nÜç boyutlu modelleme komutları sıralar.\nÜç boyutlu modelleme komut uygulamalarını sıralar."
+        },
+        {
+          "theme": "Sıhhi Tesisat Vitrifiye / Armatür Montaj Resimleri",
+          "hours": "24",
+          "E": "Sıhhi tesisat vitrifiye / armatür sembolleri\nLavabo montaj resimleri\nEviye montaj resimleri\nHela taşı / Rezervuar montaj resimleri\nKlozet / Rezervuar / Ara musluk montaj resimleri\nPisuar montaj resmi\nDuş teknesi / Batarya montaj resmi\nKüvet / Batarya montaj resmi\nJakuzi / Batarya montaj resmi\nBide montaj resmi",
+          "D": "Sıhhi tesisat projelerinde kullanılan şablonlar sıralar.\nSıhhi tesisat vitrifiye malzemelerinin sembollerle gösterilmesini açıklar\nSıhhi tesisat projelerinde kullanılan armatürlerin sembollerle gösterilmesini açıklar.\nSıhhi tesisat projelerinde kullanılan açma-kapama ve kontrol elemanlarının sembollerinin gösterilmesini açıklar.\nSıhhi tesisat projelerinde kullanılan vitrifiye malzemelerinin sembollerin çizimini yapar.\nSıhhi tesisat projelerinde kullanılan armatürlerin sembollerin çizimini yapar.\nSıhhi tesisat projelerinde kullanılan açma-kapama ve kontrol elemanlarının sembollerinin çizer.\nLavaboların montaj resimlerini açıklar.\nEtajer ve aynalar montaj resimlerini açıklar.\nKüçük ölçülü lavabolar montaj resimlerini açıklar.\nYarım ayak lavabolar montaj resimlerini açıklar.\nTam ayak lavabolar montaj resimlerini açıklar."
+        },
+        {
+          "theme": "Sıhhi Tesisat Elemanlarının Montaj Resimleri",
+          "hours": "12",
+          "E": "Sıhhi tesisat elemanlarının sembolleri\nHidrofor – su deposu montaj resmi\nSıcak su hazırlama cihazlarının montaj resimleri",
+          "D": "Sıhhi tesisat sembolleri ve anlamlarını açıklar.\nSıhhi tesisat detay resimleri ve anlamlarını açıklar.\nSıhhi tesisat sembolleri çizer.\nSıhhi tesisat elamanlarının sembollerini plan ve şemada çizer.\nSu deposu montaj resmini açıklar.\nHidrofor montaj resmini açıklar.\nSu yumuşatma cihazı montajını açıklar.\nSu deposu montaj resimlerini çizer.\nHidrofor montaj resimlerini çizer.\nSu tasfiye cihazlarının resimlerini çizer.\nTermosifon montaj resmini açıklar.\nŞofben montaj resmini açıklar."
+        },
+        {
+          "theme": "Isıtma Tesisatı Montaj Resimleri",
+          "hours": "16",
+          "E": "Isıtma tesisatlarında kullanılan semboller\nIsıtıcı montaj resimleri\nKombi montaj resmi\nKazan montaj resmi\nGenleşme deposu montaj resimleri",
+          "D": "Isıtma tesisatı sembollerinin çizimini açıklar.\nIsıtma tesisatı cihazlarının plan ve şema görünüşlerinin çizimini açıklar.\nIsıtma tesisatında kullanılan malzeme ve açma - kapama elamanlarının plan ve şema görünüşlerinin çizimini açıklar.\nIsıtma tesisat malzemelerinin sembol ve şema resimlerini çizer.\nIsıtma tesisatı cihazlarının sembol ve şema resimlerini çizer.\nBoru tip ısıtıcı montaj resmi çizmeyi açıklar.\nDöküm radyatör ısıtıcı montaj resmi çizmeyi açıklar.\nÇelik radyatör ısıtıcı montaj resmi çizmeyi açıklar.\nPanel radyatör ısıtıcı montaj resmi çizmeyi açıklar.\nIsı dönüştürücülerin çizimini açıklar.\nEşanjör çizimlerini açıklar.\nBoyler çizimlerini açıklar."
+        },
+        {
+          "theme": "Doğalgaz Tesisatı Montaj ve Detay Resimleri",
+          "hours": "20",
+          "E": "Gaz projelerinde kullanılan semboller\nGazın binaya alınması detay resimleri\nRegülatör ve sayaçların montaj resimleri\nKazan dairesi gaz tesisatı resmi\nGaz tüketim cihazlarının ölçekli montaj resimleri\nHavalandırma detay resimleri\nBaca ve atık gaz kanalları detay resimleri",
+          "D": "Borular ve boru geçişlerinin özelliklerini açıklar.\nAçma – kapama, ölçme kontrol ve güvenlik elamanlarının özelliklerini açıklar.\nDoğalgaz tesisatında kullanılan malzemelerin sembollerini çizer.\nDoğalgaz tesisatında kullanılan elemanların sembollerini çizer.\nDoğalgaz tesisatında kullanılan cihazların sembollerini çizer.\nBina bağlantı hattının montajında dikkat edilecek hususları sıralar.\nServis kutusu çeşitlerini ve özelliklerini açıklar.\nGazın binaya alınması çizimlerini çizer.\nGazın binaya alınması detay çizimlerini çizer.\nDuvar tipi servis kutusu ve regülâtörlerin montajında dikkat edilecek hususları sıralar.\nServis kutularına sayaç montajında dikkat edilecek hususları sıralar.\nRegülâtör çizimlerini yapar."
+        }
+      ],
+      "hash": "1b2b9207ff6899bea120c936778cea770f2e20955c14d468fa58045066d32d07",
+      "formDate": "10.07.2025",
+      "grade": "9",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "BİLGİSAYAR DESTEKLİ İKLİMLENDİRME MESLEK RESMİ 9",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/tesisat_mem9.rar",
+      "units": [
+        {
+          "theme": "Bilgisayar Destekli Çizim",
+          "hours": "24",
+          "E": "Programın çizim başlangıç ayarları\nÇizim komutları/ koordinatları\nGeometrik şekiller\nÇizimleri ölçülendirilmesi\nÇizimlere yazı eklenmesi",
+          "D": "Programın çizim başlangıç ayarlarını sıralar.\nÇizim programlarını açıklar.\nÇizime uygun programı açıklar.\nÇizim alanını açıklar.\nÇizim alanının sınırının belirlenmesini açıklar.\nÇizim programını seçer\nProgramı çalıştırır.\nÇizim alanı ayarlarını hazırlar.\nÇizim ekranının kontrol eder.\nÇizim komutları / koordinatlarını açıklar.\nKomut verme şekillerini açıklar.\nKomut satırından komut vermeyi açıklar."
+        },
+        {
+          "theme": "Çizim Uygulamaları",
+          "hours": "24",
+          "E": "Şablon çerçevesi çizimi\nAntet çizimi\nGörünüş çizimi\nFlanş çizimi\nKesit alma",
+          "D": "Şablon çerçeve çizim komutlarını açıklar.\nÇerçeve çizgilerini kalınlaştırma komutlarını açıklar.\nÇizimlerin kayıt edilmesini açıklar\nYazdırma komutunu açıklar\nAraç çubuklarını hazırlar.\nÇizim alanını ayarlamasını yapar.\nÇizim şablonu oluşturur.\nÇizgi özelliklerini değiştirme komutunu uygular.\nYapılan çizimleri kayıt yapar ve yazıcıdan çıktı alır\nAntet çiziminde kullanılan komutlarını açıklar\nKatman oluşturma tekniklerini açıklar.\nÇizim süresini belirler."
+        },
+        {
+          "theme": "Üç Boyutlu Çizim Uygulamaları",
+          "hours": "24",
+          "E": "Perspektif çizimi\nYüzey modelleme\nKatı modelleme",
+          "D": "Perspektif çizim çeşitlerini sıralar.\nPerspektifi tanımlar.\nPerspektif çizim yöntemlerini sıralar.\nPerspektif çizim aşamalarını sıralar\nYüzey modelleme komutlarını uygular\nÇizim alanını uygular\nYüzey modelleme şeklini çizer.\nParalel perspektifi çizer.\nOluşturulan çizimi kayıt ederek yazıcıdan çıktı alır\nÜç boyutlu modellemeyi açıklar.\nÜç boyutlu modelleme komutları sıralar.\nÜç boyutlu modelleme komut uygulamalarını sıralar."
+        },
+        {
+          "theme": "Soğutma Devre Elemanlarının Sembolleri",
+          "hours": "12",
+          "E": "Soğutma ana devre elemanları sembollerini\nSoğutma yardımcı devre elemanları sembolleri\nİklimlendirme sembolleri",
+          "D": "Kompresör sembollerini açıklar.\nKondenser sembollerini açıklar.\nEvaporatör sembollerini açıklar.\nGenleşme sembollerini açıklar.\nKompresör sembollerini çizer.\nKondenser sembollerini çizer.\nEvaporatör sembollerini çizer.\nGenleşme sembollerini çizer.\nSoğutma yardımcı devre elemanlarının sembollerini açıklar.\nSoğutma kontrol elemanlarının sembollerini açıklar.\nSoğutma yardımcı elemanlarının sembollerini çizer.\nSoğutma kontrol elemanlarının sembollerini çizer."
+        },
+        {
+          "theme": "Elektrik Devre Elemanlarının Sembolleri",
+          "hours": "12",
+          "E": "Elektrik tesisat sembolleri\nTermik, röle kapasitör ve rezistans sembolleri\nMotor, arıza lambaları ve terminal sembolleri\nElektriksel ölçme, kontrol ve ayar cihazları sembolleri\nKompresörlere yol verme şemaları",
+          "D": "Çizim yaparken izlenecek kuralları sıralar.\nElektrik tesisat sembollerini açıklar.\nÇizim için gerekli donanımı seçerek hazırlar.\nElektrik tesisat sembollerini çizer.\nTermik sembollerini açıklar.\nRöle sembollerini açıklar.\nKapasitör sembollerini açıklar.\nDirenç sembollerini açıklar.\nRezistans sembollerini açıklar.\nTermik sembollerini çizer.\nRöle sembollerini çizer.\nKapasitör sembollerini çizer."
+        },
+        {
+          "theme": "Klima Cihazlarının Soğutma Devre Şemaları",
+          "hours": "24",
+          "E": "Pencere tipi klima soğutma devre şeması\nSplit klima soğutma devre şemaları\nSalon tipi klima soğutma devre şemaları",
+          "D": "Pencere tipi klima soğutma devre şemasını açıklar.\nPencere tipi ısı pompalı klima soğutma devre şemasını açıklar.\nPencere tipi klima soğutma devre şemasını çizer.\nPencere tipi ısı pompalı klima soğutma devre şemasını çizer.\nSplit klima soğutma devre şemalarını açıklar.\nÇoklu ısı pompalı tip split klima soğutma devre şemalarını açıklar.\nİnverter kontrollü split klima soğutma devre şemalarını açıklar.\nSplit klima soğutma devresi şemalarını çizer.\nÇoklu ısı pompalı split klima soğutma devre şemalarını çizer.\nİnverter kontrollü split klima soğutma devre şemalarını çizer.\nSalon tipi split klima soğutma devre şemalarını açıklar.\nAsma tavan tipi split klima soğutma devre şemalarını açıklar."
+        },
+        {
+          "theme": "Klima Cihazlarının Elektrik Devre Şemaları",
+          "hours": "24",
+          "E": "Pencere tipi klima soğutma elektrik devre şeması\nSplit klima elektrik devre şemaları\nSalon tipi klima elektrik devre şemaları",
+          "D": "Pencere tipi klima soğutma elektrik devre şemasını açıklar.\nPencere tipi ısı pompalı klima soğutma elektrik devre şemasını açıklar.\nPencere tipi klima soğutma elektrik devre şeması çizer.\nPencere tipi ısı pompalı klima soğutma elektrik devre şeması çizer.\nSplit klima elektrik ve kumanda devresini açıklar.\nSplit klima iç ünite güç ve kumanda devresini açıklar.\nSplit klima dış ünite güç ve kumanda devresini açıklar.\nIsı pompalı tip split klima kumanda ve bağlantı devresini açıklar.\nIsı pompalı split klima dış ünite bağlantı devresini açıklar.\nIsı pompalı split klima iç ünite bağlantı devresini açıklar.\nSplit klima elektrik ve kumanda devresini çizer.\nSplit klima iç ünite güç ve kumanda devresini çizer."
+        }
+      ],
+      "hash": "74ab736243a1710f4b2c0485ccfd5f61b67fb1053d682b625226ce6fc6811cac",
+      "formDate": "10.07.2025",
+      "grade": "9",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "DOĞALGAZ ALT YAPIM VE İŞLETMEDERSİ 9",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/tesisat_mem9.rar",
+      "units": [
+        {
+          "theme": "Doğalgaz alt yapım ve işletme donanımları",
+          "hours": "16",
+          "E": "Doğal kaynakların tüketiminde tasarruf\nİşe ait kalite gereklilikler\nİş organizasyonu\nÇevre ve güvenlik önlemleri",
+          "D": "Doğal kaynakların daha az kullanılması için planlama yapması sağlanır.\nDoğal kaynakların daha verimli kullanılması için planlama yapması sağlanır.\nYapılan çalışmaların kalitesini denetim altında tutar.\nProseslerde saptanan hata ve arızaları engelleme çalışmalarını açkılar.\nİş için gerekli olan malzemelerin daha verimli bir şekilde kullanması sağlanır.\nHata ve arıza gidermeyle ilgili temel uygulama ve yöntemlerini yapar.\nİşlem formlarında yer alan talimatlara ve planlara göre kalite gerekliliklerini açıklar.\nMakine, alet ve donanımları çalışma talimatlarına uyulması sağlanır.\nMakine, alet ve donanımları kalite gerekliliklerine uyulması sağlanır..\nMakine, alet ve donanımı amacına uygun kullanır.\nMakine, alet ve donanımları gerekliliklerine uygun kullanır.\nÇalışma alanının özelliklerine göre hangi makinenin çalıştırılacağını bilir."
+        },
+        {
+          "theme": "Boru kanalı açma ve hafriyat işlemleri",
+          "hours": "32",
+          "E": "İşe başlama, ruhsat ve personel çalışma sertifikalarının takibi\nBoru kanalı açma ve hafriyat işlemleri",
+          "D": "İşe başlama, ruhsat ve personel çalışma sertifikalarının takibinin nasıl yapılacağın açıklar.\nDiğer altyapı kuruluşlarından tesisatlarına ilişkin haritalardan riskleri tespit eder.\nDiğer altyapılar ile mesafe ve güzergahları teknik şartnameler kapsamında belirler.\nİşe başlama, ruhsat, personel çalışma sertifikalarını ve haritaların takibini yapar.\nKanalın açılacağı güzergahı belirler.\nMevcut altyapının durumunu incelemek için açılan deneme çukurunda karşılaşılaşılan altyapı elemanlarını tanır.\nSonradan geri dolguda kullanılabilecek uygun malzemeyi bilir.\nBelirlenen güzergah doğrultusunda kanal açma işlemini yapar.\nKanal açma işlemi sonrasında oluşan hafriyat işlerini yapar."
+        },
+        {
+          "theme": "Borulama, kaynak ,dolgu , test ve devreye alma işlemleri",
+          "hours": "32",
+          "E": "Borulama ve kaynak işlemleri\nGeri dolgu işlemleri\nTest ve devreye alma işlemleri",
+          "D": "Hazırlana kaynak prosedürünü açıklar.\nKaynak ekipman ve malzemesinin standartlara uygunluğunu açıklar.\nBoru yüzeylerinin deformasyona uğramaması için gerekli olan önlemleri açıklar.\nDoğalgaz çelik borularına nasıl kaynak yapılacağını açıklar.\nElektrofüzyon kaynak işleminin ilgili standartları açıklar.\nDoğalgaz polietilen borularına nasıl kaynak yapılacağını açıklar..\nDoğalgaz çelik borularına kaynak yapar.\nDoğalgaz polietilen borularına kaynak yapar.\nHaritalarda kullanılacak verileri açıklar.\nDolgu öncesi diğer altyapıların onarımı hakkında bilgi verir.\nBoru üzerine, projesinde ve şartnamesinde belirtilen derinlikte uygun dolgu malzemelerini sıralar.\nHat üzerine, proje ve şartnamesine uygun ikaz bandı serileceğini açıklar."
+        },
+        {
+          "theme": "Doğalgaz işletme ve bakım işlemleri",
+          "hours": "32",
+          "E": "Doğalgaz ihbarlarına müdahale etme\nDevreye alma işlemleri\nEkipmanların bakımı",
+          "D": "Doğalgaz ihbarlarına nasıl müdahale edileceğini açıklar.\nDoğalgaz ile ilgili riskleri tarif eder.\nDoğal gazın özelikleri, yanma ve patlama bilgisini tarif eder.\nİhbar mahallinde inceleme yapmayı tarif eder.\nGaz ölçüm cihazlarını kullanmayı tarif eder.\nArızaları gidermeyi tarif eder.\nGaz ölçüm cihazlarını kullanarak kaçak arama işlemi yapar.\nArızaları uygun alet ve ekipman kullanarak giderir\nDevreye alma işlemlerini açıklar.\nAlt yapı ve üst yapı ekipmanlarının devreye almaya uygunluğunu kontrol etmeyi açıklar.\nİş planında belirtilen işlem sırasına uymayı tarif eder.\nDevreye alma işlemlerini yapar."
+        },
+        {
+          "theme": "Doğalgaz sayaç sökme takma işlemleri",
+          "hours": "32",
+          "E": "Diyaframlı doğalgaz sayacı sökme ve takma\nEndüstriyel doğalgaz sayacı sökme ve takma\nEndüstriyel doğalgaz sayaç aksesuarları montaj yapma",
+          "D": "Diyaframlı doğalgaz sayacının çalışma şeklini açıklar.\nTakma işleminde kullanacağı ekipmanların iş emrine göre hazırlanma sürecini açıklar.\nStatik elektriğe karşı, alacağı önlemleri tarif eder.\nDiyaframlı doğalgaz montajı ve demontajının nasıl yapıldığını açıklar.\nSayaçların bağlantı sızdırmazlıklarının kontrolünü tarif eder. .\nDiyaframlı doğalgaz sayacının montajını yapar.\nSayaçların bağlantıları sızdırmazlıklarının kontrolünü yapar.\nDiyaframlı doğalgaz sayacının demontajını yapar.\nEndüstriyel doğalgaz sayacının çalışma şeklini açıklar.\nEndüstriyel doğalgaz sayacının montaj ve demontajını nasıl yapıldığını açıklar.\nSayaçların bağlantıları sızdırmazlıklarının kontrolünü tarif eder.\nEndüstriyel doğalgaz sayacının montajını yapar."
+        }
+      ],
+      "hash": "faf583a9cc25edff72801aa560a158a7586a799a80bd6844b6b3891fb30677bb",
+      "formDate": "10.07.2025",
+      "grade": "9",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "ENDÜSTRİYEL KAZANLARDERSİ 9",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/tesisat_mem9.rar",
+      "units": [
+        {
+          "theme": "Endüstriyel Kazanlar Donanımları",
+          "hours": "72",
+          "E": "İş sağlığı ve güvenlik tedbirleri ve kişisel koruyucu donanımları\nTehlike durumları ve acil durum prosedürleri\nDoğal kaynakların tüketiminde tasarruf\nİşe ait kalite gereklilikleri\norganizasyonu\nÇevre ve güvenlik önlemleri",
+          "D": "Çalışma esnasında iş sağlığı ve güvenlik tedbirlerini sıralar.\nÇalışma esnasında iş sağlığı ve koruyucu donanımları sıralar.\nÜretim sürecinde kişisel koruyucu donanımların önemini açıklar.\nÇalışma esnasında iş sağlığı ve güvenlik tedbirlerini alır.\nÇalışma esnasında iş sağlığı ve koruyucu donanım tedbirlerini alır.\nÜretim sürecinde kişisel koruyucu donanımları kullanır.\nYaptığı işle ilgili tehlike ve riskleri açıklar.\nYangın çıkması anında ilk müdahaleyi açıklar.\nDeprem anında ilk yapılması gerekenleri açıklar.\nYaptığı işle ilgili tehlike ve riskleri değerlendirmesi yapar.\nYangın çıkması anında ilk müdahaleyi sağlar.\nDeprem anında ilk yapılması gerekenleri uygular."
+        },
+        {
+          "theme": "Kızgın Yağ Kazanı Çalışma Öncesi Ayarları",
+          "hours": "72",
+          "E": "Kazanın çalışma ayarını yapma\nÇalışma öncesi kazan emniyeti ve kontrollerini yapma\nYakıcı ayarlarını ve kontrollerini yapma",
+          "D": "Sıcaklık talebine göre kazan ayar değerlerini açıklar.\nSıcaklık kontrol cihazının önemini açıklar.\nSıcaklık talebine göre kazan ayar değerlerini sıcaklık kontrol cihazından kontrolünü sağlar.\nSıcaklık talebine göre kazan ayar değerlerini, sıcaklık kontrol cihazından kontrol sonuçlarını kaydeder.\nTesisattaki yağ seviyesini kontrol yöntemini açıklar.\nGenleşme tankı kontrol yöntemini açıklar.\nYağ çalışma sıcaklık ayarı kazan etiketine göre kontrol yönteminin önemini açıklar.\nTesisattaki yağ seviyesini kontrol eder.\nGenleşme tankı kontrolünü yapar.\nYağ çalışma sıcaklık ayarı kazan etiketine göre kontrolünü sağlar.\nYakıtın uygun bir şekilde brülöre ulaştığını açıklar.\nYakıtın uygun seviyede olup-olmadığı kontrol yöntemini açıklar."
+        },
+        {
+          "theme": "Kızgın Yağ Kazanı Çalıştırma",
+          "hours": "56",
+          "E": "Yakıcıyı ateşleme ve kazan sıcaklığını yükseltme\nKazanın normal ve sürekli çalışmasını temin etme\nKazanı durdurma ve kapatma işlemlerini yapma",
+          "D": "Brülör ateşleme kumanda panosunu açıklar.\nBrülör ateşleme yöntemini açıklar.\nBrülör ateşlemesi işlemini yapar.\nBrülör ateşleme sonrası çalışma şeklini kontrol eder.\nTermometre ve termostaları açıklar.\nKazan giriş-çıkış sıcaklıkları kontrolünü açıklar.\nKazan giriş-çıkış sıcaklıkları kontrol eder.\nKazan giriş-çıkış sıcaklık kontrol sonuçlarını kaydeder.\nBrülör kapatma işlemini sıralar.\nYakıt hatları kapatma işlemini açıklar.\nElektrik enerjisi kapatma işlemini açıklar.\nBrülör kapatma işlemini yapar."
+        },
+        {
+          "theme": "Buhar Kazanı Çalışma Öncesi Ayarları",
+          "hours": "32",
+          "E": "Kazanın çalışma ayarını yapma\nÇalışma öncesi kazan emniyeti ve kontrollerini yapma\nYakıcı ayarlarını ve kontrollerini yapma",
+          "D": "Buhar talebine göre basınç kontrol değerlerini bilir.\nBasınç ayarı yöntemini açıklar.\nBuhar talebine göre basınç değerleri kontrol eder.\nBasınç ayarı yapar.\nMaksimum işletme basıncını açıklar.\nMaksimum işletme basıncının\nMaksimum işletme basıncı kontrol eder.\nMaksimum işletme basıncı kontrol sonucunu kaydeder.\nYakıtın uygun bir şekilde brülöre ulaştığı kontrol sırasını açıklar.\nYakıtın uygun seviyede olup-olmadığını açıklar.\nYakıtın uygun bir şekilde brülöre ulaştığı kontrolünü sağlar.\nYakıtın uygun seviyede olup-olmadığı kontrol eder."
+        },
+        {
+          "theme": "Buhar Kazanı Çalıştırma",
+          "hours": "24",
+          "E": "Yakıcıyı ateşleme ve kazan sıcaklığını yükseltme\nKazanın normal ve sürekli çalışmasını temin etme\nKazanı durdurma ve kapatma işlemlerini yapma",
+          "D": "Brülör ateşlemesi ateşleme elemanlarını açıklar.\nBrülör ateşleme işlemini açıklar.\nBrülör ateşleme işlemini yapar.\nBrülörü ateşledikten sonra çalışma durumunu izler.\nBrülörün yakıt tüketim miktarını takip yöntemini açıklar.\nBrülörün yakıt tüketim miktarı göstergelerden kontrol yöntemini açıklar.\nBrülörün yakıt tüketim miktarı göstergelerden kontrol işlemini yapar.\nBrülörün yakıt tüketim miktarlarını gösterge değerlerini kayıt eder.\nBrülörü devreden çıkarılma işlemini açıklar.\nYakıt hatlarının kapatılma işlemini sıralar.\nElektrik enerjisinin devreden çıkarılma yöntemini açıklar.\nBrülörü devreden çıkartma işlemini yapar."
+        },
+        {
+          "theme": "Acil Durumlarda Müdahale, Temizlik ve Bakım İşlemleri",
+          "hours": "32",
+          "E": "Kazanı hızlı ve güvenli bir şekilde devre dışı bırakma\nFaal olan kazanla ilgili temizlik ve bakımları yapma",
+          "D": "Acil kapatma butonunun görevlerini açıklar.\nAcil kapatma butonuna hangi şartlarda basma gerekliliğini açıklar.\nAcil durumlarda acil kapatma butonuna basarak kazana müdahale eder.\nAcil kapatma durumu nedenlerini raporlar.\nKazanın dış yüzey temizlik gerekliliği açıklar.\nEkipmanın temizlik gerekliliği açıklar.\nKazanın dış yüzey temizlik işlemini yapar.\nEkipmanın yüzey temizlik işlemini yapar."
+        }
+      ],
+      "hash": "0384b5f685154912c18c86964239c1ee4b171bc0aec8b6b8ccb61397a5e4e389",
+      "formDate": "10.07.2025",
+      "grade": "9",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "FRİGORİFİK ARAÇ VE ARAÇ KLİMALARI 9",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/tesisat_mem9.rar",
+      "units": [
+        {
+          "theme": "Ürün Isı Yüküne Uygun Frigorifik Araç Seçimi",
+          "hours": "12",
+          "E": "Frigorifik araç ısı yükü\nFrigorifik araç/cihaz seçimi",
+          "D": "Frigorifik araç ısı yükünü hesaplamada dikkat edilecek faktörleri sıralar.\nGıdaların frigorifik araçta muhafaza ve taşıma ısılarını kataloglardan seçer.\nSoğuk taşımacılıkta dikkat edilecek hususları sıralar.\nGıdaların soğuk muhafazasını sağlama uygulamasını yapar.\nSoğuk zincir için uygun araç seçimi yapar.\nSoğuk zincir ve frigorifik araçları tanımlar.\nSoğuk taşımacılıkta kullanılan frigorifik araçların özelliklerini açıklar.\nÜrün cinsine uygun frigorifik araç ve cihaz seçimini tanımlar.\nToplam ısı yüküne uygun frigorifik kasa seçimini yapar.\nIsı kazancına uygun soğutma sistemini seçer."
+        },
+        {
+          "theme": "Frigorifik Araç ve Araç Klimasının Montajı",
+          "hours": "24",
+          "E": "Soğutma ve elektrik devre elemanlarının montajı\nSoğutma devresi boru montajı\nVakumlama ve gaz şarjı",
+          "D": "Frigorifik araç ve araç klimasını açıklar.\nFrigorifik araçların soğutma sistemlerini açıklar.\nAraç klima ve frigorifik soğutma sistemi devre elemanlarını açıklar.\nFrigorifik araç ve araç kliması soğutma devre elemanlarının montajını yapar.\nFrigorifik araç ve araç kliması elektrik devre elemanlarının montajını yapar.\nSoğutma devresi boru, hortum ve ara bağlantı parçalarını açıklar.\nFrigorifik araç ve araç klima sistemlerinde boru işçiliğini tanımlar.\nFrigorifik araç ve araç klima sistemlerinde boru montajını açıklar.\nFrigorifik araç ve araç klima boru devresinin montajını yapar.\nSızdırmazlığı sağlar.\nFrigorifik araç ve araç klimalarında vakumlamayı açıklar.\nFrigorifik araç ve araç klimalarında gaz şarjını açıklar."
+        },
+        {
+          "theme": "Frigorifik Araç ve Araç Klimasının Bakımı",
+          "hours": "12",
+          "E": "Bakım sözleşmeleri ve bakım formlarının doldurulması\nFrigorifik araç ve araç klimasının aylık bakımı\nFrigorifik araç ve araç klimasının sezonluk bakımı",
+          "D": "Frigorifik araç ve araç kliması ana sistem elemanlarının bakım sözleşmesini açıklar.\nFrigorifik araç ve araç kliması yardımcı sistem elemanlarının bakım sözleşmesini açıklar.\nBakım formlarının doldurulmasının önemini açıklar.\nFrigorifik araç ve araç kliması ana sistem elemanlarının aylık ve sezonluk bakım formunu doldurur.\nFrigorifik araç ve araç kliması yardımcı sistem elemanlarının aylık ve sezonluk formunu doldurur.\nFrigorifik araç ve araç kliması ana sistem elemanlarının aylık bakım talimatlarını açıklar.\nFrigorifik araç ve araç kliması yardımcı sistem elemanlarının aylık bakım talimatlarını açıklar.\nFrigorifik araç ve araç kliması ana sistem elemanlarının aylık bakımını yapar.\nFrigorifik araç ve araç kliması yardımcı sistem elemanlarının aylık bakımını yapar.\nFrigorifik araç ve araç kliması ana sistem elemanlarının sezonluk bakım talimatlarını açıklar.\nFrigorifik araç ve araç kliması yardımcı sistem elemanlarının sezonluk bakım talimatlarını açıklar.\nFrigorifik araç ve araç kliması ana sistem elemanlarının sezonluk bakımını yapar."
+        },
+        {
+          "theme": "Frigorifik Araç ve Araç Klimasının Arızasının Tespiti ve Giderilmesi",
+          "hours": "24",
+          "E": "Soğutucu akışkan sızıntısından kaynaklanan arızalar\nYağlama yağından kaynaklanan arızalar\nElektromekanik kavramadan kaynaklanan arızalar\nGenleşme valfinden kaynaklanan arızalar\nKompresörden kaynaklanan arızalar\nFrigorifik araç klimasının elektriksel arızaları",
+          "D": "Soğutucu akışkan sızıntılarının nedenlerini açıklar.\nAraçlarda soğutucu akışkan sızıntılarını arama tekniklerini açıklar.\nSoğutucu gazların insan sağlığı üzerine etkilerini açıklar.\nFrigorifik araç ve araç kliması soğutucu akışkan sızıntısını tespit eder.\nFrigorifik araç ve araç kliması soğutucu akışkan sızıntısını giderir.\nYağlama yağından kaynaklanan arızaları açıklar.\nKompresörde yağlamanın önemini açıklar.\nFrigorifik araç ve araç kliması kompresörüne uygun yağ seçimini yapar.\nFrigorifik araç ve araç kliması kompresöründe yağ değişimi yapar.\nElektromanyetik kavramanın çalışma prensibini açıklar.\nElektromanyetik kavramanın arızalarını açıklar.\nFrigorifik araç ve araç kliması kompresörü manyetik kavramanın arızasını belirler."
+        }
+      ],
+      "hash": "47b49b52cb4a00f3faa8710ca8a101bba87a8aad79755252ab3ed1fdc9b902c7",
+      "formDate": "10.07.2025",
+      "grade": "9",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "GAZ YAKICI CİHAZLAR 9",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/tesisat_mem9.rar",
+      "units": [
+        {
+          "theme": "Yanma İçin Gerekli Havanın Temini",
+          "hours": "24",
+          "E": "Bacaların doğal gaza uygunluğunun kontrolü\nBaca çekiş testinin yapılması\nDış pencere ve duvara fan/menfez montajı\nKanal ile yanma havasının temini",
+          "D": "Bacanın tanımı ve baca çeşitlerini açıklar.\nİyi bir bacada bulunması gereken özellikleri açıklar.\nBrülörün gaz bağlantısının yapılmasını açıklar.\nSon katta bulunan gaz yakıcı cihazların baca bağlantılarını açıklar.\nBaca kesit hesabını açıklar.\nDoğalgaza uygun baca seçer.\nBrülörlerin gaz bağlantılarını yapar.\nGaz yakıcı cihazların baca bağlantılarını yapar.\nBaca kesitini hesaplar.\nBaca gazlarının analizinin yapılmasını açıklar.\nBaca gazı analiz cihazının kullanılmasını açıklar.\nBaca gazı sıcaklığının ölçülmesini açıklar."
+        },
+        {
+          "theme": "Yakıcı Cihazları Devreye Alma",
+          "hours": "24",
+          "E": "Isıtma ve yakıcı cihaz bağlantıları\nDoğal gaz dönüşümü\nSon kontrol ve raporlama",
+          "D": "Yakıcı cihaz su bağlantıları açıklar.\nYakıcı cihaz ısıtma bağlantıları açıklar.\nYakıcı cihaz elektrik bağlantılarını açıklar.\nYakıcı cihaz gaz ve atık gaz bağlantılarını açıklar.\nYakıcı cihaz su bağlantıları yapar.\nYakıcı cihaz ısıtma bağlantıları yapar.\nYakıcı cihaz elektrik bağlantılarını yapar.\nYakıcı cihaz gaz ve atık gaz bağlantılarını yapar.\nYanma olayını açıklar.\nGazları sınıflandırır.\nGaz enjektörleri belirler.\nEnjektörleri seçer."
+        },
+        {
+          "theme": "Doğalgaz Cihaz Kumanda Elemanlarının Montajı",
+          "hours": "24",
+          "E": "Oda ve cihaz termostatlarının montajı\nOtomatik kumanda elemanlarının montajı\nGaz yakıcı cihazların elektriksel bağlantıları",
+          "D": "On-Off oda termostatını açıklar.\nModülasyonlu oda termostatını açıklar.\nDış ortam termostatlarını açıklar.\nKablosuz oda termostatını açıklar.\nİki ve daha çok cihaz bağlanabilen kontrol cihazlarını açıklar.\nTermostat montaj yeri ve montajda dikkat edilecek hususları açıklar.\nTermostat elektriksel bağlantılarını açıklar.\nTermostatın devreye alınmasını açıklar.\nTermostata uygun yer seçimini yapar.\nCihaza uygun termostat seçer.\nCihaz montajını yapar.\nKüresel vana ve filtreleri açıklar."
+        },
+        {
+          "theme": "Kombilerin Bakım ve Onarımı",
+          "hours": "36",
+          "E": "Suyolu devresi bakımı onarımı\nGaz yolu devresi bakım onarımı\nElektrik devresi bakım onarımı\nCihaz kontrolünü yaparak müşteri ve işletme formu doldurulması",
+          "D": "Bacalı kombi çalışma prensibini açıklar.\nHermetik kombi çalışma prensibini açıklar.\nBacalı fanlı kombi çalışma prensibini açıklar.\nKombi su devresi elemanlarını açıklar.\nKombi su devresinde oluşan arızalar ve çözüm yöntemlerini açıklar.\nKombi su ( sıcak su – soğuk su ) grubunun bakımını yapar.\nKombi su ( sıcak su – soğuk su ) grubu ile ilgili arızaları tespit ederek gerekli müdahaleyi yapar.\nKombi çalışma kapasitesinin belirlenmesini açıklar.\nKombi gaz devresinde oluşan arızaları ve çözüm yöntemlerini açıklar.\nKombi atık gaz devresinde oluşan arızaları ve çözüm yöntemlerini açıklar.\nKombi gaz grubunun bakımını yapar.\nKombi atık gaz grubunun bakımını yapar."
+        },
+        {
+          "theme": "Yakıcı Cihazların Bakım ve Onarımı",
+          "hours": "36",
+          "E": "Ocakların bakım / onarımı\nSobaların bakım / onarımı\nGaz yakıtlı brülörlerin bakımı\nGaz yakıtlı kazan bakım / onarımı",
+          "D": "Mutfak ocak tiplerini açıklar.\nFırınları açıklar.\nGaz yolu devre elemanlarını açıklar.\nGaz bağlantısını kontrol kaçağa karşı kontrolünü yapar.\nBrülörleri kapasiteleri ve çalışmasının kontrolünü yapar.\nAteşleme elektrot devresini kontrolünü yapar.\nGaz ayarlarını yapar.\nRadyant sobaların çalışma prensiplerini açıklar.\nKatalitik sobaların çalışma prensiplerini açıklar.\nGaz dönüşümünü ve gaz ayarlarını yapar.\nSoba bakımını yaparak arızalarını giderir.\nAtmosferik brülörleri açıklar."
+        }
+      ],
+      "hash": "e56c75efd98a1e178d965f951e063162f5499633ea90414773693a68bf3f1716",
+      "formDate": "10.07.2025",
+      "grade": "9",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "GÜNEŞ ISIL İŞLEMLERİ 9",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/tesisat_mem9.rar",
+      "units": [
+        {
+          "theme": "Güneş Enerjili Su Isıtma Sistemi Kurulumu",
+          "hours": "36",
+          "E": "Güneş enerjisi sistemi alanı belirleme\nGüneş enerjisi sistemi kurulumu\nGüneş enerjisi toplayıcıları monte eder\nSu ısıtıcı ve depolama tankı montajı yapar",
+          "D": "Güneş enerjisi ile sıcak su hazırlama sistemlerini açıklar.\nGüneş enerjisi ile sıcak su hazırlama sisteminin çeşitlerini sıralar.\nGüneş enerjisi ile sıcak su hazırlamada kullanılan ekipmanları açıklar.\nYer değerlendirmesi yapar.\nSistem tasarım planını çözümler.\nGüneş enerjisi sistem elemanlarını açıklar.\nGüneş kolektörlerini açıklar.\nKolektör çeşitlerini sıralar.\nKolektör yeri ve açısını tespit eder.\nKolektör ve depo ayağı montajını yapar.\nGüneş toplayıcıları açıklar.\nGüneş toplayıcıları montaj kurallarını açıklar."
+        },
+        {
+          "theme": "Güneş Enerjili Borulama Sistemi",
+          "hours": "36",
+          "E": "Güneş enerjisi boru bağlantılarını yapar\nGüneş enerjisi ekipmanları montajını yapar.\nElektrikli kontrol elemanları montajını yapar.",
+          "D": "Güneş enerjili su ısıtma sisteminde kullanılan boruları açıklar.\nGüneş enerjili su ısıtma sisteminde kullanılan boruları sıralar.\nBoru birleştirme yöntemlerini sıralar.\nİşe uygun takım ve aletleri hazırlar.\nBoru çapını ve türünü belirler.\nBoru montajı yapar.\nBoru izolasyonunu yapar.\nMekanik ve sıhhi tesisat teçhizatını açıklar\nPompa konumlarını açıklar.\nPompa montaj kurallarını sıralar.\nGereken tesisat, vana ve diğer birleşenleri belirler.\nVana yerlerini belirler."
+        },
+        {
+          "theme": "Güneş Enerjili ısıtma Sistemi Test ve Sızdırmazlık İşlemleri",
+          "hours": "36",
+          "E": "Güneş enerjili su ısıtma sistemini kontrol eder\nBoru ve tankların sızdırmazlık testini yapar\nGüneş enerjili su ısıtma sistemini devreye alır\nGüneş enerjili su ısıtma sisteminin bakım yapar",
+          "D": "Güneş enerjili su ısıtma sistemi emniyet elemanlarını açıklar.\nSistemin emniyet elemanlarını sıralar.\nEmniyet elemanları montaj kurallarını sıralar.\nMekanik yapıyı gözle inceler.\nElektrik bağlantılarını gözle inceler\nSistem birleşenlerinin uygunluğunu kontrol eder.\nKurulum sistemin emniyet ve sağlamlığını kontrol eder.\nSızdırmazlık test yöntemlerini açıklar.\nSızdırmazlık test kurallarını sıralar.\nİşe uygun takım ve aletleri hazırlar.\nAkışkanı tesisata doldurur.\nStandartlarda belirtilen test süresince ölçüm cihazları gözlemlenir.."
+        }
+      ],
+      "hash": "e57e90acb214d52103a7e937b298eb04b3b6b443b580a1731ac543bfe5a3c5aa",
+      "formDate": "10.07.2025",
+      "grade": "9",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "SIHHİ TESİSAT SERVİS HİZMETLERİ 9",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/tesisat_mem9.rar",
+      "units": [
+        {
+          "theme": "Temiz Su Tesisatı Bakım ve Onarımı",
+          "hours": "24",
+          "E": "Bina temiz su tesisatı bakım öncesi hazırlık\nBina temiz su tesisatı bakımı\nTemiz su tesisatını test etme\nBina atık su tesisatı bakımı",
+          "D": "Bina temiz su tesisatını tanımlar.\nBina temiz su tesisat bölümlerini açıklar.\nTemiz su tesisatında kullanılan ekipmanları açıklar.\nBina temiz su tesisatında arıza tespiti yapmak.\nTesisatın onarım öncesi işlemlerini yapmak.\nOnarım öncesi araç gereç ve ekipman hazırlamak.\nTemiz su tesisatında kullanılan boruların özelliklerini açıklar.\nBina temiz su tesisatında kullanılan boruları sıralar.\nBoruların birleştirme yöntemlerini açıklar.\nTesisat içindeki akışkanı tahliye etmek.\nTesisattan hasarlı kısmı ayırmak.\nTemiz su boruların montaj kurallarını sıralar."
+        },
+        {
+          "theme": "Vitrifiye / Armatür Bakım ve Onarımı",
+          "hours": "24",
+          "E": "Musluk ve bataryaların bakımı\nKlozet rezervuar bakımı ve onarımı\nDuş teknesi ve küvet bakımı\nJakuzi bakım ve onarımı",
+          "D": "Kullanılacak takım ve aletleri sıralar.\nMusluk ve bataryalarının özelliklerini açıklar.\nMusluk ve bataryaların montaj kurallarını sıralar.\nİşe uygun takım ve aletleri hazırlar.\nMusluk / batarya conta ve salmastrasını değiştirir.\nMusluk / batarya montajı yapar.\nKlozet çeşitlerini sıralar.\nRezervuar çeşitlerini sıralar.\nKlozet ve rezervuar montaj kurallarını sıralar.\nKlozet, rezervuar bakımını yapar.\nKlozet rezervuar montajını yapar.\nKlozet rezervuar sızdırmazlık testini yapar."
+        },
+        {
+          "theme": "Sıcak Su Hazırlama Cihazlarının Bakımı",
+          "hours": "24",
+          "E": "Şofben bakımı ve onarımı\nTermosifon bakımı ve onarımı\nBoyler bakımı ve onarımı",
+          "D": "Ev tipi sıcak su hazırlama sistemlerini açıklar.\nEv tipi sıcak su hazırlayıcı cihazları sıralar.\nŞofbeni tanımlar.\nŞofben çeşitlerini sıralar.\nŞofben montaj kurallarını açıklar.\nŞofben açma kapama ve güvenlik elemanlarını açıklar.\nİşe uygun takım ve aletleri hazırlar.\nŞofbenin arıza tespiti yapar.\nŞofben bakımını yapar.\nŞofbenin kaçak testini yapar.\nTermosifonu tanımlar.\nTermosifon çeşitlerini sıralar."
+        },
+        {
+          "theme": "Yangın Tesisatı Bakım ve Onarımı",
+          "hours": "24",
+          "E": "Yangın boru tesisatının bakım ve onarımı\nYangın dolabı bakım narımı\nYangın deposu bakım ve onarımı\nYangın hidroforu bakım ve onarımı",
+          "D": "Yangın tesisatını tanımlar.\nYangın tesisatı çeşitlerini sıralar.\nYangın tesisatları montaj kurallarını sıralar.\nYangın tesisatında boru çeşitlerini sıralar.\nİşe uygun takım ve aletleri hazırlar.\nYangın tesisatı bakım ve onarımını yapar.\nYangın tesisatı sızdırmazlık testini yapar.\nYangın dolabını açıklar.\nYangın dolabı montaj kurallarını sıralar.\nYangın vanası, hortum ve lans bağlantılarını açıklar.\nYangın dolabını bakım ve onarımını yapar.\nYangın dolabı sızdırmazlık testini yapar."
+        },
+        {
+          "theme": "Pompa Bakım ve Onarımı",
+          "hours": "24",
+          "E": "Pompa sökme işlemleri\nPompa bakım ve onarımı\nPompa çalıştırma ve test etme",
+          "D": "Pompa özelliklerini açıklar.\nPompa çeşitlerini sıralar.\nPompa çalışma prensibini açıklar.\nPompa sökme öncesi hazırlık yapar.\nİşe uygun takım ve aletleri hazırlar.\nPompa de montaj işlemi yapar.\nDebi kavramını açıklar.\nBasınç kavramını açıklar.\nPompa verimini açıklar.\nPompa bakım öncesi hazırlık yapar.\nPompa bakımını yapar.\nPompa montajı yapmayı açıklar."
+        },
+        {
+          "theme": "Su Sayacı Sökme ve Takma İşlemleri",
+          "hours": "24",
+          "E": "Su sayacı sökme işlemleri\nSu sayacı montajı",
+          "D": "Su sayacını açıklar.\nSu sayacı çeşitlerini sıralar.\nSu sayacı çalışma prensibini açıklar.\nİşe uygun takım ve aletleri hazırlar.\nSu sayacın sökme işlemini yapar.\nSu sayacın bakımını yapar.\nSu sayacı montaj kurallarını açıklar.\nSu sayacı bağlantı elemanlarını açıklar.\nSu sayacı kullanma talimatlarını açıklar.\nSu sayacı montajını yapar.\nSu sayacı sızdırmazlık testini yapar.\nSu sayacını mühürler."
+        }
+      ],
+      "hash": "8e66206dcd47babe919223f51819271af487c68dc84d90f263632ee836a36c4b",
+      "formDate": "10.07.2025",
+      "grade": "9",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "SOĞUTACILARIN BAKIM VE ONARIMI 9",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/tesisat_mem9.rar",
+      "units": [
+        {
+          "theme": "Tek ve Çift Kapılı Buzdolabının Montajı",
+          "hours": "32",
+          "E": "Soğutma devre elemanlarının montajı\nElektrik devre elemanlarının montajı\nDevreyi azot gazı ile temizleme ve basınç testi\nVakumlama\nSoğutucu akışkan şarjı\nGaz kaçak testi",
+          "D": "Ev tipi soğutucuların soğutma sistemi ve çalışma prensibini açıklar.\nTek ve çift kapılı ev tipi soğutucu devre elemanlarını açıklar.\nSoğutma devre elemanlarının montaja hazırlar.\nEv tipi tek ve çift kapılı buzdolabı soğutma devre elemanları montajını yapar.\nTermiğin yapısını açıklar.\nRölenin yapısını açıklar.\nKapı butonunun yapısını açıklar.\nTermostatın yapısını açıklar.\nKompresör terminal kutusunun görevini açıklar.\nAydınlatma lambası yapısını açıklar.\nElektrik devresi iletken bağlantılarını açıklar.\nElektrik devresi çalışma prensibini açıklar."
+        },
+        {
+          "theme": "No-Frost Buzdolabının Montajı",
+          "hours": "32",
+          "E": "Soğutma devre elemanlarının montajı\nElektrik devre elemanlarının montajı\nDevreyi azot gazı ile temizleme ve basınç testi\nDevreyi vakumlama\nGaz şarjı\nKaçak testi",
+          "D": "No-frost buzdolabının çalışma prensibini açılar.\nNo-frost buzdolabının devre elemanlarını açıklar.\nNo-frost buzdolabının Soğutma devre elemanlarının montaja hazırlar.\nNo-frost buzdolabının soğutma devre elemanları montajını yapar.\nTermiğin yapısını açıklar.\nRölenin yapısını açıklar.\nKapı butonunun yapısını açıklar.\nTermostatın yapısını açıklar.\nKompresör terminal kutusunun görevini açıklar.\nFanın görevini açıklar.\nAydınlatma lambasının yapısını açıklar.\nElektrik devresi iletken bağlantılarını açıklar."
+        }
+      ],
+      "hash": "b5f363fd5c1fbb3d40b4e6a195377ccc7a69ae3cb6d1981dcc595a17aec00d6d",
+      "formDate": "10.07.2025",
+      "grade": "9",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "VANALAR VE POMPALAR 9",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/tesisat_mem9.rar",
+      "units": [
+        {
+          "theme": "VANALAR",
+          "hours": "60",
+          "E": "Elle kumandalı vanalar\nOtomatik kontrol vanaları çalışma prensipleri\nOtomatik kontrol vanaları\nÇek kontrol vanaları\nBoru bağlantıları\nFlanş yüzeyini hazırlama\nFlanş vida bağlantıları\nBağlantı hortumları\nBasınç ayarı",
+          "D": "Vana Çeşitlerini sıralar.\nVanaların görevlerini açıklar.\nElle kumandalı vanaları tanır.\nElle kumandalı vanaları kullanır.\nElle kumandalı vanaların kontrolünü yapar.\nKontrol vanalarını tanır.\nKontrol vanalarının çalışma prensiplerini sıralar.\nKontrol vanalarının çalışma prensiplerini uygular.\nKontrol vanalarını kontrol eder.\nOtomatik kontrol vanalarının çalışma prensiplerini sıralar.\nİşletme talimatlarına göre otomatik kontrol vanaları görevlerini açıklar.\nİşletme talimatlarına göre otomatik kontrol vanaları kullanır."
+        },
+        {
+          "theme": "pompalar",
+          "hours": "48",
+          "E": "Pompalar özellikleri ve çeşitleri\nPompaları çeşitlerini devreye alma",
+          "D": "Pompaların görevini açıklar.\nStandardına uygun olarak kullanılacak pompanın özelliklerini açıklar.\nPompa çeşitlerini sıralar.\nElektrik motorunun görevini açıklar.\nPompada verim, kapasite, basınç ve güç ile ilgili matematiksel hesaplamaları yapar.\nLaboratuar ortamında basit bir santrifüj pompayı devreye alır.\nUygun bir elektrik motorunu seçer.\nİki tane 20 cm lik PVC boru ile 90 0 lik iki dirsek seçer; dirseklerle 90 0 lik bağlantı elde eder.\nAçık uçlu dirseği motorun basma hattına bağlar.\nMotoru yeteri yüksekliğe çıkarır.\nMotorun emme hattına uygun çapta PVC hortum bağlar.\nEnerji hattını bağlar ve pompa enerji düğmesine basar."
+        }
+      ],
+      "hash": "1b9cf71c2c1c6492ff0fdaa43cc6f7b5a87e6ee6416569d1c76e83df6f8e806b",
+      "formDate": "10.07.2025",
+      "grade": "9",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "TESİSAT TEKNOLOJİSİNE GİRİŞ 9",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/tesisat_mem9.rar",
+      "units": [
+        {
+          "theme": "İş Sağlığı ve Güvenliği",
+          "hours": "18",
+          "E": "Çalışma ortamlarında insan sağlığı ve güvenliğini tehdit eden tehlike ve riskler\nÇalışma ortamları güvenlik tedbirleri ve iş kazası hukuki süreçleri\nİş kazası, yangın ve kriz durumlarına karşı tedbir ve önlemler\nÇalışma ortamı iş güvenliği tedbirleri örnek uygulama planı\nYüksekte çalışmalarda alınacak iş güvenliği tedbirleri\nŞantiye, ofis ve atölyelerde iş kazası tehlike avı planı",
+          "D": "İş sağlığı ve güvenliği temel kavramlarını açıklar.\nÇalışanların yasal hak ve sorumluklarını açıklar.\nİş yeri tertip ve çalışma düzeni hakkında açıklama yapar.\nİş kazasını ve kaza sonrası uygulanacak resmi prosedürleri açıklar.\nİş sağlığı ve güvenliği ile ilgili kavramları listeler.\nÇalışma ortamında alınması gereken güvenlik tedbirlerini alır.\nİş kazası sonrası resmi prosedürleri yerine getirir.\nMeslek hastalıklarını açıklar.\nMeslek hastalıklarına karşı alınacak önlemleri sıralar.\nÇalışma ortamında biyolojik ve psikososyal risk etmenlerini açıklar.\nTütün ürünlerinin zararlarını ve pasif etkilerini açıklar.\nMeslek hastalıklarına karşı koruyucu ve önleyici kişisel tedbirleri alır."
+        },
+        {
+          "theme": "Su ve suyun temini",
+          "hours": "18",
+          "E": "Tesisatçılığın tarihçesi\nSu ve insan sağlığı\nSuyun gereksinimi\nSuyun temini",
+          "D": "Tesisatçığın tarihçesini açıklar.\nTesisat sistemini tanımlar.\nSuyun önemini açıklar.\nSuyun insan sağlığı açısından önemini sıralar.\nSuyun gerekliliğini açıklar.\nSuyun kullanım alanlarını açıklar.\nİçme suyu temin ve dağıtım sistemleri yönetmeliğini açıklar.\nSuyu kaynaklarını açıklar."
+        },
+        {
+          "theme": "Tesisat teknolojisi el Aletleri, Araç-Gereç ve Malzemeleri",
+          "hours": "12",
+          "E": "Tesisat işlerinde kullanılan el aletleri\nTesisat işlerinde kullanılan araç-gereç ve malzemeler\nTesisat işlerinde kullanılan malzemelerinin depolanması ve korunması",
+          "D": "Tesisat işlerinde kullanılan araç-gereçler hakkında açıklama yapar.\nTesisat işlerinde kullanılan araç-gereçleri kullanım amacına göre listeler.\nTesisat işlerinde kullanılan araç-gereçlerin kullanım ve bakım kurallarını listeler.\nTesisat işlerinde kullanılan araç-gereçlerle çalışma yapar.\nTesisat işlerinde kullanılan araç-gereçlerin bakımını yapar.\nTesisat işlerinde kullanılan el aletleri ve makineler hakkında açıklama yapar.\nTesisat işlerinde kullanılan el aletlerini ve makineleri kullanım amacına göre listeler.\nTesisat işlerinde kullanılan el aletleri ve makinelerin amacına uygun güvenli bir şekilde kullanım ve koruma kurallarını açıklar.\nTesisat işlerinde kullanılan el aletleri ile çalışma yapar.\nTesisat işlerinde kullanılan el aletlerinin bakımını yapar.\nTesisatçılıkta kullanılan malzemeler hakkında bilgi verir.\nTesisatçılıkta kullanılan malzemelerin depolama yerleri ve niteliklerini açıklar."
+        },
+        {
+          "theme": "Tesisat işlemleri Çalışma Planı",
+          "hours": "12",
+          "E": "Tesisat teknolojisi çalışma planı parametreleri\nTesisat işleri temel faaliyetleri\nTesisat işlemleri örnek çalışma planı",
+          "D": "Tesisat işlemleri faaliyetleri ile ilgili çalışma planı parametrelerini açıklar.\nTesisat işlemlerine ait çalışma planı hazırlanmasında dikkat edilecek hususları listeler.\nTesisat işlemleri çalışma planında imalat ve zamanlama parametrelerini kullanır.\nTesisat işlemleri ait imalat miktarları ile ilgili hesaplamaları yapar.\nYapıların kuruluş amaçlarını açıklar.\nYapıların kullanım alanları hakkında bilgi verir.\nTesisat işleri ve atölyelerin temel yönetim ve koordinasyonu sağlayan birimleri açıklar.\nTesisat işleri ve yönetimi organizasyon şemasında yer alan teknik elemanların görev ve sorumluluklarını listeler.\nTesisat işlemlerinde yürütülen temel faaliyetleri planlar.\nTesisat işlemlerinde planlanlama temel faaliyetleri yürütür.\nÖrnek tesisat projesi hakkında açıklamalar yapar.\nÖrnek tesisat projesi hakkında ait tesisat işlemlerine ait tesisat montaj süreleri hakkında açıklamalar yapar."
+        },
+        {
+          "theme": "Tesisat çalışma alanları ve AtölyeTertip Düzeni",
+          "hours": "12",
+          "E": "Tesisat işlemleri çalışma alanları ve atölyelerin tertip düzeni\nTesisat çalışma alanları ve atölye hijyen (sanitasyon) planı",
+          "D": "Tesisat işlemleri çalışma alanları tertip ve düzeni ile ilgili açıklamalar yapar.\nTesisat işlemleri çalışma alanları ve atölyelerinin tertip ve düzeni ile ilgili açıklamalar yapar.\nTesisat işlemleri çalışma alanları ve atölye tertip düzeninde dikkat edilecek hususları listeler.\nAraç ve gereçlerin kullanım sonrası bakımı hakkında bilgi verir.\nİşyerlerinde verimli çalışma ve emniyet tedbirleri açısından tertip ve düzenin önemini açıklar\nÇalışma tezgâh ve takımları ile ilgili tertip düzeni sağlar.\nTesisat işlemleri çalışma alanları ve atölyede kullanılan yüzeylerinin dezenfeksiyonu hakkında açıklamalar yapar.\nTemizlik ve dezenfeksiyon için uygulama şekli hakkında bilgi verir.\nOrtak kullanılan ekipmanların hijyen koşulları hakkında açıklama yapar.\nKişisel ekipmanların hijyen şartları ve tedbirlerini sıralar.\nTesisat işlemleri çalışma alanları ve atölyelerde hijyen tedbirlerini alır.\nTesisat işlemleri çalışma alanları ve atölyelerde iş yeri hijyen (sanitasyon) planı hazırlar."
+        }
+      ],
+      "hash": "e7cd5a4c16009562a1d5e2dad159f8cdcf05576b734a92de930eae62e13460da",
+      "formDate": "10.07.2025",
+      "grade": "9",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    }
+  ]
+}

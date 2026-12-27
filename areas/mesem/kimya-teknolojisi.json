@@ -1,0 +1,1078 @@
+{
+  "schema": 1,
+  "version": 1,
+  "area": "Kimya Teknolojisi",
+  "courses": [
+    {
+      "name": "TEMEL KİMYA 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/kimya_mem9.rar",
+      "units": [
+        {
+          "theme": "Mesleki Sayısal Beceriler",
+          "hours": "36",
+          "E": "Kesirli, Ondalıklı, Üslü ve Köklü sayılarla işlemler\nAnlamlı sayılarla işlemler\nOran ve orantı\nBir bilinmeyenli denklemler\nBasit logaritma işlemleri\nGrafik çizme, yorumlama ve eğim hesaplama",
+          "D": "Ondalıklı sayılarla ilgili işlemleri açıklar.\nKesirli sayılarla ilgili işlemleri açıklar.\nÜslü sayılarla ilgili işlemleri açıklar.\nKöklü sayılarla ilgili işlemleri açıklar.\nKesirli sayılarla dört işlem yapar.\nOndalık sayılarla dört işlem yapar.\nÜslü sayılarla dört işlem yapar.\nKöklü sayılarla dört işlem yapar.\nAnlamlı sayıları açıklar.\nOn tabanına göre logaritmayı açıklar.\nSayıları anlamlı hale getirir.\nLogaritma cetveli ile işlem yapar."
+        },
+        {
+          "theme": "Kalibrasyon Doğrulaması",
+          "hours": "14",
+          "E": "Kalibrasyon Doğrulaması İşlemi\nReferans Değerden Sapma",
+          "D": "Kalibrasyon, izlenebilirlik ve doğrulamanın tanımını açıklar.\nKalibrasyon doğrulamasının amacını açıklar.\nKalibrasyon doğrulamasında kullanılacak kalibratörleri/standart maddeleri/ standart malzemeleri açıklar.\nKalibrasyon doğrulaması için uygun koşulları açıklar.\nKalibrasyon doğrulamasının işlem basamaklarını açıklar.\nCihazın kalibrasyon periyodunu kontrol eder.\nKalibrasyon tarihi gelen cihazı bildirir.\nCihaz için uygun kalibratörü/standart maddeyi/standart malzemeyi seçer.\nKalibrasyon doğrulaması için şartları düzenler.\nCihazda kalibrasyon doğrulamasını yapar.\nRaporunu hazırlar.\nGrafik çizme, eğim hesabı ile ilgili işlem basamaklarını açıklar."
+        },
+        {
+          "theme": "Kütle Ölçümü",
+          "hours": "14",
+          "E": "Kütle ve Ağırlık\nHassas Terazide Tartım\nNet Kütle Miktarı",
+          "D": "Kütleyi ve ağırlığı açıklar.\nKütle birimlerini sıralar\nKütle birimlerini birbirine dönüştürülmesini açıklar.\nUluslararası birim sistemlerini açıklar.\nUluslararası birim sistemlerini birbirine dönüştürür.\nKütle birimlerini birbirine dönüştürür.\nKütle birim dönüştürme problemleri çözer.\nRaporunu hazırlar.\nTartım ile ilgili bilgileri açıklar.\nTartım kaplarının özelliklerini sıralar.\nTartım cihazlarını açıklar.\nHassas terazide tartma işleminin işlem basamaklarını sıralar."
+        },
+        {
+          "theme": "Hacim Ölçümü",
+          "hours": "36",
+          "E": "Sıvılarda Hacim Ölçümü\nKatılarda Hacim Ölçümü",
+          "D": "Uluslar arası hacim birimlerini açıklar.\nUluslar arası hacim birimlerini birbirine dönüştürmeyi açıklar.\nPipet çeşitlerini sıralar.\nPipet ile hacim ölçmeyi açıklar.\nMezür ile hacim ölçmeyi açıklar.\nBüret ile hacim ölçmeyi açıklar.\nDispenser çeşitlerini sıralar.\nDispenser ile hacim ölçmeyi açıklar.\nPipet ile hacim ölçümü yapar.\nMezür ile hacim ölçümü yapar.\nBüret ile hacim ölçümü yapar.\nDispenser ile hacim ölçümü yapar."
+        },
+        {
+          "theme": "Yoğunluk ve Viskozite",
+          "hours": "36",
+          "E": "Katılarda Yoğunluk Hesabı\nSıvılarda Yoğunluk Ölçümü\nSıvılarda Yüzey Gerilimi\nSıvılarda Viskozite",
+          "D": "Yoğunluğu (özkütleyi) açıklar.\nYoğunluk birimleri ve dönüştürülmesini açıklar.\nKatılarda yoğunluk ölçümünü açıklar.\nBoyutları ölçülebilen katı maddelerde yoğunluk ölçümünü açıklar.\nBoyutları ölçülemeyen katı maddelerde yoğunluk ölçümünü açıklar.\nYoğunluk birimlerini birbirine dönüşümünü yapar.\nBoyutları ölçülebilen veya ölçülemeyen katı maddelerin kütlesini ve hacmini ölçer.\nYoğunluğunu hesaplar.\nRaporunu hazırlar.\nDansimetre ile yoğunluk ölçmeyi açıklar.\nBomemetre ile bome derecesini ölçmeyi açıklar.\nAlkolimetre ile ölçmeyi açıklar."
+        },
+        {
+          "theme": "Elementler ve Bileşikler",
+          "hours": "70",
+          "E": "Atom kavramının tarihsel gelişimi\nAtom ve yapısı\nElementlerin özellikleri\nPeriyodik sistemin tarihçesi\nPeriyodik özellikler\nBileşiklerin özellikleri\nGüçlü ve zayıf etkileşimler\nBileşikleri isimlendirme",
+          "D": "Dalton atom modelini açıklar.\nThomson atom modelini açıklar.\nRutherford atom modelini açıklar.\nBohr atom modelini açıklar.\nModern atom modelini açıklar.\nDalton atom modeli ile Bohr atom modelini karşılaştıran sunum hazırlar.\nÖnerilen atom modellerinin dayanakları ile ilgili sunum hazırlar.\nAtom modellerinin tarihsel gelişimini grup arkadaşları ile tartışır.\nModern atom modeli ile Bohr atom modelini karşılaştıran sunum hazırlar.\nAtom ve atom altı tanecikleri açıklar.\nKuantum sayılarını açıklar.\nOrbitalleri açıklar."
+        },
+        {
+          "theme": "Heterojen Karışımlar",
+          "hours": "36",
+          "E": "Karışımları sınıflandırma\nSüzme Yöntemi\nÖzkütle Farkından Yararlanarak Ayırma\nÇözünürlük Farkından Yararlanarak Ayırma",
+          "D": "Saf madde ve karışımı açıklar.\nHomojen ve heterojen karışım kavramlarını açıklar.\nEmülsiyon karışımı açıklar.\nSüspansiyon karışımı açıklar.\nAerosol karışımı açıklar.\nKoloidal karışımı açıklar.\nHomojen karışımları sınıflandırır\nHeterojen karışımları sınıflandırır.\nDeneye hazırlık yapar.\nBir behere belirtilen miktarda yemek tuzu alır.\nÜzerine belirtilen miktarda saf su ekler ve karıştırır.\nKarışımı dinlendirip gözlemler."
+        },
+        {
+          "theme": "Homojen Karışımlar",
+          "hours": "38",
+          "E": "Basit Damıtma Yöntemi\nSıvı-Sıvı Ekstraksiyon Yöntemi\nKatı-Sıvı Ekstraksiyon Yöntemi\nKristallendirme Yöntemi\nSüblimleştirme Yöntemi",
+          "D": "Damıtma kavramını açıklar.\nDamıtma yöntemi ile ayırma işleminin kullanıldığı yerleri sıralar.\nBasit damıtma (destilasyon) yöntemi ile ayırma işlemini açıklar.\nAyrımsal damıtma (fraksiyonludestilasyon) yöntemi ile ayırma işlemini açıklar.\nAyrımsal damıtma grafiğini açıklar.\nSu buharı ile damıtma yöntemini açıklar.\nVakumlu damıtma yöntemini açıklar.\nDeneye hazırlık yapar.\nDeney düzeneğini kurar.\nSoğutucunun bağlantılarını yapar.\nKMnO4 çözeltisini balona koyar.\nBek alevinde KMnO4 çözeltisini damıtarak sudan ayırır."
+        },
+        {
+          "theme": "Kimyasal Tepkimeler",
+          "hours": "36",
+          "E": "Kimyanın temel kanunları\nMol kavramı ile ilgili hesaplamalar\nKimyasal tepkimeleri sınıflandırma\nKimyasal tepkimeleri yazma ve denkleştirme\nKimyasal tepkimelerle ilgili hesaplamalar",
+          "D": "Kütlenin korunumu kanununu açıklar.\nSabit oranlar kanununu açıklar.\nKatlı oranlar kanununu açıklar.\nDeneye hazırlık yapar.\n100 ml’lik bir erlene 50 ml 6 M HCl asiti alır.\nErlenin ağızına uygun balonun içine bir parça çinko metali koyar.\nBalonu erlenin ağızına takar.\nTerazide tartar ve tartımı kaydeder.\nBalonun içindeki çinko metalini erlendeki asite boşaltır.\nTepkimenin tamamlanmasını bekler.\nTepkime tamamlandıktan sonra tekrar tartım alır ve kaydeder.\nTepkimeden önceki ve sonraki tartımları karşılaştırır."
+        },
+        {
+          "theme": "Çözeltiler",
+          "hours": "98",
+          "E": "Çözelti kavramı\nÇözeltileri sınıflandırma\nKütlece,Hacimce,Kütle/hacimce Çözeltiler\nMolar, molal, normal çözeltiler\nÇözeltileri deriştirme ve seyreltme\nÇözeltilerin muhafazası",
+          "D": "Çözeltiyi tanımlar.\nÇözünme olayını açıklar.\nÇözeltilerin özelliklerini açıklar.\nDeneye hazırlık yapar.\nBir behere bir spatül şeker alır.\nÜzerine 100 ml saf su ilave eder.\nBaget ile birkaç dakika karıştırır.\nOluşan karışımı gözlemler.\nRaporunu hazırlar.\nSeyreltik ve derişik çözeltiyi açıklar.\nÇözelti çeşitlerini açıklar.\nDoymamış, doymuş ve aşırı doymuş çözeltiyi açıklar."
+        },
+        {
+          "theme": "Asitler ve Bazlar",
+          "hours": "36",
+          "E": "Arrhenius ve Bronsted-Lowry asit-baz Tanımları\npH kavramı\nAsitlerin özellikleri\nBazların özellikleri\nÇözeltilerde pH ölçümü\nTampon çözelti hazırlama",
+          "D": "Arrhenius’un asit ve baz tanımını açıklar.\nBronsted- Lowry asit ve baz tanımını açıklar.\nLewis’in asit ve baz tanımını açıklar.\nDeneye hazırlık yapar.\nÜç adet deney tüpüne ayrı ayrı 0,2 M HCl ,0,2 M H2SO4 ,CH3COOH çözeltilerinden belirtilen miktarda alır.\nÜç adet deney tüpüne ayrı ayrı 0,2 M NaOH,0,2 M Ca(OH)2,CH3COONa çözeltilerinden belirtilen miktarda alır.\nMavi ve kırmızı turnusol kağıtlarını kullanarak çözetilerin asit mi yoksa baz mı olduklarını belirler.\nRaporunu hazırlar.\nSuyun iletkenliğini ve otoiyonizasyonunu açıklar.\nSuyun iyonlaşma sabitini açıklar.\nNötral çözelti, iyonlaşma dengesi, pH ve pOH kavramlarını açıklar.\nKuvvetli asit ve bazlardapH ve pOH ile ilgili hesaplamaları açıklar."
+        },
+        {
+          "theme": "Tuzlar ve Oksitler",
+          "hours": "18",
+          "E": "Tuzların Özellikleri\nOksitlerin Özellikleri",
+          "D": "Tuz kavramını açıklar.\nTuzların özelliklerini sıralar.\nAsidik tuzları açıklar.\nBazik tuzları açıklar.\nNötral tuzları açıklar.\nKompleks tuzları açıklar.\nAmfoter tuzları açıklar.\nTuzların elde edilişini açıklar.\nDeneye hazırlık yapar.\nBelirtilen miktarda alüminyum metali tartar.\nBehere alüminyum metalini koyar.\nÜzerine belirtilen miktarda 1,4M KOH çözeltisini ilave eder."
+        }
+      ],
+      "hash": "e8457383747f0a8c9176c04d680d2f763fbb8eec49cd6083c8f65a06f357e169",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "BOYA ÜRETİMİ 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/kimya_mem9.rar",
+      "units": [
+        {
+          "theme": "Boya Ana Hammaddeleri",
+          "hours": "96",
+          "E": "Bağlayıcılar ve Reçineler – Boyar Maddelerin Tarihi\nBağlayıcılar ve Reçineler – Boya Nedir?\nBağlayıcılar ve Reçineler – Boya Çeşitleri\nBağlayıcılar (Reçineler)\nBağlayıcılar ve Reçineler – Boyada Katı Madde Miktarı Tayini (Solid Tayini)\nPigmentler\nPigmentlerin Yağ Absorbsiyonu Tayini\nSolventler\nSolventler (çözücüler) – Solvent Çeşitleri\nSolventlerde Kırılma İndisi Tayini\nBoya Katkı Maddeleri\nDolgular",
+          "D": "Bağlayıcıların görevini açıklar\nBağlayıcıları sınıflandırır.\nPolyester reçineleri açıklar.\nKuruyan yağları açıklar.\nAlkid reçinelerini açıklar.\nSelülozik reçineleri açıklar.\nÜretan reçineleri açıklar.\nVinil reçineleri açıklar.\nAkrilik reçineleri açıklar.\nAmino reçineleri açıklar.\nEpoksi reçineleri ve sertleştiricileri açıklar.\nDiğer organik kaplama reçinelerini açıklar.",
+          "weights": "1,1,2,2,8,2,6,1,1,6,4,4"
+        },
+        {
+          "theme": "Boya Yardımcı Hammaddeleri",
+          "hours": "36",
+          "E": "Dolgu Maddeleri\nHammaddelerde Kalite Kontrol",
+          "D": "Dolguların kullanım amacını açıklar.\nYaygın olarak kullanılan dolguları sınıflandırır.\nBaritin özelliklerini açıklar.\nSentetik Baryum Sülfat (Blanc Fixe) ın özelliklerini açıklar.\nDoğal ve sentetik kalsitin özelliklerini açıklar.\nTebeşir tozunun özelliklerini açıklar.\nDolomitin özelliklerini açıklar.\nTalkın özelliklerini açıklar.\nKaolinin özelliklerini açıklar.\nMikanın özelliklerini açıklar.\nSilika dolguların özelliklerini açıklar.\nDeneye hazırlık yapar."
+        },
+        {
+          "theme": "Boya Üretimine Hazırlık",
+          "hours": "24",
+          "E": "Ham Maddelerin Kalite Kontrolü\nNumune Alma Usulleri\nBoya Ham Maddelerinin Girdi Kalite Kontrolü\nPigmentlerde Renk Kontrolü\nYoğunluk Testi\nAkış Süresinin Ölçümü\nBoya Üretiminde Kullanılan Ekipmanlar\nBoya Üretim ve Dolum Sürecine Etki Eden Parametreler\nBoya Üretim Ekipmanları – Üretim Basamakları\nÜretim Sonrası Boya Kalite Kontrol Testleri\nBoya Üretim Ekipmanları – Performans Testleri\nKimyasal Maddelere Karşı Direnç Testleri",
+          "D": "Dispersiyon kavramını açıklar.\nPigment ve dolguların dispersiyonunu açıklar.\nYüksek devirli karıştırıcıların özelliklerini açıklar.\nBoncuklu, kumlu ve toplu değirmenlerin özelliklerini açıklar.\nÜç silindirlerin özelliklerini açıklar.\nPigment ezme araçlarının özelliklerini açıklar.\nEzme inceliği testinin işlem basamaklarını açıklar.\nTeste hazırlık yapar.\nYeterli miktardaki numuneyi, grindometre üzerindeki kanalın derin yerine dökmeye özen göstererek damlatır.\nEzme taşını dik bir şekilde kaydırır.\nKısa sürede ezilme derecesini grindometreden okur.\nRaporunu hazırlar.",
+          "weights": "2,2,1,1,1,5,4,2,2,11,1,1"
+        },
+        {
+          "theme": "Renk Eşleme İşlemi",
+          "hours": "44",
+          "E": "Boyada Renk – Renk Algısı\nBoyada Renk – Işık Kavramı / Işık ve Pigment\nBoyada Renk – Renk Karışımları / Tamamlayıcı Renkler\nBoyada Renk – Munsell (Münsel) Renk Sistemi\nBoyada Renk – RAL Renk Sistemi / Pantone Renk Sistemi\nLaboratuvar Çalışması – Renk Ölçümleri / Renk Ölçüm Cihazında Ölçümü Etkileyen Faktörler\nBoyada Renk Ayarı – Boya Renginin Ayarlanması / Fabrikada Renkli Boya Üretimi\nBoyada Renk Ayarı – Perakende Satış Noktalarında Boya Renklendirme\nSüzme İşlemi / Dolum İşlemi\nLaboratuvar Çalışması – Boya Sektöründe Kullanılan Ambalaj Çeşitleri / Paketleme Makineleri\nDepolama Güvenliği\nDepolama – Boya Sanayisinde Kullanılan Depo Türleri",
+          "D": "Renk eşleme işlemini açıklar.\nRengin oluşuma mekanizmasını açıklar.\nTayf(spektrum) renklerinin özelliklerini açıklar.\nSoğurmaya(absorbsiyon) bağlı tamamlayıcı renklerin özelliklerini açıklar.\nGirişim renklerinin özelliklerini açıklar.\nRenk kavramını tanımlar.\nMunsel renk sistemini açıklar.\nDoğal renk sistemini açıklar.\nGözle renk ölçümü işlemini açıklar.\nAletsel renk ölçümü yöntemlerini açıklar.\nRenk üzerinde ışığın etkisini açıklar.\nDoğal tayf yansıtma ve emme olayını açıklar.",
+          "weights": "2,2,2,2,3,9,1,9,7,3,4,4"
+        },
+        {
+          "theme": "Süzme ve Ambalajlama",
+          "hours": "24",
+          "E": "Dolum Makinesi\nÜrünü Paketleme ve Sevk Etme",
+          "D": "Süzme işleminin nedenlerini açıklar.\nYüzeysel süzme işlemini açıklar.\nDerinlemesine süzme işlemini açıklar.\nBoya dolum kartındaki bilgileri açıklar.\nDolum makinesinin çalışma prensibini açıklar.\nDolum makinesini hazırlarken dikkat edilecek hususları açıklar.\nÜrün doldurulması sırasında dikkat edilecek hususları açıklar.\nSüzme işlemini yapar.\nDolum kartındaki bilgilere göre dolum makinesi ile boşaltılacak kazan arasındaki bağlantıları yapar.\nDolum kartına göre ambalajı seçer.\nHat temizliği yapar.\nDolum kartına göre etiketleri hazırlar."
+        },
+        {
+          "theme": "Ürünü Depolama",
+          "hours": "20",
+          "E": "Depolama Koşulları\nÜrünün Depolanması",
+          "D": "Boyanın cinsine göre depolama koşullarının önemini açıklar.\nBoyanın cinsine göre depolama koşullarını açıklar.\nBoyanın cinsine göre depolama koşullarını ayarlar.\nÜrünü, üzerindeki etikete göre güneş ışığına maruz bırakmadan depolar.\nBarkod okuyucu (kare barkod) çeşitlerini sınıflandırır.\nBarkod okuyucu özelliklerini açıklar.\nDepolamada barkod kullanmanın önemini açıklar.\nDepolamadan kaynaklanabilecek sorunları açıklar.\nİşleme uygun barkodu seçer.\nSeçilen barkodu depolama işleminde kullanır.\nBarkoda ve talimatlara göre ürünün depolanmasını sağlar.\nHavalandırma sistemini kontrol eder."
+        },
+        {
+          "theme": "Atıklar",
+          "hours": "32",
+          "E": "Atıkların Sınıflandırılması\nAtıkların Etiketlenmesi\nAtık Bilgi Formu\nAtıkların Kayıt Edilmesi\nAtıkların Muhafazası ve Teslimi",
+          "D": "Atık kavramını açıklar.\nAtıkların çevreye verdiği zararları açıklar.\nAtıkların bertaraf edilmesinin önemini açıklar.\nAtık ile ilgili yönetmelikleri açıklar.\nAtıkların kimyasal özelliklerini açıklar.\nAtıkların kimyasal risklerine ait sembollerin anlamlarını açıklar.\nAtıkları “Atık Listesi”ne göre sınıflandırır.\nAtık kaplarını ve özelliklerini açıklar.\nAtık listesine göre atıkları sınıflarına ayırır.\nAtık kaplarını atığın cinsine göre seçer.\nSınıflandırılan atıkların risklerine uygun semboller bulunan etiketleri yapıştırır.\nAtık kaplarının kapaklarını dikkatlice kapatır."
+        },
+        {
+          "theme": "Su Bazlı Boya Üretimi",
+          "hours": "24",
+          "E": "Yaş Boya Üretimi\nYaş Boya Formülasyonları\nYaş Boya – Boya Üretiminde Tehlike Yönetimi\nYaş Boya – Boya Üretiminde Atık Yönetimi\nSu Bazlı Boyalar\nSu Bazlı Astar Boyalar\nSu Bazlı Boya Çeşitleri\nSolvent Bazlı Boya Üretimi – Toz Boya Çeşitleri\nSolvent Bazlı Boya Üretimi – Toz Boya Uygulama Yöntemleri\nSolvent Bazlı Boya Üretimi – Toz Boya Üretim Aşaması",
+          "D": "Su bazlı boyayı açıklar.\nSu bazlı boya çeşitlerini sınıflandırır.\nBoya üretim ekipmanlarını sıralar.\nSu bazlı boyada kullanılan hammaddeleri sıralar.\nSu bazlı boyada kullanılan hammaddelerin kullanım amaçlarını açıklar.\nBoya üretim ekipmanlarının ara bağlantı elemanlarını kontrol eder.\nBoya üretim ekipmanlarını üretime hazırlar.\nSolvent bazlı boyada kullanılan hammaddeleri fiziksel olarak kontrol eder.\nReçetede bulunan hammaddeleri hazırlar.\nSu bazlı boya üretim aşamalarını sıralar.",
+          "weights": "2,2,1,3,3,1,14,1,1,1"
+        },
+        {
+          "theme": "Solvent Bazlı Boya Üretimi",
+          "hours": "24",
+          "E": "Renk Algısı 97 5.2. Laboratuvar Çalışması\nIşık Kavramı 97 Derecelendirme Ölçeği\nIşık ve Pigment 98 5.4. TOZ BOYA ÜRETİMİ\nRenk Karışımları 99 5.4.1. Toz Boyalar\nRenk Ölçüm Cihazında Ölçümü Etkileyen Faktörler 107 6.1. SANAYİ BOYASI ÜRETİMİ\nDeniz ve Konteyner Boyaları\nİnşaat Boyaları\nLaboratuvar Çalışması – Plastik Boyaları / Uçak Boyaları\nSelülozik Boyalar\nSelülozik Tiner ile Sentetik Tiner Arasındaki Farklar\nSüzme İşlemi 123 Derecelendirme Ölçeği\nDolum İşlemi 123 6.3. OTOMOTİV BOYASI ÜRETİMİ",
+          "D": "Solvent bazlı boyayı açıklar.\nSolvent bazlı boya çeşitlerini sınıflandırır.\nBoya üretim ekipmanlarını sıralar.\nSolvent bazlı boyada kullanılan hammaddeleri sıralar.\nSolvent bazlı boyada kullanılan hammaddelerin kullanım amaçlarını açıklar.\nBoya üretim ekipmanlarının ara bağlantı elemanlarını kontrol eder.\nBoya üretim ekipmanlarını üretime hazırlar.\nSolvent bazlı boyada kullanılan hammaddeleri fiziksel olarak kontrol eder.\nReçetede bulunan hammaddeleri hazırlar.\nSolvent bazlı boya üretim aşamalarını sıralar.\nEzme inceliği testini açıklar.\nRenk pasta çeşitlerini açıklar.",
+          "weights": "2,2,1,9,2,1,5,3,3,5,2,2"
+        },
+        {
+          "theme": "Astar Üretimi",
+          "hours": "24",
+          "E": "Su Bazlı Astar Üretimi\nSolvent Bazlı Astar Üretimi",
+          "D": "Astar kavramını açıklar.\nAstar çeşitlerini sıralar.\nSu bazlı astarı açıklar.\nAstar üretim ekipmanlarını sıralar.\nSu bazlı astar üretiminde kullanılan hammaddeleri sıralar.\nSu bazlı astarın üretim aşamalarını açıklar.\nAstar üretim işlemleri için hazırlık yapar.\nHammaddeleri standart operasyon talimatında belirtilen sıra ile tanka yükler.\nSu bazlı astarı üretir.\nÜrettiği boyadan numune alır.\nNumunede ezme inceliği testini yapar.\nEzme uygun değilse eksik hammaddeleri tamamlar."
+        },
+        {
+          "theme": "Genel Sanayi Boyası Üretimi",
+          "hours": "24",
+          "E": "Sanayi Boyası Üretimine Hazırlık\nSanayi Boyası Üretimi",
+          "D": "Sanayi boyasını açıklar.\nSanayi boyası çeşitlerini sıralar.\nSanayi boyası üretiminde kullanılan hammaddelerin özeliklerini sıralar.\nSanayi boya üretiminde kullanılan hammaddelerin kullanım amaçlarını açıklar.\nSanayi boyası üretim ekipmanlarını sıralar.\nBoya üretim ekipmanlarının ara bağlantı elemanlarını kontrol eder.\nBoya üretim ekipmanlarını üretime hazırlar.\nSanayi boya üretiminde kullanılan ham maddeleri fiziksel olarak kontrol eder.\nReçetede bulunan hammaddeleri hazırlar.\nSanayi boyasının üretim aşamalarını açıklar.\nEzme inceliği testini açıklar.\nRenk pasta çeşitlerini açıklar."
+        },
+        {
+          "theme": "Selülozik Boya Üretimi",
+          "hours": "24",
+          "E": "Selülozik Boya Üretimine Hazırlık\nSelülozik Boya Üretimi",
+          "D": "Selülozik boyaların üretiminde kullanılan ham maddeleri sıralar.\nSelülozik boyaların üretiminde kullanılan ham maddelerin kullanım amaçlarını açıklar.\nBoya üretim ekipmanlarının ara bağlantı elemanlarını kontrol eder.\nBoya üretim ekipmanlarını üretime hazırlar.\nSelülozik boya üretiminde kullanılan ham maddeleri fiziksel olarak kontrol eder.\nReçetede bulunan hammaddeleri hazırlar.\nSelülozik boya üretim aşamalarını sıralar.\nEzme inceliği testini açıklar.\nRenk pasta çeşitlerini açıklar.\nRenk ayar işlemini açıklar.\nBoya üretim işlemleri için hazırlık yapar.\nHammaddeleri standart operasyon talimatında belirtilen sıra ile tanka yükler."
+        },
+        {
+          "theme": "Otomotiv Boyaları Üretimi",
+          "hours": "36",
+          "E": "Otomotiv Boyası Üretimine Hazırlık\nOtomotiv Boyası Üretimi\nOto Tamir Boyası Üretimi",
+          "D": "Otomotiv boyası kavramını açıklar.\nOtomotiv boyalarını sınıflandırır.\nOtomotiv boyası üretiminde kullanılan hammaddeleri sıralar.\nOtomotiv boyası üretiminde kullanılan ham maddelerin kullanım amaçlarını açıklar.\nOtomotiv boyalarında kullanılan renk pastalarının özelliklerini açıklar.\nBoya üretim ekipmanlarının ara bağlantı elemanlarını kontrol eder.\nBoya üretim ekipmanlarını üretime hazırlar.\nOtomotiv boyası üretiminde kullanılan ham maddeleri fiziksel olarak kontrol eder.\nReçetede bulunan hammaddeleri hazırlar.\nOtomotiv boyası üretim aşamalarını sıralar.\nEzme inceliği testini açıklar\nViskozite testini açıklar."
+        }
+      ],
+      "hash": "788dce37481b7250b5b46bf9db653c55df1b623e857b622e1cb93cf385ef8666",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/BOYA ÜRETİMİ 11-12 (Kimya Teknolojisi).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "DERİ ÜRETİM TEKNOLOJİSİ 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/kimya_mem9.rar",
+      "units": [
+        {
+          "theme": "Ham Derileri Yumuşatmaya Hazırlama",
+          "hours": "12",
+          "E": "Islatma Öncesi İşlemleri Yapma\nÖn Islatma",
+          "D": "Budamanın amacı ve önemini açıklar.\nBudama için gerekli araç ve gereçleri sıralar.\nBudamanın yapılışında kesilmesi gereken kısımları listeler\nIslatma işlemi öncesi ham derileri ve araç - gereçleri hazırlar.\nİş sağlığı ve güvenliği tedbirlerine uygun olarak budama işlemini yapar\nGözlemlerini not eder.\nYumuşatmanın amacını ve önemini açıklar.\nÖn ıslatmada kullanılacak kimyasalları ve araç gereçleri sıralar.\nYumuşatma suyunun özelliklerini sıralar.\nİşlentide kullanılan dolap çeşitlerini bilir ve özelliklerini açıklar.\nYumuşatmanın deri üzerine etkilerini sıralar.\nÖn ıslatmada kullanılacak kimyasalları ve araç gereçleri hazırlar."
+        },
+        {
+          "theme": "Ham Derileri Yumuşatma",
+          "hours": "18",
+          "E": "Asıl Islatma\nIslatma Kontrolü",
+          "D": "Asıl ıslatmanın amacını ve önemini açıklar.\nAsıl ıslatmada kullanılacak araç- gereçleri sıralar.\nIslatmaya etki eden faktörleri sıralar.\nIslatma işleminin yapılış yöntemlerini tanımlar.\nIslatma tekniklerini listeler.\nDeğişik deri tiplerine uygulanan ıslatma reçetelerini izah eder.\nIslatma işlemi için derileri ve kimyasalları hazırlar.\nIslatma için derileri ve kimyasalları kuralına uygun olarak deri işleme dolabına atar.\nDerinin konservasyon durumuna göre ıslatma suresini tespit eder.\nIslatma yapar.\nGözlemlerini not eder.\nYumuşatma kontrol yöntemlerini açıklar."
+        },
+        {
+          "theme": "Derilerde Kıl Giderme",
+          "hours": "18",
+          "E": "Küçükbaş Hayvan Derilerine Badana Çözeltisini Uygulama\nKüçükbaş Hayvan Derilerinin Kıllarını Temizleme",
+          "D": "Kıl gidermenin amacını ve önemini açıklar.\nKıl giderme yöntemlerini izah eder.\nKıl giderme reçetelerini tanımlar.\nKıl gidermede kullanılacak deri ve kimyasalları sıralar.\nBomemetre ve çeşitlerini izah eder.\nBadana çözeltisi için deri ve kimyasalları hazırlar.\nKıl giderme işlemi için badana çözeltisini hazırlar.\nBadana çözeltisinin bomesini ayarlar.\nKıl giderme işlemi için uygun ortamı sağlar.\nKıl giderme süresini belirler.\nKıl giderme işlemini yapar.\nGözlemlerini not eder."
+        },
+        {
+          "theme": "Kireçlik",
+          "hours": "18",
+          "E": "Büyükbaş Hayvan Derilerinin Kıllarını Temizleme\nKireçlik İşleminin Kontrolü",
+          "D": "Kireçliğin amacı ve önemini açıklar.\nKireçlikte kullanılacak kimyasalları sıralar.\nKireçlikte kullanılan kimyasalların özelliklerini açıklar.\nKireçlik metotlarını izah eder.\nKireçliğe etki eden faktörleri sıralar.\nKireçliğin tola üzerine etkilerini tanımlar.\nKireçlik işleminin pratikte yapılışını açıklar.\nKireçlikte kullanılacak kimyasalları ve araç gereçleri hazırlar.\nKireçlik işleminde kullanılan kimyasalları ayırt eder ve tartar.\nDeri çeşidine göre uygulanacak kireçlik metodunu belirler.\nKireçlik işleminin süresini belirler.\nDerilere kireçlik işlemini uygulayarak derinin kıllarını temizler."
+        },
+        {
+          "theme": "Etleme (kavaleto) ve II. Kireçlik",
+          "hours": "18",
+          "E": "Kavaleto\nII. Kireçlik",
+          "D": "Kavaleto için gerekli araç gereçleri sıralar.\nKavaletonun amacı ve önemini açıklar.\nKavaletonun yapılışı açıklar.\nKavaleto makinesinin çeşitlerini ve çalışma prensibini izah eder.\nKavaleto atıklarının temizlenmesini tanımlar.\nKavaleto hatalarının nedenlerini açıklar.\nKavaleto makinesinin ayarlarını yapar.\nKavaleto makinesini kullanarak et ve yağların temizlenmesini sağlar.\nDeride kalan kavaleto atıklarının temizliğini yapar.\nGözlemlerini not eder.\nII. Kireçlikte kullanılacak kimyasalları ve araç gereçleri sıralar.\nII. Kireçliğin amacı ve önemi açıklar."
+        },
+        {
+          "theme": "Kireç Giderme",
+          "hours": "18",
+          "E": "Ön Kireç Giderme\nAsıl Kireç Giderme",
+          "D": "Ön kireç gidermede kullanılacak araç ve gereçleri sıralar.\nÖn kireç gidermede kullanılan kimyasalları ve özelliklerini sıralar.\nÖn kireç gidermenin amacı ve önemi açıklar.\nÖn kireç gidermenin yapılış tekniğini izah eder.\nÖn kireç gidermede kullanılacak araç ve gereçleri hazırlar.\nKireç giderme için uygun su sıcaklığını ayarlar\nKireç giderme maddelerini dikkatlice ayırt eder.\nGözlemlerini not eder.\nKullanılacak deri ve kimyasalları sıralar.\nAsıl kireç gidermenin amacı ve önemi açıklar.\nAsıl kireç gidermede kullanılan kimyasalları ve özelliklerini açıklar.\nAsıl kireç giderme yöntemlerini tanımlar."
+        },
+        {
+          "theme": "Sama ve Yağ Giderme",
+          "hours": "18",
+          "E": "Sama Banyosunda Enzim Etkisini Saptama\nYağ Giderme",
+          "D": "Samada kullanılacak araç gereç ve kimyasalları sıralar.\nSamanın amacı ve önemi izah eder.\nSamada kullanılan enzimlerin yapılarını ve özelliklerini açıklar.\nSama maddesini sınıflandırır.\nSama üzerine etkili faktörleri listeler.\nSamanın deri üzerine etkisini tanımlar.\nSama işleminin yapılış tekniğini izah eder.\nSamanın kontrolünü açıklar.\nSamada hata kaynaklarını listeler.\nSama yapılacak deri ve kimyasalları hazırlar.\nSama maddesini hesaplayıp hassas olarak tartarak sama işlemini yapar.\nSamanın fiziksel ve kimyasal kontrolünü dikkatle yapar."
+        },
+        {
+          "theme": "Pikle",
+          "hours": "24",
+          "E": "Deriyi Pikle İşlemine Hazırlama\nDeriyi Asitli Su Banyosunda Bekletme\nPikle Kontrolü",
+          "D": "Pikle işleminde kullanılacak araç gereçleri sıralar.\nTuz çözeltisinin hazırlanmasının amacı ve önemini açıklar.\nTuzun yapısını ve özelliklerini izah eder.\nPikle işleminde kullanılacak araç gereçleri dikkatle hazırlar.\nDeriyi ve kimyasalları pikle işlemine hazırlar.\nBome ölçümü hassas yapar.\nGözlemlerini not eder.\nPikle işleminde kullanılan asitleri ve özelliklerini açıklar.\nPikle işlemine etki eden faktörleri listeler.\nPiklajda kullanılacak asitleri ve araç gereçleri hazırlar.\nAsit çözeltisini hazırlar.\nÇözeltileri dolaba dökerek pikle işlemini yapar."
+        },
+        {
+          "theme": "Tabaklama",
+          "hours": "24",
+          "E": "Mineral Tabaklama\nBitkisel Tabaklama\nBazifikasyon",
+          "D": "Tabaklamada kullanılacak araç gereç ve kimyasalları sıralar.\nTabaklamanın amacı ve önemini açıklar.\nTabaklama maddelerinin sınıflandırır.\nMineral tabaklama maddelerinin yapılarını ve özelliklerini açıklar.\nMineral tabaklamanın yapılışını açıklar.\nMineral tabaklamaya etki eden faktörleri açıklar.\nMineral tabaklamanın kontrolünü açıklar.\nMineral tabaklama hatalarını açıklar.\nTabaklamada kullanılacak araç gereç ve kimyasalları hazırlar.\nTabaklama öncesi dolabın dönmesini sağlar.\nKimyasalları tartarak hazırlar ve dolaba verir.\nMineral tabaklama işlemini yapar."
+        },
+        {
+          "theme": "Tabaklama Sonrası İşlemler",
+          "hours": "24",
+          "E": "Tabaklama Sonrası Derilerin Sınıflandırılması\nSıkma\nYarma\nTıraşlama",
+          "D": "Tasnif için gerekli araç gereçleri sıralar.\nTasnifin amacı ve önemini açıklar.\nTasnifte dikkat edilecek hususları açıklar.\nİstifin amacı ve önemi açıklar.\nİstif kurallarını açıklar.\nSıkma işlemi için araç gereç ve ortamı hazırlar.\nSıkma makinesinin ayarlarını yapar.\nDerileri düzgün bir şekilde sıkma makinesinden geçirir.\nSıkma sonrasında kuralına uygun olarak derileri istifleme yapar.\nGözlemlerini not eder.\nSıkma işlemi için kullanılacak araç gereçleri sıralar.\nSıkmanın amacı ve önemini açıklar."
+        },
+        {
+          "theme": "Nötralizasyon",
+          "hours": "24",
+          "E": "Krom Retenaj\nDerilerin Katyonik Yükünü Azaltma",
+          "D": "Krom retenajda kullanılacak araç gereçleri ve kimyasalları sıralar.\nKrom retenajın amacı ve önemini açıklar.\nKrom retenajın yapılışını açıklar.\nKrom retenajda kullanılacak araç gereçleri hazırlar.\nKrom retenaj öncesinde derileri tartarak retenaj işlemini yapar.\nGözlemlerini not eder.\nNötralizasyonda kullanılacak araç gereçleri ve kimyasalları sıralar.\nNötralizasyonun amacı ve önemini açıklar.\nNötralizasyon maddelerinin yapısını ve özelliklerini izah eder.\nNötralizasyon üzerine etki eden faktörleri listeler.\nNötralizasyonun yapılışını açıklar.\nNötralizasyonun kontrolünün nasıl yapılışını izah eder."
+        },
+        {
+          "theme": "Dolgu Verme",
+          "hours": "24",
+          "E": "Sentetik Dolgu Maddeleri İle Derileri Dolgun Hale Getirme\nTanenlerle Derileri Dolgun Hale Getirme",
+          "D": "Dolgu için gerekli araç gereç ve kimyasalları sıralar.\nDolgunun amacı ve önemini açıklar.\nDolgu maddelerini sınıflandırır.\nPolimerler dolgu maddelerinin yapısını ve özelliklerini izah eder.\nReçineli dolgu maddelerinin yapısını ve özelliklerini izah eder.\nSentetik dolgu maddeleriyle dolgu vermenin yapılışını açıklar.\nDolgu vermenin kontrolünün yapılışını izah eder.\nDolgu vermenin nedenlerini ve sonuçlarını izah eder.\nDolgu için gereçli araç gereç ve kimyasalları hazırlar.\nSentetik dolgu maddelerini ayırt eder.\nKimyasalları tartmak ve hazırlar.\nSentetik dolgu çözeltisini hazırlar."
+        },
+        {
+          "theme": "Boyama",
+          "hours": "24",
+          "E": "Dolapta Boyama\nDeri Boyama İşleminin Kontrolü",
+          "D": "Boyamada kullanılacak araç gereçleri ve kimyasalları sıralar.\nBoyamanın amacı ve önemini açıklar.\nRenk oluşumunu açıklar.\nRenk tutturmanın (nüanslama) amacını açıklar.\nDeri boyalarını sınıflandırır.\nDeri boyalarının yapılarını ve özelliklerini açıklar.\nBoyamanın yapılışını açıklar.\nBoyamaya etki eden faktörleri sıralar.\nBoyama için gerekli araç gereç ve kimyasalları hazırlar.\nBoyama maddelerini tanır.\nİşlentiye göre boya seçimini yapar.\nİstenilen renkte boya karışımı elde eder."
+        },
+        {
+          "theme": "Yağlama",
+          "hours": "24",
+          "E": "Dolapta Yağlama\nYağlama Kontrolü",
+          "D": "Yağlamada kullanılacak araç gereç ve kimyasalları sıralar.\nYağlamanın amacı ve önemini açıklar.\nDeri yağlarını ve özelliklerini izah eder.\nDeri yağlarının sınıflandırır.\nYağlama metotlarını listeler.\nYağlamanın yapılışını açıklar.\nYağlamada kullanılacak araç gereç ve kimyasalları hazırlar.\nYağlama maddelerini tanır.\nİşlentiye göre yağ seçimini yaparak emülsiyon hazırlar.\nYağlama işlemini yaparken yağlama banyosunun sıcaklığını ayarlar.\nYağlama işlemini yapar.\nYağın deriye bağlanmasını sağlamak için yağlama banyosuna asit çözeltisi ilave eder."
+        },
+        {
+          "theme": "Kurutma Öncesi İşlemler",
+          "hours": "18",
+          "E": "Açkı-Sıkma\nVakum",
+          "D": "Açkı- sıkma için gerekli araç gereçleri sıralar.\nAçkı-sıkmanın amacı ve önemini açıklar.\nAçkı- sıkma makinesinin çeşitlerini ve özelliklerini izah eder.\nAçkı- sıkma makinesinin ayarlarının yapılışını açıklar.\nAçkı-sıkmanın yapılışını açıklar.\nAçkı sıkma için gerekli araç gereçleri hazırlar.\nAçkı-sıkma makinesinin ayarlarını yapar.\nDerilerin açkı – sıkma işlemini yapar.\nGözlemlerini not eder.\nVakum için gerekli araç gereçleri sıralar.\nVakumun amacı ve önemini açıklar.\nVakum makinesinin çeşitlerini ve özelliklerini açıklar."
+        },
+        {
+          "theme": "Kurutma",
+          "hours": "18",
+          "E": "Derideki Fiziksel Bağlı Suyu Giderme\nDerileri Tavlama",
+          "D": "Kurutma için gerekli araç ve gereçleri sıralar.\nKurutmanın amacı ve önemini açıklar.\nKurutma tekniklerini açıklar.\nKurutmanın kontrol yöntemlerini açıklar.\nKurutma hatalarını açıklar.\nKurutma için gerekli araç gereçleri hazırlar.\nKurutma için uygun yöntemi seçer.\nDerileri kuralına uygun olarak kurutmasını yapar.\nKurutma sonrası derilerin istifini yapar.\nKurutmanın kontrolünü yapar.\nVarsa kurutma hatalarını belirler ve önlem alır\nGözlemlerini not eder."
+        },
+        {
+          "theme": "Kurutma Sonrası İşlemler",
+          "hours": "18",
+          "E": "Derileri Yumuşatma\nGergi",
+          "D": "Yumuşatma işlemi için uygun araç gereçleri sıralar.\nYumuşatmanın amacı ve önemini açıklar.\nYumuşatma makinelerini sıralar.\nYumuşatmanın yapılışını açıklar.\nYumuşatmanın kontrolünü izah eder.\nYumuşatma için gerekli araç gereçleri hazırlar.\nYumuşatma için uygun yöntemi seçerek derilerin yumuşatmasını yapar.\nYumuşatma sonrası derilerin istifini yapar.\nYumuşatmanın kontrolünü yapar.\nGözlemlerini not eder.\nGergi işlemi için gerekli araç gereçleri sıralar.\nGerginin amacı ve önemini açıklar."
+        },
+        {
+          "theme": "Polisaj",
+          "hours": "18",
+          "E": "Derilerin Cilt Yüzeyini Düzgünleştirme\nDerilerin Tozunu Alma",
+          "D": "Polisajda kullanılacak araç gereçleri sıralar.\nPolisajın amacı ve önemini açıklar.\nPolisaj makinesinin özelliklerini açıklar.\nPolisaj kâğıtlarının numarasına göre özelliğini açıklar.\nPolisaj işleminin yapılışını açıklar.\nPolisajda kullanılacak araç gereçleri hazırlar.\nPolisaj yapılacak derilerin tasnifini yapar.\nDerilerin yüzey durumuna göre kullanılacak polisaj kâğıdını seçer.\nPolisaj makinesinin ayarlarını yapar.\nDerileri kuralına uygun olarak polisaj makinesine yerleştirir.\nDerilerin polisajını yapar.\nGözlemlerini not eder."
+        },
+        {
+          "theme": "Yüzey Boyama (Finisaj)",
+          "hours": "24",
+          "E": "Boya Çözeltisi Hazırlama\nTekniğine Göre Deri Yüzeyini Boyama\nGörünümüne Göre Deri Yüzeyini Boyama",
+          "D": "Finisajda kullanılacak araç ve gereçleri sıralar.\nFinisajın amacı ve önemini açıklar.\nFinisajın yapısını ve katlarını açıklar.\nFinisaj çeşitlerini açıklar.\nFinisajda kullanılacak yüzey örtü maddelerinin yapılarını ve özelliklerini açıklar\nFinisajda kullanılacak araç ve gereçleri hazırlar.\nFinisajın yöntem ve tekniğini belirler.\nTekniğine uygun finisaj (boya) çözeltisini hazırlar.\nMakine ayarlarını yapar.\nGözlemlerini not eder.\nTekniğine göre finisaj için gerekli araç ve gereçleri sıralar.\nTekniğine göre finisaj çeşitlerini ve özelliklerini açıklar."
+        },
+        {
+          "theme": "Pres",
+          "hours": "12",
+          "E": "Düz Pres\nCilt Ve Baskılı Pres",
+          "D": "Pres işlemi için gerekli araç gereçleri sıralar.\nPresin amacı ve önemini açıklar.\nPres makinesinin özelliklerini ve çeşitlerini açıklar.\nDüz presin yapılışını açıklar.\nPres işlemi için gerekli araç gereçleri hazırlar.\nPres makinesinin ayarlarını yapar.\nPres makinesini kullanarak düz pres yapar.\nGözlemlerini not eder.\nBaskılı pres için gerekli araç gereçleri sıralar.\nBaskılı presin yapılışını açıklar.\nBaskılı pres için gerekli araç gereçleri hazırlar.\nCilt ve baskılı pres için makine ayarlarını yapar."
+        },
+        {
+          "theme": "Apre",
+          "hours": "18",
+          "E": "Apre Makinesinin Ayarını Yapma\nApre Çözeltisini Deri Yüzeyine Uygulama",
+          "D": "Apre için için gerekli araç gereçleri sıralar .\nOtomatik pistole makinesinin özelliklerini ve çalışma prensibini açıklar.\nMakine ile apre yapılışını açıklar.\nApre için gerekli araç gereçleri hazırlar.\nOtomatik pistole makinesinin ayarlarını yapar.\nOtomatik pistole makinesini kullanır.\nGözlemlerini not eder.\nApre için gerekli araç gereçleri ve kimyasalları sıralar.\nAprenin amacı ve önemini açıklar.\nApre maddelerinin yapısını, özelliklerini, çeşitlerini ve kullanım alanlarını açıklar.\nApre için gerekli araç gereçleri ve kimyasalları hazırlar\nApre çözeltisini hazırlar."
+        },
+        {
+          "theme": "Finisaj Sonrası İşlemler",
+          "hours": "18",
+          "E": "Asort\nDesi Makinesinin Kalibrasyonunu Yapma\nDerinin Yüzey Alanını Belirleme\nPaketleme\nDepolama",
+          "D": "Asort için gerekli araç gereçleri sıralar.\nAsortun amacı ve önemini açıklar.\nAsortun yapılacak alanın özelliklerini sıralar.\nAsort işleminin yapılışını açıklar.\nAsort sonrası derilerin sınıflandırılması yöntemlerini açıklar.\nAsort için gerekli araç gereçleri ve ortamı hazırlar.\nKuralına uygun olarak derileri asort yapar.\nDerilerin sınıfına göre ayrı ayrı istifini yapar.\nGözlemlerini not eder.\nDesi ölçümü için gerekli araç gereçleri sıralar.\nDesi makinesinin özelliklerini, çeşitlerini, çalışma prensibini , kalibrasyon doğruluğunu açıklar.\nDesi makinesinin deri alanını ölçme tekniğini izah eder."
+        }
+      ],
+      "hash": "d92fb812c66be36990059ecd19a858a966eb8146ec33662712e19be2ed7c26ab",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "KAĞIT ÜRETİMİ TEKNİK RESİM 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/kimya_mem9.rar",
+      "units": [
+        {
+          "theme": "Geometrik Çizimler",
+          "hours": "36",
+          "E": "Yazılar\nÇizgiler\nGeometrik şekiller",
+          "D": "Teknik resmi tanımlar.\nTeknik resmin endüstrideki önemini açıklar\nÇizim araç gereçlerini sınıflandırır.\nResim kâğıtlarını ölçülerine göre sınıflandırır\nStandart yazı yazmanın teknik resimdeki önemini açıklar\nTeknik resimde kullanılan yazıların özelliklerini açıklar\nÇizime uygun standart kâğıt seçer\nHarf yükseklikleri ile boşluk ölçülerini hesaplar\nStandarda uygun harf ve rakamlar yazar\nÇizgi çeşitlerini sıralar\nTeknik resimde kullanılan çizgilerin özelliklerini açıklar\nTeknik resimde kullanılan çizgi tiplerinin kullanıldığı yerleri açıklar"
+        },
+        {
+          "theme": "Görünüş Çıkarma",
+          "hours": "36",
+          "E": "Görünüşler\nKesit görünüşler",
+          "D": "İzdüşümü tanımlar\nİzdüşüm çeşitlerini sıralar\nGörünüş çeşitlerini sıralar\nÖn görünüş için bakış yönünü belirleme ölçütlerini sıralar\nGörünüş sayısı belirleme ölçütlerini sıralar\nYardımcı görünüş çizilecek durumları açıklar\nDetay görünüş çizilecek kısımları örneklerle açıklar\nÖzel görünüşler çizme sebeplerini açıklar\nDik izdüşüm çizer\nTek görünüşle ifade edilen parçaları çizer\nİki ve daha fazla görünüşle ifade edilen parçaları çizer\nYardımcı görünüşler çizer"
+        },
+        {
+          "theme": "Ölçülendirme Ölçekler ve Perspektif",
+          "hours": "36",
+          "E": "Ölçülendirme\nÖlçeklendirme\nPerspektifler",
+          "D": "Ölçülendirme işlemini tanımlar\nÖlçülendirme yapmanın gerekliliğini açıklar.\nDoğru ölçülendirme yapmanın önemini açıklar\nÖlçülendirme elemanlarının isimlerini ve görevlerini açıklar.\nÖlçülendirme sistemlerini açıklar\nÖlçülendirme çeşitlerini açıklar.\nÖlçülendirme yöntemlerini açıklar.\nÖlçülendirme elemanlarını kurallarına uygun olarak çizer.\nİş parçasının özelliğine göre çizimler üzerinde ölçülendirme yapar\nÖlçeği tanımlar.\nÖlçek türlerinin kullanılma amaçlarını açıklar.\nÖlçek oranlarını listeler."
+        }
+      ],
+      "hash": "6165397d77a525de1cae69e3415122dfc589e8b317fc088f0b3e9769f4f550c1",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "KÂĞIT ANALİZLERİ 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/kimya_mem9.rar",
+      "units": [
+        {
+          "theme": "Kağıt Testlerine Hazırlık",
+          "hours": "24",
+          "E": "Numune Alma\nNumune Hazırlama\nGörsel Testler\nNumuneleri Arşivleme",
+          "D": "Kağıt testlerinin önemini açıklar.\nKağıt testlerini sıralar.\nKağıdın test edilmesindeki güçlüğün sebeplerini sıralar.\nKağıt testlerinde kullanılan standartları sıralar.\nStandardizasyonun önemini açıklar.\nKağıttan numune alınırken dikkat edilmesi gereken hususları açıklar.\nKağıdın kondisyonlanmasını açıklar.\nTampondan boy numunesi almak ile ilgili işlemleri sıralar.\nTamponun temiz ve düzgün ve yere yakın bir yerinden belirtilen genişlikte tampon eksenine paralel yırtar.\nBoy numunesi için alt kısımdan iki adet kağıdı ayırır.\nKağıdın salon tarafı ile tahrik tarafını ayırt etmek için salon tarafının köşesinden küçük bir parça yırtar.\nKağıdı bastırarak katlar."
+        },
+        {
+          "theme": "Mukavemet Testleri",
+          "hours": "32",
+          "E": "Yırtılma Direnci Testi\nPatlama Direnci Testi\nKopma Testi\nDiklik (Bükülme) Ölçümü Testi\nÇift Katlama Direnci Testi\nKıvrılma Testi\nYüzey Direnci Testi",
+          "D": "Yırtılma direnci testi ile ilgili işlemleri açıklar.\nYırtılma direncinin lifler açısından önemini açıklar.\nYırtılma direnci testi ile ilgili he saplamaları açıklar.\nTampon kağıt boy numunesinden alır.\nBu numuneden gereken kat sayısı kadar kağıdı katlar.\nMakine enine ve boyuna paralel en ve boy numunelerini yırtılma şablonu ile keser.\nCihaza gelen havanın basıncını manometreden kontrol eder.\nCihazı çalıştırır.\nCihazın kalibrasyonunu yapmasını bekler.\nTest edeceği kağıdın kat sayısını seçer.\nSarkacı resetler.\nEkrandaki değerleri kontrol eder."
+        },
+        {
+          "theme": "Yüzey Testleri",
+          "hours": "32",
+          "E": "Yüzey Düzgünlüğü (Perdah) Testi\nHava Geçirgenliği (Porozite) Testi\nYüzey Yolunması Testi\nMürekkep Emme (Kolaj) Testi\nSu Emme Derecesi (Cobb) Testi\nToner Yapışması Testi",
+          "D": "Kağıttaki yüzey düzgünlüğü testinin önemini açıklar.\nPorozite-Perdah cihazının kalibrasyon doğrulaması işlemlerini açıklar.\nYüzey düzgünlüğü (perdah) testinin işlem basamaklarını açıklar.\nCihazı çalıştırır.\nCihazın basıncını ayarlar.\nPerdah-Yüzey Düzgünlüğü konumuna alır.\nHava akımı seçimini yapar.\nYazıcıda kağıt olduğunu kontrol eder.\nSOT kağıt numunesini cam üzerine açar.\nDüzenleyeceği metali kağıdın üzerine koyar.\nPerdah ölçücü hortumu düzleyici metalin gözlerinden birine koyar.\nÖlç tuşuna basar."
+        },
+        {
+          "theme": "Kağıdın Optik Testleri",
+          "hours": "24",
+          "E": "Parlaklık ve Sarılık Testi\nOpaklık Testi",
+          "D": "Kağıdın optik özelliklerini sıralar.\nKağıdın optik özelliklerini açıklar.\nKağıdın optik özelliklerinin belirlenmesinin önemini açıklar.\nBeyazlık ölçmede kullanılan aletleri sıralar.\nBeyazlık ölçmede kullanılan cihazların çalışma prensibini açıklar.\nParlaklık /Sarılık testi ile ilgili işlem basamaklarını açıklar.\nCihazı çalıştırır.\nPencereden beyazlık kısmını seçer.\nAçılan pencereye numuneyi belirtecek bir isim yazar.\nÖlç tuşuna basar.\nKara kutuyu yerleştirir.\nTek yaprak numuneyi üzerine yerleştirir."
+        },
+        {
+          "theme": "Muhtelif Testler",
+          "hours": "32",
+          "E": "Gramaj Tayini\nKalınlık Tayini\nRutubet Tayini\nKül Tayini",
+          "D": "Kağıdın ağırlığını açıklar.\nKağıdın ağırlığının bilinmesinin önemini sıralar.\nÖlçme şartlarını açıklar.\nKağıtta gramaj tayininin işlem basamaklarını açıklar.\nStandartlara uygun olarak numuneleri hazırlar.\nGramaj terazisini sıfırlar.\nNumuneleri tartar.\nTartım sonuçlarını kaydeder.\nRaporunu yazar.\nKağıdın kalınlığını açıklar.\nMikrometre cihazının çalışma prensibini açıklar.\nKağıtta kalınlık tayininin işlem basamaklarını sıralar."
+        }
+      ],
+      "hash": "e2b9018f0438d3cf655ddbc75f435701145309401698217bb4e198cb337e4b97",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "KAĞIT HAMURU HAZIRLAMA 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/kimya_mem9.rar",
+      "units": [
+        {
+          "theme": "Yaş Hamur Hazırlama",
+          "hours": "72",
+          "E": "Elyaf liflerini açma\nElyaf liflerini dövme\nElyaf düğümlerini açma\nHamurdaki kirlilikleri uzaklaştırma\nHamuru sevk etme",
+          "D": "Pulperlerin tiplerini açıklar.\nPulperlerin çalışma ilkelerini açıklar.\nPulperlerin parçalarını açıklar.\nPulperlerin hamura kazandırdığı özellikleri açıklar.\nPulperlerin kontrol parametrelerini açıklar.\nSiklon temizleyicilerin çalışma ilkesini açıklar.\nSiklon temizleyicilerin hamur temizlemedeki yerini ve kullanım amacını açıklar.\nSiklon temizleyicilerin parçaları ve verim üzerine etkilerini açıklar.\nSiklon temizleyicilerin kalite üzerindeki etkilerini açıklar.\nPulperlerin arasında bulunan konteynerlerdeki optik beyazlatıcı ve çivit boya miktarlarını kontrol eder.\nOptik beyazlatıcı ve çivit yoksa talimatlara göre tanka hazırlar.\nKonveyör üzerinde yeterli miktarda selüloz olup olmadığını kontrol eder."
+        },
+        {
+          "theme": "Yaş Hamur Testleri",
+          "hours": "72",
+          "E": "Serbestlik Derecesini Belirleme\nMikroskopla Elyaf Analizi\nKuru Madde Tayini\npH Tayini\nPFI Öğütme Tayini\nViskozite Ölçümü",
+          "D": "Yaş hamurda serbestlik derecesinin belirlenmesinin önemini açıklar.\nSchopper Reigler testinin amacını açıklar.\nSchopper Reigler cihazının kısımlarını açıklar.\nSchopper Reigler testi ile ilgili işlem basamaklarını açıklar.\nYüzde SR değerinin hesaplanmasını açıklar.\nCihazın alt metal tablosunda bulunan vidaları kullanarak dengeye getirir.\nCihazın su kıymetini ölçer.\n2 gram numune için alacağı hamur miktarını hesaplar.\nMezüre numuneyi koyar.\nMezürü 1000 ml’ye saf su ile tamamlar.\nNumuneyi aktararak homojen hale getirir.\nCihazın kapağını kapatır."
+        }
+      ],
+      "hash": "6e81f086a3d960543d4b19b8897eeb519c481e7656ddd789f9adfe28555b2a80",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "ORGANİK VE POLİMER KİMYA 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/kimya_mem9.rar",
+      "units": [
+        {
+          "theme": "Organik Bileşikler",
+          "hours": "35",
+          "E": "Organik Bileşikler\nOrganik Bileşiklerde Elementel Analiz\nMolekül Geometrisi ve Modelleri\nFonksiyonel Gruplar ve Özellikleri\nOrganik Bileşiklerin Mol Kütlesi",
+          "D": "Organik ve anorganik maddeleri listeler.\nOrganik ve anorganik bileşiklerin farklarını listeler.\nBasit formül kavramını açıklar.\nMolekül formülü kavramını açıklar.\nYapı formülü kavramını açıklar.\nBasit, molekül ve yapı formülleri ile ilgili hesaplamaları açıklar.\nOrganik ve anorganik maddelere örnekler verir.\nMolekül formülü verilen bir bileşiğin basit ve yapı formülünü yazar.\nVerilen bir molekülü çizgi bağ modeli ile gösterir.\nBasit, molekül ve yapı formülleri ile ilgili problemleri çözer.\nDeneye hazırlık yapar.\nDeney düzeneğini kurar."
+        },
+        {
+          "theme": "Alifatik Hidrokarbonlar",
+          "hours": "20",
+          "E": "Metanın Özellikleri\nEtilenin Özellikleri\nAsetilenin Özellikleri",
+          "D": "Karbon elementi ve özelliklerini açıklar.\nÖrnek üzerinde Lewis gösterimini açıklar.\nHibritleşme türlerini örneklerle açıklar.\nMolekül geometrisini örnek vererek açıklar.\nOrganik moleküllerde rezonans ve tautomeriyi açıklar.\nAlkanları ve sikloalkanları adlandırılmasını açıklar.\nAlkilleri adlandırır.\nAlkilhalojenürlerin önemini açıklar.\nAlkanların izomerlerini açıklar.\nAlkanların elde edilme yöntemlerini sıralar.\nWurtz sentezi ile alkanların elde edilmesini açıklar.\nGrignard bileşiği yöntemi ile alkanların elde edilmesini açıklar."
+        },
+        {
+          "theme": "Alkoller ve Eterler",
+          "hours": "10",
+          "E": "Etil Alkolün Özellikleri\nDietil Eterin Özellikleri",
+          "D": "Fonksiyonel grupları açıklar.\nFonksiyonel grupların adlandırılmasını açıklar.\nBirden çok fonksiyonel grup içeren bileşiklerin adlandırılmasını açıklar.\nAlkollerin adlandırılmasını açıklar.\nAlkolleri sınıflandırır.\nAlkollerin elde edilme yöntemlerini açıklar.\nAlkollerin fiziksel ve kimyasal özelliklerini açıklar.\nEtil alkolün elde edilme yöntemlerini açıklar.\nEtil alkolün özelliklerini açıklar.\nMetil alkolün elde edilme yöntemlerini açıklar.\nMetil alkolün özelliklerini açıklar.\nFonksiyonel grupları adlandırır."
+        },
+        {
+          "theme": "Aldehitler ve Ketonlar",
+          "hours": "10",
+          "E": "Asetaldehitin Özellikleri\nAsetonun Özellikleri",
+          "D": "Aldehitlerin adlandırılmasını açıklar.\nAldehitlerin elde edilme yöntemlerini açıklar.\nAldehitlerin fiziksel ve kimyasal özelliklerini açıklar.\nAsetaldehitin elde edilme yöntemlerini açıklar.\nAsetaldehitin özelliklerini açıklar.\nAldehitleri adlandırır.\nAldehitlerin elde edilme denklemlerini yazar.\nAldehitlerin belirteçlerle verdiği reaksiyonların denklemlerini yazar.\nAsetaldehitin belirteçlerle özelliklerini inceler.\nReaksiyonların denklemlerini yazar.\nDeneye hazırlık yapar.\nBelirtilen miktarda Na2Cr2O7 tartar."
+        },
+        {
+          "theme": "Karboksilli Asitler",
+          "hours": "15",
+          "E": "Formik Asidin Özellikleri\nAsetik Asidin Özellikleri\nAmino Asitlerin Özellikleri",
+          "D": "Karboksilik asitlerin adlandırılmasını açıklar.\nKarboksilik sınıflandırılmasını açıklar.\nKarboksilik asitlerin elde edilme yöntemlerini açıklar.\nKarboksilik asitlerin fiziksel ve kimyasal özelliklerini açıklar.\nKarboksilik asitlerin asitlik güçlerini açıklar.\nKarboksilik asitlerde optikçe aktiflik ve optik izomeriyi açıklar.\nFormik asidin elde edilme yöntemlerini açıklar.\nFormik asidin özelliklerini açıklar.\nKarboksilik asitleri adlandırır.\nOptikçe aktif olan karboksilik asitleri “R,S” sistemine göre adlandırır.\nKarboksilik asitlerin elde edilme denklemlerini yazar.\nKarboksilik asitlerin kimyasal özellikleri ile ilgili denklemleri yazar."
+        },
+        {
+          "theme": "Esterler ve Yağlar",
+          "hours": "15",
+          "E": "Etil Asetatın Özellikleri\nYağların Özellikleri\nSabunun Yapısal Özellikleri",
+          "D": "Esterlerin adlandırmasını açıklar.\nEsterlerin elde edilme yöntemlerini açıklar.\nEsterlerin fiziksel ve kimyasal özelliklerini açıklar.\nEtil asetatın elde edilme yöntemlerini açıklar.\nEtil asetatın özelliklerini açıklar.\nEsterleri adlandırır.\nEsterlerin elde edilme tepkimelerinin reaksiyonlarını yazar.\nEsterlerin kimyasal tepkimelerinin reaksiyonlarını yazar.\nDeneye hazırlık yapar.\nÇözeltileri hazırlar ve etiketler.\nBelirtilen miktarda etil alkol ve asetik asidi balona koyar.\nGeri soğutucu düzeneğini kurar."
+        },
+        {
+          "theme": "Aromatik Bileşikler",
+          "hours": "25",
+          "E": "Benzen ve Özellikleri\nFenol ve Özellikleri\nNitrobenzen ve Özellikleri\nAnilinin Özellikleri\nBenzaldehit ve Özellikleri\nBenzoik Asit ve Özellikleri",
+          "D": "Aromatik bileşiklerin adlandırmasını açıklar.\nBenzenin elde ediliş yöntemlerini açıklar.\nBenzenin özelliklerini açıklar.\nBenzen halkasına ikinci bir grubun bağlanmasını açıklar.\nNaftalinin özelliklerini açıklar.\nAromatik bileşikleri adlandırır.\nBenzenin elde edilme reaksiyonlarını yazar.\nElektron çekici ve sunucu grupların şemasını çizer.\nDeneye hazırlık yapar.\nÇözeltileri hazırlar ve etiketler.\nBelirtilen miktarda benzen ve kalsiyum klorürü behere koyar.\nKarışımı bir gün beklettikten sonra süzer."
+        },
+        {
+          "theme": "Polikondenzasyon İle Polimer Sentezi",
+          "hours": "10",
+          "E": "Polimer\nPolikondenzasyon Metoduyla Polimer Sentezi",
+          "D": "Polimer kavramını açıklar.\nGünlük hayatta kullanılan polimer maddeleri sıralar.\nPolimerleşme derecesi kavramını açıklar.\nHomopolimer ve kopolimer kavramlarını açıklar.\nBasit madde ile polimer maddesi arasındaki farkları sıralar.\nPolimerleri sınıflandırır.\nDeneye hazırlık yapar.\nBelirtilen ebatlarda numunelerden alır.\nBek alevinde numuneyi bir dakika tutar.\nKronometre ile numunenin yanma süresini ölçer.\nDiğer numunelere de aynı işlemi uygular.\nRaporunu hazırlar."
+        },
+        {
+          "theme": "Kimyasal Reaksiyonlarla Polimer Sentezi",
+          "hours": "10",
+          "E": "Kimyasal Reaksiyonlarla Yeni Polimerlerin Sentezi\nAromatik Karbon Zincirli Polimerlerin Kimyasal Özellikleri",
+          "D": "Polimeranoloji dönüşüm reaksiyonlarını açıklar.\nAşı veya graft polimerleşmesini açıklar.\nPolimerlerin parçalanmasını açıklar.\nDoymuş polikarbonların reaksiyonunu açıklar.\nDoymamış polikarbonların reaksiyonunu açıklar.\nDeneye hazırlık yapar.\nBelirtilen miktarda polivini asetat ve etil alkolü üç boyunlu balona koyar.\nPolivinil asetatı çözer.\nKarışımı 30°C’ye kadar soğutur.\nÜzerine belirtilen miktarda derişik H2SO4 ilave eder.\nKarışımı kaynayan su banyosunda 4-5 dakika ısıtır.\nÇöken polivinil asetatı suda çözer."
+        },
+        {
+          "theme": "Endüstriyel Polimer Sentezi",
+          "hours": "10",
+          "E": "Endüstriyel Polimerlerin Sentezi\nOrgano-Metal Polimerler",
+          "D": "Katılma polimerini açıklar.\nKatılma polimerlerinden polietilen, polipropilen, polivinil klorürün kullanıldığı yerleri sıralar.\nKondenzasyon polimerlerinden poliesterleri ve poliamitleri açıklar.\nDeneye hazırlık yapar.\nBelirtilen miktarda yağ ve ZnO’i tartar.\nKarışımı porselen kapsüle koyar.\nKarışımı 270-290°C’de 3 saat ısıtır.\nKarışımı soğutur.\nRaporunu hazırlar.\nOrganometal bileşik kavramını açıklar.\nOrganometal bileşiklerin önemini açıklar.\nSentetik polimer iyonitlerden polistiren, bakalit, teflonun kullanıldığı yerleri açıklar."
+        },
+        {
+          "theme": "Radikalik ve İyonik Polimerleşme",
+          "hours": "20",
+          "E": "Polimerleşme Reaksiyonları\nRadikalik Polimerleşme\nİyonik Polimerleşme\nPolimerlerin Üretim Metotları",
+          "D": "Polimer ve polimerleşme kavramlarını açıklar.\nKondenzasyon ve katılma polimerleşmesini açıklar.\nZincir polimerleşmesini açıklar.\nPoli adisyonu açıklar.\nKademeli polimerleşmeyi açıklar.\nPolivinil asetatın zamana bağlı polimerleşmesinin işlem basamaklarını açıklar.\nDeneye hazırlık yapar.\nBelirtilen miktarda vinil asetat ve benzoil peroksitten tartar.\nCam ampullere karışımdan belirtilen miktarda alır.\nCam ampullerin ağzını alüminyum folyo ile sarar.\nCam ampulleri belirtilen sürelerde, 70°C’de termostatta tutar.\nCam ampulleri ortam sıcaklığına geldikten sonra kırar."
+        }
+      ],
+      "hash": "e70867c61e317046d5919f154d033dde11bcb90265ea6a9f89f58528d0f0f5fa",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "TEMİZLİK MADDELERİ VE ÜRETİMİ 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/kimya_mem9.rar",
+      "units": [
+        {
+          "theme": "Temizlik Maddelerinin Sınıflandırılması ve Özellikleri",
+          "hours": "20",
+          "E": "Temizlik Maddelerinin Sınıflandırılması\nTemizlik Maddelerinin Çevreye ve Sağlığa Etkileri",
+          "D": "Temizlik maddelerini tanımlar.\nTemizlik maddelerinin kullanım alanlarını açıklar.\nTemizlik maddelerinin önemini açıklar.\nTemizlik maddelerini genel olarak sınıflandırır (sabun, deterjan ve diğer temizlik maddeleri).\nTemizlik maddelerini etki ettiği kir türüne göre sınıflandırır ( yağ çözücü, kireç ve pas çözücü vb.)\nTemizlik maddeleri ile ilgili görsel materyal tasarlar.\nTemizlik maddelerinin kullanım alanları ile ilgili görsel materyal tasarlar.\nTemizlik maddelerinin çevreye etkilerini açıklar.\nTemizlik maddelerinin sağlığa etkilerini açıklar.\nTemizlik maddelerinin çevreye zararlı etkisini en aza indirmek için çözüm önerileri sunar.\nTemizlik maddelerinin canlı sağlığına zararlı etkisini en aza indirmek için çözüm önerileri sunar."
+        },
+        {
+          "theme": "Sabun ve Deterjanlar",
+          "hours": "50",
+          "E": "Sabun ve Deterjanların Etken Maddeleri\nSabun ve Deterjanların Temizleme Mekanizmaları\nSabun ve Deterjanların Özelliklerinin Karşılaştırılması",
+          "D": "Sabun ve deterjanın tanımını yapar.\nHidrofil, hidrofob ve yüzey aktif madde kavramlarını açıklar.\nSabun ve deterjanların kimyasal yapısını açıklar.\nSabun ve deterjanların etken maddelerini sınıflandırır.\nSabun ve deterjan çeşitlerini açıklar.\nSabun ve deterjanlar ile ilgili sunum yapar.\nSabun ve deterjanların kimyasal yapılarındaki hidrofil ve hidrofob uçları ile ilgili görsel materyal tasarlar.\nSabun ve deterjanların kullanım alanlarına ve etki ettiği kir çeşitlerine göre sınıflandırılması ile ilgili sunum hazırlar.\nKiri tanımlar.\nKir çeşitlerini sınıflandırır.\nSabun ve deterjanların kirle etkileşimini açıklar.\nMisel oluşumunu açıklar."
+        },
+        {
+          "theme": "Sabun ve Deterjan üretimi",
+          "hours": "80",
+          "E": "Sabun Üretimi\nDeterjan Üretimi",
+          "D": "Sabunlarda kullanılan yardımcı maddeleri sıralar.\nYardımcı maddelerin kullanım amaçlarını açıklar.\nYardımcı maddeleri sınıflandırır.\nSabun üretiminde kullanılan ekipmanları sıralar.\nKatı ve sıvı sabun üretim aşamalarını sıralar.\nSabun üretiminde kullanılan yardımcı malzemelerin kazandırdığı özelliklerle ilgili görsel materyal hazırlar.\nKatı sabun üretimi yapar.\nSıvı sabun üretimi yapar.\nDeterjanlarda kullanılan yardımcı maddeleri sıralar.\nDeterjan üretiminde kullanılan ekipmanları sıralar.\nDeterjan üretim aşamalarını sıralar.\nDeterjan üretiminde kullanılan yardımcı malzemelerin kazandırdığı özelliklerle ilgili görsel materyal hazırlar"
+        },
+        {
+          "theme": "Sabun ve Deterjan Analizleri",
+          "hours": "70",
+          "E": "Sabun Analizleri\nDeterjan Analizleri",
+          "D": "Sabun analizlerini sıralayarak açıklar.\nSabun analizinde kullanılacak ekipmanları sıralar.\nSabun analizi aşamalarını sıralar.\nSabunda serbest alkali analizi yapar.\nSabunda etil alkolde çözünmeyen madde analizi yapar.\nSabunda uçucu madde analizi yapar.\nDeterjan analizlerini açıklar.\nDeterjan analizinde kullanılacak ekipmanları sıralar.\nDeterjan analizi aşamalarını sıralar.\nDeterjanda klorür tayini yapar.\nDeterjanlarda köpük analizi yapar.\nDeterjanlarda fosfat analizi yapar."
+        },
+        {
+          "theme": "Dezenfektanlar",
+          "hours": "70",
+          "E": "Alkollü Dezenfektanlar\nYüzey Dezenfektanları",
+          "D": "Alkollü dezenfektanları açıklar.\nAlkollü dezenfektanların kullanım amacını ve alanlarını açıklar.\nİçeriğinde bulunan maddeleri sıralar.\nAlkollü dezenfektan üretiminde kullanılan ekipmanları sıralar.\nAlkollü dezenfektanların üretim aşamalarını sıralar.\nAlkollü dezenfektanların analizinde kullanılan ekipmanları sıralar.\nAlkollü dezenfektanların analiz aşamalarını sıralar.\nAlkollü dezenfektan üretimi yapar.\nAlkollü dezenfektanlarda alkol oranı analizi yapar.\nYüzey dezenfektanlarını açıklar.\nYüzey dezenfektanlarının kullanım amacını ve alanlarını açıklar.\nYüzey dezenfektanlarının üretiminde kullanılan ekipmanları sıralar."
+        },
+        {
+          "theme": "Diğer Temizlik Maddeleri",
+          "hours": "70",
+          "E": "Yüzey Temizleyiciler\nYağ ve Pas/Kireç Çözücüler\nLavabo/Gider Açıcılar",
+          "D": "Yüzey temizleyicilerini tanımlar.\nYüzey temizleyicileri kullanım alanlarına göre sınıflandırır.\nİçeriğinde bulunan maddeleri sıralar.\nYüzey temizleyicisi üretiminde kullanılan ekipmanları sıralar.\nYüzey temizleyicisi üretim aşamalarını sıralar.\nYüzey temizleyicisi analizinde kullanılan ekipmanları sıralar.\nYüzey temizleyicisi analiz aşamalarını sıralar.\nYüzey temizleyicisi üretimi yapar.\nYüzey temizleyicisinde alkol miktarı tayini yapar.\nYağ çözücüleri tanımlar.\nYağ çözücüleri kullanım alanlarına göre sınıflandırır.\nYağ çözücü üretiminde kullanılan ekipmanları sıralar."
+        }
+      ],
+      "hash": "d7af6cefff8bd2848dce4ea5de9e6f9583ce3670ec2fc6e99d27ba6535b15b72",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "ÇİMENTO ANALİZLERİ 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/kimya_mem9.rar",
+      "units": [
+        {
+          "theme": "Çimentoda Fiziksel Analizler",
+          "hours": "72",
+          "E": "Araç-gereç temini\nYoğunluk tayini\nPiriz süresi tayini\nYüzey alanı tayini\nTane büyüklüğü tayini\nHacim sabitliği tayini\nBasınç ve eğilme dayanımı tayini",
+          "D": "Analizde kullanılacak araç gereçleri sıralar.\nAraç-gereçlerin özelliklerini açıklar.\nYapılacak işe göre gerekli araç-gereçleri belirler.\nBelirlenen araç-gereçlerin temini için talepte bulunur.\nGelen araç-gereçlerin miktar ,sayı, cins gibi özelliklerini kontrol eder.\nYoğunluk tayini işlem sırasını açıklar.\nYoğunluk hesaplama yöntemini açıklar.\nAnalizde kullanılacak araç-gereçleri hazırlar.\nKurutulmuş bir le Chatelier balonu alır.Sıfır veya bir ml çizgisine kadar\nterebentin,neft veya gaz yağı ile doldurur.Su banyosunda sabit sıcaklıkta bekletir.\nDoldurduğu sıvının hacmini balonun mezür kısmından okur ve kaydeder.(V1)\n64 g kurutulmuş çimentoyu terazide tartar ve balona dökmeden aktarır.Balonun kapağını kapatarak kendi etrafında birkaç kez çevirir ve kapağı açarak çimento içinde gelen hava kabarcıklarının dışarı çıkmasını sağlar ve kapağı kapatır."
+        },
+        {
+          "theme": "Çimentoda Kimyasal Analizler",
+          "hours": "72",
+          "E": "Numune hazırlama\nSiO2 tayini\nSO3 tayini\nFe2O3 tayini.\nMgO tayini\nCaO tayini\nAtıkların bertarafı",
+          "D": "Numune alma ve önemini açıklar.\nKatılardan Numune almayı açıklar\nSıvılardan numune almayı açıklar.\nGazlardan numune almayı açıklar\nAlınacak numunenin özellikleri ile ilgili GBF’undan bilgi edinir.\nNumune Kabını ve Aparatlarını hazırlar.\nİlgililerden numune alınacak yerin hazırlanmasını ister.\nNumuneyi özelliğine göre homojen olarak alır.\nNumuneyi etiketler ve kaydeder.\nNumuneyi analize hazırlar.\nSiO2 analizinin gerekçesini ve prensibini açıklar.\nSiO2 analizi işlem sırasını açıklar."
+        }
+      ],
+      "hash": "dfd697359ffe49c1f3dc75ca0e7b3ca1471018755d22b9de49906b469ac2bb9c",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "ÇİMENTO ÜRETİMİ 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/kimya_mem9.rar",
+      "units": [
+        {
+          "theme": "Çimento ve Hammaddeleri",
+          "hours": "34",
+          "E": "Çimentonun tanımı ve çeşitleri\nÇimentonun kullanım alanları\nHammaddelerin sınıflandırılması ve özellikleri",
+          "D": "Çimentoyu tanımlar.\nÇimentonun önemini açıklar.\nÇimento çeşitlerini sıralar.\nÇimento çeşitlerini açıklar.\nÇimentonun önemi ve çeşitleri ile ilgili sunum hazırlar.\nÇimento fabrikalarının çevreye olan etkileri ile ilgili sunum hazırlar.\nÇimentonun kullanım alanlarını sıralar.\nÇimentonun kullanım alanlarını açıklar.\nÇimentonun Türkiye ekonomisindeki yerini açıklar.\nÇimentonun Türkiye ve dünyadaki kullanımı ile ilgili sunum hazırlar.\nÇevredeki bir çimento fabrikasını yerinde inceler.\nBirinci grup hammaddeleri sıralar."
+        },
+        {
+          "theme": "Farin Hazırlama ve Ekipmanları",
+          "hours": "50",
+          "E": "Ekipmanlar\nFarin hazırlama",
+          "D": "Klinker hazırlama ve önemini açıklar.\nKlinker hazırlamada kullanılan soğutma sistemlerini açıklar.\nKlinker hazırlama ekipmanlarını açıklar\nKlinker hazırlamada kullanılan enerji kaynaklarını ve sistemlerini açıklar.\nKlinkerleşme tepkimelerini yazar açıklar.\nKlinker hazırlama ekipmanlarının işlevlerini açıklar ve kullanır.\nFırın çalışma sistemlerini kontrol eder.\nSoğutma sistemlerini kontrol eder.\nÜretim sırasında oluşan arızaları tespit eder.\nBaca gazı ve fan temizliği yapar.\nKlinker hazırlama işlem sırasını açıklar.\nKlinker hazırlama akım şemasını açıklar."
+        },
+        {
+          "theme": "Klinker Hazırlama ve Ekipmanları",
+          "hours": "50",
+          "E": "Ekipmanlar\nKlinker hazırlama",
+          "D": "Çimento öğütme ve önemini açıklar\nÇimento öğütme sırasında eklenen katkı maddelerini açıklar\nÇimento öğütmede kullanılan ekipmanları açıklar.\nÇimento öğütme akım şemasını çizer.\nDeğirmende bilye şarjı yapar.\nDeğirmen plakalarını değiştirir.\nDeğirmende kemer oluşumunu önler.\nDeğirmen temizliğnin yapılmasını sağlar.\nÜretim sistemlerinin durdurulması ve devreye alınmasına destek verir.\nÇimeto öğütme işlemini sıralar.\nÇimento öğütme akım şemasını açıklar.\nÇimento öğütme ekipmanlarını hazırlar."
+        },
+        {
+          "theme": "Çimento Öğütme",
+          "hours": "50",
+          "E": "Öğütme Ekipmanları\nÖğütme",
+          "D": "Paketlemede kullanılan malzemeleri açıklar.\nPaketlemede kullanılan kağıdın özelliklerini açıklar\nPaketleme çeşitlerini açıklar.\nÇimento paketleme ekipmanlarını sıralar.\nÇimento paketleme akış şemasını çizer.\nPaketleme ekipmanlarını kullanır.\nÇimento paketleme işlemini sıralar\nÇimento paketleme akım şemasını açıklar\nÇimento paketleme ekipmanlarını hazırlar.\nSilolardaki mamul çimentoyu havalı bantlar ve elevatörler vasıtası ile bunkerlere alır.\nÇimento paketleme ekipmanlarını çalıştırır.\nİstenilen miktarda çimentoyu paketler."
+        },
+        {
+          "theme": "Paketleme",
+          "hours": "32",
+          "E": "Paketleme ekipmanları\nÇimento paketleme",
+          "D": "Paketleme ekipmanları\nÇimento paketleme"
+        }
+      ],
+      "hash": "f75b77a7b4bd564867e59c9683fcb3d0df08dccb1c6de63540eb4d9f56b6f05e",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "AHİLİK KÜLTÜRÜ VE GİRİŞİMCİLİK 12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/kimya_mem9.rar",
+      "units": [
+        {
+          "theme": "Ahilik Kültürü ve Meslek Etiği",
+          "hours": "12",
+          "E": "Etkili İletişim\nAhilik Kültürü ve Meslek Etiği",
+          "D": "İletişim türlerini ve araçlarını açıklar.\nİnsan ilişkilerini düzenleyen kuralları açıklar.\nKurum içi/dışı iletişimi etkileyen temel faktörleri açıklar.\nİş hayatında uyulması gereken kuralları sıralar.\nİş ve sosyal yaşamında kendini geliştirme yollarını açıklar.\nEtkili iletişim kurabilmek için gerekli iletişim araçlarını kullanır.\nİnsan ilişkilerini düzenleyen kurallara örnek verir.\nİş hayatında uyulması gereken kurallarla ilgili drama yapar.\nKurum içi/dışı iletişimin temel faktörleri ile ilgili sunum yapar.\nMillî ve manevi değerler ile ahilik kültürünün önemini açıklar.\nAhiliğin tarihsel gelişimini açıklar.\nAhilik kültürünün Türk toplumundaki yerini açıklar."
+        },
+        {
+          "theme": "Girişimcilik",
+          "hours": "24",
+          "E": "Girişimci Fikirler Geliştirme\nMeslek Grubuyla İlgili Örnek İş Kurma Modelleri\nPazarlama Planı\nFikrî ve Sınai Mülkiyet Hakları Tescil Süreçleri",
+          "D": "Girişimcilik ile ilgili kavramları açıklar.\nBaşarılı girişimcilerin nitelik ve becerilerini açıklar.\nGirişimcilikte başarıyı etkileyen faktörleri açıklar.\nGirişimcilik sürecini açıklar.\nGünümüzde başarılı olan girişimcilerin sahip olduğu özellikleri tespit eder.\nMesleğine yönelik iş modeli hazırlar.\nİş planına uygun gerekli maddi kaynakları tespit eder.\nİş fikri geliştirir.\nKaynaklar (finansal kaynaklar) açıklar.\nMüşteri kavramını açıklar.\nGirişimci düşünme yöntemlerini açıklar.\nTrendleri açıklar."
+        }
+      ],
+      "hash": "4012241031fb03758e259bfa7a6fecb2e6f8ca3646141a21a4569557b6d7f77b",
+      "formDate": "10.07.2025",
+      "grade": "12",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/AHİLİK KÜLTÜRÜ VE GİRİŞİMCİLİK 12 (Ortak).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "BOYADA KALİTE KONTROL İŞLEMLERİ 12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/kimya_mem9.rar",
+      "units": [
+        {
+          "theme": "Boya Uygulama Özellikleriyle İlgili Testler",
+          "hours": "36",
+          "E": "Seyrelme Oranı\nİletkenlik\nYüzey Gerilimi ve Temas Açısı Testleri\nKuru Film Kalınlığı\nYaş Film Kalınlığı\nÖrtücülük Testleri\nKaplama Gücü\nSprey Tozuna Duyarlılık\nAkma Limiti\nPinhol Limiti\nKöpük Kararlılığı Testi\nKuruma Süresi Testleri",
+          "D": "Seyrelme oranı kavramını açıklar.\nSeyrelme oranını belirleme işlemini açıklar.\nHesaplamaları açıklar.\nTest için hazırlık yapar.\nBoyayı karıştırarak, hava kabarcığı kalmadan homojen hale getirir.\nİnceltici çözgen karışımını hazırlar.\nKarışım oranını kaydeder.\nKarışımı kademeli olarak birkaç aşamada numuneye ekler.\nKarışımdan tekrar numune alır.\nNumunenin viskozitesini ölçer.\nSeyrelme oranını hesaplar.\nRaporunu hazırlar."
+        },
+        {
+          "theme": "Kuru Film Özellikleriyle İlgili Testler",
+          "hours": "44",
+          "E": "Yapışma Testleri\nSertlik Testleri\nEsneklik ve Sağlamlık Testleri\nÇizilme Direnci Testleri\nAşınma Direnci Testleri\nDarbe Direnci Testi\nGörsel Film Özellikleri\nKimyasallara Direnç Testleri\nSu ve Nem Direnci Testleri\nHızlandırılmış Korozyon Testleri\nDış Ortama Direnç İle İlgili Testler\nÖrtme Gücü\nRenk Kontrolü\nDepolama Kararlılığı Testi",
+          "D": "Boyada yapışma kavramını açıklar.\nBoyanın yapışmasını engelleyen faktörleri açıklar.\nYapışma testlerini sıralar.\nYapışkan bant testinin işlem basamaklarını açıklar\nTest için hazırlık yapar.\nTest plakasını hazırlar.\nTest plakasının kurumasını bekler.\nTestte kullanılacak boya uygulanmış panelleri şartlandırma koşullarında deneyden önce 16 saat tutar.\nTest paneli üzerinde elle bıçağı dik tutarak kesme işlemi yapar\nYüzeyde yapılan kesme işlemlerini gözle değerlendirir ve sınıfını belirler.\nTesti panel üzerinde en az 3 farklı yerde tekrarlar.\nRaporunu hazırlar."
+        },
+        {
+          "theme": "Yaygın Boya Film Kusurları",
+          "hours": "48",
+          "E": "Ara Kat Yapışma Zayıflığı\nBenard Hücreleri\nPusluluk ve Donuklaşma\nİpek Görüntüsü\nKenarlarda Boya Yığılması\nKırışma ve Kabarma\nKrater Oluşumu\nPinhol ve Gaz Hapsi\nPortakal Kabuğu Görünümü\nSarkma ve Akma\nSu Lekelenmesi Görünümü\nSürtme ve Ovalama İle Renk Değişimi\nSütlenme Görünümü\nTanecik Oluşumu\nTaşma Oluşumu\nTelgraf Oluşumu\nTepe ve Çukur Oluşumu",
+          "D": "Yaygın boya film kusurlarını listeler.\nSilikon katkılar ve özelliklerini açıklar.\nAra kat yapışma sorunlarına yol açan mekanizmayı açıklar.\nAra kat yapışma zayıflığını düzeltmek için yapılması gereken işlemleri açıklar.\nTest için hazırlık yapar.\nİyi temizlenmemiş test plakasına film çeker.\nTest plakası üzerinde ara kat yapışma zayıflığını gözlemler.\nTest plakasını zımpara ile yeniden temizler.\nTest plakasına tekrar film çeker.\nTest plakasını tekrar gözlemler.\nİki test plakasını karşılaştırır.\nRaporunu hazırlar"
+        },
+        {
+          "theme": "Yaş Uygulamalarda Oluşan Film Kusurları",
+          "hours": "16",
+          "E": "Bağlayıcı Göçmesi\nGölgelenme Oluşumu\nKendi Sprey Tozuna Duyarlılık\nBaşka Bir Sprey Tozuna Duyarlılık\nYüzeyden Kaçma ve Islatmama\nYüzme Oluşumu",
+          "D": "Bağlayıcı göçmesi kavramını açıklar.\nBağlayıcı göçmesi kusurunu açıklar.\nBağlayıcı göçmesi kusurunu engellemek için yapılması gereken işlemleri açıklar.\nTest için hazırlık yapar.\nAlt kat numunesinden alır.\nTest plakasına film tabakası çeker.\nTest plakasının kurumasını bekler.\nÜzerine üst kat numunesinden film çeker.\nTest plakası üzerinde bağlayıcı göçmesi kusurunu gözlemler.\nAlt kat numunesine hızlı buharlaşan çözücü ekler.\nNumuneyi karıştırarak homojen hale getirir.\nTekrar test plakasına film tabakası çeker."
+        }
+      ],
+      "hash": "4a29501ad90c21bc173846fbe5afe16acc8835fde5d881c4bc779ef53d1314c5",
+      "formDate": "10.07.2025",
+      "grade": "12",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "DERİ ANALİZLERİ 12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/kimya_mem9.rar",
+      "units": [
+        {
+          "theme": "Yarı Mamül Deri Analizleri",
+          "hours": "24",
+          "E": "Deri Özü Tayini\nKül Tayini\nKrom Miktarı Tayini\nKaynama Testi",
+          "D": "Kullanılacak araç ve gereçleri sıralar.\nKimyasal analizler için deriden alınacak numune yerlerini açıklar.\nHassas ölçüm yaparken dikkat edilecek hususları sıralar.\nDeri özü tayininin amacını açıklar.\nDeri özü tayini ile ilgili testin işlem aşamalarını açıklar.\nKullanılacak araç ve gereçleri hazırlar.\nDeriden numune kesilecek yeri duyarlı olarak belirleyerek test parçasını keser.\nNumuneyi küçük parçalara böldükten sonra öğütür.\nHassas ölçüm yapar.\nDeney düzeneğini titizlikle kurar ve dikkatle deneyi yapar.\nGözlemlerini not eder.\nKül tayini yapmada kullanılacak araç gereçleri sıralar."
+        },
+        {
+          "theme": "Mamül Deri Analizleri",
+          "hours": "24",
+          "E": "Nem Tayini\nYağ Miktarı Tayini",
+          "D": "Nem tayini testi için gerekli araç gereçleri sıralar\nMamul derideki su miktarının tespitinin amacını açıklar.\nMamul derideki su miktarını tespit etme testinin yapılışını açıklar\nNem tayini testi için gerekli araç gereçleri hazırlar.\nNem tayini için numune deriden test parçasını keser ve parçalayarak öğütür.\nNumuneden hassas tartım yapar.\nNumune kapını sabit tartıma getirir.\nNem tayini testini yapar.\nGözlemlerini not eder.\nYağ tayini testi için gerekli araç gereçleri sıralar.\nÇeker ocakta çalışma kurallarını açıklar.\nDerideki yağ tayini yapılmasının amacını açıklar."
+        },
+        {
+          "theme": "Mamül Deride Fiziksel Testler",
+          "hours": "24",
+          "E": "Kopma Ve Uzama Testi\nYırtılma Testi\nHava Geçirgenliği Testi\nSu Geçirmezlik Testi\nDerilerde Bükülme Dayanımı Testi\nSürtünmeye Karşı Renk Haslığı Testini",
+          "D": "Kullanılacak araç ve gereçleri sıralar.\nFiziksel teste numune alınacak yerleri açıklar.\nKopma ve uzama testinin amacını açıklar.\nMamul derideki kopma ve uzama dayanıklılığını ölçme testinin yapılışını açıklar.\nKullanılacak araç ve gereçleri hazırlar.\nNumune deriden test parçasını kalıpla keser.\nNumune deride kalınlık ölçümü yapar.\nNumuneyi test cihazının çenelerine tutturur.\nNumune deride kopma ve uzama testini yapar.\nGözlemlerini not eder.\nTekniğine göre kumpas kullanmanın aşamalarını sıralar.\nYırtılma dayanımının önemini açıklar."
+        }
+      ],
+      "hash": "515b66d8f1242086e56667c35688a4960d8a6fead586f04e5e85a3c8ac71dafe",
+      "formDate": "10.07.2025",
+      "grade": "12",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "HAM DERİ 12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/kimya_mem9.rar",
+      "units": [
+        {
+          "theme": "Büyükbaş Hayvan Derileri",
+          "hours": "54",
+          "E": "Büyükbaş Hayvan Derilerini Tasnifini\nHam Derilerin Konservasyonu\nBüyükbaş Hayvan Derilerini Depolama",
+          "D": "Ham derileri sınıflandırılması için gerekli araç gereçleri sıralar.\nHam deri kaynaklarını açıklar.\nHam derinin yapısal özelliklerini açıklar.\nHam derilerini sınıflandırılmasında dikkat edilecek durumları açıklar.\nHam derilerin bozulma belirtilerini ve neden olan etkenleri açıklar.\nHam derileri sınıflandırılması için gerekli araç gereç ve derileri hazırlar.\nTerazi kalibrasyonun ayarını kontrol eder.\nHam Derilerin hassas olarak tartımını yapar.\nAğırlıklarına göre ham derilerin sınıflandırılması yapar.\nHam derileri farklı özelliklerine göre sınıflandırılması yapar. (coğrafi bölge, ırk, cinsiyet...)\nHam derilerin konservasyonu için gerekli araç gereçleri sıralar.\nKonservasyonun amacını ve önemini açıklar."
+        },
+        {
+          "theme": "Küçükbaş Hayvan Derileri",
+          "hours": "54",
+          "E": "Küçükbaş Hayvan Derilerini Sınıflandırma\nKüçükbaş Hayvan Derilerini Koruma Ve Depolama",
+          "D": "Küçükbaş hayvan derisi kaynaklarını açıklar.\nKüçükbaş hayvan derisinin yapısal özelliklerini açıklar.\nKüçükbaş hayvan derilerinin sınıflandırılmasında dikkat edilecek durumları açıklar.\nKüçükbaş hayvan derilerini sınıflandırmak için hazırlar.\nKüçükbaş hayvan derilerini tartmak için terazinin kalibrasyonunu kontrol eder.\nKüçükbaş hayvan derilerinin hassas tartımını yapar.\nKüçükbaş hayvan derilerini ağırlıklarına ve yapısal özelliklerine göre sınıflandırılması yapar.\nKüçükbaş hayvan derilerinin konservasyonu ve depolanması için gerekli araç gereçleri sıralar.\nKonservasyonun ve depolamanın amacı ve önemi açıklar.\nKüçükbaş hayvan derilerini istifleme kurallarını açıklar.\nKonservasyon ve istifleme yöntemlerini açıklar.\nKonservasyon etkileyen faktörleri açıklar."
+        }
+      ],
+      "hash": "f5546bf911693c860292f0f5046b4bccae54c13a0818c4ef7ee9558febb9a9c8",
+      "formDate": "10.07.2025",
+      "grade": "12",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "KAĞIT İŞLEME 12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/kimya_mem9.rar",
+      "units": [
+        {
+          "theme": "Bobin Kesimi",
+          "hours": "36",
+          "E": "Kâğıt bobin kesme makinesi ile bobin kesme\nKarton bobin kesme makinesi ile karton kesme\nKuşe kesme makinesi ile kuşe kesme\nSeri bobin kesme makinesi ile kağıt kesme\nMiğfer boru makinesi kullanma",
+          "D": "Kâğıt bobin kesme makinesi çeşitlerini açıklar.\nKâğıt bobin kesme makinesinin özelliklerini açıklar.\nKâğıt bobin kesme makinesini kullanma talimatını açıklar.\nKâğıt bobin kesme makinesinin gergi ayarlama işlemini açıklar\nKâğıt bobin kesme makinesinin miğferlerinin yerleştirme işlemini açıklar\nKağıt bobin kesme işleminin uygulamasını açıklar.\nKâğıt bobin kesme makinesinin gergi ayarlarını yapar\nKâğıt bobin kesme makinesinin miğferlerinin yerleştirme işlemini yapar\nKâğıt bobin kesme makinesinde kesme işlemini yapar.\nKarton bobin kesme makinesi çeşitlerini açıklar.\nKarton bobin kesme makinesinin özelliklerini açıklar.\nKarton bobin kesme makinesini kullanma talimatını açıklar."
+        },
+        {
+          "theme": "Ebatlama",
+          "hours": "36",
+          "E": "Ebat kesme\nGiyotin bıçağı ile kesme",
+          "D": "Ebat kesme makinesinin özelliklerini açıklar.\nEbat kesme makinesini kullanma talimatını açıklar.\nStandart ebat ölçülerini sıralar.\nEbatlara göre ayarlama çeşitlerini açıklar.\nEbat kesme makinesi ile kesme işlemini açıklar.\nEbat kesme makinesinde standart ebat ölçülerini belirler.\nEbat kesme makinesinde genişlik ayarı yapar.\nEbat kesme makinesinde boy ayarı yapar.\nEbat kesme makinesinde kesme işlemini yapar.\nGiyotin bıçağın özelliklerini açıklar.\nGiyotin bıçağın kullanma talimatını açıklar.\nGiyotin bıçağının çalışma yönergesini açıklar."
+        },
+        {
+          "theme": "Ambalaj",
+          "hours": "36",
+          "E": "Ebatları paketleme\nPaketleri şiringleme\nBobinleri ambalajlama",
+          "D": "Ebatlama yöntemlerini açıklar.\nMamulün türlerini sıralar\nGramajlamayı açıklar\nMamül türlerine göre (Kağıt, karton, kuşe) paketleme yapar.\nGramajlarına göre (kalınlık, yoğunluk, hacimlilik) paketleme yapar.\nŞiring makinesinin özelliklerini açıklar.\nŞiring makinesinin çeşitlerini açıklar.\nŞiring makinesini kullanma talimatını açıklar.\nÜrün türüne göre etiketleme yöntemini açıklar\nÜrünü şiringleme yapar\nÜrünü etiketleme yapar\nBobinleri ambalajlamada kullanılacak ambalaj malzemeleri sıralar."
+        },
+        {
+          "theme": "Kâğıdı Mamül Ürünlere Dönüştüren Makinelerin Kullanımı",
+          "hours": "36",
+          "E": "Tek ortalı defter makinesini kullanma\nFormalı defter makinesini kullanma\nBloknot defter makinesini kullanma\nSpiralli defter makinesini kullanma\nBilgisayar sürekli form makinesini kullanma\nYazar kasa ve faks rulo makinesini kullanma",
+          "D": "Tek ortalı defter makinesi çeşitlerini açıklar.\nTek ortalı defter makinesinin özelliklerini açıklar.\nTek ortalı defter makinesinin kullanma talimatlarını açıklar.\nTek ortalı defter makinesinin çalıştırılmasını açıklar.\nTek ortalı defter makinesinin çizgi ayarını açıklar.\nTek ortalı defter makinesinin dikiş ayarını açıklar.\nTek ortalı defter makinesinin kesme ayarını açıklar.\nTek ortalı defter makinesi ile çizgi baskısını açıklar\nTek ortalı defter makinesi ile harmanlamayı açıklar\nTek ortalı defter makinesi ile kapak ayarını açıklar.\nTek ortalı defter makinesi ile şiriglemeyi açıklar\nTek ortalı defter makinesinin çizgi ayarını yapar."
+        },
+        {
+          "theme": "İstifleme ve Sevkiyat",
+          "hours": "36",
+          "E": "Ürünleri cinslerine göre istifleme\nBilgisayara aktarma ve form düzenleme\nSevkıyat",
+          "D": "İstiflemede kullanılacak mamül maddeleri sıralar.\nİstiflemede kullanılacak yarı mamül ürünleri sıralar\nİstiflemede kullanılacak ebatları açıklar\nStandart ebatlara göre mamül maddeleri istifler\nStandart ebatlara göre yarı mamül maddeleri istifler\nSipariş ölçülerine göre mamül maddeleri istifler\nSipariş ölçülerine göre yarı mamül maddeleri istifler\nSipariş formunu açıklar.\nİrsaliye evrakını açıklar.\nDüzenli ambarın taşıması gereken özellikleri açıklar.\nAmbar girdi çıktılarının bilgisayar ortamında kayıdını yapar\nSipariş formunu düzenler."
+        }
+      ],
+      "hash": "63c857a62a35fa009f17d3ed56453cfa60ea87d25c8ca6e71605fe6108f3ffe0",
+      "formDate": "10.07.2025",
+      "grade": "12",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "KOZMETİK ÜRÜNLERİ VE ÜRETİMİ 12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/kimya_mem9.rar",
+      "units": [
+        {
+          "theme": "Kozmetik Ürünleri ve Özellikleri",
+          "hours": "18",
+          "E": "Kozmetik Ürünlerinin Sınıflandırılması\nKozmetik Ürünlerinin Çevreye ve Sağlığa Etkileri",
+          "D": "Kozmetik ürünlerini tanımlar.\nKozmetik ürünlerinin önemini açıklar.\nKozmetik ürünlerini genel olarak sınıflandırır.\nKozmetik ürünlerinin kullanım alanlarını sıralar.\nKozmetik ürünlerine örnekler verir.\nKozmetik ürünlerinin kullanım alanlarına örnekler verir.\nKozmetik ürünlerinin kullanım alanları ile türlerini ilişkilendirir.\nKozmetik ürünlerinin uygulama alanları ile türlerini ilişkilendirir.\nKozmetik ürünlerinin çevreye (hava, su, toprak vb.) etkilerini açıklar.\nKozmetik ürünlerinin sağlığa etkilerini açıklar.\nKozmetik ürünlerinin çevreye zararlı etkilerini en aza indirmek için çözüm önerileri sunar.\nKozmetik ürünlerinin canlı sağlığına zararlı etkilerini en aza indirmek için çözüm önerileri sunar."
+        },
+        {
+          "theme": "Cilt Kozmetikleri",
+          "hours": "84",
+          "E": "Kremler\nLosyonlar\nDeodorantlar\nCilt maskeleri",
+          "D": "Kremlerin tanımını ve özelliklerini açıklar.\nKullanım yerlerine göre krem türlerini sıralar.\nKremlerin bileşimini açıklar.\nKremlerin üretiminde kullanılan etken ve yardımcı maddeleri sıralar.\nKremlerin bileşimine katılan diğer maddeleri sıralar.\nKrem üretim aşamalarını sıralar.\nKremlere yapılan analizleri açıklar.\nÜretim ekipmanlarını hazırlar.\nTartım hesaplarını yapar.\nTartım yapma prosedürüne göre üretim formülündeki madde tartımlarını yapar.\nKarıştırma işlemlerini yapar.\nKrem üretimi yapar."
+        },
+        {
+          "theme": "Toz ve Pigmentli Ürünler",
+          "hours": "90",
+          "E": "Pudralar\nAllıklar\nFondötenler\nDudak boyaları\nTırnak Cilaları\nGöz Ürünleri",
+          "D": "Pudraların tanımını ve özelliklerini açıklar.\nKullanım yerlerine göre pudra türlerini sıralar.\nPudraların bileşimini açıklar.\nPudraların üretiminde kullanılan etken ve yardımcı maddeleri sıralar.\nPudra bileşimine katılan diğer maddeleri sıralar.\nPudra üretim aşamalarını sıralar.\nPudralara yapılan analizleri açıklar.\nÜretim ekipmanlarını hazırlar.\nTartım hesaplarını yapar.\nTartım yapma prosedürüne göre üretim formülündeki madde tartımlarını yapar.\nUfaltma ve öğütme işlemlerini öğütücüde yapar.\nKarıştırma işlemlerini yapar."
+        },
+        {
+          "theme": "Saç Kozmetikleri",
+          "hours": "84",
+          "E": "Şampuanlar\nSaç Kremleri\nSaç Şekillendiriciler\nSaç Boyaları",
+          "D": "Şampuanların tanımını ve özelliklerini açıklar.\nKullanım amacına göre şampuanların türlerini sıralar.\nŞampuanların bileşimini açıklar.\nŞampuanların üretiminde kullanılan etken ve yardımcı maddeleri sıralar.\nŞampuan bileşimine katılan diğer maddeleri sıralar.\nŞampuan üretim aşamalarını sıralar.\nŞampuanlara yapılan analizleri açıklar.\nÜretim ekipmanlarını hazırlar.\nTartım hesaplarını yapar.\nTartım yapma prosedürüne göre üretim formülündeki madde tartımlarını yapar.\nKarıştırma işlemini yapar.\nŞampuan üretimi yapar."
+        },
+        {
+          "theme": "Ağız Bakım Ürünleri",
+          "hours": "18",
+          "E": "Diş Macunları\nAğız Bakım Suları",
+          "D": "Diş macunlarının tanımını ve özelliklerini açıklar.\nKullanım amacına göre diş macunlarının türlerini sıralar.\nDiş macunlarının bileşimini açıklar.\nDiş macunlarının üretiminde kullanılan etken ve yardımcı maddeleri sıralar.\nDiş macunlarının bileşimine katılan diğer maddeleri sıralar.\nDiş macunu üretim aşamalarını sıralar.\nDiş macunlarına yapılan analizleri açıklar.\nDiş macunları üretim ekipmanlarını tanır.\nDiş macunları üretim aşamaları ile ilgili görsel materyal hazırlar.\nDiş macunlarına yapılan analizlere örnekler verir.\nAğız bakım sularının tanımını ve özelliklerini açıklar.\nKullanım amacına göre ağız bakım sularının türlerini sıralar."
+        },
+        {
+          "theme": "Bebek Kozmetikleri",
+          "hours": "18",
+          "E": "Bebek Pudraları\nPişik Önleyici Kremler\nBebek Krem ve Yağları\nBebek Sabun ve Şampuanları",
+          "D": "Bebek pudralarının tanımını ve özelliklerini açıklar.\nBebek pudralarının türlerini sıralar.\nBebek pudralarının bileşimini açıklar.\nBebek pudralarının üretiminde kullanılan etken ve yardımcı maddeleri sıralar.\nBebek pudraları bileşimine katılan diğer maddeleri sıralar.\nBebek pudralarının üretim aşamalarını sıralar.\nBebek pudralarına yapılan analizleri açıklar.\nBebek pudraları üretim ekipmanlarını tanır.\nBebek pudraları üretim aşamaları ile ilgili görsel materyal hazırlar.\nBebek pudralarına yapılan analizlere örnekler verir.\nPişik önleyici kremlerin tanımını ve özelliklerini açıklar.\nPişik önleyici kremlerin türlerini sıralar."
+        },
+        {
+          "theme": "Kolonya ve Parfümler",
+          "hours": "48",
+          "E": "Kolonya\nParfüm",
+          "D": "Kolonyaların tanımını ve özelliklerini açıklar.\nKolonyaların türlerini sıralar.\nKolonyaların bileşimini açıklar.\nKolonyaların üretiminde kullanılan etken ve yardımcı maddeleri sıralar.\nKolonyaların bileşimine katılan diğer maddeleri sıralar.\nKolonyaların üretim aşamalarını sıralar .\nKolonyalara yapılan analizleri açıklar.\nÜretim ekipmanlarını hazırlar.\nHacim hesaplarını yapar.\nPipetle hacim alma prosedürüne göre üretim formülündeki maddelerin hacim ölçümünü yapar.\nKarıştırma işlemlerini yapar.\nKolonya üretimi yapar."
+        }
+      ],
+      "hash": "b7cfae01f99fbde9b6fd53b41d2c161062fcee2912e9cfe5284f128744505f65",
+      "formDate": "10.07.2025",
+      "grade": "12",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "KÜRK TEKNOLOJİSİ 12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/kimya_mem9.rar",
+      "units": [
+        {
+          "theme": "Kürklük Derilerin Konservasyonu",
+          "hours": "8",
+          "E": "Kürklük Hayvan Derilerinin Sınıflandırılması\nKürklük Hayvan Derilerini Yüzme Ve Konservasyonu",
+          "D": "Kürklük hayvan derilerinin sınıflandırılmasında gerekli araç gereçleri sıralar.\nKürklük deri türlerini sıralar.\nKürklük hayvan derilerinin yapısal özelliklerini açıklar.\nKürklük derilerin sınıflandırılmasında gerekli araç gereçleri hazırlar.\nKürklük derileri türlerine göre sınıflandırarak istifler.\nKürklük derilerin kıl yapısına göre sınıflandırmasını yapar.\nKürklük derileri elyaf yapısına göre sınıflandırarak istifler.\nYüzey alanına göre sınıflandırarak istifler.\nGözlemlerini not eder.\nKürklük derilerin yüzülmesinde ve konservasyonunda gerekli araç gereç ve kimyasalları sıralar.\nKürklük derileri yüzme tekniğini açıklar.\nKürklük deri konservasyonunun amacını ve önemini açıklar."
+        },
+        {
+          "theme": "Kürklük Deri İşleme",
+          "hours": "64",
+          "E": "Kürklük Derileri Islatma\nKürklük Derileri Tabaklamaya Hazırlama\nKürklük Derileri Tabaklama\nKürlük Derileri Boyama\nKürlük Derileri Yağlama\nKürklük Derilerin Tüylerini Kırparak Tarama\nTüy Yapısının Kalitesini Artırma",
+          "D": "Kürklük derilerin yıkanmasında ve ıslatılmasında gerekli araç gereç ve kimyasalları sıralar.\nYıkamanın amacını ve önemini açıklar.\nIslatmanın amacını ve önemini açıklar.\nIslatma tekniklerini sıralar.\nIslatma kontrolünü izah eder.\nIslatma reçetesini açıklar.\nKürklük derilerin yıkanmasında ve ıslatılmasında gerekli araç gereç ve kimyasalları hazırlar.\nDeri yüzeyinde bulunan kirliliği giderir.\nIslatma için deriyi ve kimyasalları hazırlar.\nIslatma reçetesini doğru okur.\nKuralına uygun olarak ıslatma işlemini yapar.\nIslatma kontrolünü yapar."
+        }
+      ],
+      "hash": "6ce4e6769d52b96b3388b51a62f0107774bccf7bf0fe5586a985a613f6c65d4d",
+      "formDate": "10.07.2025",
+      "grade": "12",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "ORGANİK KİMYA 12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/kimya_mem9.rar",
+      "units": [
+        {
+          "theme": "Organik Bileşikler",
+          "hours": "35",
+          "E": "Organik Bileşikler\nOrganik Bileşiklerde Elementel Analiz\nMolekül Geometrisi Ve Modelleri\nFonksiyonel Gruplar Ve Özellikleri\nOrganik Bileşiklerin Mol Kütlesi",
+          "D": "Organik ve anorganik maddeleri listeler.\nOrganik ve anorganik bileşiklerin farklarını listeler.\nBasit formül kavramını açıklar.\nMolekül formülü kavramını açıklar.\nYapı formülü kavramını açıklar.\nBasit, molekül ve yapı formülleri ile ilgili hesaplamaları açıklar.\nOrganik ve anorganik maddelere örnekler verir.\nMolekül formülü verilen bir bileşiğin basit ve yapı formülünü yazar.\nVerilen bir molekülü çizgi bağ modeli ile gösterir.\nBasit, molekül ve yapı formülleri ile ilgili problemleri çözer.\nDeneye hazırlık yapar.\nDeney düzeneğini kurar."
+        },
+        {
+          "theme": "Alifatik Hidrokarbonlar",
+          "hours": "30",
+          "E": "Metanın Özellikleri\nEtilenin Özellikleri\nAsetilenin Özellikleri",
+          "D": "Karbon elementi ve özelliklerini açıklar.\nÖrnek üzerinde Lewis gösterimini açıklar.\nHibritleşme türlerini örneklerle açıklar.\nMolekül geometrisini örnek vererek açıklar.\nOrganik moleküllerde rezonans ve tautomeriyi açıklar.\nAlkanları ve sikloalkanları adlandırılmasını açıklar.\nAlkilleri adlandırır.\nAlkilhalojenürlerin önemini açıklar.\nAlkanların izomerlerini açıklar.\nAlkanların elde edilme yöntemlerini sıralar.\nWurtz sentezi ile alkanların elde edilmesini açıklar.\nGrignard bileşiği yöntemi ile alkanların elde edilmesini açıklar."
+        },
+        {
+          "theme": "Alkoller ve Eterler",
+          "hours": "20",
+          "E": "Etil Alkolün Özellikleri\nDietil Eterin Özellikleri",
+          "D": "Fonksiyonel grupları açıklar.\nFonksiyonel grupların adlandırılmasını açıklar.\nBirden çok fonksiyonel grup içeren bileşiklerin adlandırılmasını açıklar.\nAlkollerin adlandırılmasını açıklar.\nAlkolleri sınıflandırır.\nAlkollerin elde edilme yöntemlerini açıklar.\nAlkollerin fiziksel ve kimyasal özelliklerini açıklar.\nEtil alkolün elde edilme yöntemlerini açıklar.\nEtil alkolün özelliklerini açıklar.\nMetil alkolün elde edilme yöntemlerini açıklar.\nMetil alkolün özelliklerini açıklar.\nFonksiyonel grupları adlandırır."
+        },
+        {
+          "theme": "Aldehitler ve Ketonlar",
+          "hours": "20",
+          "E": "Asetaldehitin Özellikleri\nAsetonun Özellikleri",
+          "D": "Aldehitlerin adlandırılmasını açıklar.\nAldehitlerin elde edilme yöntemlerini açıklar.\nAldehitlerin fiziksel ve kimyasal özelliklerini açıklar.\nAsetaldehitin elde edilme yöntemlerini açıklar.\nAsetaldehitin özelliklerini açıklar.\nAldehitleri adlandırır.\nAldehitlerin elde edilme denklemlerini yazar.\nAldehitlerin belirteçlerle verdiği reaksiyonların denklemlerini yazar.\nAsetaldehitin belirteçlerle özelliklerini inceler.\nReaksiyonların denklemlerini yazar.\nDeneye hazırlık yapar.\nBelirtilen miktarda Na2Cr2O7 tartar."
+        },
+        {
+          "theme": "Karboksilli Asitler",
+          "hours": "15",
+          "E": "Formik Asidin Özellikleri\nAsetik Asidin Özellikleri\nAmino Asitlerin Özellikleri",
+          "D": "Karboksilik asitlerin adlandırılmasını açıklar.\nKarboksilik sınıflandırılmasını açıklar.\nKarboksilik asitlerin elde edilme yöntemlerini açıklar.\nKarboksilik asitlerin fiziksel ve kimyasal özelliklerini açıklar.\nKarboksilik asitlerin asitlik güçlerini açıklar.\nKarboksilik asitlerde optikçe aktiflik ve optik izomeriyi açıklar.\nFormik asidin elde edilme yöntemlerini açıklar.\nFormik asidin özelliklerini açıklar.\nKarboksilik asitleri adlandırır.\nOptikçe aktif olan karboksilik asitleri “R,S” sistemine göre adlandırır.\nKarboksilik asitlerin elde edilme denklemlerini yazar.\nKarboksilik asitlerin kimyasal özellikleri ile ilgili denklemleri yazar."
+        },
+        {
+          "theme": "Azotlu Alifatik Bileşikler",
+          "hours": "10",
+          "E": "Etil Aminin Özellikleri\nAsetamitin Özellikleri",
+          "D": "Aminlerin adlandırılmasını açıklar.\nAminlerin sınıflandırılmasını açıklar.\nAminlerin elde edilme yöntemlerini açıklar.\nAminlerin fiziksel ve kimyasal özelliklerini açıklar.\nAmino asit ve proteinlerde izoelektronik noktayı açıklar.\nAmin türünün belirlenmesi ile ilgili işlem basamaklarını açıklar.\nAminleri adlandırır.\nAminleri sınıflandırır.\nAminlerin elde edilme reaksiyonlarını yazar.\nDeneye hazırlık yapar.\nPrimer, sekonder ve tersiyer amini ayrı ayrı deney tüpüne koyar.\nDeney tüplerine sodyum hidroksit ve benzen sülfonil klorür çözeltilerini ilave eder."
+        },
+        {
+          "theme": "Esterler ve Yağlar",
+          "hours": "15",
+          "E": "Etil Asetatın Özellikleri\nYağların Özellikleri\nSabunun Yapısal Özellikleri",
+          "D": "Esterlerin adlandırmasını açıklar.\nEsterlerin elde edilme yöntemlerini açıklar.\nEsterlerin fiziksel ve kimyasal özelliklerini açıklar.\nEtil asetatın elde edilme yöntemlerini açıklar.\nEtil asetatın özelliklerini açıklar.\nEsterleri adlandırır.\nEsterlerin elde edilme tepkimelerinin reaksiyonlarını yazar.\nEsterlerin kimyasal tepkimelerinin reaksiyonlarını yazar.\nDeneye hazırlık yapar.\nÇözeltileri hazırlar ve etiketler.\nBelirtilen miktarda etil alkol ve asetik asidi balona koyar.\nGeri soğutucu düzeneğini kurar."
+        },
+        {
+          "theme": "Aromatik Bileşikler",
+          "hours": "35",
+          "E": "Benzen Ve Özellikleri\nFenol Ve Özellikleri\nNitrobenzen Ve Özellikleri\nAnilinin Özellikleri\nBenzaldehit Ve Özellikleri\nBenzoik Asit Ve Özellikleri",
+          "D": "Aromatik bileşiklerin adlandırmasını açıklar.\nBenzenin elde ediliş yöntemlerini açıklar.\nBenzenin özelliklerini açıklar.\nBenzen halkasına ikinci bir grubun bağlanmasını açıklar.\nNaftalinin özelliklerini açıklar.\nAromatik bileşikleri adlandırır.\nBenzenin elde edilme reaksiyonlarını yazar.\nElektron çekici ve sunucu grupların şemasını çizer.\nDeneye hazırlık yapar.\nÇözeltileri hazırlar ve etiketler.\nBelirtilen miktarda benzen ve kalsiyum klorürü behere koyar.\nKarışımı bir gün beklettikten sonra süzer."
+        }
+      ],
+      "hash": "9c156d8ef161e277f84009769d088a026327f1265e7fa4c4be8c6fccfb06896d",
+      "formDate": "10.07.2025",
+      "grade": "12",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/ANORGANİK KİMYA 11-12 (Kimya Teknolojisi).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "TEMİZLİK KAĞIT ÜRETİM 12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/kimya_mem9.rar",
+      "units": [
+        {
+          "theme": "Temizlik Kâğıtlarının Üretimi",
+          "hours": "36",
+          "E": "Fan pompası ve kasa ayarları\nMamülü kurutma",
+          "D": "Fan pompası ve kasanın kullanım amacını açıklar\nFan pompası ve kasanın çalışma prensiplerini açıklar\nFan pompası ve kasanın özelliklerini açıklar.\nFan pompası ve kasanın bölümlerini sıralar.\nFan pompası ve kasanın ayarlarını yapar\nFan pompası ve kasayı kullanarak üretim yapar\nKurutma silindir makinesinin yapısını açıklar\nKurutma silindir makinesinin teknik özelliklerini açıklar\nKurutma silindir makinesi ayarlama işlemini açıklar\nSifon pres kullanarak kurutmayı açıklar\nKurutma silindir makinesinin ayarlarını yapar\nKurutma silindir makinesi ile kurutma yapar"
+        },
+        {
+          "theme": "Üretim Sonrası İşlemler",
+          "hours": "36",
+          "E": "Raspo ve tamponlama\nMamulü siparişe göre kesme",
+          "D": "Raspalamayı açıklar.\nKrep değerlerini açıklar.\nRaspa ayarını açıklar.\nÜrün kontrol işlemlerini açıklar.\nTamponlama işlemini açıklar.\nKrep değerlerini ve raspa ayarlarını yapar.\nÜrün kontrolünü yapar.\nTamponlama işlemini yapar.\nTemizlik kağıtlarının tek katlı bobinleme yöntemini açıklar\nTemizlik kağıtlarının çok katlı bobinleme yöntemini açıklar\nTemizlik kağıtlarının ebatlarına göre kesim işlemini açıklar\nTemizlik kağıtlarının paketleme işlemini açıklar"
+        },
+        {
+          "theme": "Temizlik Kâğıtları İşleme",
+          "hours": "36",
+          "E": "Tuvalet kağıdı üretimi\nKağıt havlu üretimi\nKağıt mendil kağıt üretimi\nKağıt peçete üretimi",
+          "D": "Tuvalet kâğıdı işleme makinesi çeşitlerini sıralar\nTuvalet kâğıdı işleme makinesinin özelliklerini açıklar\nTuvalet kâğıdı işleme makinesinin kullanma talimatını açıklar.\nTuvalet kâğıdı işleme makinesi ile üretim işlemini açıklar\nTuvalet kâğıdı işleme makinesinin kullanma talimatlarını uygular.\nTuvalet kâğıdı işleme makinesi ile temizlik kağıdı üretir.\nHavlu işleme makinesi çeşitlerini sıralar\nHavlu işleme makinesinin özelliklerini açıklar\nHavlu işleme makinesinin kullanma talimatını açıklar.\nHavlu işleme makinesi ile üretim işlemini açıklar\nHavlu işleme makinesinin kullanma talimatlarını uygular.\nHavlu işleme makinesi ile kağıt havlu üretir."
+        }
+      ],
+      "hash": "564d814cf57db74a46d7f777381007d8ccb9e7fa3503257c1d8384a865b39bf4",
+      "formDate": "10.07.2025",
+      "grade": "12",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "YAPI KİMYASALLARI ÜRETİMİ 12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/kimya_mem9.rar",
+      "units": [
+        {
+          "theme": "Yapı Kimyasallarının Sınıflandırılması",
+          "hours": "30",
+          "E": "Tek Bileşenli ve Çok Bileşenli Malzemeler\nYapı Kimyasallarının Sınıflandırılması",
+          "D": "Çimento, alçı, kireç, silikon ve bitüm esaslı bileşenleri açıklar.\nKompozit kavramını açıklar.\nKompozit malzemelerinin avantajlarını açıklar.\nEpoksi esaslı kompozit malzemelerinin kullanım alanlarını sıralar.\nBelirtilen miktarda alçı tartar.\nAlçı ile suyu karıştırarak alçı harcı hazırlar.\nİki özdeş kalıbın içini sıvı yağla ıslatarak hazırlar.\nHer ikisine de bir miktar alçı harcı döker.\nKalıplardan birine keten liflerini ağ şeklinde yerleştirir.\nAlçıyı kurutup kalıptan ayırır.\nKeten lifleri içeren ve içermeyen alçıların kırılma dirençlerini kıyaslar.\nBelirtilen miktarda çimento tartar."
+        },
+        {
+          "theme": "Yapıştırıcı ve Derz Dolgu Maddelerinin Üretimi",
+          "hours": "60",
+          "E": "Yapıştırıcı Bileşenler\nDerz Dolgusu Bileşenleri",
+          "D": "Seramik yapıştırıcıların kullanım alanlarını sıralar.\nSeramik yapıştırıcıları bileşimine göre sınıflandırır (solvent esaslı, epoksi esaslı vb.).\nSeramik yapıştırıcıların bileşenlerini sıralar.\nSeramik yapıştırıcıların üretim aşamalarını sıralar.\nDeneye hazırlık yapar.\nBelirtilen miktarda çimentoyu tartar.\nÇimentoya ¼ oranında toz halde sönmüş kireç tartar.\nÇimento ve kireci iyice karıştırır.\nElde ettiği çimento-kireç karışımını ince elenmiş kum ile karıştırır.\nYeterli su ekleyerek yapıştırıcı harcı hazırlar.\nYapıştırıcı harcı beton yüzeye uygulayıp seramik malzemeyi yapıştırır.\nRapor hazırlar."
+        },
+        {
+          "theme": "Isı Yalıtım Sistemleri",
+          "hours": "70",
+          "E": "Isı Yalıtımının Önemi ve Prensibi\nIsı Yalıtım Bileşenleri\nIsı Yalıtım Sıvaları",
+          "D": "Isı yalıtımının çevre açısından önemini açıklar.\nIsı yalıtımının ekonomi açısında önemini açıklar.\nIsı yalıtımının prensibini açıklar.\nIsı yalıtımının prensibini açıklayan görsel materyal hazırlar.\nIsı yalıtımının çevre ve ekonomi açısından önemini gösteren görsel materyal hazırlar.\nIsı yalıtım malzemelerinin yapılarını, ısı yalıtım prensibi ile ilişkilendirir.\nIsı yalıtım malzemelerini (cam yünü, taş yünü, polistiren vb.) sıralar.\nIsı yalıtım malzemelerinin üretim yöntemlerini açıklar.\nİki ayrı beher alır.\nBeherlerden birisinin etrafını polistiren köpük ile kaplar.\nHer iki behere de aynı sıcaklıkta ve miktarda su doldurur.\nHer iki beheri buz banyosunda aynı süre bekletir."
+        },
+        {
+          "theme": "Su Yalıtım Sistemleri",
+          "hours": "70",
+          "E": "Çimento Esaslı Su Yalıtım Bileşenleri\nBitüm Esaslı Su Yalıtım Bileşenleri\nSilikon Bazlı Su Yalıtım Bileşenleri",
+          "D": "Su yalıtımının önemini açıklar.\nÇimento esaslı su yalıtım malzemelerini sıralar.\nÇimento esaslı su yalıtım malzemelerinin kullanım alanlarını sıralar.\nÇimento esaslı su yalıtım malzemelerinin üretim aşamalarını açıklar.\nSu yalıtımının önemi ile ilgili görsel materyal hazırlar.\nÇimento esaslı su yalıtım malzemelerinin üretim aşamalarını açıklayan şema hazırlar.\nÇimento esaslı su yalıtım malzemelerinin kullanım alanları ile ilgili görsel materyal hazırlar.\nÇimento esaslı su yalıtım malzemelerinin ham maddelerini hazırlar.\nÇimento esaslı su yalıtım malzemesi üretir.\nBitüm esaslı su yalıtım malzemelerinin içeriğinde bulunabilecek maddeleri sıralar.\nBitüm esaslı su yalıtım malzemelerinin kullanım alanlarını sıralar.\nBitüm esaslı su yalıtım malzemelerinin üretim aşamalarını açıklar."
+        },
+        {
+          "theme": "Yardımcı Malzemelerin Üretimi",
+          "hours": "30",
+          "E": "Mastik Bileşenleri\nKalıp Ayırıcı Kimyasallar",
+          "D": "Mastiklerin kullanım alanlarını sıralar.\nMastiklerin üretim aşamalarını açıklar.\nMastiklerin kullanım alanları ile ilgili görsel materyal hazırlar.\nMastiklerin üretim aşamaları ile ilgili şema hazırlar.\nMastik uygulaması yapar.\nKalıp ayırıcıların kullanım amaçlarını açıklar.\nKalıp olarak kullanılabilen maddeleri sıralar.\nKalıp ayırıcıların üretim aşamalarını açıklar.\nKalıp ayırıcıların kullanım alanları ile ilgili görsel materyal hazırlar.\nKalıp ayırıcıların üretim aşamaları ile ilgili görsel materyal hazırlar.\nAynı nitelikte iki tane dikdörtgen prizma şeklinde ahşap kalıp hazırlar.\nKalıplardan birinin iç yüzeyini püskürtücü kullanarak sıvı yağ ile kaplar."
+        },
+        {
+          "theme": "Tamir ve Restorasyon Malzemelerinin Üretimi",
+          "hours": "20",
+          "E": "Tamir Harcı Bileşenleri\nRestorasyon Harcı Bileşenleri",
+          "D": "Tamir kavramını açıklar.\nTamir uygulamalarını örneklendirir.\nTamir harçlarının kullanım alanlarını sıralar.\nTamir harçlarının üretim aşamalarını açıklar.\nTamir harçlarının kullanım alanları ile ilgili görsel materyal hazırlar.\nTamir harçlarının üretim aşamaları ile ilgili görsel materyal hazırlar.\nTamir harçlarının ham maddelerini hazırlar.\nTamir harcı üretimi yapar.\nRestorasyon ve tamir kavramlarının farklarını açıklar.\nRestorasyon harçlarının kullanım alanlarını sıralar.\nRestorasyon harçlarının üretim aşamalarını sıralar.\nRestorasyon uygulamaları ile ilgili görsel materyal hazırlar."
+        },
+        {
+          "theme": "Zemin Uygulama Malzemeleri",
+          "hours": "80",
+          "E": "Şap Bileşenleri\nYüzey Sertleştirici Malzeme Bileşenleri\nHazır Beton Kür Malzeme Bileşenleri\nAstar Malzeme Bileşenleri",
+          "D": "Şapların kullanım alanlarını sıralar.\nŞapların bileşenlerini sıralar.\nŞapların üretim aşamalarını sıralar.\nŞapların üretim aşamalarını gösteren görsel materyal hazırlar.\nŞapların kullanım alanlarını gösteren görsel materyal hazırlar.\nŞap üretiminde kullanılan ham maddeleri hazırlar.\nŞap üretimi yapar.\nYüzey sertleştiricilerin kullanım alanlarını sıralar.\nYüzey sertleştiricilerin bileşenlerini sıralar.\nYüzey sertleştiricilerin üretim aşamalarını açıklar.\nYüzey sertleştiricilerin üretim aşamalarını gösteren görsel materyal hazırlar.\nYüzey sertleştiricilerin kullanım alanlarını gösteren görsel materyal hazırlar."
+        }
+      ],
+      "hash": "0090b4bead43b46335053572dc87b59a29a1c744e00870a821ce44dec0970e44",
+      "formDate": "10.07.2025",
+      "grade": "12",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "YAŞ BOYA TESTLERİ 12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/kimya_mem9.rar",
+      "units": [
+        {
+          "theme": "Yaş Boyanın Fiziksel Özellikleri İle İlgili Testler",
+          "hours": "85",
+          "E": "Görünüş Kontrolü\nEzme İnceliği Testi\nViskozite Testi\nYoğunluk Testi\nKatı Madde Testi\nOvalama Testi\nKuruma Süresi",
+          "D": "Yaş boyada yapılan fiziksel kontrolleri (köpük, topaklanma, jelleşme, kaymaklaşma gibi) açıklar.\nÜründeki oluşabilecek hatların giderilme yöntemlerini açıklar.\nYaş boyada fiziksel kontrolleri dikkatlice yapar.\nÜründe köpüklenme varsa ürünü dinlendirir veya köpük kesici kullanır.\nÜründe topaklanma varsa karıştırır.\nTopaklanma karıştırılma ile giderilmezse filtre tipini seçer.\nÜründeki hatayı ürünün özelliklerini bozmadan giderir.\nRaporunu hazırlar.\nEzme inceliği kavramını açıklar.\nEzme inceliği testinin önemini açıklar.\nGrindometrenin çalışma prensibini açıklar.\nEzme inceliği testinin işlem basamaklarını açıklar."
+        },
+        {
+          "theme": "Yaş Boyanın Kimyasal Özellikleri İle İlgili Testler",
+          "hours": "65",
+          "E": "Pigment/Bağlayıcı Oranı\nParlama Noktası\nUyuşabilirlik Testleri\npH Tayini\nMikrobiyoloji Testi",
+          "D": "Pigment /bağlayıcı oranının belirlenmesinin önemini açıklar.\nPigment /bağlayıcı oranının belirlenmesinde kullanılan testleri sıralar.\nKatı madde miktarının belirlenmesi testinin işlem basamaklarını açıklar.\nYüzde kül miktarının belirlenmesi testinin işlem basamaklarını açıklar.\nPigment /bağlayıcı oranının hesaplanmasını açıklar\nDeney için hazırlık yapar.\nNumune için katı madde miktarı testi yapar.\nKatı madde miktarını belirler.\nNumunede kül miktarı tayini yapar.\nPigment/ bağlayıcı oranını hesaplar.\nRaporunu hazırlar.\nParlama noktası kavramını açıklar."
+        },
+        {
+          "theme": "Hızlandırmış Yaş Boya Testleri",
+          "hours": "30",
+          "E": "Hızlandırılmış Viskozite Kararlılığı Testi\nHızlandırılmış Çökme Yatkınlığı Testi\nHızlandırılmış Dispersiyon Kararlılığı Testi",
+          "D": "Hızlandırılmış yaş boya testlerinin amacını açıklar.\nHızlandırılmış viskozite kararlılığı testinin amacını açıklar.\nHızlandırılmış viskozite kararlılığı testinin işlem basamaklarını açıklar.\nTeste hazırlık yapar.\nNumunenin sıcaklığını kaydeder.\nNumunenin viskozitesini ölçer.\nNumuneyi 60ºC’de 16 saat etüvde bekletir.\nYeniden numune alır.\nNumunenin sıcaklığını ayarlar ve kaydeder.\nNumunenin viskozitesini bir daha ölçer.\nNumuneler arasındaki viskozite artışının yüzdesini hesaplar.\nRaporunu hazırlar."
+        }
+      ],
+      "hash": "2972b3782c92092cb5ee6dcc6e9d288dd41adf7a94f1a4957b4e03d9e7a325e2",
+      "formDate": "10.07.2025",
+      "grade": "12",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "KİMYA TEKNOLOJİSİNE GİRİŞ 9",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/kimya_mem9.rar",
+      "units": [
+        {
+          "theme": "İş sağlığı ve güvenliği",
+          "hours": "8",
+          "E": "İş sağlığı ve güvenliği açısından çalışanların yasal hak ve sorumlulukları ile iş kazalarından doğabilecek hukuki sonuçlar\nMeslek hastalıkları ve korunma yöntemleri\nİş Kazaları ve Alınacak Tedbirler",
+          "D": "İş sağlığı ve güvenliği temel kavramlarını açıklar.\nÇalışanların yasal hak ve sorumluklarını açıklar.\nİş yeri tertip ve çalışma düzeni hakkında açıklama yapar.\nİş kazasını ve kaza sonrası uygulanacak resmi prosedürleri açıklar.\nİş sağlığı ve güvenliği ile ilgili kavramları listeler.\nÇalışma ortamında alınması gereken güvenlik tedbirlerini alır.\nİş kazası sonrası resmi prosedürleri yerine getirir.\nMeslek hastalıklarını açıklar.\nMeslek hastalıklarına karşı alınacak önlemleri sıralar.\nÇalışma ortamında biyolojik ve psikososyal risk etmenlerini açıklar.\nTütün ürünlerinin zararlarını ve pasif etkilerini açıklar.\nMeslek hastalıklarına karşı koruyucu ve önleyici kişisel tedbirleri alır."
+        },
+        {
+          "theme": "Laboratuvarda Güvenli Çalışma",
+          "hours": "64",
+          "E": "Laboratuvarda Çalışma Kuralları\nMalzeme Güvenlik Bilgi Formu\nLaboratuvardaki Cam Malzemeler\nLaboratuvardaki Cihazlar\nLaboratuvar Ekipmanlarının Temizliği",
+          "D": "İyi laboratuar uygulamalarının amacını ve kapsamını açıklar.\nLaboratuvarda güvenlik kurallarını açıklar.\nSağlığa zararlı kimyasal maddeleri açıklar.\nLaboratuar kazalarında yapılacak ilkyardım kurallarını açıklar.\nLaboratuvarda oluşabilecek zehirlenmeleri açıklar.\nLaboratuvarda oluşabilecek zehirlenmelerdeki ilkyardım kurallarını açıklar.\nKimyasal Maddelerle Çalışmalarda Sağlık ve Güvenlik Önlemleri Hakkında Yönetmeliği’ni açıklar.\nSağlık ve Güvenlik İşaretleri Yönetmeliği’ni açıklar.\nLaboratuarda güvenlik önlemlerini alır.\nKimyasal maddelerle ilgili güvenlik tedbirlerini alır.\nİlkyardım gerektiren örnek bir olaya, müdahale eder.\nİşaret levhalarını amacına uygun yerlere asar."
+        }
+      ],
+      "hash": "9c0ccaf798d94b8a884273e45a53752fd9459c8af5a1cdfc8dc01249b7b5b0e0",
+      "formDate": "10.07.2025",
+      "grade": "9",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    }
+  ]
+}

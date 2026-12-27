@@ -1,0 +1,599 @@
+{
+  "schema": 1,
+  "version": 1,
+  "area": "Güzellik ve Saç Bakım Hizmetleri",
+  "courses": [
+    {
+      "name": "KOZMETİK 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/guzellik_mem9.rar",
+      "units": [
+        {
+          "theme": "Kozmetikleri Tanıma",
+          "hours": "15",
+          "E": "Kozmetikleri analiz etme\nKozmetik ürünlerin yapılarını analiz etme\nKozmetik ürünlerde kullanılan hammaddeleri analiz etme",
+          "D": "Kozmetiğin tarihçesini açıklar.\nKozmetiği açıklar.\nKozmetik ürünlerin görevleri açıklar.\nKozmetik ürünlerin sınıflandırılmasını listeler.\nKozmetik ürünlerin özelliklerini açıklar.\nKozmetiklerin sınıflandırılması ile ilgili sunu yapar.\nEmülsiyonların yapılarını açıklar.\nEmülsiyonların özelliklerini sıralar.\nEmülsiyonların cilt üzerindeki etkilerini açıklar.\nEmülsiyonların cilt üzerindeki emilimini açıklar.\nEmülsiyonların yapıları ile ilgili sunum hazırlar.\nÇeşitli emülsiyonların cilt üzerindeki etkilerini test eder."
+        },
+        {
+          "theme": "Cilt Bakım Kozmetikleri",
+          "hours": "21",
+          "E": "Cilt temizleyici kozmetikleri tedarik etme\nCilt peelinglerini tedarik etme\nCilt sıkıştırıcı kozmetikleri tedarik etme\nCilt maskelerini tedarik etme\nCilt nemlendirici kozmetikleri tedarik etme\nÖzel bakım kozmetiklerini tedarik etme\nTıraş kozmetiklerini tedarik etme",
+          "D": "Temizleyici kozmetikleri açıklar.\nTemizleyici kozmetiklerin çeşitlerini açıklar.\nTemizleyici kozmetiklerin özelliklerini açıklar.\nTemizleyici kozmetiklerin kullanımını açıklar.\nTemizleyici kozmetikleri temin etme yöntemlerini açıklar.\nTemizleyici kozmetiklerin saklama koşullarını açıklar.\nPiyasa araştırması yaparak cildin yapısına uygun temizleyiciyi kozmetiği seçer.\nTemizleyici kozmetikleri kaliteli ve ekonomikliğini göz önünde bulundurarak temin eder.\nTemizleyici kozmetiklerini uygun koşullarda saklar.\nPeelingi açıklar.\nPeelinglerin çeşitlerini açıklar.\nPeelinglerin özelliklerini açıklar."
+        },
+        {
+          "theme": "Saç Bakım Kozmetikleri",
+          "hours": "24",
+          "E": "Saçı temizleyici kozmetikleri tedarik etme\nSaçın görünüşünü düzelten kozmetikleri tedarik etme\nSaça kalıcı dalga veren kozmetikleri tedarik etme\nSaç boyalarını ve saç rengini açıcı kozmetikleri tedarik etme",
+          "D": "Saç temizleme kozmetiklerini açıklar.\nSaç temizleme kozmetiklerinin çeşitlerini açıklar.\nSaç temizleme kozmetiklerinin özelliklerini açıklar.\nSaç temizleyici kozmetiklerin kullanım alanlarını açıklar.\nSaç temizleme kozmetiklerini temin etme yöntemlerini açıklar.\nSaç temizleme kozmetiklerinin saklama koşullarını açıklar.\nSaç ve saçlı derinin yapısına uygun temizleyici ürünleri seçer.\nSaç temizleme kozmetiklerini kalite ve ekonomikliğine göre temin eder.\nSaç temizleyici kozmetikleri uygun koşullarda saklar.\nSaç görünüşünü düzelten kozmetikleri açıklar.\nSaç görünüşünü düzelten kozmetiklerin çeşitlerini açıklar.\nSaç görünüşünü düzelten kozmetiklerin özelliklerini açıklar."
+        },
+        {
+          "theme": "Vücut Bakım Kozmetikleri",
+          "hours": "21",
+          "E": "Sabun çeşitlerini tedarik etme\nBanyo kozmetiklerini tedarik etme\nVücut deodorantlarını tedarik etme\nParfümleri tedarik etme\nKıl dökücü kozmetikleri tedarik etme\nVücut kremlerini tedarik etme\nGüneş kozmetiklerini tedarik etme",
+          "D": "Sabunları açıklar.\nSabunların yapı ve özelliklerini açıklar.\nSabun çeşitleri sıralar.\nSabunların kullanımını açıklar.\nCildin yapısına uygun sabun kozmetiklerini seçer.\nSabun kozmetiklerini kalite ve ekonomikliğine göre temin eder.\nSabun kozmetiklerini uygun koşullarda saklar.\nBanyo kozmetiklerini açıklar.\nBanyo kozmetiklerinin yapı ve özelliklerini açıklar.\nBanyo kozmetiklerinin çeşitlerini sıralar.\nBanyo kozmetiklerinin kullanımını açıklar.\nCildin yapısına uygun banyo kozmetiklerini seçer."
+        },
+        {
+          "theme": "Makyaj Kozmetikleri",
+          "hours": "18",
+          "E": "Fondötenleri tedarik etme\nYüz pudralarını tedarik etme\nAllıkları tedarik etme\nGöz makyajı kozmetiklerini tedarik etme\nDudak boyalarını tedarik etme\nÖzel makyaj kozmetiklerini tedarik etme",
+          "D": "Fondöten çeşitlerini açıklar.\nFondötenlerin özelliklerini açıklar.\nFondötenlerin kullanımını açıklar.\nFondöteni açıklar.\nFondötenleri temin etme yöntemlerini açıklar.\nFondötenlerin saklama koşullarını açıklar.\nÇeşitli cilt türüne göre fondöten seçer.\nGerekli fondöteni kalite ve ekonomikliğine göre temin eder.\nFondöteni uygun koşullarda muhafaza eder.\nPudra açıklar.\nPudra çeşitlerini açıklar.\nPudra özelliklerini açıklar."
+        },
+        {
+          "theme": "El ve Ayak Bakımı Kozmetikleri",
+          "hours": "9",
+          "E": "Tırnak ve tırnak çevresine uygulanan kozmetikleri tedarik etme\nEl kremleri ve losyonlarını tedarik etme\nAyağa uygulanan kozmetikleri tedarik etme",
+          "D": "Tırnağın yapısını açıklar.\nTırnak kozmetik ürünlerini açıklar.\nTırnak kozmetik ürünlerinin çeşitlerini sınıflandırır.\nTırnak kozmetik ürünlerinin özelliklerini açıklar.\nTırnak kozmetiklerinin kullanımını açıklar.\nTırnak kozmetik ürünlerinin temin etme yöntemlerini açıklar.\nTırnak kozmetiklerinin saklama koşullarını açıklar.\nTırnak kozmetiklerini seçer.\nTırnak kozmetiklerini kalite ve ekonomikliğine göre temin eder.\nTırnak kozmetiklerini uygun koşullarda saklar.\nEl kremleri ve losyonlarını açıklar.\nEl kremleri ve losyonlarının çeşitlerini sınıflandırır."
+        }
+      ],
+      "hash": "ce3321ee382c5484ec8d9b7a4166a1c41f039fa937dbf296c92d47073a3224d3",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "MESLEKİ RESİM 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/guzellik_mem9.rar",
+      "units": [
+        {
+          "theme": "Temel Çizim ve Renklendirme",
+          "hours": "48",
+          "E": "Temel Tasarım Elemanı olarak Nokta\nTemel Tasarım Elemanı olarak Çizgi\nNokta ve Çizgi\nAçık-Koyu İle Geometrik Formları Hacimlendirme\nAçık-Koyu İle Yüzey Düzenlemesi\nRenk Çemberi\nRenk Kontrastları\nKolaj Tekniği",
+          "D": "Temel tasarım eğitiminin önemini açıklar.\nNoktayı tanımlar.\nNoktanın plastik sanatlardaki önemini açıklar.\nÇalışılacak alanı istenilenölçüdeçizer.\nNoktayı bazı yerlerde sık, bazı yerlerde seyrek kullanarak farklı yüzey etkileri oluşturur.\nDoğal objeleri farklı büyüklüklerde noktalar kullanarak ifade eder.\nNokta ile serbest yüzey düzenlemeleri yapar.\nÇizgiyi tanımlar.\nÇizginin plastik sanatlardaki önemini açıklar.\nÇizgi çeşitlerini açıklar.\nÇizginin psikolojik ve karakteristik etkilerini açıklar.\nÇizgiyi farklı kalınlıklarda, bazı yerlerde sık, bazı yerlerde seyrek kullanarak farklı yüzey etkileri oluşturur."
+        },
+        {
+          "theme": "Yüz ve Saç Şekilleri",
+          "hours": "24",
+          "E": "Yüz şekilleri\nGöz Şekilleri\nDudak şekilleri\nKaş şekilleri\nÇene şekilleri\nBurun şekilleri\nDeğişik Yüz Şekilleri",
+          "D": "Yüz şekillerinin çeşitlerini açıklar.\nYüzdeki kusurlu hatları ayırt eder.\nYüzü oval yüz şekline uydurmak için yapılması gereken düzeltmeleri açıklar.\nYüz şeklini tespit eder.\nYüzdeki kusurları tespit eder.\nYapılması gereken düzeltmeleri çizer.\nGöz şekillerinin çeşitlerini açıklar.\nGözdeki kusurlu hatları ayırt eder.\nGözü badem göz şekline uydurmak için yapılması gereken düzeltmeleri açıklar.\nGöz şeklini tespit eder.\nGözdeki kusurları tespit eder.\nDudak şekillerinin çeşitlerini açıklar."
+        }
+      ],
+      "hash": "97eb3c402fe6de7cda107abe2c4c038faa26991053f89b3fd47d9b9c024f7cca",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/MESLEKİ RESİM 10 (Güzellik Hizmetleri).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "ANATOMİ VE FİZYOLOJİ 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/guzellik_mem9.rar",
+      "units": [
+        {
+          "theme": "İskelet ve Kasların Yapı ve İşlevleri",
+          "hours": "16",
+          "E": "İskelet yapı\nKas sistemi",
+          "D": "İskelet yapıyı tanımlar.\nİskelet yapının görevlerini izah eder.\nKemik türlerini açıklar.\nBaş kemiklerini açıklar.\nGövde kemiklerini izah eder.\nÜst Ekstremite Kemiklerini açıklar.\nAlt Ekstremite Kemikleri açıklar.\nEklemleri izah eder.\nEklemlerin çeşitlerini sınıflandırır.\nİskelet afişi üzerinde kemikleri gösterir.\nİskelet afişi üzerinde eklemleri gösterir.\nKasların yapısını açıklar."
+        },
+        {
+          "theme": "Vücut Sistemlerinin Yapı ve İşlevleri",
+          "hours": "56",
+          "E": "Duyu organları\nDolaşım sistemi\nSolunum sistemi\nSindirim sistemi\nSinir sistemi\nBoşaltım sistemi\nÜrogenital sistem\nEndokrin sistemi",
+          "D": "Sindirim sistemini açıklar.\nSindirim sisteminin işlevini açıklar.\nSindirim sistemi organlarını sıralar.\nSindirim sistemi organlarının görevlerini açıklar.\nSindirim sistemini oluşturan yapı ve organları şema ile gösterir.\nSinir sistemini açıklar.\nSinir sisteminin işlevini açıklar.\nSinir sistemi organlarını sıralar.\nSinir sistemi organlarının görevlerini açıklar.\nSinir sisteminin yapı ve işleyişi ile ilgili sunu hazırlar.\nBoşaltım sistemini açıklar.\nBoşaltım sisteminin işlevini açıklar."
+        }
+      ],
+      "hash": "8a36b32848e10ce15241307e3dbf629c324c59125db2e25e2d1e3b63f4733301",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "TEMEL BAKIM 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/guzellik_mem9.rar",
+      "units": [
+        {
+          "theme": "Kişisel Hijyen",
+          "hours": "12",
+          "E": "Kişisel bakım\nİş kıyafetlerini giyme\nVücut mekaniklerine uygun hareketler",
+          "D": "Vücut temizliğinin önemini açıklar.\nVücut bakımında kullanılan araç gereçleri açıklar\nVücut bakımında dikkat edilmesi gereken hususları açıklar.\nVücut bakımında kullanılan araç gereçleri seçer.\nHijyen kurallarını dikkate alarak vücut bakımını uygular.\nİş kıyafeti giymenin önemini açıklar.\nİş kıyafetlerinin özelliklerini açıklar.\nİş kıyafeti seçerken dikkat edilmesi gereken hususları açıklar.\nİşe uygun kıyafet seçer.\nİşe uygun kıyafeti temin eder.\nİş kıyafetini dikkatli ve özenli giyer.\nVücut mekaniği kavramını açıklar."
+        },
+        {
+          "theme": "Salon Hazırlığı ve Hijyeni",
+          "hours": "12",
+          "E": "Salon hijyeni\nÇalışma ortamındaki araç-gereç ve malzemelerin kontrolü\nKuaför salonunun bakım için hazırlığı\nCilt bakımı salonunun bakım için hazırlığı\nMakyaj odasının makyaj için hazırlığı",
+          "D": "Hijyenle ilgili temel kavramları açıklar.\nSalon hijyeninin sağlanmasının önemini açıklar.\nSalon hijyeninin yapılmasında önemli hususları açıklar.\nSalon hijyeninin uygun yapılmasının gerekliliğini açıklar.\nSalon hijyeni için araç-gereçleri hazırlar.\nGüvenlik önlemleri ve hijyen kurallarına dikkat ederek salon temizliğini yapar.\nAraç gereç ve malzemelerin özelliklerini açıklar.\nAraç gereç ve malzemelerin saklama koşullarını açıklar.\nGerekli araç-gereç ve malzemeleri listeler.\nSalonda kullanılan cihazların bakımlarının yapılmasının önemini açıklar.\nAraç gereç, malzeme ve cihazların tedariklerinin sağlanmasını açıklar.\nAraç gereç ve malzemeleri hazırlar."
+        },
+        {
+          "theme": "Müşteri Karşılama ve Uğurlama",
+          "hours": "10",
+          "E": "Müşteri karşılama\nMüşteri uğurlama",
+          "D": "Müşteri kabul etmeyi açıklar.\nMüşteri kayıt sistemini açıklar.\nMüşteri kabul etmede dikkat edilecek hususları açıklar.\nMüşteriyi güler yüzle kabul eder.\nMüşterinin kayıt sistemine girişini dikkatli ve özenli yapar.\nMüşteriyi işlemiyle ilgili salona nazikçe yönlendirir.\nİşlem sonunda yapılması gereken yönlendirmeyi açıklar.\nBir sonraki işlem için randevu almanın gerekliliğini açıklar.\nMüşteri uğurlamada yapılması gerekenleri açıklar\nİşlem sonunda gereken yönlendirmeyi nazikçe yapar.\nİşlemin gerekliliğine göre dikkatlice randevu verir.\nMüşteriyi güler yüzle uğurlar."
+        },
+        {
+          "theme": "Satış Hizmetleri",
+          "hours": "20",
+          "E": "Müşteri özellikleri\nSatış hazırlığı\nÜrün Satışı",
+          "D": "Müşteri tiplerini açıklar.\nMüşteri profilinin özelliklerini açıklar.\nMüşteri- çevre ilişkisini açıklar.\nMüşteri tipleri ile ilgili sunum hazırlar.\nMüşterilerle görüşme yöntemleri hakkında afiş hazırlar.\nÜrün tanıma stratejisini açıklar.\nÜrün gruplandırma esaslarını açıklar.\nÜrünleri reyona yerleştirme esaslarını açıklar.\nGörsel sunum kurallarını sıralar.\nÜrün stantları ve yerleştirme tekniklerini açıklar.\nÜrünlerin cinsini ve markasını seçer.\nÜrünlerin kullanım şeklini belirler."
+        },
+        {
+          "theme": "Cilt Analizi",
+          "hours": "22",
+          "E": "Cilt yapısının analizi\nCilt kozmetiklerine ilişkin alerji testi\nCilt hastalıklarının tespiti",
+          "D": "Deriyi açıklar.\nDerinin yapısını ve türünü açıklar.\nDeri eklerini açıklar.\nDerinin fonksiyonlarını açıklar.\nCildi yıpratan faktörleri açıklar.\nCildin yaşlanmasını açıklar.\nDeriye kan teminini açıklar.\nCildin renginin özelliklerini açıklar.\nSağlıklı derinin özelliklerini açıklar.\nCildin inceleme yöntemlerini açıklar.\nDerinin özellikleri gözle inceler.\nCildi büyüteç ile inceler."
+        },
+        {
+          "theme": "Klasik Masaj Teknikleri",
+          "hours": "60",
+          "E": "Masajın planlanması\nMasaj odasının hazırlığı\nMüşterinin hazırlığı\nMasör/masözün masaja hazırlığı\nMasaj için ürün seçimi\nEflöraj\nFriksiyon\nPetrisaj\nPresyon\nPerküsyon\nVibrasyon",
+          "D": "Masajı açıklar\nMasajın önemini açıklar\nMasaj çeşitlerini açıklar\nMasajın temel amaç ve prensiplerini sıralar.\nMasajın etki alanlarını açıklar.\nMasajda dikkat edilecek hususları açıklar.\nMasajın uygulanmadığı durumları açıklar.\nKişinin özelliği ve isteğine göre uygulanacak masaj çeşidini seçer.\nMasaj süresini ve frekansını masajın özelliği ve kişinin isteklerini dikkate alarak ayarlar.\nMasaj odasının özelliklerini açıklar.\nMasajda kullanılan araç-gereç ve ekipmanları listeler.\nMasaj odasını hazırlama işlem basamaklarını açıklar."
+        },
+        {
+          "theme": "Dekolte ve Yüz Masajı",
+          "hours": "12",
+          "E": "Dekolte ve yüz temizleme masajı\nDekolte ve yüz bakım masajı",
+          "D": "Dekolte ve yüz bakım masajının özelliklerini açıklar.\nMasaj tekniklerini açıklar.\nDekolte ve yüz temizleme masajında kullanılacak araç-gereçleri açıklar.\nDekolte ve yüz bakım masajı işlem basamaklarını açıklar.\nDekolte ve yüz temizleme masajında dikkat edilecek hususları sıralar.\nDekolte ve yüz bakım masajında kullanılacak kozmetikleri hazırlar.\nDekolte ve yüz bakım masajında kullanılacak araç-gereçleri hazırlar.\nTekniğine uygun olarak dekolte ve yüz bakım masajını uygular.\nHijyen kurallarına uyararak ortamı ve araç-gereçleri yeniden kullanıma hazırlar."
+        },
+        {
+          "theme": "Saç ve Saçlı Deri Analizi",
+          "hours": "22",
+          "E": "Saç ve saçlı derinin yapısının analizi\nSaç kozmetiklerine ilişkin alerji testi\nSaçlı deri hastalıkların tespiti",
+          "D": "Saçlı deri hastalıklarını açıklar.\nSaçlı deri hastalık çeşitlerini açıklar.\nSaçlı deri hastalık çeşitlerini ayırt eder.\nOlası cilt hastalıklarını dikkatlice tespit eder.\nSaçlı deri hastalıklarını tespit sonrası uzmana yönlendirir."
+        },
+        {
+          "theme": "Saçlı Deriye Masaj ve Bakım",
+          "hours": "14",
+          "E": "Saçlı deriye bakım masajı\nSaçlı deriye temizleme masajı",
+          "D": "Saçlı deriye bakım masajının özelliklerini açıklar.\nSaçlı deri masaj tekniklerini açıklar.\nSaçlı deri bakım masajında kullanılacak araç-gereçleri açıklar.\nSaç deriye bakım masajı işlem basamaklarını açıklar.\nSaçlı deriye bakım masajı uygulamasında dikkat edilecek hususları sıralar.\nSaçlı deriye bakım masajı uygulamasında kullanılacak gerekli araç-gereçleri hazırlar.\nSaç ve saçlı deri bakım masajını hijyen kurallarını dikkate alarak tekniğe uygun yapar.\nSaçlı deri bakım masajı sonunda saçı tekniğe uygun temizler.\nSaç ve saçlı deri bakım masajı sonrası ortamı ve araç-gereçleri yeniden kullanıma hazırlar.\nSaçlı deriye temizleme masajının özelliklerini açıklar.\nSaçlı deri temizleme masajı tekniklerini açıklar.\nSaçlı deri temizleme masajında kullanılacak araç-gereçleri açıklar."
+        },
+        {
+          "theme": "Saçları Yıkama ve Ayırma",
+          "hours": "14",
+          "E": "Kuaför mesleğinin gelişimi\nSaçları yıkama\nSaçları ayırma",
+          "D": "Kuaförlüğün tarihsel gelişimi ve modern kuaförlüğü açıklar.\nKuaförlük mesleğinin önemini açıklar.\nSaç modasını açıklar.\nSaç öğelerinin uyumunu açıklar.\nSaç biçimlendirmenin esaslarını sıralar.\nSaç modası ile ilgili sunum hazırlar.\nSaç öğeleri ile ilgili sunum hazırlar.\nSaç yıkamanın önemini açıklar.\nSaç yıkamada kullanılan araç-gereçleri listeler.\nSaç yıkama çeşitlerini açıklar.\nSaç yıkama esnasında dikkat edilecek hususları açıklar.\nSaç yıkamada kullanılan araç-gereçleri hazırlar."
+        },
+        {
+          "theme": "Fön",
+          "hours": "54",
+          "E": "Düz fön\nDalgalı fön\nDüz-Karışık fön\nKırık fön",
+          "D": "Düz karışık fönde kullanılacak araç-gereçleri açıklar.\nMüşteri hazırlamayı açıklar.\nDüz-karışık fön tekniğini açıklar.\nDüz karışık fönde dikkat edilecek hususları sıralar.\nDüz karışık fön uygulama işlem basamaklarını açıklar.\nDüz karışık fön sonunda saçın şekillendirilmesi ile ilgili yapılması gerekenleri açıklar.\nDüz-karışık fön uygulamasında kullanılacak araç-gereçleri hazırlar.\nDüz-karışık işlemi için saçı hazırlar.\nTekniğine uygun düz-karışık fön uygular.\nMüşterinin isteklerini göz önünde bulundurarak düz-karışık fönde saça son şeklini verir.\nDüz-karışık fön sonunda ortamı ve araç-gereçleri yeniden kullanıma hazır hale getirir.\nKırık fön uygulamasında Kullanılacak araç-gereçleri açıklar."
+        }
+      ],
+      "hash": "a0ab0742a0490418dab668a10c83cdba63e9c863f65077753ea108652b722998",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "CİLT BAKIM TEKNİKLERİ 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/guzellik_mem9.rar",
+      "units": [
+        {
+          "theme": "Cilt Temizliği ve Bakımı",
+          "hours": "74",
+          "E": "Cilt bakımında kullanılacak ürün ve cihaz\nNormal ve karma ciltlerin temizliği ve bakımı\nKuru ve hassas ciltlerin temizliği ve bakımı\nYağlı ve akneli ciltlerin temizliği ve bakımı\nOlgun cildin temizliği ve bakımı\nCilt tipine uygun Kür bakımı",
+          "D": "Cilt bakım ürünlerini sıralar.\nCilt bakım ürünlerinin kullanım amacını açıklar.\nCilt bakım ürünlerinin kullanım yöntemini açıklar.\nCilt bakım cihazlarını sıralar.\nCilt bakım cihazlarının kullanım amacını açıklar.\nCilt bakım cihazlarının kullanım yöntemini açıklar.\nCilt bakım ürünlerini dikkatle seçer.\nCilt bakım cihazlarını dikkatle seçer.\nNormal cildin özelliklerini sıralar.\nNormal cilde kullanılan bakım ürünlerini açıklar.\nNormal cilt bakım uygulamasında dikkat edilecek hususları sıralar.\nNormal cilde uygulanacak temizlik ve bakımı açıklar."
+        },
+        {
+          "theme": "Özel Cilt Bakımı Teknikleri",
+          "hours": "70",
+          "E": "İyontoforez ile cilt bakımı\nLifting ile cilt bakımı\nOksijen ile cilt bakımı\nUltrasonik peeling ile cilt bakımı\n5 mm iğne uclu Derma-Roller ile cilt bakımı",
+          "D": "Atom ve iyonu açıklar.\nGalvanik ( doğru ) akımın cilt üzerindeki etkisini açıklar.\nİyontoforez cihazının özelliklerini açıklar.\nİyontoforez cihazı ile kullanılacak ürünleri açıklar.\nİyontoforez cihazının kullanımında dikkat edilecek hususları sıralar.\nİyontoforez cihazının kullanımını açıklar.\nİyontoforez uygulama sonrası kullanılması gereken ürünleri açıklar.\nİyontoforez işlemi için dikkatli bir biçimde cildi analiz eder.\nCilde uygun olan İyonize edilecek ürünleri seçer.\nİyontoforez cihazını işleme hazırlar.\nİyontoforez uygulamasını dikkatlice yapar.\nİyontoforez uygulama sonrası kullanılması gereken ürünler hakkında müşteriyi bilgilendirir."
+        }
+      ],
+      "hash": "f8268feb3777db5e442fa8a91ae2162de0f5c5a1e21dcb878804cd4fc5505bfb",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "DEPİLASYON 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/guzellik_mem9.rar",
+      "units": [
+        {
+          "theme": "Alternatif Yöntemlerle Depilasyon",
+          "hours": "36",
+          "E": "Jilet ile depilasyon\nCımbız ile depilasyon\nİp ile depilasyon\nDepilatörile depiasyon",
+          "D": "Jileti açıklar.\nJilet uygulamasının kıllar üzerindeki etkisini açıklar.\nJilet seçiminde dikkat edilecek hususları açıklar.\nJilet uygulamasında kullanılacak araç gereci açıklar.\nJiletledepilasyonuygulamasında dikkat edilecek hususları sıralar.\nJilet uygulama işlem basamaklarını açıklar.\nJilet uygulaması için cildi ve kılları analiz eder.\nJilet uygulaması için cilde uygun jileti seçer.\nJilet uygulamasında kullanılacak araç gereci hazırlar.\nHijyen kurallarına dikkat ederek, tekniğine görejilet uygulamasınıyapar.\nJilet uygulamasıbitiminde ortamıdiğer işlem için hazırlar.\nCımbızı açıklar."
+        },
+        {
+          "theme": "Kozmetik Ürünlerle Depilasyon",
+          "hours": "36",
+          "E": "Depilasyonda bitkisel yöntemler\nTüy dökücü ürünlerle depilasyon\nAğda ile depilasyon",
+          "D": "Kıl zayıflatma etkisi olan bitkileri açıklar.\nKıl zayıflatma etkisi olan bitkilerin kıllar üzerindeki etkisini açıklar.\nKıl zayıflatma etkisi olan bitkilerin seçiminde dikkat edilecek hususları açıklar.\nKıl zayıflatma etkisi olan bitkilerin uygulamasında kullanılacak araç gereci açıklar.\nKıl zayıflatma etkisi olan bitkileri uygulaması için yapılması gerekli ön hazırlıkları açıklar.\nKıl zayıflatma etkisi olan bitkilerin uygulama yöntemlerini açıklar.\nKıl zayıflatma etkisi olan bitkiler için cildi ve kılları analiz eder.\nKıl zayıflatma etkisi olan bitkilericilde uygun seçer.\nKıl zayıflatma etkisi olan bitkileri uygulamasında kullanılacak araç gereci hazırlar.\nKıl zayıflatma etkisi olan bitkilerihijyen kurallarına dikkat ederek tekniğine göre uygular.\nTüy dökücü ürünleri açıklar.\nTüy dökücü ürünlerin kıllar üzerindeki etkisini açıklar."
+        }
+      ],
+      "hash": "7d30f05eadd9eebacd764b1e0adacf9e0bd2baa3635ecc3530599b8af80c5138",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "EPİLASYON 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/guzellik_mem9.rar",
+      "units": [
+        {
+          "theme": "Elektrik Akımları İle Epilasyon",
+          "hours": "36",
+          "E": "Epilasyon yapılacak bölge ve tekniği\nJelli Epilasyon\nAmpullü epilasyon\nİğneli Epilasyon",
+          "D": "Epilasyonu açıklar.\nEpilasyonun önemini açıklar.\nVücuttaki kıllanmanın nedenlerini sıralar.\nEpilasyon uygulamasının kıl üzerindeki etkisini açıklar.\nEpilasyon çeşitlerini açıklar.\nEpilasyon seçiminde dikkat edilecek hususları açıklar.\nEpilasyon çeşitleri ile ilgili sunum hazırlar.\nJelli epilasyonu açıklar.\nJelli epilasyonda kullanılan akım türü ve etkisini açıklar.\nJelin kıllar üzerindeki etkisini açıklar.\nJelli epilasyonda dikkat edilecek hususları açıklar.\nJelli epilasyon uygulamasında kullanılacak araç gereci açıklar."
+        },
+        {
+          "theme": "Işıklı Epilasyon",
+          "hours": "36",
+          "E": "Foto epilasyon\nLazer epilasyon",
+          "D": "Foto epilasyonu açıklar.\nFoto epilasyonda kullanılan ışık ve etkilerini açıklar.\nFoto epilasyonda dikkat edilecek hususları açıklar.\nFoto epilasyon uygulamasında kullanılacak araç gereci açıklar.\nFoto epilasyonun uygulanabileceği bölgeleri açıklar.\nFoto epilasyon uygulaması için yapılması gerekli ön hazırlıkları açıklar.\nFoto epilasyon uygulama işlem basamaklarını açıklar.\nFoto epilasyon sonrası yapılması gerekenleri açıklar.\nFoto epilasyon uygulaması için araç gereci hazırlar.\nFoto epilasyon uygulaması için etik kurallarına dikkat ederek müşteriyi epilasyona hazırlar.\nFoto epilasyonu hijyen kurallarına dikkat ederek, tekniğine göre uygular.\nFoto epilasyon sonrası dikkat edilmesi gereken konularda müşteriyi bilgilendirir."
+        }
+      ],
+      "hash": "f0feeb0b88416c2539b9fccad618eecb20f5f257bc0e8129cf9da43532569a27",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "SAÇ KESİM TEKNİKLERİ 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/guzellik_mem9.rar",
+      "units": [
+        {
+          "theme": "Saç Kesim Temelleri",
+          "hours": "20",
+          "E": "Saç kesimi temel kavramları\nSaç Kesim Hazırlığı",
+          "D": "Saç kesimi uygulamasının temel kavramlarını açıklar.\nSaçın yapısını açıklar.\nSaç kesim işleminin amacını açıklar.\nSaç kesiminde dikkat edilecek hususları izah eder.\nSaçın yapısını anlatan bir afiş hazırlar.\nSaç kesim modellerini içeren bir sunum hazırlar.\nSaç kesiminde kullanılan araç-gereçleri sıralar.\nSaç kesiminde kullanılan araç-gereçlerin özelliklerini açıklar\nSaç ayırma çeşitlerini açıklar.\nSaç ayırırken dikkat edilecek hususları açıklar.\nSaç kesim modeline uygun başın duruşunun önemini açıklar.\nSaç kesim modeline uygun olan tarama yönünün önemini açıklar."
+        },
+        {
+          "theme": "Düz Kesim",
+          "hours": "45",
+          "E": "Uzun Düz Kesim\nKısa Düz Kesim\nYatay Küt Kesim\nÖne Doğru Uzayan Küt Kesim",
+          "D": "Uzun düz kesimi açıklar.\nUzun düz kesimin amacını açıklar.\nUzun düz kesimde kullanılan araç-gereçler sıralar.\nUzun düz kesimde dikkat edilecek noktaları açıklar.\nUzun düz kesim uygulama işlem basamaklarını açıklar.\nUzun düz kesimde Kullanacağı araç gereci hazırlar.\nUzun düz kesimi, tekniğine göre uygular.\nUzun düz kesimi sonunda saçı temizler.\nUzun düz kesimi sonrasında ortamı ve araç-gereçleri yeniden kullanıma hazır hale getirir.\nKısa düz kesimi açıklar.\nKısa düz kesimin amacını açıklar.\nKısa düz kesimde kullanılan araç-gereçler sıralar."
+        },
+        {
+          "theme": "Katlı Kesim",
+          "hours": "45",
+          "E": "Uzayan Katlı Kesim\nEşit Katlı Kesim",
+          "D": "Uzayan katlı kesimi açıklar.\nUzayan katlı kesimin amacını açıklar.\nUzayan katlı kesimde kullanılan araç-gereçler sıralar.\nUzayan katlı kesimde dikkat edilecek noktaları açıklar.\nUzayan katlı kesim uygulama işlem basamaklarını açıklar.\nUzayan katlı kesimde kullanılacak araç-gereçleri hazırlar.\nUzayan katlı kesimi, tekniğine göre uygular.\nTekniğe uygun olarak uzayan katlı kesim sonunda saçı temizler.\nUzayan katlı kesim sonunda ortamı ve araç-gereçleri yeniden kullanıma hazır hale getirir.\nEşit katlı kesimi açıklar.\nEşit katlı kesimin amacını açıklar.\nEşit katlı kesimde kullanılan araç-gereçler sıralar."
+        },
+        {
+          "theme": "Özel Saç Kesimi",
+          "hours": "70",
+          "E": "Saçı içten ve Dıştan İnceltme\nÇentik\nPoint\nİnceltme Teknikleri\nMakası Kaydırma\nKlasik Ustura ile İnceltme\nKombinasyon Saç Kesimi",
+          "D": "Saçı dıştan inceltmenin özelliklerini açıklar.\nSaçı içten inceltmenin özelliklerini açıklar.\nSaçı dıştan inceltmenin önemini açıklar.\nSaçı içten inceltmenin önemini açıklar.\nKullanılan araç gereçleri sıralar.\nUygulamada dikkat edilecek hususları izah eder.\nSaçı dıştan ve içten inceltme uygulaması işlem basamaklarını açıklar.\nSaç inceltme işlemi için kullanılacak araç-gereçleri hazırlar.\nSaçı dıştan inceltme tekniğini uygular.\nSaçı içten inceltme tekniğini uygular.\nSaçı kesim sonunda temizler.\nSaç kesimi sonrasında hijyen kurallarına uygun olarak ortamı ve araç-gereçleri yeniden kullanıma hazır hale getirir."
+        },
+        {
+          "theme": "Saç Tıraşı",
+          "hours": "36",
+          "E": "Klasik Saç tıraşı\nDeğişik modellerde saç tıraşı\nBaş bölgesi kıllarını temizle",
+          "D": "Saç tıraşını açıklar.\nErkek saç kesiminin önemini açıklar.\nKlasik uygulanan saç tıraşı modellerini açıklar.\nSaç tıraşında kullanılan araç gereçleri listeler.\nSaç tıraşında dikkat edilecek noktaları açıklar.\nSaç tıraşı uygulaması işlem basamaklarını açıklar.\nSaç tıraşı için müşteri ile ön görüşme yapar.\nSaç tıraşında kullanılması gereken araç, gereçleri seçer.\nSaç tıraşı öncesinde saçı kesime hazır hale getirir.\nSaç tıraşı uygular.\nSaç tıraşı sonrasında ortamı bir sonraki işleme hazır hale getirir.\nSaç kesim ve saç tıraşı arasındaki farkları açıklar."
+        }
+      ],
+      "hash": "7e7161e6a6e3d2b14163e45b143a78289941b7976fb78ff5031b8f34b3183a36",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "SAÇ ŞEKİLLENDİRME VE RENKLENDİRME 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/guzellik_mem9.rar",
+      "units": [
+        {
+          "theme": "Erkek Saçlarına Geçici Şekil Verme",
+          "hours": "24",
+          "E": "Düzleştirme\nRasta\nŞov Saçı\nDüz Örgü",
+          "D": "Saç düzleştirmeyi açıklar.\nSaç düzleştirme işleminde dikkat edilecek hususları sıralar.\nSaç düzleştirme işleminde kullanılan araç ve gereçleri listeler.\nSaç düzleştirme uygulaması işlem basamaklarını açıklar.\nSaç düzleştirme uygulaması için kullanılması gereken araç, gereçleri hazırlar.\nSaçı düzleştirme için hazırlar.\nSaça tekniğe uygun olarak saça düzleştirme işlemi uygular.\nSaç düzleştirme uygulaması sonrasında hijyen kurallarına uygun olarak ortamı bir sonraki işlem için hazırlar.\nRastayı açıklar.\nRasta uygulamasında dikkat edilmesi gereken noktaları açıklar.\nRasta işleminde kullanılan araç ve gereçleri listeler.\nRasta uygulaması işlem basamaklarını açıklar."
+        },
+        {
+          "theme": "Saçları Kalıcı Şekillendirme",
+          "hours": "50",
+          "E": "Permanant\nDefrize\nBrezilya Fönü",
+          "D": "Permanant açıklar.\nPermanant yaptırılma amacını açıklar.\nPermanant işlemi öncesi ön görüşmenin önemini açıklar.\nPermanant işleminde bekleme ve ısının önemini açıklar.\nPermanant işlemi öncesi saç ve saçlı deri incelenmesinin gerekliliğini açıklar.\nPermanant işleminde koruyucu önlemleri açıklar.\nPermanant işleminde saç kesiminin önemini açıklar.\nPermanant işleminde kullanılan araç-gereçleri açıklar.\nPermanant çeşitlerini açıklar.\nPermanant sıvısını sürülme yöntemlerini izah eder.\nPermanant işleminde dikkat edilecek noktaları açıklar.\nPermanant uygulama işlem basamaklarını açıklar."
+        },
+        {
+          "theme": "Saç Sakal ve Bıyığı Boyama",
+          "hours": "50",
+          "E": "Saç Boyama ile ilgili temel Bilgiler\nRenk Bilgisi\nİlk boyama\nDip boyama\nBeyaz saç boyama",
+          "D": "Saç boyamayı açıklar.\nSaç Boyamanın tarihi gelişimini açıklar.\nSaç boyalarının çeşitlerini açıklar.\nSaç boyamada kullanılan kimyasal ürünleri açıklar.\nSaç boyamadaki kimyasal olayı açıklar.\nKimyasal ürünlerin olası yan etkilerini açıklar.\nSaç boyama öncesi saçın yapısının önemini açıklar.\nSaç boyama uygulama çeşitlerini sıralar.\nSaç boyamada kullanılan araç gereçleri açıklar.\nSaç boyalarının çeşitleri ile ilgili sunum hazırlar.\nSaç boyamadaki kimyasal olaylar ile ilgili görsel materyal hazırlar.\nSaç boyama çeşitleri ile ilgili video çekimi hazırlar."
+        },
+        {
+          "theme": "Saç Rengini Açma",
+          "hours": "45",
+          "E": "Toz açıcılarla Açma\nKrem ve Yağ açıcılarla Açma\nSilici Ürünlerle Açma",
+          "D": "Saç rengini açmayı açıklar.\nSaçı açma derecelerini açıklar.\nSaç açıcıların içeriği ve işlevini açıklar.\nAçıcı kimyasalların saça sürülmeye başlama noktasını açıklar.\nAçıcı kimyasallarla saç açma işlemini açıklar.\nAçıcı kimyasalların kullanımında dikkat edilecek noktaları sıralar.\nSaçı toz ile açma işleminde kullanılacak araç ve gereci sıralar\nToz açıcıyla saç rengini açma uygulamasının işlem basamaklarını açıklar.\nAçma sırasında oluşan hataları ve nedenlerini açıklar.\nToz açıcı ile saç açma işlemi için müşteri ile ön görüşme yapar.\nToz açıcı ile saç açma işleminde kullanılan araç, gereçleri hazırlar.\nSaçı toz açıcıyla açma işlemi için hazırlar."
+        },
+        {
+          "theme": "Röfle",
+          "hours": "55",
+          "E": "Bone ile Röfle\nPaketleme ile Röfle\nBalyaj\nKrepe ile Balyaj",
+          "D": "Röfleyi açıklar.\nRöfle yapımında gereken ön bilgileri açıklar.\nRöfle çeşitlerini açıklar.\nRöfle yapımında kullanılan araç-gereç, malzeme ve kimyasalları listeler..\nRöfle yapımında dikkat edilecek hususları açıklar.\nBone ile röfle yapımını açıklar.\nBone ile röfle yapımında dikkat edilecek noktaları izah eder.\nBone ile röfle uygulama işlem basamaklarını açıklar.\nRöfle sırasında oluşan hataları ve nedenlerini açıklar.\nBone ile röfle işlemi için müşteri ile ön görüşme yapar.\nBone ile röfle uygulamasında kullanılan araç, gereçleri hazırlar.\nSaçı bone ile röfle işlemi için hazırlar."
+        },
+        {
+          "theme": "Saç Ekleme",
+          "hours": "28",
+          "E": "Takma Saç\nKaynak Saç/Boncuk/Keratin",
+          "D": "Takma saçı açıklar.\nTakma saç sanatının tarihçesini açıklar.\nTakma saç kullanım amacını açıklar..\nTakma saç çeşitlerini açıklar.\nKullanılan malzemeye göre takma saçları açıklar.\nTakma saçların bakımını açıklar.\nTakma saçlarda dikkat edilmesi gereken hususları açıklar.\nTakma saç uygulama yöntemlerini açıklar.\nTakma saç uygulamasında dikkat edilmesi gereken hususları açıklar.\nTakma saç işlemi için müşteri ile ön görüşme yapar.\nTakma saç takma uygulamasında kullanılan araç, gereçleri hazırlar.\nUygulanacak takma saçları hazır hale getirir."
+        }
+      ],
+      "hash": "644a451ebfb561da71a49af91006f25758dec85007e7c3f88fa10b0b1078b797",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "SAÇ SAKAL TIRAŞI 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/guzellik_mem9.rar",
+      "units": [
+        {
+          "theme": "Sakal Bıyık Tıraşı",
+          "hours": "30",
+          "E": "Sakal tıraşı\nBıyık tıraşı",
+          "D": "Sakal tıraşını açıklar.\nSakal tıraş çeşitlerini sıralar.\nUstura ile tıraş yöntemini açıklar\nMakine ile tıraş yöntemini açıklar\nFavori şekillendirmesini açıklar.\nFavori çeşitlerini açıklar.\nSakal tıraşında kullanılan araç gereçleri listeler.\nKompres uygulamalarını açıklar\nSakal tıraşında yumuşatmayı açıklar.\nTıraş sırasında cilt germe yöntemlerini açıklar.\nCilt germe uygulamalarında hangi hataların yapılmaması gerektiğini açıklar.\nSakal tıraşı için ortamı hazırlar."
+        },
+        {
+          "theme": "Sakal Bıyık Şekillendirme",
+          "hours": "30",
+          "E": "Sakal şekillendirme\nBıyık şekillendirme",
+          "D": "Sakal şekillendirmeyi açıklar.\nSakalın önemini açıklar.\nSakal çeşitlerini açıklar.\nSakal şekillendirme tekniklerini açıklar.\nFavori çeşitlerini açıklar.\nFavori şekillendirmesini açıklar.\nSakal şekillendirilmesinde dikkat edilecek noktaları açıklar.\nSakal şekillendirilmesinde kullanılan araç ve gereçleri listeler.\nSakal şekillendirme uygulaması işlem basamaklarını açıklar.\nSakal şekillendirme için ortamı hazır hale getirir.\nSakal şekillendirme için kullanılacak araç-gereci hazırlar.\nUygulanacak olan sakal şekillendirme yöntemini seçer."
+        },
+        {
+          "theme": "Erkek Cilt Temizliği",
+          "hours": "12",
+          "E": "Cilt bakım ürünleri ve cihazları\nSakal bıyık tıraşından sonra cilt temizliği ve bakımı",
+          "D": "Cilt bakım ürünlerini sıralar.\nCilt bakım ürünlerinin kullanım amacını açıklar.\nCilt bakım ürünlerinin kullanım yöntemini açıklar.\nCilt bakım cihazlarını sıralar.\nCilt bakım cihazlarının kullanım amacını açıklar.\nCilt bakım cihazlarının kullanım yöntemini açıklar.\nCilt bakım ürünlerini seçer.\nCilt bakım cihazlarını seçer.\nCilt türlerini sıralar.\nCilt türlerinin özelliklerini sıralar.\nCilt türlerine göre kullanılan bakım ürünlerini açıklar.\nCilt türlerine göre bakım uygulamasında dikkat edilecek hususları sıralar."
+        }
+      ],
+      "hash": "6f666f384c44c7ede39a7220d00bc4fe15c24713adf003595007f77a3c4667e1",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "MAKYAJ 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/guzellik_mem9.rar",
+      "units": [
+        {
+          "theme": "Temel Makyaj İlkeleri",
+          "hours": "12",
+          "E": "Yüz anatomisi\nRenkleri analizi\nIşık ve makyaj ilişkisi",
+          "D": "Kafatası kemiklerini açıklar.\nYüz kemiklerini sıralar.\nYüz şekillerini açıklar\nGöz şekillerini açıklar.\nBurun şekillerini açıklar.\nDudak şekillerini açıklar.\nÇene şekillerini açıklar.\nYüz anatomisi ve şekilleri ile ilgili bir sunum hazırlar.\nGöz burun şekilleri ile ilgili sunum hazırlar.\nYüz anatomisini oval (ideal) yüz anatomisine göre karşılaştırarak rapor hazırlar.\nRenk kavramını açıklar.\nRenk çemberini açıklar."
+        },
+        {
+          "theme": "Kaş ve Kirpik Şekillendirme",
+          "hours": "20",
+          "E": "Kaşları Alarak şekillendirme\nKaşları ve kirpikleri boyama",
+          "D": "Kaşların şeklini etkileyen faktörleri sıralar.\nKaş şekillendirmeden önce mevcut kaşların durumunu açıklar.\nKaş şekillerini açıklar.\nKaş şekillendirme yöntemlerini açıklar.\nMakyaj odasında olması gereken özellikleri açıklar.\nKaşa şekil vermede kullanılan araç gereçleri listeler.\nKaş şekillendirme uygulamasında dikkat edilecek hususları sıralar.\nKaşa şekil verme işlem basamaklarını açıklar.\nTakma kirpikleri açıklar.\nTakma kirpik çeşitlerini açıklar.\nKaş ve kirpik şekillendirme için makyaj odasını hazırlar.\nKaşı şekillendirmede kullanılan araç gereçleri hazırlar."
+        },
+        {
+          "theme": "Standart Makyaj",
+          "hours": "30",
+          "E": "Uçuk Makyajı – Cilt Kusurlarını Canlandırıcı Makyajda (Efekt Makyaj) Kullanılacak Araç Gereç\nUçuk Makyajı – Cilt Kusurlarını Canlandırıcı Makyajda Dikkat Edilmesi Gereken Hususlar\nUçuk (Herpes Simpleks)\nDördüncü Evre Uçuk Makyajının İşlem Basamakları\nEt Beni (Fibroepitelyal Polip)\nEt Beni Makyajının İşlem Basamakları\nSiğil (Verrü)\nSiğil Makyajı İşlem Basamakları\nŞark Çıbanı (Leishmaniasis)\nŞark Çıbanı Üç ve Dördüncü Evre Makyajları İşlem Basamakları\nZonalı Deri Makyajı – Zona (Herpes Zoster)\nİkinci Evre Zonalı Deri Makyajı İşlem Basamakları",
+          "D": "Baz makyajı açıklar.\nBaz makyajında kullanılan araç gereçleri sıralar.\nBaz makyajda dikkat edilecek hususları açıklar.\nBaz makyajı uygulama işlem basamaklarını açıklar.\nBaz makyajı uygulaması için Makyaj odasını hazırlar.\nBaz makyajda kullanılan araç gereçleri seçer.\nMüşteriyi makyaj uygulaması için hazırlar.\nBaz makyajını, tekniğine göre uygular.\nDekolte makyajını açıklar.\nDekolte makyajında kullanılan araç gereçleri sıralar.\nDekolte makyajda dikkat edilecek hususları açıklar.\nDekolte makyajı uygulama işlem basamaklarını açıklar.",
+          "weights": "3,1,1,4,4,4,4,4,1,7,7,7"
+        },
+        {
+          "theme": "Makyaj Çeşitleri",
+          "hours": "46",
+          "E": "Kalıcı Makyajın Özellikleri\nKalıcı Makyaj Uygulamasında Kullanılacak Araç Gereç\nKalıcı Makyaj Uygulamasında Dikkat Edilecek Hususlar\nKalıcı Makyaj Çeşitleri\nKalıcı Makyajın Uygulanacağı Bölgeler ve Uygulama Yöntemleri\nKalıcı Makyajda Renk Seçimi\nKalıcı Makyaj İğneleri ve Özellikleri\nKalıcı Makyaj Uygulaması İşlem Basamakları",
+          "D": "Doğal güzellik makyajını açıklar.\nMakyaj için kullanılacak araç gereçleri açıklar.\nMakyaj türünü ve kullanılacak kozmetik ürünleri belirler.\nMakyaj için gerekli ortamı hazırlar.\nMüşteriyi makyaj için hazırlar.\nDoğal güzellik makyajını, tekniğine göre uygular.\nMakyajda gölgelendirmeyi açıklar.\nDüzeltme makyajını açıklar.",
+          "weights": "1,6,4,4,5,5,3,3"
+        }
+      ],
+      "hash": "66e10cc11f6cc6407ae4a3ad6c65b834d9b1b2e9d7e0234cf55fb0e53dfe2fe4",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/MAKYAJ UYGULAMALARI ATÖLYESİ 11 (Güzellik Hizmetleri).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "AHİLİK KÜLTÜRÜ VE GİRİŞİMCİLİK 12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/guzellik_mem9.rar",
+      "units": [
+        {
+          "theme": "Ahilik Kültürü ve Meslek Etiği",
+          "hours": "12",
+          "E": "Etkili İletişim\nAhilik Kültürü ve Meslek Etiği",
+          "D": "İletişim türlerini ve araçlarını açıklar.\nİnsan ilişkilerini düzenleyen kuralları açıklar.\nKurum içi/dışı iletişimi etkileyen temel faktörleri açıklar.\nİş hayatında uyulması gereken kuralları sıralar.\nİş ve sosyal yaşamında kendini geliştirme yollarını açıklar.\nEtkili iletişim kurabilmek için gerekli iletişim araçlarını kullanır.\nİnsan ilişkilerini düzenleyen kurallara örnek verir.\nİş hayatında uyulması gereken kurallarla ilgili drama yapar.\nKurum içi/dışı iletişimin temel faktörleri ile ilgili sunum yapar.\nMillî ve manevi değerler ile ahilik kültürünün önemini açıklar.\nAhiliğin tarihsel gelişimini açıklar.\nAhilik kültürünün Türk toplumundaki yerini açıklar."
+        },
+        {
+          "theme": "Girişimcilik",
+          "hours": "24",
+          "E": "Girişimci Fikirler Geliştirme\nMeslek Grubuyla İlgili Örnek İş Kurma Modelleri\nPazarlama Planı\nFikrî ve Sınai Mülkiyet Hakları Tescil Süreçleri",
+          "D": "Girişimcilik ile ilgili kavramları açıklar.\nBaşarılı girişimcilerin nitelik ve becerilerini açıklar.\nGirişimcilikte başarıyı etkileyen faktörleri açıklar.\nGirişimcilik sürecini açıklar.\nGünümüzde başarılı olan girişimcilerin sahip olduğu özellikleri tespit eder.\nMesleğine yönelik iş modeli hazırlar.\nİş planına uygun gerekli maddi kaynakları tespit eder.\nİş fikri geliştirir.\nKaynaklar (finansal kaynaklar) açıklar.\nMüşteri kavramını açıklar.\nGirişimci düşünme yöntemlerini açıklar.\nTrendleri açıklar."
+        }
+      ],
+      "hash": "bb1cc93c0eb33f869ef82b665e8a8556808216681a8f9d59281ddedd4c8cfe87",
+      "formDate": "10.07.2025",
+      "grade": "12",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/AHİLİK KÜLTÜRÜ VE GİRİŞİMCİLİK 12 (Ortak).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "DİKSİYONDERSİ 12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/guzellik_mem9.rar",
+      "units": [
+        {
+          "theme": "Güzel Konuşma",
+          "hours": "24",
+          "E": "Sesleri doğru telaffuz etme\nKelimeleri doğru telaffuz etme",
+          "D": "Doğru ve güzel konuşmanın toplum hayatındaki önemini açıklar.\nKonuşmanın unsurlarını açıklar.\nDoğru nefes almak teknikleri açıklar.\nDoğru nefes almanın insan sağlığı üzerindeki etkilerini açıklar.\nDoğru nefes alır.\nÜnlü sesleri doğru çıkarır.\nÜnsüz sesleri doğru çıkarır.\nTürkçenin ses özelliklerini açıklar.\nYazı dili ile konuşma dili arasındaki farkları açıklar.\nSes, hece ve kelimelerin doğru anlaşılır olması için boğumlama yapmayı açıklar.\nDuraklama, tonlama ve ulama yapmayı açıklar.\nKelimeleri doğru telaffuz eder."
+        },
+        {
+          "theme": "Beden Dili ve Hitabet",
+          "hours": "24",
+          "E": "Anlaşılabilir bir anlatım kullanma\nKişilerin beden dilini çözme\nHitabet kurallarını kullanma",
+          "D": "Anlatım öncesi yapılması gereken hazırlıkları listeler.\nAnlatım sırasında sesini vermek istediği duygu ve düşünceye göre ayarlama tekniklerini açıklar.\nKonuşma hızı ve ses tınısını açıklar.\nMetinleri diksiyon kurallarına göre seslendirmeyi açıklar.\nAnlatım öncesi hazırlıkları yapar.\nDoğru ve etkili konuşma için seslerin çıkış yerlerini belirler ve sesleri doğru çıkarır.\nİşitilebilir bir sesle konuşur.\nBeden dilini açıklar.\nBeden dili ile iletişime geçme yöntemlerini listeler.\nBeden dilindeki farklılıkları oluşturan unsurları sıralar.\nMesaj türlerini listeler.\nBeden dili ile mesaj gönderme şekillerini açıklar."
+        },
+        {
+          "theme": "Sunum",
+          "hours": "24",
+          "E": "Sunum için planlama yapmak\nEtkili bir sunum yapma",
+          "D": "Sunumuaçıklar.\nSunum türlerini listeler.\nSunum planlama aşamalarını sıralar.\nAmaca uygun sunum planlaması yapar\nSunum yapılmadan önce hazırlanması gereken unsurları(metin yazma, veri toplama, görsel yardımcıları kararlaştırma, metni konuşmaya dönüştürme vb.) listeler.\nSunum esnasında hitap edeceği kitlenin özelliklerini açıklar.\nSunum anında ortaya çıkabilecek sorunları listeler.\nSunum taslağını hazırlar\nSunum yapacağı dinleyicinin özelliklerini araştırır.\nSunum yapılacak mekanı seçer.\nSunum yapılacak mekanı düzenler.\nSunumu katılımcılara etkili bir şekilde aktarır."
+        }
+      ],
+      "hash": "3a00a02aebc2529f9a45073ed2f7c7f4e26bb4abaacb8da0b975aa6876946a94",
+      "formDate": "10.07.2025",
+      "grade": "12",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "EL AYAK BAKIMI 12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/guzellik_mem9.rar",
+      "units": [
+        {
+          "theme": "Manikür-Pedikür",
+          "hours": "30",
+          "E": "Manikür\nPedikür\nTakma tırnak\nProtez tırnak",
+          "D": "Tırnağı tanımlar.\nTırnağın yapı ve özelliklerini açıklar.\nTırnağın görevlerini açıklar.\nElin anatomisini açıklar.\nManikürü etkileyen tırnak ve deri hastalıklarını açıklar.\nManikürü açıklar.\nManikürde kullanılan araç ve gereçleri açıklar.\nManikür uygulamasında dikkat edilecek hususları açıklar.\nManikür uygulaması için yapılması gerekli ön hazırlıkları açıklar.\nManikür uygulaması işlem basamaklarını açıklar.\nManikür için ortamı hazırlar.\nManikür için araç gereci hazırlar."
+        },
+        {
+          "theme": "Doğal ve Kozmetik Ürünlerle El Ayak Bakimi",
+          "hours": "22",
+          "E": "Doğal Ürünlerle el ayak bakımı\nKozmetik ürünlerle el ayak bakımı",
+          "D": "Doğal ürünlerle el ayak bakımını açıklar.\nDoğal ürünlerle el ayak bakımının çeşitlerini açıklar.\nDoğal ürünlerle el ayak bakımının etkilerini açıklar.\nDoğal ürünlerle el ayak bakımında kullanılan araç ve gereçleri açıklar.\nDoğal ürünlerle el ayak bakımı uygulamasında dikkat edilecek hususları açıklar.\nDoğal ürünlerle el ayak bakımı uygulaması için yapılması gerekli ön hazırlıkları açıklar.\nDoğal ürünlerle el ayak bakımı uygulama işlem basamaklarını açıklar\nDoğal ürünlerle el ayak bakımı için gerekli olan ortamı hazırlar.\nDoğal ürünlerle el ayak bakımı için gerekli olan malzemeleri hazırlar.\nDoğal ürünlerle el ayak bakımı için müşteriyi hazırlar.\nSeçtiği malzemelerle hijyen kurallarına uygun doğal ürünlerle el ayak bakımını yapar.\nEl ve ayak bakımında kullanılan kozmetikleri tanımlar."
+        },
+        {
+          "theme": "Tırnak Süsleme",
+          "hours": "20",
+          "E": "Tırnakları çizerek süsleme\nTırnakları çıkartma ve yapıştırmalarla süsleme\nTırnakları değişik süs ve objelerle süsleme\nTırnakları kalıcı oje ile süsleme",
+          "D": "Tırnakları çizerek süslemeyi açıklar.\nTırnakları çizerek süslemede kullanılan araç gereçleri ve kullanımlarını açıklar.\nTırnakları çizerek süsleme uygulama metodunu izah eder.\nTırnakları çizerek süsleme uygulamasında dikkat edilecek hususları açıklar.\nTırnakları çizerek süslemede kullanılacak araç gereci ve müşteriyi hazırlar.\nYenilikleri dikkate alarak tırnaklara çizim uygulama tekniğini seçer.\nTırnaklara çizerek süslemeyi uygular.\nTırnakları çıkartma ve yapıştırmalarla süslemeyi açıklar.\nTırnakları çıkartma ve yapıştırmalarla süslemede kullanılan araç gereçleri ve kullanımlarını açıklar.\nTırnakları çıkartma ve yapıştırmalarla süslemede uygulama metodunu izah eder.\nTırnakları çıkartma ve yapıştırmalarla süslemeyi uygulamada dikkat edilecek hususları açıklar.\nTırnakları çıkartma ve yapıştırmalarla süslemede kullanılacak araç gereci ve müşteriyi hazırlar."
+        }
+      ],
+      "hash": "36278ea9c29191c2175ed900c8b1defdecd559cc50674fd10ee79f92028e228d",
+      "formDate": "10.07.2025",
+      "grade": "12",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "TEMEL BESLENME 12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/guzellik_mem9.rar",
+      "units": [
+        {
+          "theme": "Besin Ögeleri ve Grupları",
+          "hours": "36",
+          "E": "Beslenmenin Amacı\nBeslenmenin Tanımı ve Önemi – Yeterli ve Dengeli (Sağlıklı) Beslenme\nBeslenmenin Tanımı ve Önemi – Yetersiz ve Dengesiz (Sağlıksız) Beslenme\nBeslenmenin Tanımı ve Önemi – Beslenmede Dikkat Edilecek Hususlar\nBeslenmenin Tanımı ve Önemi – Beslenme Eğitimi\nBesin Ögelerinin Çeşitleri\nBesin Ögelerinin Cilt Sağlığı Üzerindeki Etkileri\nBesin Ögelerinin Tırnak Sağlığı Üzerindeki Etkileri\nBesin Gruplarının Sınıflandırılması\nBesin Grupları – Et, Yumurta, Kurubaklagil ve Yağlı Tohumlar\nBesin Gruplarının Saç ve Saçlı Deri Sağlığı Üzerindeki Etkileri\nBesin Gruplarının Cilt Sağlığı Üzerindeki Etkileri",
+          "D": "Besin öğelerini tanımlar.\nBesin öğelerinin çeşitlerini sıralar.\nBesin öğelerinin özelliklerini açıklar.\nBesin öğelerinin cilt üzerindeki etkilerini izah eder.\nBesin öğelerinin saç üzerindeki etkilerini açıklar.\nBesin öğelerini anlatan bir afiş hazırlar.\nCilde yararlı olan besin öğelerini içeren bir sunum hazırlar.\nSaça yararlı olan besin öğelerini içeren bir sunum hazırlar.\nBesin gruplarını tanımlar.\nBesin gruplarının çeşitlerini sıralar.\nBesin gruplarının özelliklerini açıklar.\nBesin gruplarının cilt üzerindeki etkilerini izah eder.",
+          "weights": "2,1,1,1,3,30,4,5,1,9,2,2"
+        },
+        {
+          "theme": "Sağlıklı Beslenme Kuralları",
+          "hours": "36",
+          "E": "Sağlıklı Öğün Planlama\nSağlıklı Öğün Planlamanın Amacı\nSağlıklı Beslenme – Öğünler\nSağlıklı Öğün Planlama Yaparken Dikkat Edilecek İlkeler\nSağlıklı Beslenme – Tuz Tüketimi\nSağlıklı Beslenme – Sıvı Tüketimi\nMetabolizmayı Etkileyen Faktörler\nBeslenme ve Metabolizma Arasındaki İlişki\nBeslenme ve Diyet Arasındaki İlişki\nDiyet Yaparken Dikkat Edilmesi Gereken İlkeler\nEgzersiz",
+          "D": "Beslenmenin önemini açıklar.\nBeslenmenin amacını açıklar.\nBeslenmede dikkat edilecek hususları açıklar.\nYeterli ve dengeli beslenmenin gerekliliğini açıklar.\nBeslenmenin saç ve cilt üzerindeki etkisini açıklar.\nBesin piramidi oluşturur.\nCilde yararlı olan besin gruplarını içeren bir sunum hazırlar.\nSaça yararlı olan besin gruplarını içeren bir sunum hazırlar.\nBeslenme ve Metabolizma arasındaki ilişkiyi açıklar.\nMetabolizmayı etkileyen faktörleri sıralar.\nBesinlerin enerji değerlerini açıklar.",
+          "weights": "2,2,6,6,2,3,2,5,2,1,1"
+        }
+      ],
+      "hash": "448f888f8fdf44239f6f1496ab2f3d554b690325bb79f220ec8ee4c61403f8dd",
+      "formDate": "10.07.2025",
+      "grade": "12",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/TEMEL BESLENME 11-12 (Güzellik Hizmetleri).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "MESLEĞE GİRİŞ 9",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/guzellik_mem9.rar",
+      "units": [
+        {
+          "theme": "İş Sağlığı ve Güvenliği",
+          "hours": "8",
+          "E": "İş sağlığı ve güvenliği ile çalışanların yasal hak ve sorumlulukları\nMeslek hastalıkları ve korunma yöntemleri\nİş yerinde oluşabilecek iş kazalarına karşı gerekli tedbirler",
+          "D": "İş sağlığı ve güvenliği temel kavramlarını açıklar.\nÇalışanların yasal hak ve sorumluklarını açıklar.\nİş yeri tertip ve çalışma düzeni hakkında açıklama yapar.\nİş kazasını ve kaza sonrası uygulanacak resmi prosedürleri açıklar.\nİş sağlığı ve güvenliği ile ilgili kavramları listeler.\nÇalışma ortamında alınması gereken güvenlik tedbirlerini alır.\nİş kazası sonrası resmi prosedürleri yerine getirir.\nMeslek hastalıklarını açıklar.\nMeslek hastalıklarına karşı alınacak önlemleri sıralar.\nÇalışma ortamında biyolojik ve psikososyal risk etmenlerini açıklar.\nTütün ürünlerinin zararlarını ve pasif etkilerini açıklar.\nMeslek hastalıklarına karşı koruyucu ve önleyici kişisel tedbirleri alır."
+        },
+        {
+          "theme": "Temel İlk Yardım",
+          "hours": "12",
+          "E": "İlk yardımın temel ilkeleri\nTemel yaşam desteği\nKanama ve yaralanmalarda ilk yardım\nDiğer acil durumlarda ilk yardım",
+          "D": "İlk yardımı tanımlar.\nAcil tedaviyi tanımlar.\nİlk yardımcının bilmesi gereken ve vücudu oluşturan sistemleri açıklar.\nVücutta nabız alınan bölgeleri açıklar.\nHasta/yaralının ikinci değerlendirme aşamalarını açıklar.\nSağlık Bakanlığı İlk Yardım Rehberi’ne uygun ilk yardımın temel uygulamalarını gerçekleştirir.\nSağlık Bakanlığı Temel Yaşam Desteği Rehberi’ne uygun hasta/yaralının birinci değerlendirmesini yapar.\nSağlık Bakanlığı Sağlık Bakanlığı İlk Yardım Rehberi’ne uygun hasta/yaralının ikinci değerlendirmesini yapar.\nSolunum ve kalp durmasını açıklar.\nTemel yaşam desteğini açıklar.\nÇocuklar için ilkyardımda dikkat edilmesi gereken hususları açıklar.\nHava yolu tıkanıklığını açıklar."
+        },
+        {
+          "theme": "Kişisel Hijyen",
+          "hours": "10",
+          "E": "Kişisel bakım\nİş kıyafetlerini giyme\nVücut mekaniklerine uygun hareketler",
+          "D": "Vücut temizliğinin önemini açıklar.\nVücut bakımında kullanılan araç gereçleri açıklar\nVücut bakımında dikkat edilmesi gereken hususları açıklar.\nVücut bakımında kullanılan araç gereçleri seçer.\nHijyen kurallarını dikkate alarak vücut bakımını uygular.\nİş kıyafeti giymenin önemini açıklar.\nİş kıyafetlerinin özelliklerini açıklar.\nİş kıyafeti seçerken dikkat edilmesi gereken hususları açıklar.\nİşe uygun kıyafet seçer.\nİşe uygun kıyafeti temin eder.\nİş kıyafetini dikkatli ve özenli giyer.\nVücut mekaniği kavramını açıklar."
+        },
+        {
+          "theme": "Salon Hazırlığı ve Hijyeni",
+          "hours": "12",
+          "E": "Salon hijyeni\nÇalışma ortamındaki araç-gereç ve malzemelerin kontrolü\nKuaför salonunun bakım için hazırlığı\nCilt bakımı salonunun bakım için hazırlığı\nMakyaj odasının makyaj için hazırlığı",
+          "D": "Hijyenle ilgili temel kavramları açıklar.\nSalon hijyeninin sağlanmasının önemini açıklar.\nSalon hijyeninin yapılmasında önemli hususları açıklar.\nSalon hijyeninin uygun yapılmasının gerekliliğini açıklar.\nSalon hijyeni için araç-gereçleri hazırlar.\nGüvenlik önlemleri ve hijyen kurallarına dikkat ederek salon temizliğini yapar.\nAraç gereç ve malzemelerin özelliklerini açıklar.\nAraç gereç ve malzemelerin saklama koşullarını açıklar.\nGerekli araç-gereç ve malzemeleri listeler.\nSalonda kullanılan cihazların bakımlarının yapılmasının önemini açıklar.\nAraç gereç, malzeme ve cihazların tedariklerinin sağlanmasını açıklar.\nAraç gereç ve malzemeleri hazırlar."
+        },
+        {
+          "theme": "Müşteri Karşılama ve Uğurlama",
+          "hours": "8",
+          "E": "Müşteri karşılama\nMüşteri uğurlama",
+          "D": "Müşteri kabul etmeyi açıklar.\nMüşteri kayıt sistemini açıklar.\nMüşteri kabul etmede dikkat edilecek hususları açıklar.\nMüşteriyi güler yüzle kabul eder.\nMüşterinin kayıt sistemine girişini dikkatli ve özenli yapar.\nMüşteriyi işlemiyle ilgili salona nazikçe yönlendirir.\nİşlem sonunda yapılması gereken yönlendirmeyi açıklar.\nBir sonraki işlem için randevu almanın gerekliliğini açıklar.\nMüşteri uğurlamada yapılması gerekenleri açıklar\nİşlem sonunda gereken yönlendirmeyi nazikçe yapar.\nİşlemin gerekliliğine göre dikkatlice randevu verir.\nMüşteriyi güler yüzle uğurlar."
+        },
+        {
+          "theme": "Satış Hizmetleri",
+          "hours": "10",
+          "E": "Müşteri özellikleri\nSatış hazırlığı\nÜrün Satışı",
+          "D": "Müşteri tiplerini açıklar.\nMüşteri profilinin özelliklerini açıklar.\nMüşteri- çevre ilişkisini açıklar.\nMüşteri tipleri ile ilgili sunum hazırlar.\nMüşterilerle görüşme yöntemleri hakkında afiş hazırlar.\nÜrün tanıma stratejisini açıklar.\nÜrün gruplandırma esaslarını açıklar.\nÜrünleri reyona yerleştirme esaslarını açıklar.\nGörsel sunum kurallarını sıralar.\nÜrün stantları ve yerleştirme tekniklerini açıklar.\nÜrünlerin cinsini ve markasını seçer.\nÜrünlerin kullanım şeklini belirler."
+        },
+        {
+          "theme": "Kozmetikleri Tanıma",
+          "hours": "12",
+          "E": "Kozmetikleri analiz etme\nKozmetik ürünlerin yapılarını analiz etme\nKozmetik ürünlerde kullanılan hammaddeleri analiz etme",
+          "D": "Kozmetiğin tarihçesini açıklar.\nKozmetiği açıklar.\nKozmetik ürünlerin görevleri açıklar.\nKozmetik ürünlerin sınıflandırılmasını listeler.\nKozmetik ürünlerin özelliklerini açıklar.\nKozmetiklerin sınıflandırılması ile ilgili sunu yapar.\nEmülsiyonların yapılarını açıklar.\nEmülsiyonların özelliklerini sıralar.\nEmülsiyonların cilt üzerindeki etkilerini açıklar.\nEmülsiyonların cilt üzerindeki emilimini açıklar.\nEmülsiyonların yapıları ile ilgili sunum hazırlar.\nÇeşitli emülsiyonların cilt üzerindeki etkilerini test eder."
+        }
+      ],
+      "hash": "859cbb46fa33534abce30d95fd5625ca227c7465811055a5bebcd9a0fa4b69be",
+      "formDate": "10.07.2025",
+      "grade": "9",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    }
+  ]
+}

@@ -1,0 +1,1181 @@
+{
+  "schema": 1,
+  "version": 1,
+  "area": "Gemi Yapımı",
+  "courses": [
+    {
+      "name": "ENDAZE ÇİZİMİ 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/gemi_mem9.rar",
+      "units": [
+        {
+          "theme": "Geometrik Çizimler",
+          "hours": "36",
+          "E": "Yazı rakam yazma\nDoğrular çizme\nGeometrik şekiller çizme",
+          "D": "Gemi resminin endüstrideki yeri ve önemini açıklar.\nGemi resminin diğer mesleki resimler ile karşılaştırmasını yapar.\nTeknik resim araç ve gerecini listeler.\nTeknik resim kurallarını açıklar.\nTeknik resimde kullanılan yazı normlarını açıklar.\nTeknik resimde kullanılan çizgi çeşitlerini açıklar.\nNorm yazı yazar.\nÇizgi çeşitlerini serbest elde çizer.\nÇizgi çeşitlerini resim takımları kullanarak çizer.\nSerbest elle çizgi çeşitlerini açıklar.\nÇizim takımlarıyla çizgi çeşitlerini açıklar.\nSerbest elle çizgi çalışması yapar."
+        },
+        {
+          "theme": "Görünüş Çıkarma",
+          "hours": "36",
+          "E": "Görünüşler çizme\nKesit görünüşler çizme",
+          "D": "İzdüşüm düzlemlerini açıklar.\nGörünüş çeşitlerini açıklar.\nİzdüşüm düzlemlerini çizer.\nCisimlerin görünüşlerini çizer.\nKesit kurallarını açıklar.\nKesit çeşitlerini açıklar.\nTam kesit görünüşleri çizer.\nYarım kesit görünüşleri çizer.\nKısmi kesit görünüşleri çizer."
+        },
+        {
+          "theme": "İki Boyutlu Çizim Uygulamaları",
+          "hours": "28",
+          "E": "Çizim Ekranının Tanıtılması\nYatay ve Dikey Çizgiler Çizme\nİki Boyutlu Açılı Çizim Eksenleri",
+          "D": "İki boyutlu çizim ekran ayarlarını sıralar.\nİki boyutlu çizim ekran ayarlarını yapar.\nGeometrik şekilleri sıralar.",
+          "weights": "1,10,10"
+        },
+        {
+          "theme": "İki Boyutlu Çizim Düzenleme",
+          "hours": "30",
+          "E": "Üç Boyutlu Çizim Ekranı\nÜç Boyutlu Çizim Için Kullanılan Menüler\nÜç Boyutlu Çizim Ekranını Kaydetme\nKatı Model Oluşturmak Için Kullanılan Araç Çubukları\nGörünüş Çıkarma Menüleri",
+          "D": "Görüntü kontrol komutlarını açıklar.\nEkran büyütme-küçültme komutlarını uygular.\nKopyalama ve çoğaltma komutlarını kullanır.\nDöndürme ve aynalama komutlarını kullanır.\nÖlçülendirme komutlarını sıralar.",
+          "weights": "1,3,7,12,12"
+        },
+        {
+          "theme": "Üç Boyutlu Çizim",
+          "hours": "30",
+          "E": "Üç boyutlu çizim komutları\nKatı model oluşturma\nGörünüşler çıkarma",
+          "D": "Üç boyutlu çizim komutlarını açıklar.\nÜç boyutlu çizim ekran ayarlarını yapar.\nÜç boyutlu çizim araç çubuklarını kullanır.\nÜç boyutlu düzlemde doğrular çizer.\nÜç boyutlu düzlemde geometrik şekiller çizer.\nSerbest el ile üç boyutlu çizimler yapar.\nKatı modelleme komutlarını açıklar.\nPerspektif çeşitlerini sınıflandırır.\nKatı model unsur komutlarını kullanır.\nÇeşitli parçaların katı modellerini oluşturur.\nBakış doğrultusunu belirler.\nCismin kaç görünüşle ifade edileceğini açıklar."
+        },
+        {
+          "theme": "Ofset Oluşturma",
+          "hours": "24",
+          "E": "Ofset Tablosu Oluşturmak – Endaze ve Endaze Teorisi\nOfset Tablosu Oluşturmak – Geminin Ana Elemanları\nOfset Tablosu Oluşturmak – Geminin Ana Boyutları\nŞiyer Eğrisi Çizmek",
+          "D": "Ofset tablosu açıklar.\nGemi tonajlarını listeler.\nŞiyer eğrisini açıklar.\nŞiyer çizimi için gerekli hesaplamaları sıralar.",
+          "weights": "1,1,14,14"
+        },
+        {
+          "theme": "Bilgisayarda Endaze Çizimi",
+          "hours": "32",
+          "E": "Ofset Tablosuna Uygun En Kesitleri (Posta Eğrileri) Çizmek\nOfset Tablosuna Uygun Batok Eğrileri Çizmek\nOfset Tablosuna Uygun Su Hattı Eğrileri Çizmek\nOfset Tablosuna Uygun Diyagonal Eğrisi Çizmek",
+          "D": "Posta kesitini (en kesitleri) açıklar.\nBatok eğrilerini açıklar.\nBatok eğrilerini çizer.\nSu hattı eğrileri çizer.",
+          "weights": "8,12,7,7"
+        }
+      ],
+      "hash": "2cd82eefd15b4e95328ca8f923590e21dcd528929e4e51904db12d3df06a9e65",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/ENDAZE ÇİZİMİ 10 (Gemi Yapımı).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "TEMEL GEMİ YAPIM TEKNİKLERİ 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/gemi_mem9.rar",
+      "units": [
+        {
+          "theme": "Malzemeleri Üretime Hazırlama",
+          "hours": "32",
+          "E": "Gemi yapımında kullanılan malzemeler\nÖlçme ve kontrol\nMarkalama",
+          "D": "Gemi yapımında kullanılan malzemeleri listeler.\nMalzemelerin özelliklerini açıklar.\nİşe uygun istifleme yöntemlerini açıklar.\nGemi yapımında kullanılan malzemelerin farklarını karşılaştırır.\nMalzeme standartları tablosundan seçim yapar.\nMalzemelere göre uygun istifleme yapar.\nÖlçme araçlarını açıklar.\nKontrol araçlarını açıklar.\nÖlçme işlemlerini yapar.\nÖlçme kontrol işlemlerini yapar.\nMarkalama araçlarını listeler.\nMarkalama işlemlerini yapar."
+        },
+        {
+          "theme": "Kesme İşlemleri",
+          "hours": "32",
+          "E": "El takımlarıyla kesme\nEl makineleriyle kesme\nMakinelerde kesme",
+          "D": "Kesme yapılacak malzemeyi hazırlar.\nKesme işleminde kullanılacak el takımlarını açıklar.\nKesme işlemi yapılacak malzemeye markalama yapar.\nMalzemeyi el takımları kullanarak keser.\nKesme işleminde kullanılacak el makinelerini açıklar.\nMalzemeyi el makineleri kullanarak keser.\nKesme işleminde kullanılacak makinelerini açıklar.\nMalzemeyi makineleri kullanarak keser."
+        },
+        {
+          "theme": "Yüzey Düzeltme İşlemleri",
+          "hours": "32",
+          "E": "Malzemelerin yüzeylerini düzeltme\nYüzey kontrol işlemleri",
+          "D": "Yüzey düzeltme işlemlerinde kullanılan araç ve gereçleri listeler.\nYüzey düzeltme işlemlerini yapar.\nİşlem yapılan yüzeyin gönyesini ara kontrolünü yapar.\nYüzey kontrol işlemlerinde kullanılan araç gereci açıklar.\nYüzey kontrol işlemlerini yapar."
+        },
+        {
+          "theme": "Delme İşlemleri",
+          "hours": "32",
+          "E": "El makineleriyle delme\nMakinede delme işlemi",
+          "D": "El makineleriyle delme işlemlerinde kullanılan araç gereci listeler.\nEl makineleriyle delme işlemlerini yapar.\nMakinede delme işlemlerinde kullanılan araç gereci açıklar.\nMakinede delme işlemlerini yapar."
+        },
+        {
+          "theme": "Malzemelere Form Verme İşlemleri",
+          "hours": "32",
+          "E": "Elde form verme\nMakinede form verme",
+          "D": "Elde eğme, bükme, pah ve radüs işlemlerinde kullanılan araç ve gereçleri açıklar.\nAçınım hesaplarını açıklar.\nİş parçasına açınımı uygular.\nElde eğme, bükme, pah ve radüs işlemlerini yapar.\nMakinede eğme, bükme, pah ve radüs işlemlerinde kullanılan araç gereci açıklar.\nMakinede eğme, bükme, pah ve radüs işlemlerini yapar."
+        },
+        {
+          "theme": "Malzemeleri Birleştirme İşlemleri",
+          "hours": "32",
+          "E": "Sökülebilir birleştirme\nSökülemeyen birleştirme",
+          "D": "Sökülebilir birleştirmelerde kullanılan malzemeleri listeler.\nSökülebilir birleştirmeleri açıklar.\nSökülebilir birleştirmelerde kullanılan malzemeleri listeleme işlemini yapar.\nSökülebilir birleştirmeler yapar.\nSökülemeyen birleştirmelerde kullanılan malzemeleri listeler.\nSökülemeyen birleştirmeleri açıklar.\nSökülemeyen birleştirmelerde kullanılan malzemeleri listeleme işlemini yapar.\nSökülemeyen birleştirmeler yapar."
+        },
+        {
+          "theme": "Şablon Hazırlama İşlemleri",
+          "hours": "48",
+          "E": "Model şablonu yapma\nModel kalıbı yapma",
+          "D": "Model şablonu hazırlama işlemlerinde kullanılan araç ve gereçleri açıklar.\nModel şablonu hazırlar.\nModel kalıbı hazırlama işlemlerinde kullanılan araç ve gereçleri listeler.\nModel kalıbı hazırlar."
+        },
+        {
+          "theme": "Model Montaj İşlemleri",
+          "hours": "48",
+          "E": "Şablona uygun parça hazırlığı\nParça montajı yapma",
+          "D": "Şablona uygun parçaları listeler.\nŞablona uygun parça hazırlar.\nŞablona uygun parçaları yapar.\nMontaj yapılacak model parçalarını sıralar.\nModel parçalarının montajını şekillerini açıklar.\nMontaj yapılacak model parçalarını hazırlar.\nModel parçalarının montajını yapar."
+        }
+      ],
+      "hash": "09f91fd425db4d9ba59a0c8f455e135c4b7e0fb9c0c78d0fad639040f38a864e",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "GEMİ YAPI ELEMANLARI İMALATI VE MONTAJI 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/gemi_mem9.rar",
+      "units": [
+        {
+          "theme": "Dip Yapısı ve Elemanları",
+          "hours": "28",
+          "E": "Omurga yapma\nDöşek yapma",
+          "D": "Lama omurgayı tanımlar.\nLevha omurgayı (merkez tülani) tanımlar.\nKutu omurgayı tanımlar.\nLama omurga yapar.\nLevha omurga (merkez tülani) yapar.\nKutu omurga yapar.\nDolu döşek yapımını açıklar.\nBoş döşek yapımını açıklar.\nSu geçirmez döşek yapımını açıklar.\nDolu döşek yapar.\nBoş döşek yapar.\nSu geçirmez döşek yapar."
+        },
+        {
+          "theme": "Dip Yapısı ve Elemanları Montajı",
+          "hours": "24",
+          "E": "Destek elemanları yapma\nDestek elemanları montajı yapma",
+          "D": "Tülaninin gemideki yeri ve önemini açıklar.\nBraketin gemideki yeri ve önemini açıklar.\nStifnerin gemideki yeri ve önemini açıklar.\nTülani yapar.\nBraket yapar.\nStifner yapar.\nTülaninin montajını açıklar.\nBraket montajını açıklar.\nStifner montajını açıklar.\nTülani montajı yapar.\nBraket montajı yapar.\nStifner montajı yapar."
+        },
+        {
+          "theme": "Borda Blok Yapımı",
+          "hours": "24",
+          "E": "Posta yapma\nBorda destek elemanları yapma",
+          "D": "Postayı açıklar.\nDerin postaları açıklar.\nSu geçirmez postaları açıklar.\nPosta yapar.\nDerin posta yapar.\nSu geçirmez posta yapar.\nStringeri açıklar.\nBorda tülanisini (ara güverte) açıklar.\nBraketi açıklar.\nStringer yapar.\nBorda tülanisi (Ara Güverte) yapar.\nBraket yapar."
+        },
+        {
+          "theme": "Güverte Konstrüksiyonu ve Perdeler",
+          "hours": "24",
+          "E": "Güverte elemanları yapma\nDikme puntel yapma\nPerdeler yapma",
+          "D": "Güverte sacını açıklar.\nGüverte üstü kemeresini açıklar.\nDerin kemereyi (derin posta) açıklar.\nGüverte tülanisini açıklar.\nBraketi (güverte braketi) açıklar.\nMezarnayı açıklar.\nPah (koniklik boyu) kırmayı açıklar (kalın sacdan ince saca geçme).\nGüverte sacı yapar.\nGüverte üstü kemeresi yapar.\nDerin kemere (derin posta) yapar.\nGüverte tülanisi yapar.\nBraket (güverte braketi) yapar."
+        },
+        {
+          "theme": "Bodoslamalar",
+          "hours": "24",
+          "E": "Baş pik yapma\nKıç pik yapma",
+          "D": "Baş bodoslamayı (merkez tülani) açıklar.\nYumru başı (bulb) açıklar.\nBaş pik tankını açıklar.\nBaş itici pervanesinin yerini açıklar.\nZincirliği açıklar.\nBaş bodoslama (merkez tülani) yapar.\nYumru baş (bulb) yapar.\nBaş pik tankı yapar.\nBaş itici pervane yuvasını yapar.\nZincirliği yapar.\nKıç bodoslamayı (merkez tülani) açıklar.\nŞaft bosasının konacağı yeri izah eder."
+        },
+        {
+          "theme": "Kasaralar",
+          "hours": "24",
+          "E": "Baş kasara yapma\nKıç kasara yapma",
+          "D": "Zincirliği açıklar.\nParampeti açıklar.\nBaş itici yerini (bowthruster) açıklar.\nZincir loçasını açıklar.\nGüverte makinelerinin fandeyşınlarını açıklar.\nZincirlik yapar.\nParampet yapar.\nBaş itici yerini (bowthruster) yapar.\nGüverte makinelerinin fandeyşınlarını yapar.\nZincir locası yapar.\nKıç zincir locasını açıklar.\nKıç parampeti açıklar."
+        },
+        {
+          "theme": "Fandeyşınlar",
+          "hours": "24",
+          "E": "Fandeyşın elemanlarının ön imalatını yapma\nFandeyşın elemanlarının montajını yapma",
+          "D": "Fandeyşın elemanlarını açıklar.\nFandeyşın ön imalatını açıklar.\nFandeyşın elemanlarını hazırlar.\nFandeyşın ön imalatını yapar.\nFandeyşın elemanlarının montajını açıklar.\nMontaj esnasında uyulması gereken kuralları sıralar.\nFandeyşın elemanlarının montajını yapar."
+        },
+        {
+          "theme": "Parampet ve Vardevelalar",
+          "hours": "24",
+          "E": "Parampet elemanlarını yapma\nVardevela elemanlarını yapma",
+          "D": "Parampeti açıklar.\nParampet elemanlarını sıralar.\nParampet elemanlarını yapar.\nVardevelayı açıklar.\nVardevela elemanlarını sıralar.\nVardevela elemanlarını yapar."
+        },
+        {
+          "theme": "Üst Bina",
+          "hours": "24",
+          "E": "Kaptan köşkü elemanlarını ve montajını yapma\nYaşam mahalleri elemanlarını ve montajını yapma",
+          "D": "Gemi merkez hattına göre projeye uygunluğunu açıklar.\nKaptan köşkü elemanlarını açıklar.\nKaptan köşkü elemanlarını yapar.\nYaşam mahalleri elemanlarını sıralar.\nYaşam mahalleri elemanlarını yapar."
+        },
+        {
+          "theme": "Gemi Kaplaması",
+          "hours": "24",
+          "E": "Borda kaplaması yapma\nGemi kaplaması yapma",
+          "D": "Omurga levhasını açıklar.\nDip kaplamayı açıklar.\nSintine dönüm sacı ve yalpa omurgayı açıklar.\nBorda kaplamasını açıklar.\nŞiyer sacını açıklar.\nOmurga levhasını yapar.\nDip kaplamayı yapar.\nSintine dönüm sacı ve yalpa omurgayı yapar.\nBorda kaplamasını yapar.\nŞiyer sacını yapar.\nİç dip sacını (tank top sacı) açıklar.\nDip sacı (dış kaplama) özelliklerini tarif eder."
+        },
+        {
+          "theme": "Yüzey Hazırlığı",
+          "hours": "20",
+          "E": "Yüzeydeki yabancı maddeleri temizleme\nYüzeyi boya uygulamalarına hazırlama",
+          "D": "Taşlama işlemini açıklar.\nDöner disk ile veya el ile tel fırçalama işlemini açıklar.\nKaba ve ince zımparalama işlemini açıklar.\nTaşlama işlemi yapar.\nDöner disk ile veya el ile tel fırçalama işlemi yapar.\nKaba ve ince zımparalama yapar.\nYüzeyi tiner ile temizleme işlemini açıklar.\nYüzeyi yağ çözücü solüsyonlar ile temizleme işlemini açıklar.\nYüzeyi tiner ile temizleme işlemi yapar.\nYüzeyi yağ çözücü solüsyonlar ile temizleme işlemi yapar."
+        },
+        {
+          "theme": "Yüzey Boyama",
+          "hours": "24",
+          "E": "Boya ön hazırlığını yapma\nBoya uygulamasını yapma",
+          "D": "Astar boyayı hazırlık işlemlerini açıklar.\nZehirli boyayı hazırlama aşamalarını açıklar.\nSon kat boyayı hazırlık aşamalarını açıklar.\nAstar boyayı hazırlar.\nZehirli boyayı hazırlar.\nSon kat boyayı hazırlar.\nAstar boya yapımını açıklar.\nZehirli boya uygulamasını açıklar.\nSon kat boya uygulamasını açıklar.\nAstar boya yapar.\nZehirli boya yapar.\nSon kat boya yapar."
+        }
+      ],
+      "hash": "c5e7d90e447fabbb5d89e775958a3c25eefbf047d14178b1d75286198340911a",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "BİLGİSAYAR DESTEKLİ KOMPOZİT TEKNE VE YAT TASARIMI 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/gemi_mem9.rar",
+      "units": [
+        {
+          "theme": "Üç Boyutlu Tekne ve Yat Tasarımı",
+          "hours": "36",
+          "E": "Tekne ve yat tasarımı planlama\nPlanlanan tekne ve yat tasarımını ölçülendirme\nTekne ve yat formunun yüzey ataması\nReferans noktaları\nDış kabuk oluşturma",
+          "D": "Tekne ve yat formlarını tanır ve açıklar.\nUygun tekne ve yat modelini tasarlar.\nTasarımda ölçülendirmenin amaç ve önemini bilir.\nTasarıma uygun tekne ve yat modelini ölçülendirir.\nYüzey atamasının amacını ve önemini bilir.\nTekne ve yat formunun yüzey atamasını yapar.\nReferans noktalarının amacını ve önemini bilir.\nReferans noktalarını oluşturur.\nDış kabuk oluşturmanın amacını ve önemini bilir.\nDış kabuk oluşturur."
+        },
+        {
+          "theme": "Kontrol Eğrileri",
+          "hours": "36",
+          "E": "Posta ve su hattı eğrileri\nBatok ve diyagonal eğrileri",
+          "D": "Posta eğrilerini tanır.\nSu hattı eğrilerini tanır.\nPosta eğrilerini çizer.\nSu hattı eğrilerini çizer.\nBatok eğrilerini tanır.\nDiyagonal eğrilerini tanır.\nBatok eğrilerini çizer.\nDiyagonal eğrilerini çizer."
+        },
+        {
+          "theme": "Yüzey Açılımları",
+          "hours": "36",
+          "E": "Borda yüzey açılımı\nKarina yüzey açılımı",
+          "D": "Borda yüzey açılımlarını açıklar.\nBorda yüzey açılımlarını yapar.\nKarina yüzey açılımlarını açıklar.\nKarina yüzey açılımlarını yapar."
+        },
+        {
+          "theme": "Endaze Planı",
+          "hours": "36",
+          "E": "Omurga hattı\nBaş ve kıç bodoslamalar\nPosta eğrileri\nŞiyer hattı\nYüzey açılım planı",
+          "D": "Omurga hattını açıklar.\nOmurga hattı endaze planını oluşturur.\nBaş bodoslamayı açıklar.\nKıç bodoslamayı açıklar.\nBaş bodoslama endaze planını oluşturur.\nKıç bodoslama endaze planını oluşturur.\nPosta eğrilerini açıklar.\nPosta eğrilerinin endaze planını oluşturur.\nŞiyer hattını açıklar.\nŞiyer hattının endaze planını oluşturur.\nYüzey açılım planlarını açıklar.\nYüzey açılım planlarının endazelerini oluşturur."
+        }
+      ],
+      "hash": "b070371ef1a9ce6bf4080f566e840455bf1f1c74d98415017ed15eea0299a5d6",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "BİLGİSAYAR DESTEKLİ YAT RESMİ 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/gemi_mem9.rar",
+      "units": [
+        {
+          "theme": "Yat Dip Konstrüksiyonu Çizimi",
+          "hours": "24",
+          "E": "Omurga çizme\nBaş ve kıç bodoslama çizme\nBaş ve kıç bodoslama bağlantılarını çizme",
+          "D": "Yat omurga çeşitlerini açıklar.\nMasif omurgayı çizer.\nOmurga üzerine aşoz yuvasını çizer.\nYapıştırma (lamine) omurgayı çizer.\nSalma (balast) omurgayı çizer.\nİç omurgayı (sotropo) çizer.\nKontra omurgayı çizer.\nBaş ve kıç bodoslama çeşitlerini açıklar.\nBodoslama kalıplarını çizer.\nMasif baş bodoslama çizer.\nLamine baş bodoslama çizer.\nMasif kıç bodoslama çizer."
+        },
+        {
+          "theme": "Yat Borda Konstrüksiyonu Çizimi",
+          "hours": "24",
+          "E": "Postaları çizme\nDöşek çizme\nDestek elemanlarını çizme",
+          "D": "Posta çeşitlerini açıklar.\nBasma postaları çizer.\nKesme postaları çizer.\nLamine (tabakalı) postaları çizer.\nPosta bağlantılarını çizer.\nPosta omurga bağlantılarını çizer.\nPosta döşek bağlantılarını çizer.\nDöşek çeşitlerini açıklar.\nDöşek çizer.\nDöşek omurga bağlantılarını çizer.\nDestek elemanlarını açıklar.\nIstralya (stringer) çizer."
+        },
+        {
+          "theme": "Yat Dış Kaplaması Çizimi",
+          "hours": "24",
+          "E": "Karina dış kaplamalarını çizme\nBorda dış kaplamalarını çizme",
+          "D": "Karina dış kaplama çeşitlerini açıklar.\nYat dış kaplamalarını çizer.\nYat dış kaplamasını ve dipte aşoz boşluklarına çizer .\nKarina dış kaplamasını çizer.\nBorda dış kaplama çeşitlerini açıklar.\nBorda dış kaplamasını çizer.\nYumru çizer.\nYumru montajını çizer.\nParampet çizer.\nKüpeşte çizer."
+        },
+        {
+          "theme": "Yat Güverte Konstrüksiyonu Çizimi",
+          "hours": "24",
+          "E": "Kemere çizme\nGüverte çizme",
+          "D": "Kemere çeşitlerini açıklar.\nKemere çizer.\nÖksüz kemere çizer.\nDerin kemere çizer.\nKemere posta bağlantılarını çizer.\nKemere atkısı çizer.\nKemere tirizi çizer.\nTülani çizer.\nGüverte çeşitlerini açıklar.\nKemere üzerine su kontrplağından alt konstrüksiyonu çizer.\nAlt konstrüksiyonla güverte kaplaması arasına izolasyon malzemesini çizer.\nGüverte kaplamasını çizer."
+        },
+        {
+          "theme": "Su Geçirmez Bölme Çizimi",
+          "hours": "24",
+          "E": "Su geçirmez perdeleri çizme\nFarşları çizme",
+          "D": "Su geçirmez perde çeşitlerini açıklar.\nBaş çatışma perdesini çizer.\nGörder çizer.\nKarkas çizer.\nSu geçirmez perdeleri çizer.\nFarşı ve farş kapaklarını açıklar.\nFarşları çizer.\nFarş kapaklarını çizer.\nMotor bağlantısını çizer.\nTemiz su tankı çizer.\nPis su tankı çizer.\nYakıt tankı çizer."
+        },
+        {
+          "theme": "Yat Donatım Elemanları Bağlantı Çizimi",
+          "hours": "24",
+          "E": "Yat donatım elemanlarını çizme\nYat donatım bağlantılarını çizme",
+          "D": "Yat donatım elemanlarını açıklar.\nVardevela çizer.\nBaba, ırgat, zincirlik ve paserella çizer.\nYelken direğini çizer.\nBaston çizer.\nYat donatım bağlantılarını açıklar.\nVardevela bağlantılarını çizer.\nBaba, ırgat, zincirlik ve paserella bağlantılarını çizer.\nYelken direğini bağlantılarını çizer.\nBaston bağlantılarını çizer."
+        },
+        {
+          "theme": "Kamara Çizimi",
+          "hours": "18",
+          "E": "Kamara elemanlarını çizme\nKamara mobilyalarını çizme",
+          "D": "Kamara çeşitlerini açıklar.\nKamara çizer.\nKapı ve bağlantı detaylarını çizer.\nLumbuz çizer.\nLumbuz bağlantı detaylarını çizer.\nKamara mobilyalarını açıklar.\nKaryola çizer.\nElbise dolabı çizer.\nTuvalet çizer.\nKlozet, lavabo ve ayna bağlantı detaylarını çizer."
+        },
+        {
+          "theme": "Havuzluk Çizimi",
+          "hours": "18",
+          "E": "Havuzluk elemanlarını çizme\nHavuzluk mobilyalarını çizme",
+          "D": "Havuzluk ve elemanlarını açıklar.\nHavuzluk çizer.\nOturma grubunu çizer.\nHavuzluk mobilyalarını açıklar.\nYemek masası çizer.\nYemek sandalyesi çizer."
+        },
+        {
+          "theme": "Bar ve Mutfak Mobilyaları Çizimi",
+          "hours": "18",
+          "E": "Bar mobilyalarını çizme\nMutfak mobilyalarını çizme",
+          "D": "Bar mobilyalarını açıklar.\nBar yerleşim planını çizer.\nBar tefrişini çizer.\nYat mutfak mobilyalarını açıklar.\nMutfak yerleşim planını çizer.\nMutfak tefrişini çizer."
+        },
+        {
+          "theme": "Kaptan Köşkü Çizimi",
+          "hours": "18",
+          "E": "Kaptan köşkü elemanlarını çizme\nKaptan köşkü mobilyalarını çizme",
+          "D": "Kaptan köşkünü açıklar.\nKaptan köşkünü çizer.\nMerdiven çizer.\nKaptan köşkü mobilyalarını açıklar.\nDümen çizer.\nSevk, idare ve kontrol ünitesinin detaylarını çizer.\nKoltuk çizer."
+        }
+      ],
+      "hash": "9862c0669d2b0e518ec31f0777bd2c1d1ebc5fee43ad1410f72c9273065c7aae",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "GEMİ BORU TESİSAT DONATIM VE MONTAJI 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/gemi_mem9.rar",
+      "units": [
+        {
+          "theme": "Boru Birleştirmeleri",
+          "hours": "30",
+          "E": "Sökülebilir bağlantı yapma\nSökülemez bağlantı yapma",
+          "D": "Flanş çeşitlerini listeler.\nKaplinli boru çeşitlerini listeler.\nRekorlu boru çeşitlerini listeler.\nBağlantı parçalarını listeler.\nFlanşlı boru bağlantısı yapar.\nKaplinli boru bağlantısı yapar.\nRekorlu boru bağlantısı yapar.\nBağlantı parçası (fittings) sıkar.\nKaynak çeşitlerinin kullanım yerlerini listeler.\nPresfiting (sıkma) metodunu tekniğini açıklar.\nİç içe geçme metodunu açıklar.\nIsıtma metodunun kullanım alanlarını listeler."
+        },
+        {
+          "theme": "Boruların Montajı",
+          "hours": "30",
+          "E": "Boru kelepçe montajı yapma\nÇelik boruların montajını yapma",
+          "D": "Kelepçe çeşitlerini listeler.\nKelepçe kullanılacak tesisat çeşitlerini listeler.\nİçinden akışkan akan boruların belli bir eğimle kelepçelenmesini ifade eder.\nU-bolt kelepçe montajı yapar.\nLama kelepçe montajı yapar.\nPlastik kelepçe montajı yapar.\nBranşman bağlantısını açıklar.\nAna kolon bağlantısını açıklar.\nBranşman bağlantısı yapar.\nAna kolon bağlantısı yapar."
+        },
+        {
+          "theme": "Bakır ve Alüminyum Boruların Montajı",
+          "hours": "30",
+          "E": "Bakır boruların montajını yapma\nAlüminyum boruların montajını yapma",
+          "D": "Ölçü ile çalışmanın önemini açıklar.\nRaybalamanın önemini açıklar.\nMuf açmanın önemini açıklar.\nHavşa açmanın önemini açıklar.\nBakır boruları bükmenin önemini açıklar.\nSert lehimleme tekniğinin önemini açıklar.\nFittings çeşitlerini listeler.\nBakır boruları ölçüsünde keser.\nBakır boruları raybalar.\nBakır borulara muf açar.\nBakır borulara havşa açar.\nBakır boruları büker."
+        },
+        {
+          "theme": "Plastik Boruların Montajı",
+          "hours": "30",
+          "E": "Plastik boruları montaja hazırlama\nPlastik boruların montajını yapma",
+          "D": "Ölçme ve markalama gereçlerini listeler.\nKesme makaslarını listeler.\nÖlçüsünde markalama yapar.\nBoru çapına göre kesme makasını ayarlar.\nKesme makası ile kesme yapar.\nFüzyon kaynak makinesinin kullanımını açıklar.\nSıcaklık ayarının önemini açıklar.\nFittings malzemelerini listeler.\nFüzyon kaynak makinesine boru çapına göre aparatlarını takar.\nSıcaklık ayarını yapar.\nFittingsleri kullanarak boruları birleştirir."
+        },
+        {
+          "theme": "Gemi Yangın Tesisatı",
+          "hours": "30",
+          "E": "Yangın tesisatı ön imalatını yapma\nYangın tesisatı yardımcı bağlantıları yapma",
+          "D": "Boru malzemelerini ve boru çeşitlerini listeler.\nÖlçme işlemlerini açıklar.\nMarkalama işlemlerini açıklar.\nKesme işlemini açıklar.\nBoru birleştirme çeşitlerini listeler.\nYangın tesisatında kullanacağı malzemeleri hazırlar.\nProjeye uygun ölçülerde boruların ön imalatını yapar.\nFittings çeşitlerini listeler.\nTesisatta kullanılacak ekipmanları listeler.\nFittingsleri boru üzerine monte eder.\nBoruların montajını yapar.\nYangı devresi çeşitlerini listeler."
+        },
+        {
+          "theme": "Gemi Temiz ve Atık Su Tesisatı",
+          "hours": "30",
+          "E": "Temiz su tesisatı ön imalatı ve montajını yapma\nAtık su tesisatı ön imalatı ve montajını yapma",
+          "D": "Temiz su tesisatında kullanılan malzemeleri listeler.\nÖlçme işlemlerini açıklar.\nBoru birleştirme yöntemlerini listeler.\nTemiz su tesisatında kullanacağı malzemeleri hazırlar.\nProjeye uygun ölçülerde boruların ön imalatını yapar.\nFittingsleri boru üzerinde monte eder.\nBoruların montajını yapar.\nTemiz su tesisatı devresini kurar.\nTemiz su tesisatı devresinin testini yapar.\nPis su tesisatında kullanılan malzemeleri listeler.\nAtık su tesisatında kullanacağı malzemeleri hazırlar.\nAtık su tesisatı devresini kurar."
+        },
+        {
+          "theme": "Gemi Isıtma Tesisatı",
+          "hours": "30",
+          "E": "Isıtma tesisatı ön imalatını yapma\nIsıtma tesisatı yardımcı bağlantılarını yapma\nIsıtma tesisatı boru izolasyonunu yapma",
+          "D": "Isıtma tesisatında kullanılacak boru çeşitlerini listeler.\nBoru birleştirme yöntemlerini listeler.\nIsıtma tesisatında kullanacağı malzemeleri hazırlar.\nProjeye uygun ölçülerde boruların ön imalatını yapar.\nIsıtma tesisatı ekipmanlarını listeler.\nFittings çeşitlerini listeler.\nFittingsleri boru üzerine monte eder.\nBoruların montajını yapar.\nİzolasyon malzemelerinin çeşitlerini listeler.\nİzolasyon yapılması gereken durumları açıklar.\nİzolasyon malzemelerini hazırlar.\nBoruların izolasyonunu yapar."
+        },
+        {
+          "theme": "Gemi Balast Tesisatı",
+          "hours": "30",
+          "E": "Balast tesisatı ön imalatını yapma\nBalast tesisatı yardımcı bağlantıları yapma",
+          "D": "Balast tesisatında kullanılacak malzemeleri listeler.\nGemilerde ki balast tanklarının konumunu ve özelliklerini listeler.\nBalast tanklarından yardımcı ekipmanlara geçiş sistemlerini listeler.\nBalast tesisatında kullanacağı malzemeleri hazırlar.\nProjeye uygun ölçülerde boruların ön imalatını yapar.\nBalast tankı yardımcı ekipmanlarını listeler.\nBalast tankı yardımcı ekipmanlarının bağlantı ekipmanlarını listeler.\nFittingsleri boru üzerine monte eder.\nBoruların montajını yapar.\nİzolasyon malzemelerinin çeşitlerini listeler.\nHangi ortamlarda izolasyon yapılacağını listeler.\nİzolasyon malzemelerini hazırlar."
+        },
+        {
+          "theme": "Gemi Sintine Tesisatı",
+          "hours": "30",
+          "E": "Sintine tesisatı ön imalatını yapma\nSintine tesisatı Yardımcı bağlantıları yapma",
+          "D": "Sintine tesisatında kullanacağı malzemeleri listeler.\nGemilerdeki sintine tankının konumlarını ve özelliklerini listeler.\nSintine tesisatında kullanacağı malzemeleri hazırlar.\nProjeye uygun ölçülerde boruların ön imalatını yapar.\nFittings çeşitlerini listeler.\nSintine tesisatında kullanılacak boru çeşitlerini listeler.\nFittingsleri boru üzerine monte eder.\nBoruların montajını yapar."
+        },
+        {
+          "theme": "Gemi Basınçlı Hava Tesisatı",
+          "hours": "30",
+          "E": "Basınçlı hava tesisatı ön imalatını yapma\nBasınçlı hava yardımcı bağlantıları yapma",
+          "D": "Basınçlı hava tesisatında kullanılacak malzemeleri listeler.\nBasınçlı hava tesisatının geçeceği yerleri listeler.\nBasınçlı hava tesisatında kullanacağı malzemeleri hazırlar.\nProjeye uygun ölçülerde boruların ön imalatını yapar.\nBoru malzemelerini ve boru çeşitlerini listeler.\nBasınçlı hava tesisatında kullanılacak boru çeşitlerini listeler.\nFittingsleri boru üzerine monte eder.\nBoruların montajını yapar.\nİzolasyon malzemelerinin çeşitlerini listeler.\nHangi durumlarda izolasyon malzemesi kullanılacağına karar verir.\nİzolasyon malzemelerini hazırlar.\nBoruların izolasyonunu yapar."
+        },
+        {
+          "theme": "Gemi Yağlama Tesisatı",
+          "hours": "60",
+          "E": "Yağlama tesisatı ön imalatını yapma\nYağlama tesisatı yardımcı bağlantılarını yapma",
+          "D": "Gemi ana ve yardımcı makinelerinde yağlamanın önemini açıklar.\nYağlama tesisatında kullanılacak malzemeleri sıralar.\nYağlama tesisatı elemanlarının ön imalatıyla ilgili bilgileri sıralar.\nYağlama tesisatında kullanılacak malzemelerin ön imalatını yapar.\nÖn imalatı yapılan boruların sökülebilir birleştirmelerini yapar.\nYardımcı bağlantı elemanlarını sıralar.\nYardımcı bağlantı elemanlarının montaj sıralarını listeler.\nFittingsleri boru üzerine monte eder.\nBoruların montajını yapar.\nAna dağıtım boruları ve kolonlarının yerlerini listeler.\nYağlama yağı tesisatı borularının geçeceği boru güzergâhını belirler.\nÖn imalatı yapılmış boruların gemi üzerine sökülebilir birleştirmelerini yapar."
+        }
+      ],
+      "hash": "37b9d98986c3d8b8d2958eb8f4bbdbeaa5ed83c98cc8b08ca08c4d9afebc211e",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "GEMİ TESİSAT DONATIM MESLEK RESMİ 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/gemi_mem9.rar",
+      "units": [
+        {
+          "theme": "Vidalı Birleştirmeler",
+          "hours": "18",
+          "E": "Vida diş çeşitleri çizme\nMontaj resimleri çizme",
+          "D": "Vida çeşitlerini listeler.\nÖlçülendirme standartlarını listeler.\nBoru üzerine vida çeşitlerini çizer.\nBoru vidası ölçülendirir.\nMontaj resimlerinin önemini açıklar.\nVidalı birleştirme çeşitlerini listeler.\nKesit almanın önemini açıklar.\nÖlçülendirmenin önemini açıklar.\nMontaj yapılacak parçaların resimlerini çizer.\nVidalı birleştirme çizer.\nKesit alır.\nÖlçülendirme ve parça listesi yapar."
+        },
+        {
+          "theme": "Gemi Yapımında Kaynak Standartları",
+          "hours": "18",
+          "E": "Kaynak ağzı ve kaynak sembollerini çizme\nKaynaklı boru birleştirme resimleri çizme",
+          "D": "Kaynak ağızlarını standartlara göre seçer.\nKaynak ağzı sembollerini açıklar.\nKaynak ağzı çeşitlerini çizer.\nKaynak ağzı sembollerini çizer.\nKaynak standartları göre seçer.\nKaynaklı boru birleştirme sembollerini tanır.\nKaynaklı boru resimleri çizer.\nKaynaklı boru birleştirme resimlerini ölçülendirir."
+        },
+        {
+          "theme": "Boru İzometrisi",
+          "hours": "24",
+          "E": "Boru izometrisi kurallarını uygulama\nBoru izometrisi sembollerini çizme\nİki ve üç eksenli izometrik boru devresi çizme",
+          "D": "Boru izometrisi kuralları açıklar.\nBoru izometrisi terimlerini ifade eder.\nGemi izometrisi bakış esaslarını açıklar.\nBoru izometrisinde trigonometri metodunu açıklar.\nBoru izometri taslak resimleri çizer.\nModelden izometrik görünüş çıkarır.\nGemi boru geçiş kurallarını ayırt eder.\nBoru ve ekipmanlarını açıklar.\nBoru ve ekipman sembollerini ifade eder.\nBoru izometrisi sembollerini çizer.\nBoru ve ekipmanlarını izometrik çizer.\nBoru izometrisi sketch kurallarını tanımlar."
+        },
+        {
+          "theme": "Boru Devreleri Katı Modelleme",
+          "hours": "24",
+          "E": "Boruların katı modelini çizme\nYardımcı ekipmanların katı modelini çizme\nDevrenin katı modelini çizme",
+          "D": "CAD tabanlı programda üç boyutlu çizim yapmayı açıklar.\nBoru oluşturma komutunu açıklar.\nBoru profil kesitlerini listeler.\nBoru oluşturma komutunu kullanarak profil kesitlerini çizer .\nCAD tabanlı programda üç boyutlu boru çizimi yapar.\nYardımcı ekipmanları oluşturma komutunu açıklar.\nYardımcı ekipmanları listeler.\nCAD tabanlı programda üç boyutlu olarak yardımcı ekipmanların çizimi yapar.\nBoru devrelerini açıklar.\nKolon ve branşman bağlantılarını açıklar.\nBoruların perde ve güverte geçişlerini açıklar.\nBoru devrelerini çizer."
+        },
+        {
+          "theme": "Gemi Temiz ve Atık Su Devre Resmi",
+          "hours": "18",
+          "E": "Temiz su tesisatını çizme\nAtık su tesisatını çizme",
+          "D": "Temiz su tesisatı ekipman sembollerini ifade eder.\nDevreye ait standartları açıklar.\nTemiz su tesisatı boru devresini açıklar.\nDevre kontrol ve yardımcı ekipmanların sembollerini çizer.\nKullanım yerleri bağlantı çizimini yapar.\nAna kolan ve braşman tesisatını çizer.\nAtık su tesisatı ekipman sembollerini ifade eder.\nAtık su tesisatı boru devresini açıklar.\nAtık su devre kontrol ve yardımcı ekipmanların sembollerini çizer.\nAtık su ana kolan ve braşmanlarını çizer."
+        },
+        {
+          "theme": "Gemi Ana Makine Devreleri Resmi",
+          "hours": "18",
+          "E": "Akaryakıt boru devrelerini çizme\nYağlama yağı boru devrelerini çizme\nBasınçlı hava boru devrelerini çizme\nSoğutma suyu devrelerini çizme",
+          "D": "Akaryakıt devresi ekipmanları sembollerini listeler.\nDevreye ait standartları açıklar.\nAkaryakıt boru devresini açıklar.\nAkaryakıt boru devresi elemanlarının sembollerini çizer.\nAkaryakıt boru devreleri montaj resimlerini çizer.\nYağlama yağı devresi ekipmanları sembollerini listeler.\nYağlama yağı boru devresini açıklar.\nYağlama yağı devre elemanlarının sembollerini çizer.\nYağlama yağı devreleri montaj resimlerini çizer.\nAna kolon ve braşman tesisatını çizer.\nTesisat yardımcı devrelerini çizer.\nBasınçlı hava ekipmanları sembollerini ifade eder."
+        },
+        {
+          "theme": "Gemi Yardımcı Devreleri Resmi",
+          "hours": "18",
+          "E": "Isıtma Sistemleri boru devre resimlerini çizme\nSintine boru devrelerini çizme\nBalast boru devrelerini çizme\nHavalandırma sistemlerini çizme\nYangın tesisatını çizme",
+          "D": "Isıtma sistemleri devresi ekipman sembollerini ifade eder.\nDevreye ait standartları açıklar.\nIsıtma Sistemi boru devresini açıklar.\nBuhar boru elemanlarının sembollerini çizer.\nBuhar boru devreleri montaj resimlerini çizer.\nThermal-oil elemanlarının sembollerini çizer.\nThermal-oil boru devrelerini montaj resimlerini çizer.\nSintine devresi ekipman sembollerini ifade eder.\nSintine boru devresini açıklar.\nSintine devresi elemanlarının sembollerini çizer.\nSintine devresi montaj resimlerini çizer.\nAna kolon ve braşman tesisatını çizer."
+        },
+        {
+          "theme": "Gemi Yapısı Elemanları Resmi",
+          "hours": "24",
+          "E": "Gemi dip konstrüksiyonu projesini kullanma\nGemi yan (borda) konstrüksiyonu projesini kullanma\nGemi güverteleri projesini kullanma\nGemi tankları projesini kullanma",
+          "D": "Gemi projesinde dip konstrüksiyonuna ait döşekleri gösterir.\nGemi projesinde dip konstrüksiyonuna ait tülanileri gösterir.\nGemi projesinde dip konstrüksiyonuna ait destek elemanları gösterir.\nTek dipli gemi projelerini kullanır.\nÇift dipli gemi projelerini kullanır.\nGemi bordo projesinde postaları gösterir.\nGemi bordo projesinde posta stringerleri gösterir.\nBorda projesinde postalardan geçen boruları ayarlar.\nBorda projesinde posta stringerlerinden geçen boruları ayarlar.\nGemi güverte projesine ait standartları açıklar.\nGüverte altı elemanlarından boru geçişlerini gösterir.\nGüverte üstü elemanlarından boru geçişlerini gösterir."
+        },
+        {
+          "theme": "Düzlemlerin Ara Kesitlerini Çizme",
+          "hours": "18",
+          "E": "Düzlemle doğrunun kesişmesini çizme\nDüzlemle düzlemin kesişmesini çizme\nDüzlemle cismin kesişmesini çizme",
+          "D": "Düzlem ve doğrunun delme noktalarını açıklar.\nDelme noktalarını bulma metotlarını açıklar.\nGörünürlük ve görünmezlik kavramlarını açıklar.\nDüzlem ve doğrunun delme noktalarını çizer.\nİzdüşüm metotlarını uygular.\nGörünürlük ve görünmezlikle ilgili uygulamaları yapar.\nAra kesit kavramını açıklar.\nAra kesit bulma metotlarını açıklar.\nAra kesitteki düzlem kenarlarının görünürlük ve görünmezlik kavramlarını açıklar.\nAra kesitle ilgili çizim yapar.\nAra kesit bulma metotlarını çizim üzerinde uygular.\nAra kesitteki düzlem kenarlarının görünürlük ve görünmezlik kavramları ile ilgili çizim yapar."
+        },
+        {
+          "theme": "Cisimlerin Ara Kesitlerini Çizme",
+          "hours": "18",
+          "E": "Yardımcı izdüşüm metoduyla ara kesit çizme\nDüzlem geçirme metoduyla arakesit çizme\nKesme düzlemleri metoduyla ara kesit çizme\nKüre metoduyla ara kesit çizme",
+          "D": "Yardımcı izdüşüm metoduyla arakesit kurallarını açıklar.\nYardımcı izdüşüm metoduyla arakesit çizimi yapar.\nDüzlem geçirme metoduyla arakesit kurallarını açıklar.\nDüzlem geçirme metoduyla arakesit çizimi yapar.\nKesme düzlemleri metoduyla arakesit çizim kurallarını açıklar.\nKesme düzlemleri metoduyla arakesit çizimi yapar.\nKüre metoduyla arakesit çizim kurallarını açıklar.\nKüre metoduyla arakesit çizimi yapar."
+        },
+        {
+          "theme": "Cisimlerin Açınımlarını Çizme",
+          "hours": "18",
+          "E": "Paralel doğrular yardımıyla açınım çizme\nRadyal doğrular yardımıyla açınım çizme\nÜçgenleme metoduyla açınım çizme\nYaklaşık açınım yöntemi ile açınım çizme",
+          "D": "Açınım kavramını açıklar.\nParalel doğrular yardımıyla açınım çizimini açıklar.\nAçınım çizimi yapar.\nParalel doğrular yardımıyla açınım çizimi yapar.\nRadyal doğrular yardımıyla ilgili açınım kurallarını açıklar.\nRadyal doğrular yardımıyla açınım çizimi yapar.\nÜçgenleme metoduyla açınım çizimiyle ilgili kuralları açıklar.\nÜçgenleme metoduyla açınım çizimi yapar.\nYaklaşık açınım yöntemi ile ilgili açınım çizim kurallarını açıklar.\nYaklaşık açınım yöntemi ile açınım çizer."
+        }
+      ],
+      "hash": "9b3c8fb7c5f0e876a1ed0ebf59982d7e7d7f7244c2b0fe1533254e4e43c80b57",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "GEMİ YAPIMI MESLEK RESMİ 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/gemi_mem9.rar",
+      "units": [
+        {
+          "theme": "Sökülebilir ve Sökülemez Birleştirmelerin Çizimi",
+          "hours": "18",
+          "E": "Vida dişleri, cıvata ve somun resmi çizme\nStandartlara göre kaynak ağzı ve kaynaklı birleştirme çizme\nParçaların birleştirilmiş resmini çizmek ve numaralandırma",
+          "D": "Vida dişlerini listeler.\nCıvata özelliklerini açıklar.\nSomunları listeler.\nVida dişleri çizer.\nCıvata resmi çizer.\nSomun resmi çizer.\nKaynak ağzı ve kaynak sembollerini listeler.\nGemi kaynak planını açıklar.\nKaynak ağzı ve kaynak sembollerini çizer.\nGemi kaynak planı hazırlar.\nParçaların birleştirme resimlerini açıklar.\nBirleştirilmiş parçaların numaralandırma nedenlerini açıklar."
+        },
+        {
+          "theme": "Dip Yapısı Elemanları Çizimi",
+          "hours": "18",
+          "E": "Omurga çizme\nDöşek çizme",
+          "D": "Lama omurgayı açıklar.\nLevha omurgayı açıklar.\nKutu omurgayı açıklar.\nLama omurga çizer.\nLevha omurga çizer.\nKutu omurga çizer.\nDolu döşeği açıklar.\nBoş döşeğe açıklar.\nSu geçirmez döşeği açıklar.\nDolu döşek çizer.\nBoş döşek çizer.\nSu geçirmez döşek çizer."
+        },
+        {
+          "theme": "Dip Yapısı Elemanları Montajı Çizimi",
+          "hours": "18",
+          "E": "Destek elemanları çizme\nGemi kaplaması çizme",
+          "D": "Dip yapısını açıklar (tek dip / çift dip).\nTülaniyi açıklar.\nBraketi açıklar.\nStifneri açıklar.\nDip yapısını çizer (tek dip / çift dip).\nTülani çizer.\nBraket çizer.\nStifner çizer.\nİç dip sacını açıklar.\nDip sacını açıklar.\nİç dip sacı çizer.\nDip sacı çizer."
+        },
+        {
+          "theme": "Borda Blok Çizimi",
+          "hours": "18",
+          "E": "Borda postalarını çizme\nBorda destek elemanları çizme\nBorda kaplaması çizme",
+          "D": "Tek cidarı, çift cidarı açıklar.\nPostayı açıklar.\nDerin postayı açıklar.\nSu geçirmez postayı açıklar.\nTek cidarı, çift cidarı çizer.\nPosta çizer.\nDerin posta çizer.\nSu geçirmez posta çizer.\nStringeri açıklar.\nTülaniyi açıklar.\nBraketi açıklar.\nÇift cidar sacını açıklar."
+        },
+        {
+          "theme": "Güverte Konstrüksiyonu Çizimi",
+          "hours": "18",
+          "E": "Güverte elemanları çizme\nDikme puntel çizme\nPerdeler çizmek",
+          "D": "Güverte sacını açıklar.\nKemeri açıklar.\nDerin kemeri açıklar.\nTülaniyi açıklar.\nBraketi açıklar.\nMezarnayı açıklar.\nPah kırmayı açıklar.\nGüverte sacı çizer.\nKemere çizer.\nDerin kemere çizer.\nTülani çizer.\nBraket çizer."
+        },
+        {
+          "theme": "Bodoslama Çizimi",
+          "hours": "18",
+          "E": "Baş bodoslama çizme\nBaş kasara çizmek\nKıç bodoslama çizme",
+          "D": "Yumru başı (bulb) açıklar.\nBaş pik tankını açıklar.\nBaş çatışma perdesini açıklar.\nBaş itici pervane yuvasını açıklar.\nYumru baş (bulb) çizer.\nBaş pik tankı çizer.\nBaş çatışma perdesi çizer.\nBaş itici pervane yuvasını çizer.\nZincirliği açıklar.\nParampeti açıklar.\nBaş iticiyi açıklar.\nZincir loçasını açıklar."
+        },
+        {
+          "theme": "Makine Dairesi Bloğu Çizimi",
+          "hours": "18",
+          "E": "Makine fandeyşını çizme\nTank çizme",
+          "D": "Ana makine fandeyşınını açıklar.\nJeneratör fandeyşınını açıklar.\nDeniz sandıkları ve sintine kuyularını açıklar.\nAna makine fandeyşın çizer.\nJeneratör fandeyşını çizer.\nDeniz sandıkları ve sintine kuyularını çizer.\nAsma tankını açıklar.\nMakine dairesi perdesini açıklar.\nAsma tank çizer.\nMakine dairesi perdesi çizer."
+        },
+        {
+          "theme": "Yaşam Mahalleri Çizimi",
+          "hours": "18",
+          "E": "Üst bina ve baca çizme\nBaca çizme",
+          "D": "Kaptan köşkü elemanlarını ve montajını açıklar.\nYaşam Mahalleri elemanlarını ve montajını açıklar.\nKaptan köşkü elemanlarını ve montajını çizer.\nYaşam Mahalleri elemanlarını ve montajını çizer.\nKapı ve lumbuz imalatı montajını açıklar.\nLumbuz imalatı ve montajını açıklar.\nBaca elemanlarının imalatını resmini açıklar.\nBaca montaj resmini açıklar.\nKapı ve lumbuz imalatı montajını çizer.\nLumbuz imalat ve montaj resimlerini çizer.\nBaca elemanlarının imalat resmini çizer.\nBaca montaj resmini çizer."
+        },
+        {
+          "theme": "Havalandırma Kaporta Donatım Resmi Çizimi",
+          "hours": "18",
+          "E": "Havalandırma (manika) sistemi elemanlarını yapma\nKaporta elemanlarını çizme",
+          "D": "Havalandırma (manika) elemanlarının montajını açıklar.\nHava firar elemanlarının montajını açıklar.\nİskandil borusu açıklar.\nHavalandırma (Manika) elemanlarının montaj resmini çizer.\nHava firar elemanlarının montaj resmini çizer.\nİskandil borusu çizer.\nKaportayı açıklar (giriş, kaçış , yedek parça).\nKaporta birleştirme detaylarını açıklar.\nKaporta çizer.\nKaporta birleştirme detaylarını çizer."
+        },
+        {
+          "theme": "Teçhiz Donatım Resmi Çizimi",
+          "hours": "18",
+          "E": "Ambar ağzı elemanlarını çizme\nBağlama ve demirleme araçlarının imalatı ve montajını çizme",
+          "D": "Ambar kapağı elemanlarını açıklar.\nMezarnayı açıklar.\nAmbar kapağı elemanlarını çizer.\nMezarna çizer.\nBağlama planını açıklar (baba, kurtağzı, fırdöndü, roller vb.).\nIrgat, loça montajı açıklar.\nÇapa, zincir montajı açıklar.\nBağlama planını çizer (baba, kurtağzı, fırdöndü, roller vb.).\nIrgat, loça montaj resmini çizer.\nÇapa, zincir montaj resmini çizer."
+        }
+      ],
+      "hash": "a6ec47cd26d0a7c89c4caf139fae2eedd7db0ff10c276d7ae0f2ed5253a7acb3",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "KOMPOZİT MALZEMELER VE ÜRETİM 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/gemi_mem9.rar",
+      "units": [
+        {
+          "theme": "Üretim Öncesi Hammadde Kontrolü",
+          "hours": "30",
+          "E": "Hammaddelerin depoda istifi ve etiketlenmesi\nHammaddelerin depo defterine kaydı ve raf ömrü takibi",
+          "D": "Teknik özelliklerine uygun olarak hammaddelerin istiflenmesini ve etiketlenmesini açıklar.\nTeknik özelliklerine uygun olarak hammaddelerin istiflenmesini yapar.\nTeknik özelliklerine uygun olarak depoda istiflenen hammaddelerin etiketlemesini yapar.\nHammaddelerin depo defterine kaydedilmesini ve raf ömrü takibini açıklar.\nDepo defteri oluşturup hammaddelerin kaydını yapar.\nKullanılan hammaddelerin raf ömrü takibini yapar."
+        },
+        {
+          "theme": "Kompozit Kalıp Üretimi",
+          "hours": "60",
+          "E": "Kompozit kalıbı yapılacak modeli belirleme\nModel üzerinden kompozit kalıbının hazırlanması",
+          "D": "Kompozit kalıp yapılabilecek ürün ve malzemeleri tanır.\nKompozit kalıbı yapılacak modeli belirler.\nModel üzerinden kalıp alma yöntemlerini açıklar.\nModel üzerinden kompozit kalıbı alır."
+        },
+        {
+          "theme": "Kompozit Kalıbı Üretime Hazırlama",
+          "hours": "36",
+          "E": "Kalıp üzerinde vaks uygulaması\nKalıp üzerinde jelkot uygulaması",
+          "D": "Vaks ve kalıp ayırıcıları tanır ve uygulama yöntemlerini açıklar.\nKalıp üzerinde vaks uygulaması yapar.\nJelkotu tanır ve jelkot uygulama yöntemlerini açıklar.\nJelkot hazırlar.\nKalıp üzerinde jelkot uygulaması yapar."
+        },
+        {
+          "theme": "Elyaf ve Reçine Hazırlama",
+          "hours": "36",
+          "E": "Elyaf malzemesini seçme ve uygun ölçüde kesme\nReçineyi seçmek ve uygun oranda hazırlama\nKobalt ve Mek-p malzemeleri uygun oranda karıştırma",
+          "D": "Elyaf malzemeyi ve çeşitlerini açıklar.\nŞartnameye uygun elyaf malzemeyi seçer.\nElyaf malzemeyi şartnameye uygun ölçüde keser ve markalar.\nReçine çeşitlerini tanır, özelliklerini açıklar.\nReçineyi seçer.\nReçineyi uygun oranda hazırlar.\nKobalt ve Mek-p malzemelerini tanır ve özelliklerini açıklar.\nKobaltı uygun oranda reçineye karıştırır.\nMek-p uygun oranda reçineye karıştırır."
+        },
+        {
+          "theme": "Kompozit Ürün Elde Etme",
+          "hours": "54",
+          "E": "Kalıp üzerinde el yatırması yöntemiyle elyafı serme\nElyaf üzerine reçine emdirme\nKompozit kat oluşturma\nKompozit kalıptan ürünün çıkarılması",
+          "D": "El yatırması işlemini ve kullanılan malzemeleri açıklar.\nUygun ölçüde kesilen elyafı jelkot üzerine serer.\nElyaf üzerine reçine emdirme yöntemini açıklar.\nRulo ve fırça ile elyaf üzerine reçine emdirir.\nKompozit kat oluşturma işlemini açıklar.\nEzme rulosu kullanarak kompozit katlar oluşturur.\nKompozit kalıptan ürün çıkarma yöntemlerini açıklar.\nKompozit kalıptan ürünü çıkarır."
+        }
+      ],
+      "hash": "69f9963cc87b9d1b089e41b3c62a459acec54ccf29faff8ec6b6dfddcfeba17d",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "TEKNE VE YAT YAPIM TEKNİKLERİ 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/gemi_mem9.rar",
+      "units": [
+        {
+          "theme": "Yat Dip Konstrüksiyonu",
+          "hours": "30",
+          "E": "Omurga ve montajı\nBaş, kıç bodoslama\nBaş bodoslama, omurga ve kıç bodoslama montajı",
+          "D": "Tezgâh hattını açıklar.\nOmurga çeşitlerini listeler.\nAşoz yuvasını açıklar.\nYapıştırma (lamine) tekniklerini sıralar.\nTezgâh hattı yapar.\nMasif omurga yapar.\nMasif omurga bağlantılarını yapar.\nAşoz yuvasını açar.\nYapıştırma (lamine) yöntemiyle omurga yapar.\nBaş ve kıç bodoslamayı açıklar.\nBaş ve kıç bodoslama birleştirme tekniklerini sıralar.\nAkrep destek elemanını açıklar."
+        },
+        {
+          "theme": "Yat Borda Konstrüksiyonu",
+          "hours": "30",
+          "E": "Posta ve montajı\nDöşek ve montajı",
+          "D": "Posta çeşitlerini açıklar.\nPosta bağlantı tekniklerini açıklar.\nPostaları yapar.\nPosta bağlantı tekniklerini uygular.\nDöşek çeşitlerini açıklar.\nDöşek bağlantı tekniklerini açıklar.\nDöşekleri yapar.\nDöşek bağlantı tekniklerini uygular."
+        },
+        {
+          "theme": "Destek Elemanları",
+          "hours": "30",
+          "E": "Destek elemanlarının imalatı\nDestek elemanlarının montajı",
+          "D": "Istralyayı (stringer) açıklar.\nBraketi açıklar.\nIstralyayı (stringer) yapar.\nBraketi yapar.\nIstralya (stringer) bağlantılarını açıklar.\nBraketi bağlantılarını açıklar.\nIstralyayı (stringer) postalara bağlar.\nBraketi postalara bağlar."
+        },
+        {
+          "theme": "Yat Formu Çıkarma",
+          "hours": "30",
+          "E": "Yat form çıtalar\nForm verme ve tıraşlama",
+          "D": "Form çıtasını açıklar.\nYat form çıtalarını yapar.\nYat formunu açıklar.\nTıraşlama tekniklerini açıklar.\nOmurga, baş ve kıç bodoslamayı uygun ölçüde teraziye alır.\nOrta posta uygun ölçüde teraziye alınır ve omurgaya bağlar.\nDiğer postalar yat endazesine uygun olarak çekilmiş form çıtaları referans alınarak bağlar.\nBaş bodoslama, kıç bodoslama ve postalardaki fazlalıklar tıraşlar."
+        },
+        {
+          "theme": "Yat Dış Kaplaması",
+          "hours": "30",
+          "E": "Karina dış kaplaması\nBorda dış kaplaması",
+          "D": "Yat dış kaplamalarını açıklar.\nYat dış kaplamaların sarım tekniklerini açıklar.\nYat dış kaplamalarını yapar.\nYat dış kaplamasını dipte aşoz boşluklarına yerleştirir ve sarım işlemine başlar.\nKarina dış kaplamasını yapar.\nYumruyu açıklar.\nParampeti açıklar\nKüpeşteyi açıklar.\nBorda dış kaplamasını yapar.\nYumru yapar.\nYumru montajını yapar.\nParampet yapar."
+        },
+        {
+          "theme": "Yat Güverte Konstrüksiyonu",
+          "hours": "30",
+          "E": "Kemere ve montajı\nGüverte kaplamaları ve montajı",
+          "D": "Kemere çeşitlerini açıklar.\nKemere posta bağlantılarını açıklar.\nKemere atkısını açıklar.\nKemere tirizini açıklar.\nKemere yapar.\nKemere posta bağlantılarını yapar.\nKemere atkısı yapar.\nKemere tirizi yapar.\nGüverte çeşitlerini açıklar.\nTülaniyi açıklar.\nGüverte yapımında kullanılan malzemeleri açıklar.\nArmuzu açıklar."
+        },
+        {
+          "theme": "Su Geçirmez Bölmeler",
+          "hours": "30",
+          "E": "Su geçirmez perde\nFarşlar",
+          "D": "Su geçirmez perdeleri açıklar.\nGönder yapar.\nKarkas yapar.\nSu geçirmez perdeleri yapar.\nFarşları açıklar.\nTank çeşitlerini açıklar.\nFarş kapaklarını yapar.\nMotor bağlantısını yapar.\nTemiz su tankı bağlantısını yapar.\nPis su tankı bağlantısını yapar.\nYakıt tankı bağlantısını yapar."
+        },
+        {
+          "theme": "Yat Donatım Elemanları",
+          "hours": "30",
+          "E": "Yat donatım elemanlarının imalatı\nYat donatım elemanlarının montajı",
+          "D": "Yat donatım elemanlarını açıklar.\nVardevela yapar.\nBaba yapar.\nZincirlik yapar.\nYelken direği, bumba ve gurcata yapar.\nBaston yapar.\nPaserella yapar.\nYat donatım elemanlarının bağlantılarını açıklar.\nVardevela bağlantılarını yapar.\nBaba bağlantılarını yapar.\nZincirlik bağlantılarını yapar.\nYelken direği, bumba ve gurcata bağlantılarını yapar."
+        },
+        {
+          "theme": "Yat Arması",
+          "hours": "30",
+          "E": "Yelken direği\nYelken montajı",
+          "D": "Yat arma çeşitlerini açıklar.\nYelken direği yapar.\nBumbaları yapar.\nGurcataları yapar.\nYelken bağlantı elemanlarını açıklar.\nDireğin montajını yapar.\nBumbaları direğe motajını yapar.\nGurcataları direğe motajını yapar."
+        },
+        {
+          "theme": "Kamaralar",
+          "hours": "30",
+          "E": "Kamara imalatı\nKamara mobilyaları",
+          "D": "Kamarayı açıklar.\nLumbuz açıklar.\nKamara yapar.\nKapı ve montajını yapar.\nLumbuz yerini açar.\nLumbuz montajı yapar.\nKamara mobilyalarını açıklar.\nKaryola yapar.\nElbise dolabı yapar.\nTuvalet ve banyo mobilyalarını yapar."
+        },
+        {
+          "theme": "Havuzluk Mobilyaları",
+          "hours": "20",
+          "E": "Oturma mobilyaları\nYemek mobilyaları",
+          "D": "Oturma mobilyalarını açıklar.\nOturma mobilyalarını yapar.\nSehpa yapar.\nHavuzluk mobilyalarını açıklar.\nYemek masası yapar.\nYemek sandalyesi yapar.\nOturma grubunu yapar."
+        },
+        {
+          "theme": "Bar ve Mutfak Mobilyaları",
+          "hours": "20",
+          "E": "Bar mobilyaları\nMutfak mobilyaları",
+          "D": "Bar mobilyalarını açıklar.\nBar mobilyalarını yapar.\nBar mobilyalarının montajını yapar.\nMutfak mobilyalarını açıklar.\nMutfak mobilyalarını yapar.\nMutfak mobilyalarının montajını yapar."
+        },
+        {
+          "theme": "Kaptan Köşkü",
+          "hours": "20",
+          "E": "Kaptan köşkü imalatı\nKaptan köşkü mobilyaları",
+          "D": "Kaptan köşkünü özelliklerini açıklar.\nMerdiven çeşitlerini açıklar.\nProjeye uygun kaptan köşkünü yapar.\nProjeye uygun merdiven yapar.\nSevk, idare ve kontrol ünitesini açıklar.\nProjeye uygun dümen yapar.\nSevk, idare ve kontrol ünitesinin montajını yapar.\nProjeye uygun koltuk yapar."
+        }
+      ],
+      "hash": "2576764cd1c9781402a5758d9faf327bdd9b74c61c007760b549da2cb9449567",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "AHİLİK KÜLTÜRÜ VE GİRİŞİMCİLİK 12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/gemi_mem9.rar",
+      "units": [
+        {
+          "theme": "Ahilik Kültürü ve Meslek Etiği",
+          "hours": "12",
+          "E": "Etkili İletişim\nAhilik Kültürü ve Meslek Etiği",
+          "D": "İletişim türlerini ve araçlarını açıklar.\nİnsan ilişkilerini düzenleyen kuralları açıklar.\nKurum içi/dışı iletişimi etkileyen temel faktörleri açıklar.\nİş hayatında uyulması gereken kuralları sıralar.\nİş ve sosyal yaşamında kendini geliştirme yollarını açıklar.\nEtkili iletişim kurabilmek için gerekli iletişim araçlarını kullanır.\nİnsan ilişkilerini düzenleyen kurallara örnek verir.\nİş hayatında uyulması gereken kurallarla ilgili drama yapar.\nKurum içi/dışı iletişimin temel faktörleri ile ilgili sunum yapar.\nMillî ve manevi değerler ile ahilik kültürünün önemini açıklar.\nAhiliğin tarihsel gelişimini açıklar.\nAhilik kültürünün Türk toplumundaki yerini açıklar."
+        },
+        {
+          "theme": "Girişimcilik",
+          "hours": "24",
+          "E": "Girişimci Fikirler Geliştirme\nMeslek Grubuyla İlgili Örnek İş Kurma Modelleri\nPazarlama Planı\nFikrî ve Sınai Mülkiyet Hakları Tescil Süreçleri",
+          "D": "Girişimcilik ile ilgili kavramları açıklar.\nBaşarılı girişimcilerin nitelik ve becerilerini açıklar.\nGirişimcilikte başarıyı etkileyen faktörleri açıklar.\nGirişimcilik sürecini açıklar.\nGünümüzde başarılı olan girişimcilerin sahip olduğu özellikleri tespit eder.\nMesleğine yönelik iş modeli hazırlar.\nİş planına uygun gerekli maddi kaynakları tespit eder.\nİş fikri geliştirir.\nKaynaklar (finansal kaynaklar) açıklar.\nMüşteri kavramını açıklar.\nGirişimci düşünme yöntemlerini açıklar.\nTrendleri açıklar."
+        }
+      ],
+      "hash": "4012241031fb03758e259bfa7a6fecb2e6f8ca3646141a21a4569557b6d7f77b",
+      "formDate": "10.07.2025",
+      "grade": "12",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/AHİLİK KÜLTÜRÜ VE GİRİŞİMCİLİK 12 (Ortak).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "BORU KAYNAKÇILIĞI 12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/gemi_mem9.rar",
+      "units": [
+        {
+          "theme": "Oksi-Asetilen Kaynağı ile İş Parçalarını Birleştirme",
+          "hours": "32",
+          "E": "Basınç regülatörlerinin takılması ve sökülmesi\nÜfleç yakma ve söndürme\nAlev ayarının yapılması\nİş parçasının hazırlanması\nİş parçasının puntalanması\nTelsiz dikiş çekme\nTelli dikiş çekme\nSac parçaları yatay birleştirme\nSac parçaları dikey birleştirme",
+          "D": "Asetilen tüpleri ve özelliklerini açıklar.\nOksijen tüpleri ve özelliklerini açıklar.\nBasınç regülatörleri ve montaj kurallarını açıklar.\nÇalışma basıncı ayarını açıklar.\nOksijen ve asetilen hortumlarını açıklar.\nSızdırmazlık testi yapmayı açıklar.\nTüplerin bakımını yapmayı açıklar.\nİşleme uygun malzeme ve takımları hazırlar.\nAsetilen basınç regülatörünü ve hortumunu takar.\nOksijen basınç regülatörünü ve hortumunu takar.\nBağlantılarını yapar.\nÇalışma basıncını ayarlar."
+        },
+        {
+          "theme": "Oksi-Asetilen Kaynağı ile Çelik Boruları Birleştirme",
+          "hours": "24",
+          "E": "Boruların kaynağa hazırlanması\nSiyah borularda çap daraltması yapma\nSiyah borularda kol alma\nÇelik boruları yatay konumda birleştirme\nÇelik boruları düşey konumda birleştirme\nSıcak büküm",
+          "D": "Boruyu markalamayı açıklar.\nBoru kesmeyi açıklar.\nBoru temizlemeyi açıklar.\nBoru alıştırmayı açıklar.\nKaynak ağzı açmayı açıklar.\nUygun çapta boru seçer.\nBoruları ölçer.\nBoruyu eksenine dik keser.\nUygun açıda kaynak ağzı açar.\nÖrs ve çekiçleri açıklar.\nOksi-asetilen takım postasını açıklar.\nBoru çapına göre tav boyunu açıklar."
+        },
+        {
+          "theme": "TIG Kaynağı Yapma",
+          "hours": "16",
+          "E": "Koruyucu gazların kaynağa hazırlanması\nTİG kaynak makinesini kaynağa hazırlama\nÇelik boruların kaynağı",
+          "D": "Koruyucu gazların tanımını açıklar.\nBasınç düşürücüleri açıklar.\nBasınca dayanıklı tüpleri açıklar.\nHortumları açıklar.\nKaynağın cinsine uygun korucu gaz seçimi yapar.\nKoruyucu gazları kaynağa hazırlar.\nBasınç düşürücü manometre takar.\nBasınca dayanıklı hortum seçimi yaparak montajını yapar.\nTIG kaynak makinelerini açıklar.\nKaynak torçlarını açıklar.\nTungsten elektrotları açıklar.\nKoruyucu gaz ünitelerini açıklar."
+        },
+        {
+          "theme": "Elektrik Ark Kaynağı ile Sac Parçaları Birleştirme",
+          "hours": "20",
+          "E": "İş parçasını hazırlama\nElektrot tutuşturma\nPuntalama\nDüz dikiş çekme",
+          "D": "Markalamayı açıklar.\nEğe ve çeşitlerini açıklar.\nEğeleme kurallarını açıklar.\nKaynak ağzı açmayı açıklar.\nKullanılan takımların bakımını açıklar.\nUygun malzeme seçer.\nÖlçme yapar.\nKesim yapar.\nKaynak ağzı açar.\nKaynak makinelerinin çeşitlerini sıralar.\nElektrik kazalarına karşı alınacak tedbirleri açıklar.\nAmper ayarı yapmayı açıklar."
+        },
+        {
+          "theme": "Elektrik Ark Kaynağı ile Çelik Boruları Birleştirme",
+          "hours": "32",
+          "E": "Elektrot seçimi yaparak malzemeyi kaynağa hazırlama\nYatay birleştirme\nDikey birleştirme\nÇelik boruları kaynağa hazırlama\nÇelik boruları puntalama\nÇelik Boruları elektrik ark kaynağı ile birleştirme",
+          "D": "Malzeme et kalınlığına göre elektrot seçimini açıklar.\nKaynak pozisyonuna göre elektrot seçimini açıklar.\nMalzeme et kalınlığını belirler.\nKaynak pozisyonunu belirler.\nElektrot seçimi yapar.\nÇelik boruları kaynağa hazırlama dikkat edilecek kuralları açıklar.\nKaynak ağzı açma yaparken dikkat edilecek kuralları açıklar.\nUygun çapta boru seçer.\nBoruları ölçer.\nBoruyu eksenine dik keser.\nUygun açıda kaynak ağzı açar.\nÇelik boruları puntalama ve önemini açıklar."
+        },
+        {
+          "theme": "MIG-MAG Kaynağı Yapma",
+          "hours": "20",
+          "E": "MIG-MAG kaynak makinesini hazırlama\nMIG-MAG ile küt ek kaynağı\nMIG-MAG ile flanş kaynağı\nMIG-MAG ile çelik boruların kaynağı",
+          "D": "Gazaltı kaynağının tanımını ve önemini açıklar.\nMIG ile MAG kaynağı arasındaki farkı açıklar.\nEndüstrideki yeri ve önemini açıklar.\nKoruyucu gaz ünitelerini açıklar.\nTel ünitesini (Elektrot Membaı) açıklar.\nMIG-MAG kaynağında kullanılan tel çeşitlerini sıralar.\nKaynak torçlarını açıklar.\nBasınç düşürücüleri açıklar.\nHortumları açıklar.\nMIG-MAG kaynak makinelerini ayarlar.\nKaynağın cinsine uygun korucu gaz seçimi yapar.\nKoruyucu gaz tüpünü makineye, regülatörü (manometre) tüpe bağlar"
+        }
+      ],
+      "hash": "8816d0204ade7cbca773e126daf20b0bff39a6aa112dae8f516b8b9280d81085",
+      "formDate": "10.07.2025",
+      "grade": "12",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/GEMİ BORU KAYNAKÇILIĞI 11-12 (Gemi Yapımı).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "BORU İŞÇİLİĞİ 12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/gemi_mem9.rar",
+      "units": [
+        {
+          "theme": "Temel El Becerileri",
+          "hours": "24",
+          "E": "Kesme işlemlerini yapma\nEğeleme işlemlerini yapma\nDelme işlemlerini yapma\nKılavuzla diş açma\nPaftayla diş açma",
+          "D": "Boru malzemelerini ve boru çeşitlerini listeler\nÖlçme işlemlerini açıklar.\nMarkalama işlemlerini açıklar.\nKesme işlemini açıklar.\nBoru malzemelerini ve boru çeşitlerini sıralar.\nÖlçme işlemlerini yapar.\nMarkalama işlemlerini yapar.\nKesme işlemini yapar.\nEğeleme işleminde kullanılan araç gereci listeler.\nMalzemelerin yüzey eğeleme işlemlerini açıklar.\nBoru malzemelerini ve boru çeşitleri ile ilgili uygulamalar yapar.\nEğeleme işleminde kullanılan araç gereçleri listeler."
+        },
+        {
+          "theme": "Çelik Boru Ön Hazırlığı",
+          "hours": "24",
+          "E": "Çelik boru ön imalatını yapma\nBoruları bükme",
+          "D": "Çelik boru imalat işleminde kullanılan araç gereçleri listeler.\nÇelik boruların özelliklerini listeler.\nÇelik borulara el paftası ile diş açma tekniğini açıklar.\nMakine paftasının kullanımını açıklar.\nÇelik boruları keser.\nÇelik borulara el paftası ile diş açar.\nÇelik borulara makine paftası ile diş açar.\nBoru malzemelerini listeler.\nBoru bükme makinesinin kullanımını açıklar.\nBoru malzemeleri elde bükme yapar.\nBoru malzemeleri makinede bükme yapar."
+        },
+        {
+          "theme": "Çelik Boruların Kaynağı",
+          "hours": "24",
+          "E": "Oksijen kaynağı ile çelik boruları birleştirme\nElektrik-ark kaynağı ile çelik boruları birleştirme\nTIG kaynağı yapma\nMIG-MAG kaynağı yapma\nGümüş kaynağı yapma",
+          "D": "Basınç regülâtörlerini açıklar.\nÜfleç yakma ve söndürme işlemini açıklar.\nAlev ayarını açıklar.\nTelsiz dikişi açıklar.\nTelli dikişi açıklar.\nBorularda çap daraltmasını açıklar.\nBorulardan kol alınmasını açıklar.\nBoruların kaynatılmasını açıklar.\nBasınç regülâtörlerini takar ve ayarlarını yapar.\nÜfleç yakma ve söndürme yapar.\nAlev ayarı yapar.\nİş parçasını hazırlar."
+        }
+      ],
+      "hash": "d2d746b11ec48a65cd6a54d486bfce26182866a6ae4ae538b143c325296ed3cb",
+      "formDate": "10.07.2025",
+      "grade": "12",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "GEMİ BAKIM ONARIMI 12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/gemi_mem9.rar",
+      "units": [
+        {
+          "theme": "Geminin Havuzda Bakım Onarımı",
+          "hours": "30",
+          "E": "Dış gövde yüzey temizliği\nGemi hasar tespiti\nYenilenecek bölge onarımı",
+          "D": "Dış gövde yüzey temizliği işlem basamaklarını bilir.\nYüzeyde deniz canlıları temizlenir.\nKorozyona uğramış yüzeyi temizler.\nGözle veya muayene yöntemleri ile hasar tespit çeşitlerini bilir.\nGözle hasar tespiti yapar.\nTahribatlı muayene yöntemleri ile hasar tespiti yapar.\nTahribatsız muayene yöntemleri ile hasar tespiti yapar.\nYenileme işlem basamaklarını sıralar.\nYenilenecek bölgeyi işaretler ve markalar.\nYenilenecek bölgede kesme gerekiyorsa kesme işlemi yapılır.\nYenilenecek bölgeye yeni parça kaynatılır ve sızdırmazlık sağlanır."
+        },
+        {
+          "theme": "Borda Boşaltım Ağızları Bakımı",
+          "hours": "30",
+          "E": "Conta hasar tespiti\nValflerin ve süzgeçlerin hasar tespiti",
+          "D": "Conta değişimi ile ilgili gerekli süreyi bilir.\nConta hasar tespitini yapar.\nHasar tespiti yapılmış contayı yenisi ile değiştirir.\nValflerin hasar tespiti ile ilgili işlem basamaklarını sıralar.\nSüzgeçlerin hasar tespiti ile ilgili işlem basamaklarını sıralar.\nHasarlı valflerin değişim işlemini yapar.\nKorozyona uğramış süzgeçlerin değişim işlemini yapar."
+        },
+        {
+          "theme": "Gemi Donatım Elemanlarının Bakım ve Onarımı",
+          "hours": "36",
+          "E": "Boruların, valflerin ve havalandırma sistemlerinin hasar tespiti\nBorulara diş açma\nBoru bağlantıları ve birleştirilmesi",
+          "D": "Boruların ve valflerin hasar tespit işlem basamaklarını bilir.\nHavalandırma sistemlerinin hasar tespit işlem basamaklarını sıralar.\nBoruların ve valflerin hasar tespitlerini yapar.\nHasar tespiti yapılmış boru ve valflerin değişim işlemlerini yapar.\nHasar tespiti yapılmış havalandırma sistemlerindeki gerekli onarım işlemlerini yapar.\nBorularda diş açma yöntemlerini bilir.\nBorunun çeşidine göre uygun yöntemde diş açar.\nAçılan dişi çapaklardan temizler.\nBoru birleştirme ve bağlantı elemanlarını tanır.\nBoru birleştirme yöntem ve çeşitlerini bilir.\nİhtiyaç duyulan yerlerde bağlantı elemanlarını boruya montaj yapar.\nİhtiyaç duyulan yerlerde boru birleştirme işlemini yapar."
+        },
+        {
+          "theme": "Geminin Periyodik Bakımları",
+          "hours": "30",
+          "E": "Kısa vadeli bakımlar\nOrta vadeli bakımlar\nUzun vadeli bakımlar",
+          "D": "Klaslama kuruluşlarınca yazılmış gemilerin kısa vadeli bakımlarını bilir.\nKlaslama kuruluşlarınca yazılmış gemilerin kısa vadeli bakımlarını yapar.\nKlaslama kuruluşlarınca yazılmış gemilerin orta vadeli bakımlarını bilir.\nKlaslama kuruluşlarınca yazılmış gemilerin orta vadeli bakımlarını yapar.\nKlaslama kuruluşlarınca yazılmış gemilerin uzun vadeli bakımlarını bilir.\nKlaslama kuruluşlarınca yazılmış gemilerin uzun vadeli bakımlarını yapar."
+        },
+        {
+          "theme": "Pervane Şaft ve Dümen Bakım Onarımı",
+          "hours": "30",
+          "E": "Pervane bakım onarımı\nŞaft bakım onarımı\nDümen bakım onarımı",
+          "D": "Klaslama kuruluşlarında yazılmış olan pervane bakım sürelerini bilir.\nPervane bakımı ile ilgili işlem basamaklarını yapar.\nPervane onarımı ile ilgili işlem basamaklarını yapar.\nKlaslama kuruluşlarında yazılmış olan şaft bakım sürelerini bilir.\nŞaft bakımı ile ilgili İşlem basamaklarını yapar.\nKlaslama kuruluşlarında yazılı olan dümen sistemi bakım onarımı ile ilgili işlem basamaklarını bilir.\nDümen sisteminin bakım onarımı ile ilgili uygulamaları yapar."
+        },
+        {
+          "theme": "Güverte Üstü Elemanlarının Bakımı",
+          "hours": "30",
+          "E": "Ambar kapaklarının bakımı\nSabit donanımların bakımı\nHareketli donanımların bakımları",
+          "D": "Klaslama kuruluşlarınca yazılmış ambar kapaklarının bakımı ile ilgili işlem basamaklarını bilir.\nAmbar kapaklarının bakımı ile ilgili işlem basamakları uygulamalarını yapar.\nKlaslama kuruluşlarınca yazılmış sabit donanımların bakımı ile ilgili işlem basamaklarını bilir.\nSabit donanımların bakımı ile ilgili işlem basamakları uygulamalarını yapar.\nKlaslama kuruluşlarınca yazılmış hareketli donanımların bakımı ile ilgili işlem basamaklarını bilir.\nHareketli donanımların bakımı ile ilgili işlem basamakları uygulamalarını yapar."
+        },
+        {
+          "theme": "Korozyon Direnci ve Boyama",
+          "hours": "30",
+          "E": "Korozyon tespiti\nAstar boyama yapma\nSon kat boyama yapma",
+          "D": "Korozyon tespiti için muayene yöntemlerini bilir.\nGözle korozyon tespitini yapar.\nMuayene yöntemleri ile korozyon tespitini yapar.\nAstar boyanın amacını ve işlevini bilir.\nAstar boyama uygulamasını yapar.\nYüzey koruma yöntemlerini açıklar.\nSon kat boyamanın amaç ve işlevini bilir.\nSon kat boya uygulamasını yapar."
+        }
+      ],
+      "hash": "b4193916bf1ca3da14099873d3492249c0457e6e2718bdca5b1164e75a9ca8bd",
+      "formDate": "10.07.2025",
+      "grade": "12",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "GEMİ MAKETİ 12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/gemi_mem9.rar",
+      "units": [
+        {
+          "theme": "Gemi Maketi Elemanları",
+          "hours": "27",
+          "E": "Gemi maketi şablonu hazırlama\nGemi maketi iskelet elemanları hazırlama\nGemi maketi donatım elemanları hazırlama",
+          "D": "Şablonu oluşturacak malzemeleri açıklar.\nŞablon kesiminde kullanılacak araç gereci listeler.\nŞablon temizlemede kullanılacak araç gereci listeler.\nGemi maket planını üzerinden ölçü alır.\nŞablon oluşturacak malzemeleri hazırlar.\nŞablon kesim araç gerecini kullanır.\nŞablon temizleme araç gerecini kullanır.\nGemi maket planını inceler.\nİskelet elemanları yapımında kullanılan araç gereci sıralar.\nElektrikli el aletlerini ve makinelerini sıralar.\nGemi maket iskelet elemanlarını hazırlar.\nİskelet elemanları yapımı için gerekli araç gerecini kullanır."
+        },
+        {
+          "theme": "Gemi Maketi İskelet Elemanları Montajı",
+          "hours": "27",
+          "E": "Posta, baş ve kıç bodoslamaları omurgaya birleştirmelerini yapma\nDış kaplama işlemini yapma",
+          "D": "Gemi maketinde kullanılan yapıştırıcıları açıklar.\nÖlçme kontrol araçlarını açıklar.\nZımpara çeşitlerini listeler.\nGemi maketi iskelet elemanlarının montajını yapar.\nÖlçme kontrol araçlarını kullanır.\nZımparalama yapar.\nDış kaplama sarım tekniklerini uygular.\nGüverte kaplama tekniklerini uygular.\nGüverte üzerine armuz uygular.\nDümen çeşitlerini listeler.\nGemi dış kaplamasını yapar.\nGüverte kaplamasını yapar."
+        },
+        {
+          "theme": "Gemi Maketi Üst Yüzey İşlemleri",
+          "hours": "27",
+          "E": "Gemi maket iskelet elemanlarının üst yüzey işlemlerini yapma\nGemi maket donatım elemanlarının üst yüzey işlemlerini yapma",
+          "D": "Macun çeşitlerini listeler.\nAstar boya çeşitlerini listeler.\nSon kat boya çeşitlerini listeler.\nMacun çekme tekniklerini uygular.\nAstar ve son kat boya atma tekniklerini uygular.\nBoya tabancasını kullanır.\nZehirli boyaları açıklar.\nVernikleme tekniklerini açıklar.\nBoya maskeleme işlemlerini uygular.\nVernikleme tekniklerini uygular."
+        },
+        {
+          "theme": "Gemi Maketi Donatım Elemanları Montajı",
+          "hours": "27",
+          "E": "Kaptan köşkü ve teçhiz elemanlarının montajını yapma\nGemi maketi arma ve yelken montajını yapma",
+          "D": "Güverte donatım elemanlarını açıklar.\nGüverte donatım elemanlarının montajını yapar.\nDonatım halatları bağlama tekniklerini açıklar.\nYelken çeşitlerini listeler.\nDonatım halatları bağlama tekniklerini uygular.\nYelken dikimlerini yapar."
+        }
+      ],
+      "hash": "5f5ed841c2969b4cb67beb57dc8422f3788901065f25e30a97266c7164720142",
+      "formDate": "10.07.2025",
+      "grade": "12",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/GEMİ MAKETİ 11-12 (Gemi Yapımı).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "GEMİ MAKİNE TESİSAT DONATIM 12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/gemi_mem9.rar",
+      "units": [
+        {
+          "theme": "Yardımcı Ekipmanların Bağlantısı",
+          "hours": "21",
+          "E": "Ekipmanlarda flanşlı bağlantı yapma\nDevre elemanlarının bağlantısını yapma",
+          "D": "Flanşlı bağlantı çeşitlerini listeler.\nÇamur sandığının önemini açıklar.\nVana çeşitlerini listeler.\nBoru bağlantı çeşitlerini listeler.\nBoruya flanş kaynatır.\nFlanşlı boruyu çamur sandığına bağlar.\nFlanşlı boruyu vanaya bağlar.\nTanklara flanşlı boru bağlantısını yapar.\nGemi boru ekipmanlarını açıklar.\nGemi boru ekipmanlarını listeler.\nKompansatörün önemini açıklar.\nFiltrelerin özelliklerini listeler."
+        },
+        {
+          "theme": "Ana ve Yardımcı Makine Boru Bağlantıları",
+          "hours": "21",
+          "E": "Ana makine boru bağlantılarını yapma\nYardımcı makine boru bağlantılarını yapma\nBoru izolasyonu ve sızdırmazlık testini yapma",
+          "D": "Ana makine boru devrelerini açıklar.\nBasınçlı hava devre elemanlarını listeler.\nYağlama devresi özelliklerini açıklar.\nSoğutma devresi özelliklerini açıklar.\nYakıt devresinin bağlantısını yapar.\nBasınçlı hava devresi bağlantısını yapar.\nYağlama devresi bağlantısını yapar.\nSoğutma devresi bağlantılarını yapar.\nJeneratörün önemini açıklar.\nİnsineratörün önemini açıklar.\nKompresör bağlantı elemanlarını listeler.\nSeperatörün önemini açıklar."
+        },
+        {
+          "theme": "Hidrolik Devreler",
+          "hours": "21",
+          "E": "Hidrolik devre ekipmanlarını seçerek tasarımı yapma\nHidrolik devreyi kurarak testini yapma",
+          "D": "Hidrolik devre elemanlarını listeler.\nHidrolik devrenin sahip olması gereken özellikleri listeler.\nDevreye ait ekipmanları seçer.\nEkipmanları kullanarak devre tasarımı yapar.\nHidrolik devre montajı yapmanın işlem basamaklarını listeler.\nHidrolik devre standartlarını listeler.\nHidrolik devrenin önemini açıklar.\nTasarıma göre devrenin montajını yapar.\nStandartlara göre devrenin testini yapar.\nDevreyi çalıştırır."
+        },
+        {
+          "theme": "Pnömatik Devreler",
+          "hours": "21",
+          "E": "Pnömatik devre ekipmanlarını seçerek tasarımı yapma\nPnömatik devreyi kurarak testini yapma",
+          "D": "Pnömatik devre ekipmanlarını listeler.\nPnömatik devrenin sahip olması gereken özellikleri listeler.\nDevreyi ait ekipmanları seçer.\nEkipmanları kullanarak devre tasarımı yapar.\nPnömatik devre montajı yapmanın işlem basamaklarını listeler.\nPnömatik devre standartlarını listeler.\nPnömatik devrenin önemini açıklar.\nTasarıma göre devrenin montajını yapar.\nStandartlara göre devrenin testini yapar.\nDevreyi çalıştırır."
+        },
+        {
+          "theme": "Basit Elektrik Devreleri",
+          "hours": "24",
+          "E": "İletkenlerin bağlantılarını yapma\nBasit elektrik devrelerini kurmak ve ölçme yapma",
+          "D": "İletkenlerin özelliklerini açıklar.\nTopraklamanın önemini açıklar.\nİletkenleri birleştirir.\nTopraklama ve sıfırlama yapar.\nÖlçü aleti kullanımını açıklar.\nDoğru akım ve alternatif akım arasındaki farkı ayırt eder.\nElektrik tesisatı devre elemanlarını listeler.\nElektrik motorlarının özelliklerini listeler.\nElektrik devrelerinde ısının zararlarını listeler.\nOtomatik kumanda devrelerinin önemini açıklar.\nGerilim, akım ve direnç ölçer.\nDoğru akım ve alternatif akım kaynaklarını kullanır."
+        }
+      ],
+      "hash": "41ef78dcb24cf9824b0fc081826eb6dcf09d03dd2a017444ad89c675f1b86a73",
+      "formDate": "10.07.2025",
+      "grade": "12",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "KAYNAK TEKNİKLERİ 12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/gemi_mem9.rar",
+      "units": [
+        {
+          "theme": "Kaynak Ön Hazırlığı",
+          "hours": "36",
+          "E": "Kaynak ekipmanlarını hazırlama\nKaynak işleminde kullanılan malzemeleri hazırlama",
+          "D": "Kaynağın tanımını açıklar.\nKaynak yardımcı ekipmanlarını listeler.\nKaynak makinelerini listeler.\nKaynak yardımcı ekipmanlarını hazırlar.\nKaynak makinelerini hazırlar.\nKaynak makinelerini kullanır.\nKaynak işlemlerinde kullanılan elektrotları listeler.\nKaynakta kullanılan telleri (özlü tel, çıplak tel, tozaltı teli) listeler.\nKaynakta kullanılan tozları (tozaltı tozu) listeler.\nKaynak elektrotları ile çalışır.\nKaynakta kullanılan telleri (özlü tel, çıplak tel, tozaltı teli) kullanır.\nKaynakta kullanılan tozları (tozaltı tozu) kullanır."
+        },
+        {
+          "theme": "Gemi Kaynak Teknikleri",
+          "hours": "36",
+          "E": "Elektrik ark kaynağı yapma\nÇeşitli gazlar ile kaynak yapma\nAlüminyum kaynağını yapma",
+          "D": "Kaynak malzemenin özelliklerini açıklar.\nKaynak ağzı şekillerini açıklar.\nElektrik ark kaynağının (SMAW) nasıl yapılması gerektiğini açıklar.\nKaynak malzemesi seçimini yapar.\nKaynak ağzı hazırlıkları yapar.\nElektrik ark kaynağı (SMAW) yapar.\nGazaltı kaynağını (MIG) açıklar.\nArgon kaynağını (TIG) açıklar.\nÖzlü telle gaz altı kaynağını (FCAW) açıklar.\nElektro gaz kaynağını (EGW) açıklar.\nTozaltı ark kaynağını (SAW) açıklar.\nGazaltı kaynağı (MIG) yapar."
+        },
+        {
+          "theme": "Malzemeleri Elektrik Ark - Gaz Kullanarak Kesme",
+          "hours": "36",
+          "E": "Oksigaz ile kesme yapma\nElektrotla kesme yapma\nPlazma ile kesme yapma",
+          "D": "Kesme üfleci alevi ayarını açıklar.\nKesme üfleci ile elle düz kesmeyi açıklar.\nKesme üfleci alevi ayarı yapar.\nKesme üfleci ile elle düz kesme yapar.\nKarbon elektrotla kesme işlemini açıklar.\nMetal elektrotla kesme işlemini açıklar.\nKarbon elektrotla kesme yapar.\nMetal elektrotla kesme yapar.\nEl plazması ile kesmede izlenmesi gereken basamakları açıklar.\nCNC plazma ile kesme işlemini açıklar.\nEl plazması ile kesme yapar.\nCNC plazma ile kesme yapar."
+        }
+      ],
+      "hash": "ae9cb7b39cefeedb2633d894c636a7c941035dd01ac4df13a81386416db09fcb",
+      "formDate": "10.07.2025",
+      "grade": "12",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "KOMPOZİT TEKNE VE YAT İMALATI 12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/gemi_mem9.rar",
+      "units": [
+        {
+          "theme": "Kompozit Üretim Öncesinde Kalite Kontrol",
+          "hours": "32",
+          "E": "Tekne ve yat kalıbının ölçümleri\nOrtamın sıcaklık ve nem ölçümleri",
+          "D": "Vaks ve kalıp ayırıcıları ile ilgili uygulama yöntemlerini açıklar.\nTekne ve yat kalıbına vaks uygulaması yapar.\nJelkot uygulama yöntemlerini açıklar.\nJelkot hazırlar.\nTekne ve yat kalıbına jelkot uygulaması yapar.\nElyaf ve reçine hazırlama yöntemlerini açıklar.\nElyaf ve reçine hazırlar."
+        },
+        {
+          "theme": "Kompozit Kalıbı Üretime Hazırlama",
+          "hours": "48",
+          "E": "Tekne ve yat kalıbına vaks uygulaması\nTekne ve yat kalıbına jelkot uygulaması\nElyaf ve reçine hazırlama",
+          "D": "Vakum ve infüzyonu yöntemini tanır ve özelliklerini açıklar.\nVakum torbasını hazırlar.\nİnfüzyon hazırlığını yapar.\nTekne ve yatın gövde kısımlarını açıklar.\nVakum infüzyon yöntemi ile gövde imalatını yapar.\nTekne ve yatın güverte ile havuzluk kısımlarını açıklar.\nVakum infüzyon yöntemi ile güverte imalatını yapar.\nVakum infüzyon yöntemi ile havuzluk imalatını yapar."
+        },
+        {
+          "theme": "Kompozit Yapı Elemanları İmalatı",
+          "hours": "64",
+          "E": "Vakum ve İnfüzyon uygulaması\nGövde kısmının imalatı\nGüverte ve havuzluk kısmının imalatı",
+          "D": "Köpük malzemelerini açıklar.\nKöpük malzemesini seçer ve uygun ölçüde keser.\nDüz panel köpükleri açıklar.\nDüz panel için uygun ölçüde köpük malzemesini keser.\nSandviç panelleri tanır ve özelliklerini açıklar.\nSandviç panel için uygun ölçüde köpük keser.\nUygun ölçüde kontrplak keser.\nKontrplaklar arasına köpük malzemesi yapıştırır."
+        },
+        {
+          "theme": "Köpük Hazırlama",
+          "hours": "48",
+          "E": "Köpük malzemesinin seçimi ve uygun ölçüde kesimi\nDüz panel köpük uygulaması\nSandviç panel köpük uygulaması",
+          "D": "Tekne ve yat gövdesini güverteye birleştirmek için fitil ve yapıştırıcı hazırlama yöntemlerini açıklar.\nTekne ve yat gövdesini güverteye birleştirmek için fitil ve yapıştırıcı hazırlama işlemlerini yapar.\nTekne ve yat gövdesini güverte ile birleştirme yöntemlerini açıklar.\nProjeye göre yat gövdesini güverteye birleştirir."
+        },
+        {
+          "theme": "Kompozit Yapı Elemanlarını Birleştirme",
+          "hours": "32",
+          "E": "Tekne ve yat gövdesini güverteye birleştirmek için fitil ve yapıştırıcı hazırlama\nTekne ve yat gövdesini güverte ile birleştirme",
+          "D": "Yüzey özelliklerine göre kullanılacak el aletlerini açıklar.\nBirleştirilen yapı elemanlarının yüzey düzeltmesini yapar.\nBoya atma yöntem ve tekniklerini açıklar.\nTekne ve yat yapı elemanlarının üzerine boya atar.\nTekne ve yat yüzey kontrol yöntemlerini açıklar.\nTekne ve yat yüzey kontrollerini yapar."
+        },
+        {
+          "theme": "Üst Yüzey ve Kalite Kontrol İşlemleri",
+          "hours": "64",
+          "E": "Yüzey düzeltme uygulamaları\nBoya atma uygulamaları\nTekne ve yat yüzey kontrolleri",
+          "D": "Yüzey düzeltme uygulamaları\nBoya atma uygulamaları\nTekne ve yat yüzey kontrolleri"
+        }
+      ],
+      "hash": "ccc07d10d1236ae751a213710a6b23aec08476f4df970e3ad321dce7626848b4",
+      "formDate": "10.07.2025",
+      "grade": "12",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "KOMPOZİT TEKNE VE YAT DONATIM ELEMANLARI 12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/gemi_mem9.rar",
+      "units": [
+        {
+          "theme": "Güverte Üstü Donatım Elemanları",
+          "hours": "27",
+          "E": "Havuzluk ve kaptan mahali montajı\nBağlama elemanları montajı\nDemirleme elemanları montajı\nVardavela ve küpeşte montajı\nPasarella montajı\nAydınlatma sistemleri",
+          "D": "Havuzluk mobilyalarını tanımlar.\nKaptan mahali donanımlarını açıklar.\nHavuzluk mobilyalarının montajını yapar.\nKaptan mahali donanımlarının montajını yapar.\nBaba bağlama donanımını açıklar.\nKurtağzı donanımını açıklar.\nMapaları açıklar.\nBaba donanımının montajını yapar.\nKurtağzı donanımının montajını yapar.\nMapa donanımının montajını yapar.\nIrgat donanımını açıklar.\nZincirliği tanımlar."
+        },
+        {
+          "theme": "Dümen ve Kumanda Sistemi Elemanları",
+          "hours": "27",
+          "E": "Dümen ve Kumanda sistemleri\nPervane ve dümen palası montajı",
+          "D": "Dümen simidini tanır ve çeşitlerini açıklar.\nKumanda sistemlerini tanır ve çeşitlerini açıklar.\nDümen sisteminin montajını yapar.\nKumanda sisteminin montajını yapar.\nPervaneyi tanımlar ve çeşitlerini açıklar.\nDümen palasını tanımlar ve çeşitlerini açıklar.\nPervane sisteminin montajını yapar.\nDümen palası sisteminin montajını yapar."
+        },
+        {
+          "theme": "Güverte Altı Donatım Elemanları",
+          "hours": "27",
+          "E": "Yaşam mahali yerleşkesi\nTemiz ve pis su tankları montajı\nYakıt tankları montajı",
+          "D": "Yaşam mahali bölmelerini tanır ve açıklar.\nKamara mobilyalarının montajını yapar.\nMutfak mobilyalarının montajını yapar.\nBanyo ve tuvalet donanımlarının montajını yapar.\nTemiz ve pis su tanklarını açıklar.\nTemiz su tankının montajını yapar.\nPis su tankının montajını yapar.\nYakıt tanklarını açıklar.\nYakıt tankının montajını yapar."
+        },
+        {
+          "theme": "Ana ve Yardımcı Makineler",
+          "hours": "27",
+          "E": "Ana makine montajı\nJeneratör ve akü montajı\nHidrofor ve pompalar",
+          "D": "Ana makineyi tanır ve açıklar.\nAna makine montaj ve bağlantılarını yapar.\nJeneratörleri tanır ve açıklar.\nAküleri tanır ve açıklar.\nJeneratör montaj ve bağlantılarını yapar.\nAkü montaj ve bağlantılarını yapar.\nHidrofor sistemlerini tanır ve işlevlerini açıklar\nPompa sistemlerini tanır ve açıklar.\nHidroforların montaj ve bağlantılarını yapar.\nPompaların montaj ve bağlantılarını yapar."
+        }
+      ],
+      "hash": "49dcd6e1ebb163bdc68318ad4a7821a4f2e0445040eeda3656b368fd1af5d966",
+      "formDate": "10.07.2025",
+      "grade": "12",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "TEKNE VE YAT BAKIM ONARIMI 12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/gemi_mem9.rar",
+      "units": [
+        {
+          "theme": "Tekne ve Yat Hasar Tespiti",
+          "hours": "24",
+          "E": "Hasar görmüş bölge tespiti\nHasar görmüş bölgenin kesimi",
+          "D": "Tekne ve yat hasarlarını açıklar.\nTekne ve yatlar kızağa aldırılır.\nİskele hattı kurdurulur.\nHasar görmüş bölgenin tespiti yaptırılır.\nHasarlı bölge kesme işlemlerini açıklar.\nHasarlı bölgeyi uygun el alet ve makineleri ile keser."
+        },
+        {
+          "theme": "Tekne ve Yat Onarım, Elyaf ve Reçine İşlemleri",
+          "hours": "24",
+          "E": "Hasar görmüş bölge onarımı\nReçine ve elyaf uygulama işlemleri",
+          "D": "Tekne ve yat onarım yöntem ve işlemlerini tanır.\nHasar görmüş bölgenin onarımını yapar.\nElyaf ve reçine çeşitlerini tanır.\nHasarlı bölgeye uygun ölçüde elyaf hazırlar.\nReçine hazırlar.\nEl yatırması yöntemiyle elyaf serme işlemlerini yapar.\nHer kat elyaf üzerine reçine emdirme işlemlerini yapar."
+        },
+        {
+          "theme": "Dış Gövde Yüzey Temizliği",
+          "hours": "24",
+          "E": "Tekne ve yat yüzeyinde bulunan deniz canlılarını temizleme\nTekne ve yat yüzey perdah işlemleri",
+          "D": "Astar boyaları tanır ve özelliklerini açıklar.\nTekne ve yat astar boyasını yapar.\nSon kat boyaları tanır ve özelliklerini açıklar.\nBorda son kat boyasını yapar.\nBoyanacak yüzeyin maskelenmesini açıklar.\nYumrunun boyamasını yapar."
+        },
+        {
+          "theme": "Borda Hattının Boyanması",
+          "hours": "24",
+          "E": "Astar boyama\nSon kat boyama\nYumrunun boyaması",
+          "D": "Tekne ve yat güverte kaplamalarını tanır.\nTekne ve yat ambar kapaklarını tanır.\nGüverte kaplamalarının bakımını yapar.\nAmbar kaplamalarının bakımını yapar.\nTekne ve yat donatım elemanlarını tanır.\nHalat, ırgat, zincir ve zincirliğin bakımını yapar.\nBaba, vardavela, pasarella, baston, kurtağzı ve usturmaçaların bakımını yapar.\nYelken direği ve bağlantılarının bakımı yaptırılır."
+        },
+        {
+          "theme": "Güverte Üstü Elemanlarının Bakımı",
+          "hours": "24",
+          "E": "Güverte kaplamalarının ve ambar kapaklarının bakımı\nTekne donatım elemanlarının bakımı",
+          "D": "Zehirli astar boyaları tanır.\nKarina zehirli astar boyasını yapar.\nZehirli boyarları tanır.\nKarina zehirli boyasını yapar."
+        },
+        {
+          "theme": "Karina Hattının Boyanması",
+          "hours": "24",
+          "E": "Zehirli astar boyama\nZehirli boyama",
+          "D": "Zehirli astar boyama\nZehirli boyama"
+        }
+      ],
+      "hash": "3e5bc6de8f0fe575392d5655ba7082bf3b58433ee3f95176b4cc87e63d3615f7",
+      "formDate": "10.07.2025",
+      "grade": "12",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "YAT ÜST YÜZEY İŞLEMLERİ 12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/gemi_mem9.rar",
+      "units": [
+        {
+          "theme": "Perdah İşlemleri",
+          "hours": "18",
+          "E": "Tıraşlama yapmak\nTörpüleme ve zımparalama yapma",
+          "D": "Yat tıraşlama işlemlerini açıklar.\nGemici keseri ile talaş kaldırır.\nRende ile talaş kaldırır.\nEl planya makinesi ile talaş kaldırır.\nTörpüleme gereçlerini açıklar.\nZımparalama gereçlerini açıklar.\nTörpüleme yapar.\nZımparalama yapar."
+        },
+        {
+          "theme": "Elyaf ve Epoksi İşlemleri",
+          "hours": "18",
+          "E": "Epoksi hazırlama\nElyaf hazırlama",
+          "D": "Epoksi hazırlama işlemlerini açıklar.\nMacun yapar.\nZımparalama yapar.\nEpoksi hazırlar ve sürer.\nElyaf hazırlama işlemlerini açıklar.\nElyafı hazırlar.\nElyafı yüzeye yapıştırır."
+        },
+        {
+          "theme": "Boyama İşlemleri",
+          "hours": "18",
+          "E": "Boyayı hazırlama\nBoyama yapma",
+          "D": "Boya hazırlama işlemlerini açıklar.\nAstar boyayı hazırlar.\nZehirli boyayı hazırlar.\nSon kat boyayı hazırlar.\nBoyama çeşitlerini açıklar.\nAstar boya yapar.\nZehirli boya yapar.\nSon kat boya yapar."
+        },
+        {
+          "theme": "Vernikleme İşlemleri",
+          "hours": "18",
+          "E": "Vernik hazırlama\nVernik yapma",
+          "D": "Vernik hazırlama işlemlerini açıklar.\nDolgu verniği hazırlar.\nSon kat verniği hazırlar.\nCila hazırlar.\nVernik yapma çeşitlerini açıklar.\nDolgu verniği yapar.\nSon kat verniği yapar.\nCilalama yapar."
+        }
+      ],
+      "hash": "db1442907830bd371a367a9a155872f408cee79fc3510ccf118d667318a95aef",
+      "formDate": "10.07.2025",
+      "grade": "12",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "GEMİ İMALATINA GİRİŞ 9",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9_mem/gemi_mem9.rar",
+      "units": [
+        {
+          "theme": "İş Sağlığı ve Güvenliği",
+          "hours": "8",
+          "E": "Çalışma ortamlarında insan sağlığı ve güvenliğini tehdit eden tehlike ve riskler\nÇalışma ortamları güvenlik tedbirleri ve iş kazası hukuki süreçleri\nİş kazası, yangın ve kriz durumlarına karşı tedbir ve önlemler",
+          "D": "İş sağlığı ve güvenliği temel kavramlarını açıklar.\nÇalışanların yasal hak ve sorumluklarını açıklar.\nİş yeri tertip ve çalışma düzeni hakkında açıklama yapar.\nİş kazasını ve kaza sonrası uygulanacak resmi prosedürleri açıklar.\nİş sağlığı ve güvenliği ile ilgili kavramları listeler.\nÇalışma ortamında alınması gereken güvenlik tedbirlerini alır.\nİş kazası sonrası resmi prosedürleri yerine getirir.\nMeslek hastalıklarını açıklar.\nMeslek hastalıklarına karşı alınacak önlemleri sıralar.\nÇalışma ortamında biyolojik ve psikososyal risk etmenlerini açıklar.\nTütün ürünlerinin zararlarını ve pasif etkilerini açıklar.\nMeslek hastalıklarına karşı koruyucu ve önleyici kişisel tedbirleri alır."
+        },
+        {
+          "theme": "Gemi Yapımı Alanında İş Sağlığı ve Güvenliği",
+          "hours": "10",
+          "E": "Yüksekte çalışmalarda alınacak iş güvenliği tedbirleri\nTersane, ofis ve atölyelerde iş kazası tehlike avı planı",
+          "D": "Gemi imalatı uygulamalarında kullanılan araç-gereçleri tanır ve açıklar.\nGemi imalatı uygulamalarında kullanılan araç-gereçleri kullanım amacına göre listeler.\nGemi imalatı uygulamalarında kullanılan araç-gereçlerin kullanım ve bakım kurallarını listeler.\nGemi imalatı uygulamalarında kullanılan araç-gereçleri tekniğine uygun kullanır.\nGemi imalatı uygulamalarında kullanılan araç-gereçlerin bakımını yapar.\nGemi imalatı uygulamalarında kullanılan el aletlerini tanır.\nGemi imalatı uygulamalarında kullanılan el aletlerini kullanım amacına göre listeler.\nGemi imalatı uygulamalarında kullanılan el aletleri amacına uygun güvenli bir şekilde kullanım ve koruma kurallarını açıklar.\nGemi imalatı uygulamalarında kullanılan el aletleri ile uygulama yapar.\nGemi imalatı uygulamalarında kullanılan el aletlerinin bakım ve onarımını yapar.\nGemi imalatı uygulamalarında kullanılan makineleri tanır ve açıklar.\nGemi imalatında kullanılan makineler ile uygulamalar yapar."
+        },
+        {
+          "theme": "Gemi İmalatı Araç-Gereç ve Malzemeleri",
+          "hours": "24",
+          "E": "Gemi imalatı uygulamalarında kullanılan araç-gereç ve malzemeler\nGemi imalatı uygulamalarında kullanılan el aletleri\nTersane ve atölyelerde kullanılan makineler",
+          "D": "Tersane ve atölyelerin düzeni ile ilgili kuralları bilir.\nTersane ve atölyelerin düzeni ile ilgili açıklamalar yapar.\nTersane ve atölyelerin güvenli iş düzenini oluşturur.\nTersane ve atölyelerin iş düzeni ile ilgili listeleri hazırlar.\nTersane ve atölyelerin hijyen ve temizlik kurallarını bilir.\nTersane ve atölyelerin temizliği ile ilgili iş bölümünün gerekliliğini bilir.\nTersane ve atölyelerin hijyen ve temizliğini sağlar.\nTersane ve atölyelerin hijyen ve temizliği için gerekli olan çalışma listelerini hazırlar."
+        },
+        {
+          "theme": "Tersane ve Atölye Düzeni",
+          "hours": "12",
+          "E": "Tersane ve atölyelerin düzeni\nTersane ve atölye hijyen ve temizlik planı",
+          "D": "Tersane ve atölyelerin temel faaliyetleri ile ilgili çalışma planı parametrelerini açıklar.\nTersane ve atölyelerin birim işlemlerine ait çalışma planı hazırlanmasında dikkat edilecek hususları listeler.\nTemel birim işlemlerinde çalışma planında imalat ve zamanlama parametrelerini kullanır.\nTemel birim işlemlerine ait imalat miktarları ile ilgili hesaplamaları yapar.\nTersanelerin kuruluş amaçlarını bilir ve açıklar.\nTersane ve atölyelerin temel yönetim ve koordinasyonu sağlayan birimleri açıklar.\nTersane ve atölyelerin yönetim organizasyon şemasında yer alan teknik elemanların görev ve sorumluluklarını listeler.\nTersane ve atölyelerde yürütülen temel faaliyetleri planlar.\nTersane ve atölyelerde planlanan temel faaliyetleri yürütür.\nTersane ve atölyelerin temel işlemleri ve birimleri hakkında açıklamalar yapar.\nTersanelere ait temel işlemlerin yaklaşık imalat süreleri hakkında açıklamalar yapar.\nTersane ve atölyelerin temel işlem imalatları başlangıç ve bitiş süreleri hakkında açıklamalar yapar."
+        },
+        {
+          "theme": "Tersane ve Atölye Çalışma Organizasyonu",
+          "hours": "18",
+          "E": "Tersane ve atölye çalışma planı parametreleri\nTersane ve atölye temel faaliyetleri\nTersane ve atölye çalışma organizasyonu",
+          "D": "Tersane ve atölye çalışma planı parametreleri\nTersane ve atölye temel faaliyetleri\nTersane ve atölye çalışma organizasyonu"
+        }
+      ],
+      "hash": "01cebfabc4b2ed353d3066deb8e2d73a179369f55dfba8b33bdcec023c039f86",
+      "formDate": "10.07.2025",
+      "grade": "9",
+      "schoolType": "MESEM",
+      "year": "2026-2027",
+      "revision": 1
+    }
+  ]
+}
