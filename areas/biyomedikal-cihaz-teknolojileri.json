@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 1,
+  "version": 2,
   "area": "Biyomedikal Cihaz Teknolojileri",
   "courses": [
     {
@@ -11,58 +11,63 @@
         {
           "theme": "İş Sağlığı ve Güvenliği Önlemleri",
           "hours": "8",
-          "D": "İş sağlığı ve güvenliği önlemlerini uygulayabilme",
-          "E": "Genel İş Güvenliği Önlemleri Alana Özgü İş Güvenliği Önlemleri",
+          "D": "İş sağlığı ve güvenliği önlemlerini uygulayabilme\nİş sağlığı ve güvenliği önlemlerini uygulayabilme\nİş sağlığı ve güvenliği önlemlerini uygulayabilme\nİş sağlığı ve güvenliği önlemlerini uygulayabilme\nİş sağlığı ve güvenliği önlemlerini uygulayabilme\nİş sağlığı ve güvenliği önlemlerini uygulayabilme\nİş sağlığı ve güvenliği önlemlerini uygulayabilme\nİş sağlığı ve güvenliği önlemlerini uygulayabilme",
+          "E": "Genel İş Güvenliği Önlemleri – İş Sağlığı ve Güvenliği\nGenel İş Güvenliği Önlemleri – İş Güvenliği Kural ve Kavramları\nGenel İş Güvenliği Önlemleri – Meslek Hastalıkları\nGenel İş Güvenliği Önlemleri – İlk Yardım\nGenel İş Güvenliği Önlemleri – Temel İlk Yardım Yöntemleri\nGenel İş Güvenliği Önlemleri – Uyarı İşaret ve Levhaları\nAtölye Kuralları\nAtölyelerde Kullanılacak Kişisel Koruyucu Donanımlar / Atölye Kazaları",
           "steps": "Kişisel koruyucu donanımları kullanmak Atölye çalışma kurallarını belirlemek Elektrik kazalarına karşı uyarı işaretleri hazırlamak",
           "skills": "SDB2.2",
           "values": "D3.2",
-          "literacy": "OB2"
+          "literacy": "OB2",
+          "weights": "1,1,2,2,3,4,2,2"
         },
         {
           "theme": "Temel Biyomedikal Ölçümler",
           "hours": "32",
-          "D": "Temel biyomedikal ölçümlerini yapabilme",
-          "E": "Ortamdaki FizikselBüyüklükler Biyomedikal Cihazlara Özgü Fiziksel Parametreler",
+          "D": "Temel biyomedikal ölçümlerini yapabilme\nTemel biyomedikal ölçümlerini yapabilme\nTemel biyomedikal ölçümlerini yapabilme\nTemel biyomedikal ölçümlerini yapabilme\nTemel biyomedikal ölçümlerini yapabilme\nTemel biyomedikal ölçümlerini yapabilme\nTemel biyomedikal ölçümlerini yapabilme\nTemel biyomedikal ölçümlerini yapabilme\nTemel biyomedikal ölçümlerini yapabilme\nTemel biyomedikal ölçümlerini yapabilme\nTemel biyomedikal ölçümlerini yapabilme",
+          "E": "Ölçüm Cihazları ve Kullanım Alanları\nOrtamın Fiziksel Büyüklükleri İçin Ölçüm Teknikleri\nİş, Güç ve Enerji Ölçümü\nZaman, Hız ve Devir Ölçümü\nBuhar ve Gaz Basıncı\nBuhar ve Gaz Basıncı Ölçüm Cihazları\nRenk Yoğunluğu\nRenk Yoğunluğu Ölçüm Cihazları\nElektromanyetik Akı Yoğunluğu\nElektromanyetik Alan\nElektromanyetik Ölçüm Cihazları",
           "steps": "Ortamın fiziksel büyüklüklerinin (sıcaklık, nem, titreşim, parçacık, ışık seviye, ses seviye, eğim) ölçümlerini yapmak İş, güç ve enerji, zaman, hız, devir ölçümü ve hesaplamaları yapmak Buhar, gaz basıncı ölçümü, renk yoğunluğu ölçmek Elektromanyetik alan ölçümü ve hesaplamaları yapmak",
           "skills": "SDB2.2",
           "values": "D3.4",
-          "literacy": "OB7"
+          "literacy": "OB7",
+          "weights": "2,4,3,5,2,1,1,2,2,1,1"
         },
         {
           "theme": "Biyomedikal Temel Elektrik",
           "hours": "48",
-          "D": "Biyomedikal temel elektrik uygulamalarını yapabilme",
-          "E": "Elektrik Etkileriyle İlgili Temel Esaslar İletkenler ve Yalıtkanlar Biyomedikal Cihaz Topraklaması Temel Elektrik Uygulamalarında El Aletleri Zayıf Akım Tesisat Devreleri Kuvvetli Akım Tesisat Devreleri",
+          "D": "Biyomedikal temel elektrik uygulamalarını yapabilme\nBiyomedikal temel elektrik uygulamalarını yapabilme\nBiyomedikal temel elektrik uygulamalarını yapabilme\nBiyomedikal temel elektrik uygulamalarını yapabilme\nBiyomedikal temel elektrik uygulamalarını yapabilme\nBiyomedikal temel elektrik uygulamalarını yapabilme\nBiyomedikal temel elektrik uygulamalarını yapabilme\nBiyomedikal temel elektrik uygulamalarını yapabilme\nBiyomedikal temel elektrik uygulamalarını yapabilme\nBiyomedikal temel elektrik uygulamalarını yapabilme\nBiyomedikal temel elektrik uygulamalarını yapabilme\nBiyomedikal temel elektrik uygulamalarını yapabilme",
+          "E": "Elektrik Akımının Etkileri\nElektrik Yükü ve Birimi\nStatik Elektrik\nYalıtılmış İletkenler\nİletkenler ve Yalıtkanlar – İletken Bağlantıları\nİletkenler ve Yalıtkanlar – Kablo Pabucu Kullanımı\nTopraklama Elemanları\nTopraklı Priz Bağlantısı\nElektriksel El Aletleri\nMekanik el Aletleri\nKuvvetli Akım Tesisatında Kullanılan Malzemeler\nTemel Elektrik Devreleri",
           "steps": "İletkenlerde düz ek uygulamaları yapmak (düz ek ve çift düz ek işlemleri) İletkenlerde T ek uygulamaları yapmak (T ek ve çift T ek işlemleri) Uzatma kablosu uygulamaları yapmak (priz-fiş, üçlü priz-fiş uygulamaları) Priz topraklaması bağlantısını yapmak El aletleri ile çeşitli uygulamaları yapmak",
           "skills": "SDB3.3",
           "values": "D3.4",
-          "literacy": "OB1"
+          "literacy": "OB1",
+          "weights": "2,1,5,2,3,7,7,5,6,9,4,4"
         },
         {
           "theme": "Doğru Akım ve Alternatif Akım",
           "hours": "64",
-          "D": "Doğru akım ve alternatif akım uygulamalarını yapabilme",
-          "E": "Doğru Akımın Özellikleri Yapılacak Ölçüme Uygun Ölçü Aleti Analog Devre Elemanları Alternatif Akım Mantığı Doğru Akım Devrelerinin Bağlantısı Ohm Kanunu Kirchhoff Kanunları",
+          "D": "Doğru akım ve alternatif akım uygulamalarını yapabilme\nDoğru akım ve alternatif akım uygulamalarını yapabilme\nDoğru akım ve alternatif akım uygulamalarını yapabilme\nDoğru akım ve alternatif akım uygulamalarını yapabilme\nDoğru akım ve alternatif akım uygulamalarını yapabilme\nDoğru akım ve alternatif akım uygulamalarını yapabilme\nDoğru akım ve alternatif akım uygulamalarını yapabilme\nDoğru akım ve alternatif akım uygulamalarını yapabilme\nDoğru akım ve alternatif akım uygulamalarını yapabilme\nDoğru akım ve alternatif akım uygulamalarını yapabilme\nDoğru akım ve alternatif akım uygulamalarını yapabilme\nDoğru akım ve alternatif akım uygulamalarını yapabilme",
+          "E": "Doğru Akımın Özellikleri – Breadboard Kullanımı\nAnalog Devre Elemanları – Direnç\nAnalog Devre Elemanları – Direnç Renk Kodları ve Hesaplamaları\nAnalog Devre Elemanları – Akım ve Gerilim Ölçümü / Kondansatör\nAnalog Devre Elemanları – Bobin\nAnalog Devre Elemanları – Kapasite ve Endüktans Ölçümü\nAlternatif Akım – RLC Devreleri\nOsiloskop ve Özellikleri / Direnç Bağlantıları\nBobin Bağlantıları\nKondansatör Bağlantıları\nOhm Kanunu’yla Akım ve Gerilim Hesaplamaları\nKirchhoff’un Gerilimler Kanunu / Kirchhoff’un Akımlar Kanunu",
           "steps": "Direnç ölçümü yapmak LDR/NTC/PTC uygulamalarını yapmak Akım ve gerilim ölçümü yapmak Kapasitans ve endüktans ölçmek Osiloskop ile ölçüm yapmak Doğru akımda direnç, bobin ve kondansatör bağlayarak devre kontrolünü yapmak Ohm kanununun uygulamalarını yapmak Kirchhoff akım ve gerilim kanunlarının uygulamalarını yapmak",
           "skills": "SDB2.2, SDB3.3",
           "values": "D3.2",
-          "literacy": "OB7"
+          "literacy": "OB7",
+          "weights": "6,4,2,5,2,4,1,13,4,7,5,5"
         },
         {
           "theme": "Elektrik ve Elektronik Çizimler",
           "hours": "8",
-          "D": "Elektrik ve elektronik çizimleri yapabilme",
-          "E": "Hastane Elektrik Tesisat Şemalarının Çizimleri Biyomedikal Elektronik Devre Şemalarının Çizimleri",
+          "D": "Elektrik ve elektronik çizimleri yapabilme\nElektrik ve elektronik çizimleri yapabilme",
+          "E": "Çağırma ve Bildirim Tesisatları\nHastane Elektrik Tesisat Şemaları",
           "steps": "Hastane elektrik tesisat elemanlarının sembollerini çizmek Basit biyomedikal elektrik devre şemalarını çizmek Biyomedikal elektronik devre elemanlarının sembollerini çizmek Basit biyomedikal elektronik devre şemaları çizmek",
           "skills": "SDB3.3",
           "values": "D3.2",
-          "literacy": "OB4"
+          "literacy": "OB4",
+          "weights": "6,6"
         },
         {
           "theme": "Bilgisayarda Devre Çizimleri",
           "hours": "16",
-          "D": "Bilgisayarda devre çizimleri uygulamalarını yapabilme",
-          "E": "Bilgisayarda Elektrik-Elektronik Devre Şemalarının Analizi Bilgisayarda Elektrik- Elektronik Devre Şemaları Ölçümleri",
+          "D": "Bilgisayarda devre çizimleri uygulamalarını yapabilme\nBilgisayarda devre çizimleri uygulamalarını yapabilme\nBilgisayarda devre çizimleri uygulamalarını yapabilme\nBilgisayarda devre çizimleri uygulamalarını yapabilme\nBilgisayarda devre çizimleri uygulamalarını yapabilme\nBilgisayarda devre çizimleri uygulamalarını yapabilme",
+          "E": "Simülasyon Programı Menü İşlemleri\nSimülasyon Programı Analog Test Cihazları ve Devre Elemanları\nSimülasyon Programında Analog Test Cihazlarının ve\nAnalog Devre Simülasyonu ve Ölçüm Yöntemleri\nSimülasyon Programı Dijital Test Cihazları ve Devre Elemanları\nSimülasyon Programında Dijital Devre Uygulamaları",
           "steps": "Simülasyon programı menü işlemlerinin ve yardımcı elemanları uygulamalarını yapmak Simülasyon programında analog test cihazları ve devre elemanları kullanarak çizim yapmak Simülasyon programında kurulan bir devrenin ölçümünü yapmak",
           "skills": "SDB3.3",
           "values": "D3.4",
@@ -71,32 +76,35 @@
         {
           "theme": "Biyomedikal Temel Elektronik",
           "hours": "64",
-          "D": "Biyomedikal temel elektronik uygulamalarını yapabilme",
-          "E": "Baskı Devre Biyomedikal Sistemlerde Besleme Devresi Blokları Transistörlü Devreler Osilatör Uygulamaları",
+          "D": "Biyomedikal temel elektronik uygulamalarını yapabilme\nBiyomedikal temel elektronik uygulamalarını yapabilme\nBiyomedikal temel elektronik uygulamalarını yapabilme\nBiyomedikal temel elektronik uygulamalarını yapabilme\nBiyomedikal temel elektronik uygulamalarını yapabilme\nBiyomedikal temel elektronik uygulamalarını yapabilme\nBiyomedikal temel elektronik uygulamalarını yapabilme\nBiyomedikal temel elektronik uygulamalarını yapabilme\nBiyomedikal temel elektronik uygulamalarını yapabilme\nBiyomedikal temel elektronik uygulamalarını yapabilme\nBiyomedikal temel elektronik uygulamalarını yapabilme\nBiyomedikal temel elektronik uygulamalarını yapabilme",
+          "E": "Baskı Devre – Lehimlemede Kullanılacak Malzemeler\nBaskı Devre – Lehimleme Yöntemleri\nBaskı Devre Tasarımı\nTransformatörler / Doğrultucular\nFiltre Devreleri\nRegüle Devreleri\nTransistörlerin Çalışma Prensibi\nTransistörlerin Katalog Bilgisi / Transistörlerin Sağlamlık Kontrolü\nTransistörlerin Yükselteç Olarak Kullanılması\nTransistörlerin Anahtarlama Elemanı Olarak Kullanılması\nRöle\nOsilatör Türleri / Osilatör Devre Şemalarının İncelenmesi",
           "steps": "İletkenlerin lehimlenmesi uygulamalarını yapmak Artık elektronik devre elemanları ile serbest çalışma uygulaması yapmak Delikli plaket üzerine lehimleme uygulamaları ve söküm işlemleri yapmak Baskı devre ile uygulama yapmak Doğrultma devresi yapmak Pozitif gerilim regülatör devre uygulaması yapmak Simetrik ve ayarlı güç kaynağı uygulaması yapmak Transistörün diyot eş değerini oluşturmak Transistör sağlamlık kontrolü ve uç tespiti yapmak Transistör yükselteç devresi yapmak Transistör anahtarlama devresi yapmak Röle yardımıyla anahtarlama devresi yapmak LDR ile transistör kontrolü yapmak Osilatör devresi tasarımı yapmak",
           "skills": "SDB3.3",
           "values": "D17.1",
-          "literacy": "OB1, OB7"
+          "literacy": "OB1, OB7",
+          "weights": "4,10,7,12,1,7,7,3,3,2,4,4"
         },
         {
           "theme": "Biyomedikal Sayısal Elektronik",
           "hours": "24",
-          "D": "Biyomedikal sayısal elektronik uygulamalarını yapabilme",
-          "E": "Temel Mantık Devreleri Lojik Kapılarla Tasarım",
+          "D": "Biyomedikal sayısal elektronik uygulamalarını yapabilme\nBiyomedikal sayısal elektronik uygulamalarını yapabilme\nBiyomedikal sayısal elektronik uygulamalarını yapabilme\nBiyomedikal sayısal elektronik uygulamalarını yapabilme\nBiyomedikal sayısal elektronik uygulamalarını yapabilme\nBiyomedikal sayısal elektronik uygulamalarını yapabilme\nBiyomedikal sayısal elektronik uygulamalarını yapabilme\nBiyomedikal sayısal elektronik uygulamalarını yapabilme",
+          "E": "Temel Mantık Devreleri – Sayı Sistemleri\nTemel Mantık Devreleri – İkili Sayı Sisteminde İşlemler\nTemel Mantık Devreleri – Lojik Kapılar\nTemel Mantık Devreleri – Özel Lojik Kapılar\nLojik Kapılarla Tasarım – Toplayıcı Devreler\nLojik Kapılarla Tasarım – Çıkarıcı Devreler\nLojik Kapılarla Tasarım – Sayısal Karşılaştırıcı Devreler\nLojik Kapılarla Tasarım – Kodlayıcı Devreler",
           "steps": "Sayı sistemlerinin birbirine dönüşümü ve ikili sayı sistemlerinde matematiksel işlemleri yapmak DEĞİL kapısı uygulaması yapmak VE kapısı uygulaması yapmak VEYA kapısı uygulaması yapmak Lojik kapılarla tasarım yapmak",
           "skills": "SDB2.2",
           "values": "D3.4",
-          "literacy": "OB1, OB7"
+          "literacy": "OB1, OB7",
+          "weights": "3,3,7,1,2,2,1,1"
         },
         {
           "theme": "Biyomedikal Temel Elektromekanik",
           "hours": "24",
-          "D": "Biyomedikal temel elektromekanik uygulamalarını yapabilme",
-          "E": "Biyomedikal Sistemlerde Kullanılan Elektrik Motorları Hidrolik ve Pnömatik Devre Elemanları",
+          "D": "Biyomedikal temel elektromekanik uygulamalarını yapabilme\nBiyomedikal temel elektromekanik uygulamalarını yapabilme\nBiyomedikal temel elektromekanik uygulamalarını yapabilme\nBiyomedikal temel elektromekanik uygulamalarını yapabilme\nBiyomedikal temel elektromekanik uygulamalarını yapabilme\nBiyomedikal temel elektromekanik uygulamalarını yapabilme\nBiyomedikal temel elektromekanik uygulamalarını yapabilme\nBiyomedikal temel elektromekanik uygulamalarını yapabilme\nBiyomedikal temel elektromekanik uygulamalarını yapabilme\nBiyomedikal temel elektromekanik uygulamalarını yapabilme",
+          "E": "AC Motorlar\nDC Motorlar\nStep Motorlar\nServo Motorlar\nHidrolik Sistemler\nHidrolik Devre Elemanları\nElektrohidrolik Sistemler\nPnömatik Sistemler\nPnömatik Devre Elemanları\nElektropnömatik Sistemler",
           "steps": "Üç fazlı asenkron motorun çalıştırılması ve yön değiştirmesi uygulamalarını yapmak DC motor hız kontrol ve yön değiştirme devresini yapmak Step motor çalışmasını kontrol etmek Servo motor çalışmasını kontrol etmek Çı̇ft etkı̇lı̇ hı̇drolı̇k sı̇lı̇ndı̇rı̇n valf ı̇le kontrolü devresini yapmak Tek etkili pnömatik silindirin valf ile kontrolü devresini yapmak",
           "skills": "SDB3.3",
           "values": "D3.4",
-          "literacy": "OB1"
+          "literacy": "OB1",
+          "weights": "5,3,4,3,3,4,2,1,3,3"
         }
       ],
       "hash": "5b9fa030f55732032640f73e75e7f6e797bf949ab86b1fedb52265fea2b56189",
@@ -116,38 +124,41 @@
         {
           "theme": "Teknik Resim Temel Kavramları",
           "hours": "8",
-          "D": "Teknik resmin temel kavramlarını açıklayabilme",
-          "E": "Teknik Resim ve Önemi Teknik Resimde Kullanılan Kalem ve Silgiler Teknik Resimde Kullanılan Cetveller Teknik Resimde Kullanılan Gönyeler Teknik Resimde Kullanılan Pergel ve Şablonlar Teknik Resimde Kullanılan Resim Kâğıtları Teknik Resimde Kullanılan Çizim Araçlarının Saklanması",
+          "D": "Teknik resmin temel kavramlarını açıklayabilme\nTeknik resmin temel kavramlarını açıklayabilme\nTeknik resmin temel kavramlarını açıklayabilme\nTeknik resmin temel kavramlarını açıklayabilme\nTeknik resmin temel kavramlarını açıklayabilme",
+          "E": "Teknik Resmin Sektörel Önemi\nTeknik Resme Özgü Kalemler, Silgiler ve Özellikleri\nTeknik Resme Özgü Cetveller ve Özellikleri\nTeknik Resme Özgü Pergeller, Şablonlar ve Özellikleri\nTeknik Resme Özgü Resim Kâğıtlarının Temel Özellikleri",
           "steps": "Teknik resmin tarihsel gelişimine yönelik pano hazırlamak. Teknik resimde var olan standartların listesini yapmak. Teknik resimde kullanılan kalemler, silgiler ve bunların kullanıldığı yerlerin listesini / tablosunu yapmak. Teknik resimde kullanılan cetvel ve gönyelerin listesini yapmak. Teknik resimde kullanılan pergel ve şablon listelerini yapmak. Kâğıt çeşitlerinin dosyalama uygulamalarını yapmak.",
           "skills": "SDB3.1, SDB3.3",
           "values": "D3.2, D17.2",
-          "literacy": "OB1, OB4"
+          "literacy": "OB1, OB4",
+          "weights": "3,5,4,5,5"
         },
         {
           "theme": "Geometrik Çizimler",
           "hours": "10",
-          "D": "Geometrik çizimler Yapabilme",
-          "E": "Eğik ve Dik Standart Yazı",
+          "D": "Geometrik çizimler Yapabilme\nGeometrik çizimler Yapabilme",
+          "E": "Serbest Elle ve Çizim Takımlarıyla Çizgi Çalışmaları\nTeknik Resim Kurallarına Uygun Geometrik Şekiller Çizme",
           "steps": "Eğik ve dik standart yazı ile alfabe uygulaması yapmak. Eğik ve dik standart yazı ile çeşitli metin uygulamaları yapmak . Serbest elle çizgi çizme uygulaması yapmak. Teknik resim çizim araçları ile çeşitli çizgiler çizmek. Paralel ve dik doğruların çizimini yapmak. Doğru parçalarının bölünmesine ilişkin uygulamalar yapmak. Daire içine çokgen çizmek. Teğet çizim uygulamaları yapmak.",
           "skills": "SDB3.3",
           "values": "D3.1",
-          "literacy": "OB4"
+          "literacy": "OB4",
+          "weights": "13,13"
         },
         {
           "theme": "Görünüş Çıkarma ve Kesit Görünüşler",
           "hours": "30",
-          "D": "Görünüş çıkarma ve kesit işlemini yapabilme",
-          "E": "Görünüş Çıkarma Kesit Görünüşler",
+          "D": "Görünüş çıkarma ve kesit işlemini yapabilme\nGörünüş çıkarma ve kesit işlemini yapabilme\nGörünüş çıkarma ve kesit işlemini yapabilme\nGörünüş çıkarma ve kesit işlemini yapabilme\nGörünüş çıkarma ve kesit işlemini yapabilme\nGörünüş çıkarma ve kesit işlemini yapabilme\nGörünüş çıkarma ve kesit işlemini yapabilme",
+          "E": "Görünüş Çıkarma – İzdüşümler\nGörünüş Çıkarma – Temel İzdüşüm Düzlemleri\nGörünüş Çıkarma – Cisimlerin İzdüşümleri\nGörünüşler\nKesit Düzlemi\nKesit Alma Kuralları\nKesit Alındığı Hâlde Taranmayan Parçalar",
           "steps": "Noktanın izdüşümünü çizmek. Doğrunun izdüşümünü çizmek. Düzlemlerin izdüşümünü çizmek. Cisimlerin izdüşümünü çizmek. Serbest el Teknik resim çizim araçları kullanarak üç görünüş çizmek. Teknik resim çizim araçları kullanarak tek görünüşün yeterli olduğu çizim uygulaması yapmak. Teknik resim çizim araçları kullanarak iki veya daha fazla görünüş çizmek. Yardımcı, detay ve özel görünüş uygulamaları yapmak. Serbest el ve çizim takımlarıyla parçanın özelliğine uygun türde kesit alma uygulamaları yapmak.",
           "skills": "SDB3.3",
           "values": "D3.1",
-          "literacy": "OB4"
+          "literacy": "OB4",
+          "weights": "1,2,26,30,1,13,13"
         },
         {
           "theme": "Ölçülendirme, Yüzey İşlemleri ve Tolerans",
           "hours": "14",
-          "D": "Ölçülendirme, Yüzey ve Tolerans İşlemlerini Yapabilme",
-          "E": "Ölçülendirme Yüzey İşlemleri Tolerans",
+          "D": "Ölçülendirme, Yüzey ve Tolerans İşlemlerini Yapabilme\nÖlçülendirme, Yüzey ve Tolerans İşlemlerini Yapabilme\nÖlçülendirme, Yüzey ve Tolerans İşlemlerini Yapabilme\nÖlçülendirme, Yüzey ve Tolerans İşlemlerini Yapabilme\nÖlçülendirme, Yüzey ve Tolerans İşlemlerini Yapabilme\nÖlçülendirme, Yüzey ve Tolerans İşlemlerini Yapabilme\nÖlçülendirme, Yüzey ve Tolerans İşlemlerini Yapabilme\nÖlçülendirme, Yüzey ve Tolerans İşlemlerini Yapabilme\nÖlçülendirme, Yüzey ve Tolerans İşlemlerini Yapabilme\nÖlçülendirme, Yüzey ve Tolerans İşlemlerini Yapabilme\nÖlçülendirme, Yüzey ve Tolerans İşlemlerini Yapabilme\nÖlçülendirme, Yüzey ve Tolerans İşlemlerini Yapabilme",
+          "E": "Teknik Resim Kurallarına Uygun Ölçülendirme\nYüzey İşleme Sembollerinin Yapısı ve Çeşitleri\nBoyut Toleransları\nToleranslar – İSO Alıştırmaları\nŞekil ve Konum Toleransları\nİmalatta Kroki Çiziminin Önemi\nKroki Çiziminde İşlem Sırası\nPerspektif Çeşitleri\nParalel Perspektif\nMerkezî Perspektif\nİmalat Resminde Bulunması Gereken Özellikler\nTeknik Resim Kurallarına Uygun Ölçülendirme 217 adını gösterir",
           "steps": "Teknik resim kurallarına göre çizilen iş parçasının ölçülendirme uygulamalarını yapmak. Teknik resim kurallarına göre çizilen iş parçası resmi üzerine uygun yüzey işleme işaretleri çizmek.",
           "skills": "SDB3.3",
           "values": "D12.1",
@@ -174,7 +185,7 @@
       "bookDate": "14.09.2026"
     },
     {
-      "name": "BİYO ENSTRÜMANTSYON ATÖLYESİ 10",
+      "name": "BÿYO ENSTRÜMANTSYON ATÖLYESÿ 10",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf10/biyomedikal.rar",
       "units": [
@@ -235,7 +246,7 @@
       "revision": 1
     },
     {
-      "name": "BİYOMEDİKAL TEKNİK RESİM 10",
+      "name": "BÿYOMEDÿKAL TEKNÿK RESÿM 10",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf10/biyomedikal.rar",
       "units": [
@@ -257,12 +268,10 @@
       "grade": "10",
       "schoolType": "MTAL",
       "year": "2026-2027",
-      "revision": 1,
-      "book": "/upload/dersmateryali/pdf/BİYOMEDİKAL TEKNİK RESİM 10 (Biyomedikal Cihaz Teknolojileri).pdf",
-      "bookDate": "14.09.2026"
+      "revision": 1
     },
     {
-      "name": "MESLEKİ FİZYOLOJİ VE TERMİNOLOJİ 10",
+      "name": "MESLEKÿ FÿZYOLOJÿ VE TERMÿNOLOJÿ 10",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf10/biyomedikal.rar",
       "units": [
@@ -296,12 +305,10 @@
       "grade": "10",
       "schoolType": "MTAL",
       "year": "2026-2027",
-      "revision": 1,
-      "book": "/upload/dersmateryali/pdf/MESLEKİ FİZYOLOJİ VE TERMİNOLOJİ 10 (Biyomedikal Cihaz Teknolojileri).pdf",
-      "bookDate": "14.09.2026"
+      "revision": 1
     },
     {
-      "name": "BİYO SİNYAL İZLEME VE TAKİP CİHAZLARI ATÖLYESİ 10",
+      "name": "BÿYO SÿNYAL ÿZLEME VE TAKÿP CÿHAZLARI ATÖLYESÿ 10",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf10/biyomedikal.rar",
       "units": [
@@ -440,7 +447,7 @@
       "revision": 1
     },
     {
-      "name": "ELEKTROFİZYOLOJİ CİHAZLARI 10",
+      "name": "ELEKTROFÿZYOLOJÿ CÿHAZLARI 10",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf10/biyomedikal.rar",
       "units": [
@@ -477,7 +484,7 @@
       "revision": 1
     },
     {
-      "name": "TEŞHİS TAKİP VE KAYIT CİHAZLARI 10",
+      "name": "TE₧HÿS TAKÿP VE KAYIT CÿHAZLARI 10",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf10/biyomedikal.rar",
       "units": [
@@ -629,7 +636,7 @@
       "revision": 1
     },
     {
-      "name": "BİLGİSAYAR DESTEKLİ UYGULAMAR 10",
+      "name": "BÿLGÿSAYAR DESTEKLÿ UYGULAMAR 10",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf10/biyomedikal.rar",
       "units": [
@@ -654,7 +661,7 @@
       "revision": 1
     },
     {
-      "name": "BİYOMALZEME VE BİYOMEKANİK 10",
+      "name": "BÿYOMALZEME VE BÿYOMEKANÿK 10",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf10/biyomedikal.rar",
       "units": [
@@ -697,7 +704,44 @@
       "revision": 1
     },
     {
-      "name": "BİYOMEDİKAL MESLEKİ İNGİLİZCE 10",
+      "name": "BÿYOMEDÿKAL MESLEKÿ PROJELER 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/biyomedikal.rar",
+      "units": [
+        {
+          "theme": "A. PROJE HAZIRLAMA TEKNİKLERİ",
+          "hours": "18",
+          "E": "Proje Konusunun Belirlenmesi\nProje Donanım Aşamaları\nProje Yazılım Aşamaları\nProje Dokümanlarının Hazırlanması\nProje Sunumu",
+          "D": "Dokümantasyon hazırlama kurallarına uygun olarak proje konusunu belirler.\nÖğrenci yeteneklerine göre proje konusunun tespit aşamaları açıklanır.\nOkul, çevre ve sanayi ihtiyaçlarına göre proje konusunun tespit aşamaları açıklanır.\nDokümantasyon hazırlama kurallarına uygun olarak proje donanım aşamalarını açıklar.\nProje seçiminin belirlenmesi açıklanır. Burada ilgili yapılacak projelerin kriterleri belirlenir.\nDoküman ve kaynak taranması işlemi açıklanır. Özellikle internetten bilgi alımında dikkat edilmesi gereken hususlar ele alınır.\nÖn rapor hazırlanması açıklanır. Burada araştırmalardan elde edilen ilk bilgilerin nasıl yazılacağı vurgulanır.\nProjenin yapılabilirlik kontrolü açıklanır.\nMalzeme ve cihaz listelerinin hazırlanması ve temin edilmesi açıklanır. Malzemelerin nasıl ve ne şekilde temin edilmesi gerektiği üzerinde vurgular yapılır.\nMalzeme ve cihazların sağlamlık kontrolleri açıklanır.\nProje devrelerinin çizim aşamaları açıklanır. Özellikle teknik resim kurallarına vurgular yapılır ve yazıların elle hazırlanması gerektiği belirtilir.\nProje devresinin tasarlanması ve uygulanması açıklanır. Bu işlemler birer yönergeler ile belirtilir.\nProje devresinin test edilmesi açıklanır. Hangi eleman hangi ölçü aleti ile test edileceği vurgulanır.\nProje maketinin hazırlanması açıklanır. Hangi maketin hangi uygulamalar için gerektiği bahsedilir\nProjenin mekanik yapısının oluşturulması açıklanır.\nProjenin montajı ve tamamlanması açıklanır. Hangi şart ve sürelerde nasıl yapılması gerektiği ve nasıl teslim edileceği gibi hususlar yönergeler ile belirtilir.\nDokümantasyon hazırlama kurallarına uygun olarak proje yazılım aşamalarını açıklar.\nYazılım programlama dilinin seçimi açıklanır. Özellikle öğrenilen programlama diline vurgu yapılır."
+        },
+        {
+          "theme": "B. TEMEL BİYOMEDİKALPROJELER",
+          "hours": "27",
+          "E": "Elektrik- Elektronik Temelli Biyomedikal Ölçüm ve Algılama Projeleri\nMikrodenetleyici Temelli Biyomedikal Ölçüm ve Algılama Projeleri\nElektropnömatik Temelli Biyomedikal Ölçüm ve Algılama Projeleri\nElektrohidrolik Temelli",
+          "D": "Dokümantasyon ve proje hazırlama kurallarına uygun olarak elektrik\nelektronik temelli biyomedikal ölçüm ve algılama projelerini belirlenen sürede yapar.\nKurulacak devre ve özellikleri belirlenir ve kullanılacak elektronik eleman özellikleri açıklanır.\nYapılacak biyomedikal projelerin proje"
+        },
+        {
+          "theme": "D. İLERİ BİYOMEDİKAL PROJELER",
+          "hours": "36",
+          "E": "Temel Biyomedikal Ölçüm Ve Algılama Projelererini Tasarım ve Simülasyon Programları İle Gerçekleştirme\nAnatomi ve Fizyoloji Temelli İnsan Vücudu Modelleme Projeleri\nBiyomedikal Enstrümantasyon Sistemleri Projeleri\nHastane Ortamı Çalışma Dinamiği Projeleri",
+          "D": "Dokümantasyon ve proje hazırlama kurallarına uygun olarak biyomedikal ölçüm ve algılama projelererini tasarım ve simülasyon programları ile gerçekleştirme projelerini belirlenen sürede yapar.\nKullanılacak tasarım ve simülasyon programının özellikleri açıklanır.\nSeçilen program ile yapılan çeşitli simülasyon projeleri açıklanır.\nDokümantasyon ve proje hazırlama kurallarına uygun olarak anatomi ve fizyoloji temelli insan vücudu modelleme projelerini belirlenen sürede yapar.\nİnsan vücudu anatomik ve fizyolojik yapısı açıklanır."
+        },
+        {
+          "theme": "E. UYGULAMA PROJELERİ",
+          "hours": "27",
+          "E": "Uygulama Projesi\n1\nUygulama Projesi\n2\nAraştırma Projesi ve Sunumu\nUygulama Sınavı\n2",
+          "D": "Dokümantasyon ve proje hazırlama kurallarına uygun olarak araştırılarak tasarlanan uygulama projesi-1’i belirlenen sürede yapar.\nUygulama projesinin özellikleri ve talimatları açıklanır. Özellikle hangi kurallara dikkat edilmesi gerektiği ve projede izlemesi gereken adımlar açıklanır.\nUygulama projesinin araştırılması ve hazırlanması açıklanır. Projede izlenmesi gereken adımlar listelenir.\nUygulama projesinin uygulama aşamaları listelenir. Her bir listede yapılacaklar vurgulanır.\nUygulama dosyasının hazırlanması ve teslimi açıklanır. Okul ve sınıf şartları gözetilerek uygulama ve dosyasında olması gereken temel bilgiler bahsedilir.\nÇeşitli uygulama projeleri açıklanır. Bu projeler; elektronik devreler, güvenlik devreleri, haberleşme devreleri, mikrodenetleyici devreleri, kodlama ve programlama devreleri ile robotik devreler ile ilgili proje isimleri seçilir.\nDokümantasyon ve proje hazırlama kurallarına uygun olarak araştırılarak tasarlanan uygulama projesi-2’yi belirlenen sürede yapar.\nUygulama projesinin özellikleri ve"
+        }
+      ],
+      "hash": "a4fdcd5c0675a01abbb4759bd4c537fae8fdc04735ed39f757f3eedfb0b1dc96",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "BÿYOMEDÿKAL MESLEKÿ ÿNGÿLÿZCE 10",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf10/biyomedikal.rar",
       "units": [
@@ -740,44 +784,7 @@
       "revision": 1
     },
     {
-      "name": "BİYOMEDİKAL MESLEKİ PROJELER 10",
-      "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf10/biyomedikal.rar",
-      "units": [
-        {
-          "theme": "A. PROJE HAZIRLAMA TEKNİKLERİ",
-          "hours": "18",
-          "E": "Proje Konusunun Belirlenmesi\nProje Donanım Aşamaları\nProje Yazılım Aşamaları\nProje Dokümanlarının Hazırlanması\nProje Sunumu",
-          "D": "Dokümantasyon hazırlama kurallarına uygun olarak proje konusunu belirler.\nÖğrenci yeteneklerine göre proje konusunun tespit aşamaları açıklanır.\nOkul, çevre ve sanayi ihtiyaçlarına göre proje konusunun tespit aşamaları açıklanır.\nDokümantasyon hazırlama kurallarına uygun olarak proje donanım aşamalarını açıklar.\nProje seçiminin belirlenmesi açıklanır. Burada ilgili yapılacak projelerin kriterleri belirlenir.\nDoküman ve kaynak taranması işlemi açıklanır. Özellikle internetten bilgi alımında dikkat edilmesi gereken hususlar ele alınır.\nÖn rapor hazırlanması açıklanır. Burada araştırmalardan elde edilen ilk bilgilerin nasıl yazılacağı vurgulanır.\nProjenin yapılabilirlik kontrolü açıklanır.\nMalzeme ve cihaz listelerinin hazırlanması ve temin edilmesi açıklanır. Malzemelerin nasıl ve ne şekilde temin edilmesi gerektiği üzerinde vurgular yapılır.\nMalzeme ve cihazların sağlamlık kontrolleri açıklanır.\nProje devrelerinin çizim aşamaları açıklanır. Özellikle teknik resim kurallarına vurgular yapılır ve yazıların elle hazırlanması gerektiği belirtilir.\nProje devresinin tasarlanması ve uygulanması açıklanır. Bu işlemler birer yönergeler ile belirtilir.\nProje devresinin test edilmesi açıklanır. Hangi eleman hangi ölçü aleti ile test edileceği vurgulanır.\nProje maketinin hazırlanması açıklanır. Hangi maketin hangi uygulamalar için gerektiği bahsedilir\nProjenin mekanik yapısının oluşturulması açıklanır.\nProjenin montajı ve tamamlanması açıklanır. Hangi şart ve sürelerde nasıl yapılması gerektiği ve nasıl teslim edileceği gibi hususlar yönergeler ile belirtilir.\nDokümantasyon hazırlama kurallarına uygun olarak proje yazılım aşamalarını açıklar.\nYazılım programlama dilinin seçimi açıklanır. Özellikle öğrenilen programlama diline vurgu yapılır."
-        },
-        {
-          "theme": "B. TEMEL BİYOMEDİKALPROJELER",
-          "hours": "27",
-          "E": "Elektrik- Elektronik Temelli Biyomedikal Ölçüm ve Algılama Projeleri\nMikrodenetleyici Temelli Biyomedikal Ölçüm ve Algılama Projeleri\nElektropnömatik Temelli Biyomedikal Ölçüm ve Algılama Projeleri\nElektrohidrolik Temelli",
-          "D": "Dokümantasyon ve proje hazırlama kurallarına uygun olarak elektrik\nelektronik temelli biyomedikal ölçüm ve algılama projelerini belirlenen sürede yapar.\nKurulacak devre ve özellikleri belirlenir ve kullanılacak elektronik eleman özellikleri açıklanır.\nYapılacak biyomedikal projelerin proje"
-        },
-        {
-          "theme": "D. İLERİ BİYOMEDİKAL PROJELER",
-          "hours": "36",
-          "E": "Temel Biyomedikal Ölçüm Ve Algılama Projelererini Tasarım ve Simülasyon Programları İle Gerçekleştirme\nAnatomi ve Fizyoloji Temelli İnsan Vücudu Modelleme Projeleri\nBiyomedikal Enstrümantasyon Sistemleri Projeleri\nHastane Ortamı Çalışma Dinamiği Projeleri",
-          "D": "Dokümantasyon ve proje hazırlama kurallarına uygun olarak biyomedikal ölçüm ve algılama projelererini tasarım ve simülasyon programları ile gerçekleştirme projelerini belirlenen sürede yapar.\nKullanılacak tasarım ve simülasyon programının özellikleri açıklanır.\nSeçilen program ile yapılan çeşitli simülasyon projeleri açıklanır.\nDokümantasyon ve proje hazırlama kurallarına uygun olarak anatomi ve fizyoloji temelli insan vücudu modelleme projelerini belirlenen sürede yapar.\nİnsan vücudu anatomik ve fizyolojik yapısı açıklanır."
-        },
-        {
-          "theme": "E. UYGULAMA PROJELERİ",
-          "hours": "27",
-          "E": "Uygulama Projesi\n1\nUygulama Projesi\n2\nAraştırma Projesi ve Sunumu\nUygulama Sınavı\n2",
-          "D": "Dokümantasyon ve proje hazırlama kurallarına uygun olarak araştırılarak tasarlanan uygulama projesi-1’i belirlenen sürede yapar.\nUygulama projesinin özellikleri ve talimatları açıklanır. Özellikle hangi kurallara dikkat edilmesi gerektiği ve projede izlemesi gereken adımlar açıklanır.\nUygulama projesinin araştırılması ve hazırlanması açıklanır. Projede izlenmesi gereken adımlar listelenir.\nUygulama projesinin uygulama aşamaları listelenir. Her bir listede yapılacaklar vurgulanır.\nUygulama dosyasının hazırlanması ve teslimi açıklanır. Okul ve sınıf şartları gözetilerek uygulama ve dosyasında olması gereken temel bilgiler bahsedilir.\nÇeşitli uygulama projeleri açıklanır. Bu projeler; elektronik devreler, güvenlik devreleri, haberleşme devreleri, mikrodenetleyici devreleri, kodlama ve programlama devreleri ile robotik devreler ile ilgili proje isimleri seçilir.\nDokümantasyon ve proje hazırlama kurallarına uygun olarak araştırılarak tasarlanan uygulama projesi-2’yi belirlenen sürede yapar.\nUygulama projesinin özellikleri ve"
-        }
-      ],
-      "hash": "a4fdcd5c0675a01abbb4759bd4c537fae8fdc04735ed39f757f3eedfb0b1dc96",
-      "formDate": "10.07.2025",
-      "grade": "10",
-      "schoolType": "MTAL",
-      "year": "2026-2027",
-      "revision": 1
-    },
-    {
-      "name": "BİYOMEDİKAL SİSTEMLERDE HİDROLİK PNÖMATİK 10",
+      "name": "BÿYOMEDÿKAL SÿSTEMLERDE HÿDROLÿK PNÖMATÿK 10",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf10/biyomedikal.rar",
       "units": [
@@ -808,7 +815,7 @@
       "revision": 1
     },
     {
-      "name": "FİZYOLOJİK SİNYAL İZLEYİCİLER 10",
+      "name": "FÿZYOLOJÿK SÿNYAL ÿZLEYÿCÿLER 10",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf10/biyomedikal.rar",
       "units": [
@@ -845,7 +852,7 @@
       "revision": 1
     },
     {
-      "name": "NÜKLEER TIP CİHAZLARI 10",
+      "name": "NÜKLEER TIP CÿHAZLARI 10",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf10/biyomedikal.rar",
       "units": [
@@ -906,7 +913,7 @@
       "revision": 1
     },
     {
-      "name": "OTOANALİZÖRLER 10",
+      "name": "OTOANALÿZÖRLER 10",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf10/biyomedikal.rar",
       "units": [
@@ -961,7 +968,7 @@
       "revision": 1
     },
     {
-      "name": "ROBİTİK VE KODLAMA 10",
+      "name": "ROBÿTÿK VE KODLAMA 10",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf10/biyomedikal.rar",
       "units": [
@@ -992,7 +999,7 @@
       "revision": 1
     },
     {
-      "name": "TIBBİ TEKNOLOJİ ORGANİZASYONU 10",
+      "name": "TIBBÿ TEKNOLOJÿ ORGANÿZASYONU 10",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf10/biyomedikal.rar",
       "units": [
@@ -1017,7 +1024,7 @@
       "revision": 1
     },
     {
-      "name": "ÖZEL TEDAVİ CİHAZLARI 10",
+      "name": "ÖZEL TEDAVÿ CÿHAZLARI 10",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf10/biyomedikal.rar",
       "units": [
@@ -1066,7 +1073,7 @@
       "revision": 1
     },
     {
-      "name": "KLİNİK GÖRÜNTÜLEME CİHAZLARI 10",
+      "name": "KLÿNÿK GÖRÜNTÜLEME CÿHAZLARI 10",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf10/biyomedikal.rar",
       "units": [
@@ -1133,7 +1140,7 @@
       "revision": 1
     },
     {
-      "name": "RADYOLOJİ CİHAZLARI ATÖLYESİ 10",
+      "name": "RADYOLOJÿ CÿHAZLARI ATÖLYESÿ 10",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf10/biyomedikal.rar",
       "units": [
@@ -1308,7 +1315,7 @@
       "revision": 1
     },
     {
-      "name": "X-IŞINLI GÖRÜNTÜLEYİCİLER 10",
+      "name": "X-I₧INLI GÖRÜNTÜLEYÿCÿLER 10",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf10/biyomedikal.rar",
       "units": [
@@ -1375,7 +1382,7 @@
       "revision": 1
     },
     {
-      "name": "ANALİZ VE LABORATUVAR CİHAZLARI 10",
+      "name": "ANALÿZ VE LABORATUVAR CÿHAZLARI 10",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf10/biyomedikal.rar",
       "units": [
@@ -1448,7 +1455,7 @@
       "revision": 1
     },
     {
-      "name": "KLİNİK LABORATUVAR CİHAZLARI 10",
+      "name": "KLÿNÿK LABORATUVAR CÿHAZLARI 10",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf10/biyomedikal.rar",
       "units": [
@@ -1533,7 +1540,7 @@
       "revision": 1
     },
     {
-      "name": "LABORATUVAR DESTEK CİHAZLARI 10",
+      "name": "LABORATUVAR DESTEK CÿHAZLARI 10",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf10/biyomedikal.rar",
       "units": [
@@ -1606,7 +1613,7 @@
       "revision": 1
     },
     {
-      "name": "ACİL SERVİS VE DESTEK TEDAVİ CİHAZLARI 10",
+      "name": "ACÿL SERVÿS VE DESTEK TEDAVÿ CÿHAZLARI 10",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf10/biyomedikal.rar",
       "units": [
@@ -1655,7 +1662,7 @@
       "revision": 1
     },
     {
-      "name": "AMELİYATHANE VE YOĞUN BAKIM CİHAZLARI 10",
+      "name": "AMELÿYATHANE VE YOªUN BAKIM CÿHAZLARI 10",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf10/biyomedikal.rar",
       "units": [
@@ -1722,7 +1729,7 @@
       "revision": 1
     },
     {
-      "name": "YAŞAM DESTEK CİHAZLARI ATÖLYESİ 10",
+      "name": "YA₧AM DESTEK CÿHAZLARI ATÖLYESÿ 10",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf10/biyomedikal.rar",
       "units": [
@@ -1825,7 +1832,7 @@
       "revision": 1
     },
     {
-      "name": "BİYO ÖLÇME ATÖLYESİ 10",
+      "name": "BÿYO ÖLÇME ATÖLYESÿ 10",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf10/biyomedikal.rar",
       "units": [
@@ -1856,7 +1863,7 @@
       "revision": 1
     },
     {
-      "name": "BİYO SİNYAL İZLEME VE TAKİP CİHAZLARI ATÖLYESİ 11 DBF",
+      "name": "BİYO SİNYAL İZLEME VE TAKİP CİHAZLARI ATÖLYESİ 11 DBF",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf11/biyomedikal.rar",
       "units": [

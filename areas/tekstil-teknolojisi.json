@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 1,
+  "version": 2,
   "area": "Tekstil Teknolojisi",
   "courses": [
     {
@@ -11,107 +11,119 @@
         {
           "theme": "Temel El Aletleri",
           "hours": "10",
-          "D": "Temel el aletlerini kullanabilme",
-          "E": "Kontrol ve Vida Sıkma Aletleri Uzunluk Ölçümü Çap Ölçümü Bakım Anahtarları Diğer Ekipmanlar",
+          "D": "Temel el aletlerini kullanabilme\nTemel el aletlerini kullanabilme\nTemel el aletlerini kullanabilme\nTemel el aletlerini kullanabilme\nTemel el aletlerini kullanabilme",
+          "E": "Kontrol ve Vida Sıkma Aletleri\nUzunluk Ölçümü\nÇap Ölçümü\nBakım Anahtarları\nDiğer Ekipman",
           "steps": "Düz ve yıldız tornavida kullanarak farklı vida türlerinde sökme - takma işlemi yapmak Şerit ve katlanabilir metre ile verilen nesnelerin uzunluklarını ölçmek Aynı nesne üzerinde yapılan ölçümleri karşılaştırıp tablo hazırlamak Kumpas kullanarak farklı materyallerin çap ölçümlerini yapmak El aletlerini kullanım amaçlarına göre sınıflandırmak",
-          "values": "D3.2, D18.2"
+          "values": "D3.2, D18.2",
+          "weights": "4,2,1,3,3"
         },
         {
           "theme": "İplikçilik",
           "hours": "18",
-          "D": "İplikçiliği açıklayabilme",
-          "E": "İplikçiliğin Temel Kavramları İplik Makineleri",
+          "D": "İplikçiliği açıklayabilme\nİplikçiliği açıklayabilme\nİplikçiliği açıklayabilme\nİplikçiliği açıklayabilme\nİplikçiliği açıklayabilme\nİplikçiliği açıklayabilme\nİplikçiliği açıklayabilme\nİplikçiliği açıklayabilme\nİplikçiliği açıklayabilme\nİplikçiliği açıklayabilme",
+          "E": "Lif, Elyaf ve İplik\nİplikçilik ve Çeşitleri\nİplik Bükümü ve Yönleri\nİplik Makineleri – Harman Hallaç Makinesinin Amacı ve Görevleri\nİplik Makineleri – Tarak Makinesinin Görevleri\nİplik Makineleri – Cer Makinesinin Görevleri\nİplik Makineleri – Fitil Makinesinin Görevleri\nRing İplik Makinesinin Görevleri\nİplik Makineleri – Açık Uç Makinesinin Görevleri\nİplik Makineleri – Bobin Makinesinin Görevleri",
           "steps": "Doğal, yapay ve geri dönüşüm liflerini özelliklerine göre sınıflandırmak Lif-iplik türlerini eşleştirme ve sınıflandırma tablosu yapmak İplik üretiminde kullanılan temel makinelerin işleyişini sınıfa sunmak",
-          "skills": "SDB2.1, SDB2.2"
+          "skills": "SDB2.1, SDB2.2",
+          "weights": "2,8,2,2,2,2,1,1,2,2"
         },
         {
           "theme": "İplik Numaralandırma Sistemleri",
           "hours": "16",
-          "D": "İplik numa- ralandırma sistemlerine göre numara tespiti yapa- bilme",
-          "E": "İplik Numaralandırma Ölçü Birimleri İplik Uzunluk Numaralandırma Sistemleri İplik Ağırlık Numara- landırma Sistemleri Şerit, Fitil, İplik Numara Tespiti",
+          "D": "İplik numa- ralandırma sistemlerine göre numara tespiti yapa- bilme\nİplik numa- ralandırma sistemlerine göre numara tespiti yapa- bilme\nİplik numa- ralandırma sistemlerine göre numara tespiti yapa- bilme\nİplik numa- ralandırma sistemlerine göre numara tespiti yapa- bilme\nİplik numa- ralandırma sistemlerine göre numara tespiti yapa- bilme\nİplik numa- ralandırma sistemlerine göre numara tespiti yapa- bilme\nİplik numa- ralandırma sistemlerine göre numara tespiti yapa- bilme\nİplik numa- ralandırma sistemlerine göre numara tespiti yapa- bilme",
+          "E": "Uzunluk ve Ağırlık Ölçü Birimleri\nİplik Numaralandırmada Kullanılan Ölçü Aletleri\nNumara Metrik Sistem\nNumara İngiliz Sistemi\nDenye Numaralandırma Sistemi\nTex Numaralandırma Sistemi\nŞerit, Fitil ve İplik Numunesi Alma İşlemi\nNumaralandırma Sistemlerinde Şerit, Fitil ve İplik Numara Hesapları",
           "steps": "Numara metrik ve numara İngiliz sistemlerinde iplik numarası tespiti yapmak Teks ve denye sistemlerinde iplik numarası tespiti yapmak",
-          "skills": "SDB2.2"
+          "skills": "SDB2.2",
+          "weights": "6,2,2,3,1,5,2,2"
         },
         {
           "theme": "Ana Örgü Çeşitleri",
           "hours": "24",
-          "D": "Ana örgü çeşitlerini çizebilme",
-          "E": "Bezayağı Örgüsü Dimi Örgüsü Saten Örgüsü",
+          "D": "Ana örgü çeşitlerini çizebilme\nAna örgü çeşitlerini çizebilme\nAna örgü çeşitlerini çizebilme\nAna örgü çeşitlerini çizebilme\nAna örgü çeşitlerini çizebilme\nAna örgü çeşitlerini çizebilme\nAna örgü çeşitlerini çizebilme\nAna örgü çeşitlerini çizebilme\nAna örgü çeşitlerini çizebilme\nAna örgü çeşitlerini çizebilme\nAna örgü çeşitlerini çizebilme\nAna örgü çeşitlerini çizebilme",
+          "E": "Bezayağı Örgüsü – Dokuma Örgüsü\nBezayağı Örgüsü – Örgü Raporu / Desen Kâğıdı\nBezayağı Örgüsü – Dokuma Örgülerini Sınıflandırma\nBezayağı Örgüsü Özellikleri ve Kullanım Alanları\nBezayağı Örgüsü – Tahar Planı\nBezayağı Örgüsü – Armür Planı / Çözgü ve Atkı Kesitlerinin Çizimi\nBezayağı Örgüsü – Renkli İpliklerin Örgülere Etkisi\nDimi Örgüsünün Özellikleri ve Kullanım Alanları / Dimi Örgüsünün Çizimi\nDimi Örgülerin Tahar ve Armür Planlarının Çizimi\nDimi Örgülerin Çözgü ve Atkı Kesitlerinin Çizimi\nSaten Örgüsünün Çizimi\nSaten Örgülerin Tahar ve Armür Planlarının Çizimi",
           "steps": "Bezayağı, dimi ve saten örgülerinin çizim adımlarını izleyerek örgü çizimlerini yapmak Bezayağı, dimi ve saten örgülerine ait tahar ve armür planlarını çizmek Bezayağı, dimi ve saten örgülerinin atkı ve çözgü kesitlerini oluşturmak Bezayağı, dimi ve saten örgülerini teknik özellikleri açısından karşılaştırmak",
           "values": "D3.2",
-          "literacy": "OB1"
+          "literacy": "OB1",
+          "weights": "1,3,3,2,1,3,5,8,2,6,7,7"
         },
         {
           "theme": "Numune Kumaş Dokuma",
           "hours": "36",
-          "D": "Numune kumaş dokuyabilme",
-          "E": "Numune Dokuma Tezgâhını/Makinesi Numune Dokuma Tezgâhında/ Makinesinde Kumaş Dokuma",
+          "D": "Numune kumaş dokuyabilme\nNumune kumaş dokuyabilme\nNumune kumaş dokuyabilme\nNumune kumaş dokuyabilme\nNumune kumaş dokuyabilme\nNumune kumaş dokuyabilme\nNumune kumaş dokuyabilme\nNumune kumaş dokuyabilme",
+          "E": "Numune Dokuma Tezgâhının-Makinesinin Parçaları ve Görevleri\nDokuma Düğümünün Önemi ve Çeşitleri\nÇözgü Hazırlama\nÇözgüyü Tezgâh-Makine Üzerine Alma\nGücü Taharı Yapma\nTarak Taharı Yapma\nTahar İşleminde Dikkat Edilecek Hususlar\nNumune Kumaş Dokuma Uygulama Basamakları",
           "steps": "Dokuma düğümlerini uygulamak Hazırlanan çözgüyü tezgâha almak Tahar planına uygun olarak çözgü ipliklerini gücü telleri ve tarak dişlerinden geçirmek Ağızlık açma, atkı atma ve tefeleme işlemlerini uygulamak Numune kumaş dokuma uygulaması yapmak Dokunan numune kumaşı sergilemek",
           "skills": "SDB2.1, SDB2.2",
           "values": "D3.2, D16.3, D18.2",
-          "literacy": "OB1"
+          "literacy": "OB1",
+          "weights": "4,6,3,1,2,1,3,3"
         },
         {
           "theme": "Temel Örme Sistemlerine Göre Örme Kumaşlar",
           "hours": "16",
-          "D": "Temel örme sistemlerine göre örme kumaşlarını açıklayabilme",
-          "E": "Örme Sistemleri Örücü Elemanlar Örme Kumaşın Özellikleri",
+          "D": "Temel örme sistemlerine göre örme kumaşlarını açıklayabilme\nTemel örme sistemlerine göre örme kumaşlarını açıklayabilme\nTemel örme sistemlerine göre örme kumaşlarını açıklayabilme\nTemel örme sistemlerine göre örme kumaşlarını açıklayabilme\nTemel örme sistemlerine göre örme kumaşlarını açıklayabilme\nTemel örme sistemlerine göre örme kumaşlarını açıklayabilme\nTemel örme sistemlerine göre örme kumaşlarını açıklayabilme\nTemel örme sistemlerine göre örme kumaşlarını açıklayabilme",
+          "E": "Örme Sistemlerinin Sınıflandırılması\nÖrme Sistemleri – Makine İnceliği\nÖrme Sistemleri – Makine Genişliği\nÖrücü Elemanlar ve Görevleri\nÖrücü Elemanlar – Temel Örgü Elemanları\nÖrme ve Dokuma Kumaşların Özellikleri ile Doku Farkları\nDüz Örme Kumaşların Genel Özellikleri ve Kullanım Alanları\nYuvarlak Örme Kumaşların Genel Özellikleri ve Kullanım Alanları",
           "steps": "Örme makinelerinde makine inceliğini teknik özellikleri açısından karşılaştırmak Örme makinelerinde kullanılan örücü elemanları (iğne, platin vb.) ayırt etmek Örmecilikteki temel örgü hareketlerini ayırt etmek Düz ve yuvarlak örme kumaşları karşılaştırmak",
-          "skills": "SDB2.1"
+          "skills": "SDB2.1",
+          "weights": "1,1,2,4,4,4,1,1"
         },
         {
           "theme": "El Örme",
           "hours": "32",
-          "D": "El örme yapabilme",
-          "E": "Düz El Örme Makinesi Düz El Örme Kumaş Üretimi Yuvarlak El Örme Makinesi Yuvarlak El Örme Kumaş Üretimi",
+          "D": "El örme yapabilme\nEl örme yapabilme\nEl örme yapabilme\nEl örme yapabilme\nEl örme yapabilme\nEl örme yapabilme\nEl örme yapabilme\nEl örme yapabilme\nEl örme yapabilme\nEl örme yapabilme\nEl örme yapabilme\nEl örme yapabilme",
+          "E": "Düz El Örme Makinesinin Özellikleri\nDüz El Örme Makinelerinin Kısımları ve Çalışma Prensipleri\nDüz El Örme Makinelerinde Üretilen Temel Örgü Yapıları ve Özellikleri\nDüz El Örme Makinesinde Üretime Hazırlık\nDüz El Örme Makinesinde Örgü Başlangıcı\nDüz El Örme Makinesinde Örgü Yapımı\nYuvarlak El Örme Makinesinin Özellikleri ve Çeşitleri\nYuvarlak El Örme Makinelerinin Kısımları ve Çalışma Prensipleri\nYuvarlak El Örme Makinesinde Örgü Yapıları ve Özellikleri\nYuvarlak El Örme Makinesinde Üretime Hazırlık\nYuvarlak El Örme Makinesinde Örgü Başlangıcı\nYuvarlak El Örme Makinesinde Örgü Yapımı",
           "steps": "Düz el örme makinelerinde üretilen temel örgü yapılarını ayırt etmek Düz el örme makinesinin kısımlarını ve görevlerini ayırt etmek Düz el örme makinesinde kumaş üretimi yapmak Yuvarlak el örme makinesinin kısımlarını ve görevlerini ayırt etmek Yuvarlak el örme makinesinde kumaş üretimi yapmak",
           "skills": "SDB2.1, SDB2.2",
-          "values": "D16.3, D18.2"
+          "values": "D16.3, D18.2",
+          "weights": "1,4,3,2,4,2,1,1,1,1,1,1"
         },
         {
           "theme": "Dokusuz Yüzeyler",
           "hours": "16",
-          "D": "Dokusuz yüzeyleri açıklayabilme",
-          "E": "Dokusuz Yüzeylerin Temel Özellikleri Dokusuz Yüzeyleri Elde Etme Yöntemleri",
+          "D": "Dokusuz yüzeyleri açıklayabilme\nDokusuz yüzeyleri açıklayabilme\nDokusuz yüzeyleri açıklayabilme\nDokusuz yüzeyleri açıklayabilme",
+          "E": "Dokusuz Yüzeyler Endüstrisinde Kullanılan Lifler\nDokusuz Yüzeylerin Dokuma ve Örme Yüzeylerle Karşılaştırılması\nDokusuz Yüzeylerin Kullanım Alanları\nDokusuz Yüzeyler ve Sürdürülebilir Üretim",
           "steps": "Lif türleri ile dokusuz yüzeylerin kullanım alanlarını eşleştirmek Dokusuz yüzeylerin üretim yöntemleri ve kullanım alanlarını içeren sınıflandırma tablosu oluşturmak",
           "skills": "SDB2.1",
           "values": "D18.3",
-          "literacy": "OB1"
+          "literacy": "OB1",
+          "weights": "3,5,5,5"
         },
         {
           "theme": "Boyama Laboratuvarı Araç Gereci",
           "hours": "16",
-          "D": "Boyama laboratuvarı araç gerecini kullanabilme",
-          "E": "Kütle Ölçümü Hacim Ölçümü Kütle Hesabı Hacim Hesabı",
+          "D": "Boyama laboratuvarı araç gerecini kullanabilme\nBoyama laboratuvarı araç gerecini kullanabilme\nBoyama laboratuvarı araç gerecini kullanabilme\nBoyama laboratuvarı araç gerecini kullanabilme\nBoyama laboratuvarı araç gerecini kullanabilme\nBoyama laboratuvarı araç gerecini kullanabilme\nBoyama laboratuvarı araç gerecini kullanabilme\nBoyama laboratuvarı araç gerecini kullanabilme\nBoyama laboratuvarı araç gerecini kullanabilme\nBoyama laboratuvarı araç gerecini kullanabilme\nBoyama laboratuvarı araç gerecini kullanabilme",
+          "E": "Kütle Ölçümü – Tartım İçin Gerekli Malzemeler\nKütle Ölçümü – Gerekli Miktarlardaki Kimyasal Maddelerin Tartımı\nKütle Ölçümü – Tartım Araç Gerecinin Temizliği\nHacim Ölçümü Araç Gereci\nHacim Ölçümü – Pipetlemenin Amacı ve Pipet Çeşitleri\nHacim Ölçümü – Pipetleme İşlemi\nHacim Ölçümü – Pipet Temizliği\nKatıların Kütle Hesabı\nKatıların Kütle Hesabı Uygulanması\nSıvıların Hacim Hesabı\nSıvıların Hacim Hesabı Uygulaması",
           "steps": "Hassas ve elektronik terazilerle belirlenen miktarlardaki kimyasal maddeleri tartmak Manuel pipetleme işlemini uygulamak Otomatik pipet kullanarak uygulama yapmak Katı maddelerin kütle hesaplamalarını yapmak Sıvı maddelerin hacim hesaplamalarını yapmak Ölçüm işlemleri sonrasında kullanılan araç ve gereci uygun şekilde temizlemek",
-          "values": "D3.2, D16.3, D18.2"
+          "values": "D3.2, D16.3, D18.2",
+          "weights": "2,3,2,4,2,1,3,3,2,2,2"
         },
         {
           "theme": "Temel Boyama",
           "hours": "36",
-          "D": "Temel boyama uygulamalarını yapabilme",
-          "E": "Ön Terbiye İşlemleri Tekstil Mamulünü Boyama",
+          "D": "Temel boyama uygulamalarını yapabilme\nTemel boyama uygulamalarını yapabilme\nTemel boyama uygulamalarını yapabilme\nTemel boyama uygulamalarını yapabilme",
+          "E": "Tekstil Mamulünü Boyama – Boyar Madde ve Çeşitleri\nTekstil Mamulünü Boyama – Boyama Reçete Hesabı\nTekstil Mamulünü Boyama – Pamuklu Mamulü Boyama İşlemi\nTekstil Mamulünü Boyama – Batik Boyama İşlemi",
           "steps": "Ön terbiye işlemlerini lif türlerine göre sınıflandırmak Selüloz esaslı mamule ağartma işlemi yapmak Verilen mamul ağırlığına göre boyama reçetesi bileşenlerini hesaplamak Pamuklu mamulün boyama işlemini adım adım gerçekleştirmek Pamuklu kumaş üzerine batik boyama uygulaması yapmak Yapılan boyama ve batik ürünlerini sergilemek",
           "skills": "SDB2.1",
-          "values": "D3.2, D16.3"
+          "values": "D3.2, D16.3",
+          "weights": "1,1,7,7"
         },
         {
           "theme": "Temel Baskı",
           "hours": "36",
-          "D": "Temel baskı uygulamalarını yapabilme",
-          "E": "Desen Çizimi Baskı İşlemi",
+          "D": "Temel baskı uygulamalarını yapabilme\nTemel baskı uygulamalarını yapabilme\nTemel baskı uygulamalarını yapabilme\nTemel baskı uygulamalarını yapabilme\nTemel baskı uygulamalarını yapabilme\nTemel baskı uygulamalarını yapabilme\nTemel baskı uygulamalarını yapabilme\nTemel baskı uygulamalarını yapabilme",
+          "E": "Baskı Deseni ve Kullanım Alanları\nDesen Hazırlamada Süsleme Unsurları\nDeseni Kâğıda Çizme ve Renklendirme Yöntemleri\nBaskı Teknikleri ve Özellikleri\nPigment Baskı Patını Hazırlama Adımları\nBaskının Yapılışı\nHazır Şablonla Baskı İşlemi\nBaskı Ard İşlemi",
           "steps": "Seçilen bir temaya uygun deseni kâğıda çizmek Çizilen deseni uygun teknikle renklendirmek Pigment baskı patını reçeteye uygun şekilde hazırlamak Hazır şablon kullanarak baskı işlemini uygulamak Hazırlanan baskı numunelerini sergilemek",
           "skills": "SDB2.1",
           "values": "D16.3, D18.2",
-          "literacy": "OB1"
+          "literacy": "OB1",
+          "weights": "2,3,6,4,2,2,2,2"
         },
         {
           "theme": "Temel Bitim İşlemleri",
           "hours": "32",
-          "D": "Temel bitim işlemlerini yapabilme",
-          "E": "Mekanik Apre İşlemleri Kimyasal Apre İşlemleri",
+          "D": "Temel bitim işlemlerini yapabilme\nTemel bitim işlemlerini yapabilme",
+          "E": "Mekanik Apre İşlemleri\nKimyasal Apre İşlemleri",
           "steps": "Selüloz esaslı kumaşlarda mekanik apre uygulamasını (örn. sanforize) yapmak Selüloz esaslı kumaşlar üzerinde kimyasal apre uygulamasını (örn. yumuşaklık apre) yapmak",
-          "values": "D3.4, D16.3, D18.2"
+          "values": "D3.4, D16.3, D18.2",
+          "weights": "7,7"
         }
       ],
       "hash": "766c76a15d264b958857a00a3ab5eda317951024dd4805b757f132f9ea164969",
@@ -302,8 +314,8 @@
         {
           "theme": "İplik üretim makineleri",
           "hours": "27",
-          "E": "Fitil makinesi\nRing iplik makinesi\nOpen-end makinesi\nBobin makinesi",
-          "D": "Fitil makinesine cer şeritleri besleyerek fitil üretir.\nRing iplik makinesine fitil besleyerek istenilen numarada iplik üretir.\nAçık Uç (Open–End) makinesine şerit besleyerek istenilen numarada iplik üretir.\nRing iplik makinesinden elde edilen kopsları bobin haline getirir."
+          "E": "Fitil makinesi – Fitil yapmanın amacı açıklatılır – Fitil makinesinin görevleri tanımlattırılır\nFitil makinesi – Fitil makinesinin çalışma prensibi açıklatılır – Fitil makinesinin teknolojik şeması çizdirilir\nRing iplik makinesi – Ring iplik yapmanın amacı açıklatılır – Ring iplik makinesinin görevleri tanımlattırılır\nRing iplik makinesinin çalışma prensibi açıklatılır – Ring iplik makinesinin teknolojik şeması çizdirilir\nAçık Uç (Open-end) iplik yapmanın amacı açıklatılır – Açık Uç (Open-end) iplik makinesinin görevleri tanımlattırılır\nAçık Uç (Open-end) iplik makinesinin çalışma prensibi açıklatılır – Açık Uç (Open-end) iplik makinesinin teknolojik ş\nBobin makinesi – Bobinli iplik yapmanın amacı açıklatılır – Bobin makinesinin görevleri tanımlattırılır\nBobin makinesi – Bobin makinesinin çalışma prensibi açıklatılır – Bobin makinesinin teknolojik şeması çizdirilir",
+          "D": "Fitil makinesine cer şeritleri besleyerek fitil üretir.\nFitil makinesine cer şeritleri besleyerek fitil üretir.\nRing iplik makinesine fitil besleyerek istenilen numarada iplik üretir.\nRing iplik makinesine fitil besleyerek istenilen numarada iplik üretir.\nAçık Uç (Open–End) makinesine şerit besleyerek istenilen numarada iplik üretir.\nAçık Uç (Open–End) makinesine şerit besleyerek istenilen numarada iplik üretir.\nRing iplik makinesinden elde edilen kopsları bobin haline getirir.\nRing iplik makinesinden elde edilen kopsları bobin haline getirir."
         },
         {
           "theme": "Numunelerin numara hesabı",
@@ -320,8 +332,8 @@
         {
           "theme": "Ana örgülü numune kumaş dokuma",
           "hours": "54",
-          "E": "Numune kumaş dokumaya hazırlık\nBezayağı örgülü numune kumaş dokuma\nDimi örgülü numune kumaş dokuma\nSaten örgülü numune kumaş dokuma",
-          "D": "Numune kumaş dokumaya hazırlık yapar\nBezayağı örgülü numune kumaş dokuma yapar.\nDimi örgülü numune kumaş dokuma yapar.\nSaten örgülü numune kumaş dokuma yapar."
+          "E": "Numune dokuma tezgâhının parçalarını ve görevleri açıklatılır – Dokuma düğümünün önemini ve çeşitleri açıklatılır\nDuvarda ve dolapta çözgü hazırlama aşamaları hesaplatılır – Çözgüyü makine üzerine alma işleminde dikkat edilecek hus\nNumune kumaş dokumaya hazırlık – Çapraz çubuklarının görevi açıklatılır, Gücü taharı yapma açıklatılır\nNumune kumaş dokumaya hazırlık – Tarak hesabı yapma açıklatılır – Tahar işleminde dikkat edilecek hususlar tanımlatılır\nDokuma tekniği ile kumaş oluşumu aşamaları\nAğızlık açma işleminin önemi – Atkı hazırlama ve atkı atma işlemi açıklatılır\nTefe vurma işlemi açıklatılır – Bezayağı örgülü numune kumaş dokuma işlemi yaptırılır\nKumaş dokumada oluşabilecek hatalar açıklatılır – Numune dokuma tezgâhından iş almada izlenecek yollar\nDimi örgülü numune kumaş dokuma – Dokuma tekniği ile kumaş oluşumu aşamaları – Ağızlık açma işleminin önemi\nDimi örgülü numune kumaş dokuma – Atkı hazırlama ve atkı atma işlemi yaptırılır – Tefe vurma işlemi açıklatılır\nDimi örgülü numune kumaş dokuma işlemi yaptırılır – Numune dokuma tezgâhından iş almada izlenecek yollar\nSaten örgülü numune kumaş dokuma",
+          "D": "Numune kumaş dokumaya hazırlık yapar\nNumune kumaş dokumaya hazırlık yapar\nNumune kumaş dokumaya hazırlık yapar\nNumune kumaş dokumaya hazırlık yapar\nBezayağı örgülü numune kumaş dokuma yapar.\nBezayağı örgülü numune kumaş dokuma yapar.\nBezayağı örgülü numune kumaş dokuma yapar.\nBezayağı örgülü numune kumaş dokuma yapar.\nDimi örgülü numune kumaş dokuma yapar.\nDimi örgülü numune kumaş dokuma yapar.\nDimi örgülü numune kumaş dokuma yapar.\nSaten örgülü numune kumaş dokuma yapar."
         },
         {
           "theme": "Temel Dokuma Sistemleri",
@@ -338,8 +350,8 @@
         {
           "theme": "El örme makineleri",
           "hours": "45",
-          "E": "Düz el örme makinelerini üretime hazırlama\nDüz el örme makinelerinde üretim\nYuvarlak el örme makinesini üretime hazırlama\nYuvarlak el örme makinelerinde üretim",
-          "D": "Düz el örme Makinelerini Üretime hazırlar.\nDüz el örme makinelerinde üretim yapar\nYuvarlak el örme makinesini üretime hazırlar.\nYuvarlak El Örme Makinelerinde üretim yapar."
+          "E": "Düz örme makinelerinde kullanılacak ipliklerin özellikleri açıklattırılır\nDüz örme makinesinin örme sistemindeki farklılıkları açıklattırılır\nDüz örme makinesindeki örgü başlangıcını açıklattırılır\nDüz el örme makinelerinde üretim – Farklı lastik türlerine(1*1,2*2 vb) göre iğne düzeni\nDüz el örme makinelerinde üretim – Farklı lastik türlerine(1*1,2*2 vb) göre jakar pozisyonları makine üzerinde\nDüz el örme makinelerinde üretim – Örücü elemanların (çelik, mekik vb.) çalışma sistemi açıklattırılır\nYuvarlak örme makinelerinde kullanılacak ipliklerin özellikleri açıklattırılır\nYuvarlak örme makinesinin örme sistemindeki farklılıkları açıklattırılır\nYuvarlak örme makinesindeki örgü başlangıcını açıklattırılır\nYuvarlak örmede kumaş oluşumunu açıklattırılır\nÖrme işleminde dikkat edilecek hususları – Yuvarlak örmede çift plaka örgünün oluşumunu açıklattırılır\nYuvarlak örme makinesi ile çorap örme makinesinin arasındaki farklılıkları – Çorap örme sisteminde topuk ve burun olu",
+          "D": "Düz el örme Makinelerini Üretime hazırlar.\nDüz el örme Makinelerini Üretime hazırlar.\nDüz el örme Makinelerini Üretime hazırlar.\nDüz el örme makinelerinde üretim yapar\nDüz el örme makinelerinde üretim yapar\nDüz el örme makinelerinde üretim yapar\nYuvarlak el örme makinesini üretime hazırlar.\nYuvarlak el örme makinesini üretime hazırlar.\nYuvarlak el örme makinesini üretime hazırlar.\nYuvarlak El Örme Makinelerinde üretim yapar.\nYuvarlak El Örme Makinelerinde üretim yapar.\nYuvarlak El Örme Makinelerinde üretim yapar."
         },
         {
           "theme": "Endüstriyel Örme Sistemleri",
@@ -362,8 +374,8 @@
         {
           "theme": "Temel baskı işlemlerini yapmak",
           "hours": "27",
-          "E": "Desen hazırlama\nHazır şablonla parça baskı\nBağlama batik",
-          "D": "Baskı yapmak için desen hazırlar\nHazır şablonla baskı yapar.\nBağlama batik yapar."
+          "E": "Desen hazırlama – Desen tanımlattırılır – Desen hazırlamada süsleme unsurları açıklatılır\nDesen hazırlama – Deseni kağıda çizme yöntemleri açıklatılır – Kullanım alanına göre desen tasarlatılır\nDesen hazırlama – Süslemeye konu olacak kaynak seçtirilir – Desen renklendirme işlemi yaptırılır\nHazır şablonla parça baskı – Pigment baskı patı hazırlama açıklatılır – Baskının yapılışı tanımlattırılır\nBaskı fiksajının yapılışı açıklatılır – Basılacak mamul baskı masasına yerleştirme işlemi yaptırılır\nHazır şablonla parça baskı – Hazır şablonla baskı yaptırılır – Yapılan baskıya yıkama işlemi yaptırılır\nBağlama batik – Batik baskı tanımlattırılır\nBağlama batik – Batik baskı çeşitleri açıklatılır, Batik baskının yapılışı açıklatılır\nBağlama batik – Materyali çeşitli yerlerinden bağlama işlemi yaptırılır – Boya flottesi hazırlattırılır",
+          "D": "Baskı yapmak için desen hazırlar\nBaskı yapmak için desen hazırlar\nBaskı yapmak için desen hazırlar\nHazır şablonla baskı yapar.\nHazır şablonla baskı yapar.\nHazır şablonla baskı yapar.\nBağlama batik yapar.\nBağlama batik yapar.\nBağlama batik yapar."
         },
         {
           "theme": "Temel bitim işlemlerini (Apre ) yapmak",

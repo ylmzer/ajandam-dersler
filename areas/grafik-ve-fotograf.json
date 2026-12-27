@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 1,
+  "version": 2,
   "area": "Grafik ve Fotoğraf",
   "courses": [
     {
@@ -275,20 +275,20 @@
         {
           "theme": "Bilgisayarda Fotoğraf/Görüntü İşleme",
           "hours": "52",
-          "E": "Kolaj ve Montaj\nRestorasyon ve Düzeltme\nManipülasyon",
-          "D": "Fotoğrafa kolaj ve montaj işlemlerini uygular.\nFotoğraf üzerinde gerekli restorasyon ve düzeltme işlemini yapar.\nFotoğrafın kullanım amacına uygun manipülasyon çalışması yapar."
+          "E": "Kolaj ve Montaj – Fotoğrafta kolaj ve montaj işlemleri\nKolaj ve Montaj – Uygulanacak işlem adımları\nKolaj ve Montaj – Kolaj/montaj işlemine uygun araçlar seçtirilir\nKolaj ve Montaj – Kolaj/montaj işlemi uygulatılır\nRestorasyon ve Düzeltme – Restorasyon ve düzeltme işlemi\nRestorasyon ve Düzeltme – Fotoğrafta restorasyon ve düzeltme yapması sağlanır\nManipülasyon – Manipülasyon (başkalaştırma) yöntemi örneklerle\nManipülasyon – Manipülasyon işlemini yapmak için uygun araç ve yöntemler\nManipülasyon – Manipülasyon işlemini yapması sağlanır\nManipülasyon – Fotoğrafı istenilen biçimde kayıt etmesi sağlanır",
+          "D": "Fotoğrafa kolaj ve montaj işlemlerini uygular.\nFotoğrafa kolaj ve montaj işlemlerini uygular.\nFotoğrafa kolaj ve montaj işlemlerini uygular.\nFotoğrafa kolaj ve montaj işlemlerini uygular.\nFotoğraf üzerinde gerekli restorasyon ve düzeltme işlemini yapar.\nFotoğraf üzerinde gerekli restorasyon ve düzeltme işlemini yapar.\nFotoğrafın kullanım amacına uygun manipülasyon çalışması yapar.\nFotoğrafın kullanım amacına uygun manipülasyon çalışması yapar.\nFotoğrafın kullanım amacına uygun manipülasyon çalışması yapar.\nFotoğrafın kullanım amacına uygun manipülasyon çalışması yapar."
         },
         {
           "theme": "Dijital İllüstrasyon",
           "hours": "24",
-          "E": "Dijital Ortamda Karakter Tasarımı\nDijital Ortamda Mekân Tasarımı\nEmoji ve İkon Tasarımı",
-          "D": "Dijital oramda karakter tasarımını uygular.\nDijital ortamda istenilen konuya göre mekân tasarımı yapar.\nDijital ortamda emoji ve ikon tasarımı yapar."
+          "E": "Dijital ortamda karakter tasarımının aşamaları\nModel sayfası (model sheet) görselleri inceletilir\nBir modelin belden yukarısının dört yönden (ön, arka yan, 3/4 görünüm) – Dört yönden çekilen fotoğraflardan hareketle\nDijital Ortamda Mekân Tasarımı – Dijital ortamda mekân tasarımı\nDijital Ortamda Mekân Tasarımı – Belirlenen konuya uygun iç veya dış mekân fotoğrafı çekilmesi sağlanır\nDijital Ortamda Mekân Tasarımı – Çekilen mekân fotoğrafından hareketle görüntü düzenleme programında mekân\nEmoji ve İkon Tasarımı – Belirlenen konuya göre sosyal medya ve web sitesi kriterlerine uygun emoji\nEmoji ve İkon Tasarımı – Belirlenen konsepte uygun ikon tasarımları yaptırılır",
+          "D": "Dijital oramda karakter tasarımını uygular.\nDijital oramda karakter tasarımını uygular.\nDijital oramda karakter tasarımını uygular.\nDijital ortamda istenilen konuya göre mekân tasarımı yapar.\nDijital ortamda istenilen konuya göre mekân tasarımı yapar.\nDijital ortamda istenilen konuya göre mekân tasarımı yapar.\nDijital ortamda emoji ve ikon tasarımı yapar.\nDijital ortamda emoji ve ikon tasarımı yapar."
         },
         {
           "theme": "Sosyal Medya",
           "hours": "20",
-          "E": "Sosyal Medyada İçerik Paylaşımı\nBanner Tasarımı\nSosyal Medya Kanallarının seçilmesi",
-          "D": "Sosyal medyada günlük içerik paylaşımı yapar.\nDijital ortamda web sitesi reklamı (banner tasarımı) yapar.\nSosyal medya kanallarını seçer."
+          "E": "Sosyal Medyada İçerik Paylaşımı – Paylaşımın hedef kitlesinin belirlenmesi sağlanır\nHedef kitleye uygun slogan seçimi yapılması sağlanır – Sosyal medya kanallarının içerik paylaşımına uygun görsel tasa\nBanner Tasarımı – Kurumsal kimlik ve kurumsal kimliğe uygun tasarım yapmanın önemi – Banner tasarımı\nTasarımın web sayfasına uygun boyutta ve çözünürlükte olmasının önemi – Belirlenen konuya ve boyutlara göre piksel ta\nFarklı sosyal medya kanallarını tespit etmesi sağlanır – Sosyal medya kanallarına uygun iletişim dili belirlemesi sağ\nSosyal medya kanallarına göre uygun font seçimi yapabilmesi sağlanır – Sosyal medya kanalına uygun görsel ve içerik ü",
+          "D": "Sosyal medyada günlük içerik paylaşımı yapar.\nSosyal medyada günlük içerik paylaşımı yapar.\nDijital ortamda web sitesi reklamı (banner tasarımı) yapar.\nDijital ortamda web sitesi reklamı (banner tasarımı) yapar.\nSosyal medya kanallarını seçer.\nSosyal medya kanallarını seçer."
         }
       ],
       "hash": "c00648dd7e496a82b79503bb29f0a25b97dd67cfb21524bcc5a6b6dfbc3fa3db",
@@ -299,54 +299,104 @@
       "revision": 1
     },
     {
-      "name": "İLLÜSTRASYON UYGULAMALARI 10",
+      "name": "TANITIM GRAFİĞİ 10",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf10/grafik.rar",
       "units": [
         {
-          "theme": "İnsan Figürü",
-          "hours": "64",
-          "E": "İnsan figürü çizimi\nKısa süreli duruşlarda insan figürü çizimi",
-          "D": "Ölçü oran kurallarına, anatomik yapıya, karakteristik özelliklerine, ışığın yönü ve şiddetine dikkat ederek insan figürünü çizip hacimlendirir.\nİnsan figürü ile ilgili kavramlar üzerinde durulur.\nKadın, erkek, çocuk ve genç figürlerinin ideal oranları açıklanır.\nFarklı duruşlarda kalça pozisyonunun önemi açıklanır.\nİnsan figürü deseninde dengenin önemi açıklanır.\nİnsan figürü çizim aşamaları sıralanır.\nFarklı bakış açılarından, farklı duruşlarda insan figürünü kurallarına uygun çizdirilerek, ışık yönü-şiddetine dikkat ederek figüre hacim vermesi sağlanır.\nİnsan figürünü, zamanı iyi kullanarak ışığın yönü ve şiddeti ile anatomik yapıya uygun, kısa süreli duruşlar hâlinde çizer.\nKısa süreli duruşlarda insan figürü çizmenin yöntem ve teknikleri açıklanır.\nİnsan figürünü, anatomik yapıya ve karakteristik özelliklere uygun, kısa süreli duruşlar halinde çizmesi sağlanır."
+          "theme": "Takvim tasarımı",
+          "hours": "35",
+          "E": "Takvim tasarımı\nKolaj ve montaj işlemleri\nBilgisayarda takvim oluşturma",
+          "D": "Konu özelliğine göre takvim tasarımı için eskiz çalışması yapar.\nTakvim çeşitleri ve özellikleri sıralanır.\nTakvim tasarımında dikkat edilecek hususlar açıklanır.\nKonu ile ilgili araştırmalar yapılarak takvim tasarımı için elle eskiz çalışmaları yapılması istenir.\nPixel tabanlı programda kolaj ve montaj çalışmaları yapar.\nPixel tabanlı programda kolaj/montaj işleminde kullanılan araçlar ve özellikleri açıklanır.\nKolaj/montaj işleminde dikkat edilecek hususlar açıklanır.\nKolaj/montaj işlemi ile yapılan çalışmaların takvim eskizinde kullanılabileceği örneklerle açıklanır.\nBelirlenen takvim eskizini dijital ortama aktararak istenilen sürede baskıya hazırlar.\nElle yaptığı eskiz çalışmalarından birini seçerek bilgisayara aktarır ve gerekli programları kullanarak takvim tasarımını oluşturur."
         },
         {
-          "theme": "İnsan Figürü Detayları",
-          "hours": "32",
-          "E": "El ve kol çizimleri\nAyak ve bacak çizimleri",
-          "D": "El ve kolu farklı duruş ve bakış açılarından anatomik yapısına, ışığın yönü ve şiddetine dikkat ederek çizip hacimlendirir.\nErkek, kadın, çocuk ve genç insan elleri arasındaki fark açıklanır.\nEl ve kolun oranları açıklanır.\nEli ve kolu karakteristik özelliklerine uygun çizerek, farklı duruşlarla farklı açılarından, ışığın yönüne, ışığın şiddetine göre hacim vermesi sağlanır.\nAyak ve bacağı farklı duruş ve bakış açılarından anatomik yapısına, ışığın yönü ve şiddetine dikkat ederek çizip hacimlendirir.\nAyağın ve bacağın oranlarını açıklanır.\nAyak ve bacağı karakteristik özelliklerine uygun çizerek, farklı duruşlarla farklı açılarından, ışığın yönüne, ışığın şiddetine göre hacim vermesi sağlanır."
+          "theme": "Afiş tasarımı",
+          "hours": "35",
+          "E": "Afiş tasarımı\nBaşkalaştırma (manipülasyon)\nBilgisayarda afiş oluşturma",
+          "D": "Konu özelliğine göre afiş tasarımı için eskiz çalışması yapar.\nAfiş tanımlanarak çeşitleri ve özellikleri açıklanır.\nAfiş tasarımında dikkat edilecek hususlar açıklanır.\nKonu ile ilgili araştırmalar yapılarak afiş tasarımı için elle eskiz çalışmaları yapılması istenir.\nPixel tabanlı programda fotoğraf başkalaştırma (manipülasyon) çalışmaları yapar.\nPixel tabanlı programda fotoğraf başkalaştırma (manipülasyon) yöntemleri ve kullanılan araçlar açıklanır.\nFotoğraf başkalaştırma (manipülasyon) örnekleri incelenir.\nFotoğraf başkalaştırma (manipülasyon) yöntemlerinin afiş çalışmalarında kullanabileceği örneklerle açıklanır.\nBelirlenen afiş eskizini dijital ortama aktararak istenilen sürede baskıya hazırlar.\nHazırlanan afiş eskizlerinden birinin seçilerek uygun grafik programları (vektörel ya da pixel tabanlı) kullanılarak istenilen sürede oluşturulması, gerekli düzeltmelerin yapılarak çıktısının alınması sağlanır."
         },
         {
-          "theme": "Portre Çizimi",
-          "hours": "32",
-          "E": "Canlı modelden baş çizimi ve hacimlendirilmesi\nYüzün ayrıntılarını etüt etme\nİnsan başını ayrıntılarıyla (göz, kulak, burun, dudak vb.) etüt etme",
-          "D": "İnsan başını, farklı duruş ve bakış açılarından anatomik yapısı ve karakteristik özelliklerine uygun çizip ışığın yönü ve şiddetine dikkat ederek hacimlendirir.\nİnsan başının oranları açıklanır.\nBaşın yaş ve cinsiyete göre değişen özellikleri açıklanır.\nÇizim aşamalarına göre hacimlendirmede dikkat edilecek noktalar açıklanır.\nYüzün ayrıntılarını, farklı duruş ve bakış açılarından anatomik yapısı ve karakteristik özelliklerine uygun çizip ışığın yönü ve şiddetine dikkat ederek hacimlendirir.\nBurnun, dudağın, gözün ve kulağın anatomik özellikleri açıklanır.\nİki gözü birlikte çizerken dikkat edilmesi gereken noktalar"
+          "theme": "Etiket tasarımı",
+          "hours": "20",
+          "E": "Etiket tasarımı eskizi\nBilgisayarda etiket oluşturma",
+          "D": "Ürün özelliğine göre etiket tasarımı için eskiz çalışması yapar.\nEtiketi tanımlanır ve etiket çeşitleri sıralanır.\nEtiket tasarımında dikkat edilmesi gereken noktalar açıklanır.\nEtiket tasarımını uygun grafik programlarında hazırlamanın aşamaları açıklanır.\nÜrüne uygun etiket ölçüsünü belirlenerek etiket eskizi çizilip renklendirilir.\nBelirlenen etiket eskizini sayısal (dijital) ortama aktararak istenilen sürede baskıya hazırlar."
         },
         {
-          "theme": "İmgesel Kompozisyon",
-          "hours": "40",
-          "E": "İmgesel çizimler\nHayvan figürü çizimi\nHareketli insan figürü çizimi\nMekân çizimi",
-          "D": "Farklı objeler kullanarak imgesel kompozisyon kurgulayıp etüt eder.\nİllüstrasyon tanımlanarak, kullanım alanlarına göre illüstrasyon türleri sıralanır.\nİmgesel tasarım tanımlanarak imgesel çalışmanın önemin anlatılır.\nHayalden farklı objeler detaylı çizdirilir.\nHayalden farklı objelerden oluşan basit bir konu zihinde oluşturup taslak halinde çizdirilerek konunun hacimlendirilmesi sağlanır.\nHareketli hayvan figürlerini anatomik yapıya uygun hayalden etüt eder.\nGörsellerden hayvan figürlerini oran-orantısına dikkat ederek çizmesi sağlanır.\nHayvan figürlerini hacimlendirmesi sağlanır.\nAynı figürleri farklı kompozisyonlarda kurgulayarak hayali çizerek hacimlendirmesi sağlanır.\nHayvan figüründen karakter tasarımı ve model sayfası (model sheet) hazırlanması sağlanır.\nHareketli insan figürlerini anatomik yapıya uygun hayalden etüt eder.\nModelden, insan figürünü dört farklı yönden (ön, arka, sağ yan, sol yan) kurallarına uygun oran-orantısına dikkat ederek çizmesi sağlanır.\nİnsan figüründen yararlanarak karakter tasarımı yapması sağlanır.\nmodel sayfası (model sheet) hazırlanması sağlanır\nBelirlenen bir konu ile aynı figürlerden kurgu yaparak kompozisyon oluşturularak hacimlendirilmesi sağlanır.\nFigürleri ve nesneleri mekân kurgusu içinde perspektif kurallarına uygun yerleştirir.\nPerspektif kurallarına göre iç mekân tasarımı yaptırılır.\nÇizilen nesne, hayvan ve insan figürünü iç mekânla birlikte çözümlenmesi sağlanır.\nİç mekân çizimini hacimlendirilmesi sağlanır.\nPerspektif kurallarına göre dış mekân tasarımı yaptırılır.\nÇizilen nesne, hayvan ve insan figürünü dış mekânla birlikte çözümlenmesi sağlanır.\nDış mekân çizimini hacimlendirilmesi sağlanır."
+          "theme": "Ambalaj maketi hazırlama",
+          "hours": "25",
+          "E": "Ambalaj Maketi Ön Hazırlıkları\nAmbalaj Maketi Eskizi",
+          "D": "Ambalaj tasarımı maketi için gerekli ön hazırlıkları yapar.\nAmbalajın tanımı yapılır, özellikleri ve çeşitleri açıklanır.\nAmbalaj tasarımında dikkat edilmesi gereken hususlar belirtilir.\nKutu ambalajının yapısal ögeleri ile kesim ve kırım çizgilerinin kullanılacağı yerler ve ambalajda pencere kullanılabilecek durumlar açıklanır.\nKonuya yönelik araştırma yapılarak verilerin bir dosyada toplanması sağlanır.\nAmbalaj tasarımı için eskiz çalışmaları yaparak ambalajın maketini hazırlar.\nÖrnek ambalaj çalışmaları incelenir\nÜrün için uygun maket tasarımı belirlenerek maketin açılımının kesim ve kırım yerlerinin çizilmesi istenir.\nÜrün için pencere veya separatör gerekliyse yer ve ölçülerin belirlenmesi istenir.\nHazırlanan tasarım, kesim çizgisi yerlerinden kesilir, yapıştırma kulaklarından birleştirilerek üç boyutlu maket oluşturulur."
         },
         {
-          "theme": "Öykü Resimleme",
-          "hours": "56",
-          "E": "Karakter çizimi\nÖykü resimleme",
-          "D": "Konuya uygun karakter çizimi yapar ve sulu boya tekniği ile renklendirir.\nİlüstrasyon tanımlanarak örnekleri inceletilir.\nSulu boya tekniğinin özellikleri açıklanarak, tarihçesi hakkında bilgi verilir.\nSulu boya tekniğinde kullanılan araç ve gereçleri sıralanır.\nSulu boya tekniğinde dikkat edilmesi gereken noktaları örneklerle gösterilir.\nSulu boya tekniğini doğal objelerde uygular.\nTasarlanan karakterin Desen hafifçe çizilerek ışık gölge alanların tespit ettirilir\nLavi tekniği ile çalışmanın renklendirilmesi sağlanır.\nKuru ve ıslak yöntemleri birlikte kullanarak çalışmanın renklendirilmesi sağlanır.\nEkolin (anilin) boya ile çalışmanın renklendirilmesi sağlanır.\nKuru-sulu kalemlerle (aquarell) çalışmanın renklendirilmesi sağlanır.\nÖykünün içeriğine uygun kompozisyon çizerek sulu boya tekniği ile renklendirir.\nÇocuk hikâye kitaplarının illüstrasyonunu yapılırken dikkat edilecek noktalar açıklanır.\nKonuya uygun çizim yaparak, sulu boya tekniği ile renklendirilmesi sağlanır.\nÇalışmanın paspartulanması sağlanır."
+          "theme": "Ambalaj üzeri düzenleme",
+          "hours": "45",
+          "E": "Ambalaj eskizi\nBilgisayarda ambalaj tasarımı",
+          "D": "Ambalaj üzeri düzenlemeleri için elle eskiz çalışmaları yapar.\nAmbalaj üzeri düzenlemeyi oluşturan ögeler sıralanır.\nÖrnek ambalaj çalışmaları gösterilir.\nTasarımda dikkat edilmesi gereken noktalar açıklanır.\nKonuya yönelik araştırma yapılarak verilerin bir dosyada toplanması sağlanır.\nAmbalaj eskizi elle hazırlanarak üzerinde bulunması gereken öğelerin (yönlerine dikkat edilerek) yerleştirilmesi sağlanır.\nElle yaptığı eskiz çalışmalarından uygun olanı bilgisayara aktarır ve gerekli programları kullanarak ambalaj üzeri düzenlemeleri yapar.\nBilgisayarda ambalaj üzeri tasarımının aşamaları açıklanır.\nAmbalajın açılımı çizilerek ambalaj üzeri tasarımın hazırlanması istenir.\nBıçak kesim ve kırım yerlerinin belirlenmesine dikkat edilir.\nÜrün için pencere veya separatör gerekliyse yer ve ölçülerin belirlenmesi gerektiği belirtilir.\nHazırlanan ambalaj tasarımının ürüne uygun malzemeye çıktısı alınır, çizim yerlerinden kesilir, yapıştırma kulaklarından birleştirilerek maket üç boyutlu olarak oluşturulur."
         },
         {
-          "theme": "Kitap Kapağı Resimleme",
-          "hours": "24",
-          "E": "Kitap kapağı çizimi\nKitap kapağı illüstrasyonunu renklendirme",
-          "D": "Kitabın içeriğine uygun kitap kapağı eskizini çizer.\nKitap kapağında bulunan ögeleri açıklanır.\nKitap kapağı resimlerken dikkat edilecek noktaları açıklar.\nKapağın ölçülerini belirlenerek kitabın içeriğine uygun, çarpıcı olacak şekilde eskizinin çizilmesi sağlanır.\nKitap kapağını, kullandığı tekniğe uygun renklendirir.\nKitap kapağı resimlemede kullanılan teknikler üzerinde durulur.\nKitap kapağı tasarımı uygun kâğıda istenilen teknikle renklendirir.( Sulu boya, lavi, ekolin, kuru-sulu kalemler)"
-        },
-        {
-          "theme": "Storyboard",
-          "hours": "40",
-          "E": "Storyboard hazırlama\nStoryboard renklendirme",
-          "D": "Senaryoya uygun görüntüleri (görsel, tipografik unsurlar, logo vb.) ve metin alanlarını çizer.\nStoryboard (storibord) tanımlanarak ‘storyboard’un kullanıldığı alanlar açıklanır.\nTv reklamcılığı için storyboard hazırlamanın önemini açıklanır.\nStoryboard hazırlamanın işlem basamakları açıklanır.\nStoryboard tasarımında dikkat edilecek noktaları açıklanır.\nSenaryonun kaç kareden oluşacağını belirlenir.\nBelirlenen görüntülerin (görseller, tipografik unsurlar, logo vb.) eskizlerini ölçülü karelere çizimleri yaptırılır.\nMetin alanlarının storyboard’a yerleştirilmesi sağlanır.\nMetinleri yazarak storyboard çalışmasını farklı tekniklerle renklendirir.\nStoryboard tasarımında kullanılan boyama tekniklerini sıralamaları açıklanır.\nMarker boyaların özelliklerini açıklanır.\nSuluboya (ekolin) ve marker kalemlerle açıktan koyuya tonlama yaparak storyboard’u renklendirmesi sağlanır.\nKarelerin altına metni belirlenen ölçüde yazması sağlanır."
+          "theme": "Raportlama teknikleri",
+          "hours": "20",
+          "E": "Tam (Düz) Raport Sistemi\nYarım(Soter) Raport Sistemi",
+          "D": "Deseni tam (düz) raport sistemine göre çizer.\nRaport sistemi tanımlanarak, çeşitleri sıralanır.\nDüz (tam) raport sistemi ve uygulama aşamasındaki işlem basamakları açıklanır.\nDesene göre motifler aks çizgilerine uygun bütünlüğü bozulmadan eklenip çıkartılarak çizim yapılır.\nDeseni yarım (storter) raport sistemine göre çizer.\nYarım (storter) raport sistemi ve uygulama aşamasındaki işlem basamakları açıklanır.\nDesene göre motifler aks çizgilerine uygun bütünlüğü bozulmadan eklenip çıkartılarak çizim yapılır."
         }
       ],
-      "hash": "57f7591956bdf79925aff7f68f0c6a836fcf5b88166dbd151dfe73131dc2f91d",
+      "hash": "1b7441c66d16375ea9972cb01295b162c4853de12ba4d05f5f08ded63cba5e85",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "VİDEO ÇEKİM 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/grafik.rar",
+      "units": [
+        {
+          "theme": "Çekim öncesi ön hazırlık",
+          "hours": "25",
+          "E": "Video kameranın hazırlanması\nEkipmanların hazırlanması",
+          "D": "Video kamerayı çekim yapılabilir hâle getirir.\nVideo kamera türleri açıklanır, kameralar arasındaki teknik farklılıklar üzerinde durulur.\nÇekim için uygun kamera türü gösterilir.\nVideo kameranın parçalarının söküp takılması sağlanır.\nÇekime hazır hale getirilmesi uygulatılır.\nÇekim için gerekli donanımları kullanıma hazırlar.\nÇekim için gerekli donanımlar açıklanır.\nKayıt yapılacak hafıza kartı gösterilir.\nÜç ayağın kurulması uygulatılır.\nAktarım ve şarj için gerekli kablo bağlantıları sağlanır.\nÇanta ve diğer koruyucu ekipmanları hazırlatılır."
+        },
+        {
+          "theme": "Video kamerası ile çekim yapma",
+          "hours": "65",
+          "E": "Çekim planı\nVideo çekimi",
+          "D": "Video kaydında kullanılacak çekim planlarını belirler.\nVideo çekimlerinde kullanılan çekim planları açıklanır.\nSeçilen çekim planının konuya uygun olmasının önemi üzerinde durulur.\nÇekim planı kompozisyon kuralları çerçevesinde uygulatılır.\nVideo kamera yüksekliğinin uygun olması sağlanır.\nVideo kamerası ile görüntü kaydeder.\nVideo kameranın görüntü kayıt özellikleri açıklanır.\nUygun çekim tekniğini seçmenin önemi üzerinde durulur.\nVideo kamera ile çekim uygulatılır."
+        },
+        {
+          "theme": "Video görüntülerinin kurgusu",
+          "hours": "90",
+          "E": "Görüntüleri aktarma\nVideo kurgu",
+          "D": "Video çekimi tamamlanmış video görüntülerini uygun medya ortamına aktarır.\nÇekilen görüntüleri aktarmak için gerekli ekipmanlar açıklanır.\nÇekilen görüntülerin bir medya ortamına aktarılması sağlanır.\nVideo görüntülerinin bilgisayara aktarılması uygulatılır.\nÇekimi tamamlanmış video görüntülerini ihtiyaçlar doğrultusunda düzenler.\nVideo kurgu programları üzerinde durulur.\nVideo dosya biçimleri(formatları) gösterilir.\nBilgisayara aktarılan görüntüleri video düzenleme yazılımının ara yüzündeki görüntü ve zaman çizelgesinde düzenlemesi sağlanır.\nGörüntüler üzerinde program araçları ile montaj gösterilir.\nGörüntülere müzik ve ses ekleyerek senkron yapması sağlanır.\nSahne geçişlerine geçiş efektleri örneklerle gösterilir.\nFarklı biçimlerde (formatlarda) kaydedilmiş video görüntülerini aynı biçime dönüştürmesi uygulatılır."
+        }
+      ],
+      "hash": "8f892f33e34dce85582c89ae16e848b03b4a6cd8cb76143e8ca452ac95e12f0e",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "YAYIN GRAFİĞİ 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/grafik.rar",
+      "units": [
+        {
+          "theme": "Dergi Sayfası Hazırlama",
+          "hours": "88",
+          "E": "Dergi tasarımı ve özellikleri\nMizanpaj programında dergi tasarımı\nDergi kapağı tasarımı",
+          "D": "Dergi tasarımı için sayfa planı yaparak derginin maket sayfalarını hazırlar.\nKâğıt ebadına göre dergi boyutunu belirlemenin önemi açıklanır.\nDergi mizanpaj kuralları açıklanır.\nDergiyi bölümlere ayırmayla ilgili bilgi verilir, sayfanın kenar boşluklarını vermenin önemi üzerinde durulur.\nDerginin her bölümü için farklı şablon sayfa kullanılması gerektiği açıklanır.\nDergi bölümlerine elde taslak çalışma hazırlanır.\nHazırlanan planı bilgisayar ortamına aktararak mizanpaj programında dergi tasarımını oluşturur.\nDergi mizanpajında metinlerle çalışma ve özel karakterleri metinde kullanmanın önemi açıklanır.\nDergi mizanpajında metinleri biçimlendirmenin önemi açıklanır.\nMizanpaj programında paragraf ve karakter stillerini sıralanır.\nMizanpaj programında madde işaretleri ve"
+        },
+        {
+          "theme": "Gazete Sayfası Hazırlama",
+          "hours": "56",
+          "E": "Gazetede iç ve arka sayfaların tasarımı\nGazetede Birinci (ön) sayfa tasarımı",
+          "D": "Gazetenin ekonomi, kültür sanat, spor, magazin, ilan- reklam ve arka sayfalarını hazırlar.\nGazete mizanpaj kuralları açıklanır.\nGazetede iç sayfalar ve arka sayfanın tasarım özelikleri açıklanır.\nHaber sayfası örnekleri incelenerek sayfa özellikleri ve yer alabilecek konular sıralanır.\nEkonomi sayfası örnekleri üzerinden sayfa özellikleri ve yer alabilecek konular sıralanır.\nKültür sanat sayfası örnekleri üzerinden sayfa özellikleri ve yer alabilecek konular sıralanır.\nSpor ve magazin sayfaları örnekleri üzerinden sayfa özellikleri ve yer alabilecek konular sıralanır.\nArka sayfa örnekleri üzerinden sayfa özellikleri ve yer alabilecek konular sıralanır.\nİlan ve reklam sayfası örnekleri üzerinden sayfa özellikleri ve yer alabilecek konular sıralanır.\nEkonomi, kültür sanat, spor ve magazin sayfalarından biri seçilerek taslak planı yapılır ve mizanpaj programında hazırlanır.\nİlan ve reklam sayfası taslak planı yapılarak mizanpaj programında hazırlanır.\nMizanpaj programında sayfa paket olarak kayıt edilir ve prova baskısı alınır.\nGazetede birinci (ön) sayfayı uygun kurallar çerçevesinde hazırlar.\nBirinci sayfa özellikleri ile tasarımda olması gerekenler açıklanır.\nBirinci sayfa hazırlanırken manşetin önemi belirtilir.\nBirinci sayfa örneklerinin incelenmesi istenir.\nBirinci sayfa taslak planı hazırlanarak manşetin yeri ve büyüklüğü ile logonun yeri planlanır.\nBirinci sayfa şablonu hazırlanarak taslak plana uygun olarak metinler ve görseller ve manşet yerleştirilir."
+        }
+      ],
+      "hash": "4fc234dc158ca0902f61057cdc7df87ece990a66a2f897fd01bafbd26844da7a",
       "formDate": "10.07.2025",
       "grade": "10",
       "schoolType": "MTAL",
@@ -551,49 +601,6 @@
       "revision": 1
     },
     {
-      "name": "seç_İLETİŞİM ARAÇLARINDA FOTOĞRAF 10",
-      "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf10/grafik.rar",
-      "units": [
-        {
-          "theme": "İletişim Araçlarında Fotoğraf",
-          "hours": "16",
-          "E": "İletişim araçları ve fotoğraf ilişkisi\nFotoğraf kullanımı ile ilgili mevzuat\nFotoğraf hazırlama",
-          "D": "İletişim araçları ve fotoğraf ilişkisini inceler\nİletişim araçlarında fotoğraf kullanımının önemi açıklanır.\nTürkiye ve dünyada iletişim araçlarında fotoğraf kullanımı açıklanır.\nBasında fotoğraf kullanımının önemi ve basın fotoğrafçılığı açıklanır.\nTanıtım (reklam) araçlarında fotoğraf kullanımı, önemi ve tanıtım fotoğrafçılığı açıklanır.\nTelevizyon ve sinemada fotoğrafın kullanımı, fotoğraftan hareketli görüntüye geçiş, televizyon ve sinema sektörü, sinemada fotoğraf televizyonda fotoğraf konularına yer verilir.\nİnternet ortamında fotoğrafın kullanımı, bilgisayar ortamında görsel iletişim, tanıtım, haberleşme, internet ortamında görüntü ve fotoğraf kullanımı konuları açıklanır.\nFotoğrafın internete aktarılması, internette fotoğrafın sunuşu, satışı, fotoğraf kullanarak web sitesi tasarımı konularına yer verilir.\nFotoğraf kullanımı ile ilgili mevzuatı takip eder.\nTelif hakları yasası açıklanır.\nBasın mevzuatı açıklanır.\nMeslek etiği üzerinde durulur.\nUluslararası mevzuatlar açıklanır.\nİletişim araçlarına fotoğraf hazırlar.\nBasına fotoğraf hazırlamak için fotoğraf işleme yazılımlarını kullanması sağlanır.\nİnternet ortamına fotoğraf kullanmak için fotoğrafı düzenleme gösterilir.\nReklam, bilbord, afiş, broşür vs. için fotoğraf hazırlatılır."
-        },
-        {
-          "theme": "Basında fotoğraf kullanımı",
-          "hours": "20",
-          "E": "Basın Fotoğrafçılığı\nYazılı Basında Fotoğraf Kullanımı",
-          "D": "Basın fotoğrafı türlerini inceler.\nBasın fotoğrafçılığının önemi ve özellikleri açıklanır.\nBasın fotoğrafı türleri açıklanır.\nİçerik bakımından fotoğraf türleri örneklerle gösterilir.\nŞekil bakımından fotoğraf türleri üzerinde durulur.\nDünya’da ve Türkiye’de yazılı basında fotoğraf kullanımı ve oranlarını inceler.\nDünyada ve Türkiye’de yazılı basında fotoğraf kullanımı açıklanır.\nDünyada ve Türkiye’de yazılı basının fotoğraf kullanımını açısından karşılaştırılması yaptırılır."
-        },
-        {
-          "theme": "Haber fotoğrafı",
-          "hours": "36",
-          "E": "Haber Fotoğrafı ve haber fotoğrafçılığı\nHaber Fotoğrafı Çekme",
-          "D": "Haber fotoğrafının belirgin özelliklerini inceler.\nHaber fotoğrafını diğer fotoğraf türlerinden ayıran özellikleri doğru ve eksiksiz bir şekilde sıralaması sağlanır.\nHaber fotoğrafının niteliklerini (Düşünsel ir ürün olması, İkna etme gücünün olması, Tarihe tanıklık etmesi, anlık olması, Yazıyla desteklenmesi) doğru ve eksiksiz bir şekilde sıralaması sağlanır.\nBir haber fotoğrafçısının haber fotoğrafı çekme süreci inceletilir.\nHaber fotoğrafı özelliklerine uygun fotoğraf çeker.\nOlayı ve olay yeri incelenerek olayla ilgili detaylar"
-        },
-        {
-          "theme": "Magazin fotoğrafı",
-          "hours": "36",
-          "E": "Temel magazin bilgisi ve magazin fotoğrafçılığı\nMagazin gündeme araçları ve kaynakları\nMagazin fotoğrafı çekimi",
-          "D": "Magazin fotoğrafçılığı ile ilgili temel unsurları analiz eder.\nMagazin kavramı tanımı ve özellikleri magazin fotoğrafçısı kavramı, tanımı ve özellikleri ile ilgili temel bilgiler açıklanır.\nMagazin fotoğrafçısının nitelikleri, magazin fotoğrafçısının çalışma koşulları açıklanır.\nMagazin servislerinin ve fotoğraf biriminin yapısı inceletilir.\nMagazin fotoğrafı kaynaklarına yer verilir.\nMagazin fotoğrafçılığının etik boyutu anlatılır.\nMagazin gündemini ve magazin fotoğrafı kaynaklarını takip eder.\nMagazin dergileri ve gazeteleri takip ettirilir.\nMagazin yayını yapan radyo ve televizyonlar takip ettirilir.\nMagazin kaynaklarından bilgi ve belge toplattırılır.\nMagazin Fotoğrafı Çeker.\nMagazin fotoğrafı çekim kriterlerine göre planlama yapması sağlanır.\nUygun yer seçimi yapılarak ortam hazırlatılır.\nUygun çekim tekniklerini yerinde kullanması sağlanır.\nKritik anı yakalaması sağlanır."
-        },
-        {
-          "theme": "Spor fotoğrafı",
-          "hours": "36",
-          "E": "Temel spor bilgisi ve spor fotoğrafçılığı\nSpor gündemi araçları ve kaynakları\nSpor fotoğrafı çekimi",
-          "D": "Spor fotoğrafçılığı ile ilgili temel unsurları analiz eder.\nÇekim yapılacak yer ve konu ile ilgili randevu ve izin almanın öneminden bahsedilir.\nUygun malzemeyi seçmesi sağlanır.\nGörev yerine zamanında gitmenin önemi üzerinde durulur.\nUygun çekim tekniklerini yerinde kullanarak magazin fotoğrafı çekmeleri istenir.\nUygun fotoğrafın seçilmesi sağlanır.\nSpor gündemini ve spor fotoğrafı kaynaklarını takip eder.\nSpor etkinliklerini yerinde takip etmesi sağlanır.\nSporla ilgili haber kaynaklarının rutin toplantılarını takip etmesi sağlanır.\nSpor kaynaklarından bilgi, belge ve fotoğraf toplanması sağlanır.\nSpor fotoğrafı çeker.\nÇekim yapılacak yer ve konu ile ilgili randevu ve izin alınır.\nGörev yerine zamanında gitmesi sağlanır.\nAmaca uygun pozlama yaptırılır.\nKritik an yakalanarak magazin fotoğrafı çektirilir.\nUygun fotoğrafı seçtirilir."
-        }
-      ],
-      "hash": "2fabfa039e8bdc2e7f52b7d8987c29332ec8035bf01501c1d87c6da6cdab5560",
-      "formDate": "10.07.2025",
-      "grade": "10",
-      "schoolType": "MTAL",
-      "year": "2026-2027",
-      "revision": 1
-    },
-    {
       "name": "seç_KARANLIK ODA 10",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf10/grafik.rar",
@@ -630,49 +637,6 @@
         }
       ],
       "hash": "a3852deaa9438d07155755edc852311c5da893b9c179a31259e4508a0130436f",
-      "formDate": "10.07.2025",
-      "grade": "10",
-      "schoolType": "MTAL",
-      "year": "2026-2027",
-      "revision": 1
-    },
-    {
-      "name": "seç_portfolyo hazırlama_DBF 10",
-      "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf10/grafik.rar",
-      "units": [
-        {
-          "theme": "Portfolyo",
-          "hours": "15",
-          "E": "Portfolyo dosyası çeşitleri\nPortfolyo hazırlama kuralları",
-          "D": "Hitap edilen kitleye göre sunum yapılması gerekliliği hatırlatılır.\nPortfolyo hazırlarken dikkat edilecek noktaları açıklanır.\nFikir, gözlem, yorum, dönüştürme, işleme, değerlendirme, geliştirme, uygulama yer verilmesi gerekliliği açıklanır.\nÖzgün olmak ve bireysel düşünme gerekliliği üzerinde durulur.\nEn iyi 3 ila 7 iş seçilmesi gerektiği vurgulanır.\nBaşvurulmak istenen işe uygun ürün seçilmesi gerekliliği anlatılır.\nHer projenin Brıef ve hedeflerinin açıklaması gerektiği vurgulanır.\nTasarım sürecinin eskizlerle anlatılması gerektiği açıklanır.\nKişinin projedeki rollünün tanımlanması üzerinde durulur.\nÇalışmaların sonuçları ve projeden ne öğrenildiği yazılması gerekliliği açıklanır. 2,Portfolyo dosyası hazırlama kurallarına uygun olarak aşamaları açıklar.\nPortfolyo kapak tasarımları açıklanır.\nSayfa sayısından bahsedilir.\nÖn yazı veya CV hazırlama konuları açıklanır.\nİçindekiler sayfası hazırlama kuralları açıklanır.\nYapılan ürün tasarımlarının yapılış amacı, ürün konusu, getirdiği çözüm kolay anlaşılır olması gerektiği vurgulanır.\nDoküman ve kaynak taranması hususlar ele alınır.\nYaratıcı beceriler olması gerekliliği vurgulanır."
-        },
-        {
-          "theme": "Uzmanlık portfolyosu",
-          "hours": "35",
-          "E": "Uzmanlık Portfolyosu Hazırlık Süreci\nUzmanlık Portfolyosu Tasarım Aşaması\nDijital Ortamda Portfolyo",
-          "D": "Bellirli bir konudaki tasarımlarından portfolyo hazırlar.\nUzmanlık portfolyosunun özellikleri açıklanır.\nPortfolyo tasarımına başlamadan yapılması gerekenler anlatılır.\nÖğrencinin alan eğitimi süresince yaptığı çalışmaları sınıflandırması sağlanır.\nÇalışmaların gruplamalarını yapar.\nTasarım aşamasında dikkat edilmesi gerekenler anlatılır.\nPortfolyo yapılacak konunun belirlenmesini sağlar.\nKonu ile ilgili dokümanların toplanmasını sağlar\nDijital ortamda kullanılan programlarla portfolyo tasarımı yapar.\nPortfolyonun dijital ortama aktarıma yöntemleri anlatılır.\nDijital ortamda Portfolyo dosyası hazırlatılır."
-        },
-        {
-          "theme": "Gelişim portfolyosu",
-          "hours": "50",
-          "E": "Gelişim Portfolyosu Hazırlık Süreci\nGelişim Portfolyosu Tasarım Aşaması\nDijital ortama aktarma ve basım",
-          "D": "Tüm sınıflardaki gelişimini ve ilerlemesini gösteren çalışmaları seçer.\nGelişim portfolyosunun özellikleri açıklanır.\nAlan derslerinin niteliklerine göre öğrencilerin kendi çalışmalarını düzenlemeleri sağlanır.\nDijital ortamda kullanılan programlarla portfolyo tasarımı yapar\nÖğrencilerin alan eğitimi sürecindeki tüm çalışmaları portfolyaya dönüştürmesi sağlanır\nPortfolyonun PDF sini hazırlayarak baskısını alır.\nKitap, dergi, katalog vb. şeklinde Portfolyo dosyası hazırlama aşamaları açıklanır.\nPortfolyonun dijital ortamda düzenlenmesi ve PDF si nin hazırlanması sağlanır.\nDergi, kitap, katalog vs. olarak basılması sağlanır."
-        },
-        {
-          "theme": "Etkinlik portfolyosu",
-          "hours": "50",
-          "E": "Etkinlik Portfolyosu Hazırlık Süreci\nEtkinlik Portfolyosu Tasarım Aşaması\nDijital ortama aktarma ve sunum",
-          "D": "Etkinlik için konu tespiti yapar.\nEtkinlik portfolyosunun özellikleri açıklanır.\nEtkinlik konuları anlatılır.\nEtkinlikle ilgili fotoğraf çeker.\nKonuya uygun ortam sağlanır.\nKonuya uygun fotoğraf çekmesi sağlanır.\nVideo hazırlar.\nFotoğrafları videoya dönüştürme yazılımları yoluyla çektiği fotoğrafları düzenleyerek video hazırlar."
-        },
-        {
-          "theme": "Portfolyo dosyası sunumu",
-          "hours": "30",
-          "E": "İşleri kategorilendirme\nSunum Hazırlama",
-          "D": "Hazırlanan portfolyoları sınıflandırır.\nÇalışılmak istenilen insanlara ve markaya göre dil oluşturmak ve sunumu buna göre yapmak gerekliliğinden bahsedilir.\nÜrünlerin sizi yansıtması gerekliliği üzerinde durulur.\nKategorilendirilen portfolyolardan sunum hazırlar.\nSunu hazırlama programı hakkında bilgi verilir.\nElektronik Portfolyo dosyası hazırlama aşamaları açıklanır.\nElektronik Portfolyo dosyası hazırlama (Web, sitesi ne atma, Blog adresine sahip olma) becerilerine sahip olması sağlanır."
-        }
-      ],
-      "hash": "81c40e4fd3823dba24189ab0cc54562a9df4a2a72ff74101f5b43fadb8a110bc",
       "formDate": "10.07.2025",
       "grade": "10",
       "schoolType": "MTAL",
@@ -742,6 +706,49 @@
       "revision": 1
     },
     {
+      "name": "seç_portfolyo hazırlama_DBF 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/grafik.rar",
+      "units": [
+        {
+          "theme": "Portfolyo",
+          "hours": "15",
+          "E": "Portfolyo dosyası çeşitleri\nPortfolyo hazırlama kuralları",
+          "D": "Hitap edilen kitleye göre sunum yapılması gerekliliği hatırlatılır.\nPortfolyo hazırlarken dikkat edilecek noktaları açıklanır.\nFikir, gözlem, yorum, dönüştürme, işleme, değerlendirme, geliştirme, uygulama yer verilmesi gerekliliği açıklanır.\nÖzgün olmak ve bireysel düşünme gerekliliği üzerinde durulur.\nEn iyi 3 ila 7 iş seçilmesi gerektiği vurgulanır.\nBaşvurulmak istenen işe uygun ürün seçilmesi gerekliliği anlatılır.\nHer projenin Brıef ve hedeflerinin açıklaması gerektiği vurgulanır.\nTasarım sürecinin eskizlerle anlatılması gerektiği açıklanır.\nKişinin projedeki rollünün tanımlanması üzerinde durulur.\nÇalışmaların sonuçları ve projeden ne öğrenildiği yazılması gerekliliği açıklanır. 2,Portfolyo dosyası hazırlama kurallarına uygun olarak aşamaları açıklar.\nPortfolyo kapak tasarımları açıklanır.\nSayfa sayısından bahsedilir.\nÖn yazı veya CV hazırlama konuları açıklanır.\nİçindekiler sayfası hazırlama kuralları açıklanır.\nYapılan ürün tasarımlarının yapılış amacı, ürün konusu, getirdiği çözüm kolay anlaşılır olması gerektiği vurgulanır.\nDoküman ve kaynak taranması hususlar ele alınır.\nYaratıcı beceriler olması gerekliliği vurgulanır."
+        },
+        {
+          "theme": "Uzmanlık portfolyosu",
+          "hours": "35",
+          "E": "Uzmanlık Portfolyosu Hazırlık Süreci\nUzmanlık Portfolyosu Tasarım Aşaması\nDijital Ortamda Portfolyo",
+          "D": "Bellirli bir konudaki tasarımlarından portfolyo hazırlar.\nUzmanlık portfolyosunun özellikleri açıklanır.\nPortfolyo tasarımına başlamadan yapılması gerekenler anlatılır.\nÖğrencinin alan eğitimi süresince yaptığı çalışmaları sınıflandırması sağlanır.\nÇalışmaların gruplamalarını yapar.\nTasarım aşamasında dikkat edilmesi gerekenler anlatılır.\nPortfolyo yapılacak konunun belirlenmesini sağlar.\nKonu ile ilgili dokümanların toplanmasını sağlar\nDijital ortamda kullanılan programlarla portfolyo tasarımı yapar.\nPortfolyonun dijital ortama aktarıma yöntemleri anlatılır.\nDijital ortamda Portfolyo dosyası hazırlatılır."
+        },
+        {
+          "theme": "Gelişim portfolyosu",
+          "hours": "50",
+          "E": "Gelişim Portfolyosu Hazırlık Süreci\nGelişim Portfolyosu Tasarım Aşaması\nDijital ortama aktarma ve basım",
+          "D": "Tüm sınıflardaki gelişimini ve ilerlemesini gösteren çalışmaları seçer.\nGelişim portfolyosunun özellikleri açıklanır.\nAlan derslerinin niteliklerine göre öğrencilerin kendi çalışmalarını düzenlemeleri sağlanır.\nDijital ortamda kullanılan programlarla portfolyo tasarımı yapar\nÖğrencilerin alan eğitimi sürecindeki tüm çalışmaları portfolyaya dönüştürmesi sağlanır\nPortfolyonun PDF sini hazırlayarak baskısını alır.\nKitap, dergi, katalog vb. şeklinde Portfolyo dosyası hazırlama aşamaları açıklanır.\nPortfolyonun dijital ortamda düzenlenmesi ve PDF si nin hazırlanması sağlanır.\nDergi, kitap, katalog vs. olarak basılması sağlanır."
+        },
+        {
+          "theme": "Etkinlik portfolyosu",
+          "hours": "50",
+          "E": "Etkinlik Portfolyosu Hazırlık Süreci\nEtkinlik Portfolyosu Tasarım Aşaması\nDijital ortama aktarma ve sunum",
+          "D": "Etkinlik için konu tespiti yapar.\nEtkinlik portfolyosunun özellikleri açıklanır.\nEtkinlik konuları anlatılır.\nEtkinlikle ilgili fotoğraf çeker.\nKonuya uygun ortam sağlanır.\nKonuya uygun fotoğraf çekmesi sağlanır.\nVideo hazırlar.\nFotoğrafları videoya dönüştürme yazılımları yoluyla çektiği fotoğrafları düzenleyerek video hazırlar."
+        },
+        {
+          "theme": "Portfolyo dosyası sunumu",
+          "hours": "30",
+          "E": "İşleri kategorilendirme\nSunum Hazırlama",
+          "D": "Hazırlanan portfolyoları sınıflandırır.\nÇalışılmak istenilen insanlara ve markaya göre dil oluşturmak ve sunumu buna göre yapmak gerekliliğinden bahsedilir.\nÜrünlerin sizi yansıtması gerekliliği üzerinde durulur.\nKategorilendirilen portfolyolardan sunum hazırlar.\nSunu hazırlama programı hakkında bilgi verilir.\nElektronik Portfolyo dosyası hazırlama aşamaları açıklanır.\nElektronik Portfolyo dosyası hazırlama (Web, sitesi ne atma, Blog adresine sahip olma) becerilerine sahip olması sağlanır."
+        }
+      ],
+      "hash": "81c40e4fd3823dba24189ab0cc54562a9df4a2a72ff74101f5b43fadb8a110bc",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
       "name": "seç_ÖZGÜN BASKI 10",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf10/grafik.rar",
@@ -785,104 +792,42 @@
       "revision": 1
     },
     {
-      "name": "TANITIM GRAFİĞİ 10",
+      "name": "seç_İLETİŞİM ARAÇLARINDA FOTOĞRAF 10",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf10/grafik.rar",
       "units": [
         {
-          "theme": "Takvim tasarımı",
-          "hours": "35",
-          "E": "Takvim tasarımı\nKolaj ve montaj işlemleri\nBilgisayarda takvim oluşturma",
-          "D": "Konu özelliğine göre takvim tasarımı için eskiz çalışması yapar.\nTakvim çeşitleri ve özellikleri sıralanır.\nTakvim tasarımında dikkat edilecek hususlar açıklanır.\nKonu ile ilgili araştırmalar yapılarak takvim tasarımı için elle eskiz çalışmaları yapılması istenir.\nPixel tabanlı programda kolaj ve montaj çalışmaları yapar.\nPixel tabanlı programda kolaj/montaj işleminde kullanılan araçlar ve özellikleri açıklanır.\nKolaj/montaj işleminde dikkat edilecek hususlar açıklanır.\nKolaj/montaj işlemi ile yapılan çalışmaların takvim eskizinde kullanılabileceği örneklerle açıklanır.\nBelirlenen takvim eskizini dijital ortama aktararak istenilen sürede baskıya hazırlar.\nElle yaptığı eskiz çalışmalarından birini seçerek bilgisayara aktarır ve gerekli programları kullanarak takvim tasarımını oluşturur."
+          "theme": "İletişim Araçlarında Fotoğraf",
+          "hours": "16",
+          "E": "İletişim araçları ve fotoğraf ilişkisi\nFotoğraf kullanımı ile ilgili mevzuat\nFotoğraf hazırlama",
+          "D": "İletişim araçları ve fotoğraf ilişkisini inceler\nİletişim araçlarında fotoğraf kullanımının önemi açıklanır.\nTürkiye ve dünyada iletişim araçlarında fotoğraf kullanımı açıklanır.\nBasında fotoğraf kullanımının önemi ve basın fotoğrafçılığı açıklanır.\nTanıtım (reklam) araçlarında fotoğraf kullanımı, önemi ve tanıtım fotoğrafçılığı açıklanır.\nTelevizyon ve sinemada fotoğrafın kullanımı, fotoğraftan hareketli görüntüye geçiş, televizyon ve sinema sektörü, sinemada fotoğraf televizyonda fotoğraf konularına yer verilir.\nİnternet ortamında fotoğrafın kullanımı, bilgisayar ortamında görsel iletişim, tanıtım, haberleşme, internet ortamında görüntü ve fotoğraf kullanımı konuları açıklanır.\nFotoğrafın internete aktarılması, internette fotoğrafın sunuşu, satışı, fotoğraf kullanarak web sitesi tasarımı konularına yer verilir.\nFotoğraf kullanımı ile ilgili mevzuatı takip eder.\nTelif hakları yasası açıklanır.\nBasın mevzuatı açıklanır.\nMeslek etiği üzerinde durulur.\nUluslararası mevzuatlar açıklanır.\nİletişim araçlarına fotoğraf hazırlar.\nBasına fotoğraf hazırlamak için fotoğraf işleme yazılımlarını kullanması sağlanır.\nİnternet ortamına fotoğraf kullanmak için fotoğrafı düzenleme gösterilir.\nReklam, bilbord, afiş, broşür vs. için fotoğraf hazırlatılır."
         },
         {
-          "theme": "Afiş tasarımı",
-          "hours": "35",
-          "E": "Afiş tasarımı\nBaşkalaştırma (manipülasyon)\nBilgisayarda afiş oluşturma",
-          "D": "Konu özelliğine göre afiş tasarımı için eskiz çalışması yapar.\nAfiş tanımlanarak çeşitleri ve özellikleri açıklanır.\nAfiş tasarımında dikkat edilecek hususlar açıklanır.\nKonu ile ilgili araştırmalar yapılarak afiş tasarımı için elle eskiz çalışmaları yapılması istenir.\nPixel tabanlı programda fotoğraf başkalaştırma (manipülasyon) çalışmaları yapar.\nPixel tabanlı programda fotoğraf başkalaştırma (manipülasyon) yöntemleri ve kullanılan araçlar açıklanır.\nFotoğraf başkalaştırma (manipülasyon) örnekleri incelenir.\nFotoğraf başkalaştırma (manipülasyon) yöntemlerinin afiş çalışmalarında kullanabileceği örneklerle açıklanır.\nBelirlenen afiş eskizini dijital ortama aktararak istenilen sürede baskıya hazırlar.\nHazırlanan afiş eskizlerinden birinin seçilerek uygun grafik programları (vektörel ya da pixel tabanlı) kullanılarak istenilen sürede oluşturulması, gerekli düzeltmelerin yapılarak çıktısının alınması sağlanır."
-        },
-        {
-          "theme": "Etiket tasarımı",
+          "theme": "Basında fotoğraf kullanımı",
           "hours": "20",
-          "E": "Etiket tasarımı eskizi\nBilgisayarda etiket oluşturma",
-          "D": "Ürün özelliğine göre etiket tasarımı için eskiz çalışması yapar.\nEtiketi tanımlanır ve etiket çeşitleri sıralanır.\nEtiket tasarımında dikkat edilmesi gereken noktalar açıklanır.\nEtiket tasarımını uygun grafik programlarında hazırlamanın aşamaları açıklanır.\nÜrüne uygun etiket ölçüsünü belirlenerek etiket eskizi çizilip renklendirilir.\nBelirlenen etiket eskizini sayısal (dijital) ortama aktararak istenilen sürede baskıya hazırlar."
+          "E": "Basın Fotoğrafçılığı\nYazılı Basında Fotoğraf Kullanımı",
+          "D": "Basın fotoğrafı türlerini inceler.\nBasın fotoğrafçılığının önemi ve özellikleri açıklanır.\nBasın fotoğrafı türleri açıklanır.\nİçerik bakımından fotoğraf türleri örneklerle gösterilir.\nŞekil bakımından fotoğraf türleri üzerinde durulur.\nDünya’da ve Türkiye’de yazılı basında fotoğraf kullanımı ve oranlarını inceler.\nDünyada ve Türkiye’de yazılı basında fotoğraf kullanımı açıklanır.\nDünyada ve Türkiye’de yazılı basının fotoğraf kullanımını açısından karşılaştırılması yaptırılır."
         },
         {
-          "theme": "Ambalaj maketi hazırlama",
-          "hours": "25",
-          "E": "Ambalaj Maketi Ön Hazırlıkları\nAmbalaj Maketi Eskizi",
-          "D": "Ambalaj tasarımı maketi için gerekli ön hazırlıkları yapar.\nAmbalajın tanımı yapılır, özellikleri ve çeşitleri açıklanır.\nAmbalaj tasarımında dikkat edilmesi gereken hususlar belirtilir.\nKutu ambalajının yapısal ögeleri ile kesim ve kırım çizgilerinin kullanılacağı yerler ve ambalajda pencere kullanılabilecek durumlar açıklanır.\nKonuya yönelik araştırma yapılarak verilerin bir dosyada toplanması sağlanır.\nAmbalaj tasarımı için eskiz çalışmaları yaparak ambalajın maketini hazırlar.\nÖrnek ambalaj çalışmaları incelenir\nÜrün için uygun maket tasarımı belirlenerek maketin açılımının kesim ve kırım yerlerinin çizilmesi istenir.\nÜrün için pencere veya separatör gerekliyse yer ve ölçülerin belirlenmesi istenir.\nHazırlanan tasarım, kesim çizgisi yerlerinden kesilir, yapıştırma kulaklarından birleştirilerek üç boyutlu maket oluşturulur."
+          "theme": "Haber fotoğrafı",
+          "hours": "36",
+          "E": "Haber Fotoğrafı ve haber fotoğrafçılığı\nHaber Fotoğrafı Çekme",
+          "D": "Haber fotoğrafının belirgin özelliklerini inceler.\nHaber fotoğrafını diğer fotoğraf türlerinden ayıran özellikleri doğru ve eksiksiz bir şekilde sıralaması sağlanır.\nHaber fotoğrafının niteliklerini (Düşünsel ir ürün olması, İkna etme gücünün olması, Tarihe tanıklık etmesi, anlık olması, Yazıyla desteklenmesi) doğru ve eksiksiz bir şekilde sıralaması sağlanır.\nBir haber fotoğrafçısının haber fotoğrafı çekme süreci inceletilir.\nHaber fotoğrafı özelliklerine uygun fotoğraf çeker.\nOlayı ve olay yeri incelenerek olayla ilgili detaylar"
         },
         {
-          "theme": "Ambalaj üzeri düzenleme",
-          "hours": "45",
-          "E": "Ambalaj eskizi\nBilgisayarda ambalaj tasarımı",
-          "D": "Ambalaj üzeri düzenlemeleri için elle eskiz çalışmaları yapar.\nAmbalaj üzeri düzenlemeyi oluşturan ögeler sıralanır.\nÖrnek ambalaj çalışmaları gösterilir.\nTasarımda dikkat edilmesi gereken noktalar açıklanır.\nKonuya yönelik araştırma yapılarak verilerin bir dosyada toplanması sağlanır.\nAmbalaj eskizi elle hazırlanarak üzerinde bulunması gereken öğelerin (yönlerine dikkat edilerek) yerleştirilmesi sağlanır.\nElle yaptığı eskiz çalışmalarından uygun olanı bilgisayara aktarır ve gerekli programları kullanarak ambalaj üzeri düzenlemeleri yapar.\nBilgisayarda ambalaj üzeri tasarımının aşamaları açıklanır.\nAmbalajın açılımı çizilerek ambalaj üzeri tasarımın hazırlanması istenir.\nBıçak kesim ve kırım yerlerinin belirlenmesine dikkat edilir.\nÜrün için pencere veya separatör gerekliyse yer ve ölçülerin belirlenmesi gerektiği belirtilir.\nHazırlanan ambalaj tasarımının ürüne uygun malzemeye çıktısı alınır, çizim yerlerinden kesilir, yapıştırma kulaklarından birleştirilerek maket üç boyutlu olarak oluşturulur."
+          "theme": "Magazin fotoğrafı",
+          "hours": "36",
+          "E": "Temel magazin bilgisi ve magazin fotoğrafçılığı\nMagazin gündeme araçları ve kaynakları\nMagazin fotoğrafı çekimi",
+          "D": "Magazin fotoğrafçılığı ile ilgili temel unsurları analiz eder.\nMagazin kavramı tanımı ve özellikleri magazin fotoğrafçısı kavramı, tanımı ve özellikleri ile ilgili temel bilgiler açıklanır.\nMagazin fotoğrafçısının nitelikleri, magazin fotoğrafçısının çalışma koşulları açıklanır.\nMagazin servislerinin ve fotoğraf biriminin yapısı inceletilir.\nMagazin fotoğrafı kaynaklarına yer verilir.\nMagazin fotoğrafçılığının etik boyutu anlatılır.\nMagazin gündemini ve magazin fotoğrafı kaynaklarını takip eder.\nMagazin dergileri ve gazeteleri takip ettirilir.\nMagazin yayını yapan radyo ve televizyonlar takip ettirilir.\nMagazin kaynaklarından bilgi ve belge toplattırılır.\nMagazin Fotoğrafı Çeker.\nMagazin fotoğrafı çekim kriterlerine göre planlama yapması sağlanır.\nUygun yer seçimi yapılarak ortam hazırlatılır.\nUygun çekim tekniklerini yerinde kullanması sağlanır.\nKritik anı yakalaması sağlanır."
         },
         {
-          "theme": "Raportlama teknikleri",
-          "hours": "20",
-          "E": "Tam (Düz) Raport Sistemi\nYarım(Soter) Raport Sistemi",
-          "D": "Deseni tam (düz) raport sistemine göre çizer.\nRaport sistemi tanımlanarak, çeşitleri sıralanır.\nDüz (tam) raport sistemi ve uygulama aşamasındaki işlem basamakları açıklanır.\nDesene göre motifler aks çizgilerine uygun bütünlüğü bozulmadan eklenip çıkartılarak çizim yapılır.\nDeseni yarım (storter) raport sistemine göre çizer.\nYarım (storter) raport sistemi ve uygulama aşamasındaki işlem basamakları açıklanır.\nDesene göre motifler aks çizgilerine uygun bütünlüğü bozulmadan eklenip çıkartılarak çizim yapılır."
+          "theme": "Spor fotoğrafı",
+          "hours": "36",
+          "E": "Temel spor bilgisi ve spor fotoğrafçılığı\nSpor gündemi araçları ve kaynakları\nSpor fotoğrafı çekimi",
+          "D": "Spor fotoğrafçılığı ile ilgili temel unsurları analiz eder.\nÇekim yapılacak yer ve konu ile ilgili randevu ve izin almanın öneminden bahsedilir.\nUygun malzemeyi seçmesi sağlanır.\nGörev yerine zamanında gitmenin önemi üzerinde durulur.\nUygun çekim tekniklerini yerinde kullanarak magazin fotoğrafı çekmeleri istenir.\nUygun fotoğrafın seçilmesi sağlanır.\nSpor gündemini ve spor fotoğrafı kaynaklarını takip eder.\nSpor etkinliklerini yerinde takip etmesi sağlanır.\nSporla ilgili haber kaynaklarının rutin toplantılarını takip etmesi sağlanır.\nSpor kaynaklarından bilgi, belge ve fotoğraf toplanması sağlanır.\nSpor fotoğrafı çeker.\nÇekim yapılacak yer ve konu ile ilgili randevu ve izin alınır.\nGörev yerine zamanında gitmesi sağlanır.\nAmaca uygun pozlama yaptırılır.\nKritik an yakalanarak magazin fotoğrafı çektirilir.\nUygun fotoğrafı seçtirilir."
         }
       ],
-      "hash": "1b7441c66d16375ea9972cb01295b162c4853de12ba4d05f5f08ded63cba5e85",
-      "formDate": "10.07.2025",
-      "grade": "10",
-      "schoolType": "MTAL",
-      "year": "2026-2027",
-      "revision": 1
-    },
-    {
-      "name": "VİDEO ÇEKİM 10",
-      "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf10/grafik.rar",
-      "units": [
-        {
-          "theme": "Çekim öncesi ön hazırlık",
-          "hours": "25",
-          "E": "Video kameranın hazırlanması\nEkipmanların hazırlanması",
-          "D": "Video kamerayı çekim yapılabilir hâle getirir.\nVideo kamera türleri açıklanır, kameralar arasındaki teknik farklılıklar üzerinde durulur.\nÇekim için uygun kamera türü gösterilir.\nVideo kameranın parçalarının söküp takılması sağlanır.\nÇekime hazır hale getirilmesi uygulatılır.\nÇekim için gerekli donanımları kullanıma hazırlar.\nÇekim için gerekli donanımlar açıklanır.\nKayıt yapılacak hafıza kartı gösterilir.\nÜç ayağın kurulması uygulatılır.\nAktarım ve şarj için gerekli kablo bağlantıları sağlanır.\nÇanta ve diğer koruyucu ekipmanları hazırlatılır."
-        },
-        {
-          "theme": "Video kamerası ile çekim yapma",
-          "hours": "65",
-          "E": "Çekim planı\nVideo çekimi",
-          "D": "Video kaydında kullanılacak çekim planlarını belirler.\nVideo çekimlerinde kullanılan çekim planları açıklanır.\nSeçilen çekim planının konuya uygun olmasının önemi üzerinde durulur.\nÇekim planı kompozisyon kuralları çerçevesinde uygulatılır.\nVideo kamera yüksekliğinin uygun olması sağlanır.\nVideo kamerası ile görüntü kaydeder.\nVideo kameranın görüntü kayıt özellikleri açıklanır.\nUygun çekim tekniğini seçmenin önemi üzerinde durulur.\nVideo kamera ile çekim uygulatılır."
-        },
-        {
-          "theme": "Video görüntülerinin kurgusu",
-          "hours": "90",
-          "E": "Görüntüleri aktarma\nVideo kurgu",
-          "D": "Video çekimi tamamlanmış video görüntülerini uygun medya ortamına aktarır.\nÇekilen görüntüleri aktarmak için gerekli ekipmanlar açıklanır.\nÇekilen görüntülerin bir medya ortamına aktarılması sağlanır.\nVideo görüntülerinin bilgisayara aktarılması uygulatılır.\nÇekimi tamamlanmış video görüntülerini ihtiyaçlar doğrultusunda düzenler.\nVideo kurgu programları üzerinde durulur.\nVideo dosya biçimleri(formatları) gösterilir.\nBilgisayara aktarılan görüntüleri video düzenleme yazılımının ara yüzündeki görüntü ve zaman çizelgesinde düzenlemesi sağlanır.\nGörüntüler üzerinde program araçları ile montaj gösterilir.\nGörüntülere müzik ve ses ekleyerek senkron yapması sağlanır.\nSahne geçişlerine geçiş efektleri örneklerle gösterilir.\nFarklı biçimlerde (formatlarda) kaydedilmiş video görüntülerini aynı biçime dönüştürmesi uygulatılır."
-        }
-      ],
-      "hash": "8f892f33e34dce85582c89ae16e848b03b4a6cd8cb76143e8ca452ac95e12f0e",
-      "formDate": "10.07.2025",
-      "grade": "10",
-      "schoolType": "MTAL",
-      "year": "2026-2027",
-      "revision": 1
-    },
-    {
-      "name": "YAYIN GRAFİĞİ 10",
-      "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf10/grafik.rar",
-      "units": [
-        {
-          "theme": "Dergi Sayfası Hazırlama",
-          "hours": "88",
-          "E": "Dergi tasarımı ve özellikleri\nMizanpaj programında dergi tasarımı\nDergi kapağı tasarımı",
-          "D": "Dergi tasarımı için sayfa planı yaparak derginin maket sayfalarını hazırlar.\nKâğıt ebadına göre dergi boyutunu belirlemenin önemi açıklanır.\nDergi mizanpaj kuralları açıklanır.\nDergiyi bölümlere ayırmayla ilgili bilgi verilir, sayfanın kenar boşluklarını vermenin önemi üzerinde durulur.\nDerginin her bölümü için farklı şablon sayfa kullanılması gerektiği açıklanır.\nDergi bölümlerine elde taslak çalışma hazırlanır.\nHazırlanan planı bilgisayar ortamına aktararak mizanpaj programında dergi tasarımını oluşturur.\nDergi mizanpajında metinlerle çalışma ve özel karakterleri metinde kullanmanın önemi açıklanır.\nDergi mizanpajında metinleri biçimlendirmenin önemi açıklanır.\nMizanpaj programında paragraf ve karakter stillerini sıralanır.\nMizanpaj programında madde işaretleri ve"
-        },
-        {
-          "theme": "Gazete Sayfası Hazırlama",
-          "hours": "56",
-          "E": "Gazetede iç ve arka sayfaların tasarımı\nGazetede Birinci (ön) sayfa tasarımı",
-          "D": "Gazetenin ekonomi, kültür sanat, spor, magazin, ilan- reklam ve arka sayfalarını hazırlar.\nGazete mizanpaj kuralları açıklanır.\nGazetede iç sayfalar ve arka sayfanın tasarım özelikleri açıklanır.\nHaber sayfası örnekleri incelenerek sayfa özellikleri ve yer alabilecek konular sıralanır.\nEkonomi sayfası örnekleri üzerinden sayfa özellikleri ve yer alabilecek konular sıralanır.\nKültür sanat sayfası örnekleri üzerinden sayfa özellikleri ve yer alabilecek konular sıralanır.\nSpor ve magazin sayfaları örnekleri üzerinden sayfa özellikleri ve yer alabilecek konular sıralanır.\nArka sayfa örnekleri üzerinden sayfa özellikleri ve yer alabilecek konular sıralanır.\nİlan ve reklam sayfası örnekleri üzerinden sayfa özellikleri ve yer alabilecek konular sıralanır.\nEkonomi, kültür sanat, spor ve magazin sayfalarından biri seçilerek taslak planı yapılır ve mizanpaj programında hazırlanır.\nİlan ve reklam sayfası taslak planı yapılarak mizanpaj programında hazırlanır.\nMizanpaj programında sayfa paket olarak kayıt edilir ve prova baskısı alınır.\nGazetede birinci (ön) sayfayı uygun kurallar çerçevesinde hazırlar.\nBirinci sayfa özellikleri ile tasarımda olması gerekenler açıklanır.\nBirinci sayfa hazırlanırken manşetin önemi belirtilir.\nBirinci sayfa örneklerinin incelenmesi istenir.\nBirinci sayfa taslak planı hazırlanarak manşetin yeri ve büyüklüğü ile logonun yeri planlanır.\nBirinci sayfa şablonu hazırlanarak taslak plana uygun olarak metinler ve görseller ve manşet yerleştirilir."
-        }
-      ],
-      "hash": "4fc234dc158ca0902f61057cdc7df87ece990a66a2f897fd01bafbd26844da7a",
+      "hash": "2fabfa039e8bdc2e7f52b7d8987c29332ec8035bf01501c1d87c6da6cdab5560",
       "formDate": "10.07.2025",
       "grade": "10",
       "schoolType": "MTAL",
@@ -939,6 +884,61 @@
       "revision": 1
     },
     {
+      "name": "İLLÜSTRASYON UYGULAMALARI 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/grafik.rar",
+      "units": [
+        {
+          "theme": "İnsan Figürü",
+          "hours": "64",
+          "E": "İnsan figürü çizimi\nKısa süreli duruşlarda insan figürü çizimi",
+          "D": "Ölçü oran kurallarına, anatomik yapıya, karakteristik özelliklerine, ışığın yönü ve şiddetine dikkat ederek insan figürünü çizip hacimlendirir.\nİnsan figürü ile ilgili kavramlar üzerinde durulur.\nKadın, erkek, çocuk ve genç figürlerinin ideal oranları açıklanır.\nFarklı duruşlarda kalça pozisyonunun önemi açıklanır.\nİnsan figürü deseninde dengenin önemi açıklanır.\nİnsan figürü çizim aşamaları sıralanır.\nFarklı bakış açılarından, farklı duruşlarda insan figürünü kurallarına uygun çizdirilerek, ışık yönü-şiddetine dikkat ederek figüre hacim vermesi sağlanır.\nİnsan figürünü, zamanı iyi kullanarak ışığın yönü ve şiddeti ile anatomik yapıya uygun, kısa süreli duruşlar hâlinde çizer.\nKısa süreli duruşlarda insan figürü çizmenin yöntem ve teknikleri açıklanır.\nİnsan figürünü, anatomik yapıya ve karakteristik özelliklere uygun, kısa süreli duruşlar halinde çizmesi sağlanır."
+        },
+        {
+          "theme": "İnsan Figürü Detayları",
+          "hours": "32",
+          "E": "El ve kol çizimleri\nAyak ve bacak çizimleri",
+          "D": "El ve kolu farklı duruş ve bakış açılarından anatomik yapısına, ışığın yönü ve şiddetine dikkat ederek çizip hacimlendirir.\nErkek, kadın, çocuk ve genç insan elleri arasındaki fark açıklanır.\nEl ve kolun oranları açıklanır.\nEli ve kolu karakteristik özelliklerine uygun çizerek, farklı duruşlarla farklı açılarından, ışığın yönüne, ışığın şiddetine göre hacim vermesi sağlanır.\nAyak ve bacağı farklı duruş ve bakış açılarından anatomik yapısına, ışığın yönü ve şiddetine dikkat ederek çizip hacimlendirir.\nAyağın ve bacağın oranlarını açıklanır.\nAyak ve bacağı karakteristik özelliklerine uygun çizerek, farklı duruşlarla farklı açılarından, ışığın yönüne, ışığın şiddetine göre hacim vermesi sağlanır."
+        },
+        {
+          "theme": "Portre Çizimi",
+          "hours": "32",
+          "E": "Canlı modelden baş çizimi ve hacimlendirilmesi\nYüzün ayrıntılarını etüt etme\nİnsan başını ayrıntılarıyla (göz, kulak, burun, dudak vb.) etüt etme",
+          "D": "İnsan başını, farklı duruş ve bakış açılarından anatomik yapısı ve karakteristik özelliklerine uygun çizip ışığın yönü ve şiddetine dikkat ederek hacimlendirir.\nİnsan başının oranları açıklanır.\nBaşın yaş ve cinsiyete göre değişen özellikleri açıklanır.\nÇizim aşamalarına göre hacimlendirmede dikkat edilecek noktalar açıklanır.\nYüzün ayrıntılarını, farklı duruş ve bakış açılarından anatomik yapısı ve karakteristik özelliklerine uygun çizip ışığın yönü ve şiddetine dikkat ederek hacimlendirir.\nBurnun, dudağın, gözün ve kulağın anatomik özellikleri açıklanır.\nİki gözü birlikte çizerken dikkat edilmesi gereken noktalar"
+        },
+        {
+          "theme": "İmgesel Kompozisyon",
+          "hours": "40",
+          "E": "İmgesel çizimler\nHayvan figürü çizimi\nHareketli insan figürü çizimi\nMekân çizimi",
+          "D": "Farklı objeler kullanarak imgesel kompozisyon kurgulayıp etüt eder.\nİllüstrasyon tanımlanarak, kullanım alanlarına göre illüstrasyon türleri sıralanır.\nİmgesel tasarım tanımlanarak imgesel çalışmanın önemin anlatılır.\nHayalden farklı objeler detaylı çizdirilir.\nHayalden farklı objelerden oluşan basit bir konu zihinde oluşturup taslak halinde çizdirilerek konunun hacimlendirilmesi sağlanır.\nHareketli hayvan figürlerini anatomik yapıya uygun hayalden etüt eder.\nGörsellerden hayvan figürlerini oran-orantısına dikkat ederek çizmesi sağlanır.\nHayvan figürlerini hacimlendirmesi sağlanır.\nAynı figürleri farklı kompozisyonlarda kurgulayarak hayali çizerek hacimlendirmesi sağlanır.\nHayvan figüründen karakter tasarımı ve model sayfası (model sheet) hazırlanması sağlanır.\nHareketli insan figürlerini anatomik yapıya uygun hayalden etüt eder.\nModelden, insan figürünü dört farklı yönden (ön, arka, sağ yan, sol yan) kurallarına uygun oran-orantısına dikkat ederek çizmesi sağlanır.\nİnsan figüründen yararlanarak karakter tasarımı yapması sağlanır.\nmodel sayfası (model sheet) hazırlanması sağlanır\nBelirlenen bir konu ile aynı figürlerden kurgu yaparak kompozisyon oluşturularak hacimlendirilmesi sağlanır.\nFigürleri ve nesneleri mekân kurgusu içinde perspektif kurallarına uygun yerleştirir.\nPerspektif kurallarına göre iç mekân tasarımı yaptırılır.\nÇizilen nesne, hayvan ve insan figürünü iç mekânla birlikte çözümlenmesi sağlanır.\nİç mekân çizimini hacimlendirilmesi sağlanır.\nPerspektif kurallarına göre dış mekân tasarımı yaptırılır.\nÇizilen nesne, hayvan ve insan figürünü dış mekânla birlikte çözümlenmesi sağlanır.\nDış mekân çizimini hacimlendirilmesi sağlanır."
+        },
+        {
+          "theme": "Öykü Resimleme",
+          "hours": "56",
+          "E": "Karakter çizimi\nÖykü resimleme",
+          "D": "Konuya uygun karakter çizimi yapar ve sulu boya tekniği ile renklendirir.\nİlüstrasyon tanımlanarak örnekleri inceletilir.\nSulu boya tekniğinin özellikleri açıklanarak, tarihçesi hakkında bilgi verilir.\nSulu boya tekniğinde kullanılan araç ve gereçleri sıralanır.\nSulu boya tekniğinde dikkat edilmesi gereken noktaları örneklerle gösterilir.\nSulu boya tekniğini doğal objelerde uygular.\nTasarlanan karakterin Desen hafifçe çizilerek ışık gölge alanların tespit ettirilir\nLavi tekniği ile çalışmanın renklendirilmesi sağlanır.\nKuru ve ıslak yöntemleri birlikte kullanarak çalışmanın renklendirilmesi sağlanır.\nEkolin (anilin) boya ile çalışmanın renklendirilmesi sağlanır.\nKuru-sulu kalemlerle (aquarell) çalışmanın renklendirilmesi sağlanır.\nÖykünün içeriğine uygun kompozisyon çizerek sulu boya tekniği ile renklendirir.\nÇocuk hikâye kitaplarının illüstrasyonunu yapılırken dikkat edilecek noktalar açıklanır.\nKonuya uygun çizim yaparak, sulu boya tekniği ile renklendirilmesi sağlanır.\nÇalışmanın paspartulanması sağlanır."
+        },
+        {
+          "theme": "Kitap Kapağı Resimleme",
+          "hours": "24",
+          "E": "Kitap kapağı çizimi\nKitap kapağı illüstrasyonunu renklendirme",
+          "D": "Kitabın içeriğine uygun kitap kapağı eskizini çizer.\nKitap kapağında bulunan ögeleri açıklanır.\nKitap kapağı resimlerken dikkat edilecek noktaları açıklar.\nKapağın ölçülerini belirlenerek kitabın içeriğine uygun, çarpıcı olacak şekilde eskizinin çizilmesi sağlanır.\nKitap kapağını, kullandığı tekniğe uygun renklendirir.\nKitap kapağı resimlemede kullanılan teknikler üzerinde durulur.\nKitap kapağı tasarımı uygun kâğıda istenilen teknikle renklendirir.( Sulu boya, lavi, ekolin, kuru-sulu kalemler)"
+        },
+        {
+          "theme": "Storyboard",
+          "hours": "40",
+          "E": "Storyboard hazırlama\nStoryboard renklendirme",
+          "D": "Senaryoya uygun görüntüleri (görsel, tipografik unsurlar, logo vb.) ve metin alanlarını çizer.\nStoryboard (storibord) tanımlanarak ‘storyboard’un kullanıldığı alanlar açıklanır.\nTv reklamcılığı için storyboard hazırlamanın önemini açıklanır.\nStoryboard hazırlamanın işlem basamakları açıklanır.\nStoryboard tasarımında dikkat edilecek noktaları açıklanır.\nSenaryonun kaç kareden oluşacağını belirlenir.\nBelirlenen görüntülerin (görseller, tipografik unsurlar, logo vb.) eskizlerini ölçülü karelere çizimleri yaptırılır.\nMetin alanlarının storyboard’a yerleştirilmesi sağlanır.\nMetinleri yazarak storyboard çalışmasını farklı tekniklerle renklendirir.\nStoryboard tasarımında kullanılan boyama tekniklerini sıralamaları açıklanır.\nMarker boyaların özelliklerini açıklanır.\nSuluboya (ekolin) ve marker kalemlerle açıktan koyuya tonlama yaparak storyboard’u renklendirmesi sağlanır.\nKarelerin altına metni belirlenen ölçüde yazması sağlanır."
+        }
+      ],
+      "hash": "57f7591956bdf79925aff7f68f0c6a836fcf5b88166dbd151dfe73131dc2f91d",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
       "name": "9. animasyon_atolyesi_dbf",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf10/grafik.rar",
@@ -946,14 +946,14 @@
         {
           "theme": "Animasyonun Gelişimi",
           "hours": "72",
-          "E": "Animasyon tarihi\nAnimasyon denemeleri",
-          "D": "Animasyonu tanımlar, animasyon tarihini ve gelişimini açıklar.\nİlk optik oyuncak ve animasyon denemeleri yapar."
+          "E": "Animasyon tarihi – Animasyonun tanımı\nAnimasyon tarihi – Animasyon tarihi (animasyonun ortaya çıktığı dönemler, animasyon sanatçıları)\nAnimasyon tarihi – Türkiye’de animasyonun tarihi gelişimi\nAnimasyon denemeleri – Animasyon ve sinema sanatı ilişkisi\nAnimasyon denemeleri – Animasyonun 12 temel ilkesi; esneme ve bükülme, harekete hazırlık\nAnimasyon denemeleri – İlk optik oyuncak (Zoetrope, Flipebook) uygulamaları yaptırılır\nAnimasyon denemeleri – İlk animasyon örnekleri",
+          "D": "Animasyonu tanımlar, animasyon tarihini ve gelişimini açıklar.\nAnimasyonu tanımlar, animasyon tarihini ve gelişimini açıklar.\nAnimasyonu tanımlar, animasyon tarihini ve gelişimini açıklar.\nİlk optik oyuncak ve animasyon denemeleri yapar.\nİlk optik oyuncak ve animasyon denemeleri yapar.\nİlk optik oyuncak ve animasyon denemeleri yapar.\nİlk optik oyuncak ve animasyon denemeleri yapar."
         },
         {
           "theme": "Animasyon Uygulamaları",
           "hours": "72",
-          "E": "Animasyon örnekleri\nNesne animasyonu",
-          "D": "Animasyon örneklerini inceler.\nNesne animasyonu yapar."
+          "E": "Animasyon örnekleri – Kısa ve uzun metrajlı animasyon film örneklerinin incelenmesi sağlanır\nAnimasyon örnekleri – Manga ve Anime örneklerle\nAnimasyon örnekleri – D animasyon film örnekleri\nAnimasyon örnekleri – Güncel animasyon film örnekleri\nNesne animasyonu – Stop-motion animasyonu\nNesne animasyonu – Stop-motion animasyon örnekleri inceletilir\nNesne animasyonu – Stop-motion animasyon uygulaması yaptırılır",
+          "D": "Animasyon örneklerini inceler.\nAnimasyon örneklerini inceler.\nAnimasyon örneklerini inceler.\nAnimasyon örneklerini inceler.\nNesne animasyonu yapar.\nNesne animasyonu yapar.\nNesne animasyonu yapar."
         }
       ],
       "hash": "6971e3555e6fa97aab49846d6e3a36f94c7413509f0c59e02cb219d2d087a856",
@@ -971,8 +971,8 @@
         {
           "theme": "Çekim Ekipmanlarının Hazırlanması",
           "hours": "21",
-          "E": "Fotoğraf makinesini hazırlama\nObjektifi hazırlama\nYardımcı ekipmanları hazırlama",
-          "D": "İş sağlığı ve güvenliği tedbirleri doğrultusunda çekim ortamını hazırlayarak amaca uygun deneme çekimleri yapar.\nÇekimde uygun olarak kullanılacak objektif değişimini yapar.\nÇekimde kullanılacak yardımcı ekipmanları hazır hâle getirir."
+          "E": "Fotoğrafın bulunuşu, gelişimi ve fotoğraf makinesinin çalışma mantığı – Fotoğraf makinesi çeşitleri\nMakina gövdesinin bölümleri – Çekim yapılacak konuya uygun makineyi belirleyerek çekim ortamını\nObjektifi hazırlama\nYardımcı ekipmanları hazırlama",
+          "D": "İş sağlığı ve güvenliği tedbirleri doğrultusunda çekim ortamını hazırlayarak amaca uygun deneme çekimleri yapar.\nİş sağlığı ve güvenliği tedbirleri doğrultusunda çekim ortamını hazırlayarak amaca uygun deneme çekimleri yapar.\nÇekimde uygun olarak kullanılacak objektif değişimini yapar.\nÇekimde kullanılacak yardımcı ekipmanları hazır hâle getirir."
         },
         {
           "theme": "Fotoğraf Makinesinde Temel Ayarlar",
@@ -983,8 +983,8 @@
         {
           "theme": "Temel Işık ve Kompozisyon",
           "hours": "18",
-          "E": "Işık\nKadraj",
-          "D": "Fotoğraf çekimi için uygun ışık yönünü belirler.\nTemel kompozisyon kurallarına uygun kadraj oluşturur."
+          "E": "Işık – Işığa göre renk oluşumu\nIşık – Işık kaynakları ve aydınlatma yönleri\nIşık kaynağı ve aydınlatma yönleri ayarlanarak farklı aydınlatma – Çekilen fotoğrafların aydınlatma yönlerinin bulunm\nKadraj – Kompozisyon öğeleri sıralanır ve, /3 kuralının önemi örneklerle\nKadraj – Yöneliş çizgileri örneklerle – Fotoğraflar kompozisyon kurallarına göre yorumlatılır\nKompozisyon kurallarına uygun kadraj oluşturularak fotoğraf çekilmesi sağlanır – Çekilen fotoğraflar kompozisyon kura",
+          "D": "Fotoğraf çekimi için uygun ışık yönünü belirler.\nFotoğraf çekimi için uygun ışık yönünü belirler.\nFotoğraf çekimi için uygun ışık yönünü belirler.\nTemel kompozisyon kurallarına uygun kadraj oluşturur.\nTemel kompozisyon kurallarına uygun kadraj oluşturur.\nTemel kompozisyon kurallarına uygun kadraj oluşturur."
         },
         {
           "theme": "Temel Fotoğraf Çekimi",
@@ -1008,26 +1008,26 @@
         {
           "theme": "Nokta-Çizgi",
           "hours": "42",
-          "E": "Temel Tasarım Elemanı Olarak Nokta\nTemel Tasarım Elemanı Olarak Çizgi\nNokta ve Çizgi\nPaspartu",
-          "D": "Nokta ile yüzey düzenlemeleri yapar.\nÇizgi ile yüzey düzenlemeleri yapar.\nNokta ve çizgiyi birlikte kullanarak yüzey düzenlemeleri yapar.\nÇalışmaya uygun malzeme ve renk seçimini yaparak paspartulama yapar."
+          "E": "Temel tasarım eğitiminin önemi\nNokta tanımlanarak plastik sanatlardaki önemi\nÇizgi tanımlanarak plastik sanatlardaki önemi\nÇizgi çeşitleri açıklanarak çizginin psikolojik ve karakteristik etkileri\nNokta ve Çizgi\nPaspartu",
+          "D": "Nokta ile yüzey düzenlemeleri yapar.\nNokta ile yüzey düzenlemeleri yapar.\nÇizgi ile yüzey düzenlemeleri yapar.\nÇizgi ile yüzey düzenlemeleri yapar.\nNokta ve çizgiyi birlikte kullanarak yüzey düzenlemeleri yapar.\nÇalışmaya uygun malzeme ve renk seçimini yaparak paspartulama yapar."
         },
         {
           "theme": "Tasarı İlkeleri",
           "hours": "36",
-          "E": "Form ve Kompozisyon\nÜç Boyutlu Formlar",
-          "D": "Oluşturduğu geometrik şekil veya biçimlerle tasarı ilkelerine uygun iki boyutlu yüzey düzenlemeleri yapar.\nOluşturduğu üç boyutlu geometrik formlarla tasarı ilkelerine uygun üç boyutlu düzenlemeler yapar."
+          "E": "Form ve Kompozisyon – Kompozisyonun önemi açıklanarak iki boyut ve üç boyut kavramları\nForm ve Kompozisyon – Kompozisyon ögeleri açıklanır ve zemin biçim ilişkisi\nForm ve Kompozisyon – Tasarı ilkeleri açıklanarak örnekler\nForm ve Kompozisyon – Form kavramı açıklanır, geometrik şekillerden hareketle eksiltme\nÜç Boyutlu Formlar – Sanat eğitiminde üç boyutlu çalışmalar yapmanın önemi\nÜç Boyutlu Formlar – Üç boyutlu formlar oluşturulması sağlanır",
+          "D": "Oluşturduğu geometrik şekil veya biçimlerle tasarı ilkelerine uygun iki boyutlu yüzey düzenlemeleri yapar.\nOluşturduğu geometrik şekil veya biçimlerle tasarı ilkelerine uygun iki boyutlu yüzey düzenlemeleri yapar.\nOluşturduğu geometrik şekil veya biçimlerle tasarı ilkelerine uygun iki boyutlu yüzey düzenlemeleri yapar.\nOluşturduğu geometrik şekil veya biçimlerle tasarı ilkelerine uygun iki boyutlu yüzey düzenlemeleri yapar.\nOluşturduğu üç boyutlu geometrik formlarla tasarı ilkelerine uygun üç boyutlu düzenlemeler yapar.\nOluşturduğu üç boyutlu geometrik formlarla tasarı ilkelerine uygun üç boyutlu düzenlemeler yapar."
         },
         {
           "theme": "Açık-Koyu",
           "hours": "24",
-          "E": "Açık-Koyu İle İlgili Kavramlar\nAçık-Koyu İle Yüzey Düzenlemesi",
-          "D": "Işığa dikkat ederek açık-koyu ile geometrik formları hacimlendirir.\nAçık-koyu ile hacim verilen geometrik formlardan yüzey düzenlemesi yapar."
+          "E": "Açık-Koyu İle İlgili Kavramlar – Açık-koyu, ton, ton çubuğu (valör) kavramları\nAçık-Koyu İle İlgili Kavramlar – Verilen ölçülerde ton çubuğu uygulatılır\nAçık-Koyu İle İlgili Kavramlar – Geometrik form hacimlendirmeleri yaptırılır\nAçık-Koyu İle Yüzey Düzenlemesi – Yüzey düzenlemesi yaparken dikkat edilecek hususlar\nAçık-Koyu İle Yüzey Düzenlemesi – Hacimlendirilen özgün geometrik formlarla yüzey düzenleme yaptırılır",
+          "D": "Işığa dikkat ederek açık-koyu ile geometrik formları hacimlendirir.\nIşığa dikkat ederek açık-koyu ile geometrik formları hacimlendirir.\nIşığa dikkat ederek açık-koyu ile geometrik formları hacimlendirir.\nAçık-koyu ile hacim verilen geometrik formlardan yüzey düzenlemesi yapar.\nAçık-koyu ile hacim verilen geometrik formlardan yüzey düzenlemesi yapar."
         },
         {
           "theme": "Renk",
           "hours": "54",
-          "E": "Renk Bilgisi\nRenk Kontrastları\nRenk Analizi\nKolaj Tekniği",
-          "D": "Renk tonlarını doğru yerlerde kullanarak renk çemberi yapar.\nRenk kontrastlıkları ile ilgili yüzey düzenlemeleri yapar.\nRenk analizi yapar.\nKolaj tekniği ile yüzey düzenler."
+          "E": "Renk Bilgisi – Renk bilgisi\nRenk Bilgisi – Guaj boya tekniğinin özellikleri\nRenk Bilgisi – Ana ve ara renkleri doğru yerlerde kullandırarak renk çemberi uygulatılır\nRenk Bilgisi – Ana ve ara renkler guaj boyanın kıvamına dikkat edilerek hazırlatılır\nRenk Kontrastları – Renk kontrastlıkları\nRenk Kontrastları – Renklerin psikolojik etkileri\nRenk Kontrastları – Yalın renk, açık-koyu, sıcak-soğuk, kalite ve miktar kontrastları ile\nRenk Analizi\nKolaj Tekniği – Kolaj tekniği\nKolaj Tekniği – Fotoğraftaki bazı bölümler gelişigüzel kestirilip yırttırılır\nKolaj Tekniği – Çıkarılan yerler fotoğrafa sadık kalınarak farklı tekniklerle tamamlatılır",
+          "D": "Renk tonlarını doğru yerlerde kullanarak renk çemberi yapar.\nRenk tonlarını doğru yerlerde kullanarak renk çemberi yapar.\nRenk tonlarını doğru yerlerde kullanarak renk çemberi yapar.\nRenk tonlarını doğru yerlerde kullanarak renk çemberi yapar.\nRenk kontrastlıkları ile ilgili yüzey düzenlemeleri yapar.\nRenk kontrastlıkları ile ilgili yüzey düzenlemeleri yapar.\nRenk kontrastlıkları ile ilgili yüzey düzenlemeleri yapar.\nRenk analizi yapar.\nKolaj tekniği ile yüzey düzenler.\nKolaj tekniği ile yüzey düzenler.\nKolaj tekniği ile yüzey düzenler."
         },
         {
           "theme": "Doku ve Strüktür",

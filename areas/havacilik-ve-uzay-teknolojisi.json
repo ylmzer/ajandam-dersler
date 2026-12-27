@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 1,
+  "version": 2,
   "area": "Havacılık ve Uzay Teknolojisi",
   "courses": [
     {
@@ -11,8 +11,8 @@
         {
           "theme": "Farklı Yöntemlerle Elektrik Üretimi",
           "hours": "16",
-          "D": "Farklı yöntemlerle üretilen elektriği test edebilme",
-          "E": "Emniyet Tedbirlerini Alma",
+          "D": "Farklı yöntemlerle üretilen elektriği test edebilme\nFarklı yöntemlerle üretilen elektriği test edebilme\nFarklı yöntemlerle üretilen elektriği test edebilme\nFarklı yöntemlerle üretilen elektriği test edebilme\nFarklı yöntemlerle üretilen elektriği test edebilme\nFarklı yöntemlerle üretilen elektriği test edebilme\nFarklı yöntemlerle üretilen elektriği test edebilme\nFarklı yöntemlerle üretilen elektriği test edebilme\nFarklı yöntemlerle üretilen elektriği test edebilme\nFarklı yöntemlerle üretilen elektriği test edebilme\nFarklı yöntemlerle üretilen elektriği test edebilme\nFarklı yöntemlerle üretilen elektriği test edebilme",
+          "E": "Elektrik Atölyesinde Emniyet Tedbirleri\nEmniyet Tedbirlerini Alma – Elektrik Akımının İnsana Etkisi\nEmniyet Tedbirlerini Alma – Yangın Türleri / Elektrik Atölyesinde Çıkması Muhtemel\nEmniyet Tedbirlerini Alma – Elektrik Atölyesinde Yangına Müdahale ve / Elektrik Kazaları\nEmniyet Tedbirlerini Alma – Elektrik Kazalarında İlk Yardım\nAtomun Yapısı / Elektron Yörünge Dağılımı\nİletkenler / Yalıtkanlar\nYarı İletkenler / Statik Elektrik Kavramı\nStatik Elektrik Yüklerinin Ölçülmesi\nElektrik İletimi / Elektrik Üretiminin Gelişim Evreleri\nElektrik Elde Etme Yöntemleri / Yapılarına Göre Pil Çeşitleri\nPillerin İç Direnci / Pillerin Bağlantıları",
           "steps": "Elektrik atölyesinde uyulması gereken emniyet tedbirlerini almak ve elektrik kazalarında ilk müdahale ve ilk yardım uygulamalarını yapmak Çeşitli iletken, yalıtkan ve yarı iletken maddelerin atom şemalarını çizmek Elektroskop kullanarak statik elektrik ölçümü yapmak Manyetik etki ile bobin kullanarak elektrik elde etmek Farklı pilleri seri-paralel bağlayarak eşdeğer iç direnci ve eşdeğer gerilimi ölçmek",
           "skills": "SDB2.2",
           "values": "D16.3",
@@ -21,25 +21,27 @@
         {
           "theme": "Elektriksel Büyüklükler",
           "hours": "16",
-          "D": "Elektriksel büyüklükleri ölçebilme",
-          "E": "Avometreyle Akım Ölçme",
+          "D": "Elektriksel büyüklükleri ölçebilme\nElektriksel büyüklükleri ölçebilme\nElektriksel büyüklükleri ölçebilme\nElektriksel büyüklükleri ölçebilme\nElektriksel büyüklükleri ölçebilme\nElektriksel büyüklükleri ölçebilme\nElektriksel büyüklükleri ölçebilme\nElektriksel büyüklükleri ölçebilme\nElektriksel büyüklükleri ölçebilme\nElektriksel büyüklükleri ölçebilme\nElektriksel büyüklükleri ölçebilme\nElektriksel büyüklükleri ölçebilme",
+          "E": "Avometre ile Akım Ölçme – Elektrik Akımı\nAvometre ile Akım Ölçme – Akım Şiddeti, Birimleri ve Dönüşümleri / Elektrik Akımı Çeşitleri\nAvometrelerde Akım Kademesi\nAkım Ölçme / Temel Kavramlar\nAvometre ile Gerilim Ölçme – Gerilim Birimleri ve Dönüşümleri\nAvometrelerde Gerilim Ölçüm Kademesi / Gerilim ve EMK Ölçme\nAvometre ile Direnç Ölçme – Direnç\nDirenç Birimleri ve Dönüşümleri / Avometrelerde Direnç Ölçüm Kademesi\nAvometre ile Direnç Ölçme – Direnç Ölçme\nAvometre Çeşitleri / Elektriksel İş ve Enerji\nElektriksel Güç\nİş, Güç ve Enerji Hesaplamaları / İş ve Güç Ölçme",
           "steps": "Avometreyi devreye bağlayarak akım ölçmek Avometreyi devreye bağlayarak gerilim ölçmek Direnç değerlerini avometre ile ölçmek Avometre ile akım-gerilim-direnç ölçmek İş, güç ve enerji ile ilgili hesaplama ve ölçümleri yapmak",
-          "values": "D3.3"
+          "values": "D3.3",
+          "weights": "1,5,1,3,1,2,2,2,2,5,2,2"
         },
         {
           "theme": "Dirençli Devrelerde Elektrik Kanunları",
           "hours": "24",
-          "D": "Dirençli devrelerde elektrik kanunlarını uygulayabilme",
-          "E": "Direnç Renk Kodlarıyla Direnç Değeri Okuma Dirençleri Bağlama Potansiyometre ve Reosta Bağlantılarını Yapma Wheatstone Köprüsü Bağlantısını Yapma",
+          "D": "Dirençli devrelerde elektrik kanunlarını uygulayabilme\nDirençli devrelerde elektrik kanunlarını uygulayabilme\nDirençli devrelerde elektrik kanunlarını uygulayabilme\nDirençli devrelerde elektrik kanunlarını uygulayabilme\nDirençli devrelerde elektrik kanunlarını uygulayabilme\nDirençli devrelerde elektrik kanunlarını uygulayabilme\nDirençli devrelerde elektrik kanunlarını uygulayabilme\nDirençli devrelerde elektrik kanunlarını uygulayabilme\nDirençli devrelerde elektrik kanunlarını uygulayabilme\nDirençli devrelerde elektrik kanunlarını uygulayabilme\nDirençli devrelerde elektrik kanunlarını uygulayabilme\nDirençli devrelerde elektrik kanunlarını uygulayabilme",
+          "E": "Direnç ve Öz Direnç Kavramı\nDirenç Çeşitleri\nDirenç Renk Kodları\nDirençleri Bağlama – Seri Bağlantı / Paralel Bağlantı\nDirençleri Bağlama – Karışık Bağlantı\nDirençleri Bağlama – Breadboard ve Yapısı\nPotansiyometre Devre Bağlantıları\nPotansiyometre İçyapısı ve Çeşitleri / Reosta İçyapısı ve Çeşitleri\nPotansiyometre ve Reosta – Reosta Devre Bağlantıları\nWheatstone Köprüsü\nOhm Kanunu\nKirchhoff Akım Kanunu / Kirchhoff Gerilim Kanunu",
           "steps": "Renk kodu ile bulunan direnci, avometreyle de ölçerek karşılaştırmak Bağladığı dirençlerin avometre ile toplamını ölçerek hesap yoluyla bulduğu değer ile karşılaştırmak Potansiyometre ve reostadaki direnç değişimini sağlayarak akım-gerilimdeki değişikliği tespit etmek Wheatstone köprüsüne bilinmeyen direnci bağlayarak ölçme işlemini yapmak Ohm kanunu deneyini yapmak ve deney ölçümleri ile ohm kanunu hesaplamalarını karşılaştırmak Ohm ve Kirchhoff’un akım ve gerilim kanunlarına göre karışık bağlı devre kurmak, teorik hesaplamalar yapmak ve kurulan devrede akım ve gerilim ölçümleri gerçekleştirmek Deney sonuçları ile hesaplama sonuçlarını karşılaştırmak ve Ohm ile Kirchhoff kanunlarının doğruluğunu değerlendirmek",
           "values": "D3.4",
-          "literacy": "OB2, OB4"
+          "literacy": "OB2, OB4",
+          "weights": "1,4,3,2,2,2,2,1,2,1,2,2"
         },
         {
           "theme": "Kondansatörler",
           "hours": "12",
-          "D": "Kondansatörlerle ilgili işlemleri yapabilme",
-          "E": "Kondansatörün Yapısı ve Kapasitesi Kondansatör Seçme Kondansatör Renk ve Rakam Kodları",
+          "D": "Kondansatörlerle ilgili işlemleri yapabilme\nKondansatörlerle ilgili işlemleri yapabilme\nKondansatörlerle ilgili işlemleri yapabilme\nKondansatörlerle ilgili işlemleri yapabilme\nKondansatörlerle ilgili işlemleri yapabilme\nKondansatörlerle ilgili işlemleri yapabilme\nKondansatörlerle ilgili işlemleri yapabilme\nKondansatörlerle ilgili işlemleri yapabilme\nKondansatörlerle ilgili işlemleri yapabilme\nKondansatörlerle ilgili işlemleri yapabilme\nKondansatörlerle ilgili işlemleri yapabilme",
+          "E": "Kondansatörün Yapısı ve Sembolü\nKondansatörün Kapasite Birimleri\nKondansatör Çeşitleri\nKondansatör Renk Kodları\nKondansatör Harf ve Rakam Kodları\nKondansatörlerin Seri Bağlantısı\nKondansatörlerin Paralel Bağlantısı\nKondansatörlerin Karışık (Seri-Paralel)\nKondansatörün Özellikleri ve Sağlamlık Testi\nKondansatörlerin Kısa ve Açık Devre\nKondansatörlerdeki Sızıntı Akımı",
           "steps": "Kapasite, gerilim değeri ve çeşidine göre kondansatör kapasitesini etkileyen faktörleri listeleyerek devre özelliklerine uygun kondansatör seçmek Kondansatörlerin renk bantlarına ve yapısına göre kondansatör kapasitesini ve çalışma gerilimini tespit etmek",
           "skills": "SDB2.2",
           "values": "D3.3, D17.2",
@@ -48,16 +50,16 @@
         {
           "theme": "Kablo ve Konnektörler",
           "hours": "28",
-          "D": "Kablo ve konnektör ile ilgili işlemleri yapabilme",
-          "E": "Kablo Demetleme Sıkıştırılmış, Bükülmüş ve Demetlenmiş Kablo Testi Konnektörlere Pin Sökme- Takma Süreklilik, Yalıtım ve Bağlama (Bonding) Teknikleriyle Kablo Testi",
+          "D": "Kablo ve konnektör ile ilgili işlemleri yapabilme\nKablo ve konnektör ile ilgili işlemleri yapabilme\nKablo ve konnektör ile ilgili işlemleri yapabilme\nKablo ve konnektör ile ilgili işlemleri yapabilme\nKablo ve konnektör ile ilgili işlemleri yapabilme\nKablo ve konnektör ile ilgili işlemleri yapabilme\nKablo ve konnektör ile ilgili işlemleri yapabilme\nKablo ve konnektör ile ilgili işlemleri yapabilme\nKablo ve konnektör ile ilgili işlemleri yapabilme\nKablo ve konnektör ile ilgili işlemleri yapabilme\nKablo ve konnektör ile ilgili işlemleri yapabilme\nKablo ve konnektör ile ilgili işlemleri yapabilme",
+          "E": "Elektrik Kablo Çeşitleri\nElektrik Kablo Değerleri / Kablo Kesmede Kullanılan Teçhizat ve\nKablo Sıyırmada Kullanılan Teçhizat ve\nKablo Sıkıştırma İşleminde Kullanılan\nKablo Sıyırma / Kablo Sıkıştırma\nKablo Bağı Bağlama İşlemi / Kablo Demeti Oluşturma İşlemi\nKablo Çekme Testi\nKablo Demeti Test Etme / Konnektöre Pin Takma\nKonnektörden Pin Sökme / Süreklilik Testi\nYalıtım Testi\nBağlama Testi / Uçak Elektrik Hatlarında Oluşabilecek\nElektriksel Kabloların Bağlantı",
           "steps": "Elektrik kabloları ve kablo değerlerini listeleyerek crimp aletlerini çeşitli kablo ve kablo demetlerinde kullanmak Uygun yöntemlerle kablo demetleme işlemi yapmak Sıkıştırılmış, bükülmüş ve demetlenmiş kablo ve konnektör örneklerini inceleyerek bunların süreklilik, izolasyon ve temas durumunu test etmek Pin takma ve sökme işlemlerini yapmak Test aletlerini kullanarak basit arıza tespit tekniklerinin uygulanmasıyla süreklilik, yalıtım, bonding işlem ve testlerini yapmak EWIS işlemlerini yapmak",
           "skills": "SDB2.2"
         },
         {
           "theme": "Aydınlatma Bağlantıları",
           "hours": "16",
-          "D": "Aydınlatma bağlantılarını yapabilme",
-          "E": "Elektrikle Çalışan Ünite Sembolleri Elektrik Diyagramları Zayıf Akım Devreleri",
+          "D": "Aydınlatma bağlantılarını yapabilme\nAydınlatma bağlantılarını yapabilme\nAydınlatma bağlantılarını yapabilme\nAydınlatma bağlantılarını yapabilme\nAydınlatma bağlantılarını yapabilme\nAydınlatma bağlantılarını yapabilme\nAydınlatma bağlantılarını yapabilme\nAydınlatma bağlantılarını yapabilme\nAydınlatma bağlantılarını yapabilme\nAydınlatma bağlantılarını yapabilme\nAydınlatma bağlantılarını yapabilme\nAydınlatma bağlantılarını yapabilme",
+          "E": "Besleme ve Güç Devre Elemanları Sembolleri\nAnahtar Sembolleri / Bağlantı Sembolleri\nKonnektör Sembolleri\nBobin ve Transformatör Sembolleri / Işık, Ses ve Ölçme Devre Elemanları\nGenel Aydınlatmada Kullanılan Elektrik\nUçak Aydınlatmasında Kullanılan Elektrik / Zayıf Akım Devrelerini Kurma\nZayıf Akım Devreleri Yapılırken Dikkat / Zayıf Akım Devre Çizimleri\nAydınlatma Devrelerini Kurma\nAydınlatma Devreleri Yapılırken / Aydınlatma Devre Çizimleri\nHaricî Aydınlatma\nDâhilî Aydınlatma / ATA 100 Işık Bölümü\nUçaktaki Haricî Aydınlatma Bağlantıları",
           "steps": "Elektrikle çalışan ünite sembollerini listeleyerek tipik elektrik diyagramlarını ve sistem şemalarını yorumlamak Zayıf akım devrelerini çalıştırmak Aydınlatma devrelerini çalıştırmak Uçaktaki haricî ve dâhilî aydınlatmaları listeleyerek uçaktaki haricî ve dâhilî lamba bağlantılarını yapmak Lamba-flament değişimlerini yapmak",
           "skills": "SDB2.2",
           "values": "D3.2, D17.2",
@@ -66,8 +68,8 @@
         {
           "theme": "Yarı İletkenler",
           "hours": "16",
-          "D": "Yarı iletkenleri devreye bağlayabilme",
-          "E": "Yarı İletken Devre Elemanları Diyot Çeşitleri ve Karakteristikleri Diyotların Sağlamlık Kontrolü Diyotların Devreye Seri ve Paralel Bağlantısı Transistörlerin Sağlamlık Kontrolü Transistörleri Devreye Bağlama",
+          "D": "Yarı iletkenleri devreye bağlayabilme\nYarı iletkenleri devreye bağlayabilme\nYarı iletkenleri devreye bağlayabilme\nYarı iletkenleri devreye bağlayabilme\nYarı iletkenleri devreye bağlayabilme\nYarı iletkenleri devreye bağlayabilme\nYarı iletkenleri devreye bağlayabilme\nYarı iletkenleri devreye bağlayabilme\nYarı iletkenleri devreye bağlayabilme\nYarı iletkenleri devreye bağlayabilme\nYarı iletkenleri devreye bağlayabilme\nYarı iletkenleri devreye bağlayabilme",
+          "E": "N ve P Tipi Yarı İletken\nYarı İletkende PN Birleşimi\nDiyodun Yapısı / Diyotların Çeşitleri\nKristal Diyotun Sağlamlık Testinin Yapılması\nZener Diyodun Sağlamlık Testinin Yapılması\nDiyotların Seri Devre Bağlantıları\nDiyotların Paralel Devre Bağlantıları\nTransistörlerin Yapısı, Çeşitleri ve / Transistörlerin Çalışması\nBJT Transistörlerin Bacak Bağlantılarının\nBJT Transistörlerin Anahtar Olarak\nEntegrelerin Yapısı\nEntegre Devre Çeşitleri, Sembolleri ve",
           "steps": "Yarı iletken devre elemanlarının çalışma prensiplerini listeleyerek test edilen transistörleri devreye bağlamak Çeşitli entegre devreleri çalıştırmak Elektrik alanında kullanılan yarı iletkenlerin geri dönüşüm ve çevresel etkilerini de araştırarak tablo hazırlamak",
           "skills": "SDB3.1",
           "values": "D16.3"
@@ -75,8 +77,8 @@
         {
           "theme": "Nitelikli Baskı Devre",
           "hours": "16",
-          "D": "Nitelikli baskı devre hazırlayabilme",
-          "E": "Lehim Teli Seçme Havya Çeşitleri ve Havya Uçları Lehimleme İşlemi Baskı Devre Çıkarma",
+          "D": "Nitelikli baskı devre hazırlayabilme\nNitelikli baskı devre hazırlayabilme\nNitelikli baskı devre hazırlayabilme\nNitelikli baskı devre hazırlayabilme\nNitelikli baskı devre hazırlayabilme\nNitelikli baskı devre hazırlayabilme\nNitelikli baskı devre hazırlayabilme\nNitelikli baskı devre hazırlayabilme\nNitelikli baskı devre hazırlayabilme\nNitelikli baskı devre hazırlayabilme\nNitelikli baskı devre hazırlayabilme\nNitelikli baskı devre hazırlayabilme",
+          "E": "Lehimleme İçin Kullanılan Sarf Malzemeleri\nLehimleme İçin Gerekli Sarf Malzemelerinin\nHavya Çeşitleri / Havya Ucu Çeşitleri\nİş Özelliğine ve Kalite Unsurlarına Göre\nHavya Uçlarının Kullanım Yerlerine Göre\nLehimleme Yöntem, Teknik ve Evreleri\nÇeşitli Komponentlerin Lehimleme İşlemleri\nLehimleme İşlemi – Lehim Sökme Gereçleri / Lehim Sökme Yöntemleri\nLehimleme İşlemi – Lehim Sökme İşlemleri\nBaskı Devre Kartlarının Yapısı, Kullanımı ve\nBaskı Devre Kartını Eritme İşlemi\nBaskı Devre Kartını Delme / Baskı Devre Kartına Elektronik Devre",
           "steps": "Yapı ve çeşitlerine göre lehim teli seçimini yapmak İşe uygun havya ve havya ucunu seçmek Çeşitli malzemelerin lehimleme ve lehim sökme işlemini yapmak Tipik elektrik diyagramlarını ve sistem şemalarını yorumlayarak bunların baskı devrelerini yapmak",
           "values": "D16.3"
         }
@@ -98,40 +100,44 @@
         {
           "theme": "Malzeme Teknolojisi",
           "hours": "20",
-          "D": "Havacılık ve uzay teknolojilerinde kullanılan malzemeleri açıklayabilme",
-          "E": "Malzeme Özellikleri Metalik Malzemeler",
+          "D": "Havacılık ve uzay teknolojilerinde kullanılan malzemeleri açıklayabilme\nHavacılık ve uzay teknolojilerinde kullanılan malzemeleri açıklayabilme\nHavacılık ve uzay teknolojilerinde kullanılan malzemeleri açıklayabilme\nHavacılık ve uzay teknolojilerinde kullanılan malzemeleri açıklayabilme\nHavacılık ve uzay teknolojilerinde kullanılan malzemeleri açıklayabilme\nHavacılık ve uzay teknolojilerinde kullanılan malzemeleri açıklayabilme\nHavacılık ve uzay teknolojilerinde kullanılan malzemeleri açıklayabilme\nHavacılık ve uzay teknolojilerinde kullanılan malzemeleri açıklayabilme\nHavacılık ve uzay teknolojilerinde kullanılan malzemeleri açıklayabilme\nHavacılık ve uzay teknolojilerinde kullanılan malzemeleri açıklayabilme\nHavacılık ve uzay teknolojilerinde kullanılan malzemeleri açıklayabilme\nHavacılık ve uzay teknolojilerinde kullanılan malzemeleri açıklayabilme",
+          "E": "Malzeme Çeşitleri\nKullanım Amacına Uygun Malzeme Seçimi\nMetalik Malzemeler – Demir (Fe)\nMetalik Malzemeler – Dökme Demir\nMetalik Malzemeler – Çelik\nMetalik Malzemeler – Nikel (Ni) / Krom (Cr)\nMetalik Malzemeler – Alüminyum (Al)\nMetalik Malzemeler – Titanyum (Ti)\nMetalik Malzemeler – Bakır (Cu)\nMetalik Malzemeler – Ahşap\nMetalik Malzemeler – Seramik\nMetalik Malzemeler – Polimerik Malzeme (Plastik) / Kumaş",
           "steps": "Havacılık ve uzay araçlarında kullanılan metalik malzemeleri listeleyip her malzemenin özelliklerin ve kullanım alanlarına göre poster hazırlamak. Havacılık ve uzay araçlarında kullanılan metalik olmayan malzeme özelliklerini ve kullanım amaçlarını kavram haritası hazırlamak. Havacılık ve uzay araçlarında kullanılan kompozit malzemelerinin uygulama örnekleri ile sunum hazırlamak",
           "skills": "SDB2.2",
           "values": "D3.3",
-          "literacy": "OB2"
+          "literacy": "OB2",
+          "weights": "2,9,1,1,2,3,3,1,2,1,2,2"
         },
         {
           "theme": "İleri (Gelişmiş) Malzemeler",
           "hours": "20",
-          "D": "İleri (gelişmiş) malzemeleri açıklayabilme",
-          "E": "Temel İleri (Gelişmiş) Malzemeler Nano Malzemeler Elektronik Malzemeler",
+          "D": "İleri (gelişmiş) malzemeleri açıklayabilme\nİleri (gelişmiş) malzemeleri açıklayabilme\nİleri (gelişmiş) malzemeleri açıklayabilme\nİleri (gelişmiş) malzemeleri açıklayabilme\nİleri (gelişmiş) malzemeleri açıklayabilme\nİleri (gelişmiş) malzemeleri açıklayabilme\nİleri (gelişmiş) malzemeleri açıklayabilme",
+          "E": "Akıllı Malzemeler\nŞekil Hafızalı Malzemeler\nYüksek Entropili Alaşımlar\nElektronik Malzemeler – Dirençler\nElektronik Malzemeler – Kondansatör\nElektronik Malzemeler – Diyot\nElektronik Malzemeler – Transistör",
           "steps": "Havacılık ve uzay araçlarında kullanılan temel, ileri malzemelerin yapısal özellikleri ve teknolojisine sağladıkları katkıları gösteren poster hazırlamak. Havacılık ve uzay araçlarında kullanılan nano malzemelerin yapısal özellikleri ve teknolojisine sağladıkları katkıları gösteren poster hazırlamak.",
           "skills": "SDB2.2",
-          "literacy": "OB2"
+          "literacy": "OB2",
+          "weights": "3,2,10,1,2,2,2"
         },
         {
           "theme": "İmalat Yöntemleri",
           "hours": "16",
-          "D": "Havacılık ve uzay teknolojilerinde imalat yöntemlerini açıklayabilme",
-          "E": "Malzeme Seçim Ölçütleri İmalat ve Fabrikasyon Yöntemleri",
+          "D": "Havacılık ve uzay teknolojilerinde imalat yöntemlerini açıklayabilme\nHavacılık ve uzay teknolojilerinde imalat yöntemlerini açıklayabilme\nHavacılık ve uzay teknolojilerinde imalat yöntemlerini açıklayabilme\nHavacılık ve uzay teknolojilerinde imalat yöntemlerini açıklayabilme\nHavacılık ve uzay teknolojilerinde imalat yöntemlerini açıklayabilme\nHavacılık ve uzay teknolojilerinde imalat yöntemlerini açıklayabilme\nHavacılık ve uzay teknolojilerinde imalat yöntemlerini açıklayabilme",
+          "E": "Havacılık ve Uzay Teknolojisinde Malzeme Seçiminin Önemi\nTasarım Süreci ve Malzeme Seçim Adımları\nMalzeme Seçim Ölçütleri – Dijital Ortamda Tasarım (CAD) ve Simülasyon\nMalzeme Seçiminde Dikkat Edilecek Temel Ölçütler\nHavacılıkta Kullanılan Talaşlı İmalat Yöntemleri\nHavacılıkta Kullanılan Talaşsız İmalat Yöntemleri\nİleri İmalat Teknolojileri (Eklemeli İmalat)",
           "steps": "Havacılık ve uzay teknolojilerinde malzeme seçim ölçütlerini listeleyip dijital sunum hazırlamak. Havacılık ve uzay teknolojilerinde kullanılan imalat ve fabrikasyon yöntemlerini kullanarak poster hazırlamak.",
           "values": "D3.3",
-          "literacy": "OB2"
+          "literacy": "OB2",
+          "weights": "1,1,1,2,1,1,1"
         },
         {
           "theme": "Malzemeye Bağlı Prosesler",
           "hours": "16",
-          "D": "Malzemeye bağlı prosesleri açıklayabilme",
-          "E": "Özel Proseslerin Malzeme Özellikleri",
+          "D": "Malzemeye bağlı prosesleri açıklayabilme\nMalzemeye bağlı prosesleri açıklayabilme\nMalzemeye bağlı prosesleri açıklayabilme",
+          "E": "Özel Proseslerin Malzeme Özellikleri\nProseslerin Seçim Kriterleri\nHataların Bulunmasına Yönelik Yöntemler",
           "steps": "Özel proseslerin malzeme özelliklerine etkisini tanımlayıp sunum hazırlamak. Proseslerin seçim kriterleri ilişkisi poster hazırlamak. Hataların bulunmasına yönelik yöntemler ile ilgili poster hazırlamak.",
           "skills": "SDB2.1",
           "values": "D3.3",
-          "literacy": "OB2"
+          "literacy": "OB2",
+          "weights": "6,9,9"
         }
       ],
       "hash": "c613682da07bd4de824dbe15f92a5ef8c901ffedb2b184321df6bb7f2105e267",
@@ -151,30 +157,33 @@
         {
           "theme": "Birleştirme İşlemleri",
           "hours": "24",
-          "D": "Birleştirme işlemlerini yapabilme",
-          "E": "Montaj ve Sökme Montaj ve Sökme Teknikleri",
+          "D": "Birleştirme işlemlerini yapabilme\nBirleştirme işlemlerini yapabilme\nBirleştirme işlemlerini yapabilme\nBirleştirme işlemlerini yapabilme\nBirleştirme işlemlerini yapabilme",
+          "E": "Montaj İşlemi\nMontaj İşleminin Çeşitleri\nMontaj İşlemlerinde Kullanılan Araç Gereç\nMontaj ve Sökme İşleminde Uyulması Gereken Kurallar\nMontaj ve Sökme İşleminin Basamakları",
           "steps": "Montaj işlemlerinde kullanılacak uygun araç gereci seçmek Hava aracına ait basit montaj ve sökme işlemlerini yapmak",
           "skills": "SDB2.2",
           "values": "D3.4",
-          "literacy": "OB4"
+          "literacy": "OB4",
+          "weights": "2,2,14,1,1"
         },
         {
           "theme": "Sac Metal İşlemleri",
           "hours": "48",
-          "D": "Sac metal işlemlerini yapabilme",
-          "E": "Sac Metal İşlemlerindeki El Aletleri Hassas Ölçü Aletleri Sac Metallerde Kesim Sac Metallerde Eğeleme",
+          "D": "Sac metal işlemlerini yapabilme\nSac metal işlemlerini yapabilme\nSac metal işlemlerini yapabilme\nSac metal işlemlerini yapabilme\nSac metal işlemlerini yapabilme\nSac metal işlemlerini yapabilme\nSac metal işlemlerini yapabilme\nSac metal işlemlerini yapabilme\nSac metal işlemlerini yapabilme\nSac metal işlemlerini yapabilme\nSac metal işlemlerini yapabilme\nSac metal işlemlerini yapabilme",
+          "E": "Sac Metal Malzemelerin Çeşitleri ve Özellikleri\nSac Metal İşlemlerinde Dikkat Edilecek Hususlar / Çelik Cetveller\nHassas Ölçü Aletleri – Mastarlar / Kumpaslar\nHassas Ölçü Aletleri – Mikrometreler / Komparatörler\nSac Metallerde Kesim – Testereler / Keskiler\nSac Metallerde Kesim – El Makasları / Lazer\nSac Metallerde Eğeleme – Eğeleme İşleminde İş Güvenliği ve Parça Sabitleme Yöntemleri\nMarkalama İşleminde Kullanılan El Aletleri\nMatkap Tezgâhlarında Devir ve Kesme Hızı\nKılavuz ve Pafta Çekme Tekniği / Bükme Aparatı\nSac Metallerde Eğme ve Bükme – Bükme Makineleri / Bükme İşlemlerinde Şekil ve Boy Hesabı\nGözle Kontrol / Tahribatsız Muayeneyle Kontrol",
           "steps": "Sac metal işlemlerinde kullanılan el aletleri ile uygulama yapmak Sac metal parçalarının ölçü kontrolünü yapmak Sac metallerde kesme işlemini yapmak Sac metallerde eğeleme işlemini yapmak Sac metallerde markalama işlemini yapmak Sac metallerde delme işleminiyapmak Sac metallerde vidalama işlemini yapmak Sac metallerde eğme ve bükme işlemlerini yapmak Sac metal işlemlerini kontrol etmek",
           "values": "D3.4, D17.2",
-          "literacy": "OB4"
+          "literacy": "OB4",
+          "weights": "6,4,8,5,2,5,5,7,4,3,3,3"
         },
         {
           "theme": "Sökülebilir Bağlantı İşlemleri",
           "hours": "20",
-          "D": "Sökülebilir bağlantılarda kontrol işlemlerini yapabilme",
-          "E": "Hava/Uzay Aracı Vidalarının Kontrolü Cıvata ve Somunların Kontrolü",
+          "D": "Sökülebilir bağlantılarda kontrol işlemlerini yapabilme\nSökülebilir bağlantılarda kontrol işlemlerini yapabilme\nSökülebilir bağlantılarda kontrol işlemlerini yapabilme\nSökülebilir bağlantılarda kontrol işlemlerini yapabilme\nSökülebilir bağlantılarda kontrol işlemlerini yapabilme\nSökülebilir bağlantılarda kontrol işlemlerini yapabilme\nSökülebilir bağlantılarda kontrol işlemlerini yapabilme\nSökülebilir bağlantılarda kontrol işlemlerini yapabilme\nSökülebilir bağlantılarda kontrol işlemlerini yapabilme\nSökülebilir bağlantılarda kontrol işlemlerini yapabilme\nSökülebilir bağlantılarda kontrol işlemlerini yapabilme\nSökülebilir bağlantılarda kontrol işlemlerini yapabilme",
+          "E": "Vidanın Kısımları\nVida Çeşitleri / Diş Tarağı\nCıvata / Somun\nHava ve Uzay Araçlarında Cıvata ve Somunların Standart Gösterimi\nUyum ve Klerans / Pul\nGupilya / Kendinden Kilitli Somunlar (Self-Locking Nuts)\nKilitli Plakalar\nKontra Somunlar / Kama\nEmniyet Segmanı / Emniyet Teli İşlemi ve Ekipmanı\nÇabuk Sökülür Bağlaçlar / Görsel Muayene ve Tork Markalaması\nKonnektör Bağlantısının Yapılması / Konnektörün Korunması\nKablo Devamlılık Testi / Konnektörü Cihaza Bağlama",
           "steps": "Vidaları standartları ve özelliklerine uygun olarak söküp kontrol etmek Cıvata ve somunları standartları ve özelliklerine uygun olarak söküp takmak Torkmetre kullanarak tork kontrolü yapmak Kilitleme tertibatı işlemini yapmak Kablonun konnektör bağlantılarını yapmak",
           "skills": "SDB2.2",
-          "values": "D3.4, D17.2"
+          "values": "D3.4, D17.2",
+          "weights": "1,7,3,2,3,1,1,1,2,3,1,1"
         },
         {
           "theme": "Sökülemeyen Bağlantı İşlemleri",

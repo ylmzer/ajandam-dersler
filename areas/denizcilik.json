@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 1,
+  "version": 2,
   "area": "Denizcilik",
   "courses": [
     {
@@ -45,38 +45,41 @@
         {
           "theme": "Teknik Resim Temel Kavramları",
           "hours": "8",
-          "D": "Teknik resmin temel kavramlarını açıklayabilme",
-          "E": "Teknik Resim ve Önemi Teknik Resimde Kullanılan Kalem ve Silgiler Teknik Resimde Kullanılan Cetveller Teknik Resimde Kullanılan Gönyeler Teknik Resimde Kullanılan Pergel ve Şablonlar Teknik Resimde Kullanılan Resim Kâğıtları Teknik Resimde Kullanılan Çizim Araçlarının Saklanması",
+          "D": "Teknik resmin temel kavramlarını açıklayabilme\nTeknik resmin temel kavramlarını açıklayabilme\nTeknik resmin temel kavramlarını açıklayabilme\nTeknik resmin temel kavramlarını açıklayabilme\nTeknik resmin temel kavramlarını açıklayabilme",
+          "E": "Teknik Resmin Sektörel Önemi\nTeknik Resme Özgü Kalemler, Silgiler ve Özellikleri\nTeknik Resme Özgü Cetveller ve Özellikleri\nTeknik Resme Özgü Pergeller, Şablonlar ve Özellikleri\nTeknik Resme Özgü Resim Kâğıtlarının Temel Özellikleri",
           "steps": "Teknik resmin tarihsel gelişimine yönelik pano hazırlamak. Teknik resimde var olan standartların listesini yapmak. Teknik resimde kullanılan kalemler, silgiler ve bunların kullanıldığı yerlerin listesini / tablosunu yapmak. Teknik resimde kullanılan cetvel ve gönyelerin listesini yapmak. Teknik resimde kullanılan pergel ve şablon listelerini yapmak. Kâğıt çeşitlerinin dosyalama uygulamalarını yapmak.",
           "skills": "SDB3.1, SDB3.3",
           "values": "D3.2, D17.2",
-          "literacy": "OB1, OB4"
+          "literacy": "OB1, OB4",
+          "weights": "3,5,4,5,5"
         },
         {
           "theme": "Geometrik Çizimler",
           "hours": "10",
-          "D": "Geometrik çizimler Yapabilme",
-          "E": "Eğik ve Dik Standart Yazı",
+          "D": "Geometrik çizimler Yapabilme\nGeometrik çizimler Yapabilme",
+          "E": "Serbest Elle ve Çizim Takımlarıyla Çizgi Çalışmaları\nTeknik Resim Kurallarına Uygun Geometrik Şekiller Çizme",
           "steps": "Eğik ve dik standart yazı ile alfabe uygulaması yapmak. Eğik ve dik standart yazı ile çeşitli metin uygulamaları yapmak . Serbest elle çizgi çizme uygulaması yapmak. Teknik resim çizim araçları ile çeşitli çizgiler çizmek. Paralel ve dik doğruların çizimini yapmak. Doğru parçalarının bölünmesine ilişkin uygulamalar yapmak. Daire içine çokgen çizmek. Teğet çizim uygulamaları yapmak.",
           "skills": "SDB3.3",
           "values": "D3.1",
-          "literacy": "OB4"
+          "literacy": "OB4",
+          "weights": "13,13"
         },
         {
           "theme": "Görünüş Çıkarma ve Kesit Görünüşler",
           "hours": "30",
-          "D": "Görünüş çıkarma ve kesit işlemini yapabilme",
-          "E": "Görünüş Çıkarma Kesit Görünüşler",
+          "D": "Görünüş çıkarma ve kesit işlemini yapabilme\nGörünüş çıkarma ve kesit işlemini yapabilme\nGörünüş çıkarma ve kesit işlemini yapabilme\nGörünüş çıkarma ve kesit işlemini yapabilme\nGörünüş çıkarma ve kesit işlemini yapabilme\nGörünüş çıkarma ve kesit işlemini yapabilme\nGörünüş çıkarma ve kesit işlemini yapabilme",
+          "E": "Görünüş Çıkarma – İzdüşümler\nGörünüş Çıkarma – Temel İzdüşüm Düzlemleri\nGörünüş Çıkarma – Cisimlerin İzdüşümleri\nGörünüşler\nKesit Düzlemi\nKesit Alma Kuralları\nKesit Alındığı Hâlde Taranmayan Parçalar",
           "steps": "Noktanın izdüşümünü çizmek. Doğrunun izdüşümünü çizmek. Düzlemlerin izdüşümünü çizmek. Cisimlerin izdüşümünü çizmek. Serbest el Teknik resim çizim araçları kullanarak üç görünüş çizmek. Teknik resim çizim araçları kullanarak tek görünüşün yeterli olduğu çizim uygulaması yapmak. Teknik resim çizim araçları kullanarak iki veya daha fazla görünüş çizmek. Yardımcı, detay ve özel görünüş uygulamaları yapmak. Serbest el ve çizim takımlarıyla parçanın özelliğine uygun türde kesit alma uygulamaları yapmak.",
           "skills": "SDB3.3",
           "values": "D3.1",
-          "literacy": "OB4"
+          "literacy": "OB4",
+          "weights": "1,2,26,30,1,13,13"
         },
         {
           "theme": "Ölçülendirme, Yüzey İşlemleri ve Tolerans",
           "hours": "14",
-          "D": "Ölçülendirme, Yüzey ve Tolerans İşlemlerini Yapabilme",
-          "E": "Ölçülendirme Yüzey İşlemleri Tolerans",
+          "D": "Ölçülendirme, Yüzey ve Tolerans İşlemlerini Yapabilme\nÖlçülendirme, Yüzey ve Tolerans İşlemlerini Yapabilme\nÖlçülendirme, Yüzey ve Tolerans İşlemlerini Yapabilme\nÖlçülendirme, Yüzey ve Tolerans İşlemlerini Yapabilme\nÖlçülendirme, Yüzey ve Tolerans İşlemlerini Yapabilme\nÖlçülendirme, Yüzey ve Tolerans İşlemlerini Yapabilme\nÖlçülendirme, Yüzey ve Tolerans İşlemlerini Yapabilme\nÖlçülendirme, Yüzey ve Tolerans İşlemlerini Yapabilme\nÖlçülendirme, Yüzey ve Tolerans İşlemlerini Yapabilme\nÖlçülendirme, Yüzey ve Tolerans İşlemlerini Yapabilme\nÖlçülendirme, Yüzey ve Tolerans İşlemlerini Yapabilme\nÖlçülendirme, Yüzey ve Tolerans İşlemlerini Yapabilme",
+          "E": "Teknik Resim Kurallarına Uygun Ölçülendirme\nYüzey İşleme Sembollerinin Yapısı ve Çeşitleri\nBoyut Toleransları\nToleranslar – İSO Alıştırmaları\nŞekil ve Konum Toleransları\nİmalatta Kroki Çiziminin Önemi\nKroki Çiziminde İşlem Sırası\nPerspektif Çeşitleri\nParalel Perspektif\nMerkezî Perspektif\nİmalat Resminde Bulunması Gereken Özellikler\nTeknik Resim Kurallarına Uygun Ölçülendirme 217 adını gösterir",
           "steps": "Teknik resim kurallarına göre çizilen iş parçasının ölçülendirme uygulamalarını yapmak. Teknik resim kurallarına göre çizilen iş parçası resmi üzerine uygun yüzey işleme işaretleri çizmek.",
           "skills": "SDB3.3",
           "values": "D12.1",
@@ -241,21 +244,23 @@
         {
           "theme": "Yüzme ve Yüzme Stilleri",
           "hours": "54",
-          "D": "Serbest ve stilli yüzebilme",
-          "E": "Yüzme ve Isınma Hareketleri",
+          "D": "Serbest ve stilli yüzebilme\nSerbest ve stilli yüzebilme\nSerbest ve stilli yüzebilme\nSerbest ve stilli yüzebilme\nSerbest ve stilli yüzebilme\nSerbest ve stilli yüzebilme\nSerbest ve stilli yüzebilme\nSerbest ve stilli yüzebilme\nSerbest ve stilli yüzebilme\nSerbest ve stilli yüzebilme\nSerbest ve stilli yüzebilme\nSerbest ve stilli yüzebilme",
+          "E": "Yüzme\nYüzme ve Isınma Hareketleri – Isınma Hareketleri\nSerbest Yüzme – Suya Alışma Çalışmaları\nGrup Oluşturma / Serbest Yüzme Etkinlikleri\nSerbest Yüzmeyi Geliştirme Egzersizleri\nSerbest Yüzme – Genel Hatalar\nSırtüstü Yüzme Sırasında Dikkat Edilecek Hususlar\nSırtüstü Yüzme Stilinin Denizciler Tarafından Tercih Nedenleri\nSırtüstü Yüzme Stilinde Ayak Vuruşları\nSırtüstü Yüzme Stilinde Kol Hareketleri\nSırtüstü Yüzme Stilinde Nefes Alıp Verme ve Kulaç-Nefes Uyumu\nSırtüstü Yüzme Stilinde Yapılan Hatalar",
           "steps": "Havuz/su kenarında ısınma hareketleri yapmak Suda ısınma hareketleri yapmak Suya alışma çalışmaları yapmak Bacak vuruşu çalışmaları yapmak Kol çekişi çalışmaları yapmak Nefes çalışmaları yapmak Suya giriş (dalış) çalışmaları yapmak Sırtüstü yüzme stilinde ayak vuruşu çalışmaları yapmak Sırtüstü yüzme stilinde kol hareketi çalışmaları yapmak Sırtüstü yüzme stilinde nefes çalışmaları yapmak Kurbağalama yüzme stilinde ayak vuruşu çalışmaları yapmak Kurbağalama yüzme stilinde kol hareketi çalışmaları yapmak Kurbağalama yüzme stilinde nefes çalışmaları yapmak",
           "skills": "SDB1.1, SDB2.1",
-          "values": "D3.4, D13.2"
+          "values": "D3.4, D13.2",
+          "weights": "2,12,12,3,3,13,13,1,1,2,2,2"
         },
         {
           "theme": "Denizde Can Kurtarma ve Acil Durumlarda Yüzme",
           "hours": "18",
-          "D": "Denizde oluşabilecek acil durumlarda, uygun yüzme tekniklerini kullanarak kendisi- nin ve kazazedenin emniyetini sağlayabilme",
-          "E": "Denizde Can Kurtarma ve İlk Yardım Denizcilikte Acil Durumlarda Yüzme",
+          "D": "Denizde oluşabilecek acil durumlarda, uygun yüzme tekniklerini kullanarak kendisi- nin ve kazazedenin emniyetini sağlayabilme\nDenizde oluşabilecek acil durumlarda, uygun yüzme tekniklerini kullanarak kendisi- nin ve kazazedenin emniyetini sağlayabilme\nDenizde oluşabilecek acil durumlarda, uygun yüzme tekniklerini kullanarak kendisi- nin ve kazazedenin emniyetini sağlayabilme\nDenizde oluşabilecek acil durumlarda, uygun yüzme tekniklerini kullanarak kendisi- nin ve kazazedenin emniyetini sağlayabilme\nDenizde oluşabilecek acil durumlarda, uygun yüzme tekniklerini kullanarak kendisi- nin ve kazazedenin emniyetini sağlayabilme\nDenizde oluşabilecek acil durumlarda, uygun yüzme tekniklerini kullanarak kendisi- nin ve kazazedenin emniyetini sağlayabilme\nDenizde oluşabilecek acil durumlarda, uygun yüzme tekniklerini kullanarak kendisi- nin ve kazazedenin emniyetini sağlayabilme\nDenizde oluşabilecek acil durumlarda, uygun yüzme tekniklerini kullanarak kendisi- nin ve kazazedenin emniyetini sağlayabilme\nDenizde oluşabilecek acil durumlarda, uygun yüzme tekniklerini kullanarak kendisi- nin ve kazazedenin emniyetini sağlayabilme",
+          "E": "Suda Boğulma\nSuda Boğulan Kazazedeyi Kurtarma Yöntemleri\nGüvenli Bölgeye Taşınmış Kazazedeye Müdahale\nYapılan Yanlış Müdahaleler\nAcil Durumlarda Yüzme Stillerinin Denizciler Tarafından Tercih Nedenleri\nBatmakta Olan Bir Gemiden Yüzerek Uzaklaşma\nSu Altında Patlamaların Meydana Gelebileceği Deniz Sahasından Uzaklaşma\nDuman ve Zehirli Gazların Bulunduğu Deniz Sahasından Uzaklaşma\nYanan Denizden Yüzerek Uzaklaşma",
           "steps": "Denizde (havuzda) can kurtarmak Temel yaşam desteği uygulamak Akaryakıt kirliliği bulunan deniz sahasında yüzme çalışmaları yapmak Yanan denize atlama çalışmaları yapmak Yanan denizde su üstünde yüzme çalışmaları yapmak Yanan denizde su altında yüzme çalışmaları yapmak",
           "skills": "SDB1.2, SDB2.2",
           "values": "D20.4",
-          "literacy": "OB1"
+          "literacy": "OB1",
+          "weights": "2,2,5,8,8,4,4,1,1"
         }
       ],
       "hash": "5013f9ef587b5a4b84b89fd5c9f82e87abbdae0f933323bf86d11ade27bf905e",
@@ -275,32 +280,32 @@
         {
           "theme": "Personel Emniyeti ve Sosyal Sorumluluk",
           "hours": "20",
-          "E": "Personel emniyeti\nDenizde sosyal sorumluluk",
-          "D": "Uluslararası denizcilik sözleşmelerinin ilgili hükümlerine göre personel emniyetini sağlar.\nUluslararası denizcilik sözleşmelerinin ilgili hükümlerine göre denizde sosyal sorumlulukları yerine getirir."
+          "E": "Gemideki kişiler ve ekipler arasında etkili iletişim ilkeleri ve iletişime – Uyku, programlar ve günlük temponun yorg\nFiziksel stres kaynaklarının gemiadamlarının üzerindeki etkileri – Acil durum toplanma yerine geçmesi sağlanır\nKişisel emniyet ve donanımları doğru kullanılması sağlanır – Kaza önleme ve iş sağlığı ile ilgili uluslararası önleml\nDenizde sosyal sorumluluk – Deniz çevresinin, operasyonel veya kaza ile kirletilmesinin etkileri\nDenizde sosyal sorumluluk – MARPOL ve SOPEP hükümleri örnekler",
+          "D": "Uluslararası denizcilik sözleşmelerinin ilgili hükümlerine göre personel emniyetini sağlar.\nUluslararası denizcilik sözleşmelerinin ilgili hükümlerine göre personel emniyetini sağlar.\nUluslararası denizcilik sözleşmelerinin ilgili hükümlerine göre personel emniyetini sağlar.\nUluslararası denizcilik sözleşmelerinin ilgili hükümlerine göre denizde sosyal sorumlulukları yerine getirir.\nUluslararası denizcilik sözleşmelerinin ilgili hükümlerine göre denizde sosyal sorumlulukları yerine getirir."
         },
         {
           "theme": "İlk Yardım Temel Eğitimi",
           "hours": "22",
-          "E": "İnsan vücut yapısı\nDenizcilikte iş sağlığı ve güvenliğine yönelik kaza ve tehditler\nDenizcilikte acil durumlarda alınması gereken önlemleri alarak ilk yardım.",
-          "D": "İnsan anatomisi ve fizyolojisi ile ilgili temel terimleri açıklar.\nUluslararası denizcilik standartlarına uygun olarak gemide kendi iş sağlığı ve güvenliğine yönelik kaza ve tehditlerin değerlendirilmesini yapar.\nUluslararası denizcilik standartlarına uygun olarak acil durumlarda alınması gereken önlemleri alarak ilk yardım müdahalesi yapar."
+          "E": "İnsan vücudunun anatomik yapısı hakkında maket üzerinden – İnsan vücudunun organ ve sistemleri hakkında maket üzerind\nİnsan vücudunun organ ve sistemlerinin fizyolojisi hakkında – İnsan vücut ve fizyolojisini ayırt etmesi sağlanır\nKazazedeye müdahalede ön tedbir örneklerle\nKazazedenin durumunun teşhisinin nasıl yapılacağı gösteri yöntemiyle – Kaza ve tehdit değerlendirmesi yapılması sağlanır\nKaza yerinin belirlenmesi – Kazazedeyi koruyucu pozisyona alınması sağlanır\nManken üzerinde veya gösteri yöntemiyle solunum yollarındaki tıkanmaya – Acil durum kitindeki malzemelerin kullanılma",
+          "D": "İnsan anatomisi ve fizyolojisi ile ilgili temel terimleri açıklar.\nİnsan anatomisi ve fizyolojisi ile ilgili temel terimleri açıklar.\nUluslararası denizcilik standartlarına uygun olarak gemide kendi iş sağlığı ve güvenliğine yönelik kaza ve tehditlerin değerlendirilmesini yapar.\nUluslararası denizcilik standartlarına uygun olarak gemide kendi iş sağlığı ve güvenliğine yönelik kaza ve tehditlerin değerlendirilmesini yapar.\nUluslararası denizcilik standartlarına uygun olarak acil durumlarda alınması gereken önlemleri alarak ilk yardım müdahalesi yapar.\nUluslararası denizcilik standartlarına uygun olarak acil durumlarda alınması gereken önlemleri alarak ilk yardım müdahalesi yapar."
         },
         {
           "theme": "Yangın Önleme ve Yangınla",
           "hours": "30",
-          "E": "Gemide yangın önleyici tedbirler\nGemide yangınla mücadele",
-          "D": "Gemide yangını önleyici tedbirleri alır.\nGemide yangınla mücadele eder."
+          "E": "Gemide yangın önleyici tedbirler – Yangında güvenlik ilkeleri\nGemide yangın önleyici tedbirler – Yanmanın oluşumu ve yanma teorisini – Yanıcı maddelere göre yangın çeşitleri\nGemide yangın önleyici tedbirler – Yangınla mücadele araçları\nGemilerde yangına neden olan faktörler – Gemide yangına karşı alınan önleyici tedbirlerin prensipleri\nGemide yangın önleyici tedbirler – Yangın ihbar sistemleri – Gemide yangınla mücadele organizasyonun yapılması sağlanır\nGemide yangınla mücadele – Yangınla mücadele donanımları ve gemideki yerleri\nGemide yangınla mücadele – Gemi yangınlarına müdahalede kullanılan itfaiyeci teçhizatlarını ayırt\nGemilerde yangınla mücadelede kullanılan kişisel donanımların kuşanılması – Yangınla mücadele araçlarının kullanılmas\nGemide yangınla mücadele – Gemilerde yangınla mücadelede kullanılan sabit donanımların kullanılması\nGemi yangınlarına sabit söndürme sistemleri ile müdahale edilmesi sağlanır – Çeşitli yangın tipleri ile mücadele etme",
+          "D": "Gemide yangını önleyici tedbirleri alır.\nGemide yangını önleyici tedbirleri alır.\nGemide yangını önleyici tedbirleri alır.\nGemide yangını önleyici tedbirleri alır.\nGemide yangını önleyici tedbirleri alır.\nGemide yangınla mücadele eder.\nGemide yangınla mücadele eder.\nGemide yangınla mücadele eder.\nGemide yangınla mücadele eder.\nGemide yangınla mücadele eder."
         },
         {
           "theme": "Denizde Kişisel Canlı Kalma Teknikleri",
           "hours": "20",
-          "E": "Gemide kişisel can kurtarma araçlarını kullanma\nGemide denizde canlı kalma tekniklerini uygulama",
-          "D": "Uluslararası denizcilik standartlarına uygun şekilde gemide kişisel can kurtarma araçlarını kullanır.\nUluslararası denizcilik standartlarına uygun şekilde gemide ve denizde canlı kalma tekniklerini uygular."
+          "E": "Kişisel can kurtarma araçlarının konumu\nKişisel koruyucu kıyafet ve donanımların kullanılması sağlanır\nGemilerde meydana gelebilecek acil durum türleri – Eğitim ve talimlerin önemi\nGemide bulunan can kurtarma araçları – Hayatta kalmayla ilgili ilkeler\nCan salları ve can kurtarma filikaları istasyonlarına çağrı yapıldığında – Denize atlama tekniklerinin uygulanması sa",
+          "D": "Uluslararası denizcilik standartlarına uygun şekilde gemide kişisel can kurtarma araçlarını kullanır.\nUluslararası denizcilik standartlarına uygun şekilde gemide kişisel can kurtarma araçlarını kullanır.\nUluslararası denizcilik standartlarına uygun şekilde gemide ve denizde canlı kalma tekniklerini uygular.\nUluslararası denizcilik standartlarına uygun şekilde gemide ve denizde canlı kalma tekniklerini uygular.\nUluslararası denizcilik standartlarına uygun şekilde gemide ve denizde canlı kalma tekniklerini uygular."
         },
         {
           "theme": "Can Kurtarma Araçlarını Kullanma",
           "hours": "20",
-          "E": "Toplu can kurtarma araçları indirme sistemlerini kullanma.\nToplu can kurtarma araçlarını kullanma.",
-          "D": "Uluslararası denizcilik standartlarına uygun şekilde toplu can kurtarma araçlarını indirme sistemlerini kullanır.\nUluslararası denizcilik standartlarına uygun şekilde toplu can kurtarma araçlarını kullanır."
+          "E": "Can salları ve can kurtarma filikalarının; yapısı, donanımları, teçhizatı – Can salları ve can kurtarma filikalarını\nDalgalı bir denizde can sallarını ve can kurtarma filikalarını indirme – Can kurtarma filikalarının motorunu ilk hare\nGemi terk edildikten sonra yapılacak işlemler – Can salları ve can kurtarma filikalarının bakım tutum işlemlerinin\nToplu can kurtarma araçlarının motorunu başlatma ve çalıştırma yöntemleri – Toplu can kurtarma araçlarında bulunan ek\nToplu can kurtarma araçlarının farklı deniz durumlarında kumandası ile – Payro teknik malzemeler, EPIRB, SART cihazla\nToplu can kurtarma araçlarında bulunan kazazedelere gerekli müdahalenin – Can salları ve can kurtarma filikalarının t",
+          "D": "Uluslararası denizcilik standartlarına uygun şekilde toplu can kurtarma araçlarını indirme sistemlerini kullanır.\nUluslararası denizcilik standartlarına uygun şekilde toplu can kurtarma araçlarını indirme sistemlerini kullanır.\nUluslararası denizcilik standartlarına uygun şekilde toplu can kurtarma araçlarını indirme sistemlerini kullanır.\nUluslararası denizcilik standartlarına uygun şekilde toplu can kurtarma araçlarını kullanır.\nUluslararası denizcilik standartlarına uygun şekilde toplu can kurtarma araçlarını kullanır.\nUluslararası denizcilik standartlarına uygun şekilde toplu can kurtarma araçlarını kullanır."
         },
         {
           "theme": "Birleştirilmiş Gemi Güvenlik Eğitimleri",
@@ -324,8 +329,8 @@
         {
           "theme": "Yabancı Dilde Denizde Emniyet Uygulamaları",
           "hours": "26",
-          "E": "Yabancı dilde acil durum uygulamaları\nYabancı dilde emniyetli çalışma uygulamaları\nYabancı dilde tıbbi yardım uygulamaları\nYabancı dilde yangın uygulamaları",
-          "D": "Yabancı dilde hazırlanmış role cetvelindeki görevlerini doğru telaffuz ederek Türkçeye çevirir.\nYabancı dilde emniyetli çalışma için kullanılan malzemelerin, kullanım talimatlarını doğru telaffuz ederek Türkçeye çevirir.\nYabancı dilde tıbbi yardım talebinde bulunur.\nYabancı dilde yangın ihbar etme, söndürme ve yardım talebinde bulunur."
+          "E": "Yabancı dilde hazırlanmış role cetvellerinde yazan görevlerini Türkçeye\nYabancı dilde acil durumlarda doğru telaffuz ederek dâhili haberleşme – Yabancı dilde hazırlanmış acil durum kontrol\nKişisel koruyucu donanım talimatlarını yabancı dilden Türkçeye çevirmesi – Payroteknik ekipmalarının kullanma talimat\nCan filikası motorunun çalıştırma talimatının yabancı dilden Türkçeye – Gemi etrafında gördüğü kirliliği yabancı dild\nKazazedeye durum tespit sorularını yabancı dilde sorması sağlanır\nTıbbi yardım isteme esnasında (telsizde) geçen konuşmaları yabancı dilde\nYangına müdahale esnasında ekip içi konuşmaların yabancı dilde yapılması – Müdahale timiyle köprüüstü ekibi arasındak\nYardım talebinde (telsiz haberleşmesi) bulunma esnasındaki konuşmaların – Acil durum yangın pompasının çalıştırma tal",
+          "D": "Yabancı dilde hazırlanmış role cetvelindeki görevlerini doğru telaffuz ederek Türkçeye çevirir.\nYabancı dilde hazırlanmış role cetvelindeki görevlerini doğru telaffuz ederek Türkçeye çevirir.\nYabancı dilde emniyetli çalışma için kullanılan malzemelerin, kullanım talimatlarını doğru telaffuz ederek Türkçeye çevirir.\nYabancı dilde emniyetli çalışma için kullanılan malzemelerin, kullanım talimatlarını doğru telaffuz ederek Türkçeye çevirir.\nYabancı dilde tıbbi yardım talebinde bulunur.\nYabancı dilde tıbbi yardım talebinde bulunur.\nYabancı dilde yangın ihbar etme, söndürme ve yardım talebinde bulunur.\nYabancı dilde yangın ihbar etme, söndürme ve yardım talebinde bulunur."
         },
         {
           "theme": "Yabancı Dilde Gemi Adamlığı",
@@ -342,8 +347,8 @@
         {
           "theme": "Yabancı Dilde Temel Gemi Elektrik Elektroniği",
           "hours": "26",
-          "E": "Yabancı dilde elektrik tesisat malzemeleri\nYabancı dilde elektrik ölçü aletleri\nYabancı dilde pasif elektronik malzemeler",
-          "D": "Gemide kullanılan elektrik tesisatı malzemelerini yabancı dilde listeler.\nElektrik ölçü aletlerini yabancı dilde listeler.\nGemide kullanılan pasif elektronik malzemelerin yabancı dilde listeler."
+          "E": "Gemide kullanılan elektrik tesisatı malzemelerinin yabancı dil karşılıkları\nGemide kullanılan elektrik tesisatı malzemelerinin yabancı dilde\nElektrik ölçü aletlerinin yabancı dil karşılıkları\nElektrik ölçü aletlerinin yabancı dilde listesinin yapılması sağlanır\nPasif elektronik malzemelerin yabancı dil karşılıkları\nPasif elektronik malzemelerin yabancı dilde listesinin yapılması sağlanır",
+          "D": "Gemide kullanılan elektrik tesisatı malzemelerini yabancı dilde listeler.\nGemide kullanılan elektrik tesisatı malzemelerini yabancı dilde listeler.\nElektrik ölçü aletlerini yabancı dilde listeler.\nElektrik ölçü aletlerini yabancı dilde listeler.\nGemide kullanılan pasif elektronik malzemelerin yabancı dilde listeler.\nGemide kullanılan pasif elektronik malzemelerin yabancı dilde listeler."
         }
       ],
       "hash": "ae3dd94db909191d31bbc1e81f0021dd44454cc56700350c6253bf049f7c6d8c",
@@ -361,20 +366,20 @@
         {
           "theme": "Denizde Çalışma",
           "hours": "24",
-          "E": "Denizcilik örf ve adetlerine göre hareket\nGemi organizasyonundaki görevler\nGemi çeşitlerine göre gemiye özel uygulamalar\nGeminin kısımlarına göre işletimi",
-          "D": "Gemide çalışma hayatında denizcilik örf ve adetlerini açıklar\nGemide çalışırken organizasyondaki görevlerini yapar.\nGemi çeşitlerine göre gemiye özel uygulamaları yapar.\nGeminin kısımlarına göre işletimini yapar."
+          "E": "Gemideki hiyerarşik yapı, Gemicilik örf ve adetleri\nGemi personelinin yetkileri, Gemide hiyerarşinin uygulanması sağlanır\nGemi organizasyonundaki görevler – Gemideki mürettebatın görevleri, Zabitin görevleri\nGemideki yaşam kuralları ve gemicilik gelenekleri – Gemideki görevlerini yerine getirirken gemicilik örf ve adetlerin\nGeminin ne olduğu, Gemi çeşitleri\nFarklı gemi türlerinde gerekli STCW belgeleri listelen dirilir – Farklı gemiler için gereken STCW belgelerinin hazırl\nGeminin kısımları – Gemideki çalışma alanlarını sınıflandırılır\nGeminin yapısal elemanları listelendirilir – Gemi kısımlarında bakım tutum işlemlerinin yapılması sağlanır. Öğrencinin",
+          "D": "Gemide çalışma hayatında denizcilik örf ve adetlerini açıklar\nGemide çalışma hayatında denizcilik örf ve adetlerini açıklar\nGemide çalışırken organizasyondaki görevlerini yapar.\nGemide çalışırken organizasyondaki görevlerini yapar.\nGemi çeşitlerine göre gemiye özel uygulamaları yapar.\nGemi çeşitlerine göre gemiye özel uygulamaları yapar.\nGeminin kısımlarına göre işletimini yapar.\nGeminin kısımlarına göre işletimini yapar."
         },
         {
           "theme": "Halatlar ve Halat İşleri",
           "hours": "30",
-          "E": "Halat çeşitleri\nHalat bağları\nHalat örgü ve dikişi",
-          "D": "Halat çeşitlerini ayırt edip iş sağlığı ve güvenliği tedbirlerini alarak halatları kullanır.\nHalat bağlarını kullanır.\nHalatları kullanabilmek amacıyla iş sağlığı ve güvenliği tedbirlerini alarak örme ve dikme işlemlerini yapar."
+          "E": "Halat çeşitleri – Halatlarda kullanılan terimler – Halat manevrasında dikkat edilecek hususlar\nHalat çeşitleri – Manevrada kullanılan halatlar – Halatların, yapıları ve kullanım yerleri\nHalat çeşitleri – İşe uygun halatın kullanılması sağlanır – Halatın volta edilmesi sağlanır\nHalat bağları – Bağların sınıflandırılması ve kullanım amaçlarını açıklar – Halatın bosaya alınması\nHalat bağları – Halat bosa kasasının hazırlanması sağlanır – Yarım zincir bosa hazırlanması sağlanır\nHalat bağları – El incesi hazırlanması sağlanır – Bağların uygun iş ve işlemlerde kullanılması sağlanır\nHalat örgü ve dikişi – Usturmaça örgüsünü ve kullanım yerleri – Borda iskelesi ağının donatılması sağlanır\nBitkisel ve Sentetik halat dikişlerini – Bitkisel ve Sentetik halatlarda matiz dikişi yapılması sağlanır\nHalat örgü ve dikişi – Tel halat dikişlerinin nerelerde kullanılacağı – Soketli tel halat dikişi yapılması sağlanır",
+          "D": "Halat çeşitlerini ayırt edip iş sağlığı ve güvenliği tedbirlerini alarak halatları kullanır.\nHalat çeşitlerini ayırt edip iş sağlığı ve güvenliği tedbirlerini alarak halatları kullanır.\nHalat çeşitlerini ayırt edip iş sağlığı ve güvenliği tedbirlerini alarak halatları kullanır.\nHalat bağlarını kullanır.\nHalat bağlarını kullanır.\nHalat bağlarını kullanır.\nHalatları kullanabilmek amacıyla iş sağlığı ve güvenliği tedbirlerini alarak örme ve dikme işlemlerini yapar.\nHalatları kullanabilmek amacıyla iş sağlığı ve güvenliği tedbirlerini alarak örme ve dikme işlemlerini yapar.\nHalatları kullanabilmek amacıyla iş sağlığı ve güvenliği tedbirlerini alarak örme ve dikme işlemlerini yapar."
         },
         {
           "theme": "Güverte İşlemleri",
           "hours": "30",
-          "E": "Pilot çarmıhı\nBorda iskelesi",
-          "D": "Gemiye kılavuz almak için pilot çarmıhı donatır.\nGemiye çıkıp inmek için borda iskelesi donatır."
+          "E": "Pilot çarmıhı – Pilot çarmıhının ne olduğu\nPilot çarmıhı – Pilot çarmıhının yapısal birimleri\nPilot çarmıhı – Pilot çarmıhının donatım prosedürleri – Pilot çarmıhının sahip olması gereken uluslararası özellikleri\nPilot çarmıhı – Pilot çarmıhına bakım yapılması sağlanır\nPilot çarmıhının donatılması sağlanır – Pilot çarmıhının denizcilik örf ve adetlerine göre toplanarak kaldırılması\nBorda iskelesi – Borda iskelesinin ne olduğu\nBorda iskelesi – Borda iskelesinin türleri\nBorda iskelesi – Borda iskelesinin donatım prosedürleri\nBorda iskelesi – Borda iskelesinin bakımının yapılması sağlanır\nBorda iskelesi – Borda iskelesinin deniz netasının yapılması sağlanır",
+          "D": "Gemiye kılavuz almak için pilot çarmıhı donatır.\nGemiye kılavuz almak için pilot çarmıhı donatır.\nGemiye kılavuz almak için pilot çarmıhı donatır.\nGemiye kılavuz almak için pilot çarmıhı donatır.\nGemiye kılavuz almak için pilot çarmıhı donatır.\nGemiye çıkıp inmek için borda iskelesi donatır.\nGemiye çıkıp inmek için borda iskelesi donatır.\nGemiye çıkıp inmek için borda iskelesi donatır.\nGemiye çıkıp inmek için borda iskelesi donatır.\nGemiye çıkıp inmek için borda iskelesi donatır."
         },
         {
           "theme": "Sabit ve Hareketli Donanımlar",
@@ -403,8 +408,8 @@
         {
           "theme": "Demir ve Halatla Manevra",
           "hours": "18",
-          "E": "Demirleme\nHalat manevrası\nŞamandıralara bağlanma ve ayrılma manevrası",
-          "D": "Etkili ve güvenli bir manevra yaparken demiri kullanır.\nEtkili ve güvenli bir manevra yaparken halatı kullanır.\nŞamandıralara güvenle bağlanmak veya şamandıralardan ayrılmak için sağlıklı ve güvenli manevra yapar."
+          "E": "Demirleme – Demir ve demir çeşitleri – Demirleme sonrası yapılacak işlemler\nDemirleme – Demir nöbeti tutulması sağlanır – Demirlemede COLREG hükümlerinin yerine getirilmesi sağlanır\nHalat manevrası – Manevrada kullanılan halatlar, etkileri ve işlevleri – Irgat kullanılması sağlanır\nHalatların rıhtıma verilip alınması sağlanır – Yanaşma ve kalkış manevrası sonrası manevra mahalinin neta edilmesi sa\nBağlama yapılacak şamandıralar\nŞamandıraya yanaşma manevrası",
+          "D": "Etkili ve güvenli bir manevra yaparken demiri kullanır.\nEtkili ve güvenli bir manevra yaparken demiri kullanır.\nEtkili ve güvenli bir manevra yaparken halatı kullanır.\nEtkili ve güvenli bir manevra yaparken halatı kullanır.\nŞamandıralara güvenle bağlanmak veya şamandıralardan ayrılmak için sağlıklı ve güvenli manevra yapar.\nŞamandıralara güvenle bağlanmak veya şamandıralardan ayrılmak için sağlıklı ve güvenli manevra yapar."
         },
         {
           "theme": "Özel Koşullarda Manevra",
@@ -415,8 +420,8 @@
         {
           "theme": "Denizde Çatışmayı Önleme Tüzüğü (COLREG)",
           "hours": "28",
-          "E": "COLREG işaret ve alametleri\nÇatışmayı önleme manevraları",
-          "D": "Geminin emniyetle seyri için COLREG işaret ve alametlerini gösterir.\nGeminin emniyetle seyri için çatışmayı önleme manevralarını yapar."
+          "E": "COLREG işaret ve alametleri – COLREG kullanım amacı ve prensipleri\nCOLREG işaret ve alametleri – COLREG’in içerdiği ses alametlerini ayırt etmesi sağlanır\nCOLREG işaret ve alametleri – COLREG’in içerdiği görünür alametleri ayırt etmesi sağlanır\nÇatışmayı önleme manevraları – COLREG’e göre çatışmayı önleme manevraları\nÇatışmayı önleme manevraları – Simülatörde hazırlanan senaryoda çatışmayı önlemek üzere COLREG’in",
+          "D": "Geminin emniyetle seyri için COLREG işaret ve alametlerini gösterir.\nGeminin emniyetle seyri için COLREG işaret ve alametlerini gösterir.\nGeminin emniyetle seyri için COLREG işaret ve alametlerini gösterir.\nGeminin emniyetle seyri için çatışmayı önleme manevralarını yapar.\nGeminin emniyetle seyri için çatışmayı önleme manevralarını yapar."
         },
         {
           "theme": "Vardiya Organizasyonu",
@@ -446,14 +451,14 @@
         {
           "theme": "Temel Gemi Makineleri",
           "hours": "36",
-          "E": "Dört zamanlı motor çalışma prensipleri\nİki Zamanlı motor çalışma prensipleri",
-          "D": "Dört zamanlı motor çalışma prensiplerini açıklar.\nİki zamanlı motor çalışma prensiplerini açıklar."
+          "E": "Motorculukla ilgili terimler\nDört zamanlı dizel teorik çevrimi\nDört zamanlı dizel gerçek çevrimi\nBeraber çalışan pistonların tespit edilmesi sağlanır\nValfleri tespit etmesi sağlanır\nMotorun sente ve supap bindirmesine getirilmesi sağlanır – Ateşleme sırasının tespit edilmesi sağlanır\nİki zamanlı dizel teorik çevrimi\nİki zamanlı dizel gerçek çevrimi\nİki ve dört zamanlı motorların avantaj ve dezavantajları",
+          "D": "Dört zamanlı motor çalışma prensiplerini açıklar.\nDört zamanlı motor çalışma prensiplerini açıklar.\nDört zamanlı motor çalışma prensiplerini açıklar.\nDört zamanlı motor çalışma prensiplerini açıklar.\nDört zamanlı motor çalışma prensiplerini açıklar.\nDört zamanlı motor çalışma prensiplerini açıklar.\nİki zamanlı motor çalışma prensiplerini açıklar.\nİki zamanlı motor çalışma prensiplerini açıklar.\nİki zamanlı motor çalışma prensiplerini açıklar."
         },
         {
           "theme": "Aşırı doldurma sistemleri",
           "hours": "18",
-          "E": "Süper şarj ve turbo şarj\nAir cooler",
-          "D": "Blower ve turbo şarjın bakımını yapar.\nAir coolerin bakımını yapar."
+          "E": "Gemi dizel makinelere giren hava miktarının önemi – Hava giriş devresi elemanlarının görev ve özellikleri\nSüper şarj ve turbo şarj – Blowerin görev ve yapısı, Turbo şarjın görev ve yapısı\nSüper şarj ve turbo şarj – Blowerin bakımının yapılması sağlanır – Turbo şarjın bakımının yapılması sağlanır\nAir cooler – Air coolerin görev ve yapısı\nAir cooler – Air coolerin bakımının yapılması sağlanır",
+          "D": "Blower ve turbo şarjın bakımını yapar.\nBlower ve turbo şarjın bakımını yapar.\nBlower ve turbo şarjın bakımını yapar.\nAir coolerin bakımını yapar.\nAir coolerin bakımını yapar."
         },
         {
           "theme": "Sabit Parçalar",
@@ -482,8 +487,8 @@
         {
           "theme": "Malzeme",
           "hours": "27",
-          "E": "Çelik malzemelerde ısıl işlem\nYapıştırıcı ile birleştirme\nBoya uygulamaları\nKatodik koruma",
-          "D": "Çelik malzemeye ısıl işlem uygular.\nYapıştırıcı ile birleştirir.\nBoya uygulamaları yapar.\nKatodik koruma sistemini test eder."
+          "E": "Çelik malzemelerde ısıl işlem – Çelik malzemenin özellikleri – Verilen malzemeye homojen tavlamanın yapılması sağlanır\nÇelik malzemelerde ısıl işlem – Termometre ile sıcaklık ölçülmesi sağlanır – Malzemeyi sertleştirmesi sağlanır\nYapıştırıcı ile birleştirme – Yapıştırıcıların özellikleri, Sızdırmazlık test işlemleri\nVerilen malzemeye uygun yapıştırıcı seçiminin yapılması sağlanır – Birleştirme yapılan kısma sızdırmazlık testi yapıl\nKorozyon ve korozyonu önleme yöntemlerini – Gemide korozyonu önlemek amacıyla kullanılan boyaların özellikleri\nBoya uygulamaları – Boyaya uygun yüzey hazırlanması sağlanır – Boyama yapması sağlanır\nKatodik koruma – Katodik koruma\nKatodik koruma – Katodik koruma sisteminin yerinin hazırlanması sağlanır – Katodik korumayı test etmesi sağlanır",
+          "D": "Çelik malzemeye ısıl işlem uygular.\nÇelik malzemeye ısıl işlem uygular.\nYapıştırıcı ile birleştirir.\nYapıştırıcı ile birleştirir.\nBoya uygulamaları yapar.\nBoya uygulamaları yapar.\nKatodik koruma sistemini test eder.\nKatodik koruma sistemini test eder."
         },
         {
           "theme": "Gemilerde Onarım ve İmalat",
@@ -494,8 +499,8 @@
         {
           "theme": "Saç ve Boru İşlemleri",
           "hours": "54",
-          "E": "Sac malzemeleri şekillendirme\nPlastik boruları birleştirme\nBakır ve alüminyum boruları birleştirme\nÇelik boruları birleştirme",
-          "D": "Sac malzemeleri şekillendirir.\nPlastik boruları birleştirir.\nBakır ve alüminyum boruları birleştirir.\nÇelik boruları birleştirir."
+          "E": "Sac malzemeleri şekillendirme – Saç malzemenin özellikleri\nSac malzemeleri şekillendirme – Eğme-bükme yöntemleri – Elde eğme bükme pah radyüs işlemlerinde kullanılan araç gereçler\nSac malzemeleri şekillendirme – İş parçasının eğme bükme açısının ayarlanması sağlanır – Saçın bükülmesi sağlanır\nPerçin tabancası kullanarak saçın perçinle birleştirilmesi sağlanır – Çekiç kullanarak saçın perçinle birleştirilmesi\nPlastik boruları birleştirme – Plastik borular ve fittingslerin özellikleri\nPlastik boruları birleştirme – Plastik boru birleştirmede kullanılan takımlar\nPlastik boruları birleştirme – Verilen plastik boruların ölçüsünde kesilmesi sağlanır\nVerilen boru çapına uygun kaynak paftası seçilmesi sağlanır – Boru ve fittingslerin birleştirilmesi sağlanır\nBakır, alüminyum boruların ve fittingslerin özellikleri\nBakır ve alüminyum boruları birleştirmede kullanılan takımlar ve özellikleri – Verilen bakır veya alüminyum boruların\nVerilen bakır veya alüminyum borulara havşa açması sağlanır – Uygun fitings seçilerek boruların birleştirilmesi sağlanır\nÇelik boruları birleştirme",
+          "D": "Sac malzemeleri şekillendirir.\nSac malzemeleri şekillendirir.\nSac malzemeleri şekillendirir.\nSac malzemeleri şekillendirir.\nPlastik boruları birleştirir.\nPlastik boruları birleştirir.\nPlastik boruları birleştirir.\nPlastik boruları birleştirir.\nBakır ve alüminyum boruları birleştirir.\nBakır ve alüminyum boruları birleştirir.\nBakır ve alüminyum boruları birleştirir.\nÇelik boruları birleştirir."
         }
       ],
       "hash": "5fd2af70aa8499957e0126677c253c04aeff9d28d53f69ffba568aa8c9b97fd3",
@@ -513,8 +518,8 @@
         {
           "theme": "Yabancı Dilde Denizde Emniyet Uygulamaları",
           "hours": "26",
-          "E": "Yabancı dilde acil durum uygulamaları\nYabancı dilde emniyetli çalışma uygulamaları\nYabancı dilde tıbbi yardım uygulamaları\nYabancı dilde yangın uygulamaları",
-          "D": "Yabancı dilde hazırlanmış role cetvelindeki görevlerini doğru telaffuz ederek Türkçeye çevirir.\nYabancı dilde emniyetli çalışma için kullanılan malzemelerin, kullanım talimatlarını doğru telaffuz ederek Türkçeye çevirir.\nYabancı dilde tıbbi yardım talebinde bulunur.\nYabancı dilde yangın ihbar etme, söndürme ve yardım talebinde bulunur."
+          "E": "Yabancı dilde hazırlanmış role cetvellerinde yazan görevlerini Türkçeye\nYabancı dilde acil durumlarda doğru telaffuz ederek dâhili haberleşme – Yabancı dilde hazırlanmış acil durum kontrol\nKişisel koruyucu donanım talimatlarını yabancı dilden Türkçeye çevirmesi – Payroteknik ekipmalarının kullanma talimat\nCan filikası motorunun çalıştırma talimatının yabancı dilden Türkçeye – Gemi etrafında gördüğü kirliliği yabancı dild\nKazazedeye durum tespit sorularını yabancı dilde sorması sağlanır\nTıbbi yardım isteme esnasında (telsizde) geçen konuşmaları yabancı dilde\nYangına müdahale esnasında ekip içi konuşmaların yabancı dilde yapılması – Müdahale timiyle köprüüstü ekibi arasındak\nYardım talebinde (telsiz haberleşmesi) bulunma esnasındaki konuşmaların – Acil durum yangın pompasının çalıştırma tal",
+          "D": "Yabancı dilde hazırlanmış role cetvelindeki görevlerini doğru telaffuz ederek Türkçeye çevirir.\nYabancı dilde hazırlanmış role cetvelindeki görevlerini doğru telaffuz ederek Türkçeye çevirir.\nYabancı dilde emniyetli çalışma için kullanılan malzemelerin, kullanım talimatlarını doğru telaffuz ederek Türkçeye çevirir.\nYabancı dilde emniyetli çalışma için kullanılan malzemelerin, kullanım talimatlarını doğru telaffuz ederek Türkçeye çevirir.\nYabancı dilde tıbbi yardım talebinde bulunur.\nYabancı dilde tıbbi yardım talebinde bulunur.\nYabancı dilde yangın ihbar etme, söndürme ve yardım talebinde bulunur.\nYabancı dilde yangın ihbar etme, söndürme ve yardım talebinde bulunur."
         },
         {
           "theme": "Yabancı Dilde Gemi Adamlığı",
@@ -531,8 +536,8 @@
         {
           "theme": "Yabancı Dilde Temel Gemi Elektrik Elektroniği",
           "hours": "26",
-          "E": "Yabancı dilde elektrik tesisat malzemeleri\nYabancı dilde elektrik ölçü aletleri\nYabancı dilde pasif elektronik malzemeler",
-          "D": "Gemide kullanılan elektrik tesisatı malzemelerini yabancı dilde listeler.\nElektrik ölçü aletlerini yabancı dilde listeler.\nGemide kullanılan pasif elektronik malzemelerin yabancı dilde listeler."
+          "E": "Gemide kullanılan elektrik tesisatı malzemelerinin yabancı dil karşılıkları\nGemide kullanılan elektrik tesisatı malzemelerinin yabancı dilde\nElektrik ölçü aletlerinin yabancı dil karşılıkları\nElektrik ölçü aletlerinin yabancı dilde listesinin yapılması sağlanır\nPasif elektronik malzemelerin yabancı dil karşılıkları\nPasif elektronik malzemelerin yabancı dilde listesinin yapılması sağlanır",
+          "D": "Gemide kullanılan elektrik tesisatı malzemelerini yabancı dilde listeler.\nGemide kullanılan elektrik tesisatı malzemelerini yabancı dilde listeler.\nElektrik ölçü aletlerini yabancı dilde listeler.\nElektrik ölçü aletlerini yabancı dilde listeler.\nGemide kullanılan pasif elektronik malzemelerin yabancı dilde listeler.\nGemide kullanılan pasif elektronik malzemelerin yabancı dilde listeler."
         }
       ],
       "hash": "9fad82e0de381883502cef6d948c7940203c5289183d2463c136a1ec947baf99",
@@ -562,8 +567,8 @@
         {
           "theme": "Yabancı Dilde Denizde Emniyet Uygulamaları",
           "hours": "26",
-          "E": "Yabancı dilde acil durum uygulamaları\nYabancı dilde emniyetli çalışma uygulamaları\nYabancı dilde tıbbi yardım uygulamaları\nYabancı dilde yangın uygulamaları",
-          "D": "Yabancı dilde hazırlanmış role cetvelindeki görevlerini doğru telaffuz ederek Türkçeye çevirir.\nYabancı dilde emniyetli çalışma için kullanılan malzemelerin kullanım talimatlarını doğru telaffuz ederek Türkçeye çevirir.\nTıbbi yardım talebinde yabancı dilde bulunur.\nYangın ihbar etme ve söndürme konusunda"
+          "E": "Yabancı dilde hazırlanmış role cetvellerinde yazan görevlerini Türkçe ’ye\nYabancı dilde acil durumlarda doğru telaffuz ederek dâhili haberleşme – Yabancı dilde hazırlanmış acil durum kontrol\nKişisel koruyucu donanım talimatlarını yabancı dilden Türkçe ’ye çevirmesi – Can filikası motorunun çalıştırma talima\nBoya kutusu üzerinde yazan talimatı yabancı dilden Türkçe ’ye çevirmesi – Manevra mahallinde geçen emniyetli çalışmay\nKazazedeye durum tespit sorularını yabancı dilde sorması sağlanır – Hasta gözlem formunun (gemide) yabancı dilde dold\nHastanın mevcut durumunun (hastanede) doktora yabancı dilde aktarılması – İlaç prospektüsünün yabancı dilden Türkçe ’\nYabancı dilde yangın uygulamaları",
+          "D": "Yabancı dilde hazırlanmış role cetvelindeki görevlerini doğru telaffuz ederek Türkçeye çevirir.\nYabancı dilde hazırlanmış role cetvelindeki görevlerini doğru telaffuz ederek Türkçeye çevirir.\nYabancı dilde emniyetli çalışma için kullanılan malzemelerin kullanım talimatlarını doğru telaffuz ederek Türkçeye çevirir.\nYabancı dilde emniyetli çalışma için kullanılan malzemelerin kullanım talimatlarını doğru telaffuz ederek Türkçeye çevirir.\nTıbbi yardım talebinde yabancı dilde bulunur.\nTıbbi yardım talebinde yabancı dilde bulunur.\nYangın ihbar etme ve söndürme konusunda"
         },
         {
           "theme": "Yabancı Dilde Gemicilik Uygulamaları",
@@ -587,20 +592,20 @@
         {
           "theme": "Elektrik Ark Kaynağı",
           "hours": "40",
-          "E": "Kaynak makinesi Penseler\nPozisyon kaynakları\nBoru ve flanş kaynağı",
-          "D": "Kaynak makinesi akım ayarını yapar.\nKaynaklı birleştirme yapar.\nBoru ve flanş kaynağı yapar."
+          "E": "Kaynak makinesi Penseler – Malzemeye uygun elektrot seçilmesi sağlanır\nKaynak makinesi Penseler – Kaynak makinesine amper ayarı yapılması sağlanır\nPozisyon kaynakları – Yatay konumda düz dikiş kaynağı yapılması sağlanır\nPozisyon kaynakları – Yatay konumda T İç köşe kaynağı yapılması sağlanır – Yatay konumda V kaynağı yapılması sağlanır\nPozisyon kaynakları – Düşey konumda kaynak yapılması sağlanır\nPozisyon kaynakları – Yatay konumda bindirme kaynağı yapılması sağlanır – Tavan kaynağı yapılması sağlanır\nBoru ve flanş kaynağı",
+          "D": "Kaynak makinesi akım ayarını yapar.\nKaynak makinesi akım ayarını yapar.\nKaynaklı birleştirme yapar.\nKaynaklı birleştirme yapar.\nKaynaklı birleştirme yapar.\nKaynaklı birleştirme yapar.\nBoru ve flanş kaynağı yapar."
         },
         {
           "theme": "Oksigaz Kaynağı ve Lehimleme",
           "hours": "40",
-          "E": "Telsiz Birleştirme\nTelli Birleştirme\nKaynakla kesme\nLehimleme\nBakır ve Pirinç kaynağı",
-          "D": "Telsiz birleştirme kaynağı yapar.\nTelli birleştirme kaynağı yapar.\nOksigaz yardımı ile malzeme keser.\nLehimleme yapar.\nBakır pirinç kaynağı yapar."
+          "E": "Telsiz Birleştirme – İşleme uygun alevi ayarlanması sağlanır\nTelsiz Birleştirme – Üflece eğim açısı verilmesi sağlanır\nTelsiz Birleştirme – Telsiz birleştirme yapılması sağlanır\nTelli Birleştirme – Küt ek kaynağı yapılması sağlanır\nTelli Birleştirme – Dış köşe kaynağı yapılması sağlanır\nKaynakla kesme – Parça kalınlığına göre tüplerin çalışma basınçlarını ayarlaması sağlanır\nKaynakla kesme – Uygun bek seçilmesi sağlanır\nKaynakla kesme – Kesme alev yapılması sağlanır – Uygun açıda ve hızda kesme işlemini yapılması sağlanır\nLehimleme – Lehimlenecek parçaları biçimlendirilmesi sağlanır\nLehimleme – Lehimleme için gerekli olan parça ve havya temizliğinin yapılması sağlanır\nLehimleme – Yumuşak lehimleme yapılması sağlanır – Sert lehimleme yapılması sağlanır\nBakır ve Pirinç kaynağı",
+          "D": "Telsiz birleştirme kaynağı yapar.\nTelsiz birleştirme kaynağı yapar.\nTelsiz birleştirme kaynağı yapar.\nTelli birleştirme kaynağı yapar.\nTelli birleştirme kaynağı yapar.\nOksigaz yardımı ile malzeme keser.\nOksigaz yardımı ile malzeme keser.\nOksigaz yardımı ile malzeme keser.\nLehimleme yapar.\nLehimleme yapar.\nLehimleme yapar.\nBakır pirinç kaynağı yapar."
         },
         {
           "theme": "Torna",
           "hours": "80",
-          "E": "Alın ve silindirik tornalama\nKanal açma\nKonik tornalama\nTırtıl çekme\nDiş açma",
-          "D": "Alın ve silindirik tornalama işlemleri yapar.\nİş parçasına istenilen ölçülerde kanal açar.\nİş parçasını konik tornalar.\nİş parçasına tırtıl çeker.\nİş parçasına istenilen ölçülerde diş açar."
+          "E": "Alın ve silindirik tornalama – Kalemin bilenmesi sağlanır\nAlın ve silindirik tornalama – İlerleme hızının ve devir sayısının ayarlanması sağlanır\nAlın ve silindirik tornalama – Alın tornalama işlemini yapılması sağlanır\nAlın ve silindirik tornalama – Silindirik tornalama işlemini yapılması sağlanır\nKanal açma – Kalemin bilenmesi sağlanır\nKanal açma – Torna tezgahına uygun devir seçerek kalemin bağlanması sağlanır\nKanal açma – Kanal açılması sağlanır\nKonik tornalama – Konik tornalama için tezgâh ve aparatlarının ayarlanması sağlanır\nKonik tornalama – Konik tornalama yapılması sağlanır\nKonik tornalama – Konik mastar ile kontrol edilmesi sağlanır\nTırtıl çekme\nDiş açma",
+          "D": "Alın ve silindirik tornalama işlemleri yapar.\nAlın ve silindirik tornalama işlemleri yapar.\nAlın ve silindirik tornalama işlemleri yapar.\nAlın ve silindirik tornalama işlemleri yapar.\nİş parçasına istenilen ölçülerde kanal açar.\nİş parçasına istenilen ölçülerde kanal açar.\nİş parçasına istenilen ölçülerde kanal açar.\nİş parçasını konik tornalar.\nİş parçasını konik tornalar.\nİş parçasını konik tornalar.\nİş parçasına tırtıl çeker.\nİş parçasına istenilen ölçülerde diş açar."
         },
         {
           "theme": "Yakıt Sistemi",
@@ -641,11 +646,48 @@
         {
           "theme": "Gemi Makinesinde Arıza Tespiti ve Giderilmeleri",
           "hours": "16",
-          "E": "İndikatör testi\nSilindir kaçak testi",
-          "D": "İndikatör aygıtıyla arıza tespiti yapar.\nDizel makine silindir kaçak testi ile arıza tespiti yaparak arızayı giderir."
+          "E": "İndikatör testi – Çalışan dizel makineye indikatör cihazı bağlayarak PV diyagramını alınması\nİndikatör testi – Silindirler arası PV diyagramına ve katalog değerlerine göre arıza\nİndikatör testi – PV diyagramı sonucu belirlenen arızaya göre makinenin sökülerek arızanın\nSilindir kaçak testi – Silindir kaçak test cihazını dizel makineye bağlayarak ölçülmesi sağlanır\nSilindir kaçak testi – Kaçak değerleri ve silindirler arası farkları bulunması sağlanır\nSilindir kaçak testi – Kaçak değerlerine sonucu belirlenen arızaya göre makinenin sökülerek",
+          "D": "İndikatör aygıtıyla arıza tespiti yapar.\nİndikatör aygıtıyla arıza tespiti yapar.\nİndikatör aygıtıyla arıza tespiti yapar.\nDizel makine silindir kaçak testi ile arıza tespiti yaparak arızayı giderir.\nDizel makine silindir kaçak testi ile arıza tespiti yaparak arızayı giderir.\nDizel makine silindir kaçak testi ile arıza tespiti yaparak arızayı giderir."
         }
       ],
       "hash": "44ab98acb44aeebb0588f641a1bbe2c2b1a72da3c29683846ede36d2e30943ad",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "KÜRESEL DENİZCİLİK ACİL DURUM EMNİYET HABERLEŞME SİSTEMİ (GMDSS)TEKNİK_11_DBF 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/denizcilikpro.rar",
+      "units": [
+        {
+          "theme": "Haberleşme Cihazlarının Montajı",
+          "hours": "54",
+          "E": "VHF ve VHF-DSC radyo haberleşme cihazlarının yapısını, çalışmasını ve\nVHF ve VHF-DSC radyo haberleşme cihazlarının montaj talimatlarının\nMF/HF, MF/HF-DSC ve telex radyo haberleşme cihazlarının yapısını\nMF/HF, MF/HF-DSC ve telex radyo haberleşme cihazlarının montaj\nFLEET 55 / 77 uydu haberleşme cihazlarının yapısını, çalışmasını ve\nFLEET 55 / 77 uydu haberleşme cihazlarının montaj talimatlarının\nAero-VHF cihazının yapısını, çalışmasını ve özellikleri\nAero-VHF cihazının montaj talimatlarını sıralaması sağlanır\nAkü bataryalarının ve şarj cihazının yapısını, çalışmasını ve özellikleri\nAkü bataryalarının ve şarj cihazlarının montaj talimatlarını sıralaması\nINMARSAT A/B/C uydu haberleşme cihazlarının yapısını, çalışmasını ve\nINMARSAT A/B /C uydu haberleşme cihazlarının montaj talimatlarını",
+          "D": "VHF ve VHF-DSC radyo haberleşme cihazlarının montajını yapar.\nVHF ve VHF-DSC radyo haberleşme cihazlarının montajını yapar.\nMF/HF, MF/HF-DSC ve Telex radyo haberleşme cihazlarının montajını yapar.\nMF/HF, MF/HF-DSC ve Telex radyo haberleşme cihazlarının montajını yapar.\nFLEET 55/77 uydu haberleşme cihazlarının montajını yapar\nFLEET 55/77 uydu haberleşme cihazlarının montajını yapar\nAero-VHF cihazının montajını yapar\nAero-VHF cihazının montajını yapar\nBataryaların ve şarj cihazının montajını yapar\nBataryaların ve şarj cihazının montajını yapar\nINMARSAT A/B/C uydu haberleşme cihazlarının montajını yapar\nINMARSAT A/B/C uydu haberleşme cihazlarının montajını yapar"
+        },
+        {
+          "theme": "Haberleşme Cihazlarının Testi",
+          "hours": "54",
+          "E": "VHF ve VHF-DSC radyo haberleşme cihazlarının yapısını, çalışmasını ve\nVHF ve VHF-DSC radyo haberleşme cihazlarını test talimatlarını sıralaması\nVHF ve VHF-DSC radyo haberleşme cihazında test prosedürünü tanımlar\nMF/HF, MF/HF-DSC ve telex radyo haberleşme cihazlarının yapısını\nMF/HF, MF/HF-DSC ve telex radyo haberleşme cihazlarında test prosedürünü\nFLEET 55 / 77 uydu haberleşme cihazlarının yapısını, çalışmasını ve\nFLEET 55 / 77 Uydu haberleşme cihazlarında test prosedürünü tanımlar\nAkü bataryalarının ve şarj cihazının yapısını, çalışmasını ve özellikleri\nAkü bataryalarının ve şarj cihazlarının montaj talimatlarını sıralaması\nINMARSAT A/B/C uydu haberleşme cihazlarının yapısını, çalışmasını ve\nINMARSAT A/B /C uydu haberleşme cihazlarının montaj talimatlarını",
+          "D": "VHF ve VHF-DSC radyo haberleşme cihazlarının testini yapar\nVHF ve VHF-DSC radyo haberleşme cihazlarının testini yapar\nVHF ve VHF-DSC radyo haberleşme cihazlarının testini yapar\nMF/HF, MF/HF-DSC ve Telex radyo haberleşme cihazlarının testini yapar\nMF/HF, MF/HF-DSC ve Telex radyo haberleşme cihazlarının testini yapar\nFLEET 55/77 uydu haberleşme cihazlarının testinini yapar\nFLEET 55/77 uydu haberleşme cihazlarının testinini yapar\nBataryaların ve şarj cihazının testinini yapar\nBataryaların ve şarj cihazının testinini yapar\nINMARSAT A/B/C uydu haberleşme cihazlarının testinini yapar\nINMARSAT A/B/C uydu haberleşme cihazlarının testinini yapar"
+        },
+        {
+          "theme": "Haberleşme Cihazlarının Bakımı",
+          "hours": "54",
+          "E": "VHF ve VHF-DSC MF/HHF, MF/HF- DSC ve telex radyo haberleşne cihazlarının bakımını yapma\nINMARSART B/C uydu ce FLEET 55/77 uydu haberleşme cihazlarının bakımını yapma",
+          "D": "VHF ve VHF-DSC MF/HHF, MF/HF-DSC ve telex radyo haberleşme cihazlarının bakımını yapar"
+        },
+        {
+          "theme": "Haberleşme Cihazlarının Arıza Tespiti ve Onarımı",
+          "hours": "54",
+          "E": "VHF ve VHF-DSC radyo haberleşme cihazlarının çalışmasını tanımlar\nVHF ve VHF-DSC radyo haberleşme cihazlarının çeşitlerini sıralaması sağlanır\nMF/HF, MF/HF-DSC ve telex radyo haberleşme cihazlarının çalışmasını tanımlar\nMF/HF, MF/HF-DSC ve telex radyo haberleşme cihazlarının çeşitlerini\nFLEET 55 / 77 uydu haberleşme cihazlarının çalışmasını tanımlar\nFLEET 55 / 77 uydu haberleşme cihazlarının çeşitlerinin özellikleri\nAero-VHF cihazlarının çalışmasını tanımlar\nAero-VHF cihazlarının çeşitlerinin özellikleri\nDenizcilikte kullanılan akümülatör bataryalarının yapısını, çalışmasını ve\nDenizcilikte kullanılan akümülatör şarj cihazlarının yapısını, çalışmasını\nINMARSAT A/B/C uydu haberleşme cihazının yapısını, çalışmasını ve özellikleri\nINMARSAT A/B/C uydu haberleşme cihazının bakım talimatlarını sıralaması – Uydu haberleşme cihazlarında kullanılan ant",
+          "D": "VHF ve VHF-DSC radyo haberleşme cihazlarının arıza tespit ve onarımı yapar\nVHF ve VHF-DSC radyo haberleşme cihazlarının arıza tespit ve onarımı yapar\nMF/HF, MF/HF-DSC ve telex radyo haberleşme cihazlarının arıza tespit ve onarımı yapar\nMF/HF, MF/HF-DSC ve telex radyo haberleşme cihazlarının arıza tespit ve onarımı yapar\nFLEET 55/77 uydu haberleşme cihazlarının arıza tespit ve onarımı yapar\nFLEET 55/77 uydu haberleşme cihazlarının arıza tespit ve onarımı yapar\nAero-VHF cihazının arıza tespit ve onarımı yapar\nAero-VHF cihazının arıza tespit ve onarımı yapar\nBataryaların ve şarj cihazının arıza tespit ve onarımı yapar\nBataryaların ve şarj cihazının arıza tespit ve onarımı yapar\nINMARSAT A/B/C uydu haberleşme cihazlarının arıza tespit ve onarımı yapar\nINMARSAT A/B/C uydu haberleşme cihazlarının arıza tespit ve onarımı yapar"
+        }
+      ],
+      "hash": "6f75999b15813bb715867db3b359b1f3ecc2e753c705885f2963497ef04221cc",
       "formDate": "10.07.2025",
       "grade": "11",
       "schoolType": "MTAL",
@@ -660,8 +702,8 @@
         {
           "theme": "Haberleşme Teknikleri",
           "hours": "24",
-          "E": "Sancakla kodlu haberleşme işlemi\nMors kodlu haberleşme işlemi",
-          "D": "Sancakla kodlu haberleşme yapar\nMors kodlu haberleşme yapar"
+          "E": "Sancakla kodlu haberleşme işlemi – İşaret kod kitabıaçıklanır\nSancakla kodlu haberleşme işlemi – Harfleri flamalarla\nSancakla kodlu haberleşme işlemi – Sancakları kullanma\nGösterilen işaretleri okuması sağlanır – Hava ve görüş şartına uygun işaret ile haberleşme yapması sağlanır\nMors kodlu haberleşme işlemi – İşaret kod kitabını kullanması\nMors kodlu haberleşme işlemi – Gönderilen mors kodunun anlamını çözmesi sağlanır\nMors kodlu haberleşme işlemi – Gelen mesaja mors alfabesi ile cevap vermesi sağlanır",
+          "D": "Sancakla kodlu haberleşme yapar\nSancakla kodlu haberleşme yapar\nSancakla kodlu haberleşme yapar\nSancakla kodlu haberleşme yapar\nMors kodlu haberleşme yapar\nMors kodlu haberleşme yapar\nMors kodlu haberleşme yapar"
         },
         {
           "theme": "Deniz Haberleşmesi ve GMDSS Rutin Haberleşmesi",
@@ -690,48 +732,11 @@
         {
           "theme": "GMDSS Teçhizatlarının Periyodik",
           "hours": "24",
-          "E": "GMDSS cihazının periyodik test ve kontrolleri\nGMDSS cihazının teçhizat, el kitabı ve ölçüm cihazı\nGMDSS cihazında muhtemel arızalar",
-          "D": "GMDSS cihazının periyodik test ve kontrollerini yapar.\nGMDSS cihazının teçhizat, el kitabı ve ölçüm cihazını kullanır.\nGMDSS cihazında muhtemel arızaları tespit edip onarımını yapar."
+          "E": "Teçhizatları, el kitabı ve ölçüm cihazlarını kullanması sağlanır\nÖlçü aletlerini kullanarak akü test yapması sağlanır\nGMDSS sistemindeki cihazların günlük haftalık ve aylık kontrollerini\nGMDSS cihazının teçhizat, el kitabı ve ölçüm cihazı\nSigorta ve gösterge lambalarının arızalarını gidermesi sağlanır\nBağlantı elemanlarının arızalarını gidermesi sağlanır",
+          "D": "GMDSS cihazının periyodik test ve kontrollerini yapar.\nGMDSS cihazının periyodik test ve kontrollerini yapar.\nGMDSS cihazının periyodik test ve kontrollerini yapar.\nGMDSS cihazının teçhizat, el kitabı ve ölçüm cihazını kullanır.\nGMDSS cihazında muhtemel arızaları tespit edip onarımını yapar.\nGMDSS cihazında muhtemel arızaları tespit edip onarımını yapar."
         }
       ],
       "hash": "81d7d4aa43a5936e0b63dbbefa0d9f98a5ae22a09126d6045901d631e0560c00",
-      "formDate": "10.07.2025",
-      "grade": "11",
-      "schoolType": "MTAL",
-      "year": "2026-2027",
-      "revision": 1
-    },
-    {
-      "name": "KÜRESEL DENİZCİLİK ACİL DURUM EMNİYET HABERLEŞME SİSTEMİ (GMDSS)TEKNİK_11_DBF 11",
-      "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf10/denizcilikpro.rar",
-      "units": [
-        {
-          "theme": "Haberleşme Cihazlarının Montajı",
-          "hours": "54",
-          "E": "VHF ve VHF- DSC radyo haberleşme cihazlarının montajı yapma\nMF/HF, MF/HF- DSC ve Telex radyo haberleşme cihazlarının montajını yapma\nFLEET 55/77 uydu haberleşme cihazlarının montajını yapma\nAero-VHF cihazının montajını yapma\nBataryaların ve şarj cihazının montajını yapma\nINMARSAT A/B/C uydu haberleşme cihazlarının montajını yapma",
-          "D": "VHF ve VHF-DSC radyo haberleşme cihazlarının montajını yapar.\nMF/HF, MF/HF-DSC ve Telex radyo haberleşme cihazlarının montajını yapar.\nFLEET 55/77 uydu haberleşme cihazlarının montajını yapar\nAero-VHF cihazının montajını yapar\nBataryaların ve şarj cihazının montajını yapar\nINMARSAT A/B/C uydu haberleşme cihazlarının montajını yapar"
-        },
-        {
-          "theme": "Haberleşme Cihazlarının Testi",
-          "hours": "54",
-          "E": "VHF ve VHF- DSC radyo haberleşme cihazlarının testini yapma\nMF/HF, MF/HF- DSC ve Telex radyo haberleşme cihazlarının testinini yapma\nFLEET 55/77 uydu haberleşme cihazlarının testinini yapma\nBataryaların ve şarj cihazının testinini yapma\nINMARSAT A/B/C uydu haberleşme cihazlarının testinini yapma",
-          "D": "VHF ve VHF-DSC radyo haberleşme cihazlarının testini yapar\nMF/HF, MF/HF-DSC ve Telex radyo haberleşme cihazlarının testini yapar\nFLEET 55/77 uydu haberleşme cihazlarının testinini yapar\nBataryaların ve şarj cihazının testinini yapar\nINMARSAT A/B/C uydu haberleşme cihazlarının testinini yapar"
-        },
-        {
-          "theme": "Haberleşme Cihazlarının Bakımı",
-          "hours": "54",
-          "E": "VHF ve VHF-DSC MF/HHF, MF/HF- DSC ve telex radyo haberleşne cihazlarının bakımını yapma\nINMARSART B/C uydu ce FLEET 55/77 uydu haberleşme cihazlarının bakımını yapma",
-          "D": "VHF ve VHF-DSC MF/HHF, MF/HF-DSC ve telex radyo haberleşme cihazlarının bakımını yapar"
-        },
-        {
-          "theme": "Haberleşme Cihazlarının Arıza Tespiti ve Onarımı",
-          "hours": "54",
-          "E": "VHF ve VHF- DSC radyo haberleşme cihazlarının arıza tespit ve onarımı yapma\nMF/HF, MF/HF- DSC ve Telex radyo haberleşme cihazlarının arıza tespit ve onarımı yapma\nFLEET 55/77 uydu haberleşme cihazlarının arıza tespit ve onarımı yapma\nAero-VHF cihazının arıza tespit ve onarımı yapma\nBataryaların ve şarj cihazının arıza tespit ve onarımı yapma\nINMARSAT A/B/C uydu haberleşme cihazlarının arıza tespit ve onarımı yapma",
-          "D": "VHF ve VHF-DSC radyo haberleşme cihazlarının arıza tespit ve onarımı yapar\nMF/HF, MF/HF-DSC ve telex radyo haberleşme cihazlarının arıza tespit ve onarımı yapar\nFLEET 55/77 uydu haberleşme cihazlarının arıza tespit ve onarımı yapar\nAero-VHF cihazının arıza tespit ve onarımı yapar\nBataryaların ve şarj cihazının arıza tespit ve onarımı yapar\nINMARSAT A/B/C uydu haberleşme cihazlarının arıza tespit ve onarımı yapar"
-        }
-      ],
-      "hash": "6f75999b15813bb715867db3b359b1f3ecc2e753c705885f2963497ef04221cc",
       "formDate": "10.07.2025",
       "grade": "11",
       "schoolType": "MTAL",
@@ -764,8 +769,8 @@
         {
           "theme": "Termodinamik Kanunlar ve Gazlar",
           "hours": "12",
-          "E": "Termodinamik Özellikler\nIsı transferi",
-          "D": "Termodinamik özelliklerle ilgili temel hesaplamalar yapar.\nIsı transferi yöntemlerini kullanarak ilgili hesaplamaları yapar."
+          "E": "Termodinamik Özellikler – Ağırlık hesaplarının yapılması sağlanır – Özgül ağırlık hesaplarının yapılması sağlanır\nTermodinamik Özellikler – Basınç hesaplarının yapılması sağlanır – Mutlak basınç hesaplarını yapılması sağlanır\nIsı transferi",
+          "D": "Termodinamik özelliklerle ilgili temel hesaplamalar yapar.\nTermodinamik özelliklerle ilgili temel hesaplamalar yapar.\nIsı transferi yöntemlerini kullanarak ilgili hesaplamaları yapar."
         },
         {
           "theme": "Çevrimler",
@@ -795,8 +800,8 @@
         {
           "theme": "Akıntı Seyri",
           "hours": "22",
-          "E": "Akıntının yönü ve hızı\nAkıntılı ortamda geminin yönünü ve hızını bulma\nAkıntıya karşı önleme rotası",
-          "D": "Seyir güvenliği için akıntının yönünü ve hızını bulur.\nSeyir güvenliği için akıntılı ortamda geminin yönünü ve hızını tespit eder.\nSeyir güvenliği için akıntıya karşı önleme rotası bulur."
+          "E": "Akıntının yönü ve hızı – Akıntı çeşitleri – Hareket vektörleri\nGemiyi yolundan saptıran nedenler – Akıntının hızını tespit etmek için iki nokta arasındaki mesafenin\nAkıntı çeşitleri – Hareket vektörleri\nManevra levhasında gemini hareket vektörünün çizilmesi sağlanır – Geminin sürüklenme hızını bulmak için hareket vektö\nAkıntıya karşı önleme rotası – Akıntı çeşitleri – Hareket vektörleri\nManevra levhasında gemini hareket vektörünün çizilmesi sağlanır – Gemi hızını sabit tutarak önleme rotasının bulunmas",
+          "D": "Seyir güvenliği için akıntının yönünü ve hızını bulur.\nSeyir güvenliği için akıntının yönünü ve hızını bulur.\nSeyir güvenliği için akıntılı ortamda geminin yönünü ve hızını tespit eder.\nSeyir güvenliği için akıntılı ortamda geminin yönünü ve hızını tespit eder.\nSeyir güvenliği için akıntıya karşı önleme rotası bulur.\nSeyir güvenliği için akıntıya karşı önleme rotası bulur."
         },
         {
           "theme": "Karasal Seyir",
@@ -807,8 +812,8 @@
         {
           "theme": "Gel-Git",
           "hours": "24",
-          "E": "Gel-git cetvelleri\nStandart ve tali limanda zaman hesabı\nStandart ve tali liman yükseklik hesabı",
-          "D": "Bölgelere göre gelgit cetvellerinden yüksek su zamanlarını bularak seyir planını yapar.\nStandart ve tali limandaki istenen zamandaki su yüksekliğini bularak seyir planını yapar.\nStandart ve tali limandaki istenen su yüksekliğinin zamanını bularak seyir planını"
+          "E": "Gel-git cetvelleri – Gelgit çeşitleri, Gelgiti oluşturan nedenler\nGel-git cetvelleri – Gelgit cetvelleri, Seyir bölgesi\nATT (Admiralty Tide Tables) kitabınının yorumlanması sağlanır – Gel-git zamanlarının bulunması sağlanır\nATT kullanma\nSeyir bölgesinin ve limanının özellikleri – ATT’yi kullanarak gel-git yüksekliklerine göre alçak ve yüksek su\nBölge ve limandaki gelgitlere göre alçak ve yüksek su yüksekliğinin tespit – Gelgit grafiklerini kullanarak alçak ve\nStandart ve tali liman yükseklik hesabı",
+          "D": "Bölgelere göre gelgit cetvellerinden yüksek su zamanlarını bularak seyir planını yapar.\nBölgelere göre gelgit cetvellerinden yüksek su zamanlarını bularak seyir planını yapar.\nBölgelere göre gelgit cetvellerinden yüksek su zamanlarını bularak seyir planını yapar.\nStandart ve tali limandaki istenen zamandaki su yüksekliğini bularak seyir planını yapar.\nStandart ve tali limandaki istenen zamandaki su yüksekliğini bularak seyir planını yapar.\nStandart ve tali limandaki istenen zamandaki su yüksekliğini bularak seyir planını yapar.\nStandart ve tali limandaki istenen su yüksekliğinin zamanını bularak seyir planını"
         },
         {
           "theme": "Olağandışı Şartlarda Seyir",
@@ -960,8 +965,8 @@
         {
           "theme": "Yabancı Dilde Seyir ve Vardiya Uygulamaları",
           "hours": "28",
-          "E": "Yabancı dilde seyir uygulamaları\nYabancı dilde vardiya uygulamaları",
-          "D": "Yabancı dilde gemi seyriyle ilgili işlemler ve haberleşmeyi yapar.\nYabancı dilde, vardiya esnasında gelen uyarı mesajlarını Türkçeye çevirir, mesajlaşma ve haberleşmeleri yapar."
+          "E": "Yabancı dilde seyir uygulamaları – Enlem ve boylam yabancı dilde\nMevkiinin yabancı dilde doğru şekilde telaffuz edilmesi sağlanır – Gemi bilgi formunun yabancı dilden Türkçeye çevril\nYabancı dilde seyir uygulamaları – Etraftaki bir geminin telsizden isim ve konum bilgileriyle yabancı dilde\nÇatışma durumundaki (puruva puruvaya ve aykırı geçiş) gemiler arası – Gemi trafik servis bölgesinden geçerken gerekli\nHarita ve kitap düzeltmelerini yapılırken kullanılan terimlerin yabancı – Köprüüstüne gelen kılavuz kaptana gemi bilg\nInmarsat-C üzerinden gelen tehlike, ivedilik, emniyet ve rutin mesajlarını\nAcenteden gelen bilgilendirme mesajını (pre- arrival) yabancı dilden\nŞirkete gönderilen günlük raporların yabancı dilde hazırlanması sağlanır\nLiman vardiyası esnasında gemi içi haberleşmeyi yabancı dilde yapması sağlanır\nLiman vardiyası esnasında gemi ve liman arasındaki haberleşmeyi yabancı",
+          "D": "Yabancı dilde gemi seyriyle ilgili işlemler ve haberleşmeyi yapar.\nYabancı dilde gemi seyriyle ilgili işlemler ve haberleşmeyi yapar.\nYabancı dilde gemi seyriyle ilgili işlemler ve haberleşmeyi yapar.\nYabancı dilde gemi seyriyle ilgili işlemler ve haberleşmeyi yapar.\nYabancı dilde gemi seyriyle ilgili işlemler ve haberleşmeyi yapar.\nYabancı dilde, vardiya esnasında gelen uyarı mesajlarını Türkçeye çevirir, mesajlaşma ve haberleşmeleri yapar.\nYabancı dilde, vardiya esnasında gelen uyarı mesajlarını Türkçeye çevirir, mesajlaşma ve haberleşmeleri yapar.\nYabancı dilde, vardiya esnasında gelen uyarı mesajlarını Türkçeye çevirir, mesajlaşma ve haberleşmeleri yapar.\nYabancı dilde, vardiya esnasında gelen uyarı mesajlarını Türkçeye çevirir, mesajlaşma ve haberleşmeleri yapar.\nYabancı dilde, vardiya esnasında gelen uyarı mesajlarını Türkçeye çevirir, mesajlaşma ve haberleşmeleri yapar."
         },
         {
           "theme": "Yabancı Dilde Deniz İşletmeciliği ve Gemi Denetim",
@@ -972,8 +977,8 @@
         {
           "theme": "Yabancı Dilde Malzeme İstek Listesi",
           "hours": "28",
-          "E": "Yabancı dilde köprüüstü malzeme istek listesi\nYabancı dilde güverte malzeme istek listesi\nYabancı dilde iaşe ve temizlik malzeme istek listesi",
-          "D": "Yabancı dilde köprüüstü malzeme istek listesi hazırlar.\nYabancı dilde güverte malzeme istek listesi hazırlar.\nYabancı dilde iaşe ve temizlik malzeme istek listesi hazırlar."
+          "E": "Kitap istek listesinin yabancı dilde hazırlanması sağlanır\nHarita, bayrak ve flama istek listesinin yabancı dilde hazırlanması sağlanır – Kırtasiye malzeme istek listesinin yab\nRevir malzeme istek listesinin yabancı dilde hazırlanması sağlanır – Gemi storu malzeme istek listesinin yabancı dild\nEmniyet malzeme istek listesinin yabancı dilde hazırlanması sağlanır\nGüvenlik malzeme istek listesinin yabancı dilde hazırlanması sağlanır\nGüverte malzeme istek listesinin yabancı dilde hazırlanması sağlanır – Boya, tiner ve tank temizliğinde kullanılan ki\nKumanya malzeme istek listesinin yabancı dilde hazırlanması sağlanır\nKabin malzeme istek listesinin yabancı dilde hazırlanması sağlanır",
+          "D": "Yabancı dilde köprüüstü malzeme istek listesi hazırlar.\nYabancı dilde köprüüstü malzeme istek listesi hazırlar.\nYabancı dilde köprüüstü malzeme istek listesi hazırlar.\nYabancı dilde güverte malzeme istek listesi hazırlar.\nYabancı dilde güverte malzeme istek listesi hazırlar.\nYabancı dilde güverte malzeme istek listesi hazırlar.\nYabancı dilde iaşe ve temizlik malzeme istek listesi hazırlar.\nYabancı dilde iaşe ve temizlik malzeme istek listesi hazırlar."
         }
       ],
       "hash": "c8785c79432b5b021e3d5f709b708483802f6deefb9d73a42e50aa126e7fcc25",
@@ -1083,8 +1088,8 @@
         {
           "theme": "Makine Dairesi",
           "hours": "24",
-          "E": "Makine dairesi kaynak yönetimi\nHata ve Kazalarda İnsan Faktörü",
-          "D": "ERM yasal durumu ve standartlarını açıklar.\nOlası hata ve kazalarda insan faktörü ve iş yükünün önemini açıklar."
+          "E": "Makine dairesi kaynak yönetimi – ERM eğitimi gereğini ve standartları\nMakine dairesi kaynak yönetimi – ERM temel prensipleri, ERM temel gereksinmeleri\nMakine dairesi kaynak yönetimi – Makine dairesi görevlerinde iletişim ve ekip deneyiminin önemi\nPersonel arası etkili iletişimi sağlamak amacıyla kayıtlar tutması sağlanır – Kaynak yönetiminde aranan bilgi ve bece\nHata ve Kazalarda İnsan Faktörü – ERM gösteriminde olası hatalar\nHata ve Kazalarda İnsan Faktörü – ERM hatalarını düzeltme yöntemlerini açıklar\nHata ve Kazalarda İnsan Faktörü – Eldeki insan gücünün verimli kullanma yöntemleri\nHata ve Kazalarda İnsan Faktörü – ERM de personelin psikolojik durumlarının görevlendirme ve karar vermedeki",
+          "D": "ERM yasal durumu ve standartlarını açıklar.\nERM yasal durumu ve standartlarını açıklar.\nERM yasal durumu ve standartlarını açıklar.\nERM yasal durumu ve standartlarını açıklar.\nOlası hata ve kazalarda insan faktörü ve iş yükünün önemini açıklar.\nOlası hata ve kazalarda insan faktörü ve iş yükünün önemini açıklar.\nOlası hata ve kazalarda insan faktörü ve iş yükünün önemini açıklar.\nOlası hata ve kazalarda insan faktörü ve iş yükünün önemini açıklar."
         }
       ],
       "hash": "91f7e1433422ade939bef06f4144331775fc7039f1632795757614edca5c5186",
@@ -1126,8 +1131,8 @@
         {
           "theme": "Senkron ve Asenkron Motorlar",
           "hours": "18",
-          "E": "Senkron elektrik motorlar\nAsenkron elektrik motorlarını çalıştırma\nAsenkron motorlarda frenleme sistemi",
-          "D": "Gemi elektrik sistemlerinde kullanılan senkron motorları çalıştırır.\nGemi elektrik sistemlerinde kullanılan asenkron motorları çalıştırır.\nGemi elektrik sistemlerinde kullanılan asenkron motor için gerekli frenleme sistemini kurar."
+          "E": "Senkron elektrik motorlar – Senkron elektrik motorlarının çalıştırılması sağlanır\nSenkron elektrik motorlarının bağlantı panolarının tespiti sağlanır – Senkron elektrik motorlarının devreye bağlanılm\nAsenkron motorlarının çalışması\nAsenkron motorların devreye alma işlemi – Asenkron elektrik motorlarının çalıştırılması sağlanır\nAsenkron motorlarının frenleme sistemi – Asenkron motorda uygun frenleme sistemi seçilmesi sağlanır\nSistem elemanları arasındaki gerekli bağlantıların yapılması sağlanır – Dinamik frenleme sisteminin çalıştırılması sa",
+          "D": "Gemi elektrik sistemlerinde kullanılan senkron motorları çalıştırır.\nGemi elektrik sistemlerinde kullanılan senkron motorları çalıştırır.\nGemi elektrik sistemlerinde kullanılan asenkron motorları çalıştırır.\nGemi elektrik sistemlerinde kullanılan asenkron motorları çalıştırır.\nGemi elektrik sistemlerinde kullanılan asenkron motor için gerekli frenleme sistemini kurar.\nGemi elektrik sistemlerinde kullanılan asenkron motor için gerekli frenleme sistemini kurar."
         },
         {
           "theme": "Doğru Akım Motorları ve DC Jeneratörler",
@@ -1144,54 +1149,11 @@
         {
           "theme": "Otomatik Kontrol",
           "hours": "18",
-          "E": "Monitör sistemi yardımı ile arıza teşhisi\nOtomasyon ve kontrol sistemlerinin bakımı\nElektrikli ve elektronik cihazların bakımı",
-          "D": "Makine kontrol odasında bulunan monitör sistemi yardımı ile arıza teşhisi yapar.\nAna ve yardımcı makinelerin otomasyon ve kontrol sistemlerinin bakımını yapar.\nElektrikli ve elektronik cihazların bakımını yapar."
+          "E": "Sensor ve monitoring sisteminin görevleri\nPLC (Programmable Logıc Controller): Programlanabilir denetleme sisteminin – PLC uygulamaları yapılması sağlanır\nOtomasyon, otomatik kontrol sistemleri ile ilgili temel bilgiler – Ana ve yardımcı makinelerde kullanılan kontrol ele\nElektrikli ve elektronik kontrol donanımlarının çalıştırılması sağlanır – Ana ve yardımcı makinelerin kontrol sisteml\nTest, bakım, arıza tespit ve onarım işlemleri – Cihazlar ve ilgili sistemlerin yalıtımının yapılması sağlanır\nOtomatik kontrol cihazları işlev ve performans testlerinin yapılması sağlanır – Koruyucu cihazlar işlev ve performans",
+          "D": "Makine kontrol odasında bulunan monitör sistemi yardımı ile arıza teşhisi yapar.\nMakine kontrol odasında bulunan monitör sistemi yardımı ile arıza teşhisi yapar.\nAna ve yardımcı makinelerin otomasyon ve kontrol sistemlerinin bakımını yapar.\nAna ve yardımcı makinelerin otomasyon ve kontrol sistemlerinin bakımını yapar.\nElektrikli ve elektronik cihazların bakımını yapar.\nElektrikli ve elektronik cihazların bakımını yapar."
         }
       ],
       "hash": "ce751a0b47533a47835dfa3366f498f8e2356c5dbd5d66e6a5d8b615133d14c6",
-      "formDate": "10.07.2025",
-      "grade": "12",
-      "schoolType": "MTAL",
-      "year": "2026-2027",
-      "revision": 1
-    },
-    {
-      "name": "İLERİ DENİZCİLİK EĞİTİMİ_12_DBF 12",
-      "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf10/denizcilikpro.rar",
-      "units": [
-        {
-          "theme": "Gemide Tıbbi İlk Yardım ve Tıbbi Bakım",
-          "hours": "20",
-          "E": "Kazazedeye tıbbi ilk yardım\nGemide kalan hasta ve yaralılara tıbbi bakım sağlar.\nHastalıkları önlemeye yönelik tedbirler\nYönetmeliklere uygun tıbbi kayıt tutma\nGemilere tıbbi yardım için koordinasyon yöntemleri",
-          "D": "Gemide bir kazazedeye tıbbi ilk yardım yapar.\nGemide kalan hasta ve yaralılara tıbbi bakım ilkelerini açıklar.\nHastalıkları önlemeye yönelik tedbirleri açıklar.\nYönetmeliklere uygun tıbbi kayıtları tutar.\nGemilere tıbbi yardım için koordinasyon yöntemlerini açıklar."
-        },
-        {
-          "theme": "Hızlı Can Kurtarma Botu Kullanma",
-          "hours": "10",
-          "E": "Hızlı can kurtarma botlarının bakımı\nHızlı can kurtarma botlarının gemiden denize indirme donanımının bakımı\nHızlı can kurtarma botlarını denize indirme ve geri alma\nDenize indirildikten sonra hızlı can kurtarma botunu yönetme\nHızlı can kurtarma",
-          "D": "Hızlı can kurtarma botlarının bakımını yapar."
-        },
-        {
-          "theme": "Tanker Temel Eğitimleri Uygulamaları",
-          "hours": "10",
-          "E": "Tankerlerde emniyetli yönetim kuralları\nKimyasal yük işlemleri\nGaz ölçüm cihazları ve emniyet donanımları\nTankerlerde yangınla mücadele organizasyonu\nYük elleçleme ve dökme hâlde sıvılaştırılmış gazların taşınması ile ilgili yangın tehlikesine karşı tedbirler\nÇevre kirliliğini önlemek için gerekli tedbirler",
-          "D": "Tankerlerde sağlıklı ve güvenli yönetim kurallarını uygular.\nKimyasal yük işlemlerini yapar.\nGaz ölçüm cihazları ve güvenlik donanımlarını kullanır."
-        },
-        {
-          "theme": "İleri Yangınla Mücadele",
-          "hours": "16",
-          "E": "Gemilerde yangınla mücadele çalışmaları\nYangın ekiplerinin organizasyonu ve eğitimi\nYangın tespit ve yangın söndürme sistemleri\nYangınla ilgili kazalar",
-          "D": "Gemilerde yangınla mücadele çalışmalarına katılır.\nYangın ekiplerinin organizasyonu ve eğitimini yapar.\nYangın tespit ve yangın söndürme sistemlerini ve donanımlarını denetleyip kullanır."
-        },
-        {
-          "theme": "Yolcu Gemileri Gemi Adamlığı",
-          "hours": "16",
-          "E": "Kalabalık yönetimi\nGüvenlik eğitim uygulamaları\nKriz yönetim planı\nYolcu emniyeti, yük emniyeti ve tekne bütünlüğü ile ilgili tedbirler",
-          "D": "Kalabalık yönetimi kurallarını uygular.\nYolcu bölümlerinde yolculara doğrudan hizmet eden personelin iş sağlığı ve güvenliği eğitim uygulamalarını yapar.\nKriz yönetim planını uygular.\nYolcu emniyeti, yük emniyeti ve tekne bütünlüğü ile ilgili önlemleri alır."
-        }
-      ],
-      "hash": "1012aa94e759a8f8089bc6577dba99ea3edbf598bfbfb48722a7f93ef103cee0",
       "formDate": "10.07.2025",
       "grade": "12",
       "schoolType": "MTAL",
@@ -1261,6 +1223,49 @@
       "revision": 1
     },
     {
+      "name": "İLERİ DENİZCİLİK EĞİTİMİ_12_DBF 12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/denizcilikpro.rar",
+      "units": [
+        {
+          "theme": "Gemide Tıbbi İlk Yardım ve Tıbbi Bakım",
+          "hours": "20",
+          "E": "Kazazedeye tıbbi ilk yardım\nGemide kalan hasta ve yaralılara tıbbi bakım sağlar.\nHastalıkları önlemeye yönelik tedbirler\nYönetmeliklere uygun tıbbi kayıt tutma\nGemilere tıbbi yardım için koordinasyon yöntemleri",
+          "D": "Gemide bir kazazedeye tıbbi ilk yardım yapar.\nGemide kalan hasta ve yaralılara tıbbi bakım ilkelerini açıklar.\nHastalıkları önlemeye yönelik tedbirleri açıklar.\nYönetmeliklere uygun tıbbi kayıtları tutar.\nGemilere tıbbi yardım için koordinasyon yöntemlerini açıklar."
+        },
+        {
+          "theme": "Hızlı Can Kurtarma Botu Kullanma",
+          "hours": "10",
+          "E": "Hızlı can kurtarma botlarının bakımı\nHızlı can kurtarma botlarının gemiden denize indirme donanımının bakımı\nHızlı can kurtarma botlarını denize indirme ve geri alma\nDenize indirildikten sonra hızlı can kurtarma botunu yönetme\nHızlı can kurtarma",
+          "D": "Hızlı can kurtarma botlarının bakımını yapar."
+        },
+        {
+          "theme": "Tanker Temel Eğitimleri Uygulamaları",
+          "hours": "10",
+          "E": "Tankerlerde emniyetli yönetim kuralları\nKimyasal yük işlemleri\nGaz ölçüm cihazları ve emniyet donanımları\nTankerlerde yangınla mücadele organizasyonu\nYük elleçleme ve dökme hâlde sıvılaştırılmış gazların taşınması ile ilgili yangın tehlikesine karşı tedbirler\nÇevre kirliliğini önlemek için gerekli tedbirler",
+          "D": "Tankerlerde sağlıklı ve güvenli yönetim kurallarını uygular.\nKimyasal yük işlemlerini yapar.\nGaz ölçüm cihazları ve güvenlik donanımlarını kullanır."
+        },
+        {
+          "theme": "İleri Yangınla Mücadele",
+          "hours": "16",
+          "E": "Gemilerde yangınla mücadele çalışmaları\nYangın ekiplerinin organizasyonu ve eğitimi\nYangın tespit ve yangın söndürme sistemleri\nYangınla ilgili kazalar",
+          "D": "Gemilerde yangınla mücadele çalışmalarına katılır.\nYangın ekiplerinin organizasyonu ve eğitimini yapar.\nYangın tespit ve yangın söndürme sistemlerini ve donanımlarını denetleyip kullanır."
+        },
+        {
+          "theme": "Yolcu Gemileri Gemi Adamlığı",
+          "hours": "16",
+          "E": "Kalabalık yönetimi\nGüvenlik eğitim uygulamaları\nKriz yönetim planı\nYolcu emniyeti, yük emniyeti ve tekne bütünlüğü ile ilgili tedbirler",
+          "D": "Kalabalık yönetimi kurallarını uygular.\nYolcu bölümlerinde yolculara doğrudan hizmet eden personelin iş sağlığı ve güvenliği eğitim uygulamalarını yapar.\nKriz yönetim planını uygular.\nYolcu emniyeti, yük emniyeti ve tekne bütünlüğü ile ilgili önlemleri alır."
+        }
+      ],
+      "hash": "1012aa94e759a8f8089bc6577dba99ea3edbf598bfbfb48722a7f93ef103cee0",
+      "formDate": "10.07.2025",
+      "grade": "12",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
       "name": "DENİZCİLİK ÖRF VE ADETLERİ_9_DBF 9",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf10/denizcilikpro.rar",
@@ -1317,8 +1322,8 @@
         {
           "theme": "Gemi Adamlığı",
           "hours": "14",
-          "E": "Gemiadamı olmak için müracaat işlemleri\nDenizcilik örf, adet ve gemi düzenine uygun davranma",
-          "D": "Ulusal ve uluslararası mevzuata uygun gemiadamı olmak için gerekli şartları yerine getirir.\nDenizcilik örf, âdetlerine ve gemi düzenine uygun davranışları açıklar."
+          "E": "Gemiadamı olma şartları – İş sözleşmesinin hukuki gerekleri\nGemiadamı olmak için müracaat edilmesi sağlanır – Özgeçmiş hazırlanması sağlanır\nGemideki hiyerarşik yapı – Gemiye katılma ve ayrılma işlemleri\nGemide çalışmaya başlanması sağlanır – Gemiden ayrılmak için müracaat edilmesi sağlanır",
+          "D": "Ulusal ve uluslararası mevzuata uygun gemiadamı olmak için gerekli şartları yerine getirir.\nUlusal ve uluslararası mevzuata uygun gemiadamı olmak için gerekli şartları yerine getirir.\nDenizcilik örf, âdetlerine ve gemi düzenine uygun davranışları açıklar.\nDenizcilik örf, âdetlerine ve gemi düzenine uygun davranışları açıklar."
         },
         {
           "theme": "Oşinografi",
@@ -1329,8 +1334,8 @@
         {
           "theme": "Gemi Yapısı",
           "hours": "16",
-          "E": "Gemi boyutları ve kısımları\nGemi yapı elemanları ve donanımları",
-          "D": "Gemi boyutlarını ve kısımlarını tespit eder.\nGemi yapı elemanlarını ve donanımlarını tespit eder."
+          "E": "Gemi boyutları ve kısımları – Gemi yönleri – Gemiyi oluşturan kısımların sınıflandırması sağlanır\nGemi boyutları ve kısımları – Gemi geometrisiyle ilgili tanımlar – Gemi tonajları\nGemi maketi üzerinde gemiye ait yönleri gösterilmesi sağlanır – Gemi maketi üzerinde gemi boyutlarının gösterilmesi s\nGemiyi oluşturan yapı elamanları – Su geçirmez bölme perdelerini\nPuntelleri ne olduğu – Dümen ve pervane\nGemiyi oluşturan temel donanımların gösterilmesi sağlanır – Draftların okuması ve yorumlaması sağlanır",
+          "D": "Gemi boyutlarını ve kısımlarını tespit eder.\nGemi boyutlarını ve kısımlarını tespit eder.\nGemi boyutlarını ve kısımlarını tespit eder.\nGemi yapı elemanlarını ve donanımlarını tespit eder.\nGemi yapı elemanlarını ve donanımlarını tespit eder.\nGemi yapı elemanlarını ve donanımlarını tespit eder."
         },
         {
           "theme": "Gemici Bağları",
@@ -1359,8 +1364,8 @@
         {
           "theme": "Gemi Makinelerine Giriş",
           "hours": "14",
-          "E": "Dört zamanlı motor çevrimleri\nİki zamanlı motor çevrimleri",
-          "D": "Dört zamanlı makinelerin çevrimlerini açıklar.\nİki zamanlı makinelerin çevrimlerini açıklar."
+          "E": "Dört zamanlı motor çevrimleri – Motorculukla ilgili terimler – Dört zamanlı motorların avantaj ve dezavantajları\nBeraber çalışan pistonları tespit edilmesi sağlanır – Ateşleme sırasını tespit edilmesi sağlanır\nİki zamanlı motor çevrimleri – İki zamanlı dizel teorik ve gerçek çevrimi\nİki zamanlı motorların avantaj ve dezavantajları – Benzinli ve dizel motorların avantaj ve dezavantajları",
+          "D": "Dört zamanlı makinelerin çevrimlerini açıklar.\nDört zamanlı makinelerin çevrimlerini açıklar.\nİki zamanlı makinelerin çevrimlerini açıklar.\nİki zamanlı makinelerin çevrimlerini açıklar."
         },
         {
           "theme": "Sabit Parçalar",
@@ -1395,8 +1400,8 @@
         {
           "theme": "DC Güç Kaynakları",
           "hours": "14",
-          "E": "DC güç kaynağı yapma\nAküyü şarj etme",
-          "D": "Batarya şarjı için kullanılabilecek güç kaynağı yapar.\nAküyü doğru koşullar altında şarj eder."
+          "E": "DC güç kaynağı yapma – Transformatörün özellikleri – Transformatör bağlantısı yapılması sağlanır\nDC güç kaynağı yapma – Tümleşik devre – Tümleşik devrenin yapılması sağlanır\nAküyü şarj etme – Akünün şarj koşulları\nAküyü şarj etme – Akünün şarj edilmesi sağlanır",
+          "D": "Batarya şarjı için kullanılabilecek güç kaynağı yapar.\nBatarya şarjı için kullanılabilecek güç kaynağı yapar.\nAküyü doğru koşullar altında şarj eder.\nAküyü doğru koşullar altında şarj eder."
         }
       ],
       "hash": "c0f6116ee2ca88b69d6f873502c3e464777a70027a2882f3a55e8148af998c2c",
@@ -1414,14 +1419,14 @@
         {
           "theme": "Yüzme ve Yüzme Stilleri",
           "hours": "54",
-          "E": "Isınma\nSerbest yüzme\nSırtüstü yüzme\nKurbağalama yüzme",
-          "D": "Yüzme öncesi ısınma hareketlerini yapar.\nSerbest yüzer.\nkol ile suyu kavrayarak suyu vücuduna doğru çekmesi sağlanır.\nSırtüstü yüzer."
+          "E": "Isınma – Yüzmeyi ve faydalarını açıklar – İnsanın solunum, kas, iskelet, dolaşım sistemini açıklar\nKarada/havuz kenarında ısınma hareketlerini yapılması sağlanır – Isınma hareketleri tekrarlarını ve sürelerini açıkla\nIsınma – El kol hareketleriyle ısınma hareketlerinin yapılması sağlanır – Germe/esneme hareketlerinin yapılması sağlanır\nKültür fizik hareketlerini yapılması sağlanır – Isınma esnasında meydana gelebilecek sorunların oluşmaması için önlem\nSerbest yüzme – Yüzme için gereken fiziki koşulları açıklar\nSuya alışma çalışması yapılması sağlanır – Havuz/su kenarında ayak vuruşu çalışmasının yapılması sağlanır\nHavuz/su kenarında nefes çalışması yapılması sağlanır – Kol, bacak ve vücudun uyumlu bir biçimde birlikte hareketiyle\nYüzme tahtası, deniz makarnası ve pull boy kullanarak su üzerinde durması – Su üstünde ayak vuruşu ile ileri hareketi\nSırtüstü yüzme – Akış çizgisinin takibinin yapılması sağlanır\nSırtüstü yüzme – Kulaç ve nefes uyumu çalışmasının yapılması sağlanır\nSerbest yüzme tekniklerini geliştirmek için alıştırma yapılması sağlanır – Teknik ve stil hatalarını düzeltilmesi sağ\nKurbağalama yüzme",
+          "D": "Yüzme öncesi ısınma hareketlerini yapar.\nYüzme öncesi ısınma hareketlerini yapar.\nYüzme öncesi ısınma hareketlerini yapar.\nYüzme öncesi ısınma hareketlerini yapar.\nSerbest yüzer.\nSerbest yüzer.\nSerbest yüzer.\nSerbest yüzer.\nkol ile suyu kavrayarak suyu vücuduna doğru çekmesi sağlanır.\nkol ile suyu kavrayarak suyu vücuduna doğru çekmesi sağlanır.\nkol ile suyu kavrayarak suyu vücuduna doğru çekmesi sağlanır.\nSırtüstü yüzer."
         },
         {
           "theme": "Denizde Can Kurtarma ve Acil Durumlarda Yüzme",
           "hours": "18",
-          "E": "Denizde Can Kurtarma ve İlk Yardım\nDenizcilikte Acil Durumlarda Yüzme",
-          "D": "Denizde can kurtarır.\nAcil durumlarda denizde yüzer."
+          "E": "Kazazedenin suda fark edilmesi sağlanır – Kazazedeye güvenli şekilde yaklaşarak sakinleştirilmesi sağlanır\nKazazedeye müdahale edilmesi sağlanır – Kazazedeyi taşıma yöntemlerini açıklar\nKazazedeyi taşıma yöntemlerini kullanarak taşıma sağlanır – Kazazedeye ilk yardım müdahalesinin yapılması sağlanır\nAcil durumlarda farklı yüzme stillerinin denizciler için tercih – Batmakta olan gemiden kendisinin ve diğer kazazedel\nGeminin batarken oluşturduğu girdaptan güvenle uzaklaşması sağlanır – Gemiden denize dökülen yük ve malzemelerin bulu\nZehirli duman ve gazların hâkim olduğu deniz sahasından güvenle – Gemiden sızan akaryakıtın yarattığı kirli deniz sah",
+          "D": "Denizde can kurtarır.\nDenizde can kurtarır.\nDenizde can kurtarır.\nAcil durumlarda denizde yüzer.\nAcil durumlarda denizde yüzer.\nAcil durumlarda denizde yüzer."
         }
       ],
       "hash": "3b924b1c55c78da6ebff176b9f74cfe4e5010f1d086a202762c8259de4bf35ba",
@@ -1463,8 +1468,8 @@
         {
           "theme": "Yabancı Dilde Standart Denizcilik Haberleşme Terimleri-SMCP",
           "hours": "20",
-          "E": "SMCP ile ilgili İngilizce temel terimler\nSMCP’ye göre gemi içi haberleşme ile ilgili İngilizce temel terimler\nSMCP’ye göre gemi dışı haberleşme ile ilgili İngilizce temel terimler",
-          "D": "SMCP terimlerini İngilizce olarak okur ve yazar.\nGemi içi haberleşme ile ilgili İngilizce teknik terimleri okur ve yazar.\nSMCP’ye göre gemi dışı haberleşme ile ilgili İngilizce temel terimlerı okur ve yazar."
+          "E": "SMCP de geçen terimlerin listelenmesi sağlanır\nSMCP terimlerinin İngilizce olarak yazıp okunması sağlanır – SMCP uygulanması ve procedürleriyle ilgili terimlerin İn\nGemi ici personel iletişiminde geçebilecek temel terimlerin İngilizce\nYolcularla kurulacak iletişimde geçebilecek temel terimlerin İngilizce\nGemi trafik servisiyle haberleşmede kullanılacak kalıplar içerisinde geçen\nTehlike, acelelik ve emniyet haberleşmesi kalıpları içerisinde geçen",
+          "D": "SMCP terimlerini İngilizce olarak okur ve yazar.\nSMCP terimlerini İngilizce olarak okur ve yazar.\nGemi içi haberleşme ile ilgili İngilizce teknik terimleri okur ve yazar.\nGemi içi haberleşme ile ilgili İngilizce teknik terimleri okur ve yazar.\nSMCP’ye göre gemi dışı haberleşme ile ilgili İngilizce temel terimlerı okur ve yazar.\nSMCP’ye göre gemi dışı haberleşme ile ilgili İngilizce temel terimlerı okur ve yazar."
         },
         {
           "theme": "Yabancı Dilde Gemicilik",
@@ -1494,8 +1499,8 @@
         {
           "theme": "Canlı Yemler",
           "hours": "24",
-          "E": "Fitoplankton kültürü\nRotifer kültürü\nArtemia kültürü\nSu piresi (Daphnia) kültürü",
-          "D": "Fitoplankton kültürü yapar.\nRotifer kültürü yapar.\nArtemia kültürü yapar.\nSu piresi (Daphnia) kültürü yapar."
+          "E": "Fitoplankton kültür ortamını hazırlanması sağlanır – Balon jojelere yoğun kültür çalışması yapılması sağlanır\nBalon joje kültürlerinin ekim olgunluğuna gelip gelmediğinin kontrolü sağlanır – Kültürleri kontrol edilerek hasat za\nRotifer kültürü – Rotifer saf kültürünün temin edilmesi sağlanır – Ortam parametrelerinin ayarlanması sağlanır\nÜretim tanklarını hazırlaması sağlanır – Rotifer yoğunlunu tespit edilerek gerekiyorsa hasat edilmesi sağlanır\nArtemia kültürü – Artemia yumurtalarının temin edilmesi sağlanır – Artemia üretim yerinin planlanması sağlanır\nOrtam parametrelerinin ayarlanması sağlanır – Artemia yoğunlunu tespit edilerek gerekiyorsa hasat edilmesi sağlanır\nSu piresi (Daphnia) kültürü – Su piresi üretim yerinin planlaması sağlanır – Üretim tanklarını hazırlaması sağlanır\nHazırlanan üretim tanklarına ekim yapılarak su piresinin çoğaltılması sağlanır – Su piresi yoğunluğu belirlenir ve ge",
+          "D": "Fitoplankton kültürü yapar.\nFitoplankton kültürü yapar.\nRotifer kültürü yapar.\nRotifer kültürü yapar.\nArtemia kültürü yapar.\nArtemia kültürü yapar.\nSu piresi (Daphnia) kültürü yapar.\nSu piresi (Daphnia) kültürü yapar."
         },
         {
           "theme": "Akvaryum Sistemleri",
@@ -1525,8 +1530,8 @@
         {
           "theme": "Balıkçılık ve Su Ürünleri Mevzuatı",
           "hours": "16",
-          "E": "Su ürünleri sirküleri\nSu ürünleri avcılığı izinleri",
-          "D": "Güncel su ürünleri sirkülerini ayırt eder.\nSu ürünleri avcılığı için izin belgelerini hazırlar."
+          "E": "Su ürünleri sirküleri – Su ürünleri sirküleri\nSu ürünleri sirküleri – Av yasakları ve kısıtları\nSu ürünleri sirküleri – Av yasaklarının balık popülâsyonları için önemi\nSu ürünleri avcılığı izinleri – Avlanma ruhsatları ve izinleri için gerekli evraklar\nAvlamada kullanılan ağ ve donanımların mevzuata uygunluğunun kontrol – Balıkçı teknesinin işletilebilmesi için gerekl\nBalıkçı teknesinin seyre çıkabilmesi için gerekli olan evrakların – Uluslar arsı sularda avcılık için gerekli belgele",
+          "D": "Güncel su ürünleri sirkülerini ayırt eder.\nGüncel su ürünleri sirkülerini ayırt eder.\nGüncel su ürünleri sirkülerini ayırt eder.\nSu ürünleri avcılığı için izin belgelerini hazırlar.\nSu ürünleri avcılığı için izin belgelerini hazırlar.\nSu ürünleri avcılığı için izin belgelerini hazırlar."
         },
         {
           "theme": "Balık Ağları",
@@ -1537,8 +1542,8 @@
         {
           "theme": "Balıkçı Tekneleri",
           "hours": "28",
-          "E": "Balıkçı teknesi tipleri\nGırgır teknesi\nTrol teknesi\nUzatma ağı teknesi",
-          "D": "Balıkçı teknesi tiplerini ayırt eder.\nGırgır teknesini donatır.\nTrol teknesini donatır.\nUzatma ağı teknesini donatır."
+          "E": "Balıkçı teknesi tipleri – Yapısal özelliklerine göre balıkçı teknesi tipleri\nİmalatta kullanılan malzemelere göre balıkçı teknesi tipleri – Yapılan avcılık türüne göre balıkçı teknesi tipleri\nGırgır teknesi maketi üzerinde yapı elamanlarını ayırt etmesi sağlanır – Gırgır teknesin de bulunması gereken güverte\nGırgır teknesin de bulunması gereken köprü üstü donanımlarının ayırt – Yardımcı botun bakımını yaparak kullanıma hazı\nTrol teknesi – Trol teknesi maketi üzerinde yapı elamanlarını ayırt etmesi sağlanır\nTrol teknesin de bulunması gereken güverte üstü donanımlarının ayırt – Trol teknesin de bulunması gereken köprü üstü\nUzatma ağı teknesi – Uzatma ağı teknesi maketi üzerinde yapı elamanlarını ayırt etmesi sağlanır\nUzatma ağı teknesin de bulunması gereken güverte üstü donanımlarının ayırt – Uzatma ağı teknesin de bulunması gereken",
+          "D": "Balıkçı teknesi tiplerini ayırt eder.\nBalıkçı teknesi tiplerini ayırt eder.\nGırgır teknesini donatır.\nGırgır teknesini donatır.\nTrol teknesini donatır.\nTrol teknesini donatır.\nUzatma ağı teknesini donatır.\nUzatma ağı teknesini donatır."
         },
         {
           "theme": "Balıkçı Teknelerinde Donanım ve Sistemler",
@@ -1549,8 +1554,8 @@
         {
           "theme": "Ağlarla Avcılık",
           "hours": "40",
-          "E": "Uzatma ağları ile avcılık yapmak\nGırgır ağları ile avcılık yapmak.\nSürütme ağları ile avcılık yapmak",
-          "D": "Uzatma ağları ile avcılık yapar.\nÇevirme ağları ile avcılık yapar.\nSürütme ağları ile avcılık yapar."
+          "E": "Uzatma ağları ile avcılık yapmak – Uzunluk ve derinliğine göre uzatma ağının donatılması sağlanır\nUzatma ağları ile avcılık yapmak – Balık bulucu ile balığın yerini tespit edilmesi sağlanır\nUzatma ağları ile avcılık yapmak – Uzatma ağının suya bırakılması\nUzatma ağları ile avcılık yapmak – Ağın toplanarak balıkları tekneye alınması sağlanır\nUzunluk ve derinliğine göre gırgır ağının donatılma sı sağlanır\nBalık bulucu ile balığın yerini tespit edilmesi sağlanır\nYardımcı botun bakımının yapılması sağlanır\nAğı dökerek balık sürüsünü çevrilmesi sağlanır – Ağı toplanarak balıkların tekneye alınması sağlanır\nUzunluk ve derinliğine göre trol ağının donatılma sı sağlanır\nAğın kapı ve torba bağlantılarının yapılması sağlanır\nBalık bulucu ile balığın yerini tespit edilmesi sağlanır",
+          "D": "Uzatma ağları ile avcılık yapar.\nUzatma ağları ile avcılık yapar.\nUzatma ağları ile avcılık yapar.\nUzatma ağları ile avcılık yapar.\nÇevirme ağları ile avcılık yapar.\nÇevirme ağları ile avcılık yapar.\nÇevirme ağları ile avcılık yapar.\nÇevirme ağları ile avcılık yapar.\nSürütme ağları ile avcılık yapar.\nSürütme ağları ile avcılık yapar.\nSürütme ağları ile avcılık yapar."
         }
       ],
       "hash": "d135cf7a589a49f54e327e0daedfd5ee462d32159872953f1ba7fd534c41e8f3",
@@ -1568,14 +1573,14 @@
         {
           "theme": "Canlı Yemler",
           "hours": "24",
-          "E": "Fitoplankton kültürü\nRotifer kültürü\nArtemia kültürü\nSu piresi (Daphnia) kültürü",
-          "D": "Fitoplankton kültürü yapar.\nRotifer kültürü yapar.\nArtemia kültürü yapar.\nSu piresi (Daphnia) kültürü yapar."
+          "E": "Fitoplankton kültür ortamını hazırlanması sağlanır – Balon jojelere yoğun kültür çalışması yapılması sağlanır\nBalon joje kültürlerinin ekim olgunluğuna gelip gelmediğinin kontrolü sağlanır – Kültürleri kontrol edilerek hasat za\nRotifer kültürü – Rotifer saf kültürünün temin edilmesi sağlanır – Ortam parametrelerinin ayarlanması sağlanır\nÜretim tanklarını hazırlaması sağlanır – Rotifer yoğunlunu tespit edilerek gerekiyorsa hasat edilmesi sağlanır\nArtemia kültürü – Artemia yumurtalarının temin edilmesi sağlanır – Artemia üretim yerinin planlanması sağlanır\nOrtam parametrelerinin ayarlanması sağlanır – Artemia yoğunlunu tespit edilerek gerekiyorsa hasat edilmesi sağlanır\nSu piresi (Daphnia) kültürü – Su piresi üretim yerinin planlaması sağlanır – Üretim tanklarını hazırlaması sağlanır\nHazırlanan üretim tanklarına ekim yapılarak su piresinin çoğaltılması sağlanır – Su piresi yoğunluğu belirlenir ve ge",
+          "D": "Fitoplankton kültürü yapar.\nFitoplankton kültürü yapar.\nRotifer kültürü yapar.\nRotifer kültürü yapar.\nArtemia kültürü yapar.\nArtemia kültürü yapar.\nSu piresi (Daphnia) kültürü yapar.\nSu piresi (Daphnia) kültürü yapar."
         },
         {
           "theme": "Balık Kültüründe Yemleme",
           "hours": "12",
-          "E": "Yem hazırlama\nYemleme yapma",
-          "D": "Balık yemlerini hazırlar.\nBalık yemleme uygulamalarını yapar"
+          "E": "Yem hazırlama – Su canlılarının beslenme metabolizmaları – Taze yemler, kuru toz/pelet yemler\nYemleme araç gereç ve sistemlerinin bakımını yapılarak kullanıma – Yem depolanma depolarını düzenlenmesi sağlanır\nYemleme yapma",
+          "D": "Balık yemlerini hazırlar.\nBalık yemlerini hazırlar.\nBalık yemleme uygulamalarını yapar"
         },
         {
           "theme": "Çipura ve Levrek Kültürü",
@@ -1598,38 +1603,7 @@
       "revision": 1
     },
     {
-      "name": "BİLGİSAYAR DESTEKLİ ÇİZİM_DBF 12",
-      "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf12/denizcilik.rar",
-      "units": [
-        {
-          "theme": "İki Boyutlu Çizim",
-          "hours": "27",
-          "E": "İki boyutlu yatay ve dikey çizim komutları\nİki boyutlu açılı çizim komutları\nİki boyutlu geometrik çizim komutları",
-          "D": "İki boyutlu çizim komutlarını uygulayarak yatay ve dikey çizgileri çizer.\nİki boyutlu çizim komutlarını uygulayarak açılı çizgileri çizer.\nİki boyutlu çizim komutlarını uygulayarak geometrik şekiller çizer."
-        },
-        {
-          "theme": "İki Boyutlu Çizim Düzenlemeleri",
-          "hours": "54",
-          "E": "Üç boyutlu çizim komutları\nKatı model oluşturma\nKatı modelden görünüşler çıkarma",
-          "D": "Üç boyutlu çizim komutlarını uygulayarak üç boyutlu şekiller çizer.\nİki boyutlu çizimleri uygun çizim programları ile üç boyutlu çizimlere çevirir.\nKatı modeli verilen cisimlerin görünüş resimlerini çizer."
-        },
-        {
-          "theme": "Üç Boyutlu Çizim",
-          "hours": "27",
-          "E": "Üç Boyutlu Çizim",
-          "D": "Üç Boyutlu Çizim"
-        }
-      ],
-      "hash": "0cd1f11f4319561b3b4fcbe263c0fca35a3b6784511cb748744f65ec5e420a50",
-      "formDate": "10.07.2025",
-      "grade": "12",
-      "schoolType": "MTAL",
-      "year": "2026-2027",
-      "revision": 1
-    },
-    {
-      "name": "BİLGİSAYARLA DEVRE DİZAYNI_DBF 12",
+      "name": "BİLGİSAYARLA DEVRE DİZAYNI_DBF 12",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf12/denizcilik.rar",
       "units": [
@@ -1647,6 +1621,37 @@
         }
       ],
       "hash": "24604133b592ab389428cac210f1ca9717348cc5c3c7c21a5d7a1c782bca312a",
+      "formDate": "10.07.2025",
+      "grade": "12",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "BİLGİSAYAR DESTEKLİ ÇİZİM_DBF 12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf12/denizcilik.rar",
+      "units": [
+        {
+          "theme": "İki Boyutlu Çizim",
+          "hours": "27",
+          "E": "İki boyutlu yatay ve dikey çizim komutları\nİki boyutlu açılı çizim komutları\nÇokgen şekillerinin çizilmesi sağlanır\nKare ve dikdörtgen şekillerinin çizilmesi sağlanır\nDairesel şekillerin çizilmesi sağlanır",
+          "D": "İki boyutlu çizim komutlarını uygulayarak yatay ve dikey çizgileri çizer.\nİki boyutlu çizim komutlarını uygulayarak açılı çizgileri çizer.\nİki boyutlu çizim komutlarını uygulayarak geometrik şekiller çizer.\nİki boyutlu çizim komutlarını uygulayarak geometrik şekiller çizer.\nİki boyutlu çizim komutlarını uygulayarak geometrik şekiller çizer."
+        },
+        {
+          "theme": "İki Boyutlu Çizim Düzenlemeleri",
+          "hours": "54",
+          "E": "Üç boyutlu çizim komutları\nKatı model oluşturma\nKatı modelden görünüşler çıkarma",
+          "D": "Üç boyutlu çizim komutlarını uygulayarak üç boyutlu şekiller çizer.\nİki boyutlu çizimleri uygun çizim programları ile üç boyutlu çizimlere çevirir.\nKatı modeli verilen cisimlerin görünüş resimlerini çizer."
+        },
+        {
+          "theme": "Üç Boyutlu Çizim",
+          "hours": "27",
+          "E": "Üç Boyutlu Çizim",
+          "D": "Üç Boyutlu Çizim"
+        }
+      ],
+      "hash": "0cd1f11f4319561b3b4fcbe263c0fca35a3b6784511cb748744f65ec5e420a50",
       "formDate": "10.07.2025",
       "grade": "12",
       "schoolType": "MTAL",
@@ -1710,14 +1715,14 @@
         {
           "theme": "Kaynak ön hazırlığı",
           "hours": "18",
-          "E": "Kaynak ekipmanlarını hazırlama\nKaynak işleminde kullanılan malzemeleri hazırlama",
-          "D": "Kaynak ekipmanlarını hazırlar.\nKaynak işleminde kullanılan malzemeleri hazırlar."
+          "E": "Kaynak ekipmanlarını hazırlama\nDoğru kişisel koruyucu donanımlar seçtirilir\nUygun temrinlik malzeme seçimi yaptırılır",
+          "D": "Kaynak ekipmanlarını hazırlar.\nKaynak işleminde kullanılan malzemeleri hazırlar.\nKaynak işleminde kullanılan malzemeleri hazırlar."
         },
         {
           "theme": "Gazaltı Mig-Mag kaynağı",
           "hours": "54",
-          "E": "Uygun tel seçme\nDoğru amper, gaz basıncı ve tel sürme hızı ayarları yapma\nUygun pozisyon ve açıyla kaynak dikişini çekme",
-          "D": "İş parçasının türüne uygun gazaltı kaynak telini seçer.\nİş parçasının kalınlığına uygun doğru amper, gaz basıncı ve tel sürme hızı ayarları yapar.\nİş resmine uygun pozisyon ve açıyla kaynak dikişini çeker."
+          "E": "Uygun tel seçme\nDoğru amper, gaz basıncı ve tel sürme hızı ayarları yapma\nDoğru kişisel koruyucu donanımlar seçtirilir\nDoğru kaynak açısı seçtirilir\nİstenilen nitelikte kaynak dikişi çektirilir",
+          "D": "İş parçasının türüne uygun gazaltı kaynak telini seçer.\nİş parçasının kalınlığına uygun doğru amper, gaz basıncı ve tel sürme hızı ayarları yapar.\nİş resmine uygun pozisyon ve açıyla kaynak dikişini çeker.\nİş resmine uygun pozisyon ve açıyla kaynak dikişini çeker.\nİş resmine uygun pozisyon ve açıyla kaynak dikişini çeker."
         },
         {
           "theme": "Tozaltı kaynağı",
@@ -1728,13 +1733,44 @@
         {
           "theme": "Tig kaynağı",
           "hours": "46",
-          "E": "Uygun tel seçme\nDoğru amper ve gaz basıncı ayarları yapma\nUygun pozisyon ve açıyla kaynak dikişini çekme",
-          "D": "İş parçasına uygun TİG kaynak telini seçer.\nİş parçasının kalınlığına uygun doğru amper ve gaz basıncı ayarları yapar.\nİş resmine uygun pozisyon ve açıyla kaynak dikişini çeker."
+          "E": "Uygun tel seçme\nİş parçasının kalınlığına uygun doğru amper ayarı yaptırılır\nİş parçasının kalınlığına uygun doğru gaz basıncı ayarı yaptırılır\nDoğru kişisel koruyucu donanımlar seçtirilir\nUygun temrinlik malzeme seçimi yaptırılır\nİstenilen nitelikte kaynak dikişi çektirilir",
+          "D": "İş parçasına uygun TİG kaynak telini seçer.\nİş parçasının kalınlığına uygun doğru amper ve gaz basıncı ayarları yapar.\nİş parçasının kalınlığına uygun doğru amper ve gaz basıncı ayarları yapar.\nİş resmine uygun pozisyon ve açıyla kaynak dikişini çeker.\nİş resmine uygun pozisyon ve açıyla kaynak dikişini çeker.\nİş resmine uygun pozisyon ve açıyla kaynak dikişini çeker."
         }
       ],
       "hash": "a44e38761456c24272f16830af83d11b548c3f1c55f6924210f04b4d566fedd6",
       "formDate": "10.07.2025",
       "grade": "12",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "ELEKTRONİK SEYİR SİSTEMLERİ ATÖLYESİ _11_DBF 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf12/denizcilik.rar",
+      "units": [
+        {
+          "theme": "Seyir Cihazlarının Arıza Tespiti ve Onarımı",
+          "hours": "142",
+          "E": "Radar cihazlarının arıza tespiti ve onarımı\nOtopilot (Otomatik Seyir) cihazının arıza tespiti ve onarımı\nGYRO-COMPASS (Pusula) cihazının arıza tespiti ve onarımı\nNavtex (Denizcilik Güvenlik Bilgileri) Alıcı cihazının arıza tespiti ve onarımı\nEPIRB\nSART (COSPAS- SARSAT, VHF, INM) cihazının arıza tespiti ve onarımı\nEchoSounder(Derinlik Ölçüm) cihazının arıza tespiti ve onarımı\nSpeedLog cihazının arıza tespiti ve onarımı\nGPS ve DGPS (Küresel Yer-belirleme Sistemi) cihazlarının arıza tespiti ve onarımı\nAIS (Otomatik Tanıtım Sistemi) cihazının arıza tespiti ve onarımı\nVDR (Seyir Veri Kaydedici) cihazının arıza tespiti ve onarımı\nECDIS (Elektronik Harita Seyir Bilgi Sistemi) arıza tespiti ve onarımı",
+          "D": "Radar cihazlarının arıza tespitini ve onarımını yapar\nOtopilot (Otomatik seyir) cihazının arıza tespitini ve onarımını yapar\nGYRO-COMPASS (Pusula) cihazının arıza tespitini ve onarımını yapar\nNavtex (Denizcilik güvenlik bilgileri) alıcı cihazının arıza tespitini ve onarımını yapar"
+        },
+        {
+          "theme": "Seyir Cihazlarının Montajı",
+          "hours": "109",
+          "E": "Radar cihazlarının montajı\nOtopilot (Otomatik Seyir) cihazının montajı\nGYRO-COMPASS (Pusula) cihazının montajı\nNavtex (Denizcilik Güvenlik Bilgileri) Alıcı cihazının montajı\nEPIRB\nSART (COSPAS- SARSAT, VHF, INM) cihazının montajı\nEchoSounder(Derinlik Ölçüm) cihazının montajı\nSpeedLog cihazının montajı\nGPS ve DGPS (Küresel Yer-belirleme Sistemi) cihazlarının montajı\nAIS (Otomatik Tanıtım Sistemi) cihazının montajı\nVDR (Seyir Veri Kaydedici) cihazının montajı\nECDIS (Elektronik Harita Seyir Bilgi Sistemi) montajı",
+          "D": "Radar cihazlarının montajını yapar\n.Otopilot (Otomatik seyir) cihazının montajını yapar\nGYRO-COMPASS (Pusula) cihazının montajını yapar"
+        },
+        {
+          "theme": "Seyir Cihazlarını Bakımı",
+          "hours": "109",
+          "E": "Radar cihazlarının Bakımı\nOtopilot (Otomatik Seyir) cihazının bakımı\nGYRO-COMPASS (Pusula) cihazının bakımı\nNavtex (Denizcilik Güvenlik Bilgileri) Alıcı cihazının bakımı\nEPIRB\nSART (COSPAS- SARSAT, VHF, INM) cihazının bakımı\nEchoSounder(Derinlik Ölçüm) cihazının bakımı\nSpeedLog cihazının bakımı\nGPS ve DGPS (Küresel Yer-belirleme Sistemi) cihazlarının bakımı\nAIS (Otomatik Tanıtım Sistemi) cihazının bakımı\nVDR (Seyir Veri Kaydedici) cihazının bakımı\nECDIS (Elektronik Harita Seyir Bilgi) cihazının bakımı",
+          "D": "Radar cihazlarının bakımını yapar\nOtopilot (Otomatik seyir) cihazının bakımını yapar\nGYRO-COMPASS (Pusula) cihazının bakımını yapar"
+        }
+      ],
+      "hash": "6807bf4512f793a78294afeef08d3514f75c367992a303cdfe084572fa84ccaa",
+      "formDate": "10.07.2025",
+      "grade": "11",
       "schoolType": "MTAL",
       "year": "2026-2027",
       "revision": 1
@@ -1783,37 +1819,6 @@
       "revision": 1
     },
     {
-      "name": "ELEKTRONİK SEYİR SİSTEMLERİ ATÖLYESİ _11_DBF 11",
-      "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf12/denizcilik.rar",
-      "units": [
-        {
-          "theme": "Seyir Cihazlarının Arıza Tespiti ve Onarımı",
-          "hours": "142",
-          "E": "Radar cihazlarının arıza tespiti ve onarımı\nOtopilot (Otomatik Seyir) cihazının arıza tespiti ve onarımı\nGYRO-COMPASS (Pusula) cihazının arıza tespiti ve onarımı\nNavtex (Denizcilik Güvenlik Bilgileri) Alıcı cihazının arıza tespiti ve onarımı\nEPIRB\nSART (COSPAS- SARSAT, VHF, INM) cihazının arıza tespiti ve onarımı\nEchoSounder(Derinlik Ölçüm) cihazının arıza tespiti ve onarımı\nSpeedLog cihazının arıza tespiti ve onarımı\nGPS ve DGPS (Küresel Yer-belirleme Sistemi) cihazlarının arıza tespiti ve onarımı\nAIS (Otomatik Tanıtım Sistemi) cihazının arıza tespiti ve onarımı\nVDR (Seyir Veri Kaydedici) cihazının arıza tespiti ve onarımı\nECDIS (Elektronik Harita Seyir Bilgi Sistemi) arıza tespiti ve onarımı",
-          "D": "Radar cihazlarının arıza tespitini ve onarımını yapar\nOtopilot (Otomatik seyir) cihazının arıza tespitini ve onarımını yapar\nGYRO-COMPASS (Pusula) cihazının arıza tespitini ve onarımını yapar\nNavtex (Denizcilik güvenlik bilgileri) alıcı cihazının arıza tespitini ve onarımını yapar"
-        },
-        {
-          "theme": "Seyir Cihazlarının Montajı",
-          "hours": "109",
-          "E": "Radar cihazlarının montajı\nOtopilot (Otomatik Seyir) cihazının montajı\nGYRO-COMPASS (Pusula) cihazının montajı\nNavtex (Denizcilik Güvenlik Bilgileri) Alıcı cihazının montajı\nEPIRB\nSART (COSPAS- SARSAT, VHF, INM) cihazının montajı\nEchoSounder(Derinlik Ölçüm) cihazının montajı\nSpeedLog cihazının montajı\nGPS ve DGPS (Küresel Yer-belirleme Sistemi) cihazlarının montajı\nAIS (Otomatik Tanıtım Sistemi) cihazının montajı\nVDR (Seyir Veri Kaydedici) cihazının montajı\nECDIS (Elektronik Harita Seyir Bilgi Sistemi) montajı",
-          "D": "Radar cihazlarının montajını yapar\n.Otopilot (Otomatik seyir) cihazının montajını yapar\nGYRO-COMPASS (Pusula) cihazının montajını yapar"
-        },
-        {
-          "theme": "Seyir Cihazlarını Bakımı",
-          "hours": "109",
-          "E": "Radar cihazlarının Bakımı\nOtopilot (Otomatik Seyir) cihazının bakımı\nGYRO-COMPASS (Pusula) cihazının bakımı\nNavtex (Denizcilik Güvenlik Bilgileri) Alıcı cihazının bakımı\nEPIRB\nSART (COSPAS- SARSAT, VHF, INM) cihazının bakımı\nEchoSounder(Derinlik Ölçüm) cihazının bakımı\nSpeedLog cihazının bakımı\nGPS ve DGPS (Küresel Yer-belirleme Sistemi) cihazlarının bakımı\nAIS (Otomatik Tanıtım Sistemi) cihazının bakımı\nVDR (Seyir Veri Kaydedici) cihazının bakımı\nECDIS (Elektronik Harita Seyir Bilgi) cihazının bakımı",
-          "D": "Radar cihazlarının bakımını yapar\nOtopilot (Otomatik seyir) cihazının bakımını yapar\nGYRO-COMPASS (Pusula) cihazının bakımını yapar"
-        }
-      ],
-      "hash": "6807bf4512f793a78294afeef08d3514f75c367992a303cdfe084572fa84ccaa",
-      "formDate": "10.07.2025",
-      "grade": "11",
-      "schoolType": "MTAL",
-      "year": "2026-2027",
-      "revision": 1
-    },
-    {
       "name": "EMNİYETLİ MAKİNE VARDİYASI TUTMA_11_DBF 11",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf12/denizcilik.rar",
@@ -1833,8 +1838,8 @@
         {
           "theme": "Makine Dairesi",
           "hours": "24",
-          "E": "Makine dairesi kaynak yönetimi\nHata ve Kazalarda İnsan Faktörü",
-          "D": "ERM yasal durumu ve standartlarını açıklar.\nOlası hata ve kazalarda insan faktörü ve iş yükünün önemini açıklar."
+          "E": "Makine dairesi kaynak yönetimi – ERM eğitimi gereğini ve standartları\nMakine dairesi kaynak yönetimi – ERM temel prensipleri, ERM temel gereksinmeleri\nMakine dairesi kaynak yönetimi – Makine dairesi görevlerinde iletişim ve ekip deneyiminin önemi\nPersonel arası etkili iletişimi sağlamak amacıyla kayıtlar tutması sağlanır – Kaynak yönetiminde aranan bilgi ve bece\nHata ve Kazalarda İnsan Faktörü – ERM gösteriminde olası hatalar\nHata ve Kazalarda İnsan Faktörü – ERM hatalarını düzeltme yöntemlerini açıklar\nHata ve Kazalarda İnsan Faktörü – Eldeki insan gücünün verimli kullanma yöntemleri\nHata ve Kazalarda İnsan Faktörü – ERM de personelin psikolojik durumlarının görevlendirme ve karar vermedeki",
+          "D": "ERM yasal durumu ve standartlarını açıklar.\nERM yasal durumu ve standartlarını açıklar.\nERM yasal durumu ve standartlarını açıklar.\nERM yasal durumu ve standartlarını açıklar.\nOlası hata ve kazalarda insan faktörü ve iş yükünün önemini açıklar.\nOlası hata ve kazalarda insan faktörü ve iş yükünün önemini açıklar.\nOlası hata ve kazalarda insan faktörü ve iş yükünün önemini açıklar.\nOlası hata ve kazalarda insan faktörü ve iş yükünün önemini açıklar."
         }
       ],
       "hash": "acb503aca4fa7e7cac3a4462ac93b6c969839be7c03d83affdf79f29f5caf0e1",
@@ -1852,8 +1857,8 @@
         {
           "theme": "Gemi acentesinin kanuni görevleri ve yasal dayanakları.",
           "hours": "26",
-          "E": "Gemi acentesi\nGemi acentesinin yükümlülüğü ve dayanakları.",
-          "D": "Gemi acentesinin görevlerini açıklar.\nGemi acentesinin kanuni yükümlülüğü ve dayanaklarını açıklar."
+          "E": "Gemi acentesi – Acente\nGemi acentesi – Gemi acentesi\nGemi acentesi – Gemi acentesinin görevleri\nGemi acentesinin yükümlülükleri – Gemi acentesinin 6762 Sayılı Türk Ticaret Kanuna göre dayanağı\nGemi acentesinin 4458 Sayılı Gümrük Kanuna göre dayanağı – Gemi acentesinin 5682 Sayılı Pasaport Kanuna göre dayanağı\nGemi acentesinin 2548 Sayılı Gemi Sağlık Resmi Kanuna göre dayanağı – Gemi acentesinin 618 Sayılı Limanlar Kanuna gör\nGemi acentesinin 2872 Sayılı Çevre Kanuna göre dayanağı – Gemi acentesinin 32 Sayılı Türk Parasının Kıymetini Koruma",
+          "D": "Gemi acentesinin görevlerini açıklar.\nGemi acentesinin görevlerini açıklar.\nGemi acentesinin görevlerini açıklar.\nGemi acentesinin kanuni yükümlülüğü ve dayanaklarını açıklar.\nGemi acentesinin kanuni yükümlülüğü ve dayanaklarını açıklar.\nGemi acentesinin kanuni yükümlülüğü ve dayanaklarını açıklar.\nGemi acentesinin kanuni yükümlülüğü ve dayanaklarını açıklar."
         },
         {
           "theme": "Gemi acente hizmetleri",
@@ -1931,49 +1936,6 @@
       "revision": 1
     },
     {
-      "name": "İLERİ DENİZCİLİK EĞİTİMİ_DBF 12",
-      "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf12/denizcilik.rar",
-      "units": [
-        {
-          "theme": "Gemide Tıbbi İlk Yardım ve Tıbbi Bakım",
-          "hours": "32",
-          "E": "Kazazedeye tıbbi ilk yardım\nGemide kalan hasta ve yaralılara tıbbi bakım sağlar.\nHastalıkları önlemeye yönelik tedbirler\nYönetmeliklere uygun tıbbi kayıt tutma\nGemilere tıbbi yardım için koordinasyon yöntemleri",
-          "D": "Gemide bir kazazedeye tıbbi ilk yardım yapar.\nGemide kalan hasta ve yaralılara tıbbi bakım ilkelerini açıklar.\nHastalıkları önlemeye yönelik tedbirleri açıklar.\nYönetmeliklere uygun tıbbi kayıtları tutar.\nGemilere tıbbi yardım için koordinasyon yöntemlerini açıklar."
-        },
-        {
-          "theme": "Hızlı Can Kurtarma Botu Kullanma",
-          "hours": "16",
-          "E": "Hızlı can kurtarma botlarının bakımı\nHızlı can kurtarma botlarının gemiden denize indirme donanımının bakımı\nHızlı can kurtarma botlarını denize indirme ve geri alma\nDenize indirildikten sonra hızlı can kurtarma botunu yönetme\nHızlı can kurtarma",
-          "D": "Hızlı can kurtarma botlarının bakımını yapar."
-        },
-        {
-          "theme": "Tanker Temel Eğitimleri Uygulamaları",
-          "hours": "14",
-          "E": "Tankerlerde emniyetli yönetim kuralları\nKimyasal yük işlemleri\nGaz ölçüm cihazları ve emniyet donanımları\nTankerlerde yangınla mücadele organizasyonu\nYük elleçleme ve dökme hâlde sıvılaştırılmış gazların taşınması ile ilgili yangın tehlikesine karşı tedbirler\nÇevre kirliliğini önlemek için gerekli tedbirler",
-          "D": "Tankerlerde sağlıklı ve güvenli yönetim kurallarını uygular.\nKimyasal yük işlemlerini yapar.\nGaz ölçüm cihazları ve güvenlik donanımlarını kullanır."
-        },
-        {
-          "theme": "İleri Yangınla Mücadele",
-          "hours": "22",
-          "E": "Gemilerde yangınla mücadele çalışmaları\nYangın ekiplerinin organizasyonu ve eğitimi\nYangın tespit ve yangın söndürme sistemleri\nYangınla ilgili kazalar",
-          "D": "Gemilerde yangınla mücadele çalışmalarına katılır.\nYangın ekiplerinin organizasyonu ve eğitimini yapar.\nYangın tespit ve yangın söndürme sistemlerini ve donanımlarını denetleyip kullanır."
-        },
-        {
-          "theme": "Yolcu Gemileri Gemi Adamlığı",
-          "hours": "24",
-          "E": "Kalabalık yönetimi\nGüvenlik eğitim uygulamaları\nKriz yönetim planı\nYolcu emniyeti, yük emniyeti ve tekne bütünlüğü ile ilgili tedbirler",
-          "D": "Kalabalık yönetimi kurallarını uygular.\nYolcu bölümlerinde yolculara doğrudan hizmet eden personelin iş sağlığı ve güvenliği eğitim uygulamalarını yapar.\nKriz yönetim planını uygular.\nYolcu emniyeti, yük emniyeti ve tekne bütünlüğü ile ilgili önlemleri alır."
-        }
-      ],
-      "hash": "5f8398133d83eb11f0f49bedd9f0b03f65ecf78e2b5659220abd5cc207d9f842",
-      "formDate": "10.07.2025",
-      "grade": "12",
-      "schoolType": "MTAL",
-      "year": "2026-2027",
-      "revision": 1
-    },
-    {
       "name": "SİMÜLATÖR UYGULAMALARI (GÜVERTE)_DBF 12",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf12/denizcilik.rar",
@@ -1987,8 +1949,8 @@
         {
           "theme": "Gemilerin karakteristikleri ni tanıma",
           "hours": "12",
-          "E": "Farklı gemi türlerin\nFarklı gemi türlerinin karakteristikleri",
-          "D": "Farklı gemi türlerini açıklar.\nFarklı gemi türlerinin karakteristiklerini açıklar."
+          "E": "Farklı gemi türlerin – Gemi türleri\nFarklı gemi türlerin – Simülatörde bulunan gemi tipleri açıklaması sağlanır\nFarklı gemi türlerinin karakteristikleri\nSimülatörde bulunan gemi tiplerinin karakteristikleri açıklaması sağlanır",
+          "D": "Farklı gemi türlerini açıklar.\nFarklı gemi türlerini açıklar.\nFarklı gemi türlerinin karakteristiklerini açıklar.\nFarklı gemi türlerinin karakteristiklerini açıklar."
         },
         {
           "theme": "Gemi manevra uygulamaları",
@@ -2024,8 +1986,8 @@
         {
           "theme": "Dinamik Stabilite Hesapları",
           "hours": "30",
-          "E": "Boyuna denge ve trim hesabı\nDraft sörvey yapma",
-          "D": "Boyuna denge ve trim hesabı yapar.\nDraft sörvey yapar."
+          "E": "Boyuna denge ve trim hesabı – Boyuna denge, Trim\nBoyuna denge ve trim hesabı – Birim trim momenti (MTC) – Yükleme ve boşaltmanın trime etkisi\nBoyuna denge ve trim hesabı – TPC Bir santimetre batırma tonu – Yükleme ve boşaltmanın draft değişimine etkisi\nGeminin yüzdürme noktasının tespit edilmesi sağlanır – Yükleme ve tahliye operasyonlarında trim yaptırma momenti hesa\nTrimden dolayı oluşan draft değişimlerini hesaplaması sağlanır – Yükleme ve tahliye sonrasında yeni draftların bulunm\nDraft sörvey yapma – Draft okuma\nDraft sörvey yapma – Draft değerlerinin okunması sağlanır, Plimsol markaları\nDraft sörvey yapma – Tank iskandil alma işlemleri\nDraft sörvey yapma – Tank Sounding Table’ı, Tank Sounding Table’ı kullanması sağlanır\nDraft sörvey yapma – Stabilite Booklet'i – Okunan baş ve kıç draft değerlerinin düzeltme hesaplarının yapılması sağlanır",
+          "D": "Boyuna denge ve trim hesabı yapar.\nBoyuna denge ve trim hesabı yapar.\nBoyuna denge ve trim hesabı yapar.\nBoyuna denge ve trim hesabı yapar.\nBoyuna denge ve trim hesabı yapar.\nDraft sörvey yapar.\nDraft sörvey yapar.\nDraft sörvey yapar.\nDraft sörvey yapar.\nDraft sörvey yapar."
         },
         {
           "theme": "Yük işlemleri",
@@ -2037,6 +1999,49 @@
       "hash": "2893e806568b53dc02826fead64ab34b0973994f06e920d8097770da32cde2b6",
       "formDate": "10.07.2025",
       "grade": "11",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "İLERİ DENİZCİLİK EĞİTİMİ_DBF 12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf12/denizcilik.rar",
+      "units": [
+        {
+          "theme": "Gemide Tıbbi İlk Yardım ve Tıbbi Bakım",
+          "hours": "32",
+          "E": "İlkyardım kitinde bulunan malzemeleri ayırt etmesi sağlanır – Gemi Kaptanın Tıp Kılavuzundaki prosedürler\nİnsan vücudunun yapısı ve sistemlerini ayırt etmesi sağlanır – Kazazedeye ilkyardım uygulaması sağlanır\nGemide hasta bakım yöntemleri, Gemide karşılaşılabilecek hastalıklar\nHastalık önleme yöntemleri, Hastalıkları kayıt altına alması sağlanır\nHijyen, kişisel bakım, ortam dezenfeksiyonu, haşere ilaçlaması ve\nKoruyucu/önleyici aşılama teknikleri\nGemide tutulacak tıbbi kayıtlar ve kayıt formları\nUlusal ve uluslararası deniz tıbbi yönetmelikler\nDenizde acil durumlarda yardım istenecek sağlık kurum ve kuruluşlar\nGemide sağlıkla ilgili gerekli evrakları ayırt edip hazır tutması sağlanır",
+          "D": "Gemide bir kazazedeye tıbbi ilk yardım yapar.\nGemide bir kazazedeye tıbbi ilk yardım yapar.\nGemide kalan hasta ve yaralılara tıbbi bakım ilkelerini açıklar.\nGemide kalan hasta ve yaralılara tıbbi bakım ilkelerini açıklar.\nHastalıkları önlemeye yönelik tedbirleri açıklar.\nHastalıkları önlemeye yönelik tedbirleri açıklar.\nYönetmeliklere uygun tıbbi kayıtları tutar.\nYönetmeliklere uygun tıbbi kayıtları tutar.\nGemilere tıbbi yardım için koordinasyon yöntemlerini açıklar.\nGemilere tıbbi yardım için koordinasyon yöntemlerini açıklar."
+        },
+        {
+          "theme": "Hızlı Can Kurtarma Botu Kullanma",
+          "hours": "16",
+          "E": "Hızlı can kurtarma botlarının bakımı\nHızlı can kurtarma botlarının gemiden denize indirme donanımının bakımı\nHızlı can kurtarma botlarını denize indirme ve geri alma\nDenize indirildikten sonra hızlı can kurtarma botunu yönetme\nHızlı can kurtarma",
+          "D": "Hızlı can kurtarma botlarının bakımını yapar."
+        },
+        {
+          "theme": "Tanker Temel Eğitimleri Uygulamaları",
+          "hours": "14",
+          "E": "Tankerlerde emniyetli yönetim kuralları\nKimyasal yük işlemleri\nGaz ölçüm cihazları ve emniyet donanımları\nTankerlerde yangınla mücadele organizasyonu\nYük elleçleme ve dökme hâlde sıvılaştırılmış gazların taşınması ile ilgili yangın tehlikesine karşı tedbirler\nÇevre kirliliğini önlemek için gerekli tedbirler",
+          "D": "Tankerlerde sağlıklı ve güvenli yönetim kurallarını uygular.\nKimyasal yük işlemlerini yapar.\nGaz ölçüm cihazları ve güvenlik donanımlarını kullanır."
+        },
+        {
+          "theme": "İleri Yangınla Mücadele",
+          "hours": "22",
+          "E": "Gemilerde yangınla mücadele çalışmaları\nYangın ekiplerinin organizasyonu ve eğitimi\nYangın tespit ve yangın söndürme sistemleri\nYangınla ilgili kazalar",
+          "D": "Gemilerde yangınla mücadele çalışmalarına katılır.\nYangın ekiplerinin organizasyonu ve eğitimini yapar.\nYangın tespit ve yangın söndürme sistemlerini ve donanımlarını denetleyip kullanır."
+        },
+        {
+          "theme": "Yolcu Gemileri Gemi Adamlığı",
+          "hours": "24",
+          "E": "Kalabalık yönetimi – Can kurtarma araçlarını ve kontrol planları\nYolcuların toplanma ve gemiyi terk istasyonlarının yerlerini gemi planları – Role ve toplanma usulleri\nGüvenlik eğitim uygulamaları – Temel İngilizce iletişim cümleleri\nCan kurtarma araçlarını ayırt ederek kullanıma hazırlanması sağlanır – Gemiye yolcu alınması usulleri\nKriz yönetim planı – Gemilerin genel kısımlarını ve yerleşim alanlarını gemi planları üzerinde\nKriz yönetim planı – Acil durum planları ve usulleri\nYükleme ve bindirme yöntemleri, Tehlikeli mallar\nYüklerin emniyete alınması (sağlamlaştırılması) yöntemleri – Ro-Ro güverte atmosferi",
+          "D": "Kalabalık yönetimi kurallarını uygular.\nKalabalık yönetimi kurallarını uygular.\nYolcu bölümlerinde yolculara doğrudan hizmet eden personelin iş sağlığı ve güvenliği eğitim uygulamalarını yapar.\nYolcu bölümlerinde yolculara doğrudan hizmet eden personelin iş sağlığı ve güvenliği eğitim uygulamalarını yapar.\nKriz yönetim planını uygular.\nKriz yönetim planını uygular.\nYolcu emniyeti, yük emniyeti ve tekne bütünlüğü ile ilgili önlemleri alır.\nYolcu emniyeti, yük emniyeti ve tekne bütünlüğü ile ilgili önlemleri alır."
+        }
+      ],
+      "hash": "5f8398133d83eb11f0f49bedd9f0b03f65ecf78e2b5659220abd5cc207d9f842",
+      "formDate": "10.07.2025",
+      "grade": "12",
       "schoolType": "MTAL",
       "year": "2026-2027",
       "revision": 1
@@ -2073,8 +2078,8 @@
         {
           "theme": "Gemi Adamlığı",
           "hours": "14",
-          "E": "Gemiadamı olmak için müracaat işlemleri\nDenizcilik örf, adet ve gemi düzenine uygun davranma",
-          "D": "Ulusal ve uluslararası mevzuata uygun olarak gemi adamı olmak için gerekli şartları yerine getirir.\nDenizcilik örf, adetlerine ve gemi düzenine uygun davranışları açıklar."
+          "E": "Gemiadamı olma şartları – İş sözleşmesinin hukuki gerekleri\nGemiadamı olmak için müracaat edilmesi sağlanır – Özgeçmiş hazırlanması sağlanır\nGemideki hiyerarşik yapı – Gemiye katılma ve ayrılma işlemleri\nGemide çalışmaya başlanması sağlanır – Gemiden ayrılmak için müracaat edilmesi sağlanır",
+          "D": "Ulusal ve uluslararası mevzuata uygun olarak gemi adamı olmak için gerekli şartları yerine getirir.\nUlusal ve uluslararası mevzuata uygun olarak gemi adamı olmak için gerekli şartları yerine getirir.\nDenizcilik örf, adetlerine ve gemi düzenine uygun davranışları açıklar.\nDenizcilik örf, adetlerine ve gemi düzenine uygun davranışları açıklar."
         },
         {
           "theme": "Oşinografi",
@@ -2085,8 +2090,8 @@
         {
           "theme": "Gemi Yapısı",
           "hours": "16",
-          "E": "Gemi boyutları ve kısımları\nGemi yapı elemanları ve donanımları",
-          "D": "Gemi boyutlarını ve kısımlarını tespit eder.\nGemi yapı elemanlarını ve donanımlarını tespit eder."
+          "E": "Gemi boyutları ve kısımları – Gemi yönleri – Gemiyi oluşturan kısımların sınıflandırması sağlanır\nGemi boyutları ve kısımları – Gemi geometrisiyle ilgili tanımlar – Gemi tonajları\nGemi maketi üzerinde gemiye ait yönleri gösterilmesi sağlanır – Gemi maketi üzerinde gemi boyutlarının gösterilmesi s\nGemiyi oluşturan yapı elamanları – Su geçirmez bölme perdelerini\nPuntelleri ne olduğu – Dümen ve pervane\nGemiyi oluşturan temel donanımların gösterilmesi sağlanır – Draftların okuması ve yorumlaması sağlanır",
+          "D": "Gemi boyutlarını ve kısımlarını tespit eder.\nGemi boyutlarını ve kısımlarını tespit eder.\nGemi boyutlarını ve kısımlarını tespit eder.\nGemi yapı elemanlarını ve donanımlarını tespit eder.\nGemi yapı elemanlarını ve donanımlarını tespit eder.\nGemi yapı elemanlarını ve donanımlarını tespit eder."
         },
         {
           "theme": "Gemici Bağları",
@@ -2115,8 +2120,8 @@
         {
           "theme": "Gemi Makinelerine Giriş",
           "hours": "14",
-          "E": "Dört zamanlı motor çevrimleri\nİki zamanlı motor çevrimleri",
-          "D": "Dört zamanlı makinelerin çevrimlerini açıklar.\nİki zamanlı makinelerin çevrimlerini açıklar."
+          "E": "Dört zamanlı motor çevrimleri – Motorculukla ilgili terimler – Dört zamanlı motorların avantaj ve dezavantajları\nBeraber çalışan pistonları tespit edilmesi sağlanır – Ateşleme sırasını tespit edilmesi sağlanır\nİki zamanlı motor çevrimleri – İki zamanlı dizel teorik ve gerçek çevrimi\nİki zamanlı motorların avantaj ve dezavantajları – Benzinli ve dizel motorların avantaj ve dezavantajları",
+          "D": "Dört zamanlı makinelerin çevrimlerini açıklar.\nDört zamanlı makinelerin çevrimlerini açıklar.\nİki zamanlı makinelerin çevrimlerini açıklar.\nİki zamanlı makinelerin çevrimlerini açıklar."
         },
         {
           "theme": "Sabit Parçalar",
@@ -2151,8 +2156,8 @@
         {
           "theme": "DC Güç Kaynakları",
           "hours": "14",
-          "E": "DC güç kaynağı yapma\nAküyü şarj etme",
-          "D": "Batarya şarjı için kullanılabilecek güç kaynağı yapar.\nAküyü doğru koşullar altında şarj eder."
+          "E": "DC güç kaynağı yapma – Transformatörün özellikleri – Transformatör bağlantısı yapılması sağlanır\nDC güç kaynağı yapma – Tümleşik devre – Tümleşik devrenin yapılması sağlanır\nAküyü şarj etme – Akünün şarj koşulları\nAküyü şarj etme – Akünün şarj edilmesi sağlanır",
+          "D": "Batarya şarjı için kullanılabilecek güç kaynağı yapar.\nBatarya şarjı için kullanılabilecek güç kaynağı yapar.\nAküyü doğru koşullar altında şarj eder.\nAküyü doğru koşullar altında şarj eder."
         }
       ],
       "hash": "7c4f45bfd2f10c3535aa3170ce0b64f8ce954d6113ba11d5e9e4e5ee88177343",

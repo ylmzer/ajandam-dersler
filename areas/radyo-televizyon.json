@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 1,
+  "version": 2,
   "area": "Radyo-Televizyon",
   "courses": [
     {
@@ -11,38 +11,44 @@
         {
           "theme": "Veri Aktarımı",
           "hours": "24",
-          "D": "Farklı kaynaklardan bilgisayara veri aktarabilme",
-          "E": "Veri Aktarma Yöntemleri Dosya Formatları ve Klasörleme Çözünürlük ve Boyut Ayarları Yapay Zekâ Destekli Dosya Yönetimi"
+          "D": "Farklı kaynaklardan bilgisayara veri aktarabilme\nFarklı kaynaklardan bilgisayara veri aktarabilme\nFarklı kaynaklardan bilgisayara veri aktarabilme\nFarklı kaynaklardan bilgisayara veri aktarabilme\nFarklı kaynaklardan bilgisayara veri aktarabilme\nFarklı kaynaklardan bilgisayara veri aktarabilme\nFarklı kaynaklardan bilgisayara veri aktarabilme\nFarklı kaynaklardan bilgisayara veri aktarabilme\nFarklı kaynaklardan bilgisayara veri aktarabilme\nFarklı kaynaklardan bilgisayara veri aktarabilme\nFarklı kaynaklardan bilgisayara veri aktarabilme",
+          "E": "Kablolu Veri Aktarımı\nKablosuz Veri Aktarımı\nDosya Formatları\nDosya Klasörleme\nDosya Yedekleme\nFotoğraf Dosyalarında Çözünürlük ve Boyut ayarı\nVideo Dosyalarında Çözünürlük ve Boyut Ayarı\nÇözünürlük ve Boyut Ayarları – Platforma Uygun Formatlandırma\nÇözünürlük ve Boyut Ayarları – Dönüştürme ve Optimizasyon Uygulamaları\nYapay Zekâ Destekli Dosya Tanıma ve Düzenleme Süreçleri\nManuel ve Yapay Zekâ Yöntemlerinin Karşılaştırılması",
+          "weights": "3,3,6,5,2,4,3,1,2,2,2"
         },
         {
           "theme": "Bilgisayarda Fotoğraf İşleme",
           "hours": "24",
-          "D": "Bilgisayarda fotoğraf işleyebilme",
-          "E": "Arayüz ve Paneller Katman Mantığı Seçim Araçları Işık, Renk ve Kontrast Fırça, Rötuş ve Onarma Yazı ve Kompozisyon Export"
+          "D": "Bilgisayarda fotoğraf işleyebilme\nBilgisayarda fotoğraf işleyebilme\nBilgisayarda fotoğraf işleyebilme\nBilgisayarda fotoğraf işleyebilme\nBilgisayarda fotoğraf işleyebilme\nBilgisayarda fotoğraf işleyebilme\nBilgisayarda fotoğraf işleyebilme\nBilgisayarda fotoğraf işleyebilme\nBilgisayarda fotoğraf işleyebilme\nBilgisayarda fotoğraf işleyebilme\nBilgisayarda fotoğraf işleyebilme\nBilgisayarda fotoğraf işleyebilme",
+          "E": "Fotoğraf İşleme Programının Arayüzü ve Araç Panelleri\nÇalışma Alanını Düzenleme / Katman Sırası ve Görsel Etki\nSaydamlık / Dairesel Seçim Aracı\nKement Aracı / Renk Aralığı Seçim Aracı\nSeçim Hassasiyeti ve Kenar Yumuşatma\nPozlama ve Işık / Kontrast\nIşık, Renk ve Kontrast – Seviye Aracı / Histogram Okuma ve Yorumlama\nFırça Aracı ve Ayarları / Klonlama Aracı\nFırça, Rötuş ve Onarma – Yama Aracı / Eski Fotoğraf Restorasyonu\nSiyahBeyaz Görseli Kısmi Renklendirme / Tipografi ve Okunurluk\nYazı ve Kompozisyon – Hizalama ve Görsel Denge / Grafik ve Şekil Araçları\nUygulama: Afiş Tasarımı / Çözünürlük ve Dosya Boyutu",
+          "weights": "5,7,5,5,6,3,5,5,3,5,1,1"
         },
         {
           "theme": "Mobil Uygulamalar",
           "hours": "24",
-          "D": "Mobil uygulamalarla temel medya içeriği düzenleyebilme",
-          "E": "Mobil Medya Uygulamaları Temel Düzenleme İşlemleri Dijital Platformlar- Export"
+          "D": "Mobil uygulamalarla temel medya içeriği düzenleyebilme\nMobil uygulamalarla temel medya içeriği düzenleyebilme\nMobil uygulamalarla temel medya içeriği düzenleyebilme\nMobil uygulamalarla temel medya içeriği düzenleyebilme\nMobil uygulamalarla temel medya içeriği düzenleyebilme\nMobil uygulamalarla temel medya içeriği düzenleyebilme\nMobil uygulamalarla temel medya içeriği düzenleyebilme\nMobil uygulamalarla temel medya içeriği düzenleyebilme\nMobil uygulamalarla temel medya içeriği düzenleyebilme\nMobil uygulamalarla temel medya içeriği düzenleyebilme\nMobil uygulamalarla temel medya içeriği düzenleyebilme\nMobil uygulamalarla temel medya içeriği düzenleyebilme",
+          "E": "Mobil Medya\nMobil Medya İçerik Türleri / Mobil Medya İçerik Üretim Süreci\nMobil Medya Düzenleme İş Akışı\nMobil Medya Düzenleme Uygulama Türleri\nMobil Medya Düzenleme Uygulamalarının Karşılaştırılması\nMobil Medya Uygulaması Seçimi ve Kurulumu\nTemel Düzenleme İşlemleri – Arayüz Yapısı ve Çalışma Mantığı\nArayüzde Yer Alan Temel Simgeler / Temel Arayüz Bileşenleriyle Çalışma\nTemel Düzey Video Düzenleme Süreci / Video Zenginleştirme\nHazır Şablonlarla İçerik Oluşturma / Çözünürlük ve Sıkıştırma Ayarları\nGörüntü Oranı ve Platform Uyumu / Dosya Formatı ve Kalite Seçimi\nDışa Aktarma Süreci / Dijital Sorumluluklar, Teknik Ayarlar ve Kalite",
+          "weights": "2,2,3,4,6,8,8,5,15,2,1,1"
         },
         {
           "theme": "Video Kurgu",
           "hours": "24",
-          "D": "Video kurgu yapabilme",
-          "E": "Kurgu Programları"
+          "D": "Video kurgu yapabilme\nVideo kurgu yapabilme\nVideo kurgu yapabilme\nVideo kurgu yapabilme\nVideo kurgu yapabilme\nVideo kurgu yapabilme\nVideo kurgu yapabilme\nVideo kurgu yapabilme\nVideo kurgu yapabilme\nVideo kurgu yapabilme\nVideo kurgu yapabilme\nVideo kurgu yapabilme",
+          "E": "Kurguyla Anlamın İnşa Edilmesi / Kurgu Yapılma Gerekçeleri\nTemel Kurgu Teknikleri / Kurgu Programlarının Çalışma İlkeleri\nVideo Kurgu İşlem Basamakları\nYaygın Kullanılan Video Kurgu Programları Örnek Arayüzleri\nProfesyonel Video Kurgu Programlarının Ortak Arayüzü ve Menüleri\nTemel Düzenleme İşlemleri – Zaman Çizelgesi Kavramı ve Çok Katmanlı Yapı\nZaman Çizelgesi Üzerinde Yapılan Düzenleme İşlemleri\nVideo Efektleri ve Video Geçiş Efektleri\nSes-Görüntü Uyumunu Sağlama Teknikleri\nSahneye Uygun Bir Müzik Seçip Görüntüyle Eşleştirme İşlemi\nProjeyi Yayımlanacağı Medya Platformuna Uygun Formatta Dışa Aktarma\nFormat, Kare Hızı (24–60 fps) ve Sıkıştırma Ayarlarının Farklı Medya Türleri İçin Önemi",
+          "weights": "3,9,2,6,11,13,11,16,4,15,6,6"
         },
         {
           "theme": "Fotoğraf ve Video Düzenlemede Yapay Zekâ",
           "hours": "24",
-          "D": "Yapay zekâ destekli düzenleme araçlarını kullanabilme",
-          "E": "Prompt Tabanlı Görsel Üretimi Yapay Zekâ Tabanlı Görüntü Düzeltme Otomatik Renk Ayarı ve Maskeleme Yapay Zekâ ile Video Düzenleme"
+          "D": "Yapay zekâ destekli düzenleme araçlarını kullanabilme\nYapay zekâ destekli düzenleme araçlarını kullanabilme\nYapay zekâ destekli düzenleme araçlarını kullanabilme\nYapay zekâ destekli düzenleme araçlarını kullanabilme\nYapay zekâ destekli düzenleme araçlarını kullanabilme\nYapay zekâ destekli düzenleme araçlarını kullanabilme\nYapay zekâ destekli düzenleme araçlarını kullanabilme\nYapay zekâ destekli düzenleme araçlarını kullanabilme\nYapay zekâ destekli düzenleme araçlarını kullanabilme\nYapay zekâ destekli düzenleme araçlarını kullanabilme",
+          "E": "Yapay Zekâ Görsel Üretim Araçları\nPrompt Yazım İlkeleri\nPrompt Yazımında Yapısal Bileşenler\nArka Plan ve Nesne Düzenleme\nGörüntü İyileştirme ve Temel Ayarlar\nOtomatik Renk Düzeltme\nMaskeleme İşlemleri\nOtomatik Video Düzenleme\nSes ve Altyazı Düzenleme\nEtik Kullanım ve Dijital Sorumluluk",
+          "weights": "2,1,6,2,5,2,5,3,4,4"
         },
         {
           "theme": "Sosyal Medya İçerikleri",
           "hours": "24",
-          "D": "Sosyal medya içerikleri hazırlayabilme",
-          "E": "İçerik Stratejisi Geliştirme Sabit Post Tasarım Uygulamaları Hareketli Post Tasarım Uygulamaları Yayın Takvimi Planlama"
+          "D": "Sosyal medya içerikleri hazırlayabilme\nSosyal medya içerikleri hazırlayabilme\nSosyal medya içerikleri hazırlayabilme\nSosyal medya içerikleri hazırlayabilme\nSosyal medya içerikleri hazırlayabilme\nSosyal medya içerikleri hazırlayabilme\nSosyal medya içerikleri hazırlayabilme\nSosyal medya içerikleri hazırlayabilme\nSosyal medya içerikleri hazırlayabilme\nSosyal medya içerikleri hazırlayabilme\nSosyal medya içerikleri hazırlayabilme\nSosyal medya içerikleri hazırlayabilme",
+          "E": "İçerik Stratejisi ve Hedef Kitle\nHedef Kitle Analizi ve İçerik Planlama\nİçerik Tonu ve Ana Mesaj\nTema ve İçerik Fikri Geliştirme / İçerik Planı Oluşturma\nSabit Post Türleri\nSabit Post Tasarım İlkeleri\nSabit Postlarda En-Boy Oranı ve Dosya Biçimi\nTasarım Ögeleri / Hareketli Post Türleri\nHareketli Post Tasarım İlkeleri\nHareketli Post Oluşturma Adımları\nYayın Takvimi Oluşturma\nYayın Takvimi ve Planlama – İçerik Planlama Araçları / İçerik Akışı ve Zamanlama",
+          "weights": "1,1,1,6,1,2,2,7,1,1,1,1"
         }
       ],
       "hash": "83592189e28036eff0e1168781dd6480a9e2c46b0c0173fc475432e4aeba1fa1",
@@ -62,39 +68,43 @@
         {
           "theme": "Fotoğraf Makinesi ve Ayarları",
           "hours": "36",
-          "D": "Fotoğraf makinesinin temel ayarlarını yapabilme",
-          "E": "Fotoğrafın tarihçesi Fotoğraf makinesi çeşitleri Fotoğraf makinesinin temel parçaları Objektifler Menü ayarları Yardımcı ekipmanlar",
+          "D": "Fotoğraf makinesinin temel ayarlarını yapabilme\nFotoğraf makinesinin temel ayarlarını yapabilme\nFotoğraf makinesinin temel ayarlarını yapabilme\nFotoğraf makinesinin temel ayarlarını yapabilme\nFotoğraf makinesinin temel ayarlarını yapabilme\nFotoğraf makinesinin temel ayarlarını yapabilme\nFotoğraf makinesinin temel ayarlarını yapabilme\nFotoğraf makinesinin temel ayarlarını yapabilme\nFotoğraf makinesinin temel ayarlarını yapabilme\nFotoğraf makinesinin temel ayarlarını yapabilme\nFotoğraf makinesinin temel ayarlarını yapabilme\nFotoğraf makinesinin temel ayarlarını yapabilme",
+          "E": "Fotoğrafın Tanımı / Fotoğrafın Oluşum Mantığı\nFotoğrafın Tarihsel Gelişim Süreci / Analog Fotoğraf Makineleri\nDijital Fotoğraf Makineleri / Temel Parçaların İşlevleri\nTemel Parçaların Güvenli Kullanımı / Bakım ve Temizlik Kuralları\nObjektifler – Odak Uzaklığına Göre Objektif Çeşitleri\nObjektif Üzerindeki Bilezikler / Çekim Menüsü\nNetleme Menüsü / Görüntü Kalitesi ve Kayıt Menüsü\nOynatma Menüsü / Kurulum Menüsü\nTripod / Uzaktan Kumanda\nFiltreler / Parasoley\nHaricî Flaş / Yedek Batarya ve Hafıza Kartları\nKart Okuyucu ve Bağlantı Kabloları / Fotoğraf Çantası",
           "steps": "Fotoğrafın tarihçesine ilişkin zaman çizelgesi veya poster hazırlamak Camera obscura (karanlık kutu) maketi yapmak Fotoğraf makinesinde objektif sökme-takma uygulaması yapmak Batarya ve hafıza kartı takıp çıkarma uygulaması yapmak Fotoğraf makinesi tripodunu kurup toplamak Filtre, flaş, uzaktan kumanda gibi aksesuarların kullanım uygulamasını yapmak Kablo türleri (HDMI, XLR, USB vb.) ile cihaz bağlantı uygulaması yapmak",
           "skills": "SDB2.2",
           "values": "D16.3, D3.1",
-          "literacy": "OB1, OB2"
+          "literacy": "OB1, OB2",
+          "weights": "3,5,11,4,3,5,4,2,2,2,2,2"
         },
         {
           "theme": "Fotoğraf Çekimi",
           "hours": "36",
-          "D": "Işık ve kompozisyon kurallarına uygun fotoğraf çekebilme",
-          "E": "Fotoğrafta ışık kullanımı Fotoğrafta kompozisyon Manuel çekim uygulamaları Mobil uygulama menüleri Çekim teknikleri Sergi hazırlama",
-          "literacy": "OB4"
+          "D": "Işık ve kompozisyon kurallarına uygun fotoğraf çekebilme\nIşık ve kompozisyon kurallarına uygun fotoğraf çekebilme\nIşık ve kompozisyon kurallarına uygun fotoğraf çekebilme\nIşık ve kompozisyon kurallarına uygun fotoğraf çekebilme\nIşık ve kompozisyon kurallarına uygun fotoğraf çekebilme\nIşık ve kompozisyon kurallarına uygun fotoğraf çekebilme\nIşık ve kompozisyon kurallarına uygun fotoğraf çekebilme\nIşık ve kompozisyon kurallarına uygun fotoğraf çekebilme\nIşık ve kompozisyon kurallarına uygun fotoğraf çekebilme\nIşık ve kompozisyon kurallarına uygun fotoğraf çekebilme\nIşık ve kompozisyon kurallarına uygun fotoğraf çekebilme\nIşık ve kompozisyon kurallarına uygun fotoğraf çekebilme",
+          "E": "Fotoğrafta Işık Kullanımı – Işığın Fotoğraf Üzerindeki Etkileri / Işık Kaynakları\nFarklı Işık Yönlerinin Fotoğrafa Etkisi / Kompozisyon Ögeleri\nFotoğrafta Kompozisyon – Kompozisyon Kuralları / Kadraj Düzenleme\nÇekim Modlarının Seçimi / Manuel Çekim Modunda Ayarların Kullanımı\nPozlama Üçgeni ve Ayar Dengesi\nOtomatik ve Manuel Çekim Modları / Netleme ve Işık Ölçümü\nPozlama ve Netleme Kilidi / HDR Ayarı\nMobil Çekimde Ayar Seçimine İlişkin Örnek Durumlar\nFotoğraf Çekim Teknikleri – Konuya Uygun Çekim Tekniğinin Belirlenmesi / Farklı Çekim Teknikleri\nÇekim Tekniği Uygulama Süreci / Sergi Düzeni\nSergilenecek Fotoğrafların Seçim Ölçütleri / Dijital Arşiv Hazırlama\nFotoğrafları Baskıya Hazırlama / Dijital Sergi Formatları",
+          "literacy": "OB4",
+          "weights": "5,10,10,2,6,2,2,2,5,3,2,2"
         },
         {
           "theme": "Temel Kamera Ayarları",
           "hours": "36",
-          "D": "Temel kamera ayarlarını kullanabilme",
-          "E": "Kamerayı otomatik modda kullanma Kamerayı tripod üzerine kurma Kameraya mikrofon bağlama Kameraya tepe ışığı bağlama Netlik ayarı Diyafram ve shutter ayarı Beyaz ayarı Kayıt formatları",
+          "D": "Temel kamera ayarlarını kullanabilme\nTemel kamera ayarlarını kullanabilme\nTemel kamera ayarlarını kullanabilme\nTemel kamera ayarlarını kullanabilme\nTemel kamera ayarlarını kullanabilme\nTemel kamera ayarlarını kullanabilme\nTemel kamera ayarlarını kullanabilme\nTemel kamera ayarlarını kullanabilme\nTemel kamera ayarlarını kullanabilme\nTemel kamera ayarlarını kullanabilme\nTemel kamera ayarlarını kullanabilme\nTemel kamera ayarlarını kullanabilme",
+          "E": "Kameranın Çalışma Prensibi / Kameranın Temel Parçaları\nKameranın Yardımcı Parçaları\nOtomatik Mod ile İlk Kayıt / Tripod Üzerinde Kamera Kontrolü\nMikrofon Türleri ve Kullanım Alanları / Kamera Ses Kontrolü\nAydınlatma ve Görüntü İzleme – Tepe Işığı / Görüntü Aktarım Kabloları ve Konnektörleri\nHaricî Monitör Bağlantısı ve Görüntü Kontrolü / Otomatik Netleme\nManuel Netleme / Netlik Kaydırma\nShutter Ayarı / Pozlama Kontrolü\nIso-gaın / Pozlama Üçgeni: Gain, Diyafram, Shutter\nMekân ve Işık Koşullarına Göre Ayar Seçimi / Manuel Beyaz Ayarı\nVideo Kodlama ve Sıkıştırma Süreci / Kare Hızı\nVideo Kayıt Format Türleri / Kayıt Modu Seçimi",
           "steps": "Aynı nesnenin fotoğrafını farklı ışık yönlerinden (ön, yan, ters, tepe) çekmek Kadrajda üçte bir kuralını uygulayarak fotoğraf kompozisyonu oluşturmak Kadrajda üçte bir kuralını uygulayarak fotoğraf kompozisyonu oluşturmak Altın oran, kontrast ve denge kurallarına uygun fotoğraf çekimi yapmak İç mekânda uygun ışık ve arka plan düzenlemesi ile çekim yapmak Manuel (M), diyafram öncelikli (A/Av) ve enstantane öncelikli (S/Tv) modlarda çekim yapmak Farklı pozlama değerleriyle çekim yaparak doğru pozlamayı seçmek Mobil ayarları kullanarak çekim yapmak Seçilen fotoğraflardan dijital arşiv oluşturmak Baskı formatı belirleyerek sergi düzeni planlamak Dijital sergi hazırlamak",
           "skills": "SDB2.2",
           "values": "D16.3, D3.2, D7.3",
-          "literacy": "OB4, OB1, OB2"
+          "literacy": "OB4, OB1, OB2",
+          "weights": "5,2,8,7,4,3,4,6,2,8,3,3"
         },
         {
           "theme": "Video Çekimi",
           "hours": "36",
-          "D": "Video çekebilme",
-          "E": "Kameranın Merceğiyle Yaptığı Hareketler Kameranın Gövdesiyle Yaptığı Hareketler Kameranın Yardımcı Ekipmanlarla Yaptığı Hareketler Kamera Konumlandırma Çekim Ölçekleri Kamera Yüksekliği Mobil Video Çekimi",
+          "D": "Video çekebilme\nVideo çekebilme\nVideo çekebilme\nVideo çekebilme\nVideo çekebilme\nVideo çekebilme\nVideo çekebilme\nVideo çekebilme\nVideo çekebilme\nVideo çekebilme\nVideo çekebilme\nVideo çekebilme",
+          "E": "Zoom Hareketi / Mezopan (Netlik Kaydırması)\nPan / Tilt\nDenge, Ritim ve Süreklilik / Dolly\nSlider / Steadicam\nGimbal / Jimmy Jib\nKablolu Çekim Sistemi / Dron\nHareketli Taşıtlar / Su Altı Ekipmanı\nKamera Konumlandırma – Aks Çizgisi Kuralı / İlgi Merkezi\nKamera Konumlandırma – Çerçeveleme ve Arka Plan İlişkisi / Kadrajda Boşluk Türleri\nKamera Yüksekliğine Göre Çekim Açıları\nMobil Uygulama Video Çekim Menüleri / Çözünürlük ve Kare Hızı\nPlatforma Göre Kadraj Seçimi",
           "steps": "Kamerayı tripod üzerine kurma ve oradan sökme uygulaması yapmak Kamera bataryasını doğru biçimde şarj edip cihaza takmak Kayıt tuşu, vizör, LCD ekran ve menü sistemini kullanarak çekim yapmak Harici mikrofonu kameraya bağlayarak ses düzeyi kontrolü yapmak Tepe ışığı takarak çekim yapmak Kamera bağlantı kablolarıyla monitöre canlı görüntü aktarma uygulaması yapmak Çekim sonrası tüm ekipmanı güvenli biçimde toplama ve yerleştirme uygulaması yapmak Farklı odak modlarını (AF-S, AF-C, MF) kullanarak net çekim yapmak Manuel netleme sırasında odak halkasını çevirerek net alanı ayarlamak Farklı diyafram-shutter kombinasyonları kullanarak pozlama yapmak İç ve dış mekân koşullarına göre beyaz ayarı yapmak Video modlarında farklı kayıt formatlarını (Full HD, 4K) seçerek görüntü kaydetmek",
           "skills": "SDB2.2, SDB2.1, SDB3.2",
           "values": "D16.3",
-          "literacy": "OB1, OB2, OB4"
+          "literacy": "OB1, OB2, OB4",
+          "weights": "5,1,4,1,1,2,3,2,9,5,4,4"
         }
       ],
       "hash": "5b8d477bce7d3fe7a1d8168fc8e5b2e5362016e35e9a513f48ba57181d3bf6a2",
@@ -114,41 +124,45 @@
         {
           "theme": "Etkili İletişim",
           "hours": "24",
-          "D": "Etkili iletişim kurabilme",
-          "E": "İletişimin Önemi ve Amaçları İletişim Süreci ve İletişimin Ögeleri İletişim Türleri İletişim Şekilleri Uluslararası ve Kültürlerarası İletişim Etkili İletişim Kurmanın Yolları İletişim Engelleri Beden Dili",
+          "D": "Etkili iletişim kurabilme\nEtkili iletişim kurabilme\nEtkili iletişim kurabilme\nEtkili iletişim kurabilme\nEtkili iletişim kurabilme\nEtkili iletişim kurabilme\nEtkili iletişim kurabilme\nEtkili iletişim kurabilme\nEtkili iletişim kurabilme\nEtkili iletişim kurabilme\nEtkili iletişim kurabilme\nEtkili iletişim kurabilme",
+          "E": "İletişimin Önemi ve Amaçları – İletişim Kavramı / İletişim Amaçları\nKaynak / İleti\nKod / Kodlama / Kod Açma / Kanal / Araç\nAlıcı / Gürültü\nOrtam / Bağlam / Sözlü İletişim\nSözsüz İletişim / Yazılı İletişim\nYönüne Göre İletişim Şekilleri\nBireyin Konumuna Göre İletişim Şekilleri\nEtkili İletişimde Algı / Empati\nDinleme / Etkin Dinleme\nİletişim Engellerinin Başlıca Türleri\nBeden Dili – Jestler / Jest ve Mimiklerde Kültürel Farklılıklar",
           "steps": "İletişim süreci ve ögelerini doğru kullanmak",
           "skills": "SDB2.1, SDB2.3",
           "values": "D14.1",
-          "literacy": "OB1, OB5"
+          "literacy": "OB1, OB5",
+          "weights": "4,1,1,2,4,4,5,10,3,5,4,4"
         },
         {
           "theme": "Güzel Konuşma",
           "hours": "18",
-          "D": "Türkçeyi güzel konuşabilme",
-          "E": "Güzel Konuşmanın Önemi Nefes Teknikleri Konuşma Organları Isınma Egzersizleri Ses ve Sesin Nitelikleri İyi Bir Konuşma Sesinin Özellikleri Ve Telaffuz (Söyleyiş) Tonlama ve Vurgu Etkili Konuşma İlkeleri",
+          "D": "Türkçeyi güzel konuşabilme\nTürkçeyi güzel konuşabilme\nTürkçeyi güzel konuşabilme\nTürkçeyi güzel konuşabilme\nTürkçeyi güzel konuşabilme\nTürkçeyi güzel konuşabilme\nTürkçeyi güzel konuşabilme\nTürkçeyi güzel konuşabilme\nTürkçeyi güzel konuşabilme\nTürkçeyi güzel konuşabilme\nTürkçeyi güzel konuşabilme\nTürkçeyi güzel konuşabilme",
+          "E": "Güzel Konuşmanın Temel Kuralları\nGöğüs Nefesi / Diyafram Nefesi\nKonuşma Organları ve Eğitiminin Önemi\nIsınma Egzersizleri – Dil / Diş\nIsınma Egzersizleri – Dudak\nIsınma Egzersizleri – Çene / Yüz\nSes / Sesin Nitelikleri\nTelaffuz Kuralları\nYabancı Kökenli Kelimelerin Telaffuzu\nTon ve Tonlama\nTonlama ve Vurgu – Vurgu / Duraklama / Durak\nTonlama ve Vurgu – Ulama / Güzel Konuşmada Temel Noktalama İşaretlerinin Önemi",
           "steps": "Güzel konuşmanın önemini açıklayan",
           "skills": "SDB2.1",
           "values": "D3.1, D3.4",
-          "literacy": "OB1"
+          "literacy": "OB1",
+          "weights": "5,4,3,2,1,5,4,20,8,2,3,3"
         },
         {
           "theme": "Hitabet",
           "hours": "12",
-          "D": "Hitabet kurallarına uygun konuşma yapabilme",
-          "E": "Hitabet Sanatının Özellikleri İyi Bir Konuşmacıda Bulunması Gereken Özellikler Yazı Dili ve Konuşma Dili Konuşma Kusurları",
+          "D": "Hitabet kurallarına uygun konuşma yapabilme\nHitabet kurallarına uygun konuşma yapabilme\nHitabet kurallarına uygun konuşma yapabilme\nHitabet kurallarına uygun konuşma yapabilme\nHitabet kurallarına uygun konuşma yapabilme\nHitabet kurallarına uygun konuşma yapabilme\nHitabet kurallarına uygun konuşma yapabilme\nHitabet kurallarına uygun konuşma yapabilme\nHitabet kurallarına uygun konuşma yapabilme",
+          "E": "Hitabetin Önemi\nHitabetin Özellikleri\nHitabet Çeşitleri\nTopluluk Karşısında Konuşma\nHitabete Uygun Konuşma Kuralları\nYazı Dilinin Özellikleri\nYazı Dili ve Konuşma Dili – Konuşma Dilinin Özellikleri\nYazı Dili ve Konuşma Dili Arasındaki Farklar\nKonuşma Kusurları – Türkçede Yaygın Yapılan Söyleyiş Hataları",
           "steps": "Hitabet sanatına uygun konuşmak Konuşma diline uygun konuşmak Konuşma kusurlarını tespit etmek Konuşmada cümle yapısını ve akıcılığı kontrol etmek",
           "skills": "SDB2.1, SDB2.3",
-          "literacy": "OB1, OB5"
+          "literacy": "OB1, OB5",
+          "weights": "1,2,6,4,3,1,1,5,5"
         },
         {
           "theme": "Sunum",
           "hours": "18",
-          "D": "Sunum yapabilme",
-          "E": "Görgü, Nezaket ve Protokol Kuralları Sunum Yapma",
+          "D": "Sunum yapabilme\nSunum yapabilme\nSunum yapabilme\nSunum yapabilme\nSunum yapabilme\nSunum yapabilme\nSunum yapabilme\nSunum yapabilme\nSunum yapabilme\nSunum yapabilme",
+          "E": "Günlük İletişimde Görgü ve Nezaket Kuralları\nHitap ve Selamlaşma Kuralları\nProtokol Kuralları\nTemel Protokol Kuralları\nKurum İçi Tören Planlama\nToplantı Protokolü ve Oturma Düzeni\nSunum Türleri\nSunum Bölümleri\nSunumda Hazırlık, Araştırma ve Planlama\nSunum Teknikleri",
           "steps": "Görgü, nezaket ve protokol kurallarını kullanmak Hazırlıklı konuşma yapmak Doğaçlama konuşma yapmak Münazara yapmak Görsel ve işitsel destek unsurlarını kullanmak Sunum hazırlamak ve yapmak",
           "skills": "SDB2.1, SDB2.3, SDB2.2",
           "values": "D3.4, D14.1, D14.2, D14.3",
-          "literacy": "OB1"
+          "literacy": "OB1",
+          "weights": "2,2,2,2,2,3,3,3,3,3"
         }
       ],
       "hash": "f2b2ce480f8a77a7f3138c60997bfb252510298f25b66a6e4ad97408b5de81e1",
@@ -340,14 +354,14 @@
         {
           "theme": "Radyo Tiyatrosu Yapımı",
           "hours": "36",
-          "E": "Seslendirme Yapma\nRadyo Tiyatrosu Kurgusu\nEfekt Uygulama",
-          "D": "Ses kurgusu programında radyo tiyatrosu seslendirmesi yapar.\nSes, müzik ve efekt bileşenlerini radyo tiyatrosu bağlamında kurgular.\nSes kliplerine ses kurgu programında efektleri uygular."
+          "E": "Seslendirme Yapma\nRadyo Tiyatrosu Kurgusu – Önceden hazırlanmış olan ses, müzik ve efekt dosyalarının programa import\nRadyo Tiyatrosu Kurgusu – Metin doğrultusunda radyo tiyatrosu kurgusu yapılması sağlanır\nEfekt Uygulama",
+          "D": "Ses kurgusu programında radyo tiyatrosu seslendirmesi yapar.\nSes, müzik ve efekt bileşenlerini radyo tiyatrosu bağlamında kurgular.\nSes, müzik ve efekt bileşenlerini radyo tiyatrosu bağlamında kurgular.\nSes kliplerine ses kurgu programında efektleri uygular."
         },
         {
           "theme": "Video Kurgusu Yapımı",
           "hours": "40",
-          "E": "Yazı ve Grafik Ekleme\nAnahtar kare ile hareketlendirme\nVideo, ses ve geçiş efektleri\nMaskeleme yapma\nChroma-Key uygulama",
-          "D": "Kurgu programının ilgili panelinde ekran yazısı ve grafik hazırlar.\nGörüntü, ses ve efektleri ve anahtar kare ile hareketlendirir.\nKurgu çalışmasına video, ses ve geçiş efektleri uygular.\nMaskeleme yapar.\nYeşil ekran uygulaması yapar."
+          "E": "Yazı ve Grafik Ekleme – Bir filmin ya da programın girişindeki ve sonundaki jenerik yazılarının\nYazı ve Grafik Ekleme – Yazının boyut, konum, renk ve gölge vb. özelliklerinin ayarlanması sağlanır\nYazı ve Grafik Ekleme – Görüntü üzeri kullanılan bant, şekil ve grafiklerin hazırlanması sağlanır\nAnahtar kare ile hareketlendirme – Bir filmin ya da programın girişindeki ve sonundaki jenerik yazıları\nAnahtar kare ile hareketlendirme – Video kliplerin anahtar kare ile hareketlendirilmesi sağlanır\nAnahtar kare ile hareketlendirme – Ses kliplerine anahtar kare ekleyerek ses seviyesini ayarlama, ve ses\nVideo, ses ve geçiş efektleri – Zaman çizelgesindeki ses kliplerine ihtiyaca göre ses efektleri\nVideo, ses ve geçiş efektleri – Zaman çizelgesindeki video kliplerine ihtiyaca göre video efektleri\nZaman çizelgesindeki ses ve video kliplerine ihtiyaca göre ses ve video – Efektlere anahtar kare ekleyerek efektlerin\nMaskeleme yapma – Görüntüde maskeleme yapılacak olan alanın seçilmesini sağlar\nMaskeleme yapma – Seçimi yapılan alana yapılmak istenen efektin uygulanmasını sağlar. (Blur\nChroma-Key uygulama",
+          "D": "Kurgu programının ilgili panelinde ekran yazısı ve grafik hazırlar.\nKurgu programının ilgili panelinde ekran yazısı ve grafik hazırlar.\nKurgu programının ilgili panelinde ekran yazısı ve grafik hazırlar.\nGörüntü, ses ve efektleri ve anahtar kare ile hareketlendirir.\nGörüntü, ses ve efektleri ve anahtar kare ile hareketlendirir.\nGörüntü, ses ve efektleri ve anahtar kare ile hareketlendirir.\nKurgu çalışmasına video, ses ve geçiş efektleri uygular.\nKurgu çalışmasına video, ses ve geçiş efektleri uygular.\nKurgu çalışmasına video, ses ve geçiş efektleri uygular.\nMaskeleme yapar.\nMaskeleme yapar.\nYeşil ekran uygulaması yapar."
         },
         {
           "theme": "Biyografik Belgesel Kurgusu Yapımı",
@@ -512,14 +526,14 @@
         {
           "theme": "Televizyon Haberinin Yazımı",
           "hours": "54",
-          "E": "Televizyon Haberciliğinin Temel Kavramları\nHaber Merkezi\nTelevizyon Haberi İçin Veri Toplama\nTelevizyon Haberi Yazma",
-          "D": "Haberin temel kavramlarını açıklar.\nHaber merkezinin işleyişini analiz eder.\nTelevizyon haberi için veri toplar.\nTelevizyon haberi yazar."
+          "E": "Haber kavramı, haber değeri ve haberin temel özellikleri\nTV haberinin yazılı ve işitsel haberlerden farkı\nHaber Merkezi – Haber merkezinin çalışanları ve görev dağılımı\nHaber Merkezi – Haber üretim süreci\nTelevizyon haberciliğinde kullanılan veri toplama araç gereçleri\nHaber kaynakları\nHaber görüntü kaynakları\nTelevizyon haberi veri toplama yolları\nTelevizyon Haberi Yazma – Televizyon haber dili ve yapısal özellikleri\nTelevizyon Haberi Yazma – Televizyon haber metni yazarken uyulması gereken etik ve yasal kurallar\nTelevizyon Haberi Yazma – Uzmanlık alanlarına göre haber yazımına girilmez\nTelevizyon Haberi Yazma – Televizyon haber çeşitleri örneklerle – Televizyon haber metni yazım teknikleri",
+          "D": "Haberin temel kavramlarını açıklar.\nHaberin temel kavramlarını açıklar.\nHaber merkezinin işleyişini analiz eder.\nHaber merkezinin işleyişini analiz eder.\nTelevizyon haberi için veri toplar.\nTelevizyon haberi için veri toplar.\nTelevizyon haberi için veri toplar.\nTelevizyon haberi için veri toplar.\nTelevizyon haberi yazar.\nTelevizyon haberi yazar.\nTelevizyon haberi yazar.\nTelevizyon haberi yazar."
         },
         {
           "theme": "Haber Çekimi",
           "hours": "54",
-          "E": "Haber Çekim Hazırlıkları\nHaber Çekimi\nAnons Çekimi\nRöportaj Çekimi",
-          "D": "Haber çekimi öncesi kamera ve yardımcı ekipmanlarının hazırlığını yapar.\nHaber çekimi yapar.\nAnons çekimi yapar.\nRöportaj çekimi yapar."
+          "E": "Haber Çekim Hazırlıkları – Habere giderken bulundurulması gereken araç- gereçler\nHaber Çekim Hazırlıkları – Haber çekimi öncesi kamera hazırlığının önemi\nHaber Çekim Hazırlıkları – Habere giderken bulundurulması gereken diğer araç- gereçleri hazırlamanın\nHaber Çekimi – Haber çekiminde kamera konumlandırılmasında dikkat edilmesi gereken hususlar\nHaber Çekimi – Ortama uygun kamera ayarlarının yapılması sağlanır\nHaber Çekimi – Haber görüntüsüne time code döşemenin önemi\nAnons Çekimi – Olay yerinden anons çekiminin önemi\nAnons Çekimi – Green-box uygulaması anons çekimi yaptırılır\nRöportaj Çekimi – Tek kamera ile röportaj yapılması sağlanır\nRöportaj Çekimi – Çift kamera ile röportaj yapılması sağlanır\nRöportaj Çekimi – Üç kamera ile röportaj yapılması sağlanır",
+          "D": "Haber çekimi öncesi kamera ve yardımcı ekipmanlarının hazırlığını yapar.\nHaber çekimi öncesi kamera ve yardımcı ekipmanlarının hazırlığını yapar.\nHaber çekimi öncesi kamera ve yardımcı ekipmanlarının hazırlığını yapar.\nHaber çekimi yapar.\nHaber çekimi yapar.\nHaber çekimi yapar.\nAnons çekimi yapar.\nAnons çekimi yapar.\nRöportaj çekimi yapar.\nRöportaj çekimi yapar.\nRöportaj çekimi yapar."
         },
         {
           "theme": "Haber Kurgusu",
@@ -530,8 +544,8 @@
         {
           "theme": "Televizyon Programı Metni Yazımı",
           "hours": "54",
-          "E": "Program Tasarım Aşaması\nProgram Yapım Hazırlıkları\nProgram Metinleri Ve Özellikleri",
-          "D": "Televizyon program projesi oluşturur.\nYapım ekibini ve donanım ihtiyaçlarını belirler.\nTürüne göre televizyon programı metni yazar."
+          "E": "Program Tasarım Aşaması – Televizyon programı formatları\nProgram Tasarım Aşaması – Program fikrinin geliştirilmesi ve program öneri formunun hazırlanması\nProgram Tasarım Aşaması – Program bütçe araştırması yaptırılır\nProgram Yapım Hazırlıkları – TV programı yapım ekibi oluşturulması sağlanır\nProgram Yapım Hazırlıkları – Programın yapım özelliklerinin belirlenmesi sağlanır\nProgram Yapım Hazırlıkları – Çekimde kullanılacak donanımların temini için rapor hazırlanması sağlanır\nProgram Yapım Hazırlıkları – Çekim ve yayın izinlerinin alınmasının önemi\nProgram Metinleri Ve Özellikleri – Televizyon dilinin özellikleri\nProgram Metinleri Ve Özellikleri – Metin yazımında dikkat edilmesi gerekenler hususlar\nProgram Metinleri Ve Özellikleri – Programın türüne göre akış metni hazırlanması sağlanır\nProgram Metinleri Ve Özellikleri – Program için sunucu destek metni oluşturulması sağlanır",
+          "D": "Televizyon program projesi oluşturur.\nTelevizyon program projesi oluşturur.\nTelevizyon program projesi oluşturur.\nYapım ekibini ve donanım ihtiyaçlarını belirler.\nYapım ekibini ve donanım ihtiyaçlarını belirler.\nYapım ekibini ve donanım ihtiyaçlarını belirler.\nYapım ekibini ve donanım ihtiyaçlarını belirler.\nTürüne göre televizyon programı metni yazar.\nTürüne göre televizyon programı metni yazar.\nTürüne göre televizyon programı metni yazar.\nTürüne göre televizyon programı metni yazar."
         },
         {
           "theme": "Televizyon Programı Çekimi",
@@ -567,20 +581,20 @@
         {
           "theme": "Gündem Takibi",
           "hours": "12",
-          "E": "Haberin nitelikleri\nGündem organizasyonu",
-          "D": "Gündemdeki olaylar içinden haber niteliği taşıyan olayları seçer.\nCanlandırma yöntemi ile gündem toplantısı yapar."
+          "E": "Haberin nitelikleri – Haber ve olay kavramları, Haberin nitelikleri\nHaberin nitelikleri – Haberin değerini belirleyen ölçütler – Farklı türdeki haber örneklerinin incelenmesi sağlanır\nGündem toplantısının önemi – Gündem toplantılarının farklı basın yayın kuruluşlarındaki uygulamaları\nGündem organizasyonu – Rutin ve özel haber, Yayın kimliği ve yayın politikası kavramları",
+          "D": "Gündemdeki olaylar içinden haber niteliği taşıyan olayları seçer.\nGündemdeki olaylar içinden haber niteliği taşıyan olayları seçer.\nCanlandırma yöntemi ile gündem toplantısı yapar.\nCanlandırma yöntemi ile gündem toplantısı yapar."
         },
         {
           "theme": "Haber Toplama",
           "hours": "16",
-          "E": "Haber kaynakları\nHaber toplama yöntemleri",
-          "D": "Güvenilir kaynaklardan haber toplar.\nFarklı veri toplama yöntemleri ile haber toplar."
+          "E": "Haber kaynakları – Haber kaynakları\nHaber kaynakları – Güvenilir haber kaynaklarından bilgi toplamanın önemi\nHaber kaynakları – Haber kaynakları ile ilişki kurarken dikkat edilmesi gereken unsurlar – Randevunun önemi\nHaber toplama yöntemleri – Haber toplama için gerekli araç gereçlervurgulanır\nHaber toplama yöntemleri – Not alma teknikleri\nHaber toplama yöntemleri – Haber izleme yöntemleri – Haber toplarken dikkat etmesi gereken etik ve yasal kurallar",
+          "D": "Güvenilir kaynaklardan haber toplar.\nGüvenilir kaynaklardan haber toplar.\nGüvenilir kaynaklardan haber toplar.\nFarklı veri toplama yöntemleri ile haber toplar.\nFarklı veri toplama yöntemleri ile haber toplar.\nFarklı veri toplama yöntemleri ile haber toplar."
         },
         {
           "theme": "Haber Yazma",
           "hours": "100",
-          "E": "Haber dili\nHaber Girişleri\nTers Piramit Haber Yazma Tekniği\nDüz (Normal) Piramit Haber Yazma Tekniği\nKare (Dörtgen) Haber Yazma Tekniği\nKonuşma Biçiminde Haber Yazma Tekniği\nHaber Başlıkları",
-          "D": "Basında yer alan haberleri haber dili açısından inceler.\nFarklı çeşitlerde haber girişi yazar.\nTers Piramit Tekniğine göre haber yazar.\nDüz (Normal) Piramit tekniğine göre haber yazar.\nKare (Dörtgen)Tekniğine göre haber yazar.\nKonuşma biçiminde haber yazma tekniğine göre haber yazar.\nHaberlere farklı türlerde başlık yazar."
+          "E": "Haber dili\nHaber Girişleri – Haber girişleri\nHaber Girişleri – Haber girişi örneklerinin incelenmesi sağlanır\nTers Piramit Haber Yazma Tekniği – Ters Piramit Tekniği\nTers Piramit Haber Yazma Tekniği – Farklı yayın türlerinde Ters Piramit Tekniği ile yazılmış örnek haberlerin\nTers Piramit Haber Yazma Tekniği – Yayınlanmış haberler içinden Ters Piramit Tekniği ile yazılan haberlerin\nDüz (Normal) Piramit Tekniği\nFarklı yayın türlerinde Düz (Normal) PiramitTekniği ile yazılmış örnek\nYayınlanmış haberler içinden Düz (Normal) PiramitTekniğiile yazılan\nKare (Dörtgen) Haber Yazma Tekniği\nKonuşma Biçiminde Haber Yazma Tekniği\nHaber Başlıkları",
+          "D": "Basında yer alan haberleri haber dili açısından inceler.\nFarklı çeşitlerde haber girişi yazar.\nFarklı çeşitlerde haber girişi yazar.\nTers Piramit Tekniğine göre haber yazar.\nTers Piramit Tekniğine göre haber yazar.\nTers Piramit Tekniğine göre haber yazar.\nDüz (Normal) Piramit tekniğine göre haber yazar.\nDüz (Normal) Piramit tekniğine göre haber yazar.\nDüz (Normal) Piramit tekniğine göre haber yazar.\nKare (Dörtgen)Tekniğine göre haber yazar.\nKonuşma biçiminde haber yazma tekniğine göre haber yazar.\nHaberlere farklı türlerde başlık yazar."
         }
       ],
       "hash": "c4313220fa947c6dde1d4c6b941db8046b88c928e33eb04b4645ca2cecca79b3",
@@ -744,7 +758,7 @@
       "revision": 1
     },
     {
-      "name": "SEÇMELİ KISA FİLM_DBF 12",
+      "name": "SEÇMELİ KISA FİLM_DBF 12",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf12/radyotv.rar",
       "units": [
@@ -800,14 +814,14 @@
         {
           "theme": "Radyo Televizyon Yayıncılığında Yasal Düzenlemeler",
           "hours": "28",
-          "E": "Radyo ve televizyon yayıncılığı ile ilgili kanun ve yönetmelikler\nRadyo ve televizyon yayıncılığı izni ile ilgili yasal düzenlemeler\nRadyo ve televizyon yayınları ve yükümlülükleri ile ilgili yasal düzenlemeler\nRadyo Televizyon Üst Kurulu",
-          "D": "Radyo ve televizyon yayıncılığı ile ilgili kanun ve yönetmelikleri açıklar.\nRadyo ve televizyon yayıncılığı izni ile ilgili yasal düzenlemeleri açıklar.\nRadyo ve televizyon yayınları ve yükümlülükleri ile ilgili yasal düzenlemeleri açıklar.\nRadyo Televizyon Üst Kurulu’nun yapısı ve denetim görevini açıklar."
+          "E": "Radyo ve Televizyonların Kuruluş ve Yayın Hizmetleri Hakkında Kanunu\nRadyo ve televizyon yayınlarının esas ve usulleri hakkında yönetmeliği\nRadyo ve televizyon yayıncılığı izni verme yetkisinin açıklanmasını sağlar\nRadyo ve televizyonların kuruluşları ve yapılanmalarının açıklanmasını sağlar\nRadyo ve televizyon yayınları hakkında kanunda düzenlenen yükümlülüklerin\nRadyo ve televizyon yayınlarının esas ve usulleri hakkında yönetmelikte – Tütün Ürünlerinin Zararlarının Önlenmesi Ve\nRadyo Televizyon Üst Kurulu",
+          "D": "Radyo ve televizyon yayıncılığı ile ilgili kanun ve yönetmelikleri açıklar.\nRadyo ve televizyon yayıncılığı ile ilgili kanun ve yönetmelikleri açıklar.\nRadyo ve televizyon yayıncılığı izni ile ilgili yasal düzenlemeleri açıklar.\nRadyo ve televizyon yayıncılığı izni ile ilgili yasal düzenlemeleri açıklar.\nRadyo ve televizyon yayınları ve yükümlülükleri ile ilgili yasal düzenlemeleri açıklar.\nRadyo ve televizyon yayınları ve yükümlülükleri ile ilgili yasal düzenlemeleri açıklar.\nRadyo Televizyon Üst Kurulu’nun yapısı ve denetim görevini açıklar."
         },
         {
           "theme": "Sinema ve Video ile İlgili Yasal Düzenlemeler",
           "hours": "12",
-          "E": "Eser sahiplerinin telif hakları ile ilgili yasal düzenlemeler\nSinema filmleri ile ilgili yasal düzenlemeler",
-          "D": "Eser sahiplerinin telif hakları ile ilgili yasal düzenlemeleri açıklar.\nSinema filmleri ile ilgili yasal düzenlemeleri açıklar."
+          "E": "Eser sahiplerinin telif hakları ile ilgili yasal düzenlemeler\nSayılı Sinema Filmlerinin Değerlendirilmesi ve Sınıflandırılması ile\nYeni sinema kanunuyla getirilen değişikliklerin açıklanmasını sağlar",
+          "D": "Eser sahiplerinin telif hakları ile ilgili yasal düzenlemeleri açıklar.\nSinema filmleri ile ilgili yasal düzenlemeleri açıklar.\nSinema filmleri ile ilgili yasal düzenlemeleri açıklar."
         },
         {
           "theme": "İnternetle İlgili Yasal Düzenlemeler",
@@ -879,7 +893,7 @@
       "revision": 1
     },
     {
-      "name": "SEÇMELİ TELEVİZYONDA_PROGRAM_YAPIMI_DBF 12",
+      "name": "SEÇMELİ TELEVİZYONDA_PROGRAM_YAPIMI_DBF 12",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf12/radyotv.rar",
       "units": [

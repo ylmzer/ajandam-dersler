@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 1,
+  "version": 2,
   "area": "Çocuk Gelişimi ve Eğitimi",
   "courses": [
     {
@@ -11,27 +11,29 @@
         {
           "theme": "Gebelik Dönemi",
           "hours": "23",
-          "D": "Gebelik döneminin özelliklerini açıklayabilme",
-          "E": "Genital Sistem Döllenme Gebelik Süreci Normal Olmayan Gebelikler Gebelik Döneminde Karşılaşılan Şikâyet ve Hastalıklar Gebelik Döneminde Temizlik ve Bakım",
+          "D": "Gebelik döneminin özelliklerini açıklayabilme\nGebelik döneminin özelliklerini açıklayabilme\nGebelik döneminin özelliklerini açıklayabilme\nGebelik döneminin özelliklerini açıklayabilme\nGebelik döneminin özelliklerini açıklayabilme\nGebelik döneminin özelliklerini açıklayabilme\nGebelik döneminin özelliklerini açıklayabilme\nGebelik döneminin özelliklerini açıklayabilme\nGebelik döneminin özelliklerini açıklayabilme\nGebelik döneminin özelliklerini açıklayabilme\nGebelik döneminin özelliklerini açıklayabilme\nGebelik döneminin özelliklerini açıklayabilme",
+          "E": "Kadın Genital Sistemi\nErkek Genital Sistemi\nMenstrüasyon / Suni Döllenme\nDöllenme – Kısırlık Nedenleri\nAile Planlaması / Gebelik Belirtileri\nGebelikte Uygulanan Testler\nGebelik Muayeneleri\nNormal Olmayan Gebelikler – Dış Gebelik / Yalancı Gebelik\nNormal Olmayan Gebelikler – Çoğul Gebelik\nGebelikte Bakım – Gebelik Döneminde Temizlik / Gebelik Döneminde Beslenme\nGebelikte Bakım – Gebelik Döneminde Uyku ve Dinlenme\nGebelikte Bakım – Gebelik Döneminde Giysi Özellikleri",
           "steps": "Genital sistemde yer alan organlar ve bunların göreviyle ilgili eşleştirme kartları hazırlamak Bebeğin anne karnındaki gelişim sürecini araştırarak bu dönemleri görsellerle gösteren bir zaman çizelgesi hazırlamak",
           "skills": "SDB1.1",
-          "literacy": "OB1"
+          "literacy": "OB1",
+          "weights": "3,2,4,4,7,7,1,1,3,2,2,2"
         },
         {
           "theme": "Doğum ve Yenidoğan",
           "hours": "21",
-          "D": "Doğum sürecini açıklayabilme",
-          "E": "Doğum Süreci Normal Olmayan Doğumlar ve Doğum Müdahaleleri Yenidoğanın Özellikleri ve Bakımı",
+          "D": "Doğum sürecini açıklayabilme\nDoğum sürecini açıklayabilme\nDoğum sürecini açıklayabilme\nDoğum sürecini açıklayabilme\nDoğum sürecini açıklayabilme\nDoğum sürecini açıklayabilme\nDoğum sürecini açıklayabilme\nDoğum sürecini açıklayabilme\nDoğum sürecini açıklayabilme",
+          "E": "Doğum Süreci\nDoğuma Etki Eden Faktörler\nDoğum Eyleminin Belirtileri\nDoğum Evreleri\nDoğum Olayıyla İlgili Anormal Durumlar\nDoğum Müdahâleleri\nYenidoğana Uygulanan Testler\nYenidoğanın Özellikleri\nYenidoğan Bebeğin Bakımı",
           "steps": "Yapay zekâdan faydalanarak doğum evrelerini gösteren dijital afiş hazırlamak Verilen senaryolardaki doğum evresini, anormal durumları ve yapılması gereken müdahaleleri tespit edip rapor hazırlayarak sınıfta sunmak",
           "skills": "SDB2.2",
           "values": "D3.4",
-          "literacy": "OB1, OB2"
+          "literacy": "OB1, OB2",
+          "weights": "2,1,1,5,1,3,1,3,3"
         },
         {
           "theme": "Doğum Sonrası Dönem",
           "hours": "22",
-          "D": "Doğum sonrası dönem özelliklerini açıklayabilme",
-          "E": "Lohusalık Dönemi Emziklilik Dönemi",
+          "D": "Doğum sonrası dönem özelliklerini açıklayabilme\nDoğum sonrası dönem özelliklerini açıklayabilme\nDoğum sonrası dönem özelliklerini açıklayabilme\nDoğum sonrası dönem özelliklerini açıklayabilme\nDoğum sonrası dönem özelliklerini açıklayabilme\nDoğum sonrası dönem özelliklerini açıklayabilme",
+          "E": "Lohusalık Döneminde Kadında\nLohusalıkta Görülen Şikâyetler\nLohusalık Döneminde Bakım\nLohusalık Döneminde Uygulanabilecek\nEmziklilik Dönemi – Emzirmenin Faydaları\nEmziklilik Dönemi – Bebek Emzirilirken Dikkat Edilecek",
           "steps": "Lohusalık döneminin özellikleriyle ilgili dijital sunum hazırlamak Lohusalık ve emziklilik döneminde uygulanabilecek basit bedensel hareketleri çeşitli kaynaklardan araştırarak bu hareketleri içeren dijital bir sunum hazırlamak ve sunumdaki hareketleri sınıf arkadaşlarıyla birlikte uygulamak",
           "skills": "SDB2.2",
           "values": "D3.3, D3.4, D18.1",
@@ -40,8 +42,8 @@
         {
           "theme": "0-72 Ay Çocuklarında Beslenme Özellikleri",
           "hours": "24",
-          "D": "0-72 Ay çocuklarına yönelik beslenme planı hazırlayabilme",
-          "E": "Beslenmeyle İlgili Temel Konular Bebeklik Döneminde Beslenme Oyun Döneminde Beslenme Oyun Dönemi Çocuğuna Uygun Beslenme Planı",
+          "D": "0-72 Ay çocuklarına yönelik beslenme planı hazırlayabilme\n0-72 Ay çocuklarına yönelik beslenme planı hazırlayabilme\n0-72 Ay çocuklarına yönelik beslenme planı hazırlayabilme\n0-72 Ay çocuklarına yönelik beslenme planı hazırlayabilme\n0-72 Ay çocuklarına yönelik beslenme planı hazırlayabilme\n0-72 Ay çocuklarına yönelik beslenme planı hazırlayabilme\n0-72 Ay çocuklarına yönelik beslenme planı hazırlayabilme\n0-72 Ay çocuklarına yönelik beslenme planı hazırlayabilme\n0-72 Ay çocuklarına yönelik beslenme planı hazırlayabilme\n0-72 Ay çocuklarına yönelik beslenme planı hazırlayabilme\n0-72 Ay çocuklarına yönelik beslenme planı hazırlayabilme",
+          "E": "Beslenmeyle İlgili Temel Kavramlar\nBeslenme – Besin Ögeleri\nBeslenme – Besin Grupları\nBeslenmenin Temel İlkeleri\nBebeklik Döneminde Beslenme – Ek Gıdalar ve Ek Gıdalara Başlama\nBebeklik Dönemine Uygun Günlük\nOyun Döneminde Beslenme Özellikleri ve\nOyun Çocuğunun Beslenme Alışkanlıkları ve\nOyun Çocuğunun Beslenme\nOyun Çocuğu İçin Günlük Beslenme Planı\nOyun Dönemine Uygun Günlük",
           "steps": "Geri dönüşüme uygun materyalleri kullanarak oyun dönemi çocuğuna uygun temsilî besin tabağı hazırlamak Ev ortamında ek gıda hazırlama uygulaması yaparak video kaydı almak ve hazırlanan videoyu sınıfta sunmak Farklı ülkelerde ve ülkemizde çocuklardaki obezite nedenleri ile obeziteyi önleme çalışmalarını araştırarak karşılaştırma yapmak, elde edilen bilgiler doğrultusunda dijital bir sunum hazırlamak ve bu sunumu sınıfta sunmak",
           "skills": "SDB3.3",
           "values": "D3.3, D3.4, D13.1, D17.3",
@@ -50,8 +52,8 @@
         {
           "theme": "Çocuk Hastalıkları",
           "hours": "18",
-          "D": "Çocuk hastalıklarını açıklayabilme",
-          "E": "0-72 Ay Çocuklarında Sık Görülen Şikâyetler ve Hastalıklar 0-72 Ay Çocuklarında Aşılar",
+          "D": "Çocuk hastalıklarını açıklayabilme\nÇocuk hastalıklarını açıklayabilme\nÇocuk hastalıklarını açıklayabilme\nÇocuk hastalıklarını açıklayabilme\nÇocuk hastalıklarını açıklayabilme",
+          "E": "Beden Sağlığını Bozan ve Hastalığa\nÇocuklarda Sıklıkla Görülen Şikâyetler ve\nÇocuklarda Görülen Bulaşıcı Hastalıklar\n0-72 Ay Çocuklarında Aşılar – Bağışıklık\n0-72 Ay Çocuklarında Aşılar – Aşı Uygulamalarında Temel Prensipler",
           "steps": "Aşı kartı hazırlamak",
           "values": "D13.4",
           "literacy": "OB1"
@@ -74,40 +76,44 @@
         {
           "theme": "Müzik Etkinlikleri",
           "hours": "44",
-          "D": "Müzik etkinlikleri uygulayabilme",
-          "E": "Okul Öncesinde Kullanılan Müzik Etkinlikleri Müzik Etkinliklerinde Ritim Araçları Okul Öncesi Eğitimde Orff Metodu",
+          "D": "Müzik etkinlikleri uygulayabilme\nMüzik etkinlikleri uygulayabilme\nMüzik etkinlikleri uygulayabilme\nMüzik etkinlikleri uygulayabilme\nMüzik etkinlikleri uygulayabilme\nMüzik etkinlikleri uygulayabilme\nMüzik etkinlikleri uygulayabilme\nMüzik etkinlikleri uygulayabilme\nMüzik etkinlikleri uygulayabilme",
+          "E": "Müziğin Çocukların Gelişimi İçin Önemi\nMüzik Etkinlik Türleri\nRitim Araçları\nRitim Aracı Yapımı\nOrff Yöntemi ve Aşamaları\nOrff Yönteminin Temel İlkeleri\nOrff Çalgıları\nOrff Yöntemi Uygulanırken Kullanılan Etkinlikler\nOkul Öncesi Eğitimine Yönelik Orff Yöntemi Uygulamaları",
           "steps": "Sevgi, dostluk, yardımlaşma, temizlik, tasarruf gibi değerlere uygun yazdığı çocuk şarkısını ezgisiyle söylemek Geri dönüşüme uygun materyaller kullanılarak hazırladığı ritim aracı ile ritim çalışmaları yapmak",
           "skills": "SDB1.1, SDB2.2",
           "values": "D3.1, D3.2, D17.3, D18.1, D19.1",
-          "literacy": "OB1, OB2, OB4, OB9"
+          "literacy": "OB1, OB2, OB4, OB9",
+          "weights": "12,30,1,13,4,4,2,5,5"
         },
         {
           "theme": "Müzik Arşivi",
           "hours": "24",
-          "D": "Müzik türlerine uygun arşiv içeriği oluşturabilme",
-          "E": "Okul Öncesi Dönem Çocuklarına Uygun Müzik Türleri Okul Öncesi Dönem Çocuklarına Uygun Müzik Arşivi",
+          "D": "Müzik türlerine uygun arşiv içeriği oluşturabilme\nMüzik türlerine uygun arşiv içeriği oluşturabilme\nMüzik türlerine uygun arşiv içeriği oluşturabilme\nMüzik türlerine uygun arşiv içeriği oluşturabilme",
+          "E": "Çocuk Müziği Türleri\nOkul Öncesi Dönem Çocuklarına Uygun Müzik Türü Etkinlikleri\nMüzik Arşivi Oluşturulurken Başvurulabilecek Kaynaklar\nDijital Müzik Arşivi",
           "steps": "Okul öncesi dönem çocuklarına uygun müzik türleri örneklerini içeren dijital sunum hazırlamak Farklı kaynaklar ve yapay zekâdan faydalanarak seçilen müzik türlerini içeren dijital arşiv oluşturmak",
           "values": "D3.2, D3.4",
-          "literacy": "OB1, OB2, OB5, OB9"
+          "literacy": "OB1, OB2, OB5, OB9",
+          "weights": "11,8,2,2"
         },
         {
           "theme": "Drama Etkinlikleri",
           "hours": "48",
-          "D": "Okul öncesi eğitime uygun drama etkinlikleri uygulayabilme",
-          "E": "Drama Etkinlikleriyle İlgili Temel Konular Dramada Kullanılan Yöntem ve Teknikler",
+          "D": "Okul öncesi eğitime uygun drama etkinlikleri uygulayabilme\nOkul öncesi eğitime uygun drama etkinlikleri uygulayabilme\nOkul öncesi eğitime uygun drama etkinlikleri uygulayabilme\nOkul öncesi eğitime uygun drama etkinlikleri uygulayabilme\nOkul öncesi eğitime uygun drama etkinlikleri uygulayabilme",
+          "E": "Dramayla İlgili Temel Kavramlar\nDrama Türleri\nDramanın Çocukların Gelişimine Etkisi\nDrama Uygulama Aşamaları\nDrama Etkinliği Planlanırken Dikkat Edilmesi Gereken Noktalar",
           "steps": "Teknoloji bağımlılığı, akran zorbalığı, yeşil dönüşüm, tasarruf vb. konularla ilgili planladığı drama etkinliğini uygulamak",
           "skills": "SDB1.1, SDB2.1, SDB2.2",
-          "values": "D5.2, D17.3"
+          "values": "D5.2, D17.3",
+          "weights": "7,7,30,12,12"
         },
         {
           "theme": "Drama Etkinliklerinde Materyal ve Ortam",
           "hours": "28",
-          "D": "Okul öncesi eğitimde drama etkin- liklerine uygun materyal ve ortam hazırlayabilme",
-          "E": "Drama Etkinliklerinde Kullanılan Materyaller Drama Etkinliklerinde Ortam",
+          "D": "Okul öncesi eğitimde drama etkin- liklerine uygun materyal ve ortam hazırlayabilme\nOkul öncesi eğitimde drama etkin- liklerine uygun materyal ve ortam hazırlayabilme\nOkul öncesi eğitimde drama etkin- liklerine uygun materyal ve ortam hazırlayabilme\nOkul öncesi eğitimde drama etkin- liklerine uygun materyal ve ortam hazırlayabilme\nOkul öncesi eğitimde drama etkin- liklerine uygun materyal ve ortam hazırlayabilme\nOkul öncesi eğitimde drama etkin- liklerine uygun materyal ve ortam hazırlayabilme",
+          "E": "Yüz ve Vücut Boyama\nYüz ve Vücut Boyamada Kullanılan Materyaller\nOkul Öncesi Eğitimde Drama Etkinliklerinde Kullanılan Materyaller\nDrama Etkinlikleri İçin Materyal Hazırlanırken Dikkat Edilecek Noktalar\nDrama Etkinliklerinde Dekor ve Ortamın Önemi\nDrama Etkinliklerinde Ortam – Dekor Hazırlanırken Kullanılabilecek Materyaller",
           "steps": "Okul öncesi eğitimde drama etkinliklerine uygun yüz ve vücut boyama uygulaması yapmak Okul öncesi eğitimde drama etkinliklerine uygun maske hazırlamak Okul öncesi eğitimde drama etkinliklerine uygun aksesuar hazırlamak Okul öncesi eğitimde drama etkinliklerine uygun dekor hazırlamak",
           "skills": "SDB2.1, SDB2.2",
           "values": "D3.4, D17.3",
-          "literacy": "OB3, OB9"
+          "literacy": "OB3, OB9",
+          "weights": "1,12,8,4,2,2"
         }
       ],
       "hash": "ee957e2db5565a37f50414e4cc26c203981fa2368ba4698978e51fbf4d04be5d",
@@ -161,7 +167,7 @@
       "bookDate": "14.09.2026"
     },
     {
-      "name": "ERKEN ÇOCUKLUK VE ÖZEL EĞİTİMDE ÖZ BAKIM 10",
+      "name": "ERKEN ÇOCUKLUK VE ÖZEL EªÿTÿMDE ÖZ BAKIM 10",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf10/cocukgelisimi.rar",
       "units": [
@@ -195,20 +201,18 @@
       "grade": "10",
       "schoolType": "MTAL",
       "year": "2026-2027",
-      "revision": 1,
-      "book": "/upload/dersmateryali/pdf/ERKEN ÇOCUKLUK VE ÖZEL EĞİTİMDE ÖZ BAKIM 10 (Çocuk Gelişimi ve Eğitimi)(Çocuk Gelişimi ve Eğitimi).pdf",
-      "bookDate": "14.09.2026"
+      "revision": 1
     },
     {
-      "name": "ÇOCUK GELİŞİMİ 10",
+      "name": "ÇOCUK GELÿ₧ÿMÿ 10",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf10/cocukgelisimi.rar",
       "units": [
         {
           "theme": "Çocuk Gelişimine Giriş",
           "hours": "26",
-          "E": "Gelişimle ilgili temel kavramlar\nGelişim dönemleri\nGelişime etki eden faktörler",
-          "D": "Gelişimle ilgili temel kavramları ayırt eder.\nGelişim dönemlerini ayırt eder.\nGelişime etki eden faktörleri açıklar."
+          "E": "Gelişimle ilgili temel kavramlar – Çocuk gelişimini bilmenin önemi sebep sonuç ilişkisi kullanılarak\nGelişimle ilgili temel kavramlar – Gelişimle ilgili temel kavramlar\nGelişimle ilgili temel kavramlar – Gelişimin temel ilkeleri\nGelişim dönemleri\nGelişime etki eden faktörler",
+          "D": "Gelişimle ilgili temel kavramları ayırt eder.\nGelişimle ilgili temel kavramları ayırt eder.\nGelişimle ilgili temel kavramları ayırt eder.\nGelişim dönemlerini ayırt eder.\nGelişime etki eden faktörleri açıklar."
         },
         {
           "theme": "0-72 Ay Fiziksel Gelişim",
@@ -219,14 +223,14 @@
         {
           "theme": "0-72 Ay Motor Gelişim",
           "hours": "23",
-          "E": "0-72 ay çocuklarının motor gelişim özellikleri\n0-72 ay çocuklarının motor gelişimlerine yönelik etkinlikler",
-          "D": "0-72 ay çocukların motor gelişim özelliklerini açıklar.\n0-72 ay çocukların motor gelişimlerine yönelik etkinlikler hazırlar."
+          "E": "Motor gelişim tanımlanır, önemi\nMotor gelişim alanları\nMotor gelişim dönemleri\nAy çocuklarının motor gelişimini destekleyici materyaller ve özellikleri\nAy çocukların motor gelişimlerini desteklemeye yönelik etkinliklerin",
+          "D": "0-72 ay çocukların motor gelişim özelliklerini açıklar.\n0-72 ay çocukların motor gelişim özelliklerini açıklar.\n0-72 ay çocukların motor gelişim özelliklerini açıklar.\n0-72 ay çocukların motor gelişimlerine yönelik etkinlikler hazırlar.\n0-72 ay çocukların motor gelişimlerine yönelik etkinlikler hazırlar."
         },
         {
           "theme": "0-72 Ay Bilişsel Gelişim",
           "hours": "30",
-          "E": "0-72 ay çocuklarının bilişsel gelişim özellikleri\n0-72 ay çocuklarının bilişsel gelişimlerine yönelik etkinlikler",
-          "D": "0-72 ay çocukların bilişsel gelişim özelliklerini açıklar.\n0-72 ay çocukların bilişsel gelişimlerine yönelik etkinlikler hazırlar."
+          "E": "Bilişsel gelişimin tanımı, önemi\nBilişsel gelişimle ilgili temel kavramlar\nZekâ ve zekâyı belirleyen faktörler\nPiaget’ nin bilişsel gelişim kuramı ve dönemleri\nAy çocuklarının bilişsel gelişim özellikleri\nAy çocuklarının bilişsel gelişimini destekleyici materyaller ve özellikleri\nAy çocukların bilişsel gelişimlerini desteklemeye yönelik etkinliklerin",
+          "D": "0-72 ay çocukların bilişsel gelişim özelliklerini açıklar.\n0-72 ay çocukların bilişsel gelişim özelliklerini açıklar.\n0-72 ay çocukların bilişsel gelişim özelliklerini açıklar.\n0-72 ay çocukların bilişsel gelişim özelliklerini açıklar.\n0-72 ay çocukların bilişsel gelişim özelliklerini açıklar.\n0-72 ay çocukların bilişsel gelişimlerine yönelik etkinlikler hazırlar.\n0-72 ay çocukların bilişsel gelişimlerine yönelik etkinlikler hazırlar."
         },
         {
           "theme": "0-72 Ay Dil Gelişimi",
@@ -237,14 +241,14 @@
         {
           "theme": "0-72 Ay Sosyal ve Duygusal Gelişim",
           "hours": "23",
-          "E": "0-72 ay çocuklarının sosyal ve duygusal gelişim özellikleri\n0-72 ay çocuklarının sosyal ve duygusal gelişimlerine yönelik etkinlikler",
-          "D": "0-72 ay çocukların sosyal ve duygusal gelişim özelliklerini açıklar.\n0-72 ay çocukların sosyal ve duygusal gelişimlerine yönelik etkinlikler hazırlar."
+          "E": "Sosyal gelişimin tanımı ve önemi\nSosyal gelişimle ilgili temel kavramlar – Ay çocukların sosyalleşme özellikleri\nSosyal gelişim kuramları, Duygusal gelişimin tanımı ve önemi\nDuygusal gelişimle ilgili temel kavramlar – Ay çocuklarında görülen duygusal tepkiler\nAy çocuklarının sosyal duygusal gelişimini destekleyici materyaller ve\nAy çocukların sosyal duygusal gelişimlerini desteklemeye yönelik",
+          "D": "0-72 ay çocukların sosyal ve duygusal gelişim özelliklerini açıklar.\n0-72 ay çocukların sosyal ve duygusal gelişim özelliklerini açıklar.\n0-72 ay çocukların sosyal ve duygusal gelişim özelliklerini açıklar.\n0-72 ay çocukların sosyal ve duygusal gelişim özelliklerini açıklar.\n0-72 ay çocukların sosyal ve duygusal gelişimlerine yönelik etkinlikler hazırlar.\n0-72 ay çocukların sosyal ve duygusal gelişimlerine yönelik etkinlikler hazırlar."
         },
         {
           "theme": "0-72 Ay Cinsel ve Ahlak Gelişim",
           "hours": "32",
-          "E": "0-72 ay çocuklarının cinsel ve ahlak gelişim özellikleri\n0-72 ay çocuklarının cinsel ve ahlak gelişimlerine yönelik etkinlikler",
-          "D": "0-72 ay çocukların cinsel ve ahlak gelişim özelliklerini açıklar.\n0-72 ay çocukların cinsel ve ahlak gelişimlerine yönelik etkinlikler hazırlar."
+          "E": "Cinsel gelişimin tanımı ve cinsel eğitimin önemi\nCinsel gelişimle ile ilgili temel kavramlar\nAy çocukların cinsel gelişim dönemleri\nAhlak gelişiminin tanımı ve önemi\nAhlak gelişimiyle ilgili temel kavramlar – Ay çocukların ahlak gelişim dönemleri\nAy çocuklarının cinsel gelişimini destekleyici materyaller ve özellikleri\nAy çocukların cinsel gelişimlerini desteklemeye yönelik etkinliklerin",
+          "D": "0-72 ay çocukların cinsel ve ahlak gelişim özelliklerini açıklar.\n0-72 ay çocukların cinsel ve ahlak gelişim özelliklerini açıklar.\n0-72 ay çocukların cinsel ve ahlak gelişim özelliklerini açıklar.\n0-72 ay çocukların cinsel ve ahlak gelişim özelliklerini açıklar.\n0-72 ay çocukların cinsel ve ahlak gelişim özelliklerini açıklar.\n0-72 ay çocukların cinsel ve ahlak gelişimlerine yönelik etkinlikler hazırlar.\n0-72 ay çocukların cinsel ve ahlak gelişimlerine yönelik etkinlikler hazırlar."
         }
       ],
       "hash": "2f75b305cf3bbc6332717377fe812ba65aa2314a6d4b4b9b46f766ade71cb702",
@@ -252,12 +256,10 @@
       "grade": "10",
       "schoolType": "MTAL",
       "year": "2026-2027",
-      "revision": 1,
-      "book": "/upload/dersmateryali/pdf/OYUN VE OYUNCAK ATÖLYESİ 10 (Çocuk Gelişimi ve Eğitimi).pdf",
-      "bookDate": "14.09.2026"
+      "revision": 1
     },
     {
-      "name": "ERKEN ÇOCUKLUK VE ÖZEL EĞİTİMDE PROGRAM ATÖLYESİ 10",
+      "name": "ERKEN ÇOCUKLUK VE ÖZEL EªÿTÿMDE PROGRAM ATÖLYESÿ 10",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf10/cocukgelisimi.rar",
       "units": [
@@ -362,26 +364,26 @@
         {
           "theme": "Yoğurma maddeleri çalışmaları",
           "hours": "32",
-          "E": "Oyun hamuru\nFimo hamuru\nKâğıt hamuru\nŞeker hamuru",
-          "D": "Oyun hamuru yapar\nFimo hamuru yapar\nKâğıt hamuru yapar\nŞeker hamuru yapar"
+          "E": "Oyun hamuru – Oyun hamuru hazırlamada kullanılan araç gereçler ve oyun hamuru yapım\nOyun hamuru – Oyun hamuru hazırlatılarak oyun hamurundan figür oluşturmaları sağlanır\nFimo hamuru – Fimo hamuru hazırlamada kullanılan araç gereçler ve fimo hamuru yapım\nFimo hamuru – Fimo hamuru hazırlatılarak fimo hamurundan figür oluşturmaları sağlanır\nKâğıt hamuru – Kâğıt hamuru hazırlamada kullanılan araç gereçler ve kâğıt hamuru yapım\nKâğıt hamuru – Kâğıt hamuru hazırlatılarak kâğıt hamurundan figür oluşturmaları sağlanır\nŞeker hamuru – Şeker hamuru hazırlamada kullanılan araç gereçler ve şeker hamuru yapım\nŞeker hamuru – Şeker hamuru hazırlatılarak şeker hamurundan figür oluşturmaları sağlanır",
+          "D": "Oyun hamuru yapar\nOyun hamuru yapar\nFimo hamuru yapar\nFimo hamuru yapar\nKâğıt hamuru yapar\nKâğıt hamuru yapar\nŞeker hamuru yapar\nŞeker hamuru yapar"
         },
         {
           "theme": "Boya çalışmaları",
           "hours": "36",
-          "E": "Kazıma tekniği\nEbru çalışması\nTaş boyama",
-          "D": "Pastel boya kazıma tekniği ile etkinlik yapar\nÖzgün ebru çalışması yapar\nYaratıcı taş boyama çalışması yapar"
+          "E": "Kazıma tekniği – Pastel boya kazıma tekniği ve pastel boya kazıma tekniğinde kullanılan\nKazıma tekniği – Pastel boya kazıma tekniği örnekleri sunulur\nKazıma tekniği – Pastel boya kazıma tekniği ile resim çalışması yapılması sağlanır\nEbru çalışması – Çocuklara yönelik ebru tekniği ve ebru tekniğinde kullanılan araç gereçler\nEbru çalışması – Ebru tekniği örnekleri sunulur\nEbru çalışması – Ebru tekniği ile özgün resim çalışmaları yapılması sağlanır\nTaş boyama – Taş boyama çalışması ve taş boyamada kullanılan araç gereçler\nTaş boyama – Taş boyama örnekleri\nTaş boyama – Taş boyama tekniği ile yaratıcı figürler oluşturulması sağlanır",
+          "D": "Pastel boya kazıma tekniği ile etkinlik yapar\nPastel boya kazıma tekniği ile etkinlik yapar\nPastel boya kazıma tekniği ile etkinlik yapar\nÖzgün ebru çalışması yapar\nÖzgün ebru çalışması yapar\nÖzgün ebru çalışması yapar\nYaratıcı taş boyama çalışması yapar\nYaratıcı taş boyama çalışması yapar\nYaratıcı taş boyama çalışması yapar"
         },
         {
           "theme": "Kâğıt işleri",
           "hours": "44",
-          "E": "Kâğıt örme\nKâğıt süsleme\nQuilling (Kâğıt sarma)\nOrigami (Kâğıt katlama)",
-          "D": "Çeşitli kağıtlar kullanarak örme çalışması yapar\nÖzel günler için kâğıt süslemeleri yapar\nKâğıt sarma tekniği ile etkinlik yapar\nKâğıt katlama tekniği ile etkinlikler yapar"
+          "E": "Kâğıt örme – Kâğıt örme tekniği\nKâğıt örme – Kâğıt örme tekniği örnekleri sunulur\nKâğıt örme – Kâğıt örme çalışmaları yapılması sağlanır\nKâğıt süsleme – Kâğıt kullanarak yapılan süsleme çeşitleri\nKâğıt süsleme – Kâğıt kullanılarak yapılan süslemelere örnekler sunulur\nKâğıt süsleme – Kâğıt kullanarak süsleme materyali yapılması sağlanır\nQuilling (Kâğıt sarma) – Kâğıt sarma tekniği ve kâğıt sarma tekniğinde kullanılan araç gereçler\nQuilling (Kâğıt sarma) – Kâğıt sarma örnekleri sunulur\nQuilling (Kâğıt sarma) – Kâğıt sarma çalışmaları yaptırılır\nOrigami (Kâğıt katlama) – Kâğıt katlama tekniği\nOrigami (Kâğıt katlama) – Kâğıt katlama tekniği örnekleri sunulur\nOrigami (Kâğıt katlama) – Kâğıt katlama çalışmaları yapılması sağlanır",
+          "D": "Çeşitli kağıtlar kullanarak örme çalışması yapar\nÇeşitli kağıtlar kullanarak örme çalışması yapar\nÇeşitli kağıtlar kullanarak örme çalışması yapar\nÖzel günler için kâğıt süslemeleri yapar\nÖzel günler için kâğıt süslemeleri yapar\nÖzel günler için kâğıt süslemeleri yapar\nKâğıt sarma tekniği ile etkinlik yapar\nKâğıt sarma tekniği ile etkinlik yapar\nKâğıt sarma tekniği ile etkinlik yapar\nKâğıt katlama tekniği ile etkinlikler yapar\nKâğıt katlama tekniği ile etkinlikler yapar\nKâğıt katlama tekniği ile etkinlikler yapar"
         },
         {
           "theme": "Kolaj çalışmaları",
           "hours": "32",
-          "E": "Yaratıcı kolaj çalışmaları\nYaratıcı artık materyal çalışmaları",
-          "D": "Artık materyallerin yaratıcı kullanımını planlar\nArtık materyal kullanarak yaratıcı çalışmalar yapar"
+          "E": "Yaratıcı kolaj çalışmaları – Kolaj çalışmaları tanıtılır\nYaratıcı kolaj çalışmaları – Geri dönüşüm çalışmaları\nYaratıcı kolaj çalışmaları – Artık materyal kullanım örnekleri sunulur\nYaratıcı artık materyal çalışmaları",
+          "D": "Artık materyallerin yaratıcı kullanımını planlar\nArtık materyallerin yaratıcı kullanımını planlar\nArtık materyallerin yaratıcı kullanımını planlar\nArtık materyal kullanarak yaratıcı çalışmalar yapar"
         }
       ],
       "hash": "b7d44d8dd0b9dc309aa1f4c45f3c2521015ef6dfd8c65dfe9456cf37ba798d64",
@@ -417,7 +419,7 @@
       "revision": 1
     },
     {
-      "name": "SOSYAL DESTEK HİZMETLERİ 10",
+      "name": "SOSYAL DESTEK HÿZMETLERÿ 10",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf10/cocukgelisimi.rar",
       "units": [
@@ -451,44 +453,42 @@
       "grade": "10",
       "schoolType": "MTAL",
       "year": "2026-2027",
-      "revision": 1,
-      "book": "/upload/dersmateryali/pdf/ATÖLYE UYGULAMALARI 10 (SOSYAL DESTEK HİZMETLERİ) (Aile ve Tüketici Hizmetleri).pdf",
-      "bookDate": "14.09.2026"
+      "revision": 1
     },
     {
-      "name": "ÇOCUK AKTİVİTELERİ 10",
+      "name": "ÇOCUK AKTÿVÿTELERÿ 10",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf10/cocukgelisimi.rar",
       "units": [
         {
           "theme": "Yüz ve Vücut Boyama Aktiviteleri",
           "hours": "24",
-          "E": "Yüz ve Vücut Boyama Hazırlığı\nYüz ve Vücut Boyama Uygulaması",
-          "D": "Tekniğine ve iĢ sağlığı ve güvenliği kurallarına uygun olarak yüz ve vücut boyama hazırlığı yapar.\nTekniğine ve iĢ sağlığı ve güvenliği kurallarına uygun olarak yüz ve vücut boyama uygulaması yapar."
+          "E": "Yüz ve Vücut Boyama Hazırlığı – Yüz ve vücut boyama figürleri listeletilir\nYüz ve Vücut Boyama Hazırlığı – Figürler seçtirilir\nYüz ve Vücut Boyama Hazırlığı – Seçilen figürlere uygun malzemeler ve çalışma alanı belirletilir\nYüz ve Vücut Boyama Uygulaması – Seçilen figürlerin malzemeleri ve çalışma ortamı hazırlatılır\nYüz ve Vücut Boyama Uygulaması – Yüz ve vücut boyama uygulaması yaptırılır",
+          "D": "Tekniğine ve iĢ sağlığı ve güvenliği kurallarına uygun olarak yüz ve vücut boyama hazırlığı yapar.\nTekniğine ve iĢ sağlığı ve güvenliği kurallarına uygun olarak yüz ve vücut boyama hazırlığı yapar.\nTekniğine ve iĢ sağlığı ve güvenliği kurallarına uygun olarak yüz ve vücut boyama hazırlığı yapar.\nTekniğine ve iĢ sağlığı ve güvenliği kurallarına uygun olarak yüz ve vücut boyama uygulaması yapar.\nTekniğine ve iĢ sağlığı ve güvenliği kurallarına uygun olarak yüz ve vücut boyama uygulaması yapar."
         },
         {
           "theme": "Çocuk Oyunları",
           "hours": "28",
-          "E": "Çocuk Oyun Aktivitesi Uygulaması\nTürkiye’deki Geleneksel Çocuk Oyun Aktivitesi Uygulaması",
-          "D": "Standartlara ve iĢ sağlığı ve güvenliği kurallarına uygun olarak çocuk oyun aktivitesini uygular.\nStandartlara ve iĢ sağlığı ve güvenliği kurallarına uygun olarak Türkiye’deki geleneksel çocuk oyun aktivitesini uygular."
+          "E": "Çocuk Oyun Aktivitesi Uygulaması – Çocuk oyun aktivitelerinde dikkat edilecek noktalar listeletilir\nÇocuk Oyun Aktivitesi Uygulaması – Çocuk oyunları listeletilir\nÇocuk Oyun Aktivitesi Uygulaması – Çocuk oyunu seçtirilir\nÇocuk Oyun Aktivitesi Uygulaması – Oyun malzemelerini hazırlar ve güvenlik önlemleri aldırılır\nÇocuk Oyun Aktivitesi Uygulaması – Çocuk oyun aktivitesi uygulatılır\nGeleneksel çocuk oyun aktivitelerinde dikkat edilecek noktalar listeletilir\nGeleneksel çocuk oyunları listeletilir\nÇocuk oyununu seçtirilir\nOyun malzemelerini hazırlar ve güvenlik önlemlerini aldırılır\nGeleneksel çocuk oyun aktivitesini uygulatılır",
+          "D": "Standartlara ve iĢ sağlığı ve güvenliği kurallarına uygun olarak çocuk oyun aktivitesini uygular.\nStandartlara ve iĢ sağlığı ve güvenliği kurallarına uygun olarak çocuk oyun aktivitesini uygular.\nStandartlara ve iĢ sağlığı ve güvenliği kurallarına uygun olarak çocuk oyun aktivitesini uygular.\nStandartlara ve iĢ sağlığı ve güvenliği kurallarına uygun olarak çocuk oyun aktivitesini uygular.\nStandartlara ve iĢ sağlığı ve güvenliği kurallarına uygun olarak çocuk oyun aktivitesini uygular.\nStandartlara ve iĢ sağlığı ve güvenliği kurallarına uygun olarak Türkiye’deki geleneksel çocuk oyun aktivitesini uygular.\nStandartlara ve iĢ sağlığı ve güvenliği kurallarına uygun olarak Türkiye’deki geleneksel çocuk oyun aktivitesini uygular.\nStandartlara ve iĢ sağlığı ve güvenliği kurallarına uygun olarak Türkiye’deki geleneksel çocuk oyun aktivitesini uygular.\nStandartlara ve iĢ sağlığı ve güvenliği kurallarına uygun olarak Türkiye’deki geleneksel çocuk oyun aktivitesini uygular.\nStandartlara ve iĢ sağlığı ve güvenliği kurallarına uygun olarak Türkiye’deki geleneksel çocuk oyun aktivitesini uygular."
         },
         {
           "theme": "Resim ve El ĠĢi Etkinlikleri",
           "hours": "32",
-          "E": "Çocuklara Yönelik Resim ve El ĠĢi Etkinliği Hazırlığı\nÇocuklara Yönelik Resim ve El ĠĢi Etkinliği Uygulaması",
-          "D": "Standartlara ve iĢ sağlığı ve güvenliği kurallarına uygun olarak çocuklara yönelik resim ve el iĢi etkinliği hazırlığı yapar.\nStandartlara ve iĢ sağlığı ve güvenliği kurallarına uygun olarak çocuklara yönelik resim ve el iĢi etkinliği uygulaması yapar."
+          "E": "Boya çalışmaları, kağıt işleri, kolaj uygulamaları ve yoğurma çalışmaları\nEtkinliği seçtirilir\nEtkinlik malzemelerini, çalışma alanını ve güvenlik önlemleri belirletilir\nUygulama sırasında dikkat edilecek unsurlar açıklatılır\nSeçilen etkinliğin malzemeleri ve çalışma ortamı hazırlatılır\nGüvenlik önlemleri aldırılır\nEtkinlik uygulatılır",
+          "D": "Standartlara ve iĢ sağlığı ve güvenliği kurallarına uygun olarak çocuklara yönelik resim ve el iĢi etkinliği hazırlığı yapar.\nStandartlara ve iĢ sağlığı ve güvenliği kurallarına uygun olarak çocuklara yönelik resim ve el iĢi etkinliği hazırlığı yapar.\nStandartlara ve iĢ sağlığı ve güvenliği kurallarına uygun olarak çocuklara yönelik resim ve el iĢi etkinliği hazırlığı yapar.\nStandartlara ve iĢ sağlığı ve güvenliği kurallarına uygun olarak çocuklara yönelik resim ve el iĢi etkinliği hazırlığı yapar.\nStandartlara ve iĢ sağlığı ve güvenliği kurallarına uygun olarak çocuklara yönelik resim ve el iĢi etkinliği uygulaması yapar.\nStandartlara ve iĢ sağlığı ve güvenliği kurallarına uygun olarak çocuklara yönelik resim ve el iĢi etkinliği uygulaması yapar.\nStandartlara ve iĢ sağlığı ve güvenliği kurallarına uygun olarak çocuklara yönelik resim ve el iĢi etkinliği uygulaması yapar."
         },
         {
           "theme": "Müzik ve Dans Aktiviteleri",
           "hours": "24",
-          "E": "Çocuklara yönelik müzik aktiviteleri\nÇocuklara yönelik dans aktiviteleri",
-          "D": "Çocuklara yönelik müzik aktivitesi uygular.\nÇocuklara yönelik dans aktivitesi uygular."
+          "E": "Çocuklara yönelik müzik aktivitelerini (şarkı söyleme, müzikli öykü, müzik\nMüzik aktivitesini seçtirilir\nAktivite malzemeleri ve alan hazırlatılır\nÇocuklara yönelik müzik aktivitesi uygulatılır\nÇocuklara yönelik dans aktivitelerini (mini disko, koreografi vb.)\nDans aktivitesini seçtirilir\nAktivite malzemeleri ve alan hazırlatılır\nÇocuklara yönelik dans aktivitesi uygulatılır",
+          "D": "Çocuklara yönelik müzik aktivitesi uygular.\nÇocuklara yönelik müzik aktivitesi uygular.\nÇocuklara yönelik müzik aktivitesi uygular.\nÇocuklara yönelik müzik aktivitesi uygular.\nÇocuklara yönelik dans aktivitesi uygular.\nÇocuklara yönelik dans aktivitesi uygular.\nÇocuklara yönelik dans aktivitesi uygular.\nÇocuklara yönelik dans aktivitesi uygular."
         },
         {
           "theme": "Sahne Aktiviteleri",
           "hours": "36",
-          "E": "Çocuklara yönelik dramatik aktiviteler\nÇocuklara yönelik yarıĢma aktiviteleri\nÇocuklara yönelik özel yetenek gösterileri",
-          "D": "ĠĢ sağlığı ve kurallarına ve tekniğine uygun olarak çocuklara yönelik dramatik aktivite yapar.\nĠĢ sağlığı ve kurallarına ve tekniğine uygun olarak çocuklara yönelik yarıĢma aktiviteleri yapar.\nĠĢ sağlığı ve kurallarına ve tekniğine uygun olarak çocuklara özel yetenek gösterileri yapar."
+          "E": "Çocuklara yönelik dramatik aktiviteleri listeletilir\nDramatik aktiviteyi seçtirilir\nAktivite malzemelerini, çalışma alanını ve güvenlik önlemleri belirletilir\nProva aldırılır, Dramatik aktivite uygulatılır\nYarışma aktiviteleri listeletilir\nHedef kitleye uygun şekilde aktivite seçtirilir\nAktivite malzemeleri, kuralları çalışma alanı ve güvenlik önlemleri\nAktivite uygulatılır\nÖzel yetenek gösterileri (sihirbazlık, akrobasi, jonglör, standup vb.)\nHedef kitleye uygun şekilde gösteri seçtirilir\nGösteri malzemeleri, çalışma alanı ve güvenlik önlemleri belirletilir ve\nÖzel yetenek gösterisi uygulatılır",
+          "D": "ĠĢ sağlığı ve kurallarına ve tekniğine uygun olarak çocuklara yönelik dramatik aktivite yapar.\nĠĢ sağlığı ve kurallarına ve tekniğine uygun olarak çocuklara yönelik dramatik aktivite yapar.\nĠĢ sağlığı ve kurallarına ve tekniğine uygun olarak çocuklara yönelik dramatik aktivite yapar.\nĠĢ sağlığı ve kurallarına ve tekniğine uygun olarak çocuklara yönelik dramatik aktivite yapar.\nĠĢ sağlığı ve kurallarına ve tekniğine uygun olarak çocuklara yönelik yarıĢma aktiviteleri yapar.\nĠĢ sağlığı ve kurallarına ve tekniğine uygun olarak çocuklara yönelik yarıĢma aktiviteleri yapar.\nĠĢ sağlığı ve kurallarına ve tekniğine uygun olarak çocuklara yönelik yarıĢma aktiviteleri yapar.\nĠĢ sağlığı ve kurallarına ve tekniğine uygun olarak çocuklara yönelik yarıĢma aktiviteleri yapar.\nĠĢ sağlığı ve kurallarına ve tekniğine uygun olarak çocuklara özel yetenek gösterileri yapar.\nĠĢ sağlığı ve kurallarına ve tekniğine uygun olarak çocuklara özel yetenek gösterileri yapar.\nĠĢ sağlığı ve kurallarına ve tekniğine uygun olarak çocuklara özel yetenek gösterileri yapar.\nĠĢ sağlığı ve kurallarına ve tekniğine uygun olarak çocuklara özel yetenek gösterileri yapar."
         }
       ],
       "hash": "e6666ca244520c300aed24537cb8357ccacda1b918a03b967b8bce01a94d4961",
@@ -499,7 +499,7 @@
       "revision": 1
     },
     {
-      "name": "ÇOCUK EDEBİYATI VE MASAL ANLATIMI 10",
+      "name": "ÇOCUK EDEBÿYATI VE MASAL ANLATIMI 10",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf10/cocukgelisimi.rar",
       "units": [
@@ -524,7 +524,7 @@
       "revision": 1
     },
     {
-      "name": "ÇOCUKLARA İLK YARDIM 10",
+      "name": "ÇOCUKLARA ÿLK YARDIM 10",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf10/cocukgelisimi.rar",
       "units": [
@@ -537,8 +537,8 @@
         {
           "theme": "Birinci Değerlendirme / İkinci Değerlendirme",
           "hours": "24",
-          "E": "İnsan Vücudunun Yapısı Ve İşleyişi\nYaşam Bulguları\nHasta Veya Yaralının Birinci Değerlendirmesi\nİkinci Değerlendirme",
-          "D": "İnsan vücudunun yapısı ve işleyişini açıklar.\nYaşam bulgularını açıklar.\nHasta veya yaralının birinci değerlendirmesini açıklar.\nHasta veya yaralının ikinci değerlendirmesini açıklar."
+          "E": "İnsan Vücudunun Yapısı Ve İşleyişi\nYaşam Bulguları\nİlk yardımdaki birinci değerlendirmenin amacı\nBilincin değerlendirilmesi, hava yolu açıklığının sağlanması, solunumun – Maket üzerinde birinci değerlendirme aşamaları\nİkinci Değerlendirme – İkinci değerlendirme aşamaları olan görüşerek bilgi edinme, baş ve boyun\nİkinci değerlendirmede dikkat edilmesi gereken noktalar – Hasta veya yaralının ikinci değerlendirmesi maket üzerinde",
+          "D": "İnsan vücudunun yapısı ve işleyişini açıklar.\nYaşam bulgularını açıklar.\nHasta veya yaralının birinci değerlendirmesini açıklar.\nHasta veya yaralının birinci değerlendirmesini açıklar.\nHasta veya yaralının ikinci değerlendirmesini açıklar.\nHasta veya yaralının ikinci değerlendirmesini açıklar."
         },
         {
           "theme": "Bebeklerde Ve Çocuklarda Temel Yaşam Desteği",
@@ -555,7 +555,7 @@
       "revision": 1
     },
     {
-      "name": "YETERSİZLİK TÜRLERİ VE KAYNAŞTIRMA EĞİTİMİ 10",
+      "name": "YETERSÿZLÿK TÜRLERÿ VE KAYNA₧TIRMA EªÿTÿMÿ 10",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf10/cocukgelisimi.rar",
       "units": [
@@ -568,50 +568,50 @@
         {
           "theme": "Görme Yetersizliği",
           "hours": "30",
-          "E": "Görme yetersizliği\nGörme yetersizliği olan bireylerin eğitimleri\nGörme yetersizliği olan çocukların özellikleri\nGörme yetersizliği olan 0-72 ay çocuklarının kaynaştırma eğitimini destekleyen materyaller",
-          "D": "Görme yetersizliğini açıklar.\nGörme yetersizliği olan bireylerin eğitimlerini açıklar.\nGörme yetersizliği olan çocukların özelliklerini açıklar.\nGörme yetersizliği olan 0-72 ay çocukların kaynaştırma eğitimini destekleyen araç gereç yapar."
+          "E": "Görme yetersizliği – Gözün anatomisi ve işleyişi, Görme duyusunun özellikleri\nGörme yetersizliği – Görme yetersizliğinin tanımı ve sınıflandırılması – Görme yetersizliğini önleme yolları\nGörme yetersizliği olan bireylerin eğitimleri\nGörme yetersizliği olan bireylerin eğitimlerinde kullanılan materyaller\nGörme yetersizliği olan çocukların gelişimsel özellikleri\nGörme problemini fark edebilmede dikkat edilmesi gereken noktalar\nGörme yetersizliği olan çocuklarda kaynaştırma eğitiminin önemi – Çocuklara uygun eğitim ortamlarının niteliği\nKaynaştırma eğitiminde görme yetersizliği olan çocukların özelliklerine – Kaynaştırma eğitimi alan görme yetersizliği",
+          "D": "Görme yetersizliğini açıklar.\nGörme yetersizliğini açıklar.\nGörme yetersizliği olan bireylerin eğitimlerini açıklar.\nGörme yetersizliği olan bireylerin eğitimlerini açıklar.\nGörme yetersizliği olan çocukların özelliklerini açıklar.\nGörme yetersizliği olan çocukların özelliklerini açıklar.\nGörme yetersizliği olan 0-72 ay çocukların kaynaştırma eğitimini destekleyen araç gereç yapar.\nGörme yetersizliği olan 0-72 ay çocukların kaynaştırma eğitimini destekleyen araç gereç yapar."
         },
         {
           "theme": "İşitme Yetersizliği",
           "hours": "24",
-          "E": "İşitme yetersizliği\nİşitme yetersizliği olan bireylerin eğitimleri\nİşitme yetersizliği olan çocukların özellikleri\nİşitme yetersizliği olan 0-72 ay çocuklarının kaynaştırma eğitimini destekleyen materyaller",
-          "D": "İşitme yetersizliğini açıklar.\nİşitme yetersizliği olan bireylerin eğitimlerini açıklar.\nİşitme yetersizliği olan çocukların özelliklerini açıklar.\nİşitme yetersizliği olan 0-72 ay çocukları için kaynaştırma eğitimini destekleyen araç gereç yapar."
+          "E": "İşitme yetersizliği – İşitme duyusu – İşitme duyusunun özellikleri\nİşitme yetersizliği – İşitme yetersizliğinin tanımı ve sınıflandırılması – İşitme yetersizliğini önleme yolları\nİşitme yetersizliği olan bireylerin eğitimleri\nİşitme yetersizliği olan bireylerin eğitimlerinde kullanılan materyaller\nİşitme yetersizliği olan çocukların gelişimsel özellikleri\nİşitme problemini fark edebilmede dikkat edilmesi gereken noktalar\nİşitme yetersizliği olan çocuklarda kaynaştırma eğitiminin önemi – Kaynaştırma eğitiminde işitme yetersizliği olan ço\nKaynaştırma eğitiminde işitme yetersizliği olan çocukların özelliklerine – Kaynaştırma eğitimi alan işitme yetersizli",
+          "D": "İşitme yetersizliğini açıklar.\nİşitme yetersizliğini açıklar.\nİşitme yetersizliği olan bireylerin eğitimlerini açıklar.\nİşitme yetersizliği olan bireylerin eğitimlerini açıklar.\nİşitme yetersizliği olan çocukların özelliklerini açıklar.\nİşitme yetersizliği olan çocukların özelliklerini açıklar.\nİşitme yetersizliği olan 0-72 ay çocukları için kaynaştırma eğitimini destekleyen araç gereç yapar.\nİşitme yetersizliği olan 0-72 ay çocukları için kaynaştırma eğitimini destekleyen araç gereç yapar."
         },
         {
           "theme": "Dil ve Konuşma Bozuklukları",
           "hours": "24",
-          "E": "Dil ve konuşma bozuklukları\nDil ve konuşma bozuklukları olan bireylerin eğitimleri\nDil ve konuşma bozukluğu olan çocukların özellikleri\nDil ve konuşma bozukluğu olan 0-72 aylık çocukların kaynaştırma eğitimini destekleyen materyaller",
-          "D": "Dil ve konuşma bozukluklarını açıklar.\nDil ve konuşma bozuklukları olan bireylerin eğitimini açıklar.\nDil ve konuşma bozukluğu olan çocukların özelliklerini açıklar.\nDil, konuşma bozuklukları olan 0-72 ay çocukları için kaynaştırma eğitimini destekleyen araç gereç yapar."
+          "E": "Dil ve konuşma bozuklukları – Dil ve konuşma bozukluklarıyla ilgili temel kavramlar – Dilin kazanım evreleri\nDil ve konuşma bozukluklarının sınıflandırması – Dil ve konuşma bozukluğuna neden olan etmenler ve önleme yolları\nDil ve konuşma bozuklukları olan bireylerin eğitimleri\nDil ve konuşma bozuklukları olan bireylerin eğitimlerinde kullanılan\nDil ve konuşma bozukluğu olan çocukların gelişimsel özellikleri\nDil ve konuşma bozukluğunu fark edebilmede dikkat edilmesi gereken noktalar\nDil ve konuşma bozukluğu olan çocuklar için kaynaştırma eğitiminin önemi – Kaynaştırma eğitimi alan dil ve konuşma bo\nKaynaştırma eğitimi alan dil ve konuşma bozukluğu olan çocuklar için – Kaynaştırma eğitimi alan Dil ve konuşma bozukl",
+          "D": "Dil ve konuşma bozukluklarını açıklar.\nDil ve konuşma bozukluklarını açıklar.\nDil ve konuşma bozuklukları olan bireylerin eğitimini açıklar.\nDil ve konuşma bozuklukları olan bireylerin eğitimini açıklar.\nDil ve konuşma bozukluğu olan çocukların özelliklerini açıklar.\nDil ve konuşma bozukluğu olan çocukların özelliklerini açıklar.\nDil, konuşma bozuklukları olan 0-72 ay çocukları için kaynaştırma eğitimini destekleyen araç gereç yapar.\nDil, konuşma bozuklukları olan 0-72 ay çocukları için kaynaştırma eğitimini destekleyen araç gereç yapar."
         },
         {
           "theme": "Zihinsel Yetersizlikle r",
           "hours": "30",
-          "E": "Zihinsel yetersizlik\nZihinsel yetersizliği olan bireylerin eğitimleri\nZihinsel yetersizliği olan çocukların özellikleri\nZihinsel yetersizliği olan 0-72 aylık çocukların kaynaştırma eğitimini destekleyen materyaller",
-          "D": "Zihinsel yetersizliği açıklar.\nZihinsel yetersizliği olan bireylerin eğitimlerini açıklar.\nZihinsel yetersizliği olan çocukların özelliklerini açıklar.\nZihinsel yetersizliği olan 0-72 ay çocukları için kaynaştırma eğitimini destekleyen araç gereç yapar."
+          "E": "Zihinsel yetersizlik – Zihinsel gelişimle ilgili temel kavramlar – Zekânın tanımı ve özellikleri\nZihinsel yetersizlik – Zihinsel yetersizlik tanımlanır ve sınıflandırılması – Zihinsel yetersizliği önleme yolları\nZihinsel yetersizliği olan bireylere yönelik eğitim ortamları ve\nZihinsel yetersizliği olan bireylerin eğitiminde kullanılan yöntem ve – Zihinsel yetersizliği olan bireylerin eğitiml\nZihinsel yetersizliği olan çocukların gelişimsel özellikleri\nZihinsel yetersizliği fark edebilmede dikkat edilmesi gereken noktalar\nZihinsel yetersizliği olan çocuklar için kaynaştırma eğitiminin önemi – Açıklanır\nKaynaştırma eğitimi alan zihinsel yetersizliği olan çocukların – Kaynaştırma eğitimi alan zihinsel yetersizliği olan",
+          "D": "Zihinsel yetersizliği açıklar.\nZihinsel yetersizliği açıklar.\nZihinsel yetersizliği olan bireylerin eğitimlerini açıklar.\nZihinsel yetersizliği olan bireylerin eğitimlerini açıklar.\nZihinsel yetersizliği olan çocukların özelliklerini açıklar.\nZihinsel yetersizliği olan çocukların özelliklerini açıklar.\nZihinsel yetersizliği olan 0-72 ay çocukları için kaynaştırma eğitimini destekleyen araç gereç yapar.\nZihinsel yetersizliği olan 0-72 ay çocukları için kaynaştırma eğitimini destekleyen araç gereç yapar."
         },
         {
           "theme": "Ortopedik Yetersizlik ve Süreğen Hastalıklar",
           "hours": "24",
-          "E": "Ortopedik yetersizlik ve süreğen hastalıklar\nOrtopedik yetersizliği ve süreğen hastalığı olan bireylerin eğitimleri\nOrtopedik yetersizliği ve süreğen hastalığı olan çocukların özellikleri\nOrtopedik yetersizliği ve süreğen hastalığı olan0-72 ay çocuklarının kaynaştırma eğitimini destekleyen materyaller",
-          "D": "Ortopedik yetersizlik ve süreğen hastalıkları açıklar.\nOrtopedik yetersizliği ve süreğen hastalığı olan bireylerin eğitimlerini açıklar.\nOrtopedik yetersizliği ve süreğen hastalığı olan çocukların gelişimsel özelliklerini açıklar.\nOrtopedik yetersizliği, süreğen hastalığı olan 0-72 ay çocukları için kaynaştırma eğitimini destekleyen araç gereç yapar."
+          "E": "Sinir ve kas sistemi özellikleri – Ortopedik yetersizlik ve süreğen hastalıkların sınıflandırması\nBedensel yetersizliğe ve süreğen hastalıklara neden olan etmenler – “Cerabral palsy , Epilepsi, Çocuk felci, spina bi\nOrtopedik yetersizliği ve süreğen hastalığı olan bireylerin eğitimleri\nOrtopedik yetersizliği ve süreğen hastalığı olan bireylerin eğitimlerinde\nOrtopedik yetersizlik ve süreğen hastalığı olan bireylerin gelişimsel\nOrtopedik yetersizliği ve süreğen hastalıkları fark edebilmede dikkat\nOrtopedik yetersizliği ve süreğen hastalıkları olan çocuklar için\nKaynaştırma eğitimi alan bedensel ve süreğen hastalığı olan çocuklara – Kaynaştırma eğitimi alan bedensel yetersizliğ",
+          "D": "Ortopedik yetersizlik ve süreğen hastalıkları açıklar.\nOrtopedik yetersizlik ve süreğen hastalıkları açıklar.\nOrtopedik yetersizliği ve süreğen hastalığı olan bireylerin eğitimlerini açıklar.\nOrtopedik yetersizliği ve süreğen hastalığı olan bireylerin eğitimlerini açıklar.\nOrtopedik yetersizliği ve süreğen hastalığı olan çocukların gelişimsel özelliklerini açıklar.\nOrtopedik yetersizliği ve süreğen hastalığı olan çocukların gelişimsel özelliklerini açıklar.\nOrtopedik yetersizliği, süreğen hastalığı olan 0-72 ay çocukları için kaynaştırma eğitimini destekleyen araç gereç yapar.\nOrtopedik yetersizliği, süreğen hastalığı olan 0-72 ay çocukları için kaynaştırma eğitimini destekleyen araç gereç yapar."
         },
         {
           "theme": "Otizm Spektrum Bozukluğu",
           "hours": "24",
-          "E": "Otizm spektrum bozukluğu\nOtizm spektrum bozukluğu olan bireylerin eğitimleri\nOtizm spektrum bozukluğu olan çocukların özellikleri\nOtizm spektrum bozukluğu olan 0-72 ay çocuklarının kaynaştırma eğitimini destekleyen materyaller",
-          "D": "Otizm spektrum bozukluğunu açıklar.\nOtizm spektrum bozukluğu olan bireylerin eğitimlerini açıklar.\nOtizm spektrum bozukluğu olan çocukların özelliklerini açıklar.\nOtizm spektrum bozukluğu olan 0-72 ay çocukları için kaynaştırma eğitimini destekleyen araç gereç yapar."
+          "E": "Otizm spektrum bozukluğu tanımı, yaygınlık oranı ve belirtileri – Otizm spektrum bozukluğunun sınıflandırılması\nOtizm spektrum bozukluğu – Otizm spektrum bozukluğuna neden olan etmenler – Otizm spektrum bozukluğunu önleme yolları\nOtizm spektrum bozukluğu olan çocuğun eğitimleri\nOtizm spektrum bozukluğu olan çocuğun eğitimlerinde kullanılan materyaller\nOtizm spektrum bozukluğu olan çocukların gelişimsel özellikleri\nOtizm spektrum bozukluğunu fark edebilmede dikkat edilmesi gereken noktalar\nOtizm spektrum bozukluğu olan çocuklar için kaynaştırma eğitiminin önemi – Kaynaştırma eğitimi alan otizm spektrum bo\nKaynaştırma eğitimi alan otizm spektrum bozukluğu olan çocukların – Kaynaştırma eğitimi alan otizm spektrum bozukluğu",
+          "D": "Otizm spektrum bozukluğunu açıklar.\nOtizm spektrum bozukluğunu açıklar.\nOtizm spektrum bozukluğu olan bireylerin eğitimlerini açıklar.\nOtizm spektrum bozukluğu olan bireylerin eğitimlerini açıklar.\nOtizm spektrum bozukluğu olan çocukların özelliklerini açıklar.\nOtizm spektrum bozukluğu olan çocukların özelliklerini açıklar.\nOtizm spektrum bozukluğu olan 0-72 ay çocukları için kaynaştırma eğitimini destekleyen araç gereç yapar.\nOtizm spektrum bozukluğu olan 0-72 ay çocukları için kaynaştırma eğitimini destekleyen araç gereç yapar."
         },
         {
           "theme": "Dikkat Eksikliği ve Hiperaktivite Bozukluğu",
           "hours": "24",
-          "E": "DEHB\nDEHB olan bireylerin eğitimleri\nDEHB olan çocukların özellikleri\nDEHB olan 0-72 ay çocuklarının kaynaştırma eğitimini destekleyen materyaller",
-          "D": "Dikkat eksikliği ve hiperaktivite bozukluğunu (DEHB) açıklar.\nDikkat eksikliği ve hiperaktivite bozukluğu (DEHB) olan bireylerin eğitimlerini açıklar.\nDEHB olan çocukların özelliklerini açıklar.\nDEHB olan 0-72 ay çocukları için kaynaştırma eğitimini destekleyen araç gereç yapar."
+          "E": "DEHB – DEHB ve özgül öğrenme güçlüğü tanımı ve yaygınlık oranı – DEHB ve özgül öğrenme güçlüğü sınıflandırılması\nDEHB – DEHB ve özgül öğrenme güçlüğüne neden olan etmenler – DEHB ve özgül öğrenme güçlüğü önleme yolları\nDEHB olan bireylerin eğitimleri – DEHB ve özgül öğrenme güçlüğü olan bireylerin eğitimleri\nDEHB olan bireylerin eğitimleri – DEHB ve özgül öğrenme güçlüğü olan bireylerin eğitimlerinde kullanılan\nDEHB olan çocukların özellikleri – DEHB ve özgül öğrenme güçlüğü olan çocukların gelişimsel özellikleri\nDEHB ve özgül öğrenme güçlüğü olan çocukları fark edebilmede dikkat – DEHB ile özgül öğrenme güçlüğü gösteren çocukla\nDEHB ve özgül öğrenme güçlüğü olan çocuklar için kaynaştırma eğitiminin önemi – Kaynaştırma eğitimi alan DEHB ve özgü\nKaynaştırma eğitimi alan DEHB ve özgül öğrenme güçlüğü olan çocukların – Kaynaştırma eğitimi alan DEHB ve özgül öğren",
+          "D": "Dikkat eksikliği ve hiperaktivite bozukluğunu (DEHB) açıklar.\nDikkat eksikliği ve hiperaktivite bozukluğunu (DEHB) açıklar.\nDikkat eksikliği ve hiperaktivite bozukluğu (DEHB) olan bireylerin eğitimlerini açıklar.\nDikkat eksikliği ve hiperaktivite bozukluğu (DEHB) olan bireylerin eğitimlerini açıklar.\nDEHB olan çocukların özelliklerini açıklar.\nDEHB olan çocukların özelliklerini açıklar.\nDEHB olan 0-72 ay çocukları için kaynaştırma eğitimini destekleyen araç gereç yapar.\nDEHB olan 0-72 ay çocukları için kaynaştırma eğitimini destekleyen araç gereç yapar."
         },
         {
           "theme": "Üstün Zekâlılar ve Özel Yetenekli Bireyler",
           "hours": "24",
-          "E": "Üstün zekâ ve özel yetenekliler\nÜstün zekâlı ve özel yetenekli bireylerin eğitimleri\nÜstün zekâlı ve özel yetenekli çocukların özellikleri\nÜstün zekâlı ve özel yetenekleri olan 0-72 ay çocuklarının kaynaştırma eğitimini destekleyen materyaller",
-          "D": "Üstün zekâ ve özel yetenek kavramlarını açıklar.\nÜstün zekâlı ve özel yetenekli bireylerin eğitimlerini açıklar.\nÜstün zekâlı ve özel yetenekli çocukların özelliklerini açıklar.\nÜstün zekâlı ve özel yetenekli olan 0-72 ay çocukları için kaynaştırma eğitimini destekleyen araç gereç yapar."
+          "E": "Üstün zekâ ve özel yetenekliler – Üstün zekâlı ve özel yetenekli bireylerin tanımı ve sınıflandırılması\nÜstün zekâ ve özel yetenekliler – Üstün zekâlı ve özel yetenekli bireylerin tanılama ve değerlendirme yöntemleri\nÜstün zekâlı ve özel yetenekli bireylerin eğitimi\nÜstün zekâlı ve özel yetenekli olan bireylerin eğitimlerinde kullanılan\nÜstün zekâlı ve özel yetenekli çocukların gelişimsel özellikleri\nÜstün zekâlı ve özel yeteneği olan çocuğu fark edebilmede dikkat edilmesi\nÜstün zekâlı ve özel yetenekli çocuklar için kaynaştırma eğitiminin önemi – Kaynaştırma eğitimi alan üstün zekâlı ve\nKaynaştırma eğitimi alan üstün zekâlı ve özel yetenekli çocukların – Kaynaştırma eğitimi alan üstün zekâlı ve özel ye",
+          "D": "Üstün zekâ ve özel yetenek kavramlarını açıklar.\nÜstün zekâ ve özel yetenek kavramlarını açıklar.\nÜstün zekâlı ve özel yetenekli bireylerin eğitimlerini açıklar.\nÜstün zekâlı ve özel yetenekli bireylerin eğitimlerini açıklar.\nÜstün zekâlı ve özel yetenekli çocukların özelliklerini açıklar.\nÜstün zekâlı ve özel yetenekli çocukların özelliklerini açıklar.\nÜstün zekâlı ve özel yetenekli olan 0-72 ay çocukları için kaynaştırma eğitimini destekleyen araç gereç yapar.\nÜstün zekâlı ve özel yetenekli olan 0-72 ay çocukları için kaynaştırma eğitimini destekleyen araç gereç yapar."
         }
       ],
       "hash": "7d21f2f077f8b74495e1359ac7ea910fe280e289e80f0fecb5cf5b748396d296",
@@ -622,7 +622,7 @@
       "revision": 1
     },
     {
-      "name": "Anne-çocuk sağlığı 10",
+      "name": "Anne-çocuk saºlìºì 10",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf10/cocukgelisimi.rar",
       "units": [
@@ -665,15 +665,15 @@
       "revision": 1
     },
     {
-      "name": "MÜZİK VE DRAMATİK ETKİNLİKLER ATÖLYESİ 10",
+      "name": "MÜZÿK VE DRAMATÿK ETKÿNLÿKLER ATÖLYESÿ 10",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf10/cocukgelisimi.rar",
       "units": [
         {
           "theme": "Müzik Etkinlikleri",
           "hours": "48",
-          "E": "Erken çocukluk döneminde müzik\nMüzik etkinlik çeşitleri\nMüzik Etkinliklerinde Ritim Araçları\nErken çocukluk döneminde orff Metodu",
-          "D": "Erken çocukluk döneminde müziğin çocuğun gelişimine katkılarını açıklar.\nMüzik etkinlik çeşitlerini uygular\n0-72 ay çocuğuna uygun müzik etkinliklerinde ritim araçlarını kullanır.\nErken çocukluk döneminde orff metodunu uygular."
+          "E": "Erken çocukluk döneminde müzik – Müziğin tanımı ve çocuğun gelişimi için önemi\nErken çocukluk döneminde müzik – Ay çocuğunun gelişim alanlarını ( motor / sosyal duygusal / dil / bilişsel\nErken çocukluk döneminde müzik – Ay çocuğunun gelişim alanlarını destekleyen müzik etkinlik uygulamaları\nMüzik etkinlik çeşitleri – Müzik etkinlik çeşitleri\nMüzik etkinlik çeşitleri – Müzik etkinlik örnekleri\nMüzik etkinlik çeşitleri – Müzik dinleme, sesleri tanıma ve ayırt etme, müzikli dramatizasyon\nRitim araçları ve müzik etkinlikleri\nRitim araçlarından tef, zil, marakas, davul, kastaniyet, ritim çubuklarını\nYapılan ritim araçlarının ritim çalışmalarında kullanılması sağlanır\nAraçlı ve araçsız ritim çalışmalarını müzik etkinliklerinde kullanması – Ritim araçları kullanılarak özgün ritim çalı\nOrff metodu – Oluşturulan ritim araçları orff metodunda\nVücut sesi ve jestlerini orff çalışmasında – Orff yöntemi farklı ( drama şiir, hikâye, oyun vb ) etkinliklerle",
+          "D": "Erken çocukluk döneminde müziğin çocuğun gelişimine katkılarını açıklar.\nErken çocukluk döneminde müziğin çocuğun gelişimine katkılarını açıklar.\nErken çocukluk döneminde müziğin çocuğun gelişimine katkılarını açıklar.\nMüzik etkinlik çeşitlerini uygular\nMüzik etkinlik çeşitlerini uygular\nMüzik etkinlik çeşitlerini uygular\n0-72 ay çocuğuna uygun müzik etkinliklerinde ritim araçlarını kullanır.\n0-72 ay çocuğuna uygun müzik etkinliklerinde ritim araçlarını kullanır.\n0-72 ay çocuğuna uygun müzik etkinliklerinde ritim araçlarını kullanır.\n0-72 ay çocuğuna uygun müzik etkinliklerinde ritim araçlarını kullanır.\nErken çocukluk döneminde orff metodunu uygular.\nErken çocukluk döneminde orff metodunu uygular."
         },
         {
           "theme": "Müzik Etkinlikleri Hazırlama",
@@ -684,8 +684,8 @@
         {
           "theme": "Çocuk Gelişiminde Dramatik Etkinlikler",
           "hours": "28",
-          "E": "Erken çocukluk döneminde dramatik etkinlikler ile ilgili temel konular\nErken çocukluk döneminde kullanılan dramatik etkinlik örnekleri",
-          "D": "Erken çocukluk döneminde dramatik etkinliklerle ilgili temel konuları açıklar.\nErken çocukluk döneminin özelliklerine uygun dramatik etkinlik örnekleri sunar."
+          "E": "Dramatik etkinlikler\nDramatik etkinliklerin çocuğun gelişimine etkileri\nDramatik etkinlikler sınıflandırılır\nDramatik etkinliklerin özellikleri\nDramatik etkinlik çeşitlerini tablo haline getirir – Yaratıcı drama ve eğitici drama örnekleri uygulanır. (Psiko dram\nDramatik etkinlikleri ayırt etmesi sağlanır\nDramatik etkinliklere örnekler verilmesi sağlanır\nDramatik etkinlik örneklerinden oluşan dosya hazırlanması sağlanır\nPandomim, dramatizasyon, taklidi oyun, rol oynama, resimden öykü\nHazırlanan dosyadan seçtiği dramatik etkinliklerin uygulanması sağlanır – Şiir, bilmece, tekerleme, ront ve oyunda dr",
+          "D": "Erken çocukluk döneminde dramatik etkinliklerle ilgili temel konuları açıklar.\nErken çocukluk döneminde dramatik etkinliklerle ilgili temel konuları açıklar.\nErken çocukluk döneminde dramatik etkinliklerle ilgili temel konuları açıklar.\nErken çocukluk döneminde dramatik etkinliklerle ilgili temel konuları açıklar.\nErken çocukluk döneminde dramatik etkinliklerle ilgili temel konuları açıklar.\nErken çocukluk döneminin özelliklerine uygun dramatik etkinlik örnekleri sunar.\nErken çocukluk döneminin özelliklerine uygun dramatik etkinlik örnekleri sunar.\nErken çocukluk döneminin özelliklerine uygun dramatik etkinlik örnekleri sunar.\nErken çocukluk döneminin özelliklerine uygun dramatik etkinlik örnekleri sunar.\nErken çocukluk döneminin özelliklerine uygun dramatik etkinlik örnekleri sunar."
         },
         {
           "theme": "Çocuk Gelişiminde Dramatik Etkinlikler Planlama",
@@ -702,7 +702,7 @@
       "revision": 1
     },
     {
-      "name": "ÇOCUK RUH SAĞLIĞI 10",
+      "name": "ÇOCUK RUH SAªLIªI 10",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf10/cocukgelisimi.rar",
       "units": [

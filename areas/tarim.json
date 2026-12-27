@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 1,
+  "version": 2,
   "area": "Tarım",
   "courses": [
     {
@@ -126,32 +126,35 @@
         {
           "theme": "Toprak",
           "hours": "24",
-          "D": "Toprağın oluşumunu tespit edebilme",
-          "E": "Toprağın Oluşumu Toprakların Sınıflandırılması Toprak Koruma Yöntemleri",
+          "D": "Toprağın oluşumunu tespit edebilme\nToprağın oluşumunu tespit edebilme\nToprağın oluşumunu tespit edebilme\nToprağın oluşumunu tespit edebilme\nToprağın oluşumunu tespit edebilme\nToprağın oluşumunu tespit edebilme\nToprağın oluşumunu tespit edebilme\nToprağın oluşumunu tespit edebilme\nToprağın oluşumunu tespit edebilme\nToprağın oluşumunu tespit edebilme\nToprağın oluşumunu tespit edebilme",
+          "E": "Toprağın Oluşumu – Toprak Oluşum Süreci\nToprağın Oluşumu – Toprak Yapısı\nToprağın Profili\nZonal Topraklar\nAzonal Topraklar\nİntrazonal Topraklar\nToprak Koruma Yöntemleri – Kültürel ve Biyolojik Yöntemler\nToprak Koruma Yöntemleri – Mekanik ve Teknik Yöntemler\nToprak Koruma Yöntemleri – Modern Tarım ve Yönetim Uygulamaları\nToprak Koruma Yöntemleri – Erozyon\nToprak Islahı",
           "steps": "Toprak profili hazırlamak Teraslama yapmak",
           "skills": "SDB2.2, SDB3.3",
           "values": "D3.2, D12.3, D16.3, D18.3",
-          "literacy": "OB1"
+          "literacy": "OB1",
+          "weights": "7,5,9,4,4,4,3,6,1,3,3"
         },
         {
           "theme": "Toprak verimliliği",
           "hours": "16",
-          "D": "Toprak verimliliğini tespit edebilme",
-          "E": "Toprak Numunesi Toprak Özellikleri",
+          "D": "Toprak verimliliğini tespit edebilme\nToprak verimliliğini tespit edebilme\nToprak verimliliğini tespit edebilme\nToprak verimliliğini tespit edebilme",
+          "E": "Toprak Numunesi Alma Uygulaması\nToprak Özellikleri – Toprağın Fiziksel Özellikleri\nToprak Özellikleri – Toprağın Kimyasal Özellikleri\nToprak Özellikleri – Toprağın Biyolojik Özellikleri",
           "steps": "Toprak numunesi almak Toprak reaksiyonunu tespit etmek",
           "skills": "SDB2.2, SDB3.3",
           "values": "D3.2, D12.3, D16.3, D18.3",
-          "literacy": "OB1"
+          "literacy": "OB1",
+          "weights": "11,8,6,6"
         },
         {
           "theme": "Gübreleme",
           "hours": "32",
-          "D": "Gübreleme yapabilme",
-          "E": "Bitki Besin Maddeleri Organik Gübreler Kimyasal Gübreler",
+          "D": "Gübreleme yapabilme\nGübreleme yapabilme\nGübreleme yapabilme\nGübreleme yapabilme\nGübreleme yapabilme\nGübreleme yapabilme\nGübreleme yapabilme\nGübreleme yapabilme\nGübreleme yapabilme\nGübreleme yapabilme\nGübreleme yapabilme\nGübreleme yapabilme",
+          "E": "Bitki Besin Maddeleri – Makro Besin Elementleri\nBitki Besin Maddeleri – Mikro Besin Elementleri\nBitki Gelişim Düzenleyicileri\nBitki Besin Maddeleri – Yaprak Gübreleri\nBitki Besin Maddeleri – Mikrobiyal Gübreler\nOrganik Gübreler – Çiftlik Gübresi\nOrganik Gübreler – Kompost\nOrganik Gübreler – Yeşil Gübre\nTicari Organik Gübreler\nKimyasal Gübreler – Azotlu Gübreler\nKimyasal Gübreler – Fosforlu Gübreler\nKimyasal Gübreler – Potasyumlu Gübreler / Kompoze Gübreler",
           "steps": "Kompost yapmak Kimyasal gübreleme yapmak",
           "skills": "SDB2.2, SDB3.3",
           "values": "D3.2, D12.3, D16.3, D18.3",
-          "literacy": "OB1"
+          "literacy": "OB1",
+          "weights": "10,4,6,10,5,4,7,2,4,9,6,6"
         }
       ],
       "hash": "0ce052bb9c073db824740bbc481eb97f3820ec539bf1d77d894fdb03ce3d9fd2",

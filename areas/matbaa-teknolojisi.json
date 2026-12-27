@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 1,
+  "version": 2,
   "area": "Matbaa Teknolojisi",
   "courses": [
     {
@@ -278,8 +278,9 @@
         {
           "theme": "Dergi Sayfası Hazırlama",
           "hours": "72",
-          "E": "Dergi sayfa planı yapmak\nBasılı dergi örneğinden mizanpaj yapmak.\nSayfa planına uygun iç sayfa hazırlamak\nDergi kapağı hazırlamak\nDergiyi baskıya hazırlamak.",
-          "D": "Dergi sayfası hazırlamak için sayfa planı yapar.\nDergi, dergi türleri, mizanpaj, sayfa elemanları, dergi montaj planı açıklanır.\nDergi tasarımında dikkat edilecek noktalar üzerinde durulur.\nMizanpaj yaparken dikkat edilecek noktalar üzerinde durulur.\nHazır dergilerin sayfa tasarımlarını incelemeleri sağlanır.\nBasılı dergi örneğine uygun olarak mizampaj yapar.\nSayfaya yazı alanı açma, yazı alanını sütunlara ayırma, metin çerçevesi oluşturması sağlanır.\nÖzel karakterler ve dipnot kullanması sağlanır. .\nSayfa planına uygun iç sayfa hazırlar.\nMetin biçimlendirme seçeneklerini kullanması sağlanır."
+          "E": "Dergi Sayfası Tasarım Elemanları / Dergi Tasarım İlkeleri\nDergi Mizanpajı / Dipnot Oluşturma\nMadde İşaretleri ve Numaralandırma / Metin Biçimlendirme\nTablolarla Çalışmak / Basılı Dergi Kapaklarının İncelenmesi\nDergiyi Baskıya Hazırlama – Baskıdan Önceki Kontroller / Sayfa Elemanları\nDergiyi Baskıya Hazırlama – Sayfa Yapısı ve Gridler / Mizanpaj Programında Gazete Sayfası Oluşturma\nBirinci Sayfa Özellikleri / Ekonomi Sayfalarının Özelikleri\nSpor ve Magazin Sayfalarının Özelikleri / Arka Sayfa Özellikleri\nTire Spot Renk Ayrımı / Trigromi + Yarımton Spot Renk Ayrımı\nSpot Kanal Oluşturma / CTP Makinelerde Kullanılan Kalıp Çeşitleri\nPozlandırma Hataları / Durulama İşlemi\nUygulama – Kalıp Banyo Hataları / Görüntü Denetimi",
+          "D": "Dergi sayfası hazırlamak için sayfa planı yapar.\nDergi sayfası hazırlamak için sayfa planı yapar.\nDergi, dergi türleri, mizanpaj, sayfa elemanları, dergi montaj planı açıklanır.\nDergi tasarımında dikkat edilecek noktalar üzerinde durulur.\nMizanpaj yaparken dikkat edilecek noktalar üzerinde durulur.\nHazır dergilerin sayfa tasarımlarını incelemeleri sağlanır.\nBasılı dergi örneğine uygun olarak mizampaj yapar.\nBasılı dergi örneğine uygun olarak mizampaj yapar.\nSayfaya yazı alanı açma, yazı alanını sütunlara ayırma, metin çerçevesi oluşturması sağlanır.\nÖzel karakterler ve dipnot kullanması sağlanır. .\nSayfa planına uygun iç sayfa hazırlar.\nMetin biçimlendirme seçeneklerini kullanması sağlanır.",
+          "weights": "2,12,13,30,15,4,30,21,9,17,4,4"
         },
         {
           "theme": "Gazete Sayfası Hazırlama",
@@ -311,38 +312,44 @@
         {
           "theme": "İç blok Birleştirme",
           "hours": "56",
-          "E": "İplik dikiş yapma\nBlok (Saplamalı) iplik dikiş yapma\nÇentik açarak iplik dikiş yapma\nTel dikiş yapma",
-          "D": "Bir hizada ve sıkı dikilmiş formalardan oluşan iplik dikiş yapar.\nTek formaları işaretleme yerlerine göre birleştirerek dikme işlemini açıklanır. Hazırlanan iç bloğun tutkallama işlemi açıklanır.\nBlok (Saplamalı) iplik dikiş yapar.\nTabaka kağıtları iç bloğun ölçülerinde kesim işlem basamakları yaptırarak iç bloğu blok iplik dikiş yöntemiyle birleştirmeyi açıklanır.\nÇentik açarak iplik dikiş yapar.\nTabaka kağıtları iç bloğun ölçülerinde kesim işlem basamaklarını yaparak iç bloğu çentik açarak iplik dikiş yapma yöntemiyle birleştirmesi sağlanır.\nTel dikiş yapar.\nTabaka kağıtları iç bloğun ölçülerinde kesim işlem basamaklarını yaparak iç bloğu çentik tel dikiş yapma yöntemiyle birleştirilmesi sağlanır."
+          "E": "İplik Dikiş Yapma – Ciltleme Atölyesinde İş Sağlığı Ve Güvenliği Tedbirleri\nİplik Dikişle Birleştirilecek İşler\nİplik Dikişte Kullanılan Araç Gereç\nElle İplik Dikiş Yöntemleri\nİplik Dikiş Yaparken Dikkat Edilmesi Gerekenler\nKâğıt Matkapları\nÇentik Açma İşlemi\nBirleştirme İşlemi\nTel Zımba Makineleri\nTel Dikiş Yöntemleri",
+          "D": "Bir hizada ve sıkı dikilmiş formalardan oluşan iplik dikiş yapar.\nBir hizada ve sıkı dikilmiş formalardan oluşan iplik dikiş yapar.\nTek formaları işaretleme yerlerine göre birleştirerek dikme işlemini açıklanır. Hazırlanan iç bloğun tutkallama işlemi açıklanır.\nBlok (Saplamalı) iplik dikiş yapar.\nTabaka kağıtları iç bloğun ölçülerinde kesim işlem basamakları yaptırarak iç bloğu blok iplik dikiş yöntemiyle birleştirmeyi açıklanır.\nÇentik açarak iplik dikiş yapar.\nÇentik açarak iplik dikiş yapar.\nTabaka kağıtları iç bloğun ölçülerinde kesim işlem basamaklarını yaparak iç bloğu çentik açarak iplik dikiş yapma yöntemiyle birleştirmesi sağlanır.\nTel dikiş yapar.\nTabaka kağıtları iç bloğun ölçülerinde kesim işlem basamaklarını yaparak iç bloğu çentik tel dikiş yapma yöntemiyle birleştirilmesi sağlanır.",
+          "weights": "1,1,2,3,6,4,4,3,3,3"
         },
         {
           "theme": "Sert Kapak Hazırlama",
           "hours": "70",
-          "E": "Kapak ölçüsü almak\nMukavvaları hazırlama ve taslama\nSüngerli cilt kapağı yapmak\nKuş gözü takmak\nKitap kutusu hazırlamak",
-          "D": "Kapak ölçüsü alır.\nMukavvaların yapı olarak birbirinden farklı özellikleri açıklanır.\nKapak ve sırt ölçüsü açıklanır.\nÖn ve arka mukavvalarla sırt mukavva aralığı tanımlanır.\nMukavvaları hazırlar ve taslama yapar.\nKapak mukavva kesimi için gerekli kesim gereçleri açıklanır.\nMukavva parçalarının ciltleme türüne göre şablon hazırlaması sağlanır.\nİşe göre kaplama malzemelerinin özellikleri açıklanır.\nMukavvaları tutkallanan cilt bezine yapıştırması sağlanır.\nSüngerli cilt kapağı yapar.\nSüngerli cilt kapaklarının kullanımı, görsel etkisi açıklanır.\nKapakta kullanılabilecek sünger çeşitlerini seçerek Süngerin mukavvaya montajı anlatılır.\nKuş gözü takar.\nKuşgözü takma aşamaları anlatılır.\nKitap kutusu hazırlar.\nKitap kutusu hazırlamada gerekli ölçülendirmeyi ve kaç kitaba uygulanacağı anlatılır.\nKitap kutusu kaplama malzemelerini ve kitap kutusu kaplama şekli anlatılır."
+          "E": "Sert Kapak Ölçüsü Alma\nMukavvaların Hazırlanması\nMukavvaların Taslanması\nKapağa Kambura Yapma\nSert Kapağın Kontrolü\nİç Bloğun Taslanması\nBitmiş Bir Ciltte Bulunması Gereken Özellikler\nSüngerli Kapağın Hazırlanması\nKuşgözü Takma İşlemi\nKitap Kutusunun Hazırlaması",
+          "D": "Kapak ölçüsü alır.\nMukavvaların yapı olarak birbirinden farklı özellikleri açıklanır.\nÖn ve arka mukavvalarla sırt mukavva aralığı tanımlanır.\nKapak mukavva kesimi için gerekli kesim gereçleri açıklanır.\nMukavva parçalarının ciltleme türüne göre şablon hazırlaması sağlanır.\nMukavvaları tutkallanan cilt bezine yapıştırması sağlanır.\nSüngerli cilt kapaklarının kullanımı, görsel etkisi açıklanır.\nKapakta kullanılabilecek sünger çeşitlerini seçerek Süngerin mukavvaya montajı anlatılır.\nKuşgözü takma aşamaları anlatılır.\nKitap kutusu hazırlamada gerekli ölçülendirmeyi ve kaç kitaba uygulanacağı anlatılır.",
+          "weights": "4,1,2,2,1,1,9,3,3,3"
         },
         {
           "theme": "Kapak Üzeri Baskı",
           "hours": "42",
-          "E": "Cilt üzerine varak yaldız yapmak\nCilt üzerine serigrafi baskı yapmak\nLazer ile yakma yapmak",
-          "D": "Cilt üzerine varak yaldız yapar.\nVarak yaldız yapma anlatılır.\nAltın varak yaldız, gümüş varak yaldız tanıtılır.\nVarak yaldızı makineye takması sağlanır.\nKlişe veya hurufatlarla kalıp hazırlığı açıklanır."
+          "E": "Varak Yaldızlar\nMücellit Kumpasıyla Varak Yaldız Baskı\nVarak Yaldızla Çizgi Baskısı\nSıcak Presle Varak Yaldız Baskı\nVarak Yaldız Baskıda Dikkat Edilmesi Gerekenler\nSerigrafi Baskıda Kullanılan Araç Gereç\nSerigrafi Baskı Yapma\nSerigrafi Baskıda Dikkat Edilmesi Gerekenler\nLazer Baskı İşlemi\nKöşebent Takma İşlemi",
+          "D": "Cilt üzerine varak yaldız yapar.\nCilt üzerine varak yaldız yapar.\nVarak yaldız yapma anlatılır.\nVarak yaldız yapma anlatılır.\nAltın varak yaldız, gümüş varak yaldız tanıtılır.\nAltın varak yaldız, gümüş varak yaldız tanıtılır.\nVarak yaldızı makineye takması sağlanır.\nVarak yaldızı makineye takması sağlanır.\nKlişe veya hurufatlarla kalıp hazırlığı açıklanır.\nKlişe veya hurufatlarla kalıp hazırlığı açıklanır.",
+          "weights": "1,3,3,2,5,1,2,3,3,3"
         },
         {
           "theme": "Kitap Harici Ciltleme",
           "hours": "21",
-          "E": "Bloknot yapmak\nDosya yapmak",
-          "D": "Tekniğine uygun bloknot yapar\nKağıt bloğunun perforajlanması işlemi açıklanır.\nKağıt bloğuna bristol karton yerleştirme işlemi ifade edilir.\nPerforajlanmış kağıt bloğunu zımbalanma işlemi anlatılır.\nKağıt bloğunu çekiçleme işlemi açıklanır.\nİstenilen ölçülerde dosya yapar\nStandart dosya ölçüsünde tabaka bristolden parça çıkarma işlemi açıklanır.\nKartonunun katlama yerleri gösterilir.\nCep kartonunu kapağa yapıştırma anlatılır.\nDosya preslenir."
+          "E": "Bloknot Yapımında Kullanılan Araç Gereç Ve Makineler\nBloknot Yapımında Kullanılan Kâğıtlar\nBloknot Çeşitleri\nDosya Yapımında Kullanılan Kartonlar Ve Özellikleri\nDosya Çeşitleri\nTabaka Kartondan Dosya Çıkarma",
+          "D": "Tekniğine uygun bloknot yapar\nKağıt bloğunun perforajlanması işlemi açıklanır.\nPerforajlanmış kağıt bloğunu zımbalanma işlemi anlatılır.\nİstenilen ölçülerde dosya yapar\nStandart dosya ölçüsünde tabaka bristolden parça çıkarma işlemi açıklanır.\nCep kartonunu kapağa yapıştırma anlatılır.",
+          "weights": "2,1,5,1,2,2"
         },
         {
           "theme": "Farklı Blok Birleştirme",
           "hours": "21",
-          "E": "Spiral takmak\nTutkalla birleştirmek",
-          "D": "Blok kalınlığına uygun spiral takar.\nTabaka kağıtları iç bloğun ölçülerinde kesim işlem basamakları sıralanır.\nSpiral makinesinin delme işleminde her iki yanda kalan boşlukları dengelenmesi anlatılır.\nDeliklerin sırta olan mesafesini işe göre durumu anlatılır.\nDelik açmada yaprak sayısının nasıl olması gerektiği, kağıt gramajına göre ayırt etmesi sağlanır.\nKağıt bloklarını tutkalla birleştirir.\nKesilmiş kağıtların toplanarak düzenli istiflenmesi işi açıklanır.\nİstifin en üstüne tahta ve ağırlığı koyması sağlanır.\nBlok sırtına falçata ile çentik açma anlatılır.\nBlok sırtına ideal kalınlıkta tutkalı tatbik etme anlatılır."
+          "E": "Spiral Ciltleme Yöntemleri\nSpiral Cilt Yaparken Dikkat Edilmesi Gerekenler\nPlastik Tutkallar\nTutkalla Birleştirme Yöntemleri\nTutkallama İşleminde Dikkat Edilmesi Gerekenler",
+          "D": "Blok kalınlığına uygun spiral takar.\nSpiral makinesinin delme işleminde her iki yanda kalan boşlukları dengelenmesi anlatılır.\nDelik açmada yaprak sayısının nasıl olması gerektiği, kağıt gramajına göre ayırt etmesi sağlanır.\nKesilmiş kağıtların toplanarak düzenli istiflenmesi işi açıklanır.\nBlok sırtına falçata ile çentik açma anlatılır.",
+          "weights": "4,3,3,2,2"
         },
         {
           "theme": "İç Bloğu Hazırlama ve Taslama",
           "hours": "42",
-          "E": "İç bloğa kambura yapmak\nİç bloğu taslamaya uygun hale getirmek\nİç bloğu taslamak\nKöşebent takmak",
-          "D": "İç bloğa kambura yapar.\nİç bloğu belirlenmiş bir plan dahilinde çekiçleme işlemi, sırtın alt ve üst yüzeyinden düzenli olarak yapabilme açıklanır.\nKamburanın görsel dengesizliğini küçük çekiç darbeleriyle düzeltebilme açıklanır.\nİç bloğu taslamaya uygun hale getirir.\nTabaka kağıttan istenilen ölçüde firesiz kaplık kağıdı kesme işlemi açıklanır.\nKesilmiş kaplık kağıdını yan kağıdına dönüştürme işlemi anlatılır.\nİç blok sırtına tutkalı istenilen ölçüde yeteri kadar sürme açıklanır.\nYan kağıdı ile iç bloğu standartlara uygun şekilde birleştirme anlatılır."
+          "E": "İç Bloğa Kambura Yapmak – Yan Kâğıdı\nİç Bloğun Tıraşlanması\nİç Bloğa Kambura Yapmak – Kalamoza Yapılması\nİç Bloğa Kambura Yapma\nİşaret Kurdelesi Takma\nŞiraze Takma\nSırt Kâğıdı Yapıştırma",
+          "D": "İç bloğa kambura yapar.\nİç bloğu belirlenmiş bir plan dahilinde çekiçleme işlemi, sırtın alt ve üst yüzeyinden düzenli olarak yapabilme açıklanır.\nKamburanın görsel dengesizliğini küçük çekiç darbeleriyle düzeltebilme açıklanır.\nİç bloğu taslamaya uygun hale getirir.\nTabaka kağıttan istenilen ölçüde firesiz kaplık kağıdı kesme işlemi açıklanır.\nKesilmiş kaplık kağıdını yan kağıdına dönüştürme işlemi anlatılır.\nİç blok sırtına tutkalı istenilen ölçüde yeteri kadar sürme açıklanır.",
+          "weights": "1,3,3,5,5,1,1"
         }
       ],
       "hash": "7aa98488b3edb96f146ba8fa03cb5d79189a520f5223f2a5453d9887cc05f859",
@@ -799,44 +806,51 @@
         {
           "theme": "Metal Klişe",
           "hours": "16",
-          "E": "Pozlandırmak\nTespit banyosu yapmak\nYedirme banyosu yapmak",
-          "D": "Tekniğine uygun olarak metal klişeyi pozlandırır.\nKlişe klişe çeşitleri tanımlanır.\nMetal yüzeyin hassaslaştırılması için yapılan işlemler sıralanır.\nPozlandırmada dikkat edilmesi gereken hususlar açıklanır.\nPozlandırma hataları sebepleriyle açıklanır.\nCTP(Bilgisayardan Kalıba) yöntemi açıklanır.\nTekniğine uygun olarak tespit banyo işlemini yapar.\nTespit(açma) banyosunun işlevi açıklanır.\nPişirmenin işlevin açıklanır.\nRötüş yapılabilecek durumlar örneklerle açıklanır.\nYıkamanın işlevi açıklanır.\nYedirme banyosu yapar.\nYedirme banyosunun işlevi açıklanır.\nYedirme banyosundaki hazırlanış aşamaları açıklanır.\nKlişe problemleri nedenleriyle birlikte açıklanır.\nKlişe temizliğinde kullanılan kimyasallar işlevleriyle açıklanır."
+          "E": "Pozlandırmak – Tampon Baskı Sistemi ve Çalışma Prensibi\nPozlandırmak – Klişe Özellikleri ve Çeşitleri\nPozlandırmak – Çelik Kalıpların Hazırlanmasında İşlem Basamakları\nPozlandırmak – Metal Yüzeyin Hassaslaştırılması\nPozlandırmak – Pozlandırmada Dikkat Edilecek Noktalar\nPozlandırmak – CTP Bilgisayardan Kalıba Pozlama\nTespit Banyosunun İşlevi\nTespit Banyosu Yapmak – Yıkama İşlemi\nTespit Banyosu Yapmak – Rötuş İşlemi\nYedirme Banyosu Yapmak – Kostikle Banyo İşlemi\nYedirme Banyosu Yapmak – Klişede Temizlik\nYedirme Banyosu Yapmak – Klişe Hazırlamada Karşılaşılan Problemler ve Çözümleri",
+          "D": "Tekniğine uygun olarak metal klişeyi pozlandırır.\nKlişe klişe çeşitleri tanımlanır.\nMetal yüzeyin hassaslaştırılması için yapılan işlemler sıralanır.\nPozlandırma hataları sebepleriyle açıklanır.\nCTP(Bilgisayardan Kalıba) yöntemi açıklanır.\nTekniğine uygun olarak tespit banyo işlemini yapar.\nPişirmenin işlevin açıklanır.\nRötüş yapılabilecek durumlar örneklerle açıklanır.\nYıkamanın işlevi açıklanır.\nYedirme banyosunun işlevi açıklanır.\nYedirme banyosundaki hazırlanış aşamaları açıklanır.\nKlişe problemleri nedenleriyle birlikte açıklanır.",
+          "weights": "1,1,1,1,2,5,1,1,6,1,1,1"
         },
         {
           "theme": "Fotopolimer Klişe",
           "hours": "20",
-          "E": "Pozlandırmak\nTespit banyosu yapmak\nKlişeyi kurutmak\nKlişeye sertleştirme pozu vermek",
-          "D": "Fotopolimer klişeyi pozlandırır.\nFotopolimer klişe çeşitleri sınıflandırılır\nLazerle işlenebilen klişeler açıklanır.\nAlkolle yıkanabilen klişe çeşitleri açıklanır.\nSu ile yıkanabilen klişe çeşitleri açıklanır.\nTram kavramı, tram türleri, DPI, LPI tanımlanır.\nCTP açıklanır.\nTespit banyosu yapar.\nYıkama (banyo) etki eden etmenler listelenir.\nIşık kaynağının gücü açıklanır.\nYıkama yöntemlerini ve yıkama (banyo) suyu sıcaklığın tanımlanır.\nKalıp yıkama yöntemleri açıklanır.\nKlişeyi kurutur.\nManuel Kalıp kurutma ve tam otomatik kurutma makineleri açıklanır.\nKlişeye sertleştirme pozu verir.\nSertleştirme pozu makinesi açıklanır.\nUV sertleştirme pozu açıklanır."
+          "E": "Pozlandırmak – Fotopolimer Klişe Çeşitleri\nPozlandırmak – Tram ve İşlevi\nPozlandırmak – Pozlandırma İşlemi\nTespit Banyosuna Etki Eden Etmenler\nTespit Banyosu Yapmak – Işık Kaynağının Gücü\nBanyo Süresinin Tespiti\nTespit Banyosu Yapmak – Banyo Suyu Sıcaklığı\nTespit Banyosu Yapmak – Banyo Yöntemleri\nKlişeyi Kurutmak – Manuel Kurutma Makineleri\nKlişeyi Kurutmak – Kurutma Makineleriyle Kurutma\nSertleştirme Pozu (Son Poz) Makinesi\nSertleştirme Pozu (Son Poz) Verme",
+          "D": "Fotopolimer klişeyi pozlandırır.\nFotopolimer klişe çeşitleri sınıflandırılır\nLazerle işlenebilen klişeler açıklanır.\nSu ile yıkanabilen klişe çeşitleri açıklanır.\nTram kavramı, tram türleri, DPI, LPI tanımlanır.\nTespit banyosu yapar.\nYıkama (banyo) etki eden etmenler listelenir.\nIşık kaynağının gücü açıklanır.\nKalıp yıkama yöntemleri açıklanır.\nKlişeyi kurutur.\nKlişeye sertleştirme pozu verir.\nSertleştirme pozu makinesi açıklanır.",
+          "weights": "2,2,6,1,1,1,1,5,5,4,4,4"
         },
         {
           "theme": "Tampon Baskı Makinesine Silikon Takma",
           "hours": "24",
-          "E": "Tampon baskı makine ayarı yapmak\nTampon seçmek\nTampon takmak",
-          "D": "Tampon baskı makine ayarı yapar.\nManuel tampon baskı makinesi açıklanır.\nMürekkep kanallı tampon baskı makineleri, klişeleri hareketli tampon baskı makinesi, dönerli tampon baskı makinesi, Carusel(atlı karınca) tampon baskı makinesi açıklanır.\nBaskı altı malzemeleri sınıflandırılır.\nTampon seçer.\nPad çeşitleri sıralanır.\nŞekil ve büyüklüklerine göre, sertliklerine göre, yüzey parlaklıklarına göre, materyal özelliğine göre Padler açıklanır.\nTampon takar.\nPadlerin kalite kontrolü açıklanır.\nPadlerin dayanma süresi açıklanır."
+          "E": "Manuel Tampon Baskı Makinesi\nTezgâh Üstü Tampon Baskı Makineleri\nAyak Destekli Tampon Baskı Makineleri\nMürekkep Haznesine Göre Tampon Baskı Makineleri\nÖzel Makineler\nBaskı Altı Malzemeleri\nPad (Tampon) Özellikleri\nPad (Tampon) Çeşitleri\nTampon Takmak – Padlerin Kalite Kontrolleri\nTampon Takmak – Padlerin Dayanma Süresi",
+          "D": "Tampon baskı makine ayarı yapar.\nManuel tampon baskı makinesi açıklanır.\nMürekkep kanallı tampon baskı makineleri, klişeleri hareketli tampon baskı makinesi, dönerli tampon baskı makinesi, Carusel(atlı karınca) tampon baskı makinesi açıklanır.\nBaskı altı malzemeleri sınıflandırılır.\nTampon seçer.\nPad çeşitleri sıralanır.\nŞekil ve büyüklüklerine göre, sertliklerine göre, yüzey parlaklıklarına göre, materyal özelliğine göre Padler açıklanır.\nTampon takar.\nPadlerin kalite kontrolü açıklanır.\nPadlerin dayanma süresi açıklanır.",
+          "weights": "1,1,1,1,2,4,1,6,6,6"
         },
         {
           "theme": "Tek Kafalı Tampon Baskı",
           "hours": "28",
-          "E": "Tek kafalı tampon baskı hazırlık işlemleri yapmak\nTek kafalı tampon baskı yapmak\nBaskı sonrası işlemleri yapmak",
-          "D": "Tek kafalı tampon baskı hazırlık işlemleri yapar.\nTampon baskıda kullanılan klişeler ve pozalar tanımlanır.\nTampon baskıda kullanılan mürekkep, bıçak ve silikon çeşitleri sıralanır.\nTek kafalı tampon baskı yapar.\nTek kafalı tampon baskı tekniği açıklanır.\nTampon baskı işlem basamakları açıklanır.\nMürekkep hazne çeşitleri açıklanır.\nBaskı sonrası işlemleri yapar.\nBaskı sonrası işlemler açıklanır.\nBasılan işin olması gereken özellikleri listelenir."
+          "E": "Tampon Baskıda Kullanılan Klişeler\nTampon Baskıda Kullanılan Mürekkepler\nTampon Baskıda Kullanılan Bıçaklar\nTampon Baskıda Kullanılan Silikonlar\nTek Kafalı Tampon Baskı Tekniği\nTek Kafalı Tampon Baskı Makinelerinde Mürekkep Hazneleri\nTampon Baskı İşlem Basamakları\nBaskı Sonrası İşlemler\nBasılan İşin Özellikleri",
+          "D": "Tek kafalı tampon baskı hazırlık işlemleri yapar.\nTampon baskıda kullanılan klişeler ve pozalar tanımlanır.\nTampon baskıda kullanılan mürekkep, bıçak ve silikon çeşitleri sıralanır.\nTek kafalı tampon baskı yapar.\nTek kafalı tampon baskı tekniği açıklanır.\nTampon baskı işlem basamakları açıklanır.\nMürekkep hazne çeşitleri açıklanır.\nBaskı sonrası işlemleri yapar.\nBaskı sonrası işlemler açıklanır.",
+          "weights": "2,3,3,6,5,2,7,5,5"
         },
         {
           "theme": "Çok Kafalı Tampon Baskı",
           "hours": "32",
-          "E": "Çok kafalı tampon baskı hazırlık işlemleri yapmak\nÇok kafalı tampon baskı yapmak\nBaskı sonrası işlemleri yapmak",
-          "D": "Çok kafalı tampon baskı hazırlık işlemleri yapar.\nKlişe çeşitlerini sınıflandırılır.\nKurutma yöntemleri avantaj dezavantajlarıyla açıklanır.\nPoza türleri açıklanır.\nMürekkep türleri kullanıldıkları alanlarla birlikte açıklanır.\nBıçak türleri avantaj dezavantajlarıyla açıklanır.\nSilikon ayarının işlevi açıklanır.\nÇok kafalı tampon baskı yapar.\nÇok kafalı tampon baskı tekniği açıklanır.\nKullanılan araç-gereç ve ekipmanların baskıdaki işlevleri açıklanır.\nBaskı sonrası işlemleri yapar.\nBaskıda kontrol edilmesi gereken unsurlar açıklanır.\nKlişe temizliğinde ve Pad temizliğinde kullanılan kimyasallar işlevleriyle açıklanır.\nMakine temizliğinde yapılması gereken işlemler açıklanır."
+          "E": "Poza Türleri\nBıçak Türleri\nTampon Baskıda Silikon Ayarı ve İşlevi\nKullanım Alanlarına Göre Tampon Baskı Mürekkep Türleri\nTampon Baskıda Kurutma İşlemleri\nÇok Kafalı Tampon Baskı Tekniği\nTampon Baskıda Kullanılan Araç-Gereç ve Ekipmanların Baskıdaki İşlevleri\nBaskı Denemelerinin Yapılması ve Baskı\nBaskıda Kontrol Edilmesi Gereken Unsurlar\nKlişe Temizliği\nTampon Silikonunun Temizliği\nTampon Baskı Makinesinin Temizliği ve Yağlanması",
+          "D": "Çok kafalı tampon baskı hazırlık işlemleri yapar.\nKlişe çeşitlerini sınıflandırılır.\nKurutma yöntemleri avantaj dezavantajlarıyla açıklanır.\nPoza türleri açıklanır.\nMürekkep türleri kullanıldıkları alanlarla birlikte açıklanır.\nBıçak türleri avantaj dezavantajlarıyla açıklanır.\nÇok kafalı tampon baskı yapar.\nÇok kafalı tampon baskı tekniği açıklanır.\nKullanılan araç-gereç ve ekipmanların baskıdaki işlevleri açıklanır.\nBaskı sonrası işlemleri yapar.\nBaskıda kontrol edilmesi gereken unsurlar açıklanır.\nKlişe temizliğinde ve Pad temizliğinde kullanılan kimyasallar işlevleriyle açıklanır.",
+          "weights": "4,2,4,1,8,3,3,5,1,1,1,1"
         },
         {
           "theme": "Tampon Baskı Sorunları",
           "hours": "12",
-          "E": "Yayılma sorununu gidermek\nBaskı kayması sorununu gidermek\nSökülme sorununu gidermek",
-          "D": "Yayılma sorununu giderir.\nYayılma nedenleri ve çözüm yolları örneklerle açıklanır.\nVizkozite kavramının baskıdaki önemi açıklanır."
+          "E": "Tampon Baskıda Yayılma Sorunu ve Çözüm Yolları\nYayılma Sorununu Gidermek – Viskozite Kavramı ve Tampon Baskıya Etkisi\nTampon Baskıda Kayma Sorunu ve Çözüm Yolları\nTampon Baskıda Sökülme Sorunu ve Çözüm Yolları",
+          "D": "Yayılma sorununu giderir.\nYayılma sorununu giderir.\nYayılma nedenleri ve çözüm yolları örneklerle açıklanır.\nVizkozite kavramının baskıdaki önemi açıklanır.",
+          "weights": "2,6,6,6"
         },
         {
           "theme": "Tampon Baskıda Maliyet",
           "hours": "12",
-          "E": "Baskı öncesi maliyeti hesaplamak\nBaskı maliyeti hesaplamak\nDiğer maliyet giderlerini hesaplamak",
-          "D": "Baskı öncesi maliyeti hesaplar.\nTasarım giderleri, film giderleri, klişe giderleri, banyo giderleri ve depolama giderleri açıklanır.\nBaskı maliyeti hesaplar.\nBaskı giderleri, mürekkep giderleri, yardımcı madde giderleri ve işçilik giderleri açıklanır.\nKuruma süresi açıklanır.\nDiğer maliyet giderlerini hesaplar.\nStok ve malzeme maliyeti açıklanır.\nİşletme giderleri açıklanır."
+          "E": "Tasarım Giderleri\nBanyo Giderleri\nDepolama Giderleri\nBaskı Giderleri\nBaskı Maliyeti Hesaplamak – Kurutma Süresi\nStok Maliyeti\nMalzeme Maliyeti\nİşletme Giderleri\nBirim Maliyet",
+          "D": "Baskı öncesi maliyeti hesaplar.\nBaskı öncesi maliyeti hesaplar.\nTasarım giderleri, film giderleri, klişe giderleri, banyo giderleri ve depolama giderleri açıklanır.\nBaskı maliyeti hesaplar.\nBaskı giderleri, mürekkep giderleri, yardımcı madde giderleri ve işçilik giderleri açıklanır.\nKuruma süresi açıklanır.\nDiğer maliyet giderlerini hesaplar.\nStok ve malzeme maliyeti açıklanır.\nİşletme giderleri açıklanır.",
+          "weights": "4,1,3,5,3,1,1,1,1"
         }
       ],
       "hash": "ddbcf6f84451939759c171dedbd03357d5bc259ece907d88727e1305d59cd277",
@@ -990,20 +1004,23 @@
         {
           "theme": "Takvim Hazırlama",
           "hours": "80",
-          "E": "Tek yaprak takvim hazırlamak\nGemici takvimi hazırlamak\nMasa sümeni hazırlamak\nÜçgen takvim hazırlamak",
-          "D": "Vektörel çizim programında istenilen ölçü ve şekilde tek yaprak takvim hazırlar.\nVektörel çizim programında otomatik takvim hazırlama özelliği olsa da sıfırdan takvim hazırlanması sağlanır.\nİlerleyen aşamalarda otomatik takvim hazırlama özelliği kullanılarak takvim hazırlanması sağlanır.\nVektörel çizim programında istenilen ölçü ve şekilde gemici takvimi hazırlar.\nGemici takviminin özellikleri açıklanarak nasıl yapılacağı gösterilir.\nVektörel çizim programında istenilen ölçü ve şekilde masa sümeni hazırlar.\nMasa sümeninin özellikleri açıklanarak nasıl yapılacağı gösterilir.\nVektörel çizim programında istenilen ölçü ve şekilde üçgen takvim hazırlar.\nÜçgen takvim özellikleri açıklanarak nasıl yapılacağı gösterilir."
+          "E": "Tek Yaprak Takvim Hazırlama – Takvimin Tanımı ve Tarihçesi\nTek Yaprak Takvim Hazırlama – Grafik Tasarım ve Bir Tasarım Ürünü Olarak Takvim\nTek Yaprak Takvim Hazırlama – Takvim Çeşitleri\nTek Yaprak Takvim Hazırlama – Takvim Tasarımına Hazırlık\nTek Yaprak Takvim Tasarım ve Baskı Öncesi Süreçleri\nGemici Takvimi Hazırlama – Tasarım Süreci\nMasa Sümeni Hazırlama – Montaj Süreci",
+          "D": "Vektörel çizim programında istenilen ölçü ve şekilde tek yaprak takvim hazırlar.\nVektörel çizim programında otomatik takvim hazırlama özelliği olsa da sıfırdan takvim hazırlanması sağlanır.\nİlerleyen aşamalarda otomatik takvim hazırlama özelliği kullanılarak takvim hazırlanması sağlanır.\nVektörel çizim programında istenilen ölçü ve şekilde gemici takvimi hazırlar.\nVektörel çizim programında istenilen ölçü ve şekilde masa sümeni hazırlar.\nMasa sümeninin özellikleri açıklanarak nasıl yapılacağı gösterilir.\nVektörel çizim programında istenilen ölçü ve şekilde üçgen takvim hazırlar.",
+          "weights": "1,2,3,4,25,30,30"
         },
         {
           "theme": "Broşür-katalog Hazırlama",
           "hours": "104",
-          "E": "Tek kırım broşür hazırlamak\nİki kırımlı broşür hazırlamak\nZigzag kırım broşür hazırlamak\nKatalog hazırlamak",
-          "D": "Vektörel çizim programında tek kırım broşür hazırlar.\nBroşür özellikleri açıklanır.\nKırım şekilleri açıklanır.\nVektörel çizim programında iki kırımlı broşür hazırlar.\nVektörel çizim programında zigzag kırım broşür hazırlar.\nVektörel çizim programında istenilen ölçü ve şekilde katalog hazırlar."
+          "E": "Tek Kırım Broşür Hazırlama – Broşürün Tanımı\nTek Kırım Broşür Hazırlama – Broşür Çeşitleri\nTek Kırım Broşür Hazırlama – Broşür Üretimine Hazırlık\nTek Kırım Broşür Tasarımı Uygulama Süreci\nİki Kırım Broşürün Yapısı\nZikzak Kırım Broşürün Yapısı\nKataloğun Yapısı",
+          "D": "Vektörel çizim programında tek kırım broşür hazırlar.\nVektörel çizim programında tek kırım broşür hazırlar.\nBroşür özellikleri açıklanır.\nKırım şekilleri açıklanır.\nVektörel çizim programında iki kırımlı broşür hazırlar.\nVektörel çizim programında zigzag kırım broşür hazırlar.\nVektörel çizim programında istenilen ölçü ve şekilde katalog hazırlar.",
+          "weights": "1,1,23,17,12,10,10"
         },
         {
           "theme": "Etiket Hazırlama",
           "hours": "64",
-          "E": "Tek renk etiket hazırlamak\nÇok renk tire etiket hazırlamak\nTramlı etiket hazırlamak",
-          "D": "Vektörel çizim programında tek renk etiket hazırlar.\nVektörel çizim programında çok renk tire etiket hazırlar.\nVektörel çizim programında tramlı etiket hazırlar."
+          "E": "Tek Renk Etiket Hazırlama – Etiket\nTek Renk Etiket Hazırlama – Etiket Tasarımına Hazırlık\nTek Renk Etiket Hazırlama – Tasarım Süreci\nTrikromi Renklerle Çok Renk Tire Etiket\nSpot Renklerle Çok Renk Tire Etiket\nTrikromi ve Spot Renklerle Çok Renk Tire Etiket",
+          "D": "Vektörel çizim programında tek renk etiket hazırlar.\nVektörel çizim programında tek renk etiket hazırlar.\nVektörel çizim programında çok renk tire etiket hazırlar.\nVektörel çizim programında çok renk tire etiket hazırlar.\nVektörel çizim programında tramlı etiket hazırlar.\nVektörel çizim programında tramlı etiket hazırlar.",
+          "weights": "4,3,17,17,1,1"
         },
         {
           "theme": "Özel Kesimli Tasarımlar Hazırlama",

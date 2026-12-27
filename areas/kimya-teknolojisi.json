@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 1,
+  "version": 2,
   "area": "Kimya Teknolojisi",
   "courses": [
     {
@@ -11,75 +11,84 @@
         {
           "theme": "Laboratuvarda Güvenli Çalışma",
           "hours": "20",
-          "D": "Laboratuvarda güvenli çalışma yapabilme",
-          "E": "Laboratuvarda Çalışma Kuralları Laboratuvardaki Malzemeler ve Temizliği",
+          "D": "Laboratuvarda güvenli çalışma yapabilme\nLaboratuvarda güvenli çalışma yapabilme\nLaboratuvarda güvenli çalışma yapabilme\nLaboratuvarda güvenli çalışma yapabilme\nLaboratuvarda güvenli çalışma yapabilme\nLaboratuvarda güvenli çalışma yapabilme\nLaboratuvarda güvenli çalışma yapabilme\nLaboratuvarda güvenli çalışma yapabilme\nLaboratuvarda güvenli çalışma yapabilme\nLaboratuvarda güvenli çalışma yapabilme",
+          "E": "Laboratuvarda Temel Çalışma Kuralları\nGüvenlik ve Uyarı İşaretleri\nKişisel Koruyucu Donanımlar (KKD)\nLaboratuvarda Bulunması Gereken Güvenlik Araçları\nGüvenlik Bilgi Formu\nKimyasal Maddelere ve Ürünlere Ait Etiketler ve Etiketleme\nLaboratuvar Kazalarında İlk Yardım\nLaboratuvarda Kullanılan Malzemeler\nLaboratuvarda Kullanılan Cihazlar\nLaboratuvar Ekipmanlarının Temizliği",
           "steps": "Laboratuvarda kullanılan kimyasalların malzeme güvenlik bilgi formları ile ilgili bilgileri öğrencilerle beraber değerlendirmek Laboratuvar malzemelerinin tanınmasıyla ilgili uygulama yapmak Laboratuvar ekipmanlarının temizliğine ilişkin uygulama yapmak",
-          "values": "D2.2, D18.2"
+          "values": "D2.2, D18.2",
+          "weights": "1,3,3,1,1,2,1,2,2,2"
         },
         {
           "theme": "Mesleki Sayısal İşlemler",
           "hours": "20",
-          "D": "Mesleki sayısal işlemleri yapabilme",
-          "E": "Basit Matematiksel İşlemler Logaritma",
+          "D": "Mesleki sayısal işlemleri yapabilme\nMesleki sayısal işlemleri yapabilme\nMesleki sayısal işlemleri yapabilme\nMesleki sayısal işlemleri yapabilme\nMesleki sayısal işlemleri yapabilme",
+          "E": "Basit Matematiksel İşlemler – Rasyonel Sayılarda İşlemler\nBasit Matematiksel İşlemler – Ondalık Sayılarda İşlemler\nBasit Matematiksel İşlemler – Üslü Sayılarda İşlemler\nBasit Matematiksel İşlemler – Köklü Sayılarda İşlemler\nBasit Matematiksel İşlemler – Oran-Orantı Hesaplamaları",
           "steps": "Kesirli, Ondalıklı, Üslü ve Köklü sayılarla dört işlem yapmak Oran/orantı hesapları yapmak On tabanına göre logaritma işlemi yapmak Logaritmayı kullanarak pH hesaplaması yapmak",
-          "values": "D5.3"
+          "values": "D5.3",
+          "weights": "9,5,4,3,3"
         },
         {
           "theme": "Element ve Bileşikler",
           "hours": "60",
-          "D": "Element ve bileşikleri açıklayabilme",
-          "E": "Elementlerin Özellikleri Bileşiklerin Özellikleri Atomun Yapısı Atom Orbitalleri Periyodik Tabloya Yerleşim Periyodik Özellikler Kimyasal Türler Arası Etkileşimler",
+          "D": "Element ve bileşikleri açıklayabilme\nElement ve bileşikleri açıklayabilme\nElement ve bileşikleri açıklayabilme\nElement ve bileşikleri açıklayabilme\nElement ve bileşikleri açıklayabilme\nElement ve bileşikleri açıklayabilme\nElement ve bileşikleri açıklayabilme\nElement ve bileşikleri açıklayabilme\nElement ve bileşikleri açıklayabilme\nElement ve bileşikleri açıklayabilme\nElement ve bileşikleri açıklayabilme\nElement ve bileşikleri açıklayabilme",
+          "E": "Atomun Yapısı – Atomu Oluşturan Tanecikler\nAtomun Yapısı – Atomla İlgili Kavramlar\nBohr Atom Teorisi / Modern Atom Teorisi\nAtom Orbitalleri – Elektronların Orbitallere Dağılımı (Konfigürasyon)\nAtom Orbitalleri – Küresel Simetri\nPeriyodik Tabloda Elementlerin Yerleşim Esasları\nPeriyodik Tabloya Yerleşim – Elementlerin Sınıflandırılması\nPeriyodik Özellikler – Atom Yarıçapı\nPeriyodik Özellikler – İyonlaşma Enerjisi / Elektron İlgisi\nPeriyodik Özellikler – Elektronegatiflik\nPeriyodik Özellikler – Metalik-Ametalik Özellik\nGüçlü Etkileşimler / Zayıf Etkileşimler",
           "steps": "Verilen örnekleri element ve bileşik olarak sınıflandırmak Element sembolleri ve bileşik formülleriyle isimleri eşleştirme uygulaması yapmak Atom numarası verilen elementlerin periyodik tablodaki yerini bularak sınıflandırmak Periyodik tablodaki blokları özelliklerine göre sınıflandırmak Katyon ve anyonlardan bileşik oluşturup adlandırmak Molekül modelleriyle bileşik oluşturmak ve bağ yapılarını açıklamak Maddelerin fiziksel özelliklerini (çözünürlük, erime noktası, kaynama noktası vb.) yapılarındaki bağlar bakımından incelemek",
-          "skills": "SDB2.2"
+          "skills": "SDB2.2",
+          "weights": "2,4,2,3,4,3,3,2,4,4,3,3"
         },
         {
           "theme": "Kimyasal Tepkimeler",
           "hours": "60",
-          "D": "Kimyasal tepkimelerle ilgili hesaplama yaparak deney yapabilme",
-          "E": "Kimyanın Temel Kanunları Mol Kavramı Kimyasal Tepkimeler ve Denklemler Kimyasal Tepkimelerde Hesaplamalar",
+          "D": "Kimyasal tepkimelerle ilgili hesaplama yaparak deney yapabilme\nKimyasal tepkimelerle ilgili hesaplama yaparak deney yapabilme\nKimyasal tepkimelerle ilgili hesaplama yaparak deney yapabilme\nKimyasal tepkimelerle ilgili hesaplama yaparak deney yapabilme\nKimyasal tepkimelerle ilgili hesaplama yaparak deney yapabilme\nKimyasal tepkimelerle ilgili hesaplama yaparak deney yapabilme\nKimyasal tepkimelerle ilgili hesaplama yaparak deney yapabilme\nKimyasal tepkimelerle ilgili hesaplama yaparak deney yapabilme",
+          "E": "Kimyanın Temel Kanunları – Kütlenin Korunumu Kanunu\nKimyanın Temel Kanunları – Sabit Oranlar Kanunu\nKimyanın Temel Kanunları – Katlı Oranlar Kanunu\nKimyasal Değişmeler\nTepkimelerin Denkleştirilmesi\nKimyasal Tepkime Türleri\nMiktar-Mol Hesaplamaları\nStokiyometri Hesaplamaları",
           "steps": "Kurşun(II) iyodürün çökelmesi deneyini yapmak Demir(II) sülfür bileşiğinin elde edilmesi deneyini yapmak KClO3’tan MnO2 katalizörlüğünde O2 eldesi deneyini yapmak CaO’ten Ca(OH)2 eldesi deneyini yapmak HCl ve NaOH bileşiklerinin fenolftaleyn eşliğinde nötralleşme deneyi yapmak Yanıcı bir maddeyi (kâğıt, talaş, etanol vb.) yakmak",
           "skills": "SDB2.2",
           "values": "D3.4, D17.2",
-          "literacy": "OB7"
+          "literacy": "OB7",
+          "weights": "2,4,11,2,3,6,3,3"
         },
         {
           "theme": "Kütle ve Hacim",
           "hours": "30",
-          "D": "Kütle ve hacim ölçümü yapabilme",
-          "E": "Kütle Hacim",
+          "D": "Kütle ve hacim ölçümü yapabilme\nKütle ve hacim ölçümü yapabilme\nKütle ve hacim ölçümü yapabilme\nKütle ve hacim ölçümü yapabilme",
+          "E": "Kütle Ölçümü\nKütle Ölçüm Araçları\nSıvılarda Hacim Ölçümü\nKatılarda Hacim Ölçümü",
           "steps": "Analitik terazide tartım işlemi yapmak Bir maddeden belirli miktarda tartım almak Pipetle hacim ölçmek Mezürle hacim ölçmek Büretle hacim ölçmek Düzgün bir geometrik şekle sahip cismin hacmini hesaplamak Düzgün geometrik şekli olmayan katıların hacmini ölçmek",
-          "values": "D17.2"
+          "values": "D17.2",
+          "weights": "1,5,4,4"
         },
         {
           "theme": "Özkütle ve Viskozite",
           "hours": "30",
-          "D": "Özkütle, viskozite ve yüzey gerilimi ile ilgili deney yapabilme",
-          "E": "Özkütle Yüzey Gerilimi Viskozite",
+          "D": "Özkütle, viskozite ve yüzey gerilimi ile ilgili deney yapabilme\nÖzkütle, viskozite ve yüzey gerilimi ile ilgili deney yapabilme\nÖzkütle, viskozite ve yüzey gerilimi ile ilgili deney yapabilme\nÖzkütle, viskozite ve yüzey gerilimi ile ilgili deney yapabilme\nÖzkütle, viskozite ve yüzey gerilimi ile ilgili deney yapabilme\nÖzkütle, viskozite ve yüzey gerilimi ile ilgili deney yapabilme\nÖzkütle, viskozite ve yüzey gerilimi ile ilgili deney yapabilme",
+          "E": "Katılarda Özkütle\nSıvılarda Özkütle\nYüzey Gerilimini Etkileyen Faktörler\nYüzey Geriliminin Günlük Hayat ve Endüstride Kullanım Alanları\nYüzey Geriliminin Ölçülmesi\nViskoziteye Etki Eden Faktörler\nViskozitenin Ölçülmesi",
           "steps": "Süzme ile ayırma yapmak Özkütle farkı ile ayırma yapmak Çözünürlük farkı ile ayırma yapmak Katı iyodu süblimleştirmek Mıknatıslama yöntemiyle ayırma işlemi yapmak Damıtma ile ayırma uygulaması yapmak Ekstraksiyonla ayırma uygulaması yapmak Kristallendirme ile ayırma uygulaması yapmak",
           "values": "D2.1, D5.2, D17.2",
-          "literacy": "OB8"
+          "literacy": "OB8",
+          "weights": "2,6,2,2,2,2,2"
         },
         {
           "theme": "Karışımlar",
           "hours": "60",
-          "D": "Heterojen ve homojen karışımları ayırabilme",
-          "E": "Karışımların Sınıflandırılması Heterojen Karışımların Ayrılması Homojen Karışımların Ayrılması",
+          "D": "Heterojen ve homojen karışımları ayırabilme\nHeterojen ve homojen karışımları ayırabilme\nHeterojen ve homojen karışımları ayırabilme\nHeterojen ve homojen karışımları ayırabilme\nHeterojen ve homojen karışımları ayırabilme\nHeterojen ve homojen karışımları ayırabilme\nHeterojen ve homojen karışımları ayırabilme\nHeterojen ve homojen karışımları ayırabilme\nHeterojen ve homojen karışımları ayırabilme\nHeterojen ve homojen karışımları ayırabilme",
+          "E": "Heterojen Karışımlar\nHomojen Karışımlar (Çözelti)\nTanecik Boyutu Farkı ile Ayırma\nÖzkütle Farkı ile Ayırma\nÇözünürlük Farkından Yararlanarak Ayırma\nSüblimleştirme ile Ayırma\nManyetik Özellikten Yararlanarak Ayırma\nDamıtma (Destilasyon) ile Ayırma\nEkstraksiyon (Özütleme) ile Ayırma\nKristallendirme ile Ayırma Yöntemi",
           "steps": "Kütlece % derişimi belli olan çözelti hazırlamak Hacimce % derişimi belli olan çözelti hazırlamak Molar derişimi belli olan çözelti hazırlamak Çözelti seyreltme işlemi yapmak",
           "skills": "SDB2.2",
           "values": "D17.2, D18.2",
-          "literacy": "OB7"
+          "literacy": "OB7",
+          "weights": "2,2,2,3,1,2,2,4,2,2"
         },
         {
           "theme": "Çözelti Hazırlama",
           "hours": "60",
-          "D": "Çözelti hazırlayabilme",
-          "E": "Kütlece ve Hacimce % Derişim Molar, Normal, Molal ve ppm Derişim Çözeltileri Seyreltme ve Deriştirme Çözeltilerin Muhafazası"
+          "D": "Çözelti hazırlayabilme\nÇözelti hazırlayabilme\nÇözelti hazırlayabilme\nÇözelti hazırlayabilme\nÇözelti hazırlayabilme\nÇözelti hazırlayabilme\nÇözelti hazırlayabilme\nÇözelti hazırlayabilme\nÇözelti hazırlayabilme\nÇözelti hazırlayabilme",
+          "E": "Kütlece % Derişim\nKütlece ve Hacimce % Derişim – Hacimce % Derişim\nKütlece ve Hacimce % Derişim – Yüzde Çözeltileri Hazırlarken Dikkat Edilecek Hususlar\nMolar Derişim (Molarite)\nNormal Derişim (Normalite)\nMolal Derişim (Molalite)\nppm (parts per million) Derişim\nMolar Çözeltilerin Hazırlanması\nSeyreltme\nDeriştirme",
+          "weights": "1,1,2,2,1,1,2,5,2,2"
         },
         {
           "theme": "Asitler ve Bazlar",
           "hours": "20",
-          "D": "Asit, baz, tuz ve oksitlerin özellikleriyle ilgili deney yapabilme",
-          "E": "Asitlerin Özellikleri Bazların Özellikleri pH Ölçümü Tuzların Özellikleri Oksitlerin Özellikleri"
+          "D": "Asit, baz, tuz ve oksitlerin özellikleriyle ilgili deney yapabilme\nAsit, baz, tuz ve oksitlerin özellikleriyle ilgili deney yapabilme\nAsit, baz, tuz ve oksitlerin özellikleriyle ilgili deney yapabilme\nAsit, baz, tuz ve oksitlerin özellikleriyle ilgili deney yapabilme\nAsit, baz, tuz ve oksitlerin özellikleriyle ilgili deney yapabilme\nAsit, baz, tuz ve oksitlerin özellikleriyle ilgili deney yapabilme\nAsit, baz, tuz ve oksitlerin özellikleriyle ilgili deney yapabilme\nAsit, baz, tuz ve oksitlerin özellikleriyle ilgili deney yapabilme\nAsit, baz, tuz ve oksitlerin özellikleriyle ilgili deney yapabilme\nAsit, baz, tuz ve oksitlerin özellikleriyle ilgili deney yapabilme\nAsit, baz, tuz ve oksitlerin özellikleriyle ilgili deney yapabilme\nAsit, baz, tuz ve oksitlerin özellikleriyle ilgili deney yapabilme",
+          "E": "Asitlerin Genel Özellikleri\nAsitlerin Hayatımızdaki Etkileri\nBazların Genel Özellikleri\nBazların Hayatımızdaki Etkileri\npH ÖLÇÜMÜ – İndikatörler\npH Kavramı\nAsit ve Baz Çözeltilerinin pH Ölçümü\nTuzların Genel Özellikleri\nTuzların Sınıflandırılması\nTuzların Özellikleri – Laboratuvarda ve Günlük Yaşamda Sık Karşılaşılan Tuzlar\nOksitlerin Sınıflandırılması\nOksitlerin Özellikleri – Oksijenin Diğer İkili Bileşikleri",
+          "weights": "1,5,2,3,2,1,2,2,2,3,1,1"
         }
       ],
       "hash": "c03f05293988fcd5c29d5dfa21930915f43838dc85fa7a866f3934adfd154b49",
@@ -94,7 +103,7 @@
     {
       "name": "10_KİMYASAL KİNETİK_DBF 10",
       "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf11/kimya.rar",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/kimya.rar",
       "units": [
         {
           "theme": "Gazlar ve Özellikleri",
@@ -135,15 +144,15 @@
       "revision": 1
     },
     {
-      "name": "LASTİK SEÇİMİ VE SINIFLANDIRILMASI 11",
+      "name": "LASTİK SEÇİMİ VE SINIFLANDIRILMASI 10",
       "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf11/kimya.rar",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/kimya.rar",
       "units": [
         {
           "theme": "Araca Uygun Lastik Seçimi",
           "hours": "36",
-          "E": "Lastiğin Yapısı ve Görevleri\nLastiğin Tanımlanmasında Kullanılan Temel Ölçümler\nLastikteki Yanak Markalarını Okuma",
-          "D": "Lastiğin yapısını ve görevlerini ayırt eder.\nLastiğin tanımlanmasında kullanılan temel ölçümleri yapar.\nLastikteki yanak markalamasını okuyup açıklar."
+          "E": "Lastiğin Yapısı ve Görevleri – Lastiklerin ana kısımlarının lastikler üzerinde kavraması sağlanır\nLastiğin Yapısı ve Görevleri – Lastiklerin ana kısımlarının görevleri\nLastiğin Yapısı ve Görevleri – Lastiklerde yapısal farklar\nLastiğin Yapısı ve Görevleri – Lastikler yapılarına göre sınıflandırılır\nLastiklerin kesit yüksekliğini ve genişliği\nLastiklerde bulunan kesit oranının anlamları\nLastiklerde dış jant çapının anlamı\nLastiklerde kat muadili, yük sınıfı, yük indeksi, hız sembolü, şişirme – Çeşitli lastiklerin ebat ölçüleri\nLastik yanağında bulunan ebat, kat muadili, üretim tarihi, şişirme\nLastik yanağında bulunan etiketi ve ölçülerin anlamı\nLastik yanağında bulunan ifadelerin standardı\nLastikte markalamanın önemini örneklerle",
+          "D": "Lastiğin yapısını ve görevlerini ayırt eder.\nLastiğin yapısını ve görevlerini ayırt eder.\nLastiğin yapısını ve görevlerini ayırt eder.\nLastiğin yapısını ve görevlerini ayırt eder.\nLastiğin tanımlanmasında kullanılan temel ölçümleri yapar.\nLastiğin tanımlanmasında kullanılan temel ölçümleri yapar.\nLastiğin tanımlanmasında kullanılan temel ölçümleri yapar.\nLastiğin tanımlanmasında kullanılan temel ölçümleri yapar.\nLastikteki yanak markalamasını okuyup açıklar.\nLastikteki yanak markalamasını okuyup açıklar.\nLastikteki yanak markalamasını okuyup açıklar.\nLastikteki yanak markalamasını okuyup açıklar."
         },
         {
           "theme": "Araç Lastiklerinin Sınıflandırılması",
@@ -154,17 +163,15 @@
       ],
       "hash": "4f7aa856322061d250e4560d977ac338315f0c21aa44052edb74c7f8227a951b",
       "formDate": "10.07.2025",
-      "grade": "11",
+      "grade": "10",
       "schoolType": "MTAL",
       "year": "2026-2027",
-      "revision": 1,
-      "book": "/upload/dersmateryali/pdf/LASTİK SEÇİMİ VE SINIFLANDIRILMASI 11-12 (Kimya Teknolojisi).pdf",
-      "bookDate": "14.09.2026"
+      "revision": 1
     },
     {
-      "name": "LASTİK ÜRETİM PROSESİ 11",
+      "name": "LASTİK ÜRETİM PROSESİ 10",
       "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf11/kimya.rar",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/kimya.rar",
       "units": [
         {
           "theme": "Lastik Karışımı Oluşturma",
@@ -175,20 +182,20 @@
         {
           "theme": "Lastik Bileşenleri Oluşturma",
           "hours": "35",
-          "E": "Lastiğin Sırt ve Yanak Bileşenlerini Oluşturma\nLastiğin Gövde Katlarını ve Çelik Kuşakları Oluşturma\nLastik Topuğu Oluşturma",
-          "D": "Lastiğin sırt ve yanak bileşenlerini oluşturur.\nLastiğin gövde katlarını ve çelik kuşaklarını oluşturur.\nLastik topuğu oluşturur."
+          "E": "Ekstrüder çeşitleri, kullanıldığı alanlar, çalışma prensipleri şekiller\nEkstrüder bıçağı, yanak ve sırtların kesilmesi işlemi\nKalenderlerin yapısı şema çizerek\nKalenderin çalışma prensibi ve top ayarlarının önemi\nKalenderleri çeşitleri, kullanım alanları listelenir ve lastiğin gövde\nLastik Topuğu Oluşturma – Çember makinelerinin görevleri, çeşitleri ve çemberlerde ölçü kontrolünün\nLastik Topuğu Oluşturma – Üretilmiş çemberlere uygulanan işlemler uygulanarak topuğu",
+          "D": "Lastiğin sırt ve yanak bileşenlerini oluşturur.\nLastiğin sırt ve yanak bileşenlerini oluşturur.\nLastiğin gövde katlarını ve çelik kuşaklarını oluşturur.\nLastiğin gövde katlarını ve çelik kuşaklarını oluşturur.\nLastiğin gövde katlarını ve çelik kuşaklarını oluşturur.\nLastik topuğu oluşturur.\nLastik topuğu oluşturur."
         },
         {
           "theme": "Ham Lastik Üretimi",
           "hours": "25",
-          "E": "Çapraz Katlı Ham Lastik Üretimi\nRadyal Ham Lastik Üretimi",
-          "D": "Çapraz katlı ham lastik üretimi yapar.\nRadyal ham lastik üretimi yapar."
+          "E": "Çapraz Katlı Ham Lastik Üretimi – Lastik imal makinesinin (taburun) yapısı şekil çizerek\nÇapraz Katlı Ham Lastik Üretimi – Lastik imal makinelerinin çalışma prensibi\nÇapraz Katlı Ham Lastik Üretimi – Çapraz katlı ham lastiğin üretiminde yapılan işlemleri uygulayarak çapraz\nÇapraz Katlı Ham Lastik Üretimi – Ham lastik üretiminde kullanılan uyarı levhaları uygulamalı olarak\nRadyal Ham Lastik Üretimi – Radyal ham lastiği üretiminde kullanılacak malzemeler listelenir, radyal\nRadyal Ham Lastik Üretimi – Radyal katlı ham lastiğin üretiminde yapılan işlemleri uygulayarak çapraz\nRadyal Ham Lastik Üretimi – Radyal lastiklerin avantajlı yönleri",
+          "D": "Çapraz katlı ham lastik üretimi yapar.\nÇapraz katlı ham lastik üretimi yapar.\nÇapraz katlı ham lastik üretimi yapar.\nÇapraz katlı ham lastik üretimi yapar.\nRadyal ham lastik üretimi yapar.\nRadyal ham lastik üretimi yapar.\nRadyal ham lastik üretimi yapar."
         },
         {
           "theme": "Lastiğe Şekil Verme",
           "hours": "30",
-          "E": "Ham Lastiği Boyama\nHam Lastiği Pişirme",
-          "D": "Ham lastiği boyama işlemini yapar.\nHam lastiği pişirme işlemini yapar."
+          "E": "Ham Lastiği Boyama – Organik pigmentlerin (boyanın) özellikleri ve inorganik pigmentlerin\nHam Lastiği Boyama – Standart dışı boyamada oluşan yapısal hatalar örnekler üzerinde\nHam Lastiği Boyama – Boya makinesinin bölümleri şekiller üzerinde\nHam Lastiği Boyama – Boya makinesinde ham lastiği boyama işlemi\nHam Lastiği Boyama – Ham lastiğin boyanma amacı\nHam Lastiği Pişirme – Lastikte pişirme işlemi\nHam Lastiği Pişirme – Presin yapısı şekiller çizerek – Ham lastiğin pişirilmesindeki işlem sırası\nPişirme makinelerinin çeşitleri fotoğrafları gösterilerek – Vulkanizasyon sistemleri formülasyonlar üzerinde\nVulkanizasyonda kullanılan kimyasal maddelerin kullanım amaçları – Erken pişmenin nedenleri ve zararları\nHam Lastiği Pişirme – Geç pişmenin nedenleri ve zararları – Uygun preste ham lastiği pişirme işlemi",
+          "D": "Ham lastiği boyama işlemini yapar.\nHam lastiği boyama işlemini yapar.\nHam lastiği boyama işlemini yapar.\nHam lastiği boyama işlemini yapar.\nHam lastiği boyama işlemini yapar.\nHam lastiği pişirme işlemini yapar.\nHam lastiği pişirme işlemini yapar.\nHam lastiği pişirme işlemini yapar.\nHam lastiği pişirme işlemini yapar.\nHam lastiği pişirme işlemini yapar."
         },
         {
           "theme": "Lastikte Son Kontrol",
@@ -199,53 +206,51 @@
         {
           "theme": "Lastik ve Hammaddelerini Depolama",
           "hours": "25",
-          "E": "Lastikleri Depolama\nLastik Hammaddelerini Depolama",
-          "D": "İş sağlığı ve güvenliği tedbirlerini alarak TSE ve TS ISO standartlarına uygun şekilde lastikleri depolar.\nLastik ham maddelerini depolar."
+          "E": "Lastikleri Depolama – Lastiklerin depolanmasında depo koşulları\nLastikleri Depolama – Lastiklerin depolama işlemi\nLastikleri Depolama – İç lastiklerin depolama standartları\nLastikleri Depolama – İç lastiklerin depolama işlemi, Eski lastiklerin depolanması\nLastik Hammaddelerini Depolama – Lastik hammaddeleri sınıflandırılır\nLastik Hammaddelerini Depolama – Lastik hammaddelerinin depolama koşulları açıklanarak, örnek hammaddeler",
+          "D": "İş sağlığı ve güvenliği tedbirlerini alarak TSE ve TS ISO standartlarına uygun şekilde lastikleri depolar.\nİş sağlığı ve güvenliği tedbirlerini alarak TSE ve TS ISO standartlarına uygun şekilde lastikleri depolar.\nİş sağlığı ve güvenliği tedbirlerini alarak TSE ve TS ISO standartlarına uygun şekilde lastikleri depolar.\nİş sağlığı ve güvenliği tedbirlerini alarak TSE ve TS ISO standartlarına uygun şekilde lastikleri depolar.\nLastik ham maddelerini depolar.\nLastik ham maddelerini depolar."
         }
       ],
       "hash": "359c7e767968149a3e2189ec6eb15ccce8d05bed95082d0a6e4cdd01521be657",
       "formDate": "10.07.2025",
-      "grade": "11",
+      "grade": "10",
       "schoolType": "MTAL",
       "year": "2026-2027",
-      "revision": 1,
-      "book": "/upload/dersmateryali/pdf/LASTİK ÜRETİM PROSESİ 11-12 (Kimya Teknolojisi).pdf",
-      "bookDate": "14.09.2026"
+      "revision": 1
     },
     {
-      "name": "LASTİK ÜRETİMİNE GİRİŞ 11",
+      "name": "LASTİK ÜRETİMİNE GİRİŞ 10",
       "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf11/kimya.rar",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/kimya.rar",
       "units": [
         {
           "theme": "Doğal Kauçuk Özellikleri ve Testleri",
           "hours": "36",
-          "E": "Doğal Kauçukta Yağ ve Kirlilik Testi\nDoğal Kauçukta Nem ve Kül Tayini\nDoğal Kauçukta Viskozite Mooney Testi",
-          "D": "Yağ ve kirlilik testini yapar.\nNem ve kül tayini yapar.\nViskozite Mooney testini yapar."
+          "E": "Doğal kauçuğun elde edilme yolları, özellikleri, yapısı ve kullanım alanları\nDoğal kauçukta yağ ve kirlilik testlerinin işlem basamakları\nDoğal kauçukta yağ ve kirlilik testlerinde gerekli olan hesaplamalar\nDoğal Kauçukta Nem ve Kül Tayini – Doğal kauçukta nem ve kül testlerinin işlem basamakları örneklerle\nDoğal Kauçukta Nem ve Kül Tayini – Doğal kauçukta nem ve kül testlerinde gerekli olan hesaplamalar\nViskozite ve akışkanlık kavramları\nDoğal kauçukta mastikasyon işlemi\nDoğal kauçukta viskozite Mooney testinin işlem basamakları numune üzerinde",
+          "D": "Yağ ve kirlilik testini yapar.\nYağ ve kirlilik testini yapar.\nYağ ve kirlilik testini yapar.\nNem ve kül tayini yapar.\nNem ve kül tayini yapar.\nViskozite Mooney testini yapar.\nViskozite Mooney testini yapar.\nViskozite Mooney testini yapar."
         },
         {
           "theme": "Sentetik Kauçukların Özellikleri ve Testleri",
           "hours": "36",
-          "E": "Sentetik Kauçuklarda Viskozite Mooney Testi\nETA Ekstraksiyonu\nReolojik Kontrol\nSentetik Kauçuklarda Nem ve Kül Tayini",
-          "D": "Viskozite Mooney testini yapar.\nETA ekstraksiyonu yapar.\nReolojik kontrol yapar.\nNem ve kül tayini yapar."
+          "E": "Sentetik kauçuğu türleri ve sentetik kauçukların yapıları\nSentetik kauçukların özellikleri, kullanım alanları\nSentetik kauçukta viskozite Mooney Testinin işlem basamakları örnekler\nETA Ekstraksiyonu – Sentetik kauçuklarda ETA ekstraksiyonunun önemi\nETA Ekstraksiyonu – Sentetik kauçukta ETA ekstraksiyonunun işlem basamakları\nETA Ekstraksiyonu – Sentetik kauçuklarda yüzde yağ miktarının hesaplanması\nReolojik Kontrol – Sentetik kauçuklarda vulkanizasyon işlemi\nReolojik Kontrol – Sentetik kauçuklarda reolojik kontrolün önemi, vulkanizasyon eğrisi\nReolojik Kontrol – Sentetik kauçuğa uygulanan reolojik kontrol testinin işlem basamakları ve\nSentetik kauçuklarda nem testinin işlem basamakları ve yüzde nem miktarı\nSentetik kauçuklarda kül testinin işlem basamakları açıklanır ve yüzde kül",
+          "D": "Viskozite Mooney testini yapar.\nViskozite Mooney testini yapar.\nViskozite Mooney testini yapar.\nETA ekstraksiyonu yapar.\nETA ekstraksiyonu yapar.\nETA ekstraksiyonu yapar.\nReolojik kontrol yapar.\nReolojik kontrol yapar.\nReolojik kontrol yapar.\nNem ve kül tayini yapar.\nNem ve kül tayini yapar."
         },
         {
           "theme": "Karbon Karası Testleri",
           "hours": "30",
-          "E": "DBP Adsorbsiyonu\nKarbon Karasında İyot Adsorbsiyonu\nKarbon Karasında Elek Artığı Analizi\nKarbon Karası Dağılımının Mikroskopla Tayini",
-          "D": "DBP adsorbsiyonu yapar.\nKarbon karasında iyot adsorbsiyonu yapar.\nKarbon karasında elek analizi yapar.\nKarbon karası dağılımının mikroskopla tayinini yapar."
+          "E": "DBP Adsorbsiyonu – Karbon karasının yapı özellikleri, üretim tekniğine göre karbon karaları\nKarbon karalarında DBP (dibütil ftalat) absorbsiyonu sayısı tayini – Karbon karalarında DBP (dibütil ftalat) absorbsi\nKarbon karasında iyot absorbsiyonu testinin işlem basamakları\nKarbon karasında iyot absorbsiyonu testi ile ilgili hesaplamalar\nKarbon karasında elek analizinin işlem basamakları\nKarbon karasında elek üstü yüzdesinin hesaplanması\nKarbon karasının sağlığa olan etkileri\nKarbon karasında, karbon karası dağılımının mikroskopla tayininin işlem",
+          "D": "DBP adsorbsiyonu yapar.\nDBP adsorbsiyonu yapar.\nKarbon karasında iyot adsorbsiyonu yapar.\nKarbon karasında iyot adsorbsiyonu yapar.\nKarbon karasında elek analizi yapar.\nKarbon karasında elek analizi yapar.\nKarbon karası dağılımının mikroskopla tayinini yapar.\nKarbon karası dağılımının mikroskopla tayinini yapar."
         },
         {
           "theme": "Yumuşatıcılar ve Testleri",
           "hours": "36",
-          "E": "Su Miktarı Tayini\nAlevlenme Noktası Tayini\nAnilin Noktası Tayini\nViskozite Tayini\nYoğunluk Tayini",
-          "D": "Su miktarı tayini yapar.\nAlevlenme noktası tayini yapar.\nAnilin noktası tayini yapar.\nViskozite tayini yapar.\nYoğunluk tayini yapar."
+          "E": "Yumuşatıcıların lastik karışımlarında kullanım amacı – Lastik karışımlarında kullanılan yumuşatıcıların sınıflandırıl\nYumuşatıcıların kullanımında dikkat edilmesi gereken hususlar – Yumuşatıcılarda yüzde su miktarı ile ilgili hesaplama\nAlevlenme Noktası Tayini – Yumuşatıcılarda alev alma özelliği olan maddelerle çalışmanın önemi\nYumuşatıcılarda alev alma özelliği olan maddelerin işaretlenmesi – Yumuşatıcılarda alevlenme noktası tayininin işlem\nAnilin Noktası Tayini – Mineral yağlarda anilin noktasının önemi\nAnilin Noktası Tayini – Yumuşatıcılarda anilin noktası tayininin işlem basamakları\nViskozite Tayini – Yumuşatıcılarda viskozite tayininin karışımdaki önemi\nYumuşatıcılarda viskozite tayininin işlem basamakları – Yumuşatıcılarda viskozite tayini hesaplamaları\nYoğunluk Tayini – Yoğunluk – Yoğunluk ölçümünde kullanılan cihazlar tanıtılır ve yoğunluk ölçme yöntemleri\nYoğunluk Tayini – Yumuşatıcılarda yoğunluk tayininin işlem basamakları – Yumuşatıcılarda yoğunluk tayini hesaplamaları",
+          "D": "Su miktarı tayini yapar.\nSu miktarı tayini yapar.\nAlevlenme noktası tayini yapar.\nAlevlenme noktası tayini yapar.\nAnilin noktası tayini yapar.\nAnilin noktası tayini yapar.\nViskozite tayini yapar.\nViskozite tayini yapar.\nYoğunluk tayini yapar.\nYoğunluk tayini yapar."
         },
         {
           "theme": "Reçineler- Yavaşlatıcılar ve Testleri",
           "hours": "36",
-          "E": "Reçinelerde Erime Noktası Tayini\nYavaşlatıcılarda Donma Noktası Tayini",
-          "D": "Reçinelerde erime noktası tayini yapar.\nLastik ham maddelerinde donma noktası tayini yapar."
+          "E": "Reçinelerde Erime Noktası Tayini – Lastik karışımında kullanılan reçinelerin görevleri, çeşitleri, kullanım\nReçinelerde Erime Noktası Tayini – Beyaz dolgu maddeleri ve türleri\nReçinelerde Erime Noktası Tayini – Lastik karışımlarında kullanılan aktifleştirici ve hızlandırıcı maddelerin\nReçinelerde Erime Noktası Tayini – Reçinelerde erime noktası tayininin işlem basamakları\nLastik karışımında kullanılan yavaşlatıcılar ve yavaşlatıcıların\nLastiğin pişirilmesi\nLastik karışımında pişirici maddelerin neler olduğunu ve pişiricilerin\nLastik hammaddelerinde donma noktası tayininin işlem basamakları",
+          "D": "Reçinelerde erime noktası tayini yapar.\nReçinelerde erime noktası tayini yapar.\nReçinelerde erime noktası tayini yapar.\nReçinelerde erime noktası tayini yapar.\nLastik ham maddelerinde donma noktası tayini yapar.\nLastik ham maddelerinde donma noktası tayini yapar.\nLastik ham maddelerinde donma noktası tayini yapar.\nLastik ham maddelerinde donma noktası tayini yapar."
         },
         {
           "theme": "Çelik Kord",
@@ -256,23 +261,21 @@
         {
           "theme": "Kord Bezi",
           "hours": "24",
-          "E": "Kord Bezinin Karışıma Yapışma Testi\nKord Bezinin Kopma Büküm Testi\nKord Bezinin Kısalma Oranı ve Yapı Tayini",
-          "D": "Kord bezinin karışıma yapışma testini yapar.\nKord bezinin büküm testini (torsion) yapar.\nKord bezinin kısalma oranı ve yapı tayinini yapar."
+          "E": "Tekstil kordun tanımı, sınıflandırılması, çeşitleri ve yapısı\nKord bezinin lastik karışımına yapışma testinin önemi ve yapışma testinin\nYapışma testi ile ilgili gerekli hesaplamalar\nKord Bezinin Kopma Büküm Testi – Kord bezinde büküm ve adım kavramları\nKord Bezinin Kopma Büküm Testi – Kord bezi etiketindeki bilgileri\nKord Bezinin Kopma Büküm Testi – Kord bezinde büküm testi – Kord bezinin bir metresindeki büküm sayısının hesaplanması\nKord bezinde kısalma testi\nKord bezinde yapı tayini",
+          "D": "Kord bezinin karışıma yapışma testini yapar.\nKord bezinin karışıma yapışma testini yapar.\nKord bezinin karışıma yapışma testini yapar.\nKord bezinin büküm testini (torsion) yapar.\nKord bezinin büküm testini (torsion) yapar.\nKord bezinin büküm testini (torsion) yapar.\nKord bezinin kısalma oranı ve yapı tayinini yapar.\nKord bezinin kısalma oranı ve yapı tayinini yapar."
         }
       ],
       "hash": "8d47f7f8d3dd167db96df13bfabc56f18f5ee4f12843d1887fddd3475c755ced",
       "formDate": "10.07.2025",
-      "grade": "11",
+      "grade": "10",
       "schoolType": "MTAL",
       "year": "2026-2027",
-      "revision": 1,
-      "book": "/upload/dersmateryali/pdf/LASTİK ÜRETİMİNE GİRİŞ 11-12 (Kimya Teknolojisi).pdf",
-      "bookDate": "14.09.2026"
+      "revision": 1
     },
     {
-      "name": "POLİMER KİMYA_DBF_25_01_23 11",
+      "name": "POLİMER KİMYA_DBF_25_01_23 10",
       "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf11/kimya.rar",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/kimya.rar",
       "units": [
         {
           "theme": "Polimer veÖzellikleri",
@@ -295,7 +298,7 @@
       ],
       "hash": "10182331a4f9dee1a256f107429492615deee9cc525b146b78e94d825d85b89c",
       "formDate": "10.07.2025",
-      "grade": "11",
+      "grade": "10",
       "schoolType": "MTAL",
       "year": "2026-2027",
       "revision": 1

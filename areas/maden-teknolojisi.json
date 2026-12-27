@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 1,
+  "version": 2,
   "area": "Maden Teknolojisi",
   "courses": [
     {
@@ -225,38 +225,41 @@
         {
           "theme": "Teknik Resim Temel Kavramları",
           "hours": "8",
-          "D": "Teknik resmin temel kavramlarını açıklayabilme",
-          "E": "Teknik Resim ve Önemi Teknik Resimde Kullanılan Kalem ve Silgiler Teknik Resimde Kullanılan Cetveller Teknik Resimde Kullanılan Gönyeler Teknik Resimde Kullanılan Pergel ve Şablonlar Teknik Resimde Kullanılan Resim Kâğıtları Teknik Resimde Kullanılan Çizim Araçlarının Saklanması",
+          "D": "Teknik resmin temel kavramlarını açıklayabilme\nTeknik resmin temel kavramlarını açıklayabilme\nTeknik resmin temel kavramlarını açıklayabilme\nTeknik resmin temel kavramlarını açıklayabilme\nTeknik resmin temel kavramlarını açıklayabilme",
+          "E": "Teknik Resmin Sektörel Önemi\nTeknik Resme Özgü Kalemler, Silgiler ve Özellikleri\nTeknik Resme Özgü Cetveller ve Özellikleri\nTeknik Resme Özgü Pergeller, Şablonlar ve Özellikleri\nTeknik Resme Özgü Resim Kâğıtlarının Temel Özellikleri",
           "steps": "Teknik resmin tarihsel gelişimine yönelik pano hazırlamak. Teknik resimde var olan standartların listesini yapmak. Teknik resimde kullanılan kalemler, silgiler ve bunların kullanıldığı yerlerin listesini / tablosunu yapmak. Teknik resimde kullanılan cetvel ve gönyelerin listesini yapmak. Teknik resimde kullanılan pergel ve şablon listelerini yapmak. Kâğıt çeşitlerinin dosyalama uygulamalarını yapmak.",
           "skills": "SDB3.1, SDB3.3",
           "values": "D3.2, D17.2",
-          "literacy": "OB1, OB4"
+          "literacy": "OB1, OB4",
+          "weights": "3,5,4,5,5"
         },
         {
           "theme": "Geometrik Çizimler",
           "hours": "10",
-          "D": "Geometrik çizimler Yapabilme",
-          "E": "Eğik ve Dik Standart Yazı",
+          "D": "Geometrik çizimler Yapabilme\nGeometrik çizimler Yapabilme",
+          "E": "Serbest Elle ve Çizim Takımlarıyla Çizgi Çalışmaları\nTeknik Resim Kurallarına Uygun Geometrik Şekiller Çizme",
           "steps": "Eğik ve dik standart yazı ile alfabe uygulaması yapmak. Eğik ve dik standart yazı ile çeşitli metin uygulamaları yapmak . Serbest elle çizgi çizme uygulaması yapmak. Teknik resim çizim araçları ile çeşitli çizgiler çizmek. Paralel ve dik doğruların çizimini yapmak. Doğru parçalarının bölünmesine ilişkin uygulamalar yapmak. Daire içine çokgen çizmek. Teğet çizim uygulamaları yapmak.",
           "skills": "SDB3.3",
           "values": "D3.1",
-          "literacy": "OB4"
+          "literacy": "OB4",
+          "weights": "13,13"
         },
         {
           "theme": "Görünüş Çıkarma ve Kesit Görünüşler",
           "hours": "30",
-          "D": "Görünüş çıkarma ve kesit işlemini yapabilme",
-          "E": "Görünüş Çıkarma Kesit Görünüşler",
+          "D": "Görünüş çıkarma ve kesit işlemini yapabilme\nGörünüş çıkarma ve kesit işlemini yapabilme\nGörünüş çıkarma ve kesit işlemini yapabilme\nGörünüş çıkarma ve kesit işlemini yapabilme\nGörünüş çıkarma ve kesit işlemini yapabilme\nGörünüş çıkarma ve kesit işlemini yapabilme\nGörünüş çıkarma ve kesit işlemini yapabilme",
+          "E": "Görünüş Çıkarma – İzdüşümler\nGörünüş Çıkarma – Temel İzdüşüm Düzlemleri\nGörünüş Çıkarma – Cisimlerin İzdüşümleri\nGörünüşler\nKesit Düzlemi\nKesit Alma Kuralları\nKesit Alındığı Hâlde Taranmayan Parçalar",
           "steps": "Noktanın izdüşümünü çizmek. Doğrunun izdüşümünü çizmek. Düzlemlerin izdüşümünü çizmek. Cisimlerin izdüşümünü çizmek. Serbest el Teknik resim çizim araçları kullanarak üç görünüş çizmek. Teknik resim çizim araçları kullanarak tek görünüşün yeterli olduğu çizim uygulaması yapmak. Teknik resim çizim araçları kullanarak iki veya daha fazla görünüş çizmek. Yardımcı, detay ve özel görünüş uygulamaları yapmak. Serbest el ve çizim takımlarıyla parçanın özelliğine uygun türde kesit alma uygulamaları yapmak.",
           "skills": "SDB3.3",
           "values": "D3.1",
-          "literacy": "OB4"
+          "literacy": "OB4",
+          "weights": "1,2,26,30,1,13,13"
         },
         {
           "theme": "Ölçülendirme, Yüzey İşlemleri ve Tolerans",
           "hours": "14",
-          "D": "Ölçülendirme, Yüzey ve Tolerans İşlemlerini Yapabilme",
-          "E": "Ölçülendirme Yüzey İşlemleri Tolerans",
+          "D": "Ölçülendirme, Yüzey ve Tolerans İşlemlerini Yapabilme\nÖlçülendirme, Yüzey ve Tolerans İşlemlerini Yapabilme\nÖlçülendirme, Yüzey ve Tolerans İşlemlerini Yapabilme\nÖlçülendirme, Yüzey ve Tolerans İşlemlerini Yapabilme\nÖlçülendirme, Yüzey ve Tolerans İşlemlerini Yapabilme\nÖlçülendirme, Yüzey ve Tolerans İşlemlerini Yapabilme\nÖlçülendirme, Yüzey ve Tolerans İşlemlerini Yapabilme\nÖlçülendirme, Yüzey ve Tolerans İşlemlerini Yapabilme\nÖlçülendirme, Yüzey ve Tolerans İşlemlerini Yapabilme\nÖlçülendirme, Yüzey ve Tolerans İşlemlerini Yapabilme\nÖlçülendirme, Yüzey ve Tolerans İşlemlerini Yapabilme\nÖlçülendirme, Yüzey ve Tolerans İşlemlerini Yapabilme",
+          "E": "Teknik Resim Kurallarına Uygun Ölçülendirme\nYüzey İşleme Sembollerinin Yapısı ve Çeşitleri\nBoyut Toleransları\nToleranslar – İSO Alıştırmaları\nŞekil ve Konum Toleransları\nİmalatta Kroki Çiziminin Önemi\nKroki Çiziminde İşlem Sırası\nPerspektif Çeşitleri\nParalel Perspektif\nMerkezî Perspektif\nİmalat Resminde Bulunması Gereken Özellikler\nTeknik Resim Kurallarına Uygun Ölçülendirme 217 adını gösterir",
           "steps": "Teknik resim kurallarına göre çizilen iş parçasının ölçülendirme uygulamalarını yapmak. Teknik resim kurallarına göre çizilen iş parçası resmi üzerine uygun yüzey işleme işaretleri çizmek.",
           "skills": "SDB3.3",
           "values": "D12.1",
@@ -382,14 +385,14 @@
         {
           "theme": "İki Boyutlu Çizim",
           "hours": "42",
-          "E": "Çizim öncesi ayarlar\nÇizim sayfası\nÇizim komutları\nDüzenleme komutları\nGörüntü kontrol komutları",
-          "D": "CAD programında çizim öncesi ayarları yapar.\nCAD programında çizim sayfası oluşturur.\nCAD programında çizim komutları ile İki boyutlu çizimler yapar.\nCAD programında düzenleme komutları ile iki boyutlu çizimleri düzenler.\nCAD programında görüntü kontrol komutlarını ile ekran görüntüsünü değiştirir."
+          "E": "Çizim öncesi ayarlar – CAD programları ile alakalı araştırma yapmaları istenir\nÇizim öncesi ayarlar – CAD programını kurulumu aşamasını mutlaka öğrenci ile beraber yapar\nÇizim öncesi ayarlar – Programın nasıl açılacağı, Program ara yüzü tanıtılır\nÇizim sayfası – Çizim alanını sınırlama işlemi\nÇizim sayfası – Devamlı kullanılacak araç çubuklarının açılması ve yerlerine\nÇizim sayfası – Açılan yeni çizim sayfası ve ayarları mutlaka kaydedilir – Dosya kayıt işlemi\nÇizim komutları – Çizim komutlarına ulaşma yöntemleri – Çizimi hızlandırmak için kısa yolları mutlaka\nBir komutun kullanımı öğretilmeden diğer komuta geçilmez – Örnek çizimler yapılırken işlem sırasına dikkat etmeleri s\nÇizimler önce çizilerek gösterilir sonra öğrencilerin yapması istenir – Öğrencinin çizdiği her örnek bir port folyo d\nDüzenleme komutları – Düzenleme işlemleri – Çizimi hızlandırmak için kısa yollar mutlaka\nDüzenleme komutları anlatılırken örneklendirme – Öğrencinin çizdiği her örnek bir port folyo dosyasına kaydedilir ve\nGörüntü kontrol komutları",
+          "D": "CAD programında çizim öncesi ayarları yapar.\nCAD programında çizim öncesi ayarları yapar.\nCAD programında çizim öncesi ayarları yapar.\nCAD programında çizim sayfası oluşturur.\nCAD programında çizim sayfası oluşturur.\nCAD programında çizim sayfası oluşturur.\nCAD programında çizim komutları ile İki boyutlu çizimler yapar.\nCAD programında çizim komutları ile İki boyutlu çizimler yapar.\nCAD programında çizim komutları ile İki boyutlu çizimler yapar.\nCAD programında düzenleme komutları ile iki boyutlu çizimleri düzenler.\nCAD programında düzenleme komutları ile iki boyutlu çizimleri düzenler.\nCAD programında görüntü kontrol komutlarını ile ekran görüntüsünü değiştirir."
         },
         {
           "theme": "Özellik ve Tanımlama",
           "hours": "42",
-          "E": "Resimlere yazı ekleme\nResimleri ölçülendirme\nÖzellik ve sorgulama komutları\nKatmanlar ,renkler ve çizgiler",
-          "D": "CAD programında yazı yazma komutlarını kullanarak çizime yazı ekler.\nCAD programında ölçülendirme komutları ile çizimi ölçülendirir.\nCAD programında özellik ve sorgulama komutlarını kullanır.\nCAD programında katmanlar, renkler ve çizgi tiplerini yönetir."
+          "E": "Resimlere yazı ekleme – Yazı yazma komutlarının kullanımı\nResimlere yazı ekleme – Yazı yazma komutlarının ayarları, Yazı düzenleme komutları\nYazı yazma ve düzenleme komutları örnekler üzerinde önce gösterilir sonra – Öğrencinin çizdiği her örnek bir port fol\nResimleri ölçülendirme – Ölçülendirme araç çubuğu üzerindeki komutlar sırası ile\nResimleri ölçülendirme – Ölçülendirme işlemleri önce çizilerek gösterilir sonra öğrencilerin – Ölçülendirme ayarları\nÖğrencinin daha önce çizmiş olduğu resimler üzerinde ölçülendirme – Öğrencinin çizdiği her örnek bir port folyo dosya\nÖzellik ve sorgulama komutları – Objelerin özellikleri\nÖzellik ve sorgulama komutları – Hesaplama komutları örnekler üzerinde\nÖğrencilere çizdirilen resimler üzerinde hesaplama komutları uygulatılmalıdır – Öğrencinin çizdiği her örnek bir port\nKatmanlar ,renkler ve çizgiler – Programın katman özellikleri\nKatmanlar ,renkler ve çizgiler – Daha önce çizilmiş bir resim katman komutları ile tekrar çizilerek\nKatmanlar ve katman düzenleme komutları önce uygulanarak gösterilir sonra – Öğrencinin çizdiği her örnek bir port fol",
+          "D": "CAD programında yazı yazma komutlarını kullanarak çizime yazı ekler.\nCAD programında yazı yazma komutlarını kullanarak çizime yazı ekler.\nCAD programında yazı yazma komutlarını kullanarak çizime yazı ekler.\nCAD programında ölçülendirme komutları ile çizimi ölçülendirir.\nCAD programında ölçülendirme komutları ile çizimi ölçülendirir.\nCAD programında ölçülendirme komutları ile çizimi ölçülendirir.\nCAD programında özellik ve sorgulama komutlarını kullanır.\nCAD programında özellik ve sorgulama komutlarını kullanır.\nCAD programında özellik ve sorgulama komutlarını kullanır.\nCAD programında katmanlar, renkler ve çizgi tiplerini yönetir.\nCAD programında katmanlar, renkler ve çizgi tiplerini yönetir.\nCAD programında katmanlar, renkler ve çizgi tiplerini yönetir."
         },
         {
           "theme": "Perspektif Çizimleri ve Kütüphane",
@@ -535,8 +538,8 @@
         {
           "theme": "Sondaj Teknikleri",
           "hours": "33",
-          "E": "Karotlu sondaj tekniği\nRotari sondaj tekniği\nHavalı-köpüklü sondaj tekniği",
-          "D": "İş sağlığı ve güvenliği tedbirlerini alarak karotlu sondaj tekniğini açıklar.\nİş sağlığı ve güvenliği tedbirlerini alarak rotari sondaj tekniğini açıklar.\nİş sağlığı ve güvenliği tedbirlerini alarak havalı/köpüklü sondaj tekniğini açıklar."
+          "E": "Karotlu sondaj tekniği – Karotlu sondaj tekniğini ve karotlu sondajlarla ilgili ulusal ve\nKarotlu sondaj tekniği – Karotlu sondajlarda kullanılan malzeme ve ekipmanlar, Karotlu sondaj\nRotari sondaj tekniği – Rotari sondaj tekniği, rotari sondajlarla ilgili ulusal ve uluslararası\nRotari sondaj tekniği – Rotari sondajlarda kullanılan malzeme ve ekipmanlar ile rotari sondaj\nRotari sondaj tekniği – Açıklar\nHavalı-köpüklü sondaj tekniği – Havalı/köpüklü sondaj tekniği ve havalı/köpüklü sondajlarla ilgili ulusal\nHavalı-köpüklü sondaj tekniği – Havalı/köpüklü sondajlarda kullanılan malzeme ve ekipmanlar ile",
+          "D": "İş sağlığı ve güvenliği tedbirlerini alarak karotlu sondaj tekniğini açıklar.\nİş sağlığı ve güvenliği tedbirlerini alarak karotlu sondaj tekniğini açıklar.\nİş sağlığı ve güvenliği tedbirlerini alarak rotari sondaj tekniğini açıklar.\nİş sağlığı ve güvenliği tedbirlerini alarak rotari sondaj tekniğini açıklar.\nİş sağlığı ve güvenliği tedbirlerini alarak rotari sondaj tekniğini açıklar.\nİş sağlığı ve güvenliği tedbirlerini alarak havalı/köpüklü sondaj tekniğini açıklar.\nİş sağlığı ve güvenliği tedbirlerini alarak havalı/köpüklü sondaj tekniğini açıklar."
         },
         {
           "theme": "Sondajlarda Tahlisiye, Çimentolama",
@@ -566,20 +569,20 @@
         {
           "theme": "Kırma/Eleme/ Sınıflandırma",
           "hours": "60",
-          "E": "Kırma\nEleme\nSınıflandırma",
-          "D": "İş sağlığı ve güvenliği tedbirlerini alarak uygun yöntem ve araç gereçle çeşitli malzemelerin kırma işlemini açıklar.\nİş sağlığı ve güvenliği tedbirlerini alarak uygun yöntem ve araç gereçle çeşitli malzemelerin eleme işlemini açıklar.\nİş sağlığı ve güvenliği tedbirlerini alarak uygun yöntem ve araç gereçle çeşitli malzemeleri stoklama işlemini açıklar."
+          "E": "Kırma – Kırıcının çalışma prensibi, enerji kaynağı, kırılacak malzeme nakli ve\nKırma – Kırıcının bozulan ve deformasyona uğrayan parçalarının değiştirilmesi\nKırma – Kırma işleminde karşılaşılabilecek kazalara karşı korunma yöntemleri\nEleme – Elenecek malzeme ürününü açıklar\nEleme – Eleme işleminin önemini ve elek çeşitleri\nEleme – Eleme işleminde karşılaşılabilecek kazalara karşı korunma yöntemleri\nSınıflandırma – Eleme sonrası sınıflandırmayı ve elenmiş malzemenin karıştırmadan\nSınıflandırma – Üretilen madenin tane boyutu, tenör ve kalori miktarına göre sınıflandırması\nSınıflandırma – Sınıflandırma işleminde karşılaşılabilecek kazalara karşı korunma yöntemler",
+          "D": "İş sağlığı ve güvenliği tedbirlerini alarak uygun yöntem ve araç gereçle çeşitli malzemelerin kırma işlemini açıklar.\nİş sağlığı ve güvenliği tedbirlerini alarak uygun yöntem ve araç gereçle çeşitli malzemelerin kırma işlemini açıklar.\nİş sağlığı ve güvenliği tedbirlerini alarak uygun yöntem ve araç gereçle çeşitli malzemelerin kırma işlemini açıklar.\nİş sağlığı ve güvenliği tedbirlerini alarak uygun yöntem ve araç gereçle çeşitli malzemelerin eleme işlemini açıklar.\nİş sağlığı ve güvenliği tedbirlerini alarak uygun yöntem ve araç gereçle çeşitli malzemelerin eleme işlemini açıklar.\nİş sağlığı ve güvenliği tedbirlerini alarak uygun yöntem ve araç gereçle çeşitli malzemelerin eleme işlemini açıklar.\nİş sağlığı ve güvenliği tedbirlerini alarak uygun yöntem ve araç gereçle çeşitli malzemeleri stoklama işlemini açıklar.\nİş sağlığı ve güvenliği tedbirlerini alarak uygun yöntem ve araç gereçle çeşitli malzemeleri stoklama işlemini açıklar.\nİş sağlığı ve güvenliği tedbirlerini alarak uygun yöntem ve araç gereçle çeşitli malzemeleri stoklama işlemini açıklar."
         },
         {
           "theme": "Zenginleştirme İşlemleri",
           "hours": "48",
-          "E": "Zenginleştirme\nZenginleştirme sonrası işlemler",
-          "D": "İş sağlığı ve güvenliği tedbirlerini alarak uygun yöntem ve araç gereçle cevher zenginleştirme işlemini açıklar.\nİş sağlığı ve güvenliği tedbirlerini alarak uygun yöntem ve araç gereçle cevher zenginleştirme sonrası numune alma ve stoklama işlemlerini açıklar."
+          "E": "Zenginleştirme – Zenginleştirmeyi kavramı ve Zenginleştirmenin önemi\nZenginleştirme – Zenginleştirme yöntemleri (yıkama, ağır ortam, flotasyon, siyanürle\nZenginleştirme – Zenginleştirme işleminde karşılaşılabilecek kazalara karşı korunma yöntemleri\nZenginleştirme sonrası işlemler – Nihai ürün kavramı, ürünün kontrol aşamaları ve ürünün kurutulması\nZenginleştirme sonrası işlemler – Nihai ürünün stoklanması\nZenginleştirme sonrası işlemler – Zenginleştirme sonrası yapılacak işlemlerde meydana gelebilecek iş",
+          "D": "İş sağlığı ve güvenliği tedbirlerini alarak uygun yöntem ve araç gereçle cevher zenginleştirme işlemini açıklar.\nİş sağlığı ve güvenliği tedbirlerini alarak uygun yöntem ve araç gereçle cevher zenginleştirme işlemini açıklar.\nİş sağlığı ve güvenliği tedbirlerini alarak uygun yöntem ve araç gereçle cevher zenginleştirme işlemini açıklar.\nİş sağlığı ve güvenliği tedbirlerini alarak uygun yöntem ve araç gereçle cevher zenginleştirme sonrası numune alma ve stoklama işlemlerini açıklar.\nİş sağlığı ve güvenliği tedbirlerini alarak uygun yöntem ve araç gereçle cevher zenginleştirme sonrası numune alma ve stoklama işlemlerini açıklar.\nİş sağlığı ve güvenliği tedbirlerini alarak uygun yöntem ve araç gereçle cevher zenginleştirme sonrası numune alma ve stoklama işlemlerini açıklar."
         },
         {
           "theme": "Paketleme/Yükleme/ Sevkiyat",
           "hours": "16",
-          "E": "Paketleme\nYükleme/sevkiyat",
-          "D": "İş sağlığı ve güvenliği tedbirlerini alarak uygun yöntem ve araç gereçle ürün paketlenme işlemini açıklar.\nİş sağlığı ve güvenliği tedbirlerini alarak uygun yöntem ve araç gereçle ürün yüklenme ve sevkiyatı işlemlerini açıklar."
+          "E": "Paketleme – Paketlenecek ürünün özellikleri, paketleme yöntemleri, paketleme\nPaketleme – Paketleme işleminde karşılaşılabilecek kazalara karşı korunma yöntemleri\nYükleme/sevkiyat – Ürünün yükleme ve sevkiyat işlemlerini açıklar\nYükleme/sevkiyat – Yükleme makine donanımları, Yükleme tekniği ve sevkiyat araçları\nYükleme/sevkiyat – Yükleme ve sevkiyat işleminde karşılaşılabilecek kazalara karşı korunma",
+          "D": "İş sağlığı ve güvenliği tedbirlerini alarak uygun yöntem ve araç gereçle ürün paketlenme işlemini açıklar.\nİş sağlığı ve güvenliği tedbirlerini alarak uygun yöntem ve araç gereçle ürün paketlenme işlemini açıklar.\nİş sağlığı ve güvenliği tedbirlerini alarak uygun yöntem ve araç gereçle ürün yüklenme ve sevkiyatı işlemlerini açıklar.\nİş sağlığı ve güvenliği tedbirlerini alarak uygun yöntem ve araç gereçle ürün yüklenme ve sevkiyatı işlemlerini açıklar.\nİş sağlığı ve güvenliği tedbirlerini alarak uygun yöntem ve araç gereçle ürün yüklenme ve sevkiyatı işlemlerini açıklar."
         }
       ],
       "hash": "2f8c681ecd3c50df7250c89207081d957bd5a6c7527d545ae37dab06b6812a00",
@@ -597,14 +600,14 @@
         {
           "theme": "KaynakYapma",
           "hours": "14",
-          "E": "Ark kaynağı yapma\nOksi asetilen kaynağı ile kesme yapma",
-          "D": "Basit parçaları ark kaynağı ile birleştirir\nOksi asetilen kaynağı ile kesme yapar."
+          "E": "Ark kaynağı yapma – Ark kaynağının; işlevini, çeşitlerini ve elektrik ark kaynak postasını\nArk kaynağı yapma – Kaynak edilecek parçaların hazırlanması sağlanır – Parçaların kaynak ile birleştirmesi sağlanır\nOksi-asetilen kaynağının genel özelliklerini açıklaması sağlanır\nKesilecek parçaların hazırlanması sağlanır – Oksi asetilen kaynağı ile hazırlanan parçanın kesilmesi sağlanır",
+          "D": "Basit parçaları ark kaynağı ile birleştirir\nBasit parçaları ark kaynağı ile birleştirir\nOksi asetilen kaynağı ile kesme yapar.\nOksi asetilen kaynağı ile kesme yapar."
         },
         {
           "theme": "Delme ve Diş Açma",
           "hours": "58",
-          "E": "Delme yapma\nKılavuz ile diş açma\nPafta ile diş açma",
-          "D": "Matkap tezgâhında belirlenen çapta delik deler.\nBelirlenen yere kılavuz ile diş açar.\nBelirlenen yere pafta ile diş açar."
+          "E": "Delme yapma – Delik delme makinelerinin genel özellikleri, çeşitleri, matkapları ve bu\nDelme yapma – Delinecek parçanın mengeneye sabitlenmesi sağlanır\nDelme yapma – Çapı belirlenen matkap ile parçanın delinmesi sağlanır\nKılavuz ile diş açma – Vidaların endüstrideki görevi, çeşitleri, terimleri, kılavuz çekme\nKılavuz ile diş açma – Diş açmadan önce deliğe kılavuz ile ağızlatma yapması sağlanır\nKılavuz ile diş açma – Bir, iki ve üç nolu kılavuzları sıra ile kullanarak tekniğe uygun olarak\nPafta ile diş açma – Pafta, pafta kolları ve pafta çekme tekniğini açıklaması sağlanır\nPafta ile diş açma – Diş açmadan önce pafta ile ağızlatma yapılması sağlanır\nPafta ile diş açma – Pafta ve pafta kolunu kullanarak ağızlatma yapılan yere diş açması sağlanır",
+          "D": "Matkap tezgâhında belirlenen çapta delik deler.\nMatkap tezgâhında belirlenen çapta delik deler.\nMatkap tezgâhında belirlenen çapta delik deler.\nBelirlenen yere kılavuz ile diş açar.\nBelirlenen yere kılavuz ile diş açar.\nBelirlenen yere kılavuz ile diş açar.\nBelirlenen yere pafta ile diş açar.\nBelirlenen yere pafta ile diş açar.\nBelirlenen yere pafta ile diş açar."
         }
       ],
       "hash": "ad7959c8490554e5c0187cc1913b647deb45d73b91256aff66e06976e0ac9cb2",

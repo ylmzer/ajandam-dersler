@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 1,
+  "version": 2,
   "area": "Raylı Sistemler Teknolojisi",
   "courses": [
     {
@@ -11,103 +11,114 @@
         {
           "theme": "İş Sağlığı ve Güvenliği",
           "hours": "8",
-          "D": "İş sağlığı ve güvenliği tedbirlerini alabilme",
-          "E": "Atölye Kuralları ve Çalışma Güvenliği Mekanikte İş Sağlığı ve Güvenliği Elektrikte İş Sağlığı ve Güvenliği",
+          "D": "İş sağlığı ve güvenliği tedbirlerini alabilme\nİş sağlığı ve güvenliği tedbirlerini alabilme\nİş sağlığı ve güvenliği tedbirlerini alabilme\nİş sağlığı ve güvenliği tedbirlerini alabilme\nİş sağlığı ve güvenliği tedbirlerini alabilme\nİş sağlığı ve güvenliği tedbirlerini alabilme\nİş sağlığı ve güvenliği tedbirlerini alabilme\nİş sağlığı ve güvenliği tedbirlerini alabilme",
+          "E": "Atölye Kuralları\nAtölyede İş Güvenliği / Atölyede İlk Yardım\nİlk Yardım Temel Uygulamaları / Kişisel Koruyucu Donanımlar\nMekanik Atölyesinde İş Sağlığı ve Güvenliği\nMekanik Atölyesinde Kullanılan Kişisel Koruyucu Donanımlar\nMekanik Atölyesinde Meydana Gelen İş Kazaları ve Korunma Yöntemleri\nElektrik Kazalarının Nedenleri / Elektrik Çarpması\nElektrikle Çalışırken Alınması Gereken Güvenlik Önlemleri",
           "steps": "Atölye kurallarını inceleyerek güvenli çalışma yönergesi oluşturmak Atölyede iş kazaları ve korunma yollarını listelemek İlk yardım kuralları için bilgilendirme afişi hazırlamak Kişisel koruyucu donanımları tanıyıp eşleştirmek Kişisel koruyucu donanımları doğru şekilde kullanmak Mekanik el aletleri ve elektrikli makineleri güvenli kullanım kurallarına göre tanımak Mekanik kazalara yönelik örnek olay incelemesi yapmak Mekanik atölyesinde İSG tedbirlerini uygulamak Elektrik kazalarının nedenlerini sınıflandırmak Elektrik çarpmasına doğru müdahale uygulaması yapmak Elektrik güvenliği kontrol listesi hazırlamak Elektrik çalışmalarında İSG kurallarını uygulamak Uygulamalı iş sağlığı ve güvenliği denetimi yapmak",
           "skills": "SDB2.2",
           "values": "D16.1, D16.3",
-          "literacy": "OB1, OB2, OB4"
+          "literacy": "OB1, OB2, OB4",
+          "weights": "1,1,7,1,4,3,1,1"
         },
         {
           "theme": "Temel El İşlemleri",
           "hours": "40",
-          "D": "Temel el işlemlerini yapabilme",
-          "E": "Malzeme Özellikleri Mekanik El Aletleri Eğeleme İşlemi Mekanik Ölçü Aletleri Markalama İşlemi Elle Kesme İşlemi",
+          "D": "Temel el işlemlerini yapabilme\nTemel el işlemlerini yapabilme\nTemel el işlemlerini yapabilme\nTemel el işlemlerini yapabilme\nTemel el işlemlerini yapabilme\nTemel el işlemlerini yapabilme\nTemel el işlemlerini yapabilme\nTemel el işlemlerini yapabilme\nTemel el işlemlerini yapabilme\nTemel el işlemlerini yapabilme\nTemel el işlemlerini yapabilme\nTemel el işlemlerini yapabilme",
+          "E": "Malzeme Özellikleri – Saf Metaller ve Alaşımlar\nMetal Olmayan Malzemeler\nSaf Metaller ve Alaşımların Karşılaştırılması\nMalzeme Özellikleri – Raylar\nEl Aletlerinin Kullanım Esasları / Mengenede Eğeleme İşlemleri\nMekanik Ölçü Aletleri – Ölçme ve Kontrolü Etkileyen Faktörler\nMekanik Ölçü Aletleri – Tesviyecilikte Kullanılan Ölçme ve Kontrol Yöntemleri\nMarkalama Araçları / Markalama İşlem Basamakları\nMarkalamada Dikkat Edilecek Hususlar\nElle Kesme İşlemi – El Testeresi ile Kesme İşlemi / Keski ile Kesme İşlemi\nElle Kesme İşlemi – El Makasıyla Kesme İşlemi\nElle Kesme İşlemi – Kol Makasıyla Kesme İşlemi",
           "steps": "Malzemeleri mekanik, fiziksel ve kimyasal özelliklerine göre ayırt etmek Malzemelerin doğaya ve çevreye etkilerini incelemek Malzeme seçerken çevreye duyarlı olmak Saf metaller ile alaşımları karşılaştırmak ve kullanım gerekçelerini rapor hâlinde sunmak Demir yolunda kullanılan rayları kimyasal ve mekanik özelliklerine göre tablo hâline getirmek Ray profillerini (UIC 54, UIC 60 vb.) karşılaştırmak İşe uygun el aletini seçmek Düz yüzey eğeleme yapmak Düzlem yüzey eğelemek ve ölçüye getirmek Eğik yüzey eğeleme yaparak (pah kırma) ölçü ve gönyesine getirme işlemlerini yapmak Ölçü aletlerinin kalibrasyonunu yapmak ve kontrolünü sağlamak",
-          "values": "D3.2, D3.4, D16.1, D16.3, D18.3"
+          "values": "D3.2, D3.4, D16.1, D16.3, D18.3",
+          "weights": "1,1,1,5,19,19,10,1,2,2,1,1"
         },
         {
           "theme": "Delme ve Vida İşlemleri",
           "hours": "32",
-          "D": "Delme ve vida işlemlerini yapabilme",
-          "E": "Delik Açma Elle Kılavuz Çekme Elle Pafta Çekme",
+          "D": "Delme ve vida işlemlerini yapabilme\nDelme ve vida işlemlerini yapabilme\nDelme ve vida işlemlerini yapabilme\nDelme ve vida işlemlerini yapabilme\nDelme ve vida işlemlerini yapabilme\nDelme ve vida işlemlerini yapabilme\nDelme ve vida işlemlerini yapabilme\nDelme ve vida işlemlerini yapabilme\nDelme ve vida işlemlerini yapabilme\nDelme ve vida işlemlerini yapabilme\nDelme ve vida işlemlerini yapabilme\nDelme ve vida işlemlerini yapabilme",
+          "E": "Delik Açma İşlerinde Kullanılan Aparat ve Makineler\nDelik Açma – Matkaplar\nDelik Açma – Matkap Tezgâhları ve Delme Makineleri\nMatkap Uçları / Delik Açma İşlemine Hazırlık\nDelik Merkezleme\nDelik Açma – Matkapların Bağlanması\nDelik Açma – Kesme Hızı ve Devir Sayısı\nDelik Açma – Delme İşlemlerinde Bağlama / Soğutma Sıvıları\nDelik Açma – Delme İşlemi Sırasında Dikkat Edilecek Noktalar\nElle Kılavuz Çekme – Vida\nElle Kılavuz Çekme – Vida Çekme Araçları\nElle Pafta Çekme – Vida Tarağıyla Kontrol / İş Bitiminde Alet Bakımı, Temizlik ve Yağlama",
           "skills": "SDB2.1",
-          "literacy": "OB4"
+          "literacy": "OB4",
+          "weights": "1,1,2,1,1,1,1,1,4,4,6,6"
         },
         {
           "theme": "Makine Elemanları ve Uygulamaları",
           "hours": "32",
-          "D": "Makine elemanları ile uygulama yapabilme",
-          "E": "Cıvata-Somunlu Bağlantı Pernolu ve Gupilyalı Bağlantı Pimli Bağlantı Kamalı Mil Bağlantı Perçinleme",
+          "D": "Makine elemanları ile uygulama yapabilme\nMakine elemanları ile uygulama yapabilme\nMakine elemanları ile uygulama yapabilme\nMakine elemanları ile uygulama yapabilme\nMakine elemanları ile uygulama yapabilme\nMakine elemanları ile uygulama yapabilme\nMakine elemanları ile uygulama yapabilme\nMakine elemanları ile uygulama yapabilme\nMakine elemanları ile uygulama yapabilme\nMakine elemanları ile uygulama yapabilme\nMakine elemanları ile uygulama yapabilme\nMakine elemanları ile uygulama yapabilme",
+          "E": "Cıvata ve Somunlu Bağlantı – Vidaların Sınıflandırılması\nCıvatalar / Somunlar\nCıvata ve Somunlu Bağlantı – Saplamalar\nCıvata ve Somunlu Bağlantı – Rondelalar / Markalama ve Nokta Vurma\nCıvata ve Somunlu Bağlantılarda Bağlantı Hataları\nCıvata ve Somunlu Bağlantıda Kullanılan Takımlar\nPernolar / Gupilyalar\nPimli Bağlantı – Pim Çeşitleri\nKamalar / Kamalı Bağlantı Çeşitleri\nPerçinleme Takımları\nPerçinleme – Perçin Boyunun Hesaplanması / Perçin Deliklerinin Oluşturulması\nPerçinleme – Perçinli Birleştirme Çeşitleri",
           "steps": "Devir sayısı hesaplamak Soğutma sıvısının çeşitlerini ve gerekliliğini değerlendirmek Delinecek malzemeyi sabitleyerek delme işlemi yapmak Parça üzerine kesme, delme ve eğeleme işlemi yapmak Matkap tezgâhında delme işlemi yapmak Havşa frezesi ile havşa açmak El ile kılavuz çekmek El ile pafta çekmek Havya altlığı yapmak Delme ve vidalama aletlerinin bakımlarını yapmak Delme ve vida işlemleri teknik raporu hazırlamak",
           "values": "D3.2, D16.3",
-          "literacy": "OB2, OB4"
+          "literacy": "OB2, OB4",
+          "weights": "2,3,1,5,4,3,7,3,7,2,2,2"
         },
         {
           "theme": "Temel Kaynak İşlemleri",
           "hours": "32",
-          "D": "Temel kaynak işlemleri yapabilme",
-          "E": "Elektrik Arkı Oluşturma Elektrik Arkıyla Yatayda Düz Dikiş Elektrik Arkıyla Yatayda Küt Ek Kaynak Elektrik Arkıyla Yatayda Köşe Kaynak Elektrik Arkıyla Yatayda Bindirme Kaynak",
+          "D": "Temel kaynak işlemleri yapabilme\nTemel kaynak işlemleri yapabilme\nTemel kaynak işlemleri yapabilme\nTemel kaynak işlemleri yapabilme\nTemel kaynak işlemleri yapabilme\nTemel kaynak işlemleri yapabilme",
+          "E": "Elektrik Ark Kaynağı ve Bağlantı Elemanları\nElektrik Arkı Oluşturma – Yardımcı Kaynak Elemanları\nElektrik Arkı Oluşturma İşlemi\nDikiş Çekme Teknikleri\nElektrotu Sabit Tutarak Dikiş Çekme\nElektroda Hareket Yaptırarak Dikiş Çekme",
           "steps": "İki parça arasında cıvata ve somunla bağlantı yapmak Kör delikli-cıvatalı bağlantı yapmak Pernolu ve gupilyalı bağlantı yapmak Pimli ve kamalı bağlantılar yapmak İki parçayı silindirik pimle birleştirmek Parça üzerine markalama ve nokta vurma yapmak Perçin delik çapı hesaplamak Perçin boyu hesaplamak İki parçayı perçinleme (pop perçin) ile birleştirmek ve perçinlemenin sağlamlığını kontrol etmek Parça bağlantı arızalarına çözüm geliştirmek",
           "values": "D3.2",
-          "literacy": "OB1, OB4"
+          "literacy": "OB1, OB4",
+          "weights": "2,3,5,1,1,1"
         },
         {
           "theme": "İletken Bağlantıları",
           "hours": "16",
-          "D": "İletken bağlantıları yapabilme",
-          "E": "Elektrik Devrelerinde Kullanılan İletkenler İletken Bağlantı Yöntemleri",
+          "D": "İletken bağlantıları yapabilme\nİletken bağlantıları yapabilme\nİletken bağlantıları yapabilme\nİletken bağlantıları yapabilme\nİletken bağlantıları yapabilme",
+          "E": "İletkenlerin Özellikleri ve Çeşitleri\nKullanım Yerlerine Göre Kablo Çeşitleri\nİletken Bağlantılarında ve İletkenleri Birbirine Eklemede Kullanılan Araç Gereç\nİletkenlerde Temel İşlemler\nİletkenlerde Bağlantı İşlemleri",
           "steps": "Kaynak makinesi kurulumu ve bağlantılarını yapmak Elektrik arkı ile yatayda düz dikiş çekmek Elektrik arkı ile yatayda küt ek kaynak yapmak Elektrik arkı ile yatayda iç köşe kaynak yapmak Elektrik arkı ile yatayda dış köşe kaynak yapmak Bindirme payı hesaplamak ve yüzey hazırlamak Elektrik arkı ile yatayda bindirme kaynak yapmak Kaynak hatalarını giderme uygulaması yapmak Atık metal elemanları kaynakla montajlayarak ürün oluşturmak",
           "skills": "SDB3.3",
           "values": "D5.2, D16.3",
-          "literacy": "OB4"
+          "literacy": "OB4",
+          "weights": "2,5,3,1,1"
         },
         {
           "theme": "Zayıf Akım Tesisat Devreleri",
           "hours": "24",
-          "D": "Zayıf akım tesisat devreleri yapabilme",
-          "E": "Zayıf Akım Tesisat Devre Elemanları Zil Tesisat Devreleri Diyafon Tesisat Devreleri",
+          "D": "Zayıf akım tesisat devreleri yapabilme\nZayıf akım tesisat devreleri yapabilme\nZayıf akım tesisat devreleri yapabilme\nZayıf akım tesisat devreleri yapabilme\nZayıf akım tesisat devreleri yapabilme\nZayıf akım tesisat devreleri yapabilme\nZayıf akım tesisat devreleri yapabilme\nZayıf akım tesisat devreleri yapabilme\nZayıf akım tesisat devreleri yapabilme\nZayıf akım tesisat devreleri yapabilme\nZayıf akım tesisat devreleri yapabilme",
+          "E": "Zayıf Akım Tesisatının Özellikleri ve Kullanım Alanları\nZayıf Akım Tesisatı Kurulumunda Kullanılan Araç Gereç\nZayıf Akım Tesisatlarında Kullanılan Temel Devre Elemanları\nZayıf Akım Tesisat Devrelerinde Kullanılan Kablolar\nZayıf Akım Tesisat Devrelerinde Kullanılan Montaj Elemanları\nZayıf Akım Tesisat Devrelerinde Şemalar ve Semboller\nBir Buton Bir Zil Devresi\nİki Buton Bir Zil Devresi\nİki Kat Aşağıdan Çağırmalı Zil Devresi\nDiyafon Tesisat Devreleri – Kapı Otomatiği Devresi\nİki Kat Diyafon Tesisatı",
           "steps": "İletkenlerin kesilmesi, soyulması ve yalıtımı işlemlerini yapmak Düz ek yapmak Çift düz ek yapmak T ek yapmak Çift T ek yapmak Klemens bağlantı uygulaması yapmak Uzatma kablosu yapmak Taşınabilir seyyar lamba yapmak Fiş ve jak bağlantısı yapmak Anten kablosuna F konnektör bağlantısı yapmak İnternet (ağ) kablosu yapmak Rj-11 telefon kablosu yapmak Süreklilik ve izolasyon testleri yapmak İletken bağlantılarında arıza giderme çalışması yapmak",
           "values": "D3.4, D16.1",
-          "literacy": "OB1, OB4"
+          "literacy": "OB1, OB4",
+          "weights": "2,2,2,1,2,3,2,1,9,1,1"
         },
         {
           "theme": "Kuvvetli Akım Tesisat Devreleri",
           "hours": "24",
-          "D": "Kuvvetli akım tesisat devreleri yapabilme",
-          "E": "Kuvvetli Akım Tesisatı Devre Elemanları Aydınlatma Tesisatı Devreleri Priz Tesisatı Devreleri",
+          "D": "Kuvvetli akım tesisat devreleri yapabilme\nKuvvetli akım tesisat devreleri yapabilme\nKuvvetli akım tesisat devreleri yapabilme\nKuvvetli akım tesisat devreleri yapabilme\nKuvvetli akım tesisat devreleri yapabilme\nKuvvetli akım tesisat devreleri yapabilme\nKuvvetli akım tesisat devreleri yapabilme\nKuvvetli akım tesisat devreleri yapabilme\nKuvvetli akım tesisat devreleri yapabilme\nKuvvetli akım tesisat devreleri yapabilme\nKuvvetli akım tesisat devreleri yapabilme\nKuvvetli akım tesisat devreleri yapabilme",
+          "E": "Kuvvetli Akım Tesisatının Özellikleri ve Kullanım Alanları\nKuvvetli Akım Tesisatı Kurulumunda Kullanılan Araç Gereç\nKuvvetli Akım Tesisatında Kullanılan Temel Devre Elemanları\nKuvvetli Akım Tesisat Devrelerinde Kullanılan Montaj Elemanları\nKuvvetli Akım Tesisat Devrelerinde Şemalar ve Semboller\nTopraklama / Aydınlatma Tesisatlarının Genel Özellikleri\nAydınlatma Tesisat Devreleri – Adi Anahtar Devresi\nAydınlatma Tesisat Devreleri – Komütatör Anahtar Devresi\nVaviyen Anahtar Devresi / Farklı Aydınlatma Uygulamaları\nPriz Tesisatlarının Genel Özellikleri\nTopraksız Priz Tesisatı Devresi\nTopraklı Priz Tesisatı Devresi",
           "steps": "Devre şemaları üzerinde sembol ve malzemeleri eşleştirmek Bir buton-bir zil tesisat devresi yapmak İki buton-bir zil tesisat devresi yapmak İki kat aşağıdan çağırmalı zil tesisat devresi kurmak Kapı otomatiği devresi yapmak Raylı sistem diyafon tesisat devresi yapmak Arıza tespit formu doldurmak Saha incelemesi yapmak (gerçek tesisat üzerinde gözlem) Teknik rapor ve bakım önerileri hazırlamak",
           "skills": "SDB2.1, SDB2.2, SDB3.3",
           "values": "D3.2, D12.3",
-          "literacy": "OB1, OB4"
+          "literacy": "OB1, OB4",
+          "weights": "2,1,4,1,2,1,1,1,15,15,1,1"
         },
         {
           "theme": "Elektriksel Büyüklükler",
           "hours": "24",
-          "D": "Elektriksel büyüklükleri ölçebilme",
-          "E": "Temel Elektrik Devreleri Elektriksel Ölçü Aletlerinin Çalışması Elektrik Devresinde Akım Ölçme",
+          "D": "Elektriksel büyüklükleri ölçebilme\nElektriksel büyüklükleri ölçebilme\nElektriksel büyüklükleri ölçebilme\nElektriksel büyüklükleri ölçebilme\nElektriksel büyüklükleri ölçebilme\nElektriksel büyüklükleri ölçebilme\nElektriksel büyüklükleri ölçebilme\nElektriksel büyüklükleri ölçebilme\nElektriksel büyüklükleri ölçebilme\nElektriksel büyüklükleri ölçebilme\nElektriksel büyüklükleri ölçebilme\nElektriksel büyüklükleri ölçebilme",
+          "E": "Temel Elektrik Devreleri – Elektrik Devreleri ve Özellikleri\nElektriksel Ölçü Aletlerinin Sınıflandırılması\nElektrik Akımı ve Özellikleri / Elektrik Akım Birimleri ve Dönüşümleri\nElektrik Gerilimi ve Özellikleri\nElektrik Geriliminin Çeşitleri / Gerilim Birimleri ve Dönüşümleri\nMultimetreyle Gerilim Ölçme İşlemleri / İş, Güç ve Enerji Kavramları\nGüç Birimleri ve Dönüşümleri\nWattmetreyle Güç Ölçme / Enerji Birimleri ve Dönüşümleri\nElektrik Sayacı ile Enerji Ölçme / Frekans ve Özellikleri\nFrekans Birimleri ve Dönüşümleri\nFrekansmetre ile Frekans Ölçme İşlemi\nOsiloskopla Gerilim Ölçmek / Frekans Ölçmek",
           "steps": "Kuvvetli akım tesisatı devre elemanlarını eşleştirmek Adi anahtar tesisatı yapmak Komütatör anahtar tesisatı yapmak Vaviyen anahtar tesisatı yapmak İmpuls röleli lamba tesisatı devresi yapmak LED spot lamba tesisatı devresi yapmak Dimmer anahtar tesisatı yapmak Priz tesisatı devreleri yapmak Enerji verimliliği ölçümü yapmak (LED-dimmer-impuls sistemler üzerinde) Gerçek tesisat üzerinde saha incelemesi yapmak ve gözlem raporu hazırlamak Kuvvetli akım devrelerinde ölçüm, test ve bakım uygulamaları yapmak Arıza tespit ve giderme çalışması yapmak",
           "skills": "SDB3.3",
           "values": "D3.2, D16.3",
-          "literacy": "OB1, OB4"
+          "literacy": "OB1, OB4",
+          "weights": "2,5,8,8,2,3,1,1,3,3,4,4"
         },
         {
           "theme": "Analog Devre Elemanları ve Bağlantıları",
           "hours": "32",
-          "D": "Analog devre elemanlarının bağlantılarını yapabilme",
-          "E": "Direnç Ölçümü ve Bağlantıları Kondansatör Ölçümü ve Bağlan- tıları Bobin Ölçümü ve Bağlantıları Diyot Ölçümü ve Bağlantıları Transistör Ölçümü ve Devreleri Elektronik Devrelerde Akım ve Gerilim Ölçme",
+          "D": "Analog devre elemanlarının bağlantılarını yapabilme\nAnalog devre elemanlarının bağlantılarını yapabilme\nAnalog devre elemanlarının bağlantılarını yapabilme\nAnalog devre elemanlarının bağlantılarını yapabilme\nAnalog devre elemanlarının bağlantılarını yapabilme\nAnalog devre elemanlarının bağlantılarını yapabilme\nAnalog devre elemanlarının bağlantılarını yapabilme\nAnalog devre elemanlarının bağlantılarını yapabilme\nAnalog devre elemanlarının bağlantılarını yapabilme\nAnalog devre elemanlarının bağlantılarını yapabilme\nAnalog devre elemanlarının bağlantılarını yapabilme\nAnalog devre elemanlarının bağlantılarını yapabilme",
+          "E": "Dirençler / Direnç Renk Kodları\nDirençlerin Okunması / Direnç Birimleri ve Dönüşümleri\nDijital Ölçü Aleti Kullanarak Dirençlerin Ölçülmesi\nKondansatör / Kondansatör Değerinin Okunması\nKapasite Birimleri ve Dönüşümleri\nBobin ve Endüktans İlişkisi / Endüktans Birimleri ve Dönüşümleri\nDijital Ölçü Aleti Kullanarak Bobinlerin Ölçülmesi / Diyotlarda Polarma\nDiyot Çeşitleri / Diyotun Sağlamlık Kontrolü\nDiyot Uçlarının Tespiti / Transistörlerde Polarma\nTransistörün Sağlamlık Kontrolleri / Transistör Uçlarının Tespiti\nAkım, Gerilim ve Direnç İlişkisi\nKarışık Devrede Akım, Gerilim ve Direnç İlişkisi",
           "steps": "Temel elektrik devresi kurmak AC ve DC akım çeşitlerini ayırt etmek Gerilim dönüşümlerini yapmak Akım birim dönüşümlerini yapmak Güç ve enerji hesaplaması yapmak Enerji birim dönüşümlerini yapmak Elektrik sayacı ile enerji ölçmek Frekans ve frekans bileşenlerini hesaplamak Basit elektrik devresi üzerinde lamba kontrolünü yapmak Ampermetre ile DC akım ölçmek Ampermetre ile AC akım ölçmek Pens ampermetre ile akım ölçmek Voltmetre ile DC gerilim ölçmek Voltmetre ile AC gerilim ölçmek Wattmetre ile güç ölçmek Frekansmetre ile frekans ölçmek Osiloskop ile gerilim ölçmek ve sonuçları değerlendirmek Osiloskop ile frekans ölçmek ve sonuçları değerlendirmek Periyot ölçerek frekans hesaplamak Elektrik devrelerinde elektriksel büyüklükleri ölçerek ölçümlerin sonuçlarını yorumlamak Elektriksel büyüklüklerde birim dönüşümü yapmak Enerji üretim ve dağıtım tesislerinde saha gözlemi yapmak",
           "values": "D3.2",
-          "literacy": "OB1, OB2, OB4"
+          "literacy": "OB1, OB2, OB4",
+          "weights": "3,2,8,2,4,1,4,2,5,4,2,2"
         },
         {
           "theme": "Lehimleme ve Baskı Devre",
           "hours": "24",
-          "D": "Lehimleme ve baskı devre işlemlerini yapabilme",
-          "E": "Lehimleme Elemanları",
+          "D": "Lehimleme ve baskı devre işlemlerini yapabilme\nLehimleme ve baskı devre işlemlerini yapabilme\nLehimleme ve baskı devre işlemlerini yapabilme\nLehimleme ve baskı devre işlemlerini yapabilme\nLehimleme ve baskı devre işlemlerini yapabilme\nLehimleme ve baskı devre işlemlerini yapabilme\nLehimleme ve baskı devre işlemlerini yapabilme\nLehimleme ve baskı devre işlemlerini yapabilme\nLehimleme ve baskı devre işlemlerini yapabilme\nLehimleme ve baskı devre işlemlerini yapabilme\nLehimleme ve baskı devre işlemlerini yapabilme\nLehimleme ve baskı devre işlemlerini yapabilme",
+          "E": "Lehimleme Elemanları – Lehim Teli / Lehim Pastası\nLehimleme Elemanları – Havya ve Havya Altlığı / Lehim Pompası\nLehimleme Elemanları – Havya Uçları / Havya Ucu Temizleme Teli\nLehimleme Elemanları – Cımbız / Büyüteç\nLehimleme Çeşitleri / Lehimleme Yöntemleri\nLehimleme İşlemleri / Kaliteli Lehimleme Yapımı\nLehimleme Hataları / İletkenlerin Lehimlenmesi\nLehimleme Uygulamaları – Elektronik Devre Elemanlarının Lehimlenmesi / Lehim Sökme İşlemi\nBaskı Devrede Kullanılan Araç Gereç\nBaskı Devre Patern Oluşturma Aşamaları / Baskı Devre Çıkarma Yöntemleri\nBaskı Devre Plaketi Çıkarma – Plaketin Asit Banyosuna Atılması / Bakırlı Plaketin Temizlenmesi\nBaskı Devre Plaketi Çıkarma – Plaketin Delinmesi / Plaket Üzerine Devre Elemanlarının Montajı",
           "steps": "Dirençlerin değerlerini renk kodlarına göre belirlemek SMD direnç değerlerini hesaplamak Direnç birim dönüşümlerini yapmak Seri bağlantılı eş değer direnç hesaplamaları yapmak Paralel bağlantılı eş değer direnç hesaplamaları yapmak Karışık bağlantılı eş değer direnç hesaplamaları yapmak Ohm kanunu kullanarak akım, gerilim ve direnç hesaplamaları yapmak",
           "values": "D3.3",
-          "literacy": "OB4"
+          "literacy": "OB4",
+          "weights": "1,1,1,2,2,3,1,5,5,5,1,1"
         }
       ],
       "hash": "267ad79bba81f24cf9e6f655914a1c2dcd3bee6fc8537451ac6102f71a0c0606",
@@ -133,8 +144,8 @@
         {
           "theme": "Raylı Sistem Araçları Dizel Motorları",
           "hours": "36",
-          "E": "Dizel Motorlarının Özellikleri\nDizel Motorun Sabit Parçaları\nDizel Motorun Hareketli Parçaları",
-          "D": "Dizel motorlarının özelliklerini izah eder.\nDizel motorun sabit parçalarının bakım, onarım ve kontrollerini yapar.\nDizel motorun hareketli parçalarının bakım, onarım ve kontrollerini yapar."
+          "E": "Dizel Motorlarının Özellikleri – Dizel motor ile diğer yakıtlarla çalışan motorlar arasındaki farkları açıklar\nDizel Motorlarının Özellikleri – Dizel motorların çalışma prensiplerinin iyi anlaşılması için teknik terim\nDizel Motorun Sabit Parçaları – Sabit motor parçalarının görevleri ve özellikleri üzerinde durulmalı\nDizel Motorun Sabit Parçaları – Silindirlerin ölçülmesi, başlıkların eğiklik kontrolleri gibi işlemlerde\nHareketli parçaların görevleri ve özelliklerini izah eder\nSupap ayar diyagramının önemini ve supap ayarının motorun çalışmasına",
+          "D": "Dizel motorlarının özelliklerini izah eder.\nDizel motorlarının özelliklerini izah eder.\nDizel motorun sabit parçalarının bakım, onarım ve kontrollerini yapar.\nDizel motorun sabit parçalarının bakım, onarım ve kontrollerini yapar.\nDizel motorun hareketli parçalarının bakım, onarım ve kontrollerini yapar.\nDizel motorun hareketli parçalarının bakım, onarım ve kontrollerini yapar."
         },
         {
           "theme": "Raylı Sistem Araçları Dizel Motor Yakıt ve Kumanda Sistemleri",
@@ -151,20 +162,20 @@
         {
           "theme": "Raylı Sistem Araçları Dizel Motor Yağlama Sistemleri",
           "hours": "27",
-          "E": "Raylı Sistem Araçlarında Kullanılan Yağlar\nDizel Motor Yağlama Sistemleri\nDizel Motor Yağlama Yağı Kontrol ve Testleri",
-          "D": "Raylı sistem araçlarında kullanılan yağların özelliklerini ve kullanıldıkları yerleri izah eder.\nDizel motor yağlama sistemlerinin bakım, onarım ve kontrollerini yapar.\nDizel motor yağlama yağı kontrol ve testlerini yapar."
+          "E": "Raylı Sistem Araçlarında Kullanılan Yağlar\nDizel Motor Yağlama Sistemleri – Yağ pompasının basınç kontrolü ve onarım işlemlerini kataloğuna uygun\nDizel Motor Yağlama Sistemleri – Yağ basınç ayar ve emniyet valflerinin ve yağ soğutucusunun kontrollerini\nDizel Motor Yağlama Sistemleri – Atık yağ ve malzemelerin saklanmasına dikkat ederek kataloğuna uygun\nGüvenlik tedbirlerine dikkat ederek raylı sistem aracından yağ numunesi\nYağ analiz yöntemleri üzerinde durulmalıdır",
+          "D": "Raylı sistem araçlarında kullanılan yağların özelliklerini ve kullanıldıkları yerleri izah eder.\nDizel motor yağlama sistemlerinin bakım, onarım ve kontrollerini yapar.\nDizel motor yağlama sistemlerinin bakım, onarım ve kontrollerini yapar.\nDizel motor yağlama sistemlerinin bakım, onarım ve kontrollerini yapar.\nDizel motor yağlama yağı kontrol ve testlerini yapar.\nDizel motor yağlama yağı kontrol ve testlerini yapar."
         },
         {
           "theme": "Raylı Sistem Araçları Mekanik Sistemleri",
           "hours": "36",
-          "E": "Araç Mekanik Sistemleri ve ġase Üzerindeki Yardımcı Donanımlar\nKoĢum Takımları\nYürütme Takımları\nGüç ve Hareket Ġletim Organları",
-          "D": "Araç mekanik sistemleri ve Ģase üzerindeki yardımcı donanımların bakım, onarım ve kontrollerini yapar.\nKoĢum takımlarının bakım, onarım ve bakımlarını yapar.\nYürütme takımlarının bakım, onarım ve kontrollerini yapar\nGüç ve hareket iletim organlarının bakım, onarım ve kontrollerini yapar."
+          "E": "Raylı sistem araçlarının gövde parçaları, kaporta bağlantıları, basamak ve\nRaylı sistem araçlarının kumlama sistemi kum deposuna kum ikmali ve\nRaylı sistem araçlarının tamponlarının, davar kovanlar ve\nKoĢum Takımları – Raylı sistem araçlarının bağlantı (cer koşum takımları) elemanlarının\nKoĢum Takımları – Raylı sistem araçlarını bağlantı (cer koşum takımları) elemanları ile\nYürütme Takımları – Tekerlek takımı, dingil kutusunun ( Buategres ) kontrolünü güvenlik\nYürütme Takımları – Yürütme takımlarının muayenelerini güvenlik tedbirlerine dikkat ederek ve\nYürütme Takımları – Raylı sistem araçlarının boji ve süspansiyon sistemlerinin kontrol\nGüç ve Hareket Ġletim Organları – Cer motorunun yürütme ve tekerlek takımlarına bağlantısının kontrolünü\nGüç ve Hareket Ġletim Organları – Cer motoru dişli kutularının ve dişli yağı seviyesinin kontrol ve bakım\nGüç ve Hareket Ġletim Organları – Cer motorları soğutucu hava bağlantılarının kontrol ve bakımlarını",
+          "D": "Araç mekanik sistemleri ve Ģase üzerindeki yardımcı donanımların bakım, onarım ve kontrollerini yapar.\nAraç mekanik sistemleri ve Ģase üzerindeki yardımcı donanımların bakım, onarım ve kontrollerini yapar.\nAraç mekanik sistemleri ve Ģase üzerindeki yardımcı donanımların bakım, onarım ve kontrollerini yapar.\nKoĢum takımlarının bakım, onarım ve bakımlarını yapar.\nKoĢum takımlarının bakım, onarım ve bakımlarını yapar.\nYürütme takımlarının bakım, onarım ve kontrollerini yapar\nYürütme takımlarının bakım, onarım ve kontrollerini yapar\nYürütme takımlarının bakım, onarım ve kontrollerini yapar\nGüç ve hareket iletim organlarının bakım, onarım ve kontrollerini yapar.\nGüç ve hareket iletim organlarının bakım, onarım ve kontrollerini yapar.\nGüç ve hareket iletim organlarının bakım, onarım ve kontrollerini yapar."
         },
         {
           "theme": "Raylı Sistem Araçları Hidrolik Güç Aktarma Sistemleri",
           "hours": "27",
-          "E": "Raylı Sistem Araçları Hidrolik Sistemleri\nVites Kutuları (ġanzımanlar)\nHidrolik Güç Aktarma Organları",
-          "D": "Raylı sistem araçlarının hidrolik sistemlerinin bakım, onarım ve kontrollerini yapar.\nVites kutularının çalıĢma prensibi ve kullanım amacını izah eder.\nHidrolik güç aktarma organları bakım, onarım ve kontrollerini yapar."
+          "E": "Hidrolik bağlantı elemanlarının kontrolünü güvenlik tedbirlerine dikkat\nHidrolik yağ seviyesi kontrolü ve tamamlama işlemlerini güvenlik – Hidrolik yağ soğutucusu ve filtresinin kontrolünü\nHidromotor ve hidrolik pompaların bağlantıları ve devir kontrollerini – Hidrolik pompaların yağ basınç kontrolü ile h\nVites Kutuları (ġanzımanlar) – Dişli prensipleri üzerini izah eder\nVites Kutuları (ġanzımanlar) – Vites kutularının çalışma prensipleri, çeşitleri ve kullanım amaçları izah\nVites Kutuları (ġanzımanlar) – Mekanik ve hidrolik şanzımanlar arasındaki farklar izah eder\nHidrolik Güç Aktarma Organları – Tork konvektörünün parçalarının özellikleri ve çalışma prensibini izah eder\nHidrolik Güç Aktarma Organları – Hidrolik şanzıman bağlantıları ve sızdırmazlık kontrolünü güvenlik\nŞanzıman yağ seviyesinin kontrolünü ve tamamlama işlemlerini güvenlik – Kardan milleri (Şaftların) kontrol bakım ve o",
+          "D": "Raylı sistem araçlarının hidrolik sistemlerinin bakım, onarım ve kontrollerini yapar.\nRaylı sistem araçlarının hidrolik sistemlerinin bakım, onarım ve kontrollerini yapar.\nRaylı sistem araçlarının hidrolik sistemlerinin bakım, onarım ve kontrollerini yapar.\nVites kutularının çalıĢma prensibi ve kullanım amacını izah eder.\nVites kutularının çalıĢma prensibi ve kullanım amacını izah eder.\nVites kutularının çalıĢma prensibi ve kullanım amacını izah eder.\nHidrolik güç aktarma organları bakım, onarım ve kontrollerini yapar.\nHidrolik güç aktarma organları bakım, onarım ve kontrollerini yapar.\nHidrolik güç aktarma organları bakım, onarım ve kontrollerini yapar."
         },
         {
           "theme": "Raylı Sistem Araçları Fren Sistemleri",
@@ -243,20 +254,20 @@
         {
           "theme": "Geometrik Çizimler",
           "hours": "24",
-          "E": "Yazılar\nÇizgiler\nGeometrik Ģekiller",
-          "D": "Teknik resim kurallarına ve TS ISO EN standartlarına uygun olarak eğik ve dik norm yazı yazar.\nTeknik resim kurallarına uygun olarak serbest elle ve çizim takımlarıyla çizgi çalıĢmaları yapar.\nTeknik resim kurallarına uygun olarak teknik resim çizim takımlarıyla geometrik Ģekiller çizer."
+          "E": "Yazılar – Teknik resmi tanımlar, Teknik resmin endüstrideki önemini açıklar\nYazılar – Çizim araç gereçlerini sınıflandırır – Resim kâğıtlarını ölçülerine göre sınıflandırır\nStandart yazı yazmanın teknik resimdeki önemini açıklar – Teknik resimde kullanılan yazıların özelliklerini açıklar\nÇizgiler – Teknik resimde kullanılan çizgi çeşitlerini ve çizgilerin özelliklerini\nÇizgiler – Teknik resimde kullanılan çizgi tiplerinin kullanıldığı yerleri açıklar\nGeometrik Ģekiller – Teknik resimde kullanılan açıyı tanımlar – Paralellik ve diklik kavramını açıklar\nGeometrik Ģekiller – Gönyelerle elde edilebilecek açıları hesaplar – Açı çeşitlerini bilir ve ölçer\nGeometrik Ģekiller – Çokgenleri tanır – Teğet kavramını bilir",
+          "D": "Teknik resim kurallarına ve TS ISO EN standartlarına uygun olarak eğik ve dik norm yazı yazar.\nTeknik resim kurallarına ve TS ISO EN standartlarına uygun olarak eğik ve dik norm yazı yazar.\nTeknik resim kurallarına ve TS ISO EN standartlarına uygun olarak eğik ve dik norm yazı yazar.\nTeknik resim kurallarına uygun olarak serbest elle ve çizim takımlarıyla çizgi çalıĢmaları yapar.\nTeknik resim kurallarına uygun olarak serbest elle ve çizim takımlarıyla çizgi çalıĢmaları yapar.\nTeknik resim kurallarına uygun olarak teknik resim çizim takımlarıyla geometrik Ģekiller çizer.\nTeknik resim kurallarına uygun olarak teknik resim çizim takımlarıyla geometrik Ģekiller çizer.\nTeknik resim kurallarına uygun olarak teknik resim çizim takımlarıyla geometrik Ģekiller çizer."
         },
         {
           "theme": "GörünüĢ Çıkarma",
           "hours": "24",
-          "E": "GörünüĢler\nKesit görünüĢler",
-          "D": "Teknik resim kurallarına uygun olarak serbest elle ve çizim takımlarıyla çeĢitli iĢ parçalarına ait görünüĢleri çizer.\nTeknik resim kurallarına uygun olarak serbest elle ve çizim takımlarıyla çeĢitli iĢ parçalarına ait kesit görünüĢleri çizer."
+          "E": "GörünüĢler – İzdüşümü tanımlar ve çeşitlerini açıklar\nGörünüş çeşitlerini açıklayarak, ön görünüş için bakış yönünü belirleme – Görünüş sayısı belirleme ölçütlerini sırala\nGörünüĢler – Yardımcı görünüş çizilecek durumları açıklar\nGörünüĢler – Detay görünüş çizilecek kısımları örneklerle açıklar – Özel görünüşler çizme sebeplerini açıklar\nKesit görünüĢler – Kesit alma işlemini tanımlar\nKesit görünüĢler – Kesit almanın gerekliliğini ifade eder\nKesit görünüĢler – Kesit görünüş çeşitlerini sıralar\nKesit görünüĢler – Kesit türlerinin uygulanacağı yerlerin özelliklerini açıklar",
+          "D": "Teknik resim kurallarına uygun olarak serbest elle ve çizim takımlarıyla çeĢitli iĢ parçalarına ait görünüĢleri çizer.\nTeknik resim kurallarına uygun olarak serbest elle ve çizim takımlarıyla çeĢitli iĢ parçalarına ait görünüĢleri çizer.\nTeknik resim kurallarına uygun olarak serbest elle ve çizim takımlarıyla çeĢitli iĢ parçalarına ait görünüĢleri çizer.\nTeknik resim kurallarına uygun olarak serbest elle ve çizim takımlarıyla çeĢitli iĢ parçalarına ait görünüĢleri çizer.\nTeknik resim kurallarına uygun olarak serbest elle ve çizim takımlarıyla çeĢitli iĢ parçalarına ait kesit görünüĢleri çizer.\nTeknik resim kurallarına uygun olarak serbest elle ve çizim takımlarıyla çeĢitli iĢ parçalarına ait kesit görünüĢleri çizer.\nTeknik resim kurallarına uygun olarak serbest elle ve çizim takımlarıyla çeĢitli iĢ parçalarına ait kesit görünüĢleri çizer.\nTeknik resim kurallarına uygun olarak serbest elle ve çizim takımlarıyla çeĢitli iĢ parçalarına ait kesit görünüĢleri çizer."
         },
         {
           "theme": "Ölçülendirme, Ölçekler ve Perspektif",
           "hours": "24",
-          "E": "Ölçülendirme\nÖlçeklendirme\nPerspektifler",
-          "D": "Teknik resim kurallarına uygun olarak serbest elle ve çizim takımlarıyla çeĢitli iĢ parçalarına ölçülendirme yapar.\nTeknik resim kurallarına uygun olarak ölçek uygulamaları yapar.\nTeknik resim kurallarına uygun olarak serbest elle ve çizim takımlarıyla çeĢitli iĢ parçalarının perspektiflerini çizer."
+          "E": "Ölçülendirme – Ölçülendirme işlemini tanımlar – Ölçülendirme yapmanın gerekliliğini açıklar\nDoğru ölçülendirme yapmanın önemini açıklar – Ölçülendirme elemanlarının isimlerini ve görevlerini açıklar\nÖlçülendirme – Ölçülendirme çeşitlerini açıklar, Ölçülendirme yöntemlerini açıklar\nÖlçeklendirme – Teknik resimde kullanılan ölçeği tanımlar\nÖlçeklendirme – Ölçek türlerinin kullanılma amaçlarını açıklar\nÖlçeklendirme – Ölçek oranlarını listeler, Uygun ölçek oranını belirler\nPerspektifler – Perspektif resmi tanımlar\nPerspektifler – Perspektif resmi çizmenin amacını açıklar – Perspektif resim türlerini sıralar\nPerspektifler – Perspektif resimlerin özelliklerini açıklar – Perspektif üzerine daire çizmesini bilir",
+          "D": "Teknik resim kurallarına uygun olarak serbest elle ve çizim takımlarıyla çeĢitli iĢ parçalarına ölçülendirme yapar.\nTeknik resim kurallarına uygun olarak serbest elle ve çizim takımlarıyla çeĢitli iĢ parçalarına ölçülendirme yapar.\nTeknik resim kurallarına uygun olarak serbest elle ve çizim takımlarıyla çeĢitli iĢ parçalarına ölçülendirme yapar.\nTeknik resim kurallarına uygun olarak ölçek uygulamaları yapar.\nTeknik resim kurallarına uygun olarak ölçek uygulamaları yapar.\nTeknik resim kurallarına uygun olarak ölçek uygulamaları yapar.\nTeknik resim kurallarına uygun olarak serbest elle ve çizim takımlarıyla çeĢitli iĢ parçalarının perspektiflerini çizer.\nTeknik resim kurallarına uygun olarak serbest elle ve çizim takımlarıyla çeĢitli iĢ parçalarının perspektiflerini çizer.\nTeknik resim kurallarına uygun olarak serbest elle ve çizim takımlarıyla çeĢitli iĢ parçalarının perspektiflerini çizer."
         }
       ],
       "hash": "1119adb3ac0a74d9f24e85e33f56a29734cefd9d254aec9d71576f0c8493880e",
@@ -274,8 +285,8 @@
         {
           "theme": "Elektrik-Elektronik Esasları",
           "hours": "72",
-          "E": "Elektriğin Temel Esasları\nDoğru Akımın Esasları\nAlternatif Akımın Esasları",
-          "D": "Elektriğin temel esasları ile ilgili uygulamaları yapar.\nDoğru akım esasları ile ilgili uygulamaları yapar.\nAlternatif akım esasları ile ilgili uygulamaları yapar."
+          "E": "Elektriğin Temel Esasları – Elektrik enerji kaynaklarının kullanımını açıklar\nElektriğin Temel Esasları – Elektrik enerji santrallerini ve elektrik üretim aşamalarını açıklar\nElektriğin Temel Esasları – Atomun yapısını ve elektronları açıklar\nElektriğin Temel Esasları – Elektrik yükleri ve elektrik alanı hesaplarını yapar\nElektriğin Temel Esasları – Elektrik akımının özelliklerini ve etkilerini açıklar\nElektrik geriliminin özelliklerini açıklar – Statik elektrik ve elektriklenme yöntemlerini açıklar\nDoğru Akımın Esasları – Doğru akımın özelliklerini açıklar\nDoğru Akımın Esasları – Doğru akım kaynaklarını açıklar\nDoğru akım devrelerinin hesaplamasını ve bağlantısını yapar – OHM Kanununu formüllerle hesaplayarak deneyle yapar\nDoğru Akımın Esasları – Kirşof Kanunlarını formüllerle hesaplayarak deneylerle yapar\nDoğru Akımın Esasları – Kondansatör bağlantılarının hesabını yapar – Bobin bağlantılarının hesabını yapar\nAlternatif Akımın Esasları",
+          "D": "Elektriğin temel esasları ile ilgili uygulamaları yapar.\nElektriğin temel esasları ile ilgili uygulamaları yapar.\nElektriğin temel esasları ile ilgili uygulamaları yapar.\nElektriğin temel esasları ile ilgili uygulamaları yapar.\nElektriğin temel esasları ile ilgili uygulamaları yapar.\nElektriğin temel esasları ile ilgili uygulamaları yapar.\nDoğru akım esasları ile ilgili uygulamaları yapar.\nDoğru akım esasları ile ilgili uygulamaları yapar.\nDoğru akım esasları ile ilgili uygulamaları yapar.\nDoğru akım esasları ile ilgili uygulamaları yapar.\nDoğru akım esasları ile ilgili uygulamaları yapar.\nAlternatif akım esasları ile ilgili uygulamaları yapar."
         },
         {
           "theme": "Demiryolu Elektrifikasyonu",
@@ -342,26 +353,26 @@
         {
           "theme": "Platform ve Tüneller",
           "hours": "24",
-          "E": "Yarma ve dolguların teĢkili\nTünellerdeki deformasyonların kontrolü",
-          "D": "Yarma ve dolgu teĢkilini yapar.\nTünel en kesitini çizip tünelin muayene ve bakımını yapar."
+          "E": "Yarma ve dolguların teĢkili – Altyapıyı, elemanlarını ve görevlerini tanımlar\nYarma ve dolguların teĢkili – Yarma ve en kesitlerini yapılan nivelman ölçümlerine göre zamanı ve\nYarma ve dolguların teĢkili – Yarma çeşitleri ve en kesitini açıklar, zeminin cins ve yapısına göre kazı\nDolgu takviyesi ve en kesitini açıklar, yarma ve dolgu en kesitini çizer – Platform, zemin ve formasyon tabakalarını\nTünel ve çeşitlerini açıklar\nTünel elemanlarını açıklar ve tünel en kesitini çizer – Tünel içinde görülen deformasyonları belirler\nTünel muayenelerinde dikkat edilecek hususları ve alınacak önlemleri açıklar\nTünellerde bakım usullerini ve koruma tedbirlerini açıklar – İş güvenliği ve işçi sağlığı önlemlerini alarak tünel mu",
+          "D": "Yarma ve dolgu teĢkilini yapar.\nYarma ve dolgu teĢkilini yapar.\nYarma ve dolgu teĢkilini yapar.\nYarma ve dolgu teĢkilini yapar.\nTünel en kesitini çizip tünelin muayene ve bakımını yapar.\nTünel en kesitini çizip tünelin muayene ve bakımını yapar.\nTünel en kesitini çizip tünelin muayene ve bakımını yapar.\nTünel en kesitini çizip tünelin muayene ve bakımını yapar."
         },
         {
           "theme": "Köprüler",
           "hours": "36",
-          "E": "Köprülerde tamirat\nKöprülerin kontrolünü yapmak",
-          "D": "Köprünün bakımını, tamiratını kurallarına uygun Ģekilde yapar.\nKöprünün muayenesini kurallarına uygun Ģekilde yapar."
+          "E": "Köprülerde tamirat – Köprü, menfez tanımı ve çeşitlerini bilir\nKöprülerde tamirat – Köprü ve menfezlere ait terimleri tanımlar\nKöprülerde tamirat – Köprülerin sınıflandırır, Betonarme köprü elemanlarının kesitlerini çizer\nKöprülerde tamirat – Yolun askıya alınmasını açıklar\nKöprülerde tamirat – Köprü ve menfezlerin bakım ve onarımlarda gerekli yol, çevre ve iş\nKöprülerin kontrolünü yapmak – Raylı sistemlerde köprülerin muayene çeşitlerini açıklar\nKöprülerin kontrolünü yapmak – İş güvenliği ve işçi sağlığı önlemlerini alarak köprülerde umumi muayene yapar\nKöprülerin kontrolünü yapmak – Zamanı ve malzemeyi iyi kullanarak köprülerde periyodik muayene yapar\nKöprülerin kontrolünü yapmak – Tabii afetler sonrasında köprülerde hangi muayenelerin yapılacağını açıklar\nKöprülerin kontrolünü yapmak – Raylı sistemlerdeki köprü muayenelerine ait modelleri açıklar ve doldurur\nKöprülerin kontrolünü yapmak – Köprülere ait bakım programlarının hazırlanması ve uygulanmasının",
+          "D": "Köprünün bakımını, tamiratını kurallarına uygun Ģekilde yapar.\nKöprünün bakımını, tamiratını kurallarına uygun Ģekilde yapar.\nKöprünün bakımını, tamiratını kurallarına uygun Ģekilde yapar.\nKöprünün bakımını, tamiratını kurallarına uygun Ģekilde yapar.\nKöprünün bakımını, tamiratını kurallarına uygun Ģekilde yapar.\nKöprünün muayenesini kurallarına uygun Ģekilde yapar.\nKöprünün muayenesini kurallarına uygun Ģekilde yapar.\nKöprünün muayenesini kurallarına uygun Ģekilde yapar.\nKöprünün muayenesini kurallarına uygun Ģekilde yapar.\nKöprünün muayenesini kurallarına uygun Ģekilde yapar.\nKöprünün muayenesini kurallarına uygun Ģekilde yapar."
         },
         {
           "theme": "Geçitler ve Gabariler",
           "hours": "36",
-          "E": "Hemzemin geçitlerin kontrol ve bakımı\nGabarilerin kontrolünü yapmak",
-          "D": "Hemzemin geçidin bakımını yapar.\nTünel, yük, yapı ve taĢıt gabarilerini görsellerle destekleyerek sunumunu yapar."
+          "E": "Geçidi tanımlar ve çeşitlerini açıklar\nGeçitlerin çeşidini ihtiyaca göre belirler\nZamanı iyi kullanarak eş düzey (hemzemin) geçitlerde boden boşluklarının – Eş düzey (hemzemin) geçit kaplamalarını aç\nEş düzey (hemzemin) geçit kaplama çeşidine ihtiyaca göre karar verir\nEş düzey (hemzemin) geçit tesisinde aranacak şartları sunar\nHemzemin geçitlerin bakımının yapılışını açıklar – İş güvenliği ve işçi sağlığı önlemlerini alıp hemzemin geçitlerin\nGabarilerin kontrolünü yapmak – Gabariyi tanımlar\nGabarilerin kontrolünü yapmak – Tünel, yük, yapı, taşıt ve kinematik gabarilerini açıklar\nTünel, yük, yapı, taşıt ve kinematik gabarilerinin kontrolünü yapar – Yükleme gabarisini açıklar\nGabarilerin kontrolünü yapmak – Yolcu peronlarını açıklar\nGabarilerin kontrolünü yapmak – Yolcu peronlarını ve rampalarını denetler\nGabarilerin kontrolünü yapmak – Yük rampasını açıklar, Yük rampasının uygunluğunu denetler",
+          "D": "Hemzemin geçidin bakımını yapar.\nHemzemin geçidin bakımını yapar.\nHemzemin geçidin bakımını yapar.\nHemzemin geçidin bakımını yapar.\nHemzemin geçidin bakımını yapar.\nHemzemin geçidin bakımını yapar.\nTünel, yük, yapı ve taĢıt gabarilerini görsellerle destekleyerek sunumunu yapar.\nTünel, yük, yapı ve taĢıt gabarilerini görsellerle destekleyerek sunumunu yapar.\nTünel, yük, yapı ve taĢıt gabarilerini görsellerle destekleyerek sunumunu yapar.\nTünel, yük, yapı ve taĢıt gabarilerini görsellerle destekleyerek sunumunu yapar.\nTünel, yük, yapı ve taĢıt gabarilerini görsellerle destekleyerek sunumunu yapar.\nTünel, yük, yapı ve taĢıt gabarilerini görsellerle destekleyerek sunumunu yapar."
         },
         {
           "theme": "Demiryolunda Tahkimat",
           "hours": "36",
-          "E": "Demiryolunu yeryüzü sularına karĢı koruma\nDemiryolunu yeraltı sularına karĢı koruma",
-          "D": "Dolgu ve yarmalarda kültürel tahkimat uygulamasını yapar.\nYarma taramasını yapar."
+          "E": "Demiryolu yarma ve dolgularında yeryüzü sularına karşı tahkimat yapma\nDolgu ve yarmalarda kültürel tahkimat yapma çeşitlerini açıklar\nDolgu ve yarmalarda kültürel tahkimat uygulamasını yapar\nHendek ve platform drenlerinin yapılışını açıklar\nHendek ve platform drenleri yapar\nHeyelan ve şev kaymalarına karşı alınacak tedbiri açıklar\nKurutma drenlerinin yapılışını açıklar\nTaş düşmelerine karşı yarma taraması yapılışını açıklar\nİş güvenliği ve işçi sağlığı önlemlerini alıp yarma taraması yapar",
+          "D": "Dolgu ve yarmalarda kültürel tahkimat uygulamasını yapar.\nDolgu ve yarmalarda kültürel tahkimat uygulamasını yapar.\nDolgu ve yarmalarda kültürel tahkimat uygulamasını yapar.\nYarma taramasını yapar.\nYarma taramasını yapar.\nYarma taramasını yapar.\nYarma taramasını yapar.\nYarma taramasını yapar.\nYarma taramasını yapar."
         },
         {
           "theme": "Karla Mücadele",
@@ -372,20 +383,20 @@
         {
           "theme": "ĠstikĢaf",
           "hours": "18",
-          "E": "ĠstikĢaf hazırlığı\nĠstikĢaf raporu hazırlama",
-          "D": "Demiryolunda UIC standartlarına uygun olarak istikĢaf yapar.\nDemiryolunda proje standartlarına uygun olarak istikĢaf raporu hazırlar."
+          "E": "ĠstikĢaf hazırlığı – İstikşafı izah eder, Yolların sınıflandırılmasını izah eder\nĠstikĢaf hazırlığı – Yol geometrisinin seçilmesini izah eder – Yol en kesit elemanlarını sıralar\nĠstikĢaf hazırlığı – Güzergâhın yol geometrisini seçer, Demiryolundaki proje hızının tayini\nĠstikĢaf raporu hazırlama – Klasik istikşaf özelliklerini sıralar\nĠstikĢaf raporu hazırlama – Fotoğrametrik istikşaf özelliklerini sıralar\nİstikşaf raporu ve hazırlanmasını izah eder – Hassas ölçümler olduğundan İstikşaf için haritayı özen göstererek okur",
+          "D": "Demiryolunda UIC standartlarına uygun olarak istikĢaf yapar.\nDemiryolunda UIC standartlarına uygun olarak istikĢaf yapar.\nDemiryolunda UIC standartlarına uygun olarak istikĢaf yapar.\nDemiryolunda proje standartlarına uygun olarak istikĢaf raporu hazırlar.\nDemiryolunda proje standartlarına uygun olarak istikĢaf raporu hazırlar.\nDemiryolunda proje standartlarına uygun olarak istikĢaf raporu hazırlar."
         },
         {
           "theme": "Demiryolu Etüdü",
           "hours": "18",
-          "E": "Demiryolu etüd hazırlık çalıĢmaları\nEtüd paftası üzerinde güzergâh araĢtırması",
-          "D": "Demiryolu etüt hazırlık çalıĢması yaparak poligon noktalarının koordinatlarını hesaplar.\nEtüt paftası üzerinde güzergâh araĢtırması yaparak kesin güzergâhı çizer."
+          "E": "Klasik etüt çalışmasını açıklar, Klasik etüt ekibi oluşturur\nKlasik etüt ekibi ve kullandığı araç ve gereçleri sıralar – Nirengi ve poligon noktalarının yerlerinin seçimini izah\nRöper krokilerinin düzenlenmesini izah eder – Kuzey istikametini belirler\nEtüt paftası üzerinde güzergâh araştırmalarını izah eder – Yolun geçirileceği güzergâhın eğimine göre pergel açıklığı\nPergel açıklığını değiştirmeden tesviye eğrileri üzerinde kestiği yerleri – Sıfır poligonu ve işlemlerini açıklar\nİşaretlenen noktaları birleştirerek sıfır poligonunu çizer – Sıfır poligonundan faydalanarak kesin güzergâhı çizer",
+          "D": "Demiryolu etüt hazırlık çalıĢması yaparak poligon noktalarının koordinatlarını hesaplar.\nDemiryolu etüt hazırlık çalıĢması yaparak poligon noktalarının koordinatlarını hesaplar.\nDemiryolu etüt hazırlık çalıĢması yaparak poligon noktalarının koordinatlarını hesaplar.\nEtüt paftası üzerinde güzergâh araĢtırması yaparak kesin güzergâhı çizer.\nEtüt paftası üzerinde güzergâh araĢtırması yaparak kesin güzergâhı çizer.\nEtüt paftası üzerinde güzergâh araĢtırması yaparak kesin güzergâhı çizer."
         },
         {
           "theme": "Demiryolu Aplikasyonu",
           "hours": "36",
-          "E": "Aplikasyon hazırlığı\nYatay kurpların aplikasyonu ve hesabı\nNivelman yapma",
-          "D": "Demiryolunda kesiĢen aliyman noktalarını belirtmek için aplikasyon hazırlığı yapar.\nKurp elemanlarının tespiti için yatay kurpların aplikasyonunu ve hesabını yapar.\nDemiryolunda nivelman yaparak en kesit noktalarının yüksekliklerini hesaplar."
+          "E": "Aplikasyon hazırlığı – Noktaların ve açıların aplikasyonunu izah eder\nDoğruların ve somelerin tespitini izah eder – Ekip çalışması ile poligonlardan yararlanarak proje üzerindeki\nAplikasyon hazırlığı – Kesişen aliyman noktalarını arazide işaretler\nSome noktalarının arazide tespit edilmesini açıklar – Poligonlardan yararlanarak aliyman doğrultusunu tespit eder\nKurp elemanlarının hesabını hassasiyet göstererek yapar\nSome noktasına aleti kurarak tanjant orijin ve tanjant final noktalarını – Tanjant orijin noktasından başlayarak yay\nKurp ara noktalarının aplikasyonunu yapar\nKurp aplikasyonda özel durumları izah eder – Aplikasyon hattının sigortalanmasını izah eder\nBoy kesit nivelmanını izah eder – Yol ekseninde yükseklikleri ölçülecek noktaları kazıklarla tespit eder\nNivelman yapma – Noktalara numara verir – Boy kesit noktalarının kotlarını hesaplar\nNivelman yapma – Nivelman yolu ile en kesit alımını açıklar – Nivo ve teodolit ile en kesit alımını açıklar\nYol eksenine dik olarak eğimin değiştiği bütün noktalarda mira okuması yapar – En kesit noktalarının yüksekliklerini",
+          "D": "Demiryolunda kesiĢen aliyman noktalarını belirtmek için aplikasyon hazırlığı yapar.\nDemiryolunda kesiĢen aliyman noktalarını belirtmek için aplikasyon hazırlığı yapar.\nDemiryolunda kesiĢen aliyman noktalarını belirtmek için aplikasyon hazırlığı yapar.\nDemiryolunda kesiĢen aliyman noktalarını belirtmek için aplikasyon hazırlığı yapar.\nKurp elemanlarının tespiti için yatay kurpların aplikasyonunu ve hesabını yapar.\nKurp elemanlarının tespiti için yatay kurpların aplikasyonunu ve hesabını yapar.\nKurp elemanlarının tespiti için yatay kurpların aplikasyonunu ve hesabını yapar.\nKurp elemanlarının tespiti için yatay kurpların aplikasyonunu ve hesabını yapar.\nDemiryolunda nivelman yaparak en kesit noktalarının yüksekliklerini hesaplar.\nDemiryolunda nivelman yaparak en kesit noktalarının yüksekliklerini hesaplar.\nDemiryolunda nivelman yaparak en kesit noktalarının yüksekliklerini hesaplar.\nDemiryolunda nivelman yaparak en kesit noktalarının yüksekliklerini hesaplar."
         },
         {
           "theme": "Demiryolu Projesi",
@@ -396,14 +407,14 @@
         {
           "theme": "Kazı Metrajı ve KeĢfi",
           "hours": "18",
-          "E": "Serbest kazı metrajı ve keĢfi\nDerin kazı metrajı ve keĢfi",
-          "D": "Demiryolu elemanları için serbest kazı metrajı ve keĢfini yapar\nDemiryolu elemanları için derin kazı metrajı ve keĢfini yapar"
+          "E": "Metrajın tanımını, önemini, çeşitlerini ve yapma kurallarını açıklar – Birim fiyatların tanımını önemini ve çeşitleri\nBirim fiyat elemanlarını ve cetvellerini izah eder – Serbest kazı metrajı ve keşfini açıklar\nSerbest kazı metrajı ve keĢfi – Kurallarına uygun serbest kazı metrajını yapar – Metraj uygulamasını yapar\nDerin kazı metrajı ve keĢfi – Derin kazı metrajını izah eder\nDerin kazı metrajı ve keĢfi – Derin kazı keşfini izah eder\nDerin kazı metrajı ve keĢfi – Derin kazı metrajını yapar, Derin kazı keşfini yapar",
+          "D": "Demiryolu elemanları için serbest kazı metrajı ve keĢfini yapar\nDemiryolu elemanları için serbest kazı metrajı ve keĢfini yapar\nDemiryolu elemanları için serbest kazı metrajı ve keĢfini yapar\nDemiryolu elemanları için derin kazı metrajı ve keĢfini yapar\nDemiryolu elemanları için derin kazı metrajı ve keĢfini yapar\nDemiryolu elemanları için derin kazı metrajı ve keĢfini yapar"
         },
         {
           "theme": "Demiryolu Üstyapı ve Altyapı Elemanlarının Metraj ve KeĢfi",
           "hours": "45",
-          "E": "Ġstinat duvarı metrajı ve keĢfi\nKöprü, menfez vb. elemanların metraj ve keĢfi\nDemiryolu üstyapı elemanlarının metraj ve keĢfi",
-          "D": "Demiryolunda istinat duvarı metrajı ve keĢfi yapmak.\nDemiryolunda köprü, menfez vb. elemanların metrajı ve keĢfini yapar.\nDemiryolunda üstyapı elemanlarının metrajı ve keĢfini yapar."
+          "E": "Ġstinat duvarı metrajı ve keĢfi – Taş istinat duvarı metrajı ve keşfini izah eder\nĠstinat duvarı metrajı ve keĢfi – Taş istinat duvarı metrajını hassasiyetle yapar\nĠstinat duvarı metrajı ve keĢfi – Taş istinat duvar keşfini kurallarına uygun yapar\nĠstinat duvarı metrajı ve keĢfi – Betonarme istinat duvarı metrajı ve keşfini izah eder\nBetonarme istinat duvarı metrajını hassasiyetle yapar – Betonarme istinat duvar keşfini kurallarına uygun yapar\nDemiryolunda menfez metrajı ve keşfini izah eder\nMenfez metrajını hassasiyetle yapar\nMenfez keşfini kurallarına uygun olarak yapar\nDemiryolu üstyapı elemanlarının metrajı ve keşfini açıklar\nDemiryolu üst yapı elemanlarının metrajını hassasiyetle yapar\nDemiryolu üst yapı elemanlarının keşfini kurallarına uygun olarak yapar",
+          "D": "Demiryolunda istinat duvarı metrajı ve keĢfi yapmak.\nDemiryolunda istinat duvarı metrajı ve keĢfi yapmak.\nDemiryolunda istinat duvarı metrajı ve keĢfi yapmak.\nDemiryolunda istinat duvarı metrajı ve keĢfi yapmak.\nDemiryolunda istinat duvarı metrajı ve keĢfi yapmak.\nDemiryolunda köprü, menfez vb. elemanların metrajı ve keĢfini yapar.\nDemiryolunda köprü, menfez vb. elemanların metrajı ve keĢfini yapar.\nDemiryolunda köprü, menfez vb. elemanların metrajı ve keĢfini yapar.\nDemiryolunda üstyapı elemanlarının metrajı ve keĢfini yapar.\nDemiryolunda üstyapı elemanlarının metrajı ve keĢfini yapar.\nDemiryolunda üstyapı elemanlarının metrajı ve keĢfini yapar."
         }
       ],
       "hash": "6189d0997eb84d42d071867477f3b1c45c59f02ed0398850e8db19b7e321bee6",
@@ -1415,8 +1426,8 @@
         {
           "theme": "Delme ve Vida ĠĢlemleri",
           "hours": "27",
-          "E": "Delik Delme\nElle Kılavuz Çekme\nElle Pafta Çekme",
-          "D": "Yapım resimlerine uygun delik delme iĢlemleri yapar.\nUygun ölçülerdeki deliklere elle kılavuz çekme iĢlemleri yapar.\nUygun çaptaki millere elle pafta çekme iĢlemleri yapar."
+          "E": "Delik Delme – Kullanılan matkap ucuna uygun devir ayarını yapması sağlanır\nDelik delinecek malzemeyi matkap tablasına sabitlenerek delmesi sağlanır – Kullanılan havşa matkabına uygun devir aya\nGerekli güvenlik tedbirlerini alarak iş parçasını ve matkap makinesini – Uygun delme hızında soğutma sıvısı kullanara\nElle Kılavuz Çekme – Delinmiş havşa açılmış deliklere kılavuz takımı kullanılarak sırası ile\nElle Kılavuz Çekme – Kılavuz ile diş açarken yağ kullanması ve işlem sonrası temizliğinin\nElle Pafta Çekme – Yüzey çapına uygun pafta seçtirir ve diş açılacak yüzeye eğe ile pah\nElle Pafta Çekme – Mil üzerine diş açarken yağ kullanılması işlem bittikten sonra\nElle Pafta Çekme – Vida tarağı ile açılan dişleri kontrol etmesi sağlanır",
+          "D": "Yapım resimlerine uygun delik delme iĢlemleri yapar.\nYapım resimlerine uygun delik delme iĢlemleri yapar.\nYapım resimlerine uygun delik delme iĢlemleri yapar.\nUygun ölçülerdeki deliklere elle kılavuz çekme iĢlemleri yapar.\nUygun ölçülerdeki deliklere elle kılavuz çekme iĢlemleri yapar.\nUygun çaptaki millere elle pafta çekme iĢlemleri yapar.\nUygun çaptaki millere elle pafta çekme iĢlemleri yapar.\nUygun çaptaki millere elle pafta çekme iĢlemleri yapar."
         },
         {
           "theme": "Makine Elemanları ve Uygulamaları",
@@ -1439,8 +1450,8 @@
         {
           "theme": "Zayıf Akım Tesisat Devreleri",
           "hours": "18",
-          "E": "Zayıf Akım Tesisat Devre Elemanları\nZil Tesisat Devreleri\nDiyafon Tesisat Devreleri",
-          "D": "Zayıf akım tesisat devre elemanlarını seçer.\nZil tesisat devrelerini yapar.\nDiyafon tesisat devrelerini yapar."
+          "E": "Zayıf akım tesisatının özellikleri – Zayıf akım tesisatında kullanılan el aletleri\nZayıf akım tesisatında kullanılan kablolar – Zayıf akım tesisat şemalarına göre tesisat malzemelerinin montaj ve\nZil Tesisat Devreleri – Zil tesisatının çekilme aşamaları\nZil Tesisat Devreleri – Zil tesisat uygulama devrelerinin montaj ve bağlantıları\nDiyafon Tesisat Devreleri – Diyafonun tanımı ve çeşitleri\nDiyafon Tesisat Devreleri – Diyafon tesisat uygulaması",
+          "D": "Zayıf akım tesisat devre elemanlarını seçer.\nZayıf akım tesisat devre elemanlarını seçer.\nZil tesisat devrelerini yapar.\nZil tesisat devrelerini yapar.\nDiyafon tesisat devrelerini yapar.\nDiyafon tesisat devrelerini yapar."
         },
         {
           "theme": "Kuvvetli Akım Tesisat Devreleri",
@@ -1469,8 +1480,8 @@
         {
           "theme": "Doğrultmaçlar ve Regüle Devreleri",
           "hours": "18",
-          "E": "Doğrultma ve Filtre Devreleri\nRegüle Devreleri\nGerilim Çoklayıcılar",
-          "D": "Doğrultma ve filtre devre uygulamaları yapar.\nRegüle devre uygulamaları yapar.\nGerilim çoklayıcıları yapar."
+          "E": "Doğrultmaç devrelerinin özellikleri – Doğrultmaç devrelerinin yapımı, giriş-çıkış gerilimlerinin osiloskop ve\nFiltre devrelerinin özellikleri – Filtre devrelerinin yapılması ve çıkış geriliminin osiloskop ve multimetre\nRegüle Devreleri – Regüle devrelerinin özellikleri, Regülatör devre çeşitleri\nRegülatör devre yapımında dikkat edilmesi gereken hususlar – Regüle devrelerinin yapılması ve çıkış geriliminin osilo\nGerilim Çoklayıcılar – Gerilim çoklayıcıların özellikleri\nGerilim Çoklayıcılar – Gerilim çoklayıcıların avantaj ve dezavantajları",
+          "D": "Doğrultma ve filtre devre uygulamaları yapar.\nDoğrultma ve filtre devre uygulamaları yapar.\nRegüle devre uygulamaları yapar.\nRegüle devre uygulamaları yapar.\nGerilim çoklayıcıları yapar.\nGerilim çoklayıcıları yapar."
         }
       ],
       "hash": "8308630750f9ab0e3d14d37a6bb844b29bcb7bf9385bc275dabf273367221b98",

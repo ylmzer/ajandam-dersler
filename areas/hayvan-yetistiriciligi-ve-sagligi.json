@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 1,
+  "version": 2,
   "area": "Hayvan Yetiştiriciliği ve Sağlığı",
   "courses": [
     {
@@ -11,61 +11,67 @@
         {
           "theme": "Barınak Planlaması ve Kontrolü",
           "hours": "24",
-          "D": "Büyükbaş hayvan seçimi yapabilme",
-          "E": "Süt Verimine Göre Büyükbaş Hayvan Seçimi",
+          "D": "Büyükbaş hayvan seçimi yapabilme\nBüyükbaş hayvan seçimi yapabilme\nBüyükbaş hayvan seçimi yapabilme\nBüyükbaş hayvan seçimi yapabilme\nBüyükbaş hayvan seçimi yapabilme\nBüyükbaş hayvan seçimi yapabilme\nBüyükbaş hayvan seçimi yapabilme\nBüyükbaş hayvan seçimi yapabilme\nBüyükbaş hayvan seçimi yapabilme\nBüyükbaş hayvan seçimi yapabilme\nBüyükbaş hayvan seçimi yapabilme\nBüyükbaş hayvan seçimi yapabilme",
+          "E": "Ahır Planlaması ve Kontrolü – Sığırlar İçin Uygun Çevre Koşulları\nSüt Sığırı Ahırlarının Planlanması\nAhır Yapı Elemanları\nSüt Sığırı Ahırları / Besi Sığırı Ahırları\nAğıl Planlaması ve Kontrolü – Koyun ve Keçiler İçin Uygun Çevre Koşulları\nAğıl Yeri Seçimi\nAğıl Planlama İlkeleri\nAğılların Yapısal Özellikleri / Ağılı Oluşturan Unsurlar\nAğılda Kullanılan Ekipmanlar\nAğıl Planlaması\nKümes Planlaması ve Kontrolü – Kanatlı Yetiştiriciliğinde Kullanılan Ekipmanlar\nKümes Çeşitleri ve Yetiştiriciliğin Planlanması",
           "steps": "Ahırda donanım, havalandırma, ışık ve zemin kontrolü yapmak. İklim, hayvan sayısı, yetiştiricilik çeşidi vb. faktörlere göre ahır planlaması yapmak. Ağılda araç gereç, havalandırma, ışık ve zemin kontrolü yapmak. İklim, hayvan sayısı, yetiştiricilik çeşidi vb. faktörlere göre ağıl planlaması yapmak. Kümeste donanım havalandırma, ısı, ışık ve zemin kontrolü yapmak. İklim, hayvan sayısı, yetiştiricilik çeşidi vb. faktörlere göre kümes planlaması yapmak.",
           "skills": "SDB2.1, SDB2.2",
           "values": "D5.2, D16.3, D17.2, D18.3",
-          "literacy": "OB1, OB4, OB7"
+          "literacy": "OB1, OB4, OB7",
+          "weights": "3,5,2,13,4,2,3,7,2,5,2,2"
         },
         {
           "theme": "Büyükbaş Hayvan Seçimi",
           "hours": "26",
-          "D": "Küçükbaş hayvan seçimi yapabilme",
-          "E": "Koyun Seçimi Keçi Seçimi",
+          "D": "Küçükbaş hayvan seçimi yapabilme\nKüçükbaş hayvan seçimi yapabilme\nKüçükbaş hayvan seçimi yapabilme\nKüçükbaş hayvan seçimi yapabilme\nKüçükbaş hayvan seçimi yapabilme\nKüçükbaş hayvan seçimi yapabilme\nKüçükbaş hayvan seçimi yapabilme",
+          "E": "Yerli Sığır Irkları\nSütçü Kültür Sığır Irkları ve Özellikleri\nSütçü Sığır Irklarının Genel Özellikleri\nEt Sığırının Özellikleri\nBesiye Alınacak Hayvanların Özellikleri\nKombine Verimli Irklar ve Genel Özellikleri\nVerim Özelliklerine Göre Büyükbaş Hayvan Seçimi",
           "steps": "Sütçü inek tipi hayvanları ırk özelliklerine göre seçmek. Etçi büyükbaş hayvanları ırk özelliklerine göre seçmek. Kombine ırk hayvanları özelliklerine göre seçmek.",
           "skills": "SDB2.1",
           "values": "D17.2",
-          "literacy": "OB3, OB4, OB7"
+          "literacy": "OB3, OB4, OB7",
+          "weights": "6,3,4,5,5,3,3"
         },
         {
           "theme": "Küçükbaş Hayvan Seçimi",
           "hours": "24",
-          "D": "Kanatlı hayvan seçimi yapabilme",
-          "E": "Yumurtacı Tavuk Seçimi Etçi Tavuk Seçimi",
+          "D": "Kanatlı hayvan seçimi yapabilme\nKanatlı hayvan seçimi yapabilme\nKanatlı hayvan seçimi yapabilme\nKanatlı hayvan seçimi yapabilme\nKanatlı hayvan seçimi yapabilme\nKanatlı hayvan seçimi yapabilme\nKanatlı hayvan seçimi yapabilme\nKanatlı hayvan seçimi yapabilme",
+          "E": "Koyun Irkları ve Irk Özellikleri\nDamızlık Koyun Seçimi\nKoyun Seçimi – Kuzu Seçimi\nKeçi Yetiştiriciliğinin Türkiye’deki Durumu\nKeçi Irkları ve Özellikleri\nKeçi Seçimi – Damızlık Teke Seçimi\nDamızlık Keçi Seçimi\nKeçi Seçimi – Oğlak Seçimi",
           "steps": "Koyunlarda sütçü, etçi ve kombine verimli ırkları seçmek. Keçilerde sütçü, etçi ve kombine verimli ırkları seçmek.",
           "skills": "SDB2.1",
           "values": "D16.3",
-          "literacy": "OB2, OB3, OB4"
+          "literacy": "OB2, OB3, OB4",
+          "weights": "17,3,3,1,4,1,1,1"
         },
         {
           "theme": "Kanatlı Hayvan Seçimi",
           "hours": "24",
-          "D": "Hayvanların yem ihtiyacını temin edebilme",
-          "E": "Kaba Yem Temini Kesif Yem Temini Yem Katkı Maddelerinin Temini",
+          "D": "Hayvanların yem ihtiyacını temin edebilme\nHayvanların yem ihtiyacını temin edebilme\nHayvanların yem ihtiyacını temin edebilme\nHayvanların yem ihtiyacını temin edebilme\nHayvanların yem ihtiyacını temin edebilme\nHayvanların yem ihtiyacını temin edebilme\nHayvanların yem ihtiyacını temin edebilme",
+          "E": "Yumurtacı Tavuk Seçimi – Tavuk Irkları ve Özellikleri\nVerim Yönlerine Göre Yumurtacı Irklar ve Hibritler\nYumurtacı Tavuk Seçimi – Tavuk Seçerken Dikkat Edilecek Hususlar\nEtçi Tavuklar ve Özellikleri\nEtçi Hibritler\nEtçi Tavuk Seçimi – Etlik Piliçlerin Yetiştirme Ortamları ve Şekilleri\nEtçi Tavuk Seçilirken Dikkat Edilecek Hususlar",
           "steps": "Irk özelliklerine göre yetiştiriciliği yapılacak yumurtacı tavukları seçmek. Irk özelliklerine göre yetiştiriciliği yapılacak etçi tavukları seçmek.",
           "skills": "SDB2.1",
           "values": "D16.3",
-          "literacy": "OB1, OB4, OB7"
+          "literacy": "OB1, OB4, OB7",
+          "weights": "5,4,5,3,2,1,1"
         },
         {
           "theme": "Hayvanların Yem İhtiyacını Temin",
           "hours": "24",
-          "D": "Yemleri depolayabilme",
-          "E": "Kaba Yem Depolama Kesif Yem Depolama Yem Katkı Maddelerini Depolama Yem Kontrolü",
+          "D": "Yemleri depolayabilme\nYemleri depolayabilme\nYemleri depolayabilme\nYemleri depolayabilme\nYemleri depolayabilme\nYemleri depolayabilme\nYemleri depolayabilme\nYemleri depolayabilme\nYemleri depolayabilme\nYemleri depolayabilme",
+          "E": "Kaba Yemlerin Önemi ve Özellikleri\nİyi ve Kaliteli Kaba Yemlerin Özellikleri\nKaba Yem Çeşitleri\nKaba Yem Temin Etme Yolları\nKesif Yemlerin Önemi ve Özellikleri\nKesif Yem Temini – Yağlı Tohumlar\nKesif Yem Temini – Hayvansal Kökenli Yemler\nKesif Yem Temin Etme Yolları\nYem Katkı Maddelerinin Çeşitleri, Özellikleri ve Kullanım Alanları\nYem Katkı Maddelerinin Temin Yolları",
           "steps": "Farklı özellik ve çeşitteki kaba yem seçimini yapmak Hayvan sayısı, türü, yaşı vb. faktörlere göre kaba yem temin etmek. Farklı özellik ve çeşitteki kesif yem seçimi yapmak Hayvan sayısı, türü, yaşı vb. faktörlere göre kesif yem temin etmek. Farklı özellik ve çeşitteki yem katkı maddesi seçimi yapmak. Hayvan sayısı, türü, yaşı vb. faktörlere göre yem katkı maddelerini temin etmek.",
           "skills": "SDB2.1, SDB2.2",
           "values": "D16.3, D17.2",
-          "literacy": "OB2, OB3, OB7"
+          "literacy": "OB2, OB3, OB7",
+          "weights": "1,2,16,4,2,3,1,3,3,3"
         },
         {
           "theme": "Yemleri Depolama",
           "hours": "22",
-          "D": "Yemleri Depolama",
-          "E": "Yemleri Depolama",
+          "D": "Yemleri Depolama\nYemleri Depolama\nYemleri Depolama\nYemleri Depolama\nYemleri Depolama\nYemleri Depolama\nYemleri Depolama\nYemleri Depolama",
+          "E": "Kaba Yemlerin Depolanma Yöntemleri\nKaba Yem Depolama – Yemler Depolanırken Dikkat Edilmesi Gereken Hususlar\nKesif Yemlerin Depolanma Yöntemleri\nKesif Yem Depolama – Yemlerin Depolanmasında Dikkat Edilecek Hususlar\nYem Katkı Maddelerini Depolama Yöntemleri\nYem Katkı Maddelerinin Depolanmasında Dikkat Edilecek Hususlar\nYemlerin Saklanma Koşulları\nUygulama – Yemlerin Fiziksel Muayenesi",
           "steps": "Kaba yemleri depolama koşullarına göre uygun depolarda muhafaza etmek. Kesif yemleri depolama koşullarına göre uygun depolarda muhafaza etmek. Yem katkı maddelerini uygun koşullarda muhafaza etmek. Yem saklama koşullarını kontrol etmek. Yemin fiziksel kontrolünü yapmak.",
           "values": "D17.2, D18.2",
-          "literacy": "OB3, OB4"
+          "literacy": "OB3, OB4",
+          "weights": "3,2,2,3,1,3,4,4"
         }
       ],
       "hash": "f61f1a28222618224ed0549238ae463d32aa4b1df540036d0831f6a9ec6bdffb",
@@ -85,62 +91,68 @@
         {
           "theme": "Hayvanlarda Hareket Sistemi",
           "hours": "56",
-          "D": "Hayvan türlerine göre hareket sistemini inceleyebilme",
-          "E": "Kemik Yapıları ve İskelet Sistemi Eklem Yapıları ve Eklem Çeşitleri Kas Yapıları ve Enjeksiyon Yapılan Kaslar Hareket Kontrolü ve Topallık",
+          "D": "Hayvan türlerine göre hareket sistemini inceleyebilme\nHayvan türlerine göre hareket sistemini inceleyebilme\nHayvan türlerine göre hareket sistemini inceleyebilme\nHayvan türlerine göre hareket sistemini inceleyebilme\nHayvan türlerine göre hareket sistemini inceleyebilme\nHayvan türlerine göre hareket sistemini inceleyebilme\nHayvan türlerine göre hareket sistemini inceleyebilme\nHayvan türlerine göre hareket sistemini inceleyebilme\nHayvan türlerine göre hareket sistemini inceleyebilme\nHayvan türlerine göre hareket sistemini inceleyebilme\nHayvan türlerine göre hareket sistemini inceleyebilme",
+          "E": "Anatomi Bilimi ve Temel Yönler\nKemiklerin Genel Yapısı ve Sınıflandırılması\nİskeleti Oluşturan Kemikler\nKanatlı Hayvanlarda İskelet Sistemi\nEklem ve Eklemi Oluşturan Yapılar\nEklem Çeşitleri, Özellikleri ve Hareketleri\nKasların Yapısı ve Çeşitleri\nVücut Bölgelerine Göre Kaslar\nKas İçi Enjeksiyon Bölgeleri\nHareket Kontrolü ve Topallık – Normal Vücut Duruşları\nHareket Kontrolü ve Topallık – Topallığın Sınıflandırılması, Sebepleri ve Kontrolü",
           "steps": "İskeleti oluşturan kemiklerin yapısını incelemek Hayvan türlerine göre iskelet kemiklerinin ayrımını yapmak Eklemi oluşturan anatomik yapıyı maket ya da hayvan üzerinde incelemek Kesilmiş hayvan ya da maket üzerinde eklemlerin hareket kabiliyetlerini gözlemlemek Maket veya kesilmiş hayvan üzerinde iskelet kaslarını incelemek Enjeksiyon yapılan kasların yerlerini maket, canlı hayvan veya karkas üzerinde incelemek Farklı hayvan türlerinde duruş ve yürüyüş kontrolü yapmak",
           "skills": "SDB2.1, SDB3.3",
           "values": "D16.3",
-          "literacy": "OB2, OB3"
+          "literacy": "OB2, OB3",
+          "weights": "1,19,4,2,3,2,4,2,2,7,7"
         },
         {
           "theme": "Hayvanlarda Deri ve Mukoza",
           "hours": "24",
-          "D": "Hayvanlarda deri ve mukozaların kontrolünü yapabilme",
-          "E": "Deri ve Derideki Patolojik Değişiklikler Mukoza ve Mukozadaki Patolojik Değişiklikler",
+          "D": "Hayvanlarda deri ve mukozaların kontrolünü yapabilme\nHayvanlarda deri ve mukozaların kontrolünü yapabilme\nHayvanlarda deri ve mukozaların kontrolünü yapabilme\nHayvanlarda deri ve mukozaların kontrolünü yapabilme\nHayvanlarda deri ve mukozaların kontrolünü yapabilme",
+          "E": "Derinin Yapısı ve Görevleri\nEpidermal Oluşumlar\nDerideki Patolojik Değişiklikler\nMukoza ve Yapısı\nMukozadaki Patolojik Değişiklikler",
           "steps": "Derinin esnekliğini, kalınlığını, sıcaklığını, rengini ve parlaklığını kontrol etmek Canlı hayvan üzerinde ağız, konjunktiva, vajina gibi mukozaların görünüşünü kontrol etmek",
           "skills": "SDB2.1",
           "values": "D16.3, D18.1, D17.2",
-          "literacy": "OB2"
+          "literacy": "OB2",
+          "weights": "2,11,1,3,3"
         },
         {
           "theme": "Hayvanlarda Sindirim Sistemi",
           "hours": "36",
-          "D": "Hayvanlarda sindirim sisteminin kontrolünü yapabilme",
-          "E": "Beslenme Faaliyetlerinin Kontrolü Tek ve Çok Odacıklı Mideler Bağırsak ve Dışkılama Kontrolü",
+          "D": "Hayvanlarda sindirim sisteminin kontrolünü yapabilme\nHayvanlarda sindirim sisteminin kontrolünü yapabilme\nHayvanlarda sindirim sisteminin kontrolünü yapabilme\nHayvanlarda sindirim sisteminin kontrolünü yapabilme\nHayvanlarda sindirim sisteminin kontrolünü yapabilme\nHayvanlarda sindirim sisteminin kontrolünü yapabilme\nHayvanlarda sindirim sisteminin kontrolünü yapabilme\nHayvanlarda sindirim sisteminin kontrolünü yapabilme\nHayvanlarda sindirim sisteminin kontrolünü yapabilme",
+          "E": "Sindirim Sistemini Oluşturan Organlar\nAğızda Sindirimin Fizyolojisi\nTek ve Çok Odacıklı Midelerin Yapısı\nTek ve Çok Odacıklı Mideler – Midede Sindirimin Fizyolojisi\nTek Odacıklı Midelerde Sindirim\nTek ve Çok Odacıklı Mideler – Çok Odacıklı Midelerde Sindirim\nBağırsaklar\nKaraciğer, Safra Salgısı ve Pankreas\nDışkılama",
           "steps": "Canlı hayvan, maket ya da kadavra üzerinde ağız ve diş kontrolü yapmak Çeşitli hayvanlar üzerinde diş sayısını kontrol etmek Farklı tür hayvanlarda yem yeme ve su içme ile iştah kontrolü yapmak Farklı türden hayvanlara ait midelerin anatomik yapısını maket ya da kesilmiş hayvanlar üzerinde incelemek Midenin çalışmasını el ve gözle kontrol etmek Farklı türden kesilmiş hayvanlara ait bağırsakların anatomik yapısını incelemek Çeşitli türden hayvanlarda defekasyon kontrolü yapmak",
           "skills": "SDB2.1, SDB2.2, SDB3.3",
           "values": "D16.3, D18.1",
-          "literacy": "OB2, OB4"
+          "literacy": "OB2, OB4",
+          "weights": "9,5,1,3,4,2,4,5,5"
         },
         {
           "theme": "Hayvanlarda Solunum ve Dolaşım Sistemi",
           "hours": "32",
-          "D": "Hayvanlarda solunum ve dolaşım sisteminin kontrolünü yapabilme",
-          "E": "Solunum Sistemine İlişkin Bulgular Dolaşım Sistemine İlişkin Bulgular",
+          "D": "Hayvanlarda solunum ve dolaşım sisteminin kontrolünü yapabilme\nHayvanlarda solunum ve dolaşım sisteminin kontrolünü yapabilme\nHayvanlarda solunum ve dolaşım sisteminin kontrolünü yapabilme\nHayvanlarda solunum ve dolaşım sisteminin kontrolünü yapabilme\nHayvanlarda solunum ve dolaşım sisteminin kontrolünü yapabilme\nHayvanlarda solunum ve dolaşım sisteminin kontrolünü yapabilme\nHayvanlarda solunum ve dolaşım sisteminin kontrolünü yapabilme\nHayvanlarda solunum ve dolaşım sisteminin kontrolünü yapabilme\nHayvanlarda solunum ve dolaşım sisteminin kontrolünü yapabilme\nHayvanlarda solunum ve dolaşım sisteminin kontrolünü yapabilme\nHayvanlarda solunum ve dolaşım sisteminin kontrolünü yapabilme\nHayvanlarda solunum ve dolaşım sisteminin kontrolünü yapabilme",
+          "E": "Solunum ve Solunum Sistemini Oluşturan Organlar\nSolunum Mekaniği\nSolunum Tipleri ve Solunum Sayıları\nSolunum Yollarının Kontrolü\nKalp\nKan Dolaşımı\nDamar Sistemi\nLenf Sistemi ve Lenf Damarları\nİç Salgı Bezleri ve Ürettikleri Hormonlar\nKanın Yapısı ve Görevleri\nPlazma ve Serum\nPıhtılaşma Mekanizması",
           "steps": "Maket üzerinde ya da kesilmiş hayvana ait solunum organlarını incelemek Farklı türden canlı hayvanların solunum sayısını, seslerini ve tipini kontrol etmek Maket üzerinde ya da kesilmiş hayvana ait dolaşım sistemi organlarını incelemek Çeşitli canlı hayvanlar üzerinde kalp atışı ritmi ve nabız sayısını tespit etmek Yüzlek lenf yumrularını kontrol etmek",
           "skills": "SDB2.1",
           "values": "D16.3",
-          "literacy": "OB2, OB7"
+          "literacy": "OB2, OB7",
+          "weights": "1,2,5,6,2,3,2,4,2,5,5,5"
         },
         {
           "theme": "Hayvanlarda Boşaltım Sistemi ve Genital Sistem",
           "hours": "42",
-          "D": "Hayvanlarda boşaltım sistemi ve genital sistemin kontrolünü yapabilme",
-          "E": "Boşaltım Sistemi Dişi Genital Organlar Erkek Genital Organlar",
+          "D": "Hayvanlarda boşaltım sistemi ve genital sistemin kontrolünü yapabilme\nHayvanlarda boşaltım sistemi ve genital sistemin kontrolünü yapabilme\nHayvanlarda boşaltım sistemi ve genital sistemin kontrolünü yapabilme\nHayvanlarda boşaltım sistemi ve genital sistemin kontrolünü yapabilme\nHayvanlarda boşaltım sistemi ve genital sistemin kontrolünü yapabilme\nHayvanlarda boşaltım sistemi ve genital sistemin kontrolünü yapabilme",
+          "E": "Boşaltım Sistemini Oluşturan Organlar ve Görevleri\nboşaltım SİSTEMİ – Üriner Sistemin Kontrolü\nDişi Genital Organların Yapısı ve Özellikleri\nDişi Genital Organların Kontrolü\nErkek Genital Organların Yapısı ve Özellikleri\nErkek Genital Organların Kontrolü",
           "steps": "Maket üzerinde ya da kesilmiş hayvana ait boşaltım sistemi organlarının anatomik yapısını incelemek Maket üzerinde ya da kesilmiş hayvana ait dişi genital organların anatomik yapısını incelemek Maket üzerinde ya da kesilmiş hayvana ait erkek genital organların anatomik yapısını incelemek",
           "skills": "SDB2.1, SDB3.3",
           "values": "D16.3, D18.1",
-          "literacy": "OB2, OB7"
+          "literacy": "OB2, OB7",
+          "weights": "9,2,6,2,6,6"
         },
         {
           "theme": "Hayvanlarda Sinir Sistemi",
           "hours": "26",
-          "D": "Hayvanlarda sinir sisteminin kontrolünü yapabilme",
-          "E": "Genel Durum Kontrolü Refleks Kontrolü Görme Kontrolü İşitme Kontrolü",
+          "D": "Hayvanlarda sinir sisteminin kontrolünü yapabilme\nHayvanlarda sinir sisteminin kontrolünü yapabilme\nHayvanlarda sinir sisteminin kontrolünü yapabilme",
+          "E": "Genel Durum Kontrolü – Sinir Sistemi ve Görevleri\nGenel Durum Kontrolü – Merkezi Sinir Sistemi\nGenel Durum Kontrolü – Periferik Sinir Sistemi",
           "steps": "Maket üzerinde ya da kadavraya ait sinir sistemi organlarını incelemek Farklı tür hayvanlara uyarımlar vererek çeşitli reflekslere ait kontrolleri yapmak Maket üzerinde ya da kesilmiş hayvana ait göz ve kulağın anatomik yapısını incelemek Farklı tür hayvanlarda görme ve işitme kontrolü yapmak",
           "skills": "SDB2.2",
           "values": "D16.3, D18.1",
-          "literacy": "OB2"
+          "literacy": "OB2",
+          "weights": "8,4,4"
         }
       ],
       "hash": "8d1586dfb19e3402edc7eb9c8586cf98815a1a4e0eb05f281eba28835536307c",
@@ -155,31 +167,35 @@
     {
       "name": "MİKROBİYOLOJİ VE HİJYEN 10",
       "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf11/hayvanyetistiriciligi.rar",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/hayvanyetistiriciligi.rar",
       "units": [
         {
           "theme": "Kişisel Hijyen ve iş güvenliği kuralları",
           "hours": "12",
-          "E": "Kişisel hijyen\nBulaşıcı hastalıklara karşı alınacak önlemler\nMevzuata uygun genel iş güvenliği önlemleri",
-          "D": "Gerekli araç gereci kullanarak düzenli aralıklarla kişisel temizlik yapar.\nBulaşıcı ve zoonoz hastalıklara karşı özel önlem alır.\nMevzuata uygun olarak iş sağlığı ve güvenliği önlemlerini alır."
+          "E": "Kişisel Hijyen – Vücut (Beden) Temizliği\nKişisel Hijyen – Banyo Yapmanın Önemi\nKişisel Hijyen – El ve Ayak Bakımı\nKişisel Hijyen – Ağız ve Diş Bakımı / Tırnak Bakımı\nKişisel Hijyen – Cilt Bakımı ve Sağlığı\nKişisel Hijyen – Eldiven Çeşitleri ve Eldiven Giyme Çıkartma Tekniği\nKişisel Hijyen – İş Kıyafetleri ve Koruyucu Malzemeler\nZoonoz Hastalıklar / Enfeksiyon Etkenlerinin İnsana Bulaşma Şekilleri\nHastalıkların Bulaşmasına Karşı Alınması Gereken Önlemler\nKontamine Olmuş İş Kıyafetinin Temizlik ve Dezenfeksiyonu\nİş Sağlığı ve Güvenliği\nİş Yerinde Risk Analizi / Risklere Karşı Alınabilecek Önlemler",
+          "D": "Gerekli araç gereci kullanarak düzenli aralıklarla kişisel temizlik yapar.\nGerekli araç gereci kullanarak düzenli aralıklarla kişisel temizlik yapar.\nGerekli araç gereci kullanarak düzenli aralıklarla kişisel temizlik yapar.\nGerekli araç gereci kullanarak düzenli aralıklarla kişisel temizlik yapar.\nBulaşıcı ve zoonoz hastalıklara karşı özel önlem alır.\nBulaşıcı ve zoonoz hastalıklara karşı özel önlem alır.\nBulaşıcı ve zoonoz hastalıklara karşı özel önlem alır.\nBulaşıcı ve zoonoz hastalıklara karşı özel önlem alır.\nMevzuata uygun olarak iş sağlığı ve güvenliği önlemlerini alır.\nMevzuata uygun olarak iş sağlığı ve güvenliği önlemlerini alır.\nMevzuata uygun olarak iş sağlığı ve güvenliği önlemlerini alır.\nMevzuata uygun olarak iş sağlığı ve güvenliği önlemlerini alır.",
+          "weights": "2,3,4,3,2,2,3,5,5,2,2,2"
         },
         {
           "theme": "Mikroorganizmaların Özellikleri",
           "hours": "28",
-          "E": "Mikroskop ayarları ve preparat inceleme yöntemleri\nBakterilerin özellikleri\nMantarların özellikleri\nVirüslerin özellikleri",
-          "D": "Mikroskop ayarları ve preparat inceleme yöntemleri açıklar."
+          "E": "Mikroskop Çeşitleri\nMikroskobun Kısımları ve İşlevleri\nPreparat Hazırlama\nMikroskopta Preparat İnceleme Basamakları\nBakterilerin Özellikleri – Mikroorganizmalar\nBakterilerin Özellikleri – Mikroorganizmaların Sınıflandırılması\nBakterilerin Özellikleri – Bakteriler\nMantarların (Fungusların) Özellikleri / Mantarların Sınıflandırılması\nMantarlar (funguslar) – Mayalar\nMantarlar (funguslar) – Küfler / Maya ve Küf Preparatı Hazırlama Tekniği\nVirüslerin Sınıflandırılması\nVirüslerin Genel Özellikleri",
+          "D": "Mikroskop ayarları ve preparat inceleme yöntemleri açıklar.\nMikroskop ayarları ve preparat inceleme yöntemleri açıklar.\nMikroskop ayarları ve preparat inceleme yöntemleri açıklar.\nMikroskop ayarları ve preparat inceleme yöntemleri açıklar.\nMikroskop ayarları ve preparat inceleme yöntemleri açıklar.\nMikroskop ayarları ve preparat inceleme yöntemleri açıklar.\nMikroskop ayarları ve preparat inceleme yöntemleri açıklar.\nMikroskop ayarları ve preparat inceleme yöntemleri açıklar.\nMikroskop ayarları ve preparat inceleme yöntemleri açıklar.\nMikroskop ayarları ve preparat inceleme yöntemleri açıklar.\nMikroskop ayarları ve preparat inceleme yöntemleri açıklar.\nMikroskop ayarları ve preparat inceleme yöntemleri açıklar.",
+          "weights": "3,3,3,3,1,3,7,1,2,6,1,1"
         },
         {
           "theme": "Dezenfeksiyon ve Antisepsi",
           "hours": "18",
-          "E": "Dezenfeksiyon öncesi hazırlıklar\nDezenfeksiyon yöntemleri\nAntisepsi yöntemleri",
-          "D": "Talimata uygun şekilde dezenfeksiyon öncesi hazırlıkları yapar.\nKişisel hijyen tedbirlerini alarak uygun yöntemle tekniğine"
+          "E": "Dezenfeksiyon ve Antisepsi ile İlgili Terimler / Dezenfeksiyonun Önemi\nDezenfeksiyon Amacıyla Kullanılan Kimyasal Maddeler ve Etki Mekanizmaları\nDezenfeksiyon İşlemini Etkileyen Temel Faktörler\nDezenfektan Solüsyonu Hazırlarken Uyulması Gereken Kurallar\nYüzey Dezenfeksiyonu ve Önemi / Genel Temizlik Kuralları\nTemizlikte Kullanılan Araç Gereçler / Önemli Dezenfektanlar\nBarınakların, Çiftlik Malzemelerinin ve Nakil Araçlarının Temizlenmesi\nYüzde Çözelti Hazırlama ve Yoğun Çözeltilerin Seyreltilmeleri\nDezenfeksiyon İşleminden Sonra Belge Düzenlenmesi\nAntiseptik Olarak Kullanılan Kimyasal Maddeler\nAntiseptiklerin Kullanılmasında Dikkat Edilecek Noktalar\nEl (Cilt-Deri) Antiseptiklerinin Kullanılmasında Dikkat Edilecek Hususlar",
+          "D": "Talimata uygun şekilde dezenfeksiyon öncesi hazırlıkları yapar.\nTalimata uygun şekilde dezenfeksiyon öncesi hazırlıkları yapar.\nTalimata uygun şekilde dezenfeksiyon öncesi hazırlıkları yapar.\nTalimata uygun şekilde dezenfeksiyon öncesi hazırlıkları yapar.\nTalimata uygun şekilde dezenfeksiyon öncesi hazırlıkları yapar.\nTalimata uygun şekilde dezenfeksiyon öncesi hazırlıkları yapar.\nKişisel hijyen tedbirlerini alarak uygun yöntemle tekniğine\nKişisel hijyen tedbirlerini alarak uygun yöntemle tekniğine\nKişisel hijyen tedbirlerini alarak uygun yöntemle tekniğine\nKişisel hijyen tedbirlerini alarak uygun yöntemle tekniğine\nKişisel hijyen tedbirlerini alarak uygun yöntemle tekniğine\nKişisel hijyen tedbirlerini alarak uygun yöntemle tekniğine",
+          "weights": "2,2,4,1,1,3,6,2,5,3,2,2"
         },
         {
           "theme": "Sterilizasyon",
           "hours": "14",
-          "E": "Sterilizasyon öncesi hazırlıklar\nIsı uygulayarak sterilizasyon\nKimyasal yöntemle sterilizasyon",
-          "D": "Uygulanacak sterilizasyon yöntemine göre sterilizasyon öncesi hazırlıkları yapar.\nİş sağlığı ve güvenliği tedbirlerini alarak ısı yöntemlerini uygulayarak sterilizasyon yapar."
+          "E": "Sterilizasyonun Tanımı ve Önemi\nSterilizasyon Yöntemlerinin Sınıflandırılması\nSterilize Edilecek Araç Gereçlerin Özellikleri\nSterilizasyona Hazırlık\nKuru Isıl İşlemle Sterilizasyon\nBuharla Sterilizasyon\nSterilizasyonun Devamlılığının Sağlanması\nKimyasal Yöntemlerle Sterilizasyon Gerektiren Durumlar\nSterilizasyon Amacıyla Kullanılan Kimyasal Maddeler\nKimyasal Yöntemle Sterilizasyonun Uygulanma Şekilleri\nKimyasalların Metaller Üzerindeki Korozyon Etkisinin Önlenmesi",
+          "D": "Uygulanacak sterilizasyon yöntemine göre sterilizasyon öncesi hazırlıkları yapar.\nUygulanacak sterilizasyon yöntemine göre sterilizasyon öncesi hazırlıkları yapar.\nUygulanacak sterilizasyon yöntemine göre sterilizasyon öncesi hazırlıkları yapar.\nUygulanacak sterilizasyon yöntemine göre sterilizasyon öncesi hazırlıkları yapar.\nUygulanacak sterilizasyon yöntemine göre sterilizasyon öncesi hazırlıkları yapar.\nUygulanacak sterilizasyon yöntemine göre sterilizasyon öncesi hazırlıkları yapar.\nİş sağlığı ve güvenliği tedbirlerini alarak ısı yöntemlerini uygulayarak sterilizasyon yapar.\nİş sağlığı ve güvenliği tedbirlerini alarak ısı yöntemlerini uygulayarak sterilizasyon yapar.\nİş sağlığı ve güvenliği tedbirlerini alarak ısı yöntemlerini uygulayarak sterilizasyon yapar.\nİş sağlığı ve güvenliği tedbirlerini alarak ısı yöntemlerini uygulayarak sterilizasyon yapar.\nİş sağlığı ve güvenliği tedbirlerini alarak ısı yöntemlerini uygulayarak sterilizasyon yapar.",
+          "weights": "1,1,1,6,3,5,5,1,2,1,1"
         }
       ],
       "hash": "af5499fde3f2c18b5213512e36daaa69834f5304804351d7e2b00893248451d7",
@@ -194,25 +210,25 @@
     {
       "name": "UYGULAMA 10 DBF",
       "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf11/hayvanyetistiriciligi.rar",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/hayvanyetistiriciligi.rar",
       "units": [
         {
           "theme": "Kişisel Hijyen ve İş Güvenliği",
           "hours": "24",
-          "E": "Kişisel Hijyen\nBulaşıcı Hastalıklara Karşı Alınacak Önlemler",
-          "D": "Gerekli araç gereci kullanarak düzenli aralıklarla kişisel temizlik yapar.\nBulaşıcı ve zoonoz hastalıklara karşı özel önlem alır."
+          "E": "Kişisel Hijyen – Ağız ve diş bakımını yapması sağlanır\nKişisel Hijyen – Tırnaklarının bakımını yapması sağlanır – Hijyenik el yıkama yapması sağlanır\nKişisel Hijyen – İşin özelliğine uygun iş kıyafeti seçimi yaptırılır\nKişisel Hijyen – Eldiven giyme ve çıkartma tekniği uygulatılır – İş kıyafetlerinin temizlik ve bakımı yaptırılır\nKontamine olmuş iş kıyafetinin temizlik ve dezenfeksiyonu yaptırılır\nÖnemli bulaşıcı hastalıklarda iş kıyafetinin özel torbalarda muhafazası",
+          "D": "Gerekli araç gereci kullanarak düzenli aralıklarla kişisel temizlik yapar.\nGerekli araç gereci kullanarak düzenli aralıklarla kişisel temizlik yapar.\nGerekli araç gereci kullanarak düzenli aralıklarla kişisel temizlik yapar.\nGerekli araç gereci kullanarak düzenli aralıklarla kişisel temizlik yapar.\nBulaşıcı ve zoonoz hastalıklara karşı özel önlem alır.\nBulaşıcı ve zoonoz hastalıklara karşı özel önlem alır."
         },
         {
           "theme": "Mikroorganizmaları İnceleme",
           "hours": "28",
-          "E": "Mikroskop Ayarlarını Yapma ve Preparat İncelemesi\nBakterilerin İncelenmesi\nMantarların İncelenmesi",
-          "D": "Mikroskop ayarlarını ve preparat incelemeyi yapar.\nBakterileri inceler.\nMikroskop altında mantarları inceler."
+          "E": "Mikroskobun temizlik ve bakımı yaptırılır – Örneği, lam üzerine fiske ederek, preparat hazırlatılır\nMikroskopta görüntü buldurulur – Mikroskopta diyafram ayarı yaptırılır\nMikroskop şaryo (ileri-geri) ayarı yaptırılır – Sedir yağı (immersiyon yağı) bulaşmış immersiyon objektifi ksilol veya\nBakterilerin İncelenmesi\nMantarların İncelenmesi",
+          "D": "Mikroskop ayarlarını ve preparat incelemeyi yapar.\nMikroskop ayarlarını ve preparat incelemeyi yapar.\nMikroskop ayarlarını ve preparat incelemeyi yapar.\nBakterileri inceler.\nMikroskop altında mantarları inceler."
         },
         {
           "theme": "Dezenfeksiyon ve Antisepsi İşlemleri",
           "hours": "22",
-          "E": "Dezenfeksiyona Hazırlık İşlemleri\nDezenfeksiyon İşlemi\nAntisepsi İşlemleri",
-          "D": "Talimata uygun şekilde dezenfeksiyon öncesi hazırlıkları yapar.\nKapalı hayvan barınakları ve çiftlik malzemelerinin dezenfeksiyonunu yapar.\nİş sağlığı ve güvenliği tedbirlerini alarak uygun kimyasal antiseptik solüsyonlar kullanarak antisepsi yapar."
+          "E": "Barınakların, çiftlik malzemelerinin ve nakil araçlarının dezenfeksiyon\nÇeşitli yüzdeliklerde çözelti hazırlattırılır – Yoğun antiseptik çözeltiler istenilen derişimlere seyrelttirilir\nHayvan nakil araçlarının dezenfeksiyonu yaptırılır – Dezenfeksiyon işleminden sonra belge düzenlenmesi yaptırılır\nDezenfeksiyon İşlemi – Pülverizasyonda kullanılan kimyasallar hazırlattırılır – Pülverizatörle dezenfeksiyon yaptırılır\nAntisepsi İşlemleri – El (cilt-deri) antiseptikleri kullandırılır – Cerrahi el temizliği ve antisepsisi yaptırılır\nAntisepsi İşlemleri – Derinin antisepsisinden önce temizliği yaptırılır – Derinin antisepsisi yaptırılır",
+          "D": "Talimata uygun şekilde dezenfeksiyon öncesi hazırlıkları yapar.\nTalimata uygun şekilde dezenfeksiyon öncesi hazırlıkları yapar.\nKapalı hayvan barınakları ve çiftlik malzemelerinin dezenfeksiyonunu yapar.\nKapalı hayvan barınakları ve çiftlik malzemelerinin dezenfeksiyonunu yapar.\nİş sağlığı ve güvenliği tedbirlerini alarak uygun kimyasal antiseptik solüsyonlar kullanarak antisepsi yapar.\nİş sağlığı ve güvenliği tedbirlerini alarak uygun kimyasal antiseptik solüsyonlar kullanarak antisepsi yapar."
         },
         {
           "theme": "Sterilizasyon İşlemleri",
@@ -283,8 +299,8 @@
         {
           "theme": "Hayvanların Dış Bakımını Yapma",
           "hours": "20",
-          "E": "Tımar İşlemi\nHayvanlara Banyo Yaptırılması",
-          "D": "Tımar yapar.\nHayvana banyo yaptırır."
+          "E": "Tımar İşlemi – Tımar yapmanın faydaları açıklatılır – Tımar yapımında kullanılan araç gereçler hazırlatılır\nTımar İşlemi – Tımar yaptırılır, Tımar sonrası yapılacak işlemleri uygular\nTımar İşlemi – Fırça, gebre ve maya demiri kullanır, Tarakla tarama yaptırılır\nHayvanlara Banyo Yaptırılması – Banyo için hazırlıklar yaptırılır\nHayvanlara Banyo Yaptırılması – Banyoda kullanılan ilaçlar seçtirilir\nHayvanlara Banyo Yaptırılması – Koyunlara banyo yaptırılır",
+          "D": "Tımar yapar.\nTımar yapar.\nTımar yapar.\nHayvana banyo yaptırır.\nHayvana banyo yaptırır.\nHayvana banyo yaptırır."
         }
       ],
       "hash": "4edc1436ba43b98c9fb96240ad979093395989d9acb520b876bc30ec68d94202",
@@ -297,7 +313,7 @@
     {
       "name": "ZOOTEKNİ 10",
       "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf11/hayvanyetistiriciligi.rar",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/hayvanyetistiriciligi.rar",
       "units": [
         {
           "theme": "Kimliklendirme, Sürü Yönetimi ve Kayıt İşlemleri",
@@ -308,20 +324,22 @@
         {
           "theme": "Hayvanları Otlatma ve Sulama",
           "hours": "10",
-          "E": "Otlak kapasitesi ve otlatma sistemleri\nHayvanları yaylada ve merada otlatma",
-          "D": "Hayvan türü ve sayısına göre otlakların otlatma kapasitesini ve otlatma sistemlerini açıklar.\nBüyükbaş ve küçükbaş hayvanların yaylada ve merada otlatılması ile ilgili işlemleri açıklar."
+          "E": "Meralardan Yararlanmanın Teknik Esasları ve Otlatmanın Planlanması\nOtlatma Mevsimi ve Otlatma Olgunluğu Evresi\nOtlatma Sistemleri\nYaylaların Hayvancılık Açısından Önemi\nYaylada Bulunması Gereken Özellikler\nZararlı ve Zehirli Bitkilere Karşı Alınması Gereken Önlemler\nYaylaya ve Meraya Çıkmadan Önce Yapılması Gereken Hazırlıklar\nYaylada Yapılan İşlemler\nHayvanların Su İhtiyacı\nHayvanlara Verilecek Suyun Özellikleri",
+          "D": "Hayvan türü ve sayısına göre otlakların otlatma kapasitesini ve otlatma sistemlerini açıklar.\nHayvan türü ve sayısına göre otlakların otlatma kapasitesini ve otlatma sistemlerini açıklar.\nHayvan türü ve sayısına göre otlakların otlatma kapasitesini ve otlatma sistemlerini açıklar.\nHayvan türü ve sayısına göre otlakların otlatma kapasitesini ve otlatma sistemlerini açıklar.\nHayvan türü ve sayısına göre otlakların otlatma kapasitesini ve otlatma sistemlerini açıklar.\nBüyükbaş ve küçükbaş hayvanların yaylada ve merada otlatılması ile ilgili işlemleri açıklar.\nBüyükbaş ve küçükbaş hayvanların yaylada ve merada otlatılması ile ilgili işlemleri açıklar.\nBüyükbaş ve küçükbaş hayvanların yaylada ve merada otlatılması ile ilgili işlemleri açıklar.\nBüyükbaş ve küçükbaş hayvanların yaylada ve merada otlatılması ile ilgili işlemleri açıklar.\nBüyükbaş ve küçükbaş hayvanların yaylada ve merada otlatılması ile ilgili işlemleri açıklar.",
+          "weights": "1,1,6,1,1,3,1,1,2,2"
         },
         {
           "theme": "Büyükbaş Hayvanların Bakım ve Beslenmesi",
           "hours": "30",
-          "E": "Buzağıların bakım ve beslenmesi\nGebe büyükbaş hayvanların beslenmesi\nLaktasyon dönemindeki büyükbaş hayvanların beslenmesi",
-          "D": "Buzağıların bakım ve beslenmesi ile ilgili ilke ve yöntemleri açıklar.\nGebe büyükbaş hayvanların bakım ve beslenmesi ile ilgili ilke ve yöntemleri açıklar.\nLaktasyon dönemindeki büyükbaş hayvanların bakım ve beslenmesi ile ilgili ilke ve yöntemleri açıklar."
+          "E": "Buzağı Beslenmesinin Önemi ve Buzağı Beslemede Dikkat Edilecek Hususlar\nBuzağı Barınağının Temizliği ve Dezenfeksiyonu\nBuzağıların Kulübelerde Bakımı ve Beslenmesi\nBuzağıların Sütten Kesilmesi\nGebe Hayvanlara Verilecek Yemlerin Özellikleri\nGebe Hayvanların Doğum Öncesi Bakımı ve Beslenmesinde Dikkat Edilecek Hususlar\nMetabolizma Hastalıklarına Karşı Alınacak Önlemler / Yemleme Sistemleri\nSüt Sığırlarında Kuru Madde Tüketimi ve Bunu Etkileyen Faktörler\nBesiye Alınacak Hayvanların Özellikleri\nBesiye Alınan Büyükbaş Hayvanların Yaşama ve Verim Payı Besin İhtiyacı\nBesi Hayvanlarının Bakımında ve Beslenmesinde Dikkat Edilecek Hususlar\nDamızlık Boğa Adayı Buzağıların Seçimi / Boğaların Beslenme Dönemleri",
+          "D": "Buzağıların bakım ve beslenmesi ile ilgili ilke ve yöntemleri açıklar.\nBuzağıların bakım ve beslenmesi ile ilgili ilke ve yöntemleri açıklar.\nBuzağıların bakım ve beslenmesi ile ilgili ilke ve yöntemleri açıklar.\nBuzağıların bakım ve beslenmesi ile ilgili ilke ve yöntemleri açıklar.\nGebe büyükbaş hayvanların bakım ve beslenmesi ile ilgili ilke ve yöntemleri açıklar.\nGebe büyükbaş hayvanların bakım ve beslenmesi ile ilgili ilke ve yöntemleri açıklar.\nGebe büyükbaş hayvanların bakım ve beslenmesi ile ilgili ilke ve yöntemleri açıklar.\nGebe büyükbaş hayvanların bakım ve beslenmesi ile ilgili ilke ve yöntemleri açıklar.\nLaktasyon dönemindeki büyükbaş hayvanların bakım ve beslenmesi ile ilgili ilke ve yöntemleri açıklar.\nLaktasyon dönemindeki büyükbaş hayvanların bakım ve beslenmesi ile ilgili ilke ve yöntemleri açıklar.\nLaktasyon dönemindeki büyükbaş hayvanların bakım ve beslenmesi ile ilgili ilke ve yöntemleri açıklar.\nLaktasyon dönemindeki büyükbaş hayvanların bakım ve beslenmesi ile ilgili ilke ve yöntemleri açıklar.",
+          "weights": "1,3,1,3,1,2,3,3,1,2,3,3"
         },
         {
           "theme": "Küçükbaş Hayvanların Bakım ve Beslenmesi",
           "hours": "20",
-          "E": "Kuzu ve oğlakların bakımı ve beslenmesi\nLaktasyon dönemindeki küçükbaş hayvanların beslenmesi\nAşım öncesi ve gebe küçükbaş hayvanların",
-          "D": "Kuzu ve oğlakların bakım ve beslenmesi ile ilgili ilke ve yöntemleri açıklar.\nLaktasyon dönemindeki küçükbaş hayvanların bakım ve beslenmesi ile ilgili ilke ve yöntemleri açıklar.\nAşım öncesi ve gebe küçükbaş hayvanların bakım ve beslenmesi ile ilgili ilke ve yöntemleri açıklar."
+          "E": "Kuzu ve Oğlak Beslenmesinin Önemi\nKuzu ve Oğlak Besleme\nKuzu ve Oğlak Bölmelerinde Bakım ve Besleme\nKuzu ve Oğlakları Sütten Kesme Yöntemleri\nKuzu ve Oğlakların Gelişimsel Takibi\nLaktasyon Dönemindeki Küçükbaş Hayvanların Besin ve Yem İhtiyaçları\nBesiye Alınacak Küçükbaş Hayvanların Seçimi\nDamızlık Koç ve Teke Beslemenin Önemi\nKuzu ve Oğlakların Gelişimsel Takibi 124 ",
+          "D": "Kuzu ve oğlakların bakım ve beslenmesi ile ilgili ilke ve yöntemleri açıklar.\nKuzu ve oğlakların bakım ve beslenmesi ile ilgili ilke ve yöntemleri açıklar.\nKuzu ve oğlakların bakım ve beslenmesi ile ilgili ilke ve yöntemleri açıklar.\nKuzu ve oğlakların bakım ve beslenmesi ile ilgili ilke ve yöntemleri açıklar.\nLaktasyon dönemindeki küçükbaş hayvanların bakım ve beslenmesi ile ilgili ilke ve yöntemleri açıklar.\nLaktasyon dönemindeki küçükbaş hayvanların bakım ve beslenmesi ile ilgili ilke ve yöntemleri açıklar.\nLaktasyon dönemindeki küçükbaş hayvanların bakım ve beslenmesi ile ilgili ilke ve yöntemleri açıklar.\nLaktasyon dönemindeki küçükbaş hayvanların bakım ve beslenmesi ile ilgili ilke ve yöntemleri açıklar.\nAşım öncesi ve gebe küçükbaş hayvanların bakım ve beslenmesi ile ilgili ilke ve yöntemleri açıklar."
         },
         {
           "theme": "Kuluçka Tekniği",
@@ -332,20 +350,21 @@
         {
           "theme": "Civciv Büyütme",
           "hours": "12",
-          "E": "Civcivler gelmeden önceki hazırlıklar\nCivcivlerin geldiği gün yapılacak işlemler\nCivcivleri ana makinesinde büyütme\nCivcivlerin yerde ve kafeste bakım ve beslenmesi",
-          "D": "Civcivler gelmeden önceki hazırlıkları açıklar.\nCivcivler geldiği gün yapılacak işlemleri açıklar.\nCivcivleri ana makinesinde büyütme ilkelerini açıklar.\nCivcivlerin yerde ve kafeste bakım ve beslenmesini açıklar."
+          "E": "Kümeslerin ve Kümes İçi Ekipmanların Hazırlanması\nCivcivlerin Kümes İçi İhtiyaçları\nCivcivlerin Geldiği Gün Yapılacak İşlemler\nCivcivlerin Ana Makinesine Taşınması ve Yerleştirilmesi\nCivcivlerin Yerde Bakımı ve Beslenmesi\nCivcivlerin Kafeste Bakımı ve Beslenmesi\nCanlı Ağırlık Takibinin Yapılması\nCivcivlerde Aşılama İşlemleri",
+          "D": "Civcivler gelmeden önceki hazırlıkları açıklar.\nCivcivler gelmeden önceki hazırlıkları açıklar.\nCivcivler geldiği gün yapılacak işlemleri açıklar.\nCivcivler geldiği gün yapılacak işlemleri açıklar.\nCivcivleri ana makinesinde büyütme ilkelerini açıklar.\nCivcivleri ana makinesinde büyütme ilkelerini açıklar.\nCivcivlerin yerde ve kafeste bakım ve beslenmesini açıklar.\nCivcivlerin yerde ve kafeste bakım ve beslenmesini açıklar.",
+          "weights": "4,4,3,3,1,1,1,1"
         },
         {
           "theme": "Tavukların Bakım ve Beslenmesi",
           "hours": "28",
-          "E": "Etlik piliçlerin bakım ve beslenme ilkeleri",
-          "D": "Etlik piliçlerin bakım ve beslenme ilkelerini açıklar."
+          "E": "Yetiştirme programları\nEtlik piliç kümesi ve ekipmanları\nKümese konacak hayvan sayısı\nCivciv seçiminin önemi",
+          "D": "Etlik piliçlerin bakım ve beslenme ilkelerini açıklar.\nEtlik piliçlerin bakım ve beslenme ilkelerini açıklar.\nEtlik piliçlerin bakım ve beslenme ilkelerini açıklar.\nEtlik piliçlerin bakım ve beslenme ilkelerini açıklar."
         },
         {
           "theme": "Hayvanların Dış Bakımı",
           "hours": "12",
-          "E": "Tımar\nHayvanlara banyo yaptırma\nAyak ve tırnak bakımı\nBoynuz köreltme\nGaga kesimi\nKırkım",
-          "D": "Tımar işleminin önemini açıklar.\nHayvana banyo yaptırmanın ilkelerini ve önemini açıklar."
+          "E": "Buzağı Barınağının Temizliği ve Dezenfeksiyonu 85 4.3. AŞIM ÖNCESİ VE GEBE KÜÇÜKBAŞ HAYVANLARIN BAKIMI VE BESLENMESİ\nAğız Sütü 86 4.3.1. Aşım Öncesi Beslemenin (Flushing) Önemi\nBuzağıların Kulübelerde Bakımı ve Beslenmesi 88 4.3.3. Koç ve Teke Katım Zamanı (Aşım veya Sıfat Dönemi)\nSüt Danası Yetiştiriciliği 90\nDüvelerin Yem İhtiyacı, Bakımı ve Beslenmesi 91 4.4.3. Kasaplık Küçükbaş Hayvanların Besin ve Yem İhtiyaçları\nGebe Hayvanların Doğum Öncesi Bakımı ve Beslenmesinde Dikkat Edilecek Hususlar 93\nLaktasyon Dönemi Bitiminde Kuruya Çıkarma ve Kuru Dönem Beslemesi 100 5. KULUÇKA TEKNİĞİ\nBesiye Alınacak Hayvanların Özellikleri 101 5.1.1. Kuluçkahane Binası ve İç Yapıları\nBesiye Alınan Büyükbaş Hayvanların Yaşama ve Verim Payı Besin İhtiyacı 102 5.1.3. Kuluçka Makineleri\nBesi Hayvanlarının Bakımında ve Beslenmesinde Dikkat Edilecek Hususlar 104 5.2.1. Kuluçkahane Binalarının Özellikleri\nBesi Performansı, Besi Süresi ve Besiden Çıkarma 105 5.2.2. Kuluçka Makinelerinin Özellikleri ve Fiziki Koşulları\nBoğa Adaylarının Besin ve Yem İhtiyaçları 107 5.3.1. Kuluçkalık Yumurtaların Elde Edilmesi ve Toplanması",
+          "D": "Tımar işleminin önemini açıklar.\nTımar işleminin önemini açıklar.\nTımar işleminin önemini açıklar.\nTımar işleminin önemini açıklar.\nTımar işleminin önemini açıklar.\nTımar işleminin önemini açıklar.\nHayvana banyo yaptırmanın ilkelerini ve önemini açıklar.\nHayvana banyo yaptırmanın ilkelerini ve önemini açıklar.\nHayvana banyo yaptırmanın ilkelerini ve önemini açıklar.\nHayvana banyo yaptırmanın ilkelerini ve önemini açıklar.\nHayvana banyo yaptırmanın ilkelerini ve önemini açıklar.\nHayvana banyo yaptırmanın ilkelerini ve önemini açıklar."
         }
       ],
       "hash": "67b873ac4cc39325c9aaee13282dbec4b6e791b59bacc24bb47925725171ab92",
@@ -358,9 +377,9 @@
       "bookDate": "14.09.2026"
     },
     {
-      "name": "HASTALIKLARLA_MÜCADELE_DERSİ_DBF 11",
+      "name": "HASTALIKLARLA_MÜCADELE_DERSİ_DBF 10",
       "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf11/hayvanyetistiriciligi.rar",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/hayvanyetistiriciligi.rar",
       "units": [
         {
           "theme": "Biyogüvenlik Önlemleri",
@@ -371,8 +390,8 @@
         {
           "theme": "Aşı Uygulamaları",
           "hours": "14",
-          "E": "Aşı Çeşitleri ve Aşıların Saklanma Koşulları",
-          "D": "Aşı çeşitlerini ve aşıların saklanma koşullarını açıklar."
+          "E": "Aşılama programına veya hayvan sayılarına göre ihtiyaç duyulan aşı miktarı\nSoğuk hava deposunun veya buzdolabının ısısı saklanacak aşının\nSoğuk hava deposunun veya buzdolabının ısısı termometre ile belirli – Aşıları soğuk hava deposuna son kullanma tarihi\nAşıların son kullanma tarihlerinin kontrol edilmesi\nİmha edilecek aşıları soğuk zincirden çıkarak imha tekniğine göre imha edilişi – Nakledilecek aşılar, aşı özelliğini",
+          "D": "Aşı çeşitlerini ve aşıların saklanma koşullarını açıklar.\nAşı çeşitlerini ve aşıların saklanma koşullarını açıklar.\nAşı çeşitlerini ve aşıların saklanma koşullarını açıklar.\nAşı çeşitlerini ve aşıların saklanma koşullarını açıklar.\nAşı çeşitlerini ve aşıların saklanma koşullarını açıklar."
         },
         {
           "theme": "Hastalık Materyali (Marazi Madde) Alma",
@@ -413,8 +432,8 @@
         {
           "theme": "Dış Parazit Mücadelesi",
           "hours": "12",
-          "E": "Evcil Hayvanlarda Sık Görülen Dış Parazitlerle Mücadele\nDış Parazit İlacının Hayvana Uygulanması",
-          "D": "Evcil hayvanlarda sık görülen dış parazitleri ve mücadele yöntemlerini açıklar.\nDış parazit ilacının hayvana uygulanma yöntemlerini açıklar."
+          "E": "Evcil hayvanlarda sık olarak görülen dış parazitler\nEvcil hayvanlarda sık görülen dış parazitlerden korunma yolları – Evcil hayvanlarda sık görülen dış parazitler aracıl\nSıvı dökme ilaçları hayvanlara uygulama tekniği – İlaçların hayvana banyo şeklinde uygulanması tekniği\nBanyo şeklinde ilaç uygularken dikkat edilecek hususlar – Dış parazit ilacının ağız yoluyla uygulanması",
+          "D": "Evcil hayvanlarda sık görülen dış parazitleri ve mücadele yöntemlerini açıklar.\nEvcil hayvanlarda sık görülen dış parazitleri ve mücadele yöntemlerini açıklar.\nDış parazit ilacının hayvana uygulanma yöntemlerini açıklar.\nDış parazit ilacının hayvana uygulanma yöntemlerini açıklar."
         },
         {
           "theme": "İç Parazit Mücadelesi",
@@ -431,15 +450,15 @@
       ],
       "hash": "8116b7384a007baf2bceab372ded1899f23381f0a44de8f0b3a81b28625495fa",
       "formDate": "10.07.2025",
-      "grade": "11",
+      "grade": "10",
       "schoolType": "MTAL",
       "year": "2026-2027",
       "revision": 1
     },
     {
-      "name": "KLİNİK HİZMETLERİ_DERSİ_DBF 11",
+      "name": "KLİNİK HİZMETLERİ_DERSİ_DBF 10",
       "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf11/hayvanyetistiriciligi.rar",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/hayvanyetistiriciligi.rar",
       "units": [
         {
           "theme": "Laboratuvarda Temizlik ve Düzen",
@@ -456,8 +475,8 @@
         {
           "theme": "Punksiyon ve Sonda Uygulama Tekniği",
           "hours": "16",
-          "E": "Punksiyon Yapma Tekniği\nİdrar Sondası Uygulama Tekniği",
-          "D": "Punksiyon yapmayı açıklar.\nİdrar sondası uygulanmasını açıklar."
+          "E": "Punksiyon Yapma Tekniği – Punksiyon\nPunksiyon Yapma Tekniği – Punksiyon yapılmasını gerektiren durumlar\nPunksiyon Yapma Tekniği – Punksiyonda kullanılan aletler, Punksiyon yöntemleri\nİdrar Sondası Uygulama Tekniği – İdrar sondası çeşitleri\nİdrar Sondası Uygulama Tekniği – İdrar sondasıyla farklı hayvan türleri ve cinsiyetlerine göre idrar alma",
+          "D": "Punksiyon yapmayı açıklar.\nPunksiyon yapmayı açıklar.\nPunksiyon yapmayı açıklar.\nİdrar sondası uygulanmasını açıklar.\nİdrar sondası uygulanmasını açıklar."
         },
         {
           "theme": "Görüntüleme ve Analiz Cihazlarını Kullanma",
@@ -480,27 +499,27 @@
         {
           "theme": "Hayvanlarda Anestezi Yöntem ve Teknikleri",
           "hours": "22",
-          "E": "Genel Anestezi Öncesi Hazırlık\nPremedikasyonun Tanımı\nGenel Anestezi Yöntemleri",
-          "D": "Genel anestezi öncesi hazırlıkları açıklar.\nPremedikasyonu açıklar.\nGenel anestezi yöntemlerini açıklar."
+          "E": "Genel Anestezi Öncesi Hazırlık – Anestezi – Genel anestezide kullanılan araç ve cihazlar\nGenel anestezinin başvurulduğu haller – Genel anestezide ortaya çıkabilecek kaza ve komplikasyon durumları\nPremedikasyonun Tanımı – Premedikasyonu tanımlar, dönemler – Preanestezik ilaçların uygulama zamanı ve kullanım yolları\nPremedikasyonun Tanımı – Premedikasyon amacıyla kullanılan ilaçları – Antikolinerjik ilaçlar\nİnhalasyon yolu ile kullanılan ilaçların özellikleri – Gaz şeklindeki uçucu anestezik ilaçlar\nGenel Anestezi Yöntemleri – İnhalasyon anestezisinde kullanılan alet ve ekipmanlar – Genel anestezi",
+          "D": "Genel anestezi öncesi hazırlıkları açıklar.\nGenel anestezi öncesi hazırlıkları açıklar.\nPremedikasyonu açıklar.\nPremedikasyonu açıklar.\nGenel anestezi yöntemlerini açıklar.\nGenel anestezi yöntemlerini açıklar."
         },
         {
           "theme": "Operasyona Yardım İşlemleri",
           "hours": "24",
-          "E": "Operasyondan Önce Yapılması Gereken Hazırlıklar\nAmeliyat Esnasında Teknisyenin Görevleri\nKanamayı Durdurma Yöntemleri\nCerrahi Dikiş Uygulama Yöntemleri",
-          "D": "Operasyondan önce yapılması gereken hazırlıkları açıklar.\nAmeliyat esnasında teknisyenin görevlerini açıklar.\nKanamayı durdurma yöntemlerini açıklar.\nCerrahi dikiş uygulama yöntemlerini açıklar."
+          "E": "Operasyon yapılan mekânın özellikleri\nOperasyon yerinin temizlik ve dezenfeksiyonunu – Operasyon bölgesinin hazırlanması\nYara iyileşme dönemleri\nDrenajı, Yara bakımı ve pansuman\nKanamayı Durdurma Yöntemleri – Kanama – Pıhtılaşma mekanizması\nKanamayı Durdurma Yöntemleri – Pıhtılaşmayı engelleyen faktörler – İç kanama belirtilerine göre kullanılacak İlaçlar\nDikiş yapılacak durumlar – Dikiş iğne çeşitleri\nİğne tutanları – Dikiş bölgesinin hazırlığının yapılması",
+          "D": "Operasyondan önce yapılması gereken hazırlıkları açıklar.\nOperasyondan önce yapılması gereken hazırlıkları açıklar.\nAmeliyat esnasında teknisyenin görevlerini açıklar.\nAmeliyat esnasında teknisyenin görevlerini açıklar.\nKanamayı durdurma yöntemlerini açıklar.\nKanamayı durdurma yöntemlerini açıklar.\nCerrahi dikiş uygulama yöntemlerini açıklar.\nCerrahi dikiş uygulama yöntemlerini açıklar."
         }
       ],
       "hash": "072e0bfba2a7af867b80cd2a47c5bb951b6597dd8a6f7c984bca1ad2f44adb92",
       "formDate": "10.07.2025",
-      "grade": "11",
+      "grade": "10",
       "schoolType": "MTAL",
       "year": "2026-2027",
       "revision": 1
     },
     {
-      "name": "SUNİ_TOHUMLAMA VE DOGUM_DBF_ 11",
+      "name": "SUNİ_TOHUMLAMA VE DOGUM_DBF_ 10",
       "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf11/hayvanyetistiriciligi.rar",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/hayvanyetistiriciligi.rar",
       "units": [
         {
           "theme": "Evcil Memeli Hayvanlarda Suni Tohumlama",
@@ -523,7 +542,7 @@
       ],
       "hash": "605e2cc90ec9dd6f019acf3edbbaf5c0a9e1bb66458608e4820daead3b8bf251",
       "formDate": "10.07.2025",
-      "grade": "11",
+      "grade": "10",
       "schoolType": "MTAL",
       "year": "2026-2027",
       "revision": 1
@@ -531,19 +550,19 @@
     {
       "name": "UYGULAMA_DERSİ_11.SINIF_DBF_ 11",
       "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf11/hayvanyetistiriciligi.rar",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/hayvanyetistiriciligi.rar",
       "units": [
         {
           "theme": "İneklerde Suni Tohumlama",
           "hours": "36",
-          "E": "Spermanın Muhafazası\nSpermanın Muayenesi\nSuni Tohumlama Öncesi Hazırlıklar\nSpermayı Genital Kanala Verme",
-          "D": "Spermayı muhafaza eder.\nSperma muayenesi yapar.\nSuni tohumlama öncesi hazırlıkları yapar.\nSpermayı genital kanala verir."
+          "E": "Azot termosunun (konteyner) özellikleri kontrol ettirilir – Azot tankı içerisine payetler koydurulur\nSpermanın Muhafazası – Azot termosunun bakımı yaptırılır – Azot tankındaki azot seviyesinin kontrolü yaptırılır\nAzot tankına sıvı azot ilave ettirilir – Tekniğine uygun şekilde azot tankının taşınması yaptırılır\nSpermanın Muayenesi – Spermanın makroskobik muayenesi yaptırılır\nSpermanın Muayenesi – Spermanın mikroskobik muayenesi yaptırılır\nSpermanın Muayenesi – Spermanın morfolojik muayenesi yaptırılır\nSuni tohumlamada kullanılan araç ve gereçler hazırlatılır\nSuni tohumlama yöntemleri uygulatılır\nDondurulmuş sperma çözdürülür, Suni tohumlama kateteri hazırlatılır\nSpermayı Genital Kanala Verme – Rektal muayenede kullanılan malzemeler hazırlatılır\nSpermayı Genital Kanala Verme – Rektal muayene tekniği\nSpermayı Genital Kanala Verme – Hijyen kurallarına uygun şekilde rektal muayene yaptırılır",
+          "D": "Spermayı muhafaza eder.\nSpermayı muhafaza eder.\nSpermayı muhafaza eder.\nSperma muayenesi yapar.\nSperma muayenesi yapar.\nSperma muayenesi yapar.\nSuni tohumlama öncesi hazırlıkları yapar.\nSuni tohumlama öncesi hazırlıkları yapar.\nSuni tohumlama öncesi hazırlıkları yapar.\nSpermayı genital kanala verir.\nSpermayı genital kanala verir.\nSpermayı genital kanala verir."
         },
         {
           "theme": "Gebelik Takibi",
           "hours": "20",
-          "E": "Rektal Palpasyonla Gebelik Tespiti\nAbdominal Palpasyonla Gebelik Tespiti\nLaboratuvar Testleri ile Gebelik Teşhisi",
-          "D": "İş sağlığı ve güvenliği tedbirlerini alarak ineklerde rektal palpasyon ile gebelik tespiti yapar.\nİş sağlığı ve güvenliği tedbirlerini alarak abdominal palpasyon yapar.\nLaboratuvar test kitleri ile gebelik teşhisi yapar."
+          "E": "Gebelik sonrası inspeksiyonla gebeliğe ilişkin dış belirtiler kontrol – İneklerde rektal palpasyonla gebeliğe ilişkin\nRektal muayene ile fötüsün gelişim evreleri kontrol ettirilir – Fremitus kontrol ettirilir\nMuayene öncesi hayvan hazırlatılır\nHayvan türlerine göre karın duvarını dıştan palpe ederek gebelik kontrolü\nGebelik test kitleri hazırlatılır\nLaboratuvar testi yöntemleriyle gebelik teşhisi yaptırılır",
+          "D": "İş sağlığı ve güvenliği tedbirlerini alarak ineklerde rektal palpasyon ile gebelik tespiti yapar.\nİş sağlığı ve güvenliği tedbirlerini alarak ineklerde rektal palpasyon ile gebelik tespiti yapar.\nİş sağlığı ve güvenliği tedbirlerini alarak abdominal palpasyon yapar.\nİş sağlığı ve güvenliği tedbirlerini alarak abdominal palpasyon yapar.\nLaboratuvar test kitleri ile gebelik teşhisi yapar.\nLaboratuvar test kitleri ile gebelik teşhisi yapar."
         },
         {
           "theme": "Doğuma Yardım",
@@ -590,8 +609,8 @@
         {
           "theme": "Yara Bakımı, Pansuman ve Bandaj Yapma",
           "hours": "22",
-          "E": "Yaranın Fiziksel Temizliği\nPansuman",
-          "D": "İş sağlığı ve güvenliği tedbirlerini alarak yaranın fiziksel temizliğini yapar.\nİş sağlığı ve güvenliği tedbirlerini alarak hijyen kurallarına uygun olarak yaraya pansuman yapar."
+          "E": "Yaranın Fiziksel Temizliği – Yara çeşitleri ayırt ettirilir\nYaranın Fiziksel Temizliği – Yara iyileşmesi kontrol ettirilir\nYaranın Fiziksel Temizliği – Yaraların fiziksel temizliği yaptırılır\nPansuman",
+          "D": "İş sağlığı ve güvenliği tedbirlerini alarak yaranın fiziksel temizliğini yapar.\nİş sağlığı ve güvenliği tedbirlerini alarak yaranın fiziksel temizliğini yapar.\nİş sağlığı ve güvenliği tedbirlerini alarak yaranın fiziksel temizliğini yapar.\nİş sağlığı ve güvenliği tedbirlerini alarak hijyen kurallarına uygun olarak yaraya pansuman yapar."
         },
         {
           "theme": "Hayvanlarda Anestezi",
@@ -620,8 +639,8 @@
         {
           "theme": "Hastalık Materyali (Marazi Madde) Alma",
           "hours": "18",
-          "E": "Hayvanlardan Doku veya Organ Numunesi Alma\nHayvanlardan idrar Numunesi Alma\nHayvanlardan Gaita Numunesi Alma",
-          "D": "İş sağlığı ve güvenliği tedbirlerini alarak tekniğine uygun şekilde doku ve organ parçası alır.\nİş sağlığı ve güvenliği tedbirleri doğrultusunda uygun yöntem, teknik ve araç gereçleri kullanarak hayvanlardan idrar numunesi alır.\nİş sağlığı ve güvenliği tedbirlerini alarak evcil memeli hayvanlardan asepsi ve antisepsi kuralları ve tekniğine uygun şekilde gaita numunesi alır."
+          "E": "Hayvanlardan hastalık materyali (marazi madde) alma yöntem ve kuralları – Marazi madde almada kullanılan araç gereçle\nHayvanlardan organ veya organ parçası alımı yaptırılır – Doku veya organ numunesi göndertilir\nHayvanlardan idrar Numunesi Alma – İdrar numunesi almada kullanılan araç gereçler hazırlatılır\nHayvanlardan idrar Numunesi Alma – Farklı hayvan türlerinden idrar numunesi aldırılır – İdrar numuneleri göndertilir\nHayvanlardan Gaita Numunesi Alma",
+          "D": "İş sağlığı ve güvenliği tedbirlerini alarak tekniğine uygun şekilde doku ve organ parçası alır.\nİş sağlığı ve güvenliği tedbirlerini alarak tekniğine uygun şekilde doku ve organ parçası alır.\nİş sağlığı ve güvenliği tedbirleri doğrultusunda uygun yöntem, teknik ve araç gereçleri kullanarak hayvanlardan idrar numunesi alır.\nİş sağlığı ve güvenliği tedbirleri doğrultusunda uygun yöntem, teknik ve araç gereçleri kullanarak hayvanlardan idrar numunesi alır.\nİş sağlığı ve güvenliği tedbirlerini alarak evcil memeli hayvanlardan asepsi ve antisepsi kuralları ve tekniğine uygun şekilde gaita numunesi alır."
         },
         {
           "theme": "Paraziter Hastalıklarla Mücadele",
@@ -638,9 +657,9 @@
       "revision": 1
     },
     {
-      "name": "ARICILIK_DBF 11",
+      "name": "ARICILIK_DBF 10",
       "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf11/hayvanyetistiriciligi.rar",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/hayvanyetistiriciligi.rar",
       "units": [
         {
           "theme": "Arıcılık İçin Hazırlık",
@@ -651,8 +670,8 @@
         {
           "theme": "Koloni Kontrolü",
           "hours": "18",
-          "E": "Koloni kontrolü öncesi hazırlık\nKovan açma\nKolonideki çerçeveleri kontrol etme",
-          "D": "Koloni kontrolü öncesi hazırlık işlemlerini açıklar.\nBakımı yapılacak kovanı tekniğine uygun şekilde açar.\nKovandaki çerçeveleri kolonilerin çalışma düzenine zarar vermeden kontrol eder."
+          "E": "Koloni kontrolü öncesi hazırlık – Koloni kontrolünde iş sağlığı ve güvenliği kuralları\nKoloni kontrolü öncesi hazırlık – Kontrolde kullanılacak arıcılık ekipmanları hazırlanır – Kontrol yapma zamanı\nKovan açma – Kovanı açmak için yapılması gerekenler\nKovan açma – Kovan tekniğine uygun şekilde açılır\nÇerçevede ana arı memesi kontrolü\nÇerçevede günlük yumurta, larva ve pupa",
+          "D": "Koloni kontrolü öncesi hazırlık işlemlerini açıklar.\nKoloni kontrolü öncesi hazırlık işlemlerini açıklar.\nBakımı yapılacak kovanı tekniğine uygun şekilde açar.\nBakımı yapılacak kovanı tekniğine uygun şekilde açar.\nKovandaki çerçeveleri kolonilerin çalışma düzenine zarar vermeden kontrol eder.\nKovandaki çerçeveleri kolonilerin çalışma düzenine zarar vermeden kontrol eder."
         },
         {
           "theme": "Kolonilerin İlkbahar ve Bal Dönemi İşlemleri",
@@ -663,8 +682,8 @@
         {
           "theme": "Arı Ürünleri Elde Etme",
           "hours": "21",
-          "E": "Bal hasadı yapma\nPolen elde etme\nArı sütü elde etme",
-          "D": "Tekniğine uygun şekilde olgunlaşmış balın hasadını yapar.\nUygun sezonda seçilen kolonilerden tekniğine uygun şekilde polen elde eder.\nTekniğine uygun şekilde arı sütü üretimi yapar."
+          "E": "Bal hasadı yapma – Bal hasadına hazırlık işlemleri – Çerçevedeki baldan tekniğine uygun şekilde süzme bal elde edilir\nBal hasadı yapma – Ballar satışa hazır hale getirilir – Hasat sonrası koloni düzenlenmesi\nPolen elde etme – Polen elde edilecek koloniler seçilir – Polen tuzakları kolonilere yerleştirilir\nPolen elde etme – Polenler toplanarak muhafazası sağlanır – Polenler satışa hazır hale getirilir\nArı sütü elde etme – Arı sütü üretimi için araç gereç ve başlatıcı koloniler hazırlanır\nArı sütü elde etme – Hazırlanan ana arı yüksüklerine larva nakli",
+          "D": "Tekniğine uygun şekilde olgunlaşmış balın hasadını yapar.\nTekniğine uygun şekilde olgunlaşmış balın hasadını yapar.\nUygun sezonda seçilen kolonilerden tekniğine uygun şekilde polen elde eder.\nUygun sezonda seçilen kolonilerden tekniğine uygun şekilde polen elde eder.\nTekniğine uygun şekilde arı sütü üretimi yapar.\nTekniğine uygun şekilde arı sütü üretimi yapar."
         },
         {
           "theme": "Kolonilerin Sonbahar Dönemi İşlemleri",
@@ -687,40 +706,40 @@
       ],
       "hash": "e1f830d1b4a0fd2d03fc59f17b7fc4e38d44d95868fd2c35abe37e22f6d97251",
       "formDate": "10.07.2025",
-      "grade": "11",
+      "grade": "10",
       "schoolType": "MTAL",
       "year": "2026-2027",
       "revision": 1
     },
     {
-      "name": "ATÇILIK_DBF 11",
+      "name": "ATÇILIK_DBF 10",
       "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf11/hayvanyetistiriciligi.rar",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/hayvanyetistiriciligi.rar",
       "units": [
         {
           "theme": "Atların Bakımını Yapmak",
           "hours": "48",
-          "E": "Atların Irk Özellikleri\nAtlarda Yaş Tespiti\nAtların Günlük Bakımı\nAtların Tırnak Bakımı",
-          "D": "Atların ırk özelliklerini belirler.\nAtlarda yaş tespiti yapar.\nAtların günlük bakımını yapar.\nAtların tırnak bakımını yapar."
+          "E": "At yetiştiriciliğinin tarihi ve önemi açıklatılır – Başlıca at ırkları ve genel özellikleri açıklatılır\nAtların Irk Özellikleri – Atlarda don ve nişaneler açıklatılır – Arap atının özellikleri açıklatılır\nAtların Irk Özellikleri – İngiliz atının özellikleri açıklatılır – Haflinger atının özellikleri açıklatılır\nAtların Irk Özellikleri – Midilli atının özellikleri açıklatılır – Kafkas at ırkının özellikleri açıklatılır\nAtlarda Yaş Tespiti – Atlarda diş yapısı ve özellikleri açıklatılır\nAtlarda Yaş Tespiti – Atlarda diş yapısına bakılarak yaş tespiti açıklatılır\nAtların Günlük Bakımı – At barınakları ve önemi açıklatılır – Barınaklarda günlük faaliyetler açıklatılır\nAtların Günlük Bakımı – Atların günlük bakımı ve önemi açıklatılır – Atlarda antrenman ve önemi açıklatılır\nAtların konulacağı yerlerin özellikleri açıklatılır – At barınaklarının günlük bakım ve temizliği açıklatılır\nAtlarda yürüyüş ve koşma şekilleri açıklatılır – Atlara masajın, kaşağı yapmanın teknik ve önemi açıklatılır\nAtların Tırnak Bakımı – Atlarda tırnağın anatomik yapısı açıklatılır\nAtların Tırnak Bakımı – Atlarda nallama ve nal çeşitleri açıklatılır – Atlarda tırnak bakımı yaptırılır",
+          "D": "Atların ırk özelliklerini belirler.\nAtların ırk özelliklerini belirler.\nAtların ırk özelliklerini belirler.\nAtların ırk özelliklerini belirler.\nAtlarda yaş tespiti yapar.\nAtlarda yaş tespiti yapar.\nAtların günlük bakımını yapar.\nAtların günlük bakımını yapar.\nAtların günlük bakımını yapar.\nAtların günlük bakımını yapar.\nAtların tırnak bakımını yapar.\nAtların tırnak bakımını yapar."
         },
         {
           "theme": "Atların Beslenmesini Yapmak",
           "hours": "24",
-          "E": "Tayların Beslenmesi\nKullanım Amacına Göre Atların Beslenmesi",
-          "D": "Tayların beslenmesini yapar.\nKullanım amacına göre atların beslenmesini yapar."
+          "E": "Tayların Beslenmesi – Taylarda beslenme yöntem ve ilkeleri açıklatılır\nTayların Beslenmesi – Tayların sütten kesilmesi açıklatılır\nTayların Beslenmesi – Sütten kesilmiş tayların besleme yöntem ve ilkeleri açıklatılır\nAtların beslenmesindeki genel kuralları açıklatılır\nKısrakların besleme yöntem ve ilkeleri açıklatılır\nAygırların besleme yöntem ve ilkeleri açıklatılır\nAt rasyonları açıklatılır, Yemleme tekniğin açıklatılır",
+          "D": "Tayların beslenmesini yapar.\nTayların beslenmesini yapar.\nTayların beslenmesini yapar.\nKullanım amacına göre atların beslenmesini yapar.\nKullanım amacına göre atların beslenmesini yapar.\nKullanım amacına göre atların beslenmesini yapar.\nKullanım amacına göre atların beslenmesini yapar."
         }
       ],
       "hash": "5b07c929d19b7da9f40c91f7811e33645af51a984989e4366a02b4a850f7d435",
       "formDate": "10.07.2025",
-      "grade": "11",
+      "grade": "10",
       "schoolType": "MTAL",
       "year": "2026-2027",
       "revision": 1
     },
     {
-      "name": "EV_VE_SÜS_HAYVANLARI_DBF 11",
+      "name": "EV_VE_SÜS_HAYVANLARI_DBF 10",
       "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf11/hayvanyetistiriciligi.rar",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/hayvanyetistiriciligi.rar",
       "units": [
         {
           "theme": "Kedi ve Köpeklerde Bakım ve Besleme",
@@ -773,15 +792,15 @@
       ],
       "hash": "b901d8a13f2f09f2c9a86858e81abac6ae1dd62e946dfd4feeb2d621d56e133c",
       "formDate": "10.07.2025",
-      "grade": "11",
+      "grade": "10",
       "schoolType": "MTAL",
       "year": "2026-2027",
       "revision": 1
     },
     {
-      "name": "HAYVANCILIKTA MEKANİZASYON_DBF 11",
+      "name": "HAYVANCILIKTA MEKANİZASYON_DBF 10",
       "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf11/hayvanyetistiriciligi.rar",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/hayvanyetistiriciligi.rar",
       "units": [
         {
           "theme": "Traktör",
@@ -798,8 +817,8 @@
         {
           "theme": "Kaba Yem Temin Mekanizasyonu",
           "hours": "12",
-          "E": "Ot Biçme Makineleri\nOt Tırmıkları",
-          "D": "Ot biçme makinelerinin önemini, özelliklerini ve çeşitlerini açıklar.\nOt tırmıklarının önemini, özelliklerini ve çeşitlerini açıklar."
+          "E": "Ot Biçme Makineleri – Parmaklı tek bıçaklı ot biçme makineleri – Çift bıçaklı ot biçme makineleri\nOt Biçme Makineleri – Diskli ot biçme makineleri, Tamburlu ot biçme makineleri\nOt Tırmıkları",
+          "D": "Ot biçme makinelerinin önemini, özelliklerini ve çeşitlerini açıklar.\nOt biçme makinelerinin önemini, özelliklerini ve çeşitlerini açıklar.\nOt tırmıklarının önemini, özelliklerini ve çeşitlerini açıklar."
         },
         {
           "theme": "Hayvan Besleme Mekanizasyonu",
@@ -834,15 +853,15 @@
       ],
       "hash": "f9b37592fa59994db03434bfbf1572429051da2f8c0abc3a8dca10c97b6a76f5",
       "formDate": "10.07.2025",
-      "grade": "11",
+      "grade": "10",
       "schoolType": "MTAL",
       "year": "2026-2027",
       "revision": 1
     },
     {
-      "name": "KAZ ÖRDEK HİNDİ YETİŞTİRİCİLİĞİ_DBF 11",
+      "name": "KAZ ÖRDEK HİNDİ YETİŞTİRİCİLİĞİ_DBF 10",
       "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf11/hayvanyetistiriciligi.rar",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/hayvanyetistiriciligi.rar",
       "units": [
         {
           "theme": "Hindi Yetiştiriciliğinin Ekonomik Önemi ve Hindi Üretimi",
@@ -871,8 +890,8 @@
         {
           "theme": "Hindi Besisi",
           "hours": "12",
-          "E": "Hindilerin Bakımı\nHindilerin Beslenmesi",
-          "D": "Hindilerin bakımını yapar.\nHindilerin beslenmesini yapar."
+          "E": "Hindilerin Bakımı – Gaga kesimi yaptırılır – Cinsiyet tayini yaptırılır\nHindilerin Bakımı – Palazların büyümesi esnasında altlık değişimi yaptırılır – Test yürüyüşü yaptırılır\nHindilerin Beslenmesi – Palazların yemlemesi yaptırılır, Palazların sulanması yaptırılır\nHindilerin Beslenmesi – Hindi palazlarında yemden yararlanma kabiliyeti – Hindi palazları meraya çıkartılır",
+          "D": "Hindilerin bakımını yapar.\nHindilerin bakımını yapar.\nHindilerin beslenmesini yapar.\nHindilerin beslenmesini yapar."
         },
         {
           "theme": "Kaz Ördek Yetiştiriciliğinin Ekonomik Önemi ve Kaz Ördek Üretimi",
@@ -901,8 +920,8 @@
         {
           "theme": "Kaz Ördek Besisi",
           "hours": "12",
-          "E": "Kaz Ördeklerin Bakımı\nKaz Ördeklerin Beslenmesi",
-          "D": "Kaz ördek bakımını yapar.\nKaz ördek beslenmesini yapar."
+          "E": "Kaz Ördeklerin Bakımı – Haftalık sıcaklık ayarlaması yaptırılır – Yemlik ve suluk miktarı ayarlanır\nKaz Ördeklerin Bakımı – Havalandırma ayarlanır – Palazların büyümesi esnasında altlık değişimi yaptırılır\nKaz Ördeklerin Beslenmesi – Kaz ördek yemlemesi yaptırılır\nKaz Ördeklerin Beslenmesi – Kaz ördek sulanması yaptırılır, Kaz ördekler meraya çıkartılır",
+          "D": "Kaz ördek bakımını yapar.\nKaz ördek bakımını yapar.\nKaz ördek beslenmesini yapar.\nKaz ördek beslenmesini yapar."
         },
         {
           "theme": "Kaz Ördek ve Hindilerde Sağlık Koruma Tedbirleri",
@@ -913,15 +932,15 @@
       ],
       "hash": "97b0bb66e424f47a305a0d955687072d0c27d28b2b43225393112c4c26b716bf",
       "formDate": "10.07.2025",
-      "grade": "11",
+      "grade": "10",
       "schoolType": "MTAL",
       "year": "2026-2027",
       "revision": 1
     },
     {
-      "name": "SAĞIM VE SÜT İŞLEME 11",
+      "name": "SAĞIM VE SÜT İŞLEME 10",
       "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf11/hayvanyetistiriciligi.rar",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/hayvanyetistiriciligi.rar",
       "units": [
         {
           "theme": "Sütün Yapısı ve Kalitesi",
@@ -950,58 +969,56 @@
         {
           "theme": "Sütün İşlenmesi",
           "hours": "13",
-          "E": "Yoğurt yapımı",
-          "D": "Yoğurt yapar."
+          "E": "Yoğurt yapımı – Yoğurda işlenecek sütün seçimi, Sütün temizliği\nYoğurt yapımı – Sütün standardizasyonu, Sütün homojenizasyonu\nYoğurt yapımı – Isıl işlem, Soğutma\nYoğurt yapımı – Yoğurt bakterileri ve özellikleri – İnokülasyon (kültür ilavesi)",
+          "D": "Yoğurt yapar.\nYoğurt yapar.\nYoğurt yapar.\nYoğurt yapar."
         }
       ],
       "hash": "ffecb9c80152cf787cb9400aa50b23d0ad95933c66004eb7ee861e7ec33241a7",
       "formDate": "10.07.2025",
-      "grade": "11",
+      "grade": "10",
       "schoolType": "MTAL",
       "year": "2026-2027",
-      "revision": 1,
-      "book": "/upload/dersmateryali/pdf/SAĞIM VE SÜT İŞLEME 11-12 (Hayvan Yetiştiriciliği ve Sağlığı).pdf",
-      "bookDate": "14.09.2026"
+      "revision": 1
     },
     {
-      "name": "SÜRÜ_YÖNETİMİ_DBF 11",
+      "name": "SÜRÜ_YÖNETİMİ_DBF 10",
       "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf11/hayvanyetistiriciligi.rar",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/hayvanyetistiriciligi.rar",
       "units": [
         {
           "theme": "Sürü Yönetiminde Planlama Kayıt ve İş Disiplini",
           "hours": "23",
-          "E": "Süt Sığırcılığı İşletmelerinde Günlük İşler\nSüt Sığırcılığı İşletmelerinde Kayıt\nBilgisayar Destekli Sürü Yönetim Sistemleri",
-          "D": "Süt sığırcılığı işletmelerinde günlük işleri planlar.\nSüt sığırcılığında kayıt tutmanın önemini açıklar.\nBilgisayar destekli sürü yönetim sistemlerini açıklar."
+          "E": "Süt sığırcılığı işletmelerinin yönetim yapısı – Süt sığırcılığında yemleme takip edilir\nSüt sığırcılığında sulama takip edilir – Sürü sağlığı ve üreme yönetimi programlarının önemi\nİşletmede kayıt tutmanın önemi – Küpelemede kullanılan alet ve malzemeler\nHayvan tanımlama sistemleri – Sağlık ve vücut kondisyon kayıtları\nSüt sığırcılığında hassas sürü yönetim uygulamaları – Otomatik hayvan tartım sistemleri\nAktivite ölçerler – Görüntü analiz sistemleri",
+          "D": "Süt sığırcılığı işletmelerinde günlük işleri planlar.\nSüt sığırcılığı işletmelerinde günlük işleri planlar.\nSüt sığırcılığında kayıt tutmanın önemini açıklar.\nSüt sığırcılığında kayıt tutmanın önemini açıklar.\nBilgisayar destekli sürü yönetim sistemlerini açıklar.\nBilgisayar destekli sürü yönetim sistemlerini açıklar."
         },
         {
           "theme": "Hayvan Besleme",
           "hours": "16",
-          "E": "Yemlemenin Planlanması\nBuzağıların Bakım ve Beslenmesi",
-          "D": "Süt sığırcılığında yemlemeyi planlar.\nBuzağı bakım ve beslenmesini planlar."
+          "E": "Yemlemenin Planlanması – Beslemenin üreme performansı üzerine etkisi – Kaliteli kaba yem ihtiyacı ve temini\nKaliteli süt yemi ihtiyacı ve temini – Yeni doğan yavruların ve genç hayvanların yem ihtiyacı ve temini\nYemlemenin Planlanması – Uygun yemleme programı, Beslemenin üreme performansına etkisi\nBuzağıların Bakım ve Beslenmesi – Buzağı bakım ve beslemesinin önemi – Yeni doğan buzağılar için ağız sütünün önemi\nBuzağıların Bakım ve Beslenmesi – Ferdi buzağı bakım kulübeleri, Buzağı emzirmenin önemi\nBuzağı emzirme işlerini planlamanın önemi – Buzağılarda sürekli taze ve temiz su tüketiminin önemi",
+          "D": "Süt sığırcılığında yemlemeyi planlar.\nSüt sığırcılığında yemlemeyi planlar.\nSüt sığırcılığında yemlemeyi planlar.\nBuzağı bakım ve beslenmesini planlar.\nBuzağı bakım ve beslenmesini planlar.\nBuzağı bakım ve beslenmesini planlar."
         },
         {
           "theme": "Hayvanlarda Döl Verimi",
           "hours": "23",
-          "E": "Hayvanların Döl Verim Özellikleri\nKızgınlık ve Tohumlama Takibi\nDoğum Öncesi ve Doğum Sonrası İşlemleri",
-          "D": "Hayvanların döl verim özelliklerini takip eder.\nKızgınlık takibi ve tohumlama işlemlerini takip eder.\nDoğum öncesi ve doğum sonrası işlemleri planlar."
+          "E": "Döl veriminin önemi – Servis periyodu\nBuzağılamadan sonraki ilk kızgınlık – Üreme etkinliği\nKızgınlık ve Tohumlama Takibi – Çiftleştirme yaşının önemi – Süt sığırcılığında boğa ve sperma seçiminin önemi\nKızgınlık ve Tohumlama Takibi – Tohumlama faaliyetini yönetmenin önemi – Sürüden çıkarma sebebi olan infertilite\nGebe inekleri bakım ve beslemenin önemi\nGebe ineklere uygulanacak aşı ve ilaç uygulamalarının önemi",
+          "D": "Hayvanların döl verim özelliklerini takip eder.\nHayvanların döl verim özelliklerini takip eder.\nKızgınlık takibi ve tohumlama işlemlerini takip eder.\nKızgınlık takibi ve tohumlama işlemlerini takip eder.\nDoğum öncesi ve doğum sonrası işlemleri planlar.\nDoğum öncesi ve doğum sonrası işlemleri planlar."
         },
         {
           "theme": "Hayvan Konforu",
           "hours": "23",
-          "E": "Süt İneklerinde Stres Yönetimi\nUygun Ahır Ortamı\nHayvan Konforu İçin Gerekli Ortam ve Ekipmanlar",
-          "D": "Süt ineklerinde stres yönetimini planlar.\nUygun ahır ortamı için gerekli olan çevre şartlarını sağlar.\nHayvan konforu için gerekli ortam ve ekipmanları planlar."
+          "E": "Süt İneklerinde Stres Yönetimi – Süt ineklerinde stres yönetiminin önemi\nSüt İneklerinde Stres Yönetimi – İnek davranışlarını gözlemenin önemi – Süt sığırcılığında hayvan refahının önemi\nUygun Ahır Ortamı – Barınak içi çevre şartlarının verim üzerine etkileri – Barınak serinletme sistemlerinin önemi\nBarınakta soğuk ve hava cereyanına karşı alınacak önlemlerin önemi – Kuru ve temiz ahır ortamının önemi\nHayvan davranışlarına göre yapılacak uygun müdahalelerin önemi – Barınak içerisinde hayvan için uygun yürüme zeminler\nİnek yataklarının yumuşak ve hijyenik olmasının önemi – Süt sığırcılığında sağım stresini önleyecek yöntem ve metotla",
+          "D": "Süt ineklerinde stres yönetimini planlar.\nSüt ineklerinde stres yönetimini planlar.\nUygun ahır ortamı için gerekli olan çevre şartlarını sağlar.\nUygun ahır ortamı için gerekli olan çevre şartlarını sağlar.\nHayvan konforu için gerekli ortam ve ekipmanları planlar.\nHayvan konforu için gerekli ortam ve ekipmanları planlar."
         },
         {
           "theme": "Sürü Sağlığı ve Biyogüvenlik",
           "hours": "23",
-          "E": "Sürü Sağlığı Koruma Önlemleri\nKoruyucu Hekimlik Uygulamaları",
-          "D": "Sürü sağlık koruma önlemlerini alır.\nSüt sığırcılığında koruyucu hekimlik uygulamalarını planlar."
+          "E": "Sürü Sağlığı Koruma Önlemleri – Sürü sağlık korumanın önemi\nSürü Sağlığı Koruma Önlemleri – Sürü sağlık yönetim planlaması ve gözetimi\nSürü Sağlığı Koruma Önlemleri – Sürü sağlığı yönetim programları\nSürü Sağlığı Koruma Önlemleri – Hastalıkların verim üzerine etkisi\nKoruyucu Hekimlik Uygulamaları – Hayvancılıkta koruyucu hekimliğin önemi\nKoruyucu Hekimlik Uygulamaları – İşletmelerde temizlik ve dezenfeksiyon",
+          "D": "Sürü sağlık koruma önlemlerini alır.\nSürü sağlık koruma önlemlerini alır.\nSürü sağlık koruma önlemlerini alır.\nSürü sağlık koruma önlemlerini alır.\nSüt sığırcılığında koruyucu hekimlik uygulamalarını planlar.\nSüt sığırcılığında koruyucu hekimlik uygulamalarını planlar."
         }
       ],
       "hash": "95eeeb10124eb5265348d99fac3757f2d838120725fbb6c7770b82beb06b1d0d",
       "formDate": "10.07.2025",
-      "grade": "11",
+      "grade": "10",
       "schoolType": "MTAL",
       "year": "2026-2027",
       "revision": 1
@@ -1009,43 +1026,43 @@
     {
       "name": "ANATOMİ VE FİZYOLOJİ LABORATUVARI 9",
       "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf11/hayvanyetistiriciligi.rar",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/hayvanyetistiriciligi.rar",
       "units": [
         {
           "theme": "Hayvanlarda Hareket Sistemi",
           "hours": "56",
-          "E": "İskelet sistemi\nEklem yapıları\nKas sistemi\nHareket kontrolü",
-          "D": "İskelet sistemini oluşturan kemiklerin kontrollerini ve hayvan türlerine göre ayrımını yapar.\nKişisel hijyen tedbirlerini alarak eklem yapılarını elle ve gözlem yöntemiyle kontrol eder.\nKişisel hijyen tedbirlerini alarak hayvanlarda kas yapılarını ve enjeksiyon yapılan kasları kontrol eder.\nHayvanlarda hareket kontrolü yaparak topallık kontrolü yapar."
+          "E": "İskelet sistemi – Anatomi ve anatomi terimleri – Genel olarak kemiklerin yapı ve çeşitleri açıklanarak kemikler üzerinde\nİskelet sistemi – İskelet sistemini oluşturan kemikler bölümlendirilir – Omurgayı oluşturan kemikler\nİskelet sistemi – Ön bacağı oluşturan kemikler, Arka bacağı oluşturan kemikler\nİskelet sistemi – Göğüs kafesini oluşturan kemikler, Kafatasını oluşturan kemikler\nKanatlı hayvanlarda iskelet sistemindeki farklılıklar açıklanarak – Hayvan türlerine göre kemikler karşılaştırmalı\nEklem yapıları – Eklem ve eklemi oluşturan yapılar\nEklem yapıları – Eklem çeşitleri\nEklem yapıları – Eklem çeşitlerinin özellikleri\nEklem yapıları – Eklemler hareket yapısına göre\nKas sistemi – Kaslarla ilgili anatomik ve fizyolojik terimler – Kasların kasılma mekanizması tarif\nKasların çalışmasına etki eden faktörler – Sığır, koyun, at, kedi ve köpek üzerinde kas içi enjeksiyon bölgeleri\nHareket kontrolü",
+          "D": "İskelet sistemini oluşturan kemiklerin kontrollerini ve hayvan türlerine göre ayrımını yapar.\nİskelet sistemini oluşturan kemiklerin kontrollerini ve hayvan türlerine göre ayrımını yapar.\nİskelet sistemini oluşturan kemiklerin kontrollerini ve hayvan türlerine göre ayrımını yapar.\nİskelet sistemini oluşturan kemiklerin kontrollerini ve hayvan türlerine göre ayrımını yapar.\nİskelet sistemini oluşturan kemiklerin kontrollerini ve hayvan türlerine göre ayrımını yapar.\nKişisel hijyen tedbirlerini alarak eklem yapılarını elle ve gözlem yöntemiyle kontrol eder.\nKişisel hijyen tedbirlerini alarak eklem yapılarını elle ve gözlem yöntemiyle kontrol eder.\nKişisel hijyen tedbirlerini alarak eklem yapılarını elle ve gözlem yöntemiyle kontrol eder.\nKişisel hijyen tedbirlerini alarak eklem yapılarını elle ve gözlem yöntemiyle kontrol eder.\nKişisel hijyen tedbirlerini alarak hayvanlarda kas yapılarını ve enjeksiyon yapılan kasları kontrol eder.\nKişisel hijyen tedbirlerini alarak hayvanlarda kas yapılarını ve enjeksiyon yapılan kasları kontrol eder.\nHayvanlarda hareket kontrolü yaparak topallık kontrolü yapar."
         },
         {
           "theme": "Hayvanlarda Deri ve Mukoza Kontrolü",
           "hours": "24",
-          "E": "Deri kontrolü\nMukoza kontrolü",
-          "D": "Derinin normal yapısı ile deride yer alan patolojik değişikliklerin kontrolünü yapar.\nKişisel hijyen tedbirlerini alarak görülebilir mukozalarda normal ve patolojik değişikliklerin kontrolünü yapar."
+          "E": "Deri kontrolü – Derinin görevleri\nDeri kontrolü – Derinin yapısı izah edilir\nDeri kontrolü – Epidermal oluşumlar\nDeri kontrolü – Derideki patolojik değişiklikler, Anormal pigmentasyon\nMukoza kontrolü – Mukoza yapısı\nMukoza kontrolü – Görülebilen mukozaların yerleri tarif edilir\nMukoza kontrolü – Mukozalardaki patolojik değişiklikler",
+          "D": "Derinin normal yapısı ile deride yer alan patolojik değişikliklerin kontrolünü yapar.\nDerinin normal yapısı ile deride yer alan patolojik değişikliklerin kontrolünü yapar.\nDerinin normal yapısı ile deride yer alan patolojik değişikliklerin kontrolünü yapar.\nDerinin normal yapısı ile deride yer alan patolojik değişikliklerin kontrolünü yapar.\nKişisel hijyen tedbirlerini alarak görülebilir mukozalarda normal ve patolojik değişikliklerin kontrolünü yapar.\nKişisel hijyen tedbirlerini alarak görülebilir mukozalarda normal ve patolojik değişikliklerin kontrolünü yapar.\nKişisel hijyen tedbirlerini alarak görülebilir mukozalarda normal ve patolojik değişikliklerin kontrolünü yapar."
         },
         {
           "theme": "Hayvanlarda Solunum ve Dolaşım Sistemi",
           "hours": "32",
-          "E": "Ağız, diş ve iştah kontrolü\nMide yapıları\nBağırsak ve defekasyon kontrolü",
-          "D": "Ağız boşluğunu oluşturan organların ve beslenme faaliyetlerinin kontrolünü yapar.\nTek ve çok odacıklı mide yapılarını kontrol eder.\nBağırsak ve dışkılama kontrolü yapar."
+          "E": "Sindirim sistemi ve sindirim organlarının önemi – Hayvan türlerine göre diş formülleri şema ile\nAğız, diş ve iştah kontrolü – Tükürük bezlerinin yapı ve görevleri – Açlık, tokluk, iştah ve susuzluk olayları\nAğız, diş ve iştah kontrolü – Besinlerin ağza alınması – İştah ve yeme içme kontrolü yaptırılır\nMide yapıları – Tek odacıklı midenin yapısı – Tek odacıklı midelilerde sindirim izah edilir\nMide yapıları – Çok odacıklı midenin yapısı – Geviş getirenlerin mide hareketleri izah edilir\nMide yapıları – Geviş getirme izah edilir – Mide kontrolü yaptırılır\nBağırsak ve defekasyon kontrolü – Bağırsak bölümleri, Bağırsaklarda sindirimi izah edilir\nBağırsak ve defekasyon kontrolü – Pankreas ve karaciğerin yapısı ile görevleri – Bağırsak hareketleri izah edilir\nBağırsak ve defekasyon kontrolü – İshal ve kabızlık – Dışkılama kontrolü yaptırılır",
+          "D": "Ağız boşluğunu oluşturan organların ve beslenme faaliyetlerinin kontrolünü yapar.\nAğız boşluğunu oluşturan organların ve beslenme faaliyetlerinin kontrolünü yapar.\nAğız boşluğunu oluşturan organların ve beslenme faaliyetlerinin kontrolünü yapar.\nTek ve çok odacıklı mide yapılarını kontrol eder.\nTek ve çok odacıklı mide yapılarını kontrol eder.\nTek ve çok odacıklı mide yapılarını kontrol eder.\nBağırsak ve dışkılama kontrolü yapar.\nBağırsak ve dışkılama kontrolü yapar.\nBağırsak ve dışkılama kontrolü yapar."
         },
         {
           "theme": "Hayvanlarda Sindirim Sistemi",
           "hours": "36",
-          "E": "Solunum sistemi\nDolaşım sistemi",
-          "D": "Solunum sistemine ilişkin bulguları alarak solunum sayısını, solunum tiplerini, solunum seslerini, solunum havasının kokusunu kontrol eder.\nDolaşım sistemine ilişkin bulguları alarak kalp vurum sayısı, lenf düğümlerinin muayenesi ile hormonal bozuklukların tespitine yardım eder."
+          "E": "Solunum sistemi – Solunum sistemini oluşturan organlar\nSolunum sistemi – Solunum sistemini oluşturan organların yapı ve görevleri\nSolunum sistemi – Göğüs boşluğu ve pleura izah edilir, Solunum mekaniği\nSolunum sistemi – Solunum tipleri\nSolunum sistemi – Solunum hareketlerinin kontrolü\nSolunum sistemi – Üst solunum yolu organlarının kontrolü – Göğüs kafesi ve akciğerlerin kontrolü\nDolaşım sistemi – Dolaşım, Kalbin göğüs boşluğunda konumu tarif edilir\nDolaşım sistemi – Kalbin iç ve dış yapısı – Kalbin çalışması, büyük ve küçük dolaşım\nDolaşım sistemi – Kalbin uyarı ve ileti sistemin – Kanın bileşimi ve görevleri\nDolaşım sistemi – Nabız, kan basıncı, büyük ve küçük tansiyon – Kalbin kontrolü yaptırılır\nDolaşım sistemi – Lenfoid organlar – Önemli lenf yumrularının vücuttaki konumları tarif edilir\nDolaşım sistemi – Dalak, timus ve Bursa fabricius – İç salgı bezleri ve ürettikleri hormonlar",
+          "D": "Solunum sistemine ilişkin bulguları alarak solunum sayısını, solunum tiplerini, solunum seslerini, solunum havasının kokusunu kontrol eder.\nSolunum sistemine ilişkin bulguları alarak solunum sayısını, solunum tiplerini, solunum seslerini, solunum havasının kokusunu kontrol eder.\nSolunum sistemine ilişkin bulguları alarak solunum sayısını, solunum tiplerini, solunum seslerini, solunum havasının kokusunu kontrol eder.\nSolunum sistemine ilişkin bulguları alarak solunum sayısını, solunum tiplerini, solunum seslerini, solunum havasının kokusunu kontrol eder.\nSolunum sistemine ilişkin bulguları alarak solunum sayısını, solunum tiplerini, solunum seslerini, solunum havasının kokusunu kontrol eder.\nSolunum sistemine ilişkin bulguları alarak solunum sayısını, solunum tiplerini, solunum seslerini, solunum havasının kokusunu kontrol eder.\nDolaşım sistemine ilişkin bulguları alarak kalp vurum sayısı, lenf düğümlerinin muayenesi ile hormonal bozuklukların tespitine yardım eder.\nDolaşım sistemine ilişkin bulguları alarak kalp vurum sayısı, lenf düğümlerinin muayenesi ile hormonal bozuklukların tespitine yardım eder.\nDolaşım sistemine ilişkin bulguları alarak kalp vurum sayısı, lenf düğümlerinin muayenesi ile hormonal bozuklukların tespitine yardım eder.\nDolaşım sistemine ilişkin bulguları alarak kalp vurum sayısı, lenf düğümlerinin muayenesi ile hormonal bozuklukların tespitine yardım eder.\nDolaşım sistemine ilişkin bulguları alarak kalp vurum sayısı, lenf düğümlerinin muayenesi ile hormonal bozuklukların tespitine yardım eder.\nDolaşım sistemine ilişkin bulguları alarak kalp vurum sayısı, lenf düğümlerinin muayenesi ile hormonal bozuklukların tespitine yardım eder."
         },
         {
           "theme": "Hayvanlarda Boşaltım ve Genital Sistem",
           "hours": "42",
-          "E": "Boşaltım sistemi\nDişi genital sistemi\nErkek genital sistemi",
-          "D": "Hayvan türü ve cinsiyetine göre boşaltım sistemine ait organların kontrollerini yapar.\nDişi genital sistemine ait organların kontrollerini yapar.\nErkek genital organların kontrollerini yapar."
+          "E": "Boşaltım sistemi – Boşaltım sistemini oluşturan organlar\nBoşaltım sistemi – Boşaltım sistemini oluşturan organların yapı ve görevleri\nBoşaltım sistemi – Nefronun yapısı ve fonksiyonları\nBoşaltım sistemi – Hayvan türlerine göre ürinasyon sayısı ve miktarı\nBoşaltım sistemi – Ürinasyon kontrolü yaptırılır – Ürinasyon sırasında ağrı belirtileri tarif edilir\nDişi genital sistemi – Dişi genital organların yapısı ve özellikleri\nDişi genital sistemi – Oogenezisin oluşum ve hormonal mekanizması\nDişi genital sistemi – Dişi genital organların kontrolü yaptırılır\nErkek genital sistemi",
+          "D": "Hayvan türü ve cinsiyetine göre boşaltım sistemine ait organların kontrollerini yapar.\nHayvan türü ve cinsiyetine göre boşaltım sistemine ait organların kontrollerini yapar.\nHayvan türü ve cinsiyetine göre boşaltım sistemine ait organların kontrollerini yapar.\nHayvan türü ve cinsiyetine göre boşaltım sistemine ait organların kontrollerini yapar.\nHayvan türü ve cinsiyetine göre boşaltım sistemine ait organların kontrollerini yapar.\nDişi genital sistemine ait organların kontrollerini yapar.\nDişi genital sistemine ait organların kontrollerini yapar.\nDişi genital sistemine ait organların kontrollerini yapar.\nErkek genital organların kontrollerini yapar."
         },
         {
           "theme": "Hayvanlarda Sinir Sistemi",
           "hours": "26",
-          "E": "Sinir sistemi organları\nRefleks kontrolü\nGörme ve işitme",
-          "D": "Hayvanlarda genel durum ve davranış kontrolü yapar.\nİş sağlığı ve güvenliği tedbirlerini alarak refleks kontrolü yapar.\nFarklı türdeki hayvanlar üzerinde görme ve işitme kontrolü yapar."
+          "E": "Sinir sistemi organları – Sinir sisteminin görevleri ve canlı için önemi\nSinir sistemi organları – Nöronların yapısı sinapslar ve uyarıların iletimi tarif edilir\nSinir sistemi organları – Sinir sistemi gruplandırılarak merkezi sinir sistemini oluşturan organlar\nRefleks kontrolü – Refleks ve refleks çeşitleri\nRefleks kontrolü – Çevresel sinir sistemi ve görevleri\nRefleks kontrolü – Somatik sinir sisteminin görevleri, Otonom sinir sisteminin görevleri\nGörme ve işitme – Gözün tabakalarında yer alan oluşumlar\nGörme ve işitme – Görme olayı açıklanarak hayvanlarda görme kontrolü yaptırılır – Gözün yardımcı organları\nKulak bölümlerindeki oluşumlar ve görevleri – İşitme mekanizması açıklanarak işitme kontrolü yaptırılır",
+          "D": "Hayvanlarda genel durum ve davranış kontrolü yapar.\nHayvanlarda genel durum ve davranış kontrolü yapar.\nHayvanlarda genel durum ve davranış kontrolü yapar.\nİş sağlığı ve güvenliği tedbirlerini alarak refleks kontrolü yapar.\nİş sağlığı ve güvenliği tedbirlerini alarak refleks kontrolü yapar.\nİş sağlığı ve güvenliği tedbirlerini alarak refleks kontrolü yapar.\nFarklı türdeki hayvanlar üzerinde görme ve işitme kontrolü yapar.\nFarklı türdeki hayvanlar üzerinde görme ve işitme kontrolü yapar.\nFarklı türdeki hayvanlar üzerinde görme ve işitme kontrolü yapar."
         }
       ],
       "hash": "6fa102b991fe306b4abfce9ea611f610e9fdac10e6d8581d614ee68340314b59",

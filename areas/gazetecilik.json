@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 1,
+  "version": 2,
   "area": "Gazetecilik",
   "courses": [
     {
@@ -11,30 +11,33 @@
         {
           "theme": "İletişim",
           "hours": "18",
-          "D": "Etkili iletişim becerilerini kullanabilme",
-          "E": "İletişim Süreci ve Ögeleri İletişim Türleri ve Şekilleri İletişim Engelleri Kitle İletişim Süreci Kitle İletişim Araçları",
+          "D": "Etkili iletişim becerilerini kullanabilme\nEtkili iletişim becerilerini kullanabilme\nEtkili iletişim becerilerini kullanabilme\nEtkili iletişim becerilerini kullanabilme\nEtkili iletişim becerilerini kullanabilme\nEtkili iletişim becerilerini kullanabilme\nEtkili iletişim becerilerini kullanabilme\nEtkili iletişim becerilerini kullanabilme\nEtkili iletişim becerilerini kullanabilme\nEtkili iletişim becerilerini kullanabilme\nEtkili iletişim becerilerini kullanabilme\nEtkili iletişim becerilerini kullanabilme",
+          "E": "İletişim Süreci ve Ögeleri – Kaynak\nİletişim Süreci ve Ögeleri – Alıcı\nİletişim Süreci ve Ögeleri – İleti\nİletişim Süreci ve Ögeleri – Kod / Kanal\nİletişim Süreci ve Ögeleri – Bağlam\nİletişim Süreci ve Ögeleri – Dönüt\nİletişim Süreci ve Ögeleri – Gürültü\nİletişim Türleri / İletişim Şekilleri\nİletişim Engelleri – Bireysel Engeller\nİletişim Engelleri – Çevresel Engeller\nKitle İletişim Ögeleri\nKitle İletişim Araçları",
           "steps": "Etkili iletişime uygun diyaloglar kurmak Beden dili, jest, mimik ve kılık kıyafetin kullanıldığı kısa, sözsüz iletişim uygulamaları yapmak İletişim engellerine takılmadan konuşma yapmak Kitle iletişim araçlarının yönlendirici etkisiyle ilgili sunum yapmak",
           "skills": "SDB2.1, SDB3.3",
-          "values": "D4.2"
+          "values": "D4.2",
+          "weights": "2,1,1,1,1,1,3,8,8,4,4,4"
         },
         {
           "theme": "Hitabet",
           "hours": "18",
-          "D": "Hitabet",
-          "E": "Kitle iletişim sürecini ve araçlarını açıklar. Kitle iletişim kavramı ve kitle iletişiminde iletişim ögeleri açıklanır(kaynak,mesaj,alıcı vb.). Kitle iletişim araçları ve çeşitleri açıklanır. Kitle iletişim araçlarının temel işlevleri üzerinde durulur. Kitle iletişim araçlarının kitle üzerindeki olumlu ve olumsuz yönleri sıralanır.",
+          "D": "Hitabet\nHitabet\nHitabet\nHitabet\nHitabet\nHitabet\nHitabet\nHitabet\nHitabet\nHitabet\nHitabet\nHitabet",
+          "E": "Diksiyon ve Tarihsel Gelişimi\nDiksiyon Terimleri – Ağız / Diyafram\nDiksiyon Terimleri – Durak / Ezgi\nDiksiyon Terimleri – Fonetik / Mimik\nDiksiyon Terimleri – Pes ve Tiz Ses / Ses\nDiksiyon Terimleri – Telaffuz / Tonlama\nDiksiyon Terimleri – Ulama / Ünlü Ses\nDiksiyon Terimleri – Ünsüz Ses / Vurgu\nDoğru Nefes Kullanımı / Seslerin Doğru Telaffuzu\nTelaffuz Egzersizleri / Sözcüklerin Yanlış Kullanımı\nİletişimde Beden Dili / Hitabette Beden Dili\nBeden Dili Sözlüğü / Etkili Sunum Özellikleri",
           "steps": "Seslerin her birini doğru biçimde çıkarmak Sıklıkla yanlış kullanılan sözcükleri doğru telaffuz etmek Etkili beden dili kurallarına uygun konuşmak Topluluk önünde beden dili kurallarına uygun, etkili sunum yapmak",
           "skills": "SDB1.2",
-          "values": "D3.2, D16.3"
+          "values": "D3.2, D16.3",
+          "weights": "3,2,2,1,1,1,1,3,4,4,2,2"
         },
         {
           "theme": "Planlı Yazı Yazma",
           "hours": "18",
-          "D": "Yazılı anlatımda kurallara uygun metinler oluşturabilme",
-          "E": "Yazılı Anlatımın Önemi Yazılı Anlatım Süreci Yazılı Anlatımın Kuralları Gezi Yazısı Araştırma/İnceleme Yazısı",
+          "D": "Yazılı anlatımda kurallara uygun metinler oluşturabilme\nYazılı anlatımda kurallara uygun metinler oluşturabilme\nYazılı anlatımda kurallara uygun metinler oluşturabilme\nYazılı anlatımda kurallara uygun metinler oluşturabilme\nYazılı anlatımda kurallara uygun metinler oluşturabilme\nYazılı anlatımda kurallara uygun metinler oluşturabilme\nYazılı anlatımda kurallara uygun metinler oluşturabilme\nYazılı anlatımda kurallara uygun metinler oluşturabilme\nYazılı anlatımda kurallara uygun metinler oluşturabilme\nYazılı anlatımda kurallara uygun metinler oluşturabilme\nYazılı anlatımda kurallara uygun metinler oluşturabilme\nYazılı anlatımda kurallara uygun metinler oluşturabilme",
+          "E": "Yazılı Anlatımın Önemi – Yazma Sürecinin Aşamaları / Dil ve Üslup Kullanımı\nYazım Kuralları ve Noktalama İşaretlerinin Yazılı Anlatımdaki İşlevi\nYazma Sürecini Planlama\nAnlam Bütünlüğü ve Akıcılık / Gezi Yazılarının Habercilikteki Önemi\nYayın Türüne Göre Gezi Yazıları / Araştırma / İnceleme Yazısının Önemi\nRöportajın Özellikleri / Röportajın Habercilikteki Önemi\nRöportajın Aşamaları\nMülakatın Habercilikteki Önemi / Basın Bülteninin Özellikleri\nBasın Bülteninin Habercilikteki Önemi / Basın Bülteni Yazma Teknikleri\nTemel Belge İşlemleri / Kayıt İşlemleri\nMetin Ekleme / Liste Oluşturma\nSatır Aralığı, Stiller ve Temalar / Simgeler, WordArt ve Filigran",
           "steps": "Yazılı anlatımın iletişim sürecindeki önemini açıklamak Yazma sürecini planlamak Kurallara uygun metin yazmak Farklı yayın türleri için gezi yazısı yazmak Farklı yayın türleri için araştırma/inceleme yazısı yazmak Farklı yayın türleri için röportaj ve mülakat yapmak Farklı kişi ve kurumlar için basın bülteni yazmak",
           "skills": "SDB2.1, SDB3.3",
           "values": "D16.3, D4.1",
-          "literacy": "OB1"
+          "literacy": "OB1",
+          "weights": "2,1,3,6,5,4,4,3,12,3,2,2"
         },
         {
           "theme": "Bilgisayarda Yazı Yazma",
@@ -62,19 +65,21 @@
         {
           "theme": "Gazeteciliğe Giriş",
           "hours": "35",
-          "D": "Gazeteciliğin temel yapısını yorumlaya- bilme",
-          "E": "Gazeteciliğin Tarihsel Gelişimi Gazeteciliğin Temel Kavramları Basın Yayın İşletme- ciliği",
+          "D": "Gazeteciliğin temel yapısını yorumlaya- bilme\nGazeteciliğin temel yapısını yorumlaya- bilme\nGazeteciliğin temel yapısını yorumlaya- bilme\nGazeteciliğin temel yapısını yorumlaya- bilme\nGazeteciliğin temel yapısını yorumlaya- bilme\nGazeteciliğin temel yapısını yorumlaya- bilme\nGazeteciliğin temel yapısını yorumlaya- bilme\nGazeteciliğin temel yapısını yorumlaya- bilme\nGazeteciliğin temel yapısını yorumlaya- bilme\nGazeteciliğin temel yapısını yorumlaya- bilme\nGazeteciliğin temel yapısını yorumlaya- bilme\nGazeteciliğin temel yapısını yorumlaya- bilme",
+          "E": "İlk Çağ’da Haberleşme\nOrta Çağ’da Haberleşme\nTürk Basınının Doğuşu ve Gelişimi\nKurtuluş Savaşı Dönemi Türk Basını\nCumhuriyet Dönemi Türk Basını\nTarih Boyunca Basının Toplumsal İşlevi\nGazeteciliğin Temel İlkeleri\nGazeteci ve Muhabir\nHaber Mutfağındaki Roller\nGazetecilikte Kullanılan Terimler\nBasın Yayın İşletmelerinin Kurumsal Örgütlenmesi\nBasın Yayın İşletmeciliği – İlan ve Reklam Organizasyonu / Yayın ve Dağıtım Organizasyonu",
           "steps": "Gazeteciliğin tarihsel gelişimini açıklamak Gazeteciliğin temel kavramlarını açıklamak Basın yayın işletmeciliğini açıklamak",
           "values": "D16.3",
-          "literacy": "OB1, OB2"
+          "literacy": "OB1, OB2",
+          "weights": "2,5,1,1,3,6,6,2,2,3,2,2"
         },
         {
           "theme": "Gündem Takibi",
           "hours": "35",
-          "D": "Gündem takibi yapabilme",
-          "E": "Haberin Nitelikleri Gündem Organizasyonu",
+          "D": "Gündem takibi yapabilme\nGündem takibi yapabilme\nGündem takibi yapabilme\nGündem takibi yapabilme\nGündem takibi yapabilme\nGündem takibi yapabilme\nGündem takibi yapabilme",
+          "E": "Haberin Değeri\nHaberin Nitelikleri – Haber Türleri\nGündem Toplantısı\nGündem Belirlemede Eşik Bekçilerinin Rolü\nGündem Organizasyonu – Yayın Politikası\nGündem Organizasyonu – Yayın Kimliği\nSüreli ve Süresiz Yayınlardan Gündem Oluşturma",
           "steps": "Gündemdeki olaylar içinden haber niteliği taşıyan olayları seçmek Gündem toplantısı sürecini uygulamak",
-          "literacy": "OB1, OB2"
+          "literacy": "OB1, OB2",
+          "weights": "2,6,2,1,1,1,1"
         }
       ],
       "hash": "1c0e99210351797cb747caf7db380562f94871e51cd8c8fe1c0af5d53058c60c",
@@ -94,14 +99,16 @@
         {
           "theme": "Bilgisayarda Fotoğraf İşleme",
           "hours": "72",
-          "E": "Fotoğrafta boyutlandırma ve çözünürlük işlemleri\nRenk ayarları\nDoku ayarları\nFiltreler\nSeçim ve gezinme araçları\nRötuş araçları\nBoyama araçları\nÇizme ve yazma araçları\nKatmanlar\nMaskeler ve kanallar\nKaydetme/baskıya hazırlama",
-          "D": "Fotoğrafın boyut ve çözünürlük ayarını yapar.\nBoyutlandırma ve çözünürlüğün önemi üzerinde durulur.\nFotoğrafın renk ayarını yapar.\nFotoğraf üzerinde birden fazla renk ayarı uygulaması yaptırılır.\nFotoğrafa doku uygular.\nFarklı dokular uygulanmış ürün örnekleri gösterilir.\nFotoğraf üzerinde birden fazla doku uygulaması yaptırılır.\nFotoğrafı filtreler.\nFiltrelerle oluşturulmuş ürün örnekleri gösterilir.\nFotoğraf üzerinde birden fazla filtre uygulaması yaptırılır.\nSeçim ve gezinme araçlarını kullanır.\nSeçim ve gezinme aracının önemi üzerinde durulur.\nSeçim ve gezinme aracı kullanılarak yeni görüntüler elde edilmesi sağlanır.\nRötuş araçlarını kullanır.\nRötuş araçlarıyla oluşturulmuş ürün örnekleri gösterilir.\nRötuş araçları kullanılarak fotoğraftan yeni görüntüler elde edilmesi sağlanır.\nRötuş işlemi yapılırken kırpma aracının da işlevi üzerinde durulur.\nRötuş araçları kullanılarak fotoğraftan yeni görüntüler elde edilmesi sağlanır.\nEski fotoğraflar üzerinde restorasyon uygulaması yaptırılır.\nBoyama araçlarını kullanır.\nBoyama aracıyla oluşturulmuş ürün örnekleri gösterilir.\nBoyama araçlarını kullanarak fotoğraftan yeni görüntüler elde edilmesi sağlanır.\nYeni fırça oluşturma konusuna yer verilir.\nÇizme ve yazma araçlarını kullanır.\nÇizme ve yazma araçlarıyla oluşturulmuş ürün örnekleri gösterilir.\nÇizim ve yazma araçlarını kullanarak fotoğraftan yeni görüntüler elde edilmesi sağlanır.\nKatmanlar üzerinde çalışır.\nKatmanların çalışmadaki önemi üzerinde durulur."
+          "E": "Fotoğraf Boyutlandırma ve Çözünürlük / Tuval Boyutlandırma\nBit Derinliği / Renkleri Ayarlama\nGeometrik Seçim Araçları / Hızlı Seçim Aracı\nSeçim ve Gezinme Araçları – Sihirli Değnek Aracı / Fırça Aracı\nSeçim ve Gezinme Araçları – Kurşun Kalem Aracı / Renk Değiştirme Aracı\nSeçim ve Gezinme Araçları – Karıştırıcı Fırça Aracı / Resim Geçmişe Dönme Fırçası Aracı\nSeçim ve Gezinme Araçları – Degrade Aracı / 3B Malzeme Bırakma Aracı\nSeçim ve Gezinme Araçları – Yol Çizme Araçları / Yazı Araçları\nSeçim ve Gezinme Araçları – Katmanlar Paneli / Yeni Bir Katman Oluşturma\nSeçim ve Gezinme Araçları – Katmanlarla İlgili Temel İşlemler / Katmanların Birleştirilmesi\nSeçim ve Gezinme Araçları – Maskeler / Kayıt Formatları\nSeçim ve Gezinme Araçları – Ürünün Kaydedilme Aşamasında Karşılaşılan Sorunlar",
+          "D": "Fotoğrafın boyut ve çözünürlük ayarını yapar.\nFotoğrafın renk ayarını yapar.\nFotoğrafa doku uygular.\nFotoğrafı filtreler.\nFotoğraf üzerinde birden fazla filtre uygulaması yaptırılır.\nSeçim ve gezinme aracının önemi üzerinde durulur.\nRötuş araçlarıyla oluşturulmuş ürün örnekleri gösterilir.\nRötuş işlemi yapılırken kırpma aracının da işlevi üzerinde durulur.\nEski fotoğraflar üzerinde restorasyon uygulaması yaptırılır.\nBoyama araçlarını kullanarak fotoğraftan yeni görüntüler elde edilmesi sağlanır.\nÇizme ve yazma araçlarını kullanır.\nÇizim ve yazma araçlarını kullanarak fotoğraftan yeni görüntüler elde edilmesi sağlanır.",
+          "weights": "5,17,5,13,1,1,8,16,2,8,10,10"
         },
         {
           "theme": "Afiş, İlan, Broşür Hazırlama",
           "hours": "72",
-          "E": "Afiş, İlan, Broşür Hazırlama",
-          "D": "Afiş, İlan, Broşür Hazırlama"
+          "E": "Görsel Tasarım İlkeleri\nAfişin Tanımı ve Tarihsel Gelişimi\nAfiş Tasarımının Önemi\nİlan\nİlanın Basın Yayın Kuruluşları için Önemi\nEtkili Bir İlan Tasarımı İçin Dikkat Edilmesi Gerekenler\nİlan Çeşitleri\nBroşür\nBroşür Tasarımı Yaparken Dikkat Edilmesi Gerekenler\nBroşür Çeşitleri",
+          "D": "Afiş, İlan, Broşür Hazırlama\nAfiş, İlan, Broşür Hazırlama\nAfiş, İlan, Broşür Hazırlama\nAfiş, İlan, Broşür Hazırlama\nAfiş, İlan, Broşür Hazırlama\nAfiş, İlan, Broşür Hazırlama\nAfiş, İlan, Broşür Hazırlama\nAfiş, İlan, Broşür Hazırlama\nAfiş, İlan, Broşür Hazırlama\nAfiş, İlan, Broşür Hazırlama",
+          "weights": "4,4,7,1,1,2,11,11,8,8"
         }
       ],
       "hash": "4720d512afb9e1d67517dc4612b2b01aaf34d63524de5e15d12c1af663f4b123",
@@ -121,20 +128,22 @@
         {
           "theme": "Haberde Fotoğraf Kullanımı",
           "hours": "33",
-          "E": "Haber fotoğrafçılığı 1.1. Haber Fotoğrafı\nTarihsel süreç içerisinde haber fotoğrafı\nHaber fotoğrafının nitelikleri\nHaber fotoğrafının ölçütleri\nDünya’da ve Türkiye’de önemli haber fotoğrafçıları ve fotoğrafları\nÖrneklerle haber fotoğrafları",
-          "D": "Haber fotoğrafçılığı ve haber fotoğrafı kavramlarını açıklar.\nHaber fotoğrafçılığının diğer fotoğrafçılık türlerinden farkları üzerinde durulur.\nHaber fotoğrafının diğer fotoğraf türlerinden farkları üzerinde durulur.\nHaber fotoğrafçılığının tarihsel gelişimini araştırır.\nHaber fotoğrafçılığının dünyadaki ve Türkiye’deki gelişimi örneklerle açıklanır.\nHaber fotoğrafının niteliklerini açıklar.\nÖrnek haber fotoğrafları gösterilir.\nFotoğraf örneklerinin haber fotoğrafının nitelikleri açısından değerlendirilmesi sağlanır.\nHaber fotoğrafının değerini belirleyen ölçütleri açıklar.\nKitle iletişim araçlarından örnekler gösterilerek haber ve fotoğraf arasında bağlantı kurdurulur.\nHaber fotoğrafı örnekleri incelenerek fotoğrafların belirli ölçütler açısından değerlendirilmesi sağlanır.\nDünyada ve Türkiye’de önde gelen haber fotoğrafçıları ve fotoğraflarını tanır.\nTarihi ve önemli haber fotoğrafı örnekleri gösterilir.\nDünyada ve Türkiye’de önde gelen haber fotoğrafçılarına ve fotoğraflarına yönelik araştırma yapılması sağlanır.\nÖnemli tarihi fotoğrafların hikayelerinin araştırılması sağlanır.\nHaber fotoğraflarını basındaki örnekler üzerinden inceler.\nGazetelerdeki haber fotoğrafı örnekleri gösterilir.\nİncelenen haber fotoğraflarının mesleki ve etik açıdan incelenmesi sağlanır."
+          "E": "Haber Fotoğrafçılığının Farklılıkları\nHaber Fotoğrafı\nHaber Fotoğrafçılığının Dünyadaki Gelişimi\nHaber Fotoğrafçılığının Türkiye’deki Gelişimi\nDüşünsel Bir Ürün Olması\nTarihe Tanıklık Etmesi\nİkna Etme Gücünün Olması\nAnlık Olması\nYazıyla Desteklenmesi\nHaber Fotoğrafının Değerini Belirleyen Ölçütler\nDünyanın Önemli Haber Fotoğrafçıları ve Fotoğrafları\nTürkiye’nin Önemli Haber Fotoğrafçıları ve Fotoğrafları",
+          "D": "Haber fotoğrafçılığı ve haber fotoğrafı kavramlarını açıklar.\nHaber fotoğrafçılığının diğer fotoğrafçılık türlerinden farkları üzerinde durulur.\nHaber fotoğrafçılığının tarihsel gelişimini araştırır.\nHaber fotoğrafçılığının dünyadaki ve Türkiye’deki gelişimi örneklerle açıklanır.\nÖrnek haber fotoğrafları gösterilir.\nFotoğraf örneklerinin haber fotoğrafının nitelikleri açısından değerlendirilmesi sağlanır.\nKitle iletişim araçlarından örnekler gösterilerek haber ve fotoğraf arasında bağlantı kurdurulur.\nHaber fotoğrafı örnekleri incelenerek fotoğrafların belirli ölçütler açısından değerlendirilmesi sağlanır.\nTarihi ve önemli haber fotoğrafı örnekleri gösterilir.\nDünyada ve Türkiye’de önde gelen haber fotoğrafçılarına ve fotoğraflarına yönelik araştırma yapılması sağlanır.\nHaber fotoğraflarını basındaki örnekler üzerinden inceler.\nGazetelerdeki haber fotoğrafı örnekleri gösterilir.",
+          "weights": "2,3,4,3,1,1,1,1,1,3,8,8"
         },
         {
           "theme": "Haber Fotoğrafı Çekimi",
           "hours": "57",
-          "E": "Haber fotoğrafında kompozisyonun önemi 1.1. Kompozisyon öğeleri\nHaber fotoğrafında kompozisyon oluşturma\nFotoğrafta ışık\nIşığa göre fotoğraf Çekme\nÇekim teknikleri\nFarklı tekniklerle fotoğraf çekme",
-          "D": "Haber fotoğrafında kompozisyonun önemi ve öğelerini açıklar.\nHaber fotoğrafında kompozisyonun önemi üzerinde durulur.\nFotoğrafta temel kompozisyon öğeleri açıklanır.\nFotoğrafta kompozisyon ve estetik arasında bağ kurdurulur.\nKompozisyon öğelerine uygun haber fotoğrafı çeker.\nFarklı kompozisyon öğelerine göre haber fotoğrafı çekme uygulamaları yapılması sağlanır.\nÇekilen haber fotoğraflarının haber fotoğrafçılığı açısından değerlendirilmesi sağlanır.\nFotoğraf çekiminde ışığın kullanımını açıklar.\nFotoğrafta ışığın önemi üzerinde durulur.\nFotoğrafta ışık ve estetik arasında bağlantı kurdurulur.\nParlaklık, ışığın yönü, renk, kontrast gibi konuların üzerinde durulur.\nIşığa göre haber fotoğrafı çeker.\nFotoğrafta ışığın farklı şekillerde kullanılmasıyla ilgili örnekler gösterilir.\nİç ve dış mekanda haber fotoğrafı çekimindeki farklılıklar üzerinde durulur.\nÖzellikle seminer, konferans gibi iç mekan etkinlik haberlerinde fotoğraf çekim uygulamalarının yapılması sağlanır.\nFotoğraf çekim tekniklerini açıklar.\nFarklı tekniklerle çekilmiş örnek haber fotoğraflarının incelenmesi sağlanır.\nHaber fotoğrafında farklı çekim teknikleri uygular.\nKaydırma, pozlama, alan derinliğı, ışıkla boyama, vs. gibi sık kullanılan çekim teknikleri uygulatılır.\nFarklı çekim teknikleriyle haber fotoğrafı çekilmesi sağlanır.\nHaber fotoğrafı çekimi öncesinde yapılması gereken hazırlıklar sıralanır."
+          "E": "Kompozisyon Ögeleri / Sadelik\nAltın Oran (1/3 Kuralı, Altın Noktalar, Altın Kesim) / Yön Kuralı\nGüçlü Bir İlgi Merkezi / Seçici Netlik ile Vurgu Katmak\nÇizgiler ve Diğer Grafik Ögeler / Perspektif (Derinlik)\nDoku / Kontrast\nFotoğrafta Işık – Işık Kaynakları / Işığın Özellikleri\nIşığın Hâlleri / Işık Ölçüm Modları\nIşığa Göre Fotoğraf Çekme – Poz Telafisi / İç Mekânda Yapılan Çekimler\nIşığa Göre Fotoğraf Çekme – Dış Mekânda Yapılan Çekimler / Gece Çekimleri\nPanning (Çevrinme, Kaydırma) Tekniği\nHareketli Bir Konuyu Lekeli Görüntü Hâline Getirme Tekniği\nUzun Pozlama Tekniği / Alan Derinliği Tekniği",
+          "D": "Haber fotoğrafında kompozisyonun önemi ve öğelerini açıklar.\nHaber fotoğrafında kompozisyonun önemi üzerinde durulur.\nFotoğrafta kompozisyon ve estetik arasında bağ kurdurulur.\nFarklı kompozisyon öğelerine göre haber fotoğrafı çekme uygulamaları yapılması sağlanır.\nFotoğraf çekiminde ışığın kullanımını açıklar.\nFotoğrafta ışığın önemi üzerinde durulur.\nParlaklık, ışığın yönü, renk, kontrast gibi konuların üzerinde durulur.\nFotoğrafta ışığın farklı şekillerde kullanılmasıyla ilgili örnekler gösterilir.\nÖzellikle seminer, konferans gibi iç mekan etkinlik haberlerinde fotoğraf çekim uygulamalarının yapılması sağlanır.\nFotoğraf çekim tekniklerini açıklar.\nHaber fotoğrafında farklı çekim teknikleri uygular.\nFarklı çekim teknikleriyle haber fotoğrafı çekilmesi sağlanır.",
+          "weights": "4,3,4,5,5,15,3,6,6,4,2,2"
         },
         {
           "theme": "Haber Fotoğrafı Seçimi",
           "hours": "18",
-          "E": "Fotoğrafın habere uygunluğu\nHaber fotoğrafının teknik açıdan değerlendirilmesi\nHaber fotoğrafının içeriksel açıdan değerlendirilmesi",
-          "D": "Haber fotoğrafını habere uygunluk açısından değerlendirir.\nHaber örnekleri incelenerek haber fotoğrafının haber metnine uygunluğunu üzerinde değerlendirme yapılması sağlanır.\nHaber fotoğrafını teknik açıdan değerlendirir.\nTeknik açıdan olumlu ve olumsuz haber fotoğrafı örnekleri gösterilir.\nÖrnek haber fotoğraflarının özellikle kadraj, kompozisyon, renk, ışık gibi teknik konularda değerlendirilmesi sağlanır.\nHaber fotoğrafını içeriksel açıdan değerlendirir."
+          "E": "Kadraj\nKritik An - \"O An\"\nAltın Kesim (Altın Oran)\nPozlama\nNetlik\nHaber Fotoğrafının Etik Açıdan Değerlendirilmesi\nHaber Fotoğrafının Yayın Politikası ve Yayın Kimliği Açısından\nHaber Fotoğrafının Anlamsal Çözümlemesi",
+          "D": "Haber fotoğrafını habere uygunluk açısından değerlendirir.\nHaber fotoğrafını habere uygunluk açısından değerlendirir.\nHaber örnekleri incelenerek haber fotoğrafının haber metnine uygunluğunu üzerinde değerlendirme yapılması sağlanır.\nHaber fotoğrafını teknik açıdan değerlendirir.\nTeknik açıdan olumlu ve olumsuz haber fotoğrafı örnekleri gösterilir.\nTeknik açıdan olumlu ve olumsuz haber fotoğrafı örnekleri gösterilir.\nÖrnek haber fotoğraflarının özellikle kadraj, kompozisyon, renk, ışık gibi teknik konularda değerlendirilmesi sağlanır.\nHaber fotoğrafını içeriksel açıdan değerlendirir."
         }
       ],
       "hash": "0a62ed200d24ee6de74627e55e906428d98368d2d06344e27f8ea85c46bc9cab",
@@ -154,8 +163,9 @@
         {
           "theme": "Siber Güvenliğe Giriş",
           "hours": "16",
-          "E": "Siber Güvenliğe Giriş",
-          "D": "Siber Güvenliğe Giriş"
+          "E": "Hacker\nHacker Türleri\nHacker ve Hacking Kavramları – Hacking Teknikleri\nEtik / Siber Güvenlik\nEtik ve Güvenlik – Yasal Problemler ve Telif Hakları\nEtik ve Güvenlik – Siber Tehditler ve Saldırılar\nEtik ve Güvenlik – Dijital Adli Bilişim\nAğ Güvenliğinin Önemi\nAğ Güvenlik Planı\nAğ Saldırılarını Algılama ve Önleme\nAğ Trafiğinin Kontrolü\nAğ Güvenliği Temelleri – Yetkisiz Erişimin Engellenmesi",
+          "D": "Siber Güvenliğe Giriş\nSiber Güvenliğe Giriş\nSiber Güvenliğe Giriş\nSiber Güvenliğe Giriş\nSiber Güvenliğe Giriş\nSiber Güvenliğe Giriş\nSiber Güvenliğe Giriş\nSiber Güvenliğe Giriş\nSiber Güvenliğe Giriş\nSiber Güvenliğe Giriş\nSiber Güvenliğe Giriş\nSiber Güvenliğe Giriş",
+          "weights": "1,1,4,4,2,3,2,1,1,3,1,1"
         }
       ],
       "hash": "80b3fc4fd0a3274a13c19bfafe4b2dce4dd26c9fa0f027ec9c4b103ed1fc27ab",
@@ -259,8 +269,8 @@
         {
           "theme": "Dijital Medya Yayın İçeriğini Hazırlama",
           "hours": "30",
-          "E": "İnternet Haberciliği\nHaber Sitelerinin İçerik Yönetimi\nİnternet Haberciliğinde Veri Takibi\nSosyal Medyada Haber Paylaşımı\nHaber Akışının Sürekliliği",
-          "D": "İçeriği web sayfasında yayınlar.\nYayınlanan içeriği ana sayfada yerini belirler.\nVerilere göre ana sayfada haberin konumlandırmasını takip eder.\nYayınlanan haberi sosyal medyada paylaşır.\nYayının sürdürülebilirliğini sağlar."
+          "E": "İnternet Haberciliği – İnternet haberciliğinin özellikleri\nİnternet Haberciliği – İnternet editörlerinin görevleri – İnternet editörünün haberin okunurluğuna etkisi\nHaber sitelerinin içerik yönetim sistemleri tanıtılır\nHaber web sitelerinin ana sayfalarının tasarımı – İnternet gazeteciliğine özgü haber sunum teknikleri\nİçerik yönetim sistemlerinden habere ilişkin veri toplama yöntemleri\nHabere ilişkin yorum ve tartışma bölümlerinin yönetimi\nSosyal Medyada Haber Paylaşımı\nHaber Akışının Sürekliliği",
+          "D": "İçeriği web sayfasında yayınlar.\nİçeriği web sayfasında yayınlar.\nYayınlanan içeriği ana sayfada yerini belirler.\nYayınlanan içeriği ana sayfada yerini belirler.\nVerilere göre ana sayfada haberin konumlandırmasını takip eder.\nVerilere göre ana sayfada haberin konumlandırmasını takip eder.\nYayınlanan haberi sosyal medyada paylaşır.\nYayının sürdürülebilirliğini sağlar."
         }
       ],
       "hash": "c0deaac4c9f475873912c0f8d071a96c16f4db0c22db8b24aacd0b487f868505",
@@ -278,8 +288,9 @@
         {
           "theme": "Kamera ve Ekipmanları",
           "hours": "20",
-          "E": "Kamera ve temel parçaları\nKameranın eklenebilir parçaları ve aksesuarları\nTemel kamera ayarları",
-          "D": "Kamerayı ve kameranın temel parçalarını tanır.\nKamera ile ilgili temel kavramlar açıklanır.\nKameranın çalışma prensibi gösterilir.\nKameranın temel parçaları üzerinde durulur.\nKameranın bakım ve temizliğinin yapılması sağlanır.\nKameranın eklenebilir parçaları ve aksesuarlarını tanır.\nKameranın eklenebilir parçalarının özellikleri üzerinde durulur.\nKameranın eklenebilir parçaları ve aksesuarlarının sökülüp takılması sağlanır.\nKameranın eklenebilir parçaları ve aksesuarlarının bakım ve temizliğinin yapılması sağlanır.\nFarklı ışık ve ortamlar için temel kamera ayarlarını yapar.\nTemel kamera ayarları üzerinde durulur.\nTemel kamera ayarları ile ilgili örnek videoların izlenmesi sağlanır."
+          "E": "Kamera ve Çeşitleri / Kameranın Çalışma Prensibi ve Temel Parçaları\nKameranın Bakımı ve Temizliği / Tripot\nEklenebilir Objektifler / Aydınlatma Araçları\nRenk Filtreleri / Yardımcı Aksesuar Çeşitleri\nKameranın Eklenebilir Parçaları ve Aksesuarlarının Sökülüp Takılması\nTemel Kamera Ayarları – Gün Işığında Dış Mekân Çekimi / İç Mekân Çekimi\nTemel Kamera Ayarları – Gece Dış Mekân Çekimi / Gölgeli-Yarı Gölgeli Mekânlarda Çekim\nTemel Kamera Hareketleri – Kameranın Gövdesiyle Yaptığı Hareketler\nTemel Kamera Hareketleri – Ayrıntı Çekim / Baş Çekimi\nTemel Kamera Hareketleri – Omuz Çekimi / Bel Çekimi\nTemel Kamera Hareketleri – Diz Çekimi / Boy Çekimi\nTemel Kamera Hareketleri – Genel Çekim / Çerçeveleme Türleri",
+          "D": "Kamerayı ve kameranın temel parçalarını tanır.\nKamera ile ilgili temel kavramlar açıklanır.\nKameranın çalışma prensibi gösterilir.\nKameranın temel parçaları üzerinde durulur.\nKameranın bakım ve temizliğinin yapılması sağlanır.\nKameranın eklenebilir parçaları ve aksesuarlarını tanır.\nKameranın eklenebilir parçalarının özellikleri üzerinde durulur.\nKameranın eklenebilir parçaları ve aksesuarlarının sökülüp takılması sağlanır.\nKameranın eklenebilir parçaları ve aksesuarlarının bakım ve temizliğinin yapılması sağlanır.\nFarklı ışık ve ortamlar için temel kamera ayarlarını yapar.\nTemel kamera ayarları üzerinde durulur.\nTemel kamera ayarları ile ilgili örnek videoların izlenmesi sağlanır.",
+          "weights": "19,7,5,4,9,4,9,10,3,3,2,2"
         },
         {
           "theme": "Kamera Hareketleri ve Çekim Ölçekleri",
@@ -290,20 +301,22 @@
         {
           "theme": "Haber Çekimi",
           "hours": "25",
-          "E": "Haber çekimi öncesi hazırlıklar\nHaber çekimiyapma\nHaber çekimi sonrası işlemler",
-          "D": "Haber çekimi öncesinde çekim için gerekli kamera ve ekipmanları hazırlar.\nHaber çekimi için gerekli ekipmanlar sıralanır.\nÇekim öncesi kamera ve ekipmanları ile ilgili dikkat edilmesi gereken hususlar sıralanır.\nFarklı haber türleri için farklı kamera hareket ve çekim ölçeklerinde haber çekimi yapar.\nHaber türlerine uygun kamera hareket ve çekim ölçekleri üzerinde durulur.\nHaber çekimi sırasında uyulması gereken kurallar sıralanır.\nHaber çekimi için uygun konum tespit etme üzerinde durulur.\nGörüntüyü bilgisayarda farklı formatlarda kaydeder.\nKayıt ortamları açıklanır.\nGörüntüyü bilgisayara aktarma yolları üzerinde durulur."
+          "E": "Haber Çekimi İçin Gerekli Ekipman\nHaber Çekimi Yapma – Röportaj Çekimlerinde Muhabir Kesmeleri\nHaber Çekimi Sırasında Uyulması Gereken Kurallar\nHaber Çekimi İçin Uygun Konum Tespit Etme 1912\nKayıt Ortamları\nKayıt Formatları\nGörüntüyü Bilgisayara Aktarma Yolları",
+          "D": "Haber çekimi öncesinde çekim için gerekli kamera ve ekipmanları hazırlar.\nHaber çekimi için gerekli ekipmanlar sıralanır.\nÇekim öncesi kamera ve ekipmanları ile ilgili dikkat edilmesi gereken hususlar sıralanır.\nHaber türlerine uygun kamera hareket ve çekim ölçekleri üzerinde durulur.\nHaber çekimi sırasında uyulması gereken kurallar sıralanır.\nGörüntüyü bilgisayarda farklı formatlarda kaydeder.\nKayıt ortamları açıklanır."
         },
         {
           "theme": "Video Düzenleme",
           "hours": "50",
-          "E": "Kurgunun temel kavramları\nKurguya giriş\nProgramın arayüzü (timeline)\nPencere, efekt ve filtreler\nGeçiş efektleri\nYazı (title) ekleme\nRenk ve hız düzenlemeleri",
-          "D": "Kurgunun önemini ve kurgu metodlarını açıklar.\nKurgu ile ilgili temel kavramlar açıklanır.\nKurgu ile ilgili temel donanımlar üzerinde durulur.\nYeni projede başlangıç ayarlarını yapar.\nAçılış ayarlarını yaparak yeni bir kurgu çalışmasının başlatılması sağlanır.\nProgramın arayüzüne (timeline) ses ve görüntü aktarır.\nKurgu programının arayüzleri üzerinde yapılabilecek işlemler üzerinde durulur.\nSes ve video kanallarının kullanımı gösterilir."
+          "E": "Habercilikte Kurgunun Önemi ve İşlevi\nKurgunun Temel Kavramları – Habercilikte Kullanılan Temel Kurgu Metotları\nKurguya Giriş – Kurgu Programının Açılış Ayarları\nProje Penceresi / Monitör Penceresi\nZaman Çizelgesi Penceresi\nVideo Geçişleri / Ses Geçişleri\nRenk Düzenlemeleri / Hız Ayarlamaları\nEk İşlev Paletleri – Bilgi Paleti\nEk İşlev Paletleri – Çoklu Kamera Modu / Kurgu Programına Haricî Ses Kartı Bağlama\nEk İşlev Paletleri – Haricî Kamera Kullanarak Görüntü Yakalama\nVideoyu Kaydetme – Kurgu Çalışmasını Video Dosyası Olarak Kaydetme\nVideoyu Kaydetme – Kurgu Çalışmasını Fotoğraf Dosyası Olarak Kaydetme",
+          "D": "Kurgunun önemini ve kurgu metodlarını açıklar.\nKurgunun önemini ve kurgu metodlarını açıklar.\nKurgu ile ilgili temel kavramlar açıklanır.\nKurgu ile ilgili temel donanımlar üzerinde durulur.\nKurgu ile ilgili temel donanımlar üzerinde durulur.\nYeni projede başlangıç ayarlarını yapar.\nAçılış ayarlarını yaparak yeni bir kurgu çalışmasının başlatılması sağlanır.\nAçılış ayarlarını yaparak yeni bir kurgu çalışmasının başlatılması sağlanır.\nProgramın arayüzüne (timeline) ses ve görüntü aktarır.\nKurgu programının arayüzleri üzerinde yapılabilecek işlemler üzerinde durulur.\nKurgu programının arayüzleri üzerinde yapılabilecek işlemler üzerinde durulur.\nSes ve video kanallarının kullanımı gösterilir.",
+          "weights": "1,5,11,11,8,8,16,1,4,3,1,1"
         },
         {
           "theme": "Haber Kurgusu",
           "hours": "60",
-          "E": "Habere görsel ve işitsel malzeme sağlama\nSesleri ve görüntüleri birleştirme\nGörüntüye yazı ekleme\nEfekt ve filtre ekleme\nHaberin kurgusunu yapma",
-          "D": "Farklı ortamlarda ve ölçeklerdeki görsel ve işitsel malzemeyi kurgu programına aktarır.\nKameradan veya vtr cihazından görüntü aktarımı üzerinde durulur.\nHaber değeri taşıyan görüntülerin seçimi üzerinde durulur.\nHaber metni seslendirilmesi uygulamalarının yapılması sağlanır.\nMüzik ve efekt seçimi ile ilgili uygulamaların yapılması sağlanır.\nHabere görsel malzemelerin seçimi ile ilgili uygulamaların yapılması sağlanır.\nHaber görüntüsü üzerine yerleştirilen farklı ses veya seslerin seviyesini ayarlar.\nGörüntü veya seslendirme önceliğine göre haber kurgusu üzerinde durulur.\nSeslendirme metnine göre görüntü döşenmesi örneklerle gösterilir.\nGörüntü kurgusuna göre seslendirme metni yazımı ile ilgili uygulama yapılması sağlanır.\nKurgu süresinin ayarlanması ile ilgili uygulama yapılması sağlanır.\nHaber kurgusu çeşitleri anlatılır.\nHaber kurgusu çeşitleri ile ilgili örnek videolar izletilir."
+          "E": "Görüntü veya Seslendirme Önceliğine Göre Haber Kurgusu\nKurgu Süresinin Ayarlanması\nHaber Kurgusu Çeşitleri\nGörüntüye Yazı Ekleme – Yazı Görüntüsü Oluşturma Programları\nGörüntüye Yazı Ekleme – Görüntülü Yazı Türleri\nGörüntüye Verilecek Yazılara Efekt Eklenmesi\nEfekt ve Filtre Ekleme – Grafiksel Vurgular ve Yazı Tasarımı\nHaberin Türüne Uygun Efekt ve Filtre Seçimi\nHaberin Kurgusunu Yapma – Farklı Türlerde Haber Kurgusu",
+          "D": "Farklı ortamlarda ve ölçeklerdeki görsel ve işitsel malzemeyi kurgu programına aktarır.\nKameradan veya vtr cihazından görüntü aktarımı üzerinde durulur.\nHaber değeri taşıyan görüntülerin seçimi üzerinde durulur.\nMüzik ve efekt seçimi ile ilgili uygulamaların yapılması sağlanır.\nHabere görsel malzemelerin seçimi ile ilgili uygulamaların yapılması sağlanır.\nGörüntü veya seslendirme önceliğine göre haber kurgusu üzerinde durulur.\nSeslendirme metnine göre görüntü döşenmesi örneklerle gösterilir.\nKurgu süresinin ayarlanması ile ilgili uygulama yapılması sağlanır.\nHaber kurgusu çeşitleri anlatılır.",
+          "weights": "1,1,7,1,7,5,5,4,4"
         }
       ],
       "hash": "27d76f832cd8a47a82ba798b7d2ec8f93eb53fc98918240c8157ce2092649358",
@@ -323,14 +336,14 @@
         {
           "theme": "Çekim Ekipmanlarının Hazırlanması",
           "hours": "21",
-          "E": "2.\n4.\nDiyafram Enstantane ASA/ISO Fotoğraf makinesi ayarları Beyaz dengesi (white balance)",
-          "D": "Işık koşuluna ve alan derinliğine uygun diyafram değerini ayarlar.\nDiyafram değerleri arasındaki farklar örneklerle açıklanır.\nNet alan derinliği tanımlanır ve örnekler gösterilir.\nDiyafram ile ışık miktarını ve net alan derinliğini ayarlatır, fotoğraf çektirir.\nHarekete uygun enstantane değerini seçer.\nEnstantane tanımlanır, enstantane (örtücü) değerleri arasındaki farklar sıralanır.\nHareket etkileri örneklerle açıklanır.\nÖrtücü ile poz süresini ayarlayarak hareketi donduran ve hareket izlenimi veren fotoğraflar çektirilip, doğruluğu kontrol ettirilir.\nIşık koşuluna uygun ASA / ISO değerini ayarlar.\nFotoğrafta ışığa karşı duyarlılığın önemine vurgu yapılır.\nASA/ISO değerleri arasındaki farklar sıralanarak görsel etkileri örneklerle açıklanır."
+          "E": "Fotoğraf Makinesi\nObjektif\nDeneme Çekimleri",
+          "D": "Işık koşuluna ve alan derinliğine uygun diyafram değerini ayarlar.\nDiyafram ile ışık miktarını ve net alan derinliğini ayarlatır, fotoğraf çektirir.\nÖrtücü ile poz süresini ayarlayarak hareketi donduran ve hareket izlenimi veren fotoğraflar çektirilip, doğruluğu kontrol ettirilir."
         },
         {
           "theme": "Fotoğraf Makinesinde Temel Ayarlar",
           "hours": "33",
-          "E": "Işık\nKadraj",
-          "D": "Fotoğraf çekimi için uygun ışık yönünü belirler.\nIşığa göre renk oluşumu üzerinde durulur.\nIşık kaynakları ve aydınlatma yönleri sıralanır.\nIşık kaynağı ve aydınlatma yönleri ayarlanarak farklı aydınlatma ortamlarında çekim yapması sağlanır.\nÇekilen fotoğrafların aydınlatma yönlerinin bulunması sağlanır.\nTemel kompozisyon kurallarına uygun kadraj oluşturur.\nKompozisyon öğeleri sıralanır ve açıklanır.\n1/3 kuralının önemi örneklerle açıklanır.\nYöneliş çizgileri örneklerle açıklanır.\nFotoğraflar kompozisyon kurallarına göre yorumlatılır.\nKompozisyon kurallarına uygun kadraj oluşturularak fotoğraf çekilmesi sağlanır.\nÇekilen fotoğraflar kompozisyon kuralları açısından yorumlatılır."
+          "E": "Fotoğraf Makinesi Menü Ayarları\nDiyafram\nEnstantane\nISO\nWhıte Balance",
+          "D": "Fotoğraf çekimi için uygun ışık yönünü belirler.\nIşık kaynakları ve aydınlatma yönleri sıralanır.\nÇekilen fotoğrafların aydınlatma yönlerinin bulunması sağlanır.\n1/3 kuralının önemi örneklerle açıklanır.\nFotoğraflar kompozisyon kurallarına göre yorumlatılır."
         },
         {
           "theme": "Temel Işık ve Kompozisyon",
@@ -341,8 +354,8 @@
         {
           "theme": "Temel Fotoğraf Çekimi",
           "hours": "36",
-          "E": "Temel Fotoğraf Çekimi",
-          "D": "Temel Fotoğraf Çekimi"
+          "E": "Fotoğraf Çekimi\nFotoğrafın Basılması\nMobil Fotoğraf",
+          "D": "Temel Fotoğraf Çekimi\nTemel Fotoğraf Çekimi\nTemel Fotoğraf Çekimi"
         }
       ],
       "hash": "45bed29d365bee278d9f04b4ee0226b78f357ecc8cf8aa29c8192f8d868a2b8b",
@@ -362,20 +375,23 @@
         {
           "theme": "Bilgisayarda sayfa düzenleme",
           "hours": "36",
-          "E": "Sayfa ayarları\nPencere ve paneller\nMetin düzenleme\nGörsel düzenleme\nNesne düzenleme\nSayfa Organizasyonu\nBaskıya hazırlık\nTek konulu (infografik) sayfa düzenleme",
-          "D": "Mizanpaj programında temel sayfa ayarlarını yapar.\nSayfanın görünümü ile ilgili ayarlar üzerinde durulur.\nYeni sayfa ekleme, silme ve birleştirme ayarları ile ilgili uygulama yaptırılır.\nSayfanın ekrandaki görünümü ile ilgili ayarlamalar üzerinde durulur.\nCetvel ayarları üzerinde durulur.\nKılavuz çizgileri üzerinde durulur.\nSayfanın marj ayarları üzerinde durulur.\nPencere ve panelleri kullanır.\nMizanpaj programındaki araç çubuğu üzerinde durulur.\nAraç çubukları ile ilgili uygulama yaptırılır.\nMizanpaj programı paletleri üzerinde durulur.\nMetin kutusu ve metinler üzerinde düzenlemeler yapar.\nMetin kutusu araçları üzerinde durulur.\nMetin kutusu çerçeve ayarları üzerinde durulur.\nParagraf stilleri üzerinde durulur.\nKarakter stilleri üzerinde durulur.\nMetin kutusu ve metin rengini değiştirme gösterilir.\nÖrnek metinler üzerinden metin oluşturma ve düzenleme uygulamaları yaptırılır.\nResim kutusu ve görseller üzerinde düzenlemeler yapar.\nResim kutusu araçları üzerinde durulur.\nResim kutusu çerçeve ayarları üzerinde durulur.\nResim kutusu açma ve görsel ekleme uygulamaları yaptırılır.\nNesnelerle çalışarak istenilen niteliklere uygun tablolar oluşturur.\nNesneleri döndürme ve çoğaltma işlemleri üzerinde durulur.\nNesneleri hizalama ve gruplandırma yolları gösterilir.\nNesneleri birleştirme ve dönüştürme ile ilgili örnek uygulamaların yapılması sağlanır.\nTablo oluşturma ve düzenleme ile ilgili uygulamaların yapılması sağlanır.\nHücreleri birleştirme ve bölme ile ilgili örnek uygulamaların yapılması sağlanır.\nAna sayfa (Master) kullanarak sayfa organizasyonu yapar."
+          "E": "Temel Sayfa Ayarları / Yeni Sayfa Ekleme/Silme ve Sayfa Taşıma\nSayfanın Ekrandaki Görünümü / Cetvel Ayarları\nKılavuz Çizgileri / Araçlar\nPaletler / Metin Kutusu Araçları\nMetin Kutusu Çerçeve Ayarları / Paragraf Stilleri\nKarakter Stilleri / Metin Oluşturma ve Metin Düzenleme\nGörsel Düzenleme – Resim Kutusu Araçları / Resim Kutusu Çerçeve Ayarları\nResim Kutusu Açma ve Görsel Ekleme Uygulamaları\nNesneleri Hizalama ve Gruplandırma / Tablo Oluşturma ve Düzenleme\nHücreleri Birleştirme ve Bölme / Sayfa Numaraları Ekleme\nBaskıya Hazırlık – Kayıt Formatları / Baskı Öncesi Ayarlar\nBelgenin Farklı Formatlarda Kaydedilmesi",
+          "D": "Mizanpaj programında temel sayfa ayarlarını yapar.\nYeni sayfa ekleme, silme ve birleştirme ayarları ile ilgili uygulama yaptırılır.\nCetvel ayarları üzerinde durulur.\nPencere ve panelleri kullanır.\nAraç çubukları ile ilgili uygulama yaptırılır.\nMetin kutusu araçları üzerinde durulur.\nParagraf stilleri üzerinde durulur.\nMetin kutusu ve metin rengini değiştirme gösterilir.\nResim kutusu araçları üzerinde durulur.\nResim kutusu açma ve görsel ekleme uygulamaları yaptırılır.\nNesneleri hizalama ve gruplandırma yolları gösterilir.\nTablo oluşturma ve düzenleme ile ilgili uygulamaların yapılması sağlanır.",
+          "weights": "6,1,7,5,1,6,2,3,4,4,1,1"
         },
         {
           "theme": "Gazete Mizanpajı",
           "hours": "90",
-          "E": "Mizanpaj taslağı\nMetin düzenlemeleri\nGazete sayfa ayarları\nBasılı örnekten gazete sayfası hazırlama\nUzmanlık alanlarına göre iç sayfa hazırlama\nArka sayfa hazırlama\nBirinci sayfa hazırlama\nGazete sayfa organizasyonu\ne-gazete hazırlama",
-          "D": "Elde gazete mizanpaj taslağı hazırlar.\nMizanpaj kuralları açıklanır.\nDünyadan gazete mizanpaj örnekleri gösterilir.\nÜlkemizden gazete mizanpaj örnekleri gösterilir.\nGazetecilik ilkelerine uygun haber metni düzenler.\nGazete sayfa düzeni türleri üzerinde durulur.\nBaşlıkların ve haber metninin punto ve karakter özellikleri üzerinde durulur.\nMetin düzenlemesi yaparken karşılaşılan sorunlar üzerinde durulur.\nFarklı özelliklerdeki gazeteler örneklerle gösterilir.\nHaber metni düzeltme uygulamasının yapılması sağlanır.\nİstenilen sayfa sayısı ve ebatlarda gazete çalışma sayfası açar.\nFarklı boyutlarda hazırlanmış gazete örnekleri gösterilir.\nBasılı örnekten gazete sayfası hazırlar.\nFarklı ebatlarda ve türlerde gazete örneklerinin incelenmesi sağlanır.\nFarklı uzmanlık alanları ile ilgili gazete iç sayfası hazırlar.\nFarklı uzmanlık alanları ile ilgili gazete iç sayfalarının özellikleri üzerinde durulur.\nHaber sayfası mizanpaj özellikleri üzerinde durulur.\nSpor sayfası mizanpaj özellikleri üzerinde durulur."
+          "E": "Dünyadan Gazete Mizanpaj Örneği\nÜlkemizden Gazete Mizanpaj Örneği\nMetin Düzenlemeleri – Gazete Sayfa Düzeni Türleri\nMetin Düzenlemesi Yapılırken Karşılaşılan Sorunlar\nHaber Metni Düzeltmesi\nHaber Sayfası Mizanpaj Özellikleri / Spor Sayfası Mizanpaj Özellikleri\nMagazin Sayfası Mizanpaj Özellikleri\nEkonomi Sayfası Mizanpaj Özellikleri\nGazetelerde Arka Sayfanın Önemi / Gazete Arka Sayfasının Özellikleri\nGazetelerde Birinci Sayfanın Önemi\nBirinci Sayfa Hazırlama – Kitle Gazetesinin Özellikleri / Fikir Gazetesinin Özellikleri\nTasarımı Farklı Formatlarda Kaydetme",
+          "D": "Elde gazete mizanpaj taslağı hazırlar.\nMizanpaj kuralları açıklanır.\nÜlkemizden gazete mizanpaj örnekleri gösterilir.\nGazetecilik ilkelerine uygun haber metni düzenler.\nBaşlıkların ve haber metninin punto ve karakter özellikleri üzerinde durulur.\nMetin düzenlemesi yaparken karşılaşılan sorunlar üzerinde durulur.\nHaber metni düzeltme uygulamasının yapılması sağlanır.\nİstenilen sayfa sayısı ve ebatlarda gazete çalışma sayfası açar.\nBasılı örnekten gazete sayfası hazırlar.\nFarklı ebatlarda ve türlerde gazete örneklerinin incelenmesi sağlanır.\nFarklı uzmanlık alanları ile ilgili gazete iç sayfalarının özellikleri üzerinde durulur.\nHaber sayfası mizanpaj özellikleri üzerinde durulur.",
+          "weights": "1,4,16,4,12,3,2,4,4,1,5,5"
         },
         {
           "theme": "Dergi Mizanpajı",
           "hours": "90",
-          "E": "Dergi sayfa ayarları\nBasılı örnekten dergi sayfası hazırlama\nİç sayfa hazırlama\nDergi kapağı hazırlama\nDergi arka kapağı hazırlama\nDergi sayfa organizasyonu\ne-dergi hazırlama",
-          "D": "Farklı ebatlarda ve formlarda açtığı derginin sayfa ayarlarını yapar.\nSık kullanılan dergi ebatlarına yer verilir.\nMizanpaj programında basılı örneklere benzer dergi sayfası hazırlar.\nDünyadan gazete mizanpaj örneklerinin incelenmesi sağlanır.\nÜlkemizden gazete mizanpaj örneklerinin incelenmesi sağlanır.\nSeçilen dergi türüne uygun olarak dergi iç sayfalarını hazırlar.\nFarklı türlerdeki dergilerin iç sayfa özellikleri üzerinde durulur.\nÖrnek dergi iç sayfalarının incelenmesi sağlanır."
+          "E": "Dergi Tasarımı\nDergi Sayfa Ayarları – Programı Açma ve Çalıştırma\nDergi Ebatları\nDergi Ön Kapağının Önemi\nDergi Arka Kapağının Önemi\nTasarımı Farklı Formatlarda Kaydetme\nE-Derginin Önemi\nDergi Taslağını E-Dergiye Dönüştürme",
+          "D": "Farklı ebatlarda ve formlarda açtığı derginin sayfa ayarlarını yapar.\nSık kullanılan dergi ebatlarına yer verilir.\nMizanpaj programında basılı örneklere benzer dergi sayfası hazırlar.\nDünyadan gazete mizanpaj örneklerinin incelenmesi sağlanır.\nÜlkemizden gazete mizanpaj örneklerinin incelenmesi sağlanır.\nSeçilen dergi türüne uygun olarak dergi iç sayfalarını hazırlar.\nFarklı türlerdeki dergilerin iç sayfa özellikleri üzerinde durulur.\nÖrnek dergi iç sayfalarının incelenmesi sağlanır.",
+          "weights": "1,1,14,6,5,1,2,2"
         }
       ],
       "hash": "1cc9496dd8aace15fd6309155eacd7faba1e61d78ba113c012e8acba7ef1c921",
@@ -401,8 +417,8 @@
         {
           "theme": "Haberi Yeniden Yazma",
           "hours": "48",
-          "E": "Basın bültenini habere dönüştürme\nAjans haberinden redaksiyon\nYayınlanmış haberden redaksiyon",
-          "D": "Basın bültenini habere dönüştürür.\nAjans haberini redakte eder.\nYayınlanmış haberi redakte eder."
+          "E": "Basın bülteni ile haber metinlerinin farkları\nBasın bültenlerinin yönlendirici etkisine dikkat çekilir\nBasın bültenlerini habere dönüştürme sürecinde özellikle reklam/tanıtım\nAjans haberinden redaksiyon – Haber ajansı sitelerinin incelenmesi sağlanır\nAjans haberinden redaksiyon – Ajanslardan redakteedilmiş ve kitle iletişim araçlarında yayınlanmış haber\nAjans haberinden redaksiyon – Ajans haberinden redaksiyon yöntemleri\nAjans haberinden redaksiyon – Aynı habere farklı giriş ve başlık yazma uygulamaları yaptırılır\nYayınlanmış haberden redaksiyon – Haber siteleri ve diğer kitle iletişim araçlarındaki haber örnekleri\nYayınlanmış haberden redaksiyon – Haberdeki önemli unsurların belirlenmesi sağlanır\nYayınlanmış haberden redaksiyon – Haberin içeriğini bozmadan girişini yeniden",
+          "D": "Basın bültenini habere dönüştürür.\nBasın bültenini habere dönüştürür.\nBasın bültenini habere dönüştürür.\nAjans haberini redakte eder.\nAjans haberini redakte eder.\nAjans haberini redakte eder.\nAjans haberini redakte eder.\nYayınlanmış haberi redakte eder.\nYayınlanmış haberi redakte eder.\nYayınlanmış haberi redakte eder."
         }
       ],
       "hash": "6eb0bca3f6f8549b0d793b93f1497600c2f9f28f920a7d72ebe72c0b45cd343e",
@@ -618,43 +634,6 @@
       "revision": 1
     },
     {
-      "name": "SEÇMELİ KİTLE İLETİŞİM HUKUKU 11",
-      "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf11/gazetecilik.rar",
-      "units": [
-        {
-          "theme": "Kitle İletişim Hukukunun Temelleri",
-          "hours": "10",
-          "E": "Kitle iletişim hukuku.\nKitle iletişim hukukunun temel düzenlemeleri.\nKitle iletişim faaliyetlerinin sınırlandırılması.",
-          "D": "Kitle iletişim hukukuna ilişkin kavram ve tanımları açıklar.\nKitle iletişim hukuku temelinde Anayasa, uluslararası hukuk ve yasal düzenlemeleri açıklar.\nKitle iletişim faaliyetlerinin sınırlandırılmasını açıklar."
-        },
-        {
-          "theme": "Radyo Televizyon Yayıncılığında Yasal Düzenlemeler",
-          "hours": "28",
-          "E": "Radyo ve televizyon yayıncılığı ile ilgili kanun ve yönetmelikler\nRadyo ve televizyon yayıncılığı izni ile ilgili yasal düzenlemeler\nRadyo ve televizyon yayınları ve yükümlülükleri ile ilgili yasal düzenlemeler\nRadyo Televizyon Üst Kurulu",
-          "D": "Radyo ve televizyon yayıncılığı ile ilgili kanun ve yönetmelikleri açıklar.\nRadyo ve televizyon yayıncılığı izni ile ilgili yasal düzenlemeleri açıklar.\nRadyo ve televizyon yayınları ve yükümlülükleri ile ilgili yasal düzenlemeleri açıklar.\nRadyo Televizyon Üst Kurulu’nun yapısı ve denetim görevini açıklar."
-        },
-        {
-          "theme": "Sinema ve Video ile İlgili Yasal Düzenlemeler",
-          "hours": "12",
-          "E": "Eser sahiplerinin telif hakları ile ilgili yasal düzenlemeler\nSinema filmleri ile ilgili yasal düzenlemeler",
-          "D": "Eser sahiplerinin telif hakları ile ilgili yasal düzenlemeleri açıklar.\nSinema filmleri ile ilgili yasal düzenlemeleri açıklar."
-        },
-        {
-          "theme": "İnternetle İlgili Yasal Düzenlemeler",
-          "hours": "22",
-          "E": "İnternet kullanımının ortaya çıkardığı hukuksal sorunlar ve çözüm yolları\nTürkiye'de internet hizmetini yönlendiren kuruluşlar\nİnternet ortamında hukuka aykırı eylemlerde sorumluluk\nİnternet ortamında kabahatler ve yaptırımlar\nİnternet yayınlarına erişimin engellenmesi ile ilgili yasal düzenlemeler\nİnternet ortamında kişilik haklarına saldırıda hukuksal sorumluluk",
-          "D": "İnternette işlenen suçlarla mücadele ve ceza sorumluluğunu açıklar.\nTürkiye'de internet hizmetini yönlendiren kuruluşları sıralar.\nİnternet ortamında hukuka aykırı eylemlerdeki sorumluluğu açıklar.\nİnternet ortamında kabahatler ve yaptırımları açıklar.\nİnternet yayınlarına erişimin engellenmesi ile ilgili yasal düzenlemeleri açıklar.\nİnternet ortamında kişilik haklarına saldırıda hukuksal sorumluluğu açıklar."
-        }
-      ],
-      "hash": "005d09d375111c3f673229a2522e66aea85827f668a8b6f79c6f5ff3bb6eefa7",
-      "formDate": "10.07.2025",
-      "grade": "11",
-      "schoolType": "MTAL",
-      "year": "2026-2027",
-      "revision": 1
-    },
-    {
       "name": "SEÇMELİ KLAVYE TEKNİKLERİ 11",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf11/gazetecilik.rar",
@@ -674,11 +653,48 @@
         {
           "theme": "Süreli Metin Çalışmaları",
           "hours": "57",
-          "E": "Kelime ve Cümle Çalışmaları\nKelime Sözcük Sayımı\nMetinlerle Çalışmak",
-          "D": "Metinlerde verilen kelimeleri belirlenen sürede yazmaya çalışır.\nMetinlerde verilen cümleleri belirlenen sürede yazmaya çalışır.\nSüre bitinceye kadar yazılan metnin yanlışlarını bularak puan hesaplamasını yapar."
+          "E": "Kelime ve Cümle Çalışmaları – Düzensiz kelime çalışmaları yaptırılır\nKelime ve Cümle Çalışmaları – Harften kelimeye ulaşma çalışmaları yaptırılır\nKelime ve Cümle Çalışmaları – Heceden kelimeye ulaşma çalışmaları yaptırılır\nKelime ve Cümle Çalışmaları – Kısa metinlerle çalışmalar yaptırılır\nKelime ve Cümle Çalışmaları – Öğrencilere kısa dinlenmeler yaptırılırken klavye öğrenmenin yararları ve\nKelime Sözcük Sayımı – Hukuki ve adli metinlerle çalışmalar yaptırılır\nKelime Sözcük Sayımı – Tekerleme metinleri ile süreli çalışmalar yaptırılır\nKelime Sözcük Sayımı – Atasözleri ile süreli metin çalışmaları yaptırılır – Süreli şiir çalışmaları yaptırılır\nKelime Sözcük Sayımı – Metinlerle 3 dakikalık çalışmalar yaptırılır\nKelime Sözcük Sayımı – Uzun metinlerle 5 dakikalık çalışmalar yaptırılır\nUzun metinlerle 10 dakikalık çalışmalar yaptırılır – Uzun metinlerle süresiz çalışmalar yaptırılır\nMetinlerle Çalışmak",
+          "D": "Metinlerde verilen kelimeleri belirlenen sürede yazmaya çalışır.\nMetinlerde verilen kelimeleri belirlenen sürede yazmaya çalışır.\nMetinlerde verilen kelimeleri belirlenen sürede yazmaya çalışır.\nMetinlerde verilen kelimeleri belirlenen sürede yazmaya çalışır.\nMetinlerde verilen kelimeleri belirlenen sürede yazmaya çalışır.\nMetinlerde verilen cümleleri belirlenen sürede yazmaya çalışır.\nMetinlerde verilen cümleleri belirlenen sürede yazmaya çalışır.\nMetinlerde verilen cümleleri belirlenen sürede yazmaya çalışır.\nMetinlerde verilen cümleleri belirlenen sürede yazmaya çalışır.\nMetinlerde verilen cümleleri belirlenen sürede yazmaya çalışır.\nMetinlerde verilen cümleleri belirlenen sürede yazmaya çalışır.\nSüre bitinceye kadar yazılan metnin yanlışlarını bularak puan hesaplamasını yapar."
         }
       ],
       "hash": "2d8a4a6c26bb794f43da2a023b02f34cc6c6990b0208d051d6178ad026165b57",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "SEÇMELİ KİTLE İLETİŞİM HUKUKU 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf11/gazetecilik.rar",
+      "units": [
+        {
+          "theme": "Kitle İletişim Hukukunun Temelleri",
+          "hours": "10",
+          "E": "Kitle iletişim hukuku.\nKitle iletişim hukukunun temel düzenlemeleri.\nKitle iletişim faaliyetlerinin sınırlandırılması.",
+          "D": "Kitle iletişim hukukuna ilişkin kavram ve tanımları açıklar.\nKitle iletişim hukuku temelinde Anayasa, uluslararası hukuk ve yasal düzenlemeleri açıklar.\nKitle iletişim faaliyetlerinin sınırlandırılmasını açıklar."
+        },
+        {
+          "theme": "Radyo Televizyon Yayıncılığında Yasal Düzenlemeler",
+          "hours": "28",
+          "E": "Radyo ve Televizyonların Kuruluş ve Yayın Hizmetleri Hakkında Kanunu\nRadyo ve televizyon yayınlarının esas ve usulleri hakkında yönetmeliği\nRadyo ve televizyon yayıncılığı izni verme yetkisinin açıklanmasını sağlar\nRadyo ve televizyonların kuruluşları ve yapılanmalarının açıklanmasını sağlar\nRadyo ve televizyon yayınları hakkında kanunda düzenlenen yükümlülüklerin\nRadyo ve televizyon yayınlarının esas ve usulleri hakkında yönetmelikte – Tütün Ürünlerinin Zararlarının Önlenmesi Ve\nRadyo Televizyon Üst Kurulu",
+          "D": "Radyo ve televizyon yayıncılığı ile ilgili kanun ve yönetmelikleri açıklar.\nRadyo ve televizyon yayıncılığı ile ilgili kanun ve yönetmelikleri açıklar.\nRadyo ve televizyon yayıncılığı izni ile ilgili yasal düzenlemeleri açıklar.\nRadyo ve televizyon yayıncılığı izni ile ilgili yasal düzenlemeleri açıklar.\nRadyo ve televizyon yayınları ve yükümlülükleri ile ilgili yasal düzenlemeleri açıklar.\nRadyo ve televizyon yayınları ve yükümlülükleri ile ilgili yasal düzenlemeleri açıklar.\nRadyo Televizyon Üst Kurulu’nun yapısı ve denetim görevini açıklar."
+        },
+        {
+          "theme": "Sinema ve Video ile İlgili Yasal Düzenlemeler",
+          "hours": "12",
+          "E": "Eser sahiplerinin telif hakları ile ilgili yasal düzenlemeler\nSayılı Sinema Filmlerinin Değerlendirilmesi ve Sınıflandırılması ile\nYeni sinema kanunuyla getirilen değişikliklerin açıklanmasını sağlar",
+          "D": "Eser sahiplerinin telif hakları ile ilgili yasal düzenlemeleri açıklar.\nSinema filmleri ile ilgili yasal düzenlemeleri açıklar.\nSinema filmleri ile ilgili yasal düzenlemeleri açıklar."
+        },
+        {
+          "theme": "İnternetle İlgili Yasal Düzenlemeler",
+          "hours": "22",
+          "E": "İnternet kullanımının ortaya çıkardığı hukuksal sorunlar ve çözüm yolları\nTürkiye'de internet hizmetini yönlendiren kuruluşlar\nİnternet ortamında hukuka aykırı eylemlerde sorumluluk\nİnternet ortamında kabahatler ve yaptırımlar\nİnternet yayınlarına erişimin engellenmesi ile ilgili yasal düzenlemeler\nİnternet ortamında kişilik haklarına saldırıda hukuksal sorumluluk",
+          "D": "İnternette işlenen suçlarla mücadele ve ceza sorumluluğunu açıklar.\nTürkiye'de internet hizmetini yönlendiren kuruluşları sıralar.\nİnternet ortamında hukuka aykırı eylemlerdeki sorumluluğu açıklar.\nİnternet ortamında kabahatler ve yaptırımları açıklar.\nİnternet yayınlarına erişimin engellenmesi ile ilgili yasal düzenlemeleri açıklar.\nİnternet ortamında kişilik haklarına saldırıda hukuksal sorumluluğu açıklar."
+        }
+      ],
+      "hash": "005d09d375111c3f673229a2522e66aea85827f668a8b6f79c6f5ff3bb6eefa7",
       "formDate": "10.07.2025",
       "grade": "11",
       "schoolType": "MTAL",

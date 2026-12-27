@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 1,
+  "version": 2,
   "area": "Konaklama ve Seyahat Hizmetleri",
   "courses": [
     {
@@ -11,26 +11,30 @@
         {
           "theme": "Turizmle İlgili Temel Unsurlar",
           "hours": "36",
-          "D": "Turizmle ilgili temel unsurları açıklayabilme",
-          "E": "Turizmle İlgili Temel Kavramlar Turizmin Tarihsel Gelişimi İnsanları Turizm Hareketlerine Yönelten Sebepler Turizm Çeşitleri Turizm Hareketlerinin Etkileri"
+          "D": "Turizmle ilgili temel unsurları açıklayabilme\nTurizmle ilgili temel unsurları açıklayabilme\nTurizmle ilgili temel unsurları açıklayabilme\nTurizmle ilgili temel unsurları açıklayabilme\nTurizmle ilgili temel unsurları açıklayabilme\nTurizmle ilgili temel unsurları açıklayabilme",
+          "E": "Katılanların Amacına Göre Alternatif Turizm Çeşitleri\nKatılanların Gelir Düzeyine Göre Turizm Çeşitleri\nKatılanların Yaşına Göre Turizm Çeşitleri\nKatılan Kişi Sayısına Göre Turizm Çeşitleri\nTurizmin Türkiye Ekonomisine Etkileri\nTurizmin Dünya Ekonomisine Etkileri",
+          "weights": "2,2,1,3,2,2"
         },
         {
           "theme": "Turizm Endüstrisi",
           "hours": "36",
-          "D": "Turizm endüstrisini açıklayabilme",
-          "E": "Turizm Endüstrisinde Yer Alan İşletmeler Turizm Endüstrisindeki Yeni Yaklaşımlar"
+          "D": "Turizm endüstrisini açıklayabilme\nTurizm endüstrisini açıklayabilme\nTurizm endüstrisini açıklayabilme\nTurizm endüstrisini açıklayabilme\nTurizm endüstrisini açıklayabilme\nTurizm endüstrisini açıklayabilme",
+          "E": "Turizm Endüstrisinde Yer Alan İşletmelerin Birbiriyle Olan İlişkileri\nTurizm Endüstrisini Diğer Endüstrilerden Ayıran Özellikler\nSürdürülebilir Turizm ve Ekoturizm\nSanal Müzeler\nDijital Turizm\nUzay Turizmi",
+          "weights": "3,2,2,2,2,2"
         },
         {
           "theme": "Türkiye’nin Turistik Merkezleri",
           "hours": "36",
-          "D": "Türkiye’nin turistik merkezlerini tanıtabilme",
-          "E": "Türkiye Coğrafyasının Temel Özellikleri Türkiye’nin Kıyı Kesimlerindeki Turistik Değerleri Türkiye’nin İç Kesimlerindeki Turistik Değerleri"
+          "D": "Türkiye’nin turistik merkezlerini tanıtabilme\nTürkiye’nin turistik merkezlerini tanıtabilme\nTürkiye’nin turistik merkezlerini tanıtabilme\nTürkiye’nin turistik merkezlerini tanıtabilme\nTürkiye’nin turistik merkezlerini tanıtabilme\nTürkiye’nin turistik merkezlerini tanıtabilme\nTürkiye’nin turistik merkezlerini tanıtabilme\nTürkiye’nin turistik merkezlerini tanıtabilme\nTürkiye’nin turistik merkezlerini tanıtabilme",
+          "E": "Türkiye’nin Dünya Üzerindeki Yeri ve Önemi\nTürkiye’nin Komşuları\nAkdeniz’deki Turistik Değerler\nEge’deki Turistik Değerler\nMarmara’daki Turistik Değerler\nKaradeniz’deki Turistik Değerler\nİç Anadolu’daki Turistik Değerler\nDoğu Anadolu’daki Turistik Değerler\nGüneydoğu Anadolu’daki Turistik Değerler",
+          "weights": "2,2,6,7,9,10,9,7,7"
         },
         {
           "theme": "Turizmle İlgili Çevre Dostu Uygulamalar",
           "hours": "36",
-          "D": "Turizmle ilgili çevre dostu uygulamaları yapabilme",
-          "E": "Atık Yönetimi Su Yönetimi Enerji Yönetimi Çevre Dostu ile İlgili Diğer Uygulamalar"
+          "D": "Turizmle ilgili çevre dostu uygulamaları yapabilme\nTurizmle ilgili çevre dostu uygulamaları yapabilme\nTurizmle ilgili çevre dostu uygulamaları yapabilme\nTurizmle ilgili çevre dostu uygulamaları yapabilme\nTurizmle ilgili çevre dostu uygulamaları yapabilme\nTurizmle ilgili çevre dostu uygulamaları yapabilme\nTurizmle ilgili çevre dostu uygulamaları yapabilme\nTurizmle ilgili çevre dostu uygulamaları yapabilme\nTurizmle ilgili çevre dostu uygulamaları yapabilme\nTurizmle ilgili çevre dostu uygulamaları yapabilme",
+          "E": "Atık Önleme ve Azaltma\nAtık Ayrıştırma\nAtıkların Yeniden Kullanımı ve Geri Dönüşümü\nSuyun Tasarruflu Kullanımı ve Su Tasarrufuna Yönelik Uygulamalar\nSuyun Verimli Kullanımı\nEnerji Tasarrufu\nEnerji Verimliliği\nEnerji Tasarrufuna Yönelik Uygulamalar\nÇevre Dostu Ürün Kullanımı\nÇevre Dostu Hizmet Uygulamaları",
+          "weights": "7,2,4,2,8,2,1,3,1,1"
         }
       ],
       "hash": "38ec9ca80e2893ea03178ebe9bb2701f4937da7d231c663662ce7937aa384bc0",
@@ -50,59 +54,65 @@
         {
           "theme": "Kişisel Hijyen Kuralları",
           "hours": "36",
-          "D": "Kişisel hijyen kurallarını uygulayabilme",
-          "E": "Kişisel Hijyen İş Kıyafeti Vücut Mekaniklerine Göre Hareket Etme",
+          "D": "Kişisel hijyen kurallarını uygulayabilme\nKişisel hijyen kurallarını uygulayabilme\nKişisel hijyen kurallarını uygulayabilme\nKişisel hijyen kurallarını uygulayabilme\nKişisel hijyen kurallarını uygulayabilme\nKişisel hijyen kurallarını uygulayabilme\nKişisel hijyen kurallarını uygulayabilme\nKişisel hijyen kurallarını uygulayabilme\nKişisel hijyen kurallarını uygulayabilme\nKişisel hijyen kurallarını uygulayabilme\nKişisel hijyen kurallarını uygulayabilme\nKişisel hijyen kurallarını uygulayabilme",
+          "E": "Kişisel Hijyenin Önemi\nKonuklar Üzerinde Kişisel Hijyenin Etkisi\nKişisel Hijyen – Vücut Temizliği\nKişisel Hijyen – El ve Ayak Bakımı\nKişisel Hijyen – Ağız ve Diş Bakımı\nKişisel Hijyen – Saç Bakımı / Cilt Bakımı\nKişisel Hijyen – Beslenme ve Sağlıklı Yaşam Kuralları\nİş Kıyafetlerinin Özellikleri\nİş Kıyafetlerinin Bakımı ve Temizliği\nDoğru Teknikle Eklem ve Kasların Kullanımı\nDoğru Şekilde Ayakta Durma ve Oturma Teknikleri\nDoğru Taşıma ve Ağırlık Kaldırma Teknikleri / Sırt ve Bel Egzersizleri",
           "steps": "Kişisel bakım yapmakla ilgili sınıf içi tartışmalar yapmak İş kıyafeti giymenin önemi ile ilgili görsel materyal hazırlamak Vücut mekaniklerine göre hareket etmekle ilgili görsel materyal ve uygulamalar yapmak",
           "skills": "SDB1.1",
           "values": "D13.4",
-          "literacy": "OB1, OB2, OB4"
+          "literacy": "OB1, OB2, OB4",
+          "weights": "1,1,3,4,2,7,4,2,4,2,2,2"
         },
         {
           "theme": "İletişim Teknikleri",
           "hours": "36",
-          "D": "İletişim tekniklerini kullanabilme",
-          "E": "İletişim Teknikleri İletişimde Beden Dili Toplum İçinde Uyulması Gereken Nezaket ve Görgü Kuralları",
+          "D": "İletişim tekniklerini kullanabilme\nİletişim tekniklerini kullanabilme\nİletişim tekniklerini kullanabilme\nİletişim tekniklerini kullanabilme\nİletişim tekniklerini kullanabilme\nİletişim tekniklerini kullanabilme\nİletişim tekniklerini kullanabilme\nİletişim tekniklerini kullanabilme\nİletişim tekniklerini kullanabilme",
+          "E": "İletişim Kurarken Dikkat Edilmesi Gereken Hususlar\nİletişimde Sık Yapılan Hatalar\nİletişim Kurallarını Doğru Kullanmanın İletişim Üzerindeki Olumlu Etkileri\nİletişimde Beden Dilinin Anlamları\nİletişimde Beden Dilini Doğru Kullanmanın İletişim Üzerindeki Önemi\nSelamlaşma, Tanışma ve Tanıştırma\nEl Sıkma\nTelefonla Konuşma\nİnternet Ortamında Uyulması Gereken Sosyal Davranış Kuralları (Netiket)",
           "steps": "Doğru iletişim tekniklerini kullanmakla ilgili uygulamalar yapmak Beden dilini doğru kullanmakla ilgili uygulamalar yapmak Nezaket ve görgü kurallarına göre davranmakla ilgili uygulamalar yapmak",
           "skills": "SDB1.1, SDB2.1",
           "values": "D14.3, D14.1",
-          "literacy": "OB4"
+          "literacy": "OB4",
+          "weights": "2,3,5,4,4,2,2,3,3"
         },
         {
           "theme": "Temel Konaklama Hizmetleri",
           "hours": "36",
-          "D": "Temel konaklama hizmetlerini yürütebilme",
-          "E": "Konaklama İşletmelerinde Organizasyon Yapısı Ön Büro Hizmetleri Kat Hizmetleri Etkinlik Hizmetleri İş Planı",
+          "D": "Temel konaklama hizmetlerini yürütebilme\nTemel konaklama hizmetlerini yürütebilme\nTemel konaklama hizmetlerini yürütebilme\nTemel konaklama hizmetlerini yürütebilme\nTemel konaklama hizmetlerini yürütebilme\nTemel konaklama hizmetlerini yürütebilme\nTemel konaklama hizmetlerini yürütebilme\nTemel konaklama hizmetlerini yürütebilme\nTemel konaklama hizmetlerini yürütebilme\nTemel konaklama hizmetlerini yürütebilme\nTemel konaklama hizmetlerini yürütebilme\nTemel konaklama hizmetlerini yürütebilme",
+          "E": "Ön Büro Departmanı / Kat Hizmetleri Departmanı\nYiyecek İçecek Departmanı / Etkinlik Hizmetleri Departmanı\nMuhasebe Departmanı / Destek Departmanları\nÖn Büro Hizmetleri Organizasyon Şeması\nÖn Büro Personelinin Genel Özellikleri ve Görevleri\nÖn Büro ile Diğer Departmanlar Arası İş Birliği\nKat Hizmetleri Bölümünün Birimleri ve Görevleri\nKat Hizmetleri Departmanında Kullanılan Donanım ve Formlar\nKat Hizmetleri Personelinin Uyması Gereken Genel Kurallar\nEtkinlik Hizmetleri Bölümünün Birimleri ve Görevleri\nEtkinlik Hizmetlerinde Kullanılan Donanım ve Formlar\nÖn Büro Departmanında İş Planı / Etkinlik Hizmetlerinde İş Planı",
           "steps": "Konaklama işletmelerinde organizasyon yapısını gösteren görsel materyal hazırlamak Ön büro hizmetlerini yürütmekle ilgili araştırma yaparak sunum yapmak Kat hizmetlerini yürütmekle ilgili araştırmalar yaparak görsel materyal hazırlamak Etkinlik hizmetlerini yürütmekle ilgili araştırmalar yaparak görsel materyal hazırlamak Bölümlere göre iş planı yapmakla ilgili araştırmalar yaparak görsel materyal hazırlamak",
           "skills": "SDB2.1",
           "values": "D8.1, D8.2, D16.3, D17.2, D17.3",
-          "literacy": "OB1, OB2, OB4"
+          "literacy": "OB1, OB2, OB4",
+          "weights": "2,2,5,2,10,6,5,7,7,4,3,3"
         },
         {
           "theme": "Seyahat Acenteliği Hizmetleri",
           "hours": "36",
-          "D": "Seyahat acenteliği hizmetlerini açıklayabilme",
-          "E": "Seyahat Acentelerinin Organizasyon Yapısı Seyahat Acentelerinin Operasyonel Süreçleri Seyahat Acenteliğinin Hukuki Çerçevesi Seyahat Acentelerinin İş Birliği Yaptığı Kurum/ Kuruluşlar",
+          "D": "Seyahat acenteliği hizmetlerini açıklayabilme\nSeyahat acenteliği hizmetlerini açıklayabilme\nSeyahat acenteliği hizmetlerini açıklayabilme\nSeyahat acenteliği hizmetlerini açıklayabilme\nSeyahat acenteliği hizmetlerini açıklayabilme\nSeyahat acenteliği hizmetlerini açıklayabilme\nSeyahat acenteliği hizmetlerini açıklayabilme\nSeyahat acenteliği hizmetlerini açıklayabilme\nSeyahat acenteliği hizmetlerini açıklayabilme\nSeyahat acenteliği hizmetlerini açıklayabilme\nSeyahat acenteliği hizmetlerini açıklayabilme",
+          "E": "Seyahat Acentelerinin Bölümleri Arasındaki İş Birliği\nSeyahat Acentelerinde Çalışan Personelin Görev ve Sorumlulukları\nSeyahat Acentelerinin Yasal, Yapısal ve Fonksiyonel Olarak Sınıflandırılması\nSeyahat Acentelerinde Kullanılan Terim ve Kavramlar\nTur Operatörleri İle Seyahat Acenteleri Arasındaki Farklar\nTürsab\nSeyahat Acentelerinin Tabi Olduğu Diğer Yasalar\nSeyahat Acentelerinin Hizmet Satın Aldığı İşletmeler\nSeyahat Acentesi İle İlişkisi Olan Kurum ve Kuruluşlar\nSeyahat Formaliteleri – Vize ve Pasaport İşlemleri\nZorunlu Seyahat Sigortası",
           "steps": "Seyahat acentelerinin işlemlerini yürütmekle ilgili araştırmalar yaparak görsel materyal hazırlamak ve uygulamalar yapmak Seyahat acentelerinin iş birliğinde bulunduğu kurum/ kuruluşlarla ilişkilerini açıklamakla ilgili araştırmalar yaparak görsel materyal hazırlamak ve uygulamalar yapmak Seyahat formalitelerini açıklamakla ilgili araştırmalar yaparak görsel materyal hazırlamak ve uygulamalar yapmak",
           "values": "D6.2, D8.2, D17.2",
-          "literacy": "OB1, OB2, OB4"
+          "literacy": "OB1, OB2, OB4",
+          "weights": "2,2,3,1,2,1,2,2,3,5,5"
         },
         {
           "theme": "Konuk İlişkileri",
           "hours": "36",
-          "D": "Konuk ilişkilerini yürütebilme",
-          "E": "Konuk Tipleri Olağan Dışı Durumlar ve Olaylara Göre Hareket Etme",
+          "D": "Konuk ilişkilerini yürütebilme\nKonuk ilişkilerini yürütebilme\nKonuk ilişkilerini yürütebilme\nKonuk ilişkilerini yürütebilme\nKonuk ilişkilerini yürütebilme\nKonuk ilişkilerini yürütebilme\nKonuk ilişkilerini yürütebilme\nKonuk ilişkilerini yürütebilme",
+          "E": "Seyahat Amacına Göre Konuklar\nÖzel İlgi Gerektiren Konuk Grupları\nKonuk Tipleri – Karakter ve Davranış Biçimlerine Göre Tipler\nKonuk Memnuniyeti Sağlama\nKonuk Tipleri – Konuğun Sorunlarına Çözüm Bulma\nKonaklama Tesisinin ve Konuğun Güvenliği İçin Alınan Tedbirler\nOlağan Dışı Olaylar ve Durumlara Karşı Uygulanacak Prosedürler\nMüdahale Edilmesi Mümkün Olmayan Durumlarda Konuğa Yardımcı Olma",
           "steps": "Konuk tiplerine göre davranmakla ilgili uygulamalar yapmak Olağan dışı durumlar ve olaylara göre davranmakla ilgili araştırmalar yaparak görsel materyal hazırlamak ve uygulamalar yapmak",
-          "values": "D16.2, D15.5"
+          "values": "D16.2, D15.5",
+          "weights": "1,1,3,2,2,3,8,8"
         },
         {
           "theme": "Astlarla İlgili Çalışmalar",
           "hours": "36",
-          "D": "Astlarla ilgili çalışmalar yapabilme",
-          "E": "Yönetsel Sorumlulukları Personelin Moral ve Motivasyonu Denetim İşlemleri",
+          "D": "Astlarla ilgili çalışmalar yapabilme\nAstlarla ilgili çalışmalar yapabilme\nAstlarla ilgili çalışmalar yapabilme\nAstlarla ilgili çalışmalar yapabilme\nAstlarla ilgili çalışmalar yapabilme",
+          "E": "Yönetsel Konularla İlgili Toplantılar Düzenleme\nYönetsel Sorumluluklar – Raporlama ve Dosyalama\nDenetim İşlemleri – Personelin Vardiya İşlemleri\nDenetim İşlemleri – Personelin Geliş Gidiş Kontrol İşlemleri\nDenetim İşlemleri – Personelin Performans Çalışma Raporu",
           "steps": "Örnek senaryolarla ast ve üstlerin birbirine karşı olumlu ve olumsuz davranış biçimleriyle ilgili uygulamalar yapmak Personelin moral ve motivasyonu sağlamakla ilgili araştırmalar yaparak görsel materyal hazırlamak Denetim işlemlerini yapmakla ilgili araştırmalar yaparak görsel materyal hazırlamak",
           "skills": "SDB1.1, SDB2.1, SDB1.2, SDB2.2",
           "values": "D6.2, D6.1, D16.3, D12.2",
-          "literacy": "OB2, OB4"
+          "literacy": "OB2, OB4",
+          "weights": "2,5,1,2,2"
         }
       ],
       "hash": "b3781567a1c986e1cefe7342c63986edb219fee402605d19ce815a6672719a5e",

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 1,
+  "version": 2,
   "area": "Bilişim Teknolojileri",
   "courses": [
     {
@@ -156,11 +156,12 @@
         {
           "theme": "Veri Yönetimi ve Kalıcı Program Yapıları",
           "hours": "24",
-          "D": "Gelişmiş veri yapılarını ve dosya sistemlerini kullanarak verileri organize edebilme",
-          "E": "Gelişmiş Veri Yapıları (Dictionary) Dosya İşlemleri (I/O) Veri Formatları ve Denetim",
+          "D": "Gelişmiş veri yapılarını ve dosya sistemlerini kullanarak verileri organize edebilme\nGelişmiş veri yapılarını ve dosya sistemlerini kullanarak verileri organize edebilme\nGelişmiş veri yapılarını ve dosya sistemlerini kullanarak verileri organize edebilme\nGelişmiş veri yapılarını ve dosya sistemlerini kullanarak verileri organize edebilme\nGelişmiş veri yapılarını ve dosya sistemlerini kullanarak verileri organize edebilme\nGelişmiş veri yapılarını ve dosya sistemlerini kullanarak verileri organize edebilme",
+          "E": "Dosya Yolu (Path) Yönetimi: Mutlak ve Göreceli Yollar\nwith open() Bağlam Yöneticisi\nDosyadan Veri Okuma Yöntemleri\nVeri Formatları ve Denetim – Kod Editörü ile Yerel Sürüm Kontrolü (Git) ve GitHub Entegrasyonu\nVeri Bütünlüğü ve Sürüm Kontrolü: .gitignore Yapılandırması\nYapay Zekâ ve Veri Formatı Denetimi",
           "steps": "Kullanıcı tercihlerini (tema, dil, ad) tutan iç içe geçmiş bir Profil Sözlüğü (dict) kurgulamak. Profil verilerini program kapandığında kaybolmaması için JSON dosyasına yazma ve okumak. YZ yardımıyla karmaşık veri setlerini JSON formatına dönüştürme ve .gitignore yapılandırmak.",
           "values": "D3.2, D16.3",
-          "literacy": "OB7, OB2"
+          "literacy": "OB7, OB2",
+          "weights": "1,1,7,4,1,1"
         },
         {
           "theme": "Dayanıklılık, Etik ve Sunum",
@@ -190,68 +191,79 @@
         {
           "theme": "Ağlara Giriş",
           "hours": "10",
-          "E": "Ağlara Giriş",
-          "D": "Ağlara Giriş"
+          "E": "Ağ İletişimi\nAğ Çeşitleri",
+          "D": "Ağlara Giriş\nAğlara Giriş",
+          "weights": "2,2"
         },
         {
           "theme": "Yerel Ağ Sistemleri",
           "hours": "20",
-          "E": "Yerel Ağ Sistemleri",
-          "D": "Yerel Ağ Sistemleri"
+          "E": "Bakır Kablo Kullanılarak Ağ Kablosu Hazırlama\nAğ Kablosu Hazırlama – Kablo Test Cihazının Kullanılması\nLAN Ağında Kullanılan Ağ Cihazları\nLAN Cihazlarının Ağdaki Görevleri\nDağıtıcılar (Hub)\nAğ Kablosu Hazırlama – Anahtarlar (Switch)\nAğ Kablosu Hazırlama – Yönlendiriciler (Router)\nAğ Kablosu Hazırlama – Kablosuz Erişim Noktaları (Access Point)\nAğ Kablosu Hazırlama – Modem\nAğ Çeşidine Göre Ağ Cihazı Seçme",
+          "D": "Yerel Ağ Sistemleri\nYerel Ağ Sistemleri\nYerel Ağ Sistemleri\nYerel Ağ Sistemleri\nYerel Ağ Sistemleri\nYerel Ağ Sistemleri\nYerel Ağ Sistemleri\nYerel Ağ Sistemleri\nYerel Ağ Sistemleri\nYerel Ağ Sistemleri",
+          "weights": "4,2,2,2,1,2,1,1,1,1"
         },
         {
           "theme": "Ağ Hizmetleri",
           "hours": "20",
-          "E": "Ağ Hizmetleri",
-          "D": "Ağ Hizmetleri"
+          "E": "İstemci / Sunucu İlişkisi\nTCP Protokolü\nUDP Protokolü\nTaşıma Katmanında Kullanılan Port Numaraları\nKomut İstemci Kullanarak Port İzleme\nİletim Denetimi Protokolü / Internet Protokolü (TCP/IP) Modeli\nDoğru Ağ Protokolünü Seçme ve Kullanma",
+          "D": "Ağ Hizmetleri\nAğ Hizmetleri\nAğ Hizmetleri\nAğ Hizmetleri\nAğ Hizmetleri\nAğ Hizmetleri\nAğ Hizmetleri",
+          "weights": "2,1,1,1,15,1,1"
         },
         {
           "theme": "Ağ Adresleme",
           "hours": "30",
-          "E": "Ağ Adresleme",
-          "D": "Ağ Adresleme"
+          "E": "IPv4 Adres Yapısı\nAlt Ağ Maskesi\nIP Adresi Atama Türleri\nDHCP ile IP Adresi Atama\nAtanmış IP Bilgilerini Öğrenme\nIP Adresi Atama Türü Seçme\nCihazlara Elle IP Adresi Atama",
+          "D": "Ağ Adresleme\nAğ Adresleme\nAğ Adresleme\nAğ Adresleme\nAğ Adresleme\nAğ Adresleme\nAğ Adresleme",
+          "weights": "9,1,1,2,1,1,1"
         },
         {
           "theme": "Alt Ağlar",
           "hours": "50",
-          "E": "Alt Ağlar",
-          "D": "Alt Ağlar"
+          "E": "Alt Ağ\nAlt Ağ Oluşturma\nAlt Ağ Maskesi Hesaplama\nDeğişken Uzunluklu Alt Ağ Maskesi [VLSM (Variable Lenght Subnet Mask)]",
+          "D": "Alt Ağlar\nAlt Ağlar\nAlt Ağlar\nAlt Ağlar",
+          "weights": "1,2,2,2"
         },
         {
           "theme": "Anahtarlar",
           "hours": "40",
-          "E": "Anahtarlar",
-          "D": "Anahtarlar"
+          "E": "Anahtarlar\nAnahtarların Kablo Bağlantıları\nEthernet Çerçeve Yapısı\nAnahtarların Kullanım Yerleri\nAnahtar İşletim Sistemi\nAnahtar Arayüz Yapılandırma\nSwitch Virtual Interface (SVI) Yapılandırması\nTelnet, SSH ve Console Yapılandırma\nPort Hızı ve Duplexmodu Yapılandırma\nDHCP Yapılandırma\nYapılandırmayı Kaydetme ve Geri Yükleme",
+          "D": "Anahtarlar\nAnahtarlar\nAnahtarlar\nAnahtarlar\nAnahtarlar\nAnahtarlar\nAnahtarlar\nAnahtarlar\nAnahtarlar\nAnahtarlar\nAnahtarlar",
+          "weights": "1,1,4,4,5,7,7,5,1,2,2"
         },
         {
           "theme": "Sanal Yerel Alan Ağları (VLAN)",
           "hours": "50",
-          "E": "Sanal Yerel Alan Ağları (VLAN)",
-          "D": "Sanal Yerel Alan Ağları (VLAN)"
+          "E": "VLAN (Virtual Local Area Network – Sanal Yerel Alan Ağı)\nVLAN Avantajları\nVLAN Türleri\nAnahtarlama Cihazı Arayüz (PORT) VLAN Durumları\nVlan Oluşturma – Anahtar Cihazlarda Arayüz Dinamik Durum Güncellemesi\nYönetim VLAN’ları ve VLAN Arayüzleri\nVTP [VLAN Trunking Protocol (Sanal Yerel Ağ Aktarım Protokolü)]\nVLAN Veri Tabanını Silme\nVlan’lar Arası Yönlendirme – Yönlendirme\nVlan’lar Arası Yönlendirme – Yönlendirici Cihazda Farklı Fiziksel Arayüzler ile VLAN Yönlendirme\nTrunk ile VLAN’lar Arası Yönlendirme",
+          "D": "Sanal Yerel Alan Ağları (VLAN)\nSanal Yerel Alan Ağları (VLAN)\nSanal Yerel Alan Ağları (VLAN)\nSanal Yerel Alan Ağları (VLAN)\nSanal Yerel Alan Ağları (VLAN)\nSanal Yerel Alan Ağları (VLAN)\nSanal Yerel Alan Ağları (VLAN)\nSanal Yerel Alan Ağları (VLAN)\nSanal Yerel Alan Ağları (VLAN)\nSanal Yerel Alan Ağları (VLAN)\nSanal Yerel Alan Ağları (VLAN)",
+          "weights": "2,1,4,9,1,2,1,1,1,3,3"
         },
         {
           "theme": "LAN Yedekliliği",
           "hours": "40",
-          "E": "LAN Yedekliliği",
-          "D": "LAN Yedekliliği"
+          "E": "Yedekleme Gereksinimleri\nYedekleme Tasarımları\nYedekleme Zafiyetleri\nFarklı VLAN’lar İçin Temel Köprü Anahtarı Belirleme\nSTP Sürecinde Arayüz Durumları\nSTP Çalışan Topolojilerde Anahtar Arayüz Rolleri\nAnahtarlar Arası Çoklu Bağlantı STP Hesaplaması\nSTP Türleri\nSTP Güvenliği\nPort Kümeleme – Kümelenmiş Yeni Mantıksal Arayüzler Oluşturmak\nPort Kümeleme – Kümeleme Yöntemleri",
+          "D": "LAN Yedekliliği\nLAN Yedekliliği\nLAN Yedekliliği\nLAN Yedekliliği\nLAN Yedekliliği\nLAN Yedekliliği\nLAN Yedekliliği\nLAN Yedekliliği\nLAN Yedekliliği\nLAN Yedekliliği\nLAN Yedekliliği",
+          "weights": "2,1,16,1,4,2,1,1,3,3,3"
         },
         {
           "theme": "Üçüncü Katman Anahtarlar",
           "hours": "40",
-          "E": "Üçüncü Katman Anahtarlar",
-          "D": "Üçüncü Katman Anahtarlar"
+          "E": "Üçüncü Katman Anahtarlama ve Yönlendirici Cihazı Farkları\nÜçüncü Katman Anahtarlama Cihazlarının Kullanım Amaçları\nÜçüncü Katman Anahtarların – Statik Rota ile Yönlendirme\nÜçüncü Katman Anahtarların – Dinamik Rota ile Yönlendirme",
+          "D": "Üçüncü Katman Anahtarlar\nÜçüncü Katman Anahtarlar\nÜçüncü Katman Anahtarlar\nÜçüncü Katman Anahtarlar",
+          "weights": "1,7,2,2"
         },
         {
           "theme": "Anahtar Güvenliği",
           "hours": "30",
-          "E": "Anahtar Güvenliği",
-          "D": "Anahtar Güvenliği"
+          "E": "Anahtar Güvenliği Port Yapılandırması Parametreleri\nAnahtar Güvenliği Yapılandırması İhlalleri\nDHCP Araya Girme (DHCP Snooping)\nDinamik ARP (Address Resolution Protocol) Denetlemesi\nVLAN Atlama (VLAN Hoppıng)\nDebug IP ICMP Events\nDebug SW-VLAN Packet",
+          "D": "Anahtar Güvenliği\nAnahtar Güvenliği\nAnahtar Güvenliği\nAnahtar Güvenliği\nAnahtar Güvenliği\nAnahtar Güvenliği\nAnahtar Güvenliği",
+          "weights": "1,4,2,4,4,4,4"
         },
         {
           "theme": "Geniş Alan Ağ Sistemleri",
           "hours": "30",
-          "E": "Geniş Alan Ağ Sistemleri",
-          "D": "Geniş Alan Ağ Sistemleri"
+          "E": "ADSL Modem\nYönlendiriciler",
+          "D": "Geniş Alan Ağ Sistemleri\nGeniş Alan Ağ Sistemleri",
+          "weights": "1,1"
         }
       ],
       "hash": "f6c822a62292b61d522b7a8611429115483742359b2dec38356fafe9e546bf14",

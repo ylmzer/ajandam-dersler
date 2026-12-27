@@ -1,85 +1,95 @@
 {
   "schema": 1,
-  "version": 1,
+  "version": 2,
   "area": "Sağlık Hizmetleri",
   "courses": [
     {
-      "name": "ASEPTİK TEKNİKLER VE KİŞİSEL BAKIM UYGULAMALARI 12",
+      "name": "ASEPTİK TEKNİKLER VE KİŞİSEL BAKIM UYGULAMALARI 10",
       "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf12/saglik.rar",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/saglik.rar",
       "units": [
         {
           "theme": "Sağlık Hizmetlerinde Sterilizasyon",
           "hours": "16",
-          "E": "Merkezi Sterilizasyon Üniteleri\nAseptik Teknikler\nDekontaminasyon ve Sterilizasyon",
-          "D": "Prosedürleri doğrultusunda merkezi sterilizasyon ünitelerinin işleyişini ayırt eder.\nMSÜ(Merkezi Sterilizasyon Ünitesi) kavramı açıklanır.\nMSÜ, faaliyetleri açıklanır.\nMSÜ ‘ de bulunan alanlar sıralanır.\nKirli alanın özellikleri açıklanır.\nTemiz alanın özellikleri açıklanır.\nDestek alanın özellikleri açıklanır.\nİş sağlığı ve güvenliği tedbirlerini alarak aseptik teknik uygulama ilkeleri doğrultusunda klinik uygulamalarda aseptik teknikleri uygular.\nAsepsi ile ilgili kavramları açıklanır.\nAseptik teknikle çalışmanın önemi açıklanır.\nEl yıkamanın önemi açıklanır.\nAseptik çalışmalarda kullanılan koruyucu ekipmanların önemi açıklanır.\nSteril malzemelerin depolanması/korunması açıklanır.\nSteril malzeme açma tekniği açıklanır.\nSteril bohça açma tekniği açıklanır.\nİş sağlığı ve güvenliği tedbirlerini alarak dekontaminasyon işlem basamaklarına uygun kontamine malzemelerin dekontaminasyonunu yapar.\nSterilizasyonla ilgili temel kavramlar açıklanır.\nSterilizasyon yöntemleri sıralanır.\nDekontaminasyon açıklanır.\nKontamine malzemelerin toplanması açıklanır\nEnfeksiyon riskine göre araç gereçleri sınıflandırılır.\nAraç gereçlerin ön yıkama yapmanın önemi açıklanır.\nYıkama suyunun özellikleri açıklanır.\nYıkama yöntemleri açıklanır.\nKurutma işlemi açıklanır.\nPaketleme malzemeleri ve özellikleri açıklanır.\nZarf yöntemiyle paketleme açıklanır\nDikdörtgen yöntemiyle paketleme açıklanır.\nSterilizasyon indikatörleri açılanır."
+          "E": "Merkezî Sterilizasyon Ünitesi\nMerkezî Sterilizasyon Ünitesindeki Alanlar\nMSÜ Alanlarında Bulunan Malzemeler\nAseptik Teknikler – Asepsi ile İlgili Kavramlar\nAseptik Teknikler – Klinik Uygulamalarda El Hijyeni\nAseptik Teknikler – Kişisel Koruyucu Ekipmanlar (KKE)\nAseptik Teknikler – Tekniğine Uygun Kişisel Koruyucu Ekipman Giyme/Çıkarma Uygulaması\nAseptik Teknikler – Steril Alan\nAseptik Teknikler – Steril Malzemelerin Depolanması ve Korunmasında Dikkat Edilecek Noktalar\nMSÜ Sterilizasyon Yöntemleri\nSterilizasyon Güvenliği ve Kontrol Yöntemleri\nKontamine Malzemelerin Toplanmasında Dikkat Edilmesi Gereken Noktalar",
+          "D": "Prosedürleri doğrultusunda merkezi sterilizasyon ünitelerinin işleyişini ayırt eder.\nMSÜ, faaliyetleri açıklanır.\nKirli alanın özellikleri açıklanır.\nİş sağlığı ve güvenliği tedbirlerini alarak aseptik teknik uygulama ilkeleri doğrultusunda klinik uygulamalarda aseptik teknikleri uygular.\nAseptik teknikle çalışmanın önemi açıklanır.\nSteril malzemelerin depolanması/korunması açıklanır.\nSteril bohça açma tekniği açıklanır.\nSterilizasyonla ilgili temel kavramlar açıklanır.\nKontamine malzemelerin toplanması açıklanır\nAraç gereçlerin ön yıkama yapmanın önemi açıklanır.\nKurutma işlemi açıklanır.\nZarf yöntemiyle paketleme açıklanır",
+          "weights": "1,2,2,1,3,1,5,5,1,3,1,1"
         },
         {
           "theme": "Dezenfeksiyon",
           "hours": "16",
-          "E": "Dezenfektan ve Antiseptikler\nAraç Gereç Dezenfeksiyonu\nYüzey Dezenfeksiyonu",
-          "D": "İş sağlığı ve güvenliği tedbirlerini alarak kullanım amacına uygun dezenfektan ve antiseptik maddenin seçimi ve hazırlanmasına yardım eder.\nDezenfeksiyon ve antisepsi ile ilgili kavramlar açıklanır.\nDezenfeksiyon yöntemleri açıklanır.\nDezenfektan ve antiseptiklerin etkisini değiştiren faktörler açıklanır.\nDezenfektan ve antiseptiklerin mikroorganizmalara etki mekanizmalarını açıklanır.\nGünümüzde kullanılan dezenfektanların etki alanları, yüzdelikleri ve özellikleri açıklanır.\nSıvı ve katı maddelerden, solüsyon hazırlama yöntemleri açıklanır.\nStok /saf dezenfektan ya da antiseptik solüsyon sulandırma yöntemi açıklanır.\nDezenfeksiyon işlemini etkileyen faktörler açıklanır.\nİş sağlığı ve güvenliği tedbirleri doğrultusunda uygun dezenfektanı seçerek aseptik tekniğe uygun araç gereçlerin dezenfeksiyon işlemine yardım eder.\nAraç ve gereç dezenfeksiyonu açıklanır.\nAraç ve gerecin özelliğine uygun dezenfektan maddeler ve özelikleri açıklanır.\nAraç ve gereçlerin dezenfeksiyon işlemi açıklanır.\nAraç ve gereçlerin dezenfeksiyonunda dikkat edilecek hususlar açıklanır.\nKlinik ve polikliniklerde ortam ve araç-gereçlerin temizliğinde dikkat edilecek hususlar açıklanır.\nİş sağlığı ve güvenliği tedbirleri doğrultusunda uygun dezenfektanı seçerek aseptik tekniğe uygun yüzeylerin dezenfeksiyon işlemine yardım eder.\nYüzey dezenfeksiyonun önemini açıklanır.\nYüzey dezenfeksiyonunda kullanılacak dezenfektanlar ve özellikleri açıklanır.\nYüzey dezenfeksiyonu işlemi açıklanır.\nYüzey dezenfeksiyonunda dikkat edilecek hususlar açıklanır."
+          "E": "Dezenfektanlar ve Antiseptikler ile İlgili Temel Bilgiler\nDezenfektan ve Antiseptikler – Dezenfeksiyon Yöntemleri\nDezenfektan ve Antiseptikler – Dezenfeksiyon İşlemini Etkileyen Faktörler\nDezenfektanlar\nDezenfektan ve Antiseptikler – Antiseptikler\nAraç Gereç Dezenfeksiyonunda Sıklıkla Kullanılan Dezenfektanlar\nEnfeksiyon Risklerine Göre Araç Gereç Sınıflandırılması\nSağlık Kurumlarında Sıklıkla Kullanılan Araç Gereçlerin Dezenfeksiyon İşlemleri\nYer ve Yüzey Dezenfeksiyonu\nYüzey Dezenfeksiyonu – Klinik ve Poliklinik Temizliğinde Dikkat Edilecek Hususlar\nYüzey Dezenfeksiyonu – Temizliğin Kontrolü",
+          "D": "İş sağlığı ve güvenliği tedbirlerini alarak kullanım amacına uygun dezenfektan ve antiseptik maddenin seçimi ve hazırlanmasına yardım eder.\nDezenfeksiyon ve antisepsi ile ilgili kavramlar açıklanır.\nDezenfektan ve antiseptiklerin etkisini değiştiren faktörler açıklanır.\nGünümüzde kullanılan dezenfektanların etki alanları, yüzdelikleri ve özellikleri açıklanır.\nStok /saf dezenfektan ya da antiseptik solüsyon sulandırma yöntemi açıklanır.\nİş sağlığı ve güvenliği tedbirleri doğrultusunda uygun dezenfektanı seçerek aseptik tekniğe uygun araç gereçlerin dezenfeksiyon işlemine yardım eder.\nAraç ve gereç dezenfeksiyonu açıklanır.\nAraç ve gereçlerin dezenfeksiyon işlemi açıklanır.\nKlinik ve polikliniklerde ortam ve araç-gereçlerin temizliğinde dikkat edilecek hususlar açıklanır.\nYüzey dezenfeksiyonun önemini açıklanır.\nYüzey dezenfeksiyonu işlemi açıklanır.",
+          "weights": "2,2,2,2,5,4,1,4,4,2,2"
         },
         {
           "theme": "Tıbbi Atık",
           "hours": "8",
-          "E": "Tıbbi Atıkların Toplanması\nTıbbi Atıkların Ünite İçi Taşınması",
-          "D": "İş sağlığı ve güvenliği tedbirlerini alarak Tıbbi ve Tehlikeli Atıkların Kontrolü Yönetmeliği’ne uygun tıbbi atıkların toplanmasını sağlar.\nTıbbi atık kavramı açıklanır.\nAtıklar niteliklerine göre sınıflandırılır.\nÜnite içi atık yönetim planının uygulanışı açıklanır.\nEvsel nitelikli atıklar ile ambalaj atıklarını biriktirme kuralları açıklanır.\nTıbbi atıklar özelliklerine göre sınıflandırılır.\nTıbbi atık torbasının özellikleri açıklanır.\nTıbbi atıkları üretildiği yerde torbalama/biriktirilme kuralları açıklanır.\nKesici ve delici özellikli kirli malzemelerin biriktirildiği atık kabının özellikleri açıklanır. Kesici ve delici özellikli kirli malzemelerin üretildiği yerde biriktirme kuralları açıklanır.\nSıvı enfeksiyöz materyallerin biriktirilmesi açıklanır.\nTehlikeli atıkların (genotoksik/citotoksik) biriktirilmesi açıklanır.\nUluslararası biyotehlike ambleminin anlamı açıklanır.\nİş sağlığı ve güvenliği tedbirlerini alarak Tıbbi ve Tehlikeli Atıkların Kontrolü Yönetmeliği’ne Uygun tıbbi atıkların ünite içi taşınmasını sağlar.\nÜnite içi atık yönetim planına göre tıbbi atıkların"
+          "E": "Tıbbi Atıkların Toplanması – Atık Kavramı ve Sınıflandırılması\nTıbbi Atıkların Toplanması – Evsel Nitelikli Atıklar\nTıbbi Atıklar / Tehlikeli Atıklar\nTıbbi Atıkların Toplanması – Radyoaktif ve Nükleer Atıklar\nTıbbi Atıkların Toplanması – Atık Torbalarının Özellikleri\nTıbbi Atık Yönetiminde Yasal Mevzuat\nAtıkların Ünite İçi Taşınmasında Dikkat Edilmesi Gerekenler\nAtıkların Geçici Atık Depolama Alanlarından Nihai Bertaraf Merkezlerine Nakli",
+          "D": "İş sağlığı ve güvenliği tedbirlerini alarak Tıbbi ve Tehlikeli Atıkların Kontrolü Yönetmeliği’ne uygun tıbbi atıkların toplanmasını sağlar.\nTıbbi atık kavramı açıklanır.\nÜnite içi atık yönetim planının uygulanışı açıklanır.\nTıbbi atıklar özelliklerine göre sınıflandırılır.\nTıbbi atıkları üretildiği yerde torbalama/biriktirilme kuralları açıklanır.\nKesici ve delici özellikli kirli malzemelerin biriktirildiği atık kabının özellikleri açıklanır. Kesici ve delici özellikli kirli malzemelerin üretildiği yerde biriktirme kuralları açıklanır.\nTehlikeli atıkların (genotoksik/citotoksik) biriktirilmesi açıklanır.\nİş sağlığı ve güvenliği tedbirlerini alarak Tıbbi ve Tehlikeli Atıkların Kontrolü Yönetmeliği’ne Uygun tıbbi atıkların ünite içi taşınmasını sağlar.",
+          "weights": "2,2,4,1,4,2,1,1"
         },
         {
           "theme": "Hastanın Öz Bakımı",
           "hours": "24",
-          "E": "El-Yüz Bakımı\nAğız Bakımı\nSaç Sakal Bakımı\nAyak Bakımı\nYatağa Bağımlı Hastanın Günlük Kişisel Bakımı",
-          "D": "İş sağlığı ve güvenliği tedbirlerini alarak hijyen kurallarına uygun hastaya el yüz bakımı yapar.\nHijyenle ilgili kavramlar açıklanır.\nHijyen kuralları açıklanır.\nHijyen uygulamalarının amaçları açıklanır.\nEl- yüz yıkamanın önemini açıklanır.\nEl-yüz bakımında kullanılan araç gereçlerin özellikleri açıklanır.\nEl-yüz bakımında dikkat edilecek hususları sıralanır.\nHijyen kurallarına dikkat ederek işlem basamaklarına uygun şekilde hastaya ağız bakımı yapar.\nAğız hijyeninin önemi açıklanır.\nAğız bakımının amaçlar açıklanır.\nAğız bakımında kullanılacak araç ve gereçler sıralanır.\nDoğru diş fırçalama işlem basamaklar sıralanır.\nAğız bakımında dikkat edilecek hususlar açıklanır.\nProtez (takma) dişlerin bakımı açıklanır.\nÖzel ağız bakımı açıklanır.\nİş sağlığı ve güvenliği tedbirleri doğrultusunda yaralanmalara karşı önlem alarak hastaya saç sakal bakımı yapar.\nSaç-sakal bakımının önemi açıklanır.\nSaç-sakal bakımında kullanılacak araç gereçler sıralanır.\nSaç bakımının işlem basamakları sıralanır.\nSakal bakımının işlem basamakları sıralanır.\nSaç- sakal bakımında dikkat edilecek hususlar sıralanır.\nİş sağlığı ve güvenliği tedbirlerini alarak işlem basamaklarına uygun, hastaya ayak bakımı yapar.\nAyak bakımının amacı açıklanır.\nAyak bakımının önemi açıklanır.\nAyak bakımında kullanılacak araç ve gereçler sıralanır.\nAyak bakımının işlem basamakları sıralanır.\nAyak bakımında dikkat edilecek hususlar sıralanır.\nİş sağlığı ve güvenliği tedbirleri ve hasta mahremiyetine özen göstererek yatağa bağımlı hastada günlük kişisel hijyenik uygulamaları sırasıyla yapar.\nYatağa bağımlı hastada günlük hijyenik uygulamaların amacı ve önemi açıklanır.\nYatağa bağımlı hastada günlük hijyenik uygulamalar açıklanır.\nYatağa bağımlı hastada günlük hijyenik uygulamalarda kullanılan araç gereçler sıralanır."
+          "E": "El-yüz Bakımı – Kişisel Bakım Uygulamaları\nEl-yüz Bakımı – El ve Tırnak Bakımı\nEl-yüz Bakımı – Yüz Temizliği ve Bakımı\nEl-yüz Bakımı – Göz Bakımı\nEl-yüz Bakımı – Burun Temizliği ve Bakımı\nKulak Temizliği ve Bakımı / Dişlerin Fırçalanması\nAğız Bakımı – Dişlerin Diş İpiyle Temizlenmesi\nAğız Bakımı – Protez Diş (Takma Diş) Bakımı\nÖzel Ağız Bakımı\nSaç-sakal Bakımı – Saç Bakımı\nSaç-sakal Bakımı – Sakal Bakımı\nAyak Bakımında Dikkat Edilmesi Gereken Noktalar",
+          "D": "İş sağlığı ve güvenliği tedbirlerini alarak hijyen kurallarına uygun hastaya el yüz bakımı yapar.\nHijyen kuralları açıklanır.\nEl-yüz bakımında kullanılan araç gereçlerin özellikleri açıklanır.\nHijyen kurallarına dikkat ederek işlem basamaklarına uygun şekilde hastaya ağız bakımı yapar.\nAğız bakımında kullanılacak araç ve gereçler sıralanır.\nAğız bakımında dikkat edilecek hususlar açıklanır.\nİş sağlığı ve güvenliği tedbirleri doğrultusunda yaralanmalara karşı önlem alarak hastaya saç sakal bakımı yapar.\nSaç bakımının işlem basamakları sıralanır.\nSaç- sakal bakımında dikkat edilecek hususlar sıralanır.\nAyak bakımının önemi açıklanır.\nAyak bakımının işlem basamakları sıralanır.\nYatağa bağımlı hastada günlük hijyenik uygulamaların amacı ve önemi açıklanır.",
+          "weights": "2,1,1,1,1,9,1,1,7,1,4,4"
         },
         {
           "theme": "Vücut Bakımı",
           "hours": "24",
-          "E": "Hastanın Kıyafetinin Değiştirilmesi",
-          "D": "İş sağlığı ve güvenliği tedbirleri ve mahremiyete özen göstererek işlem basamaklarına uygun olarak hastanın kıyafetini değiştirir.\nHastanın kıyafetini değiştirmenin amacı açıklanır.\nHastanın kıyafetini değiştirmede kullanılacak malzemeler"
+          "E": "Kıyafet Seçiminde Dikkat Edilmesi Gereken Noktalar\nKıyafet Değiştirilirken Dikkat Edilmesi Gereken Noktalar\nGenital Bölge ve Bakımı\nGenital Bölge Bakımında Dikkat Edilmesi Gereken Noktalar\nMenstruasyon Döneminde Perine Bakımında Dikkat Edilmesi Gereken Noktalar\nKoltuk Altı Bakımı\nKoltuk Altı Bakımında Dikkat Edilmesi Gereken Noktalar\nTemizleyici ve Tedavi Edici Banyolar\nBanyo Sırasında Dikkat Edilmesi Gereken Noktalar\nYatak Banyosunda Dikkat Edilmesi Gereken Noktalar\nYatakta Baş Banyosu\nBaş Biti Olan Hastanın Bakımı",
+          "D": "İş sağlığı ve güvenliği tedbirleri ve mahremiyete özen göstererek işlem basamaklarına uygun olarak hastanın kıyafetini değiştirir.\nİş sağlığı ve güvenliği tedbirleri ve mahremiyete özen göstererek işlem basamaklarına uygun olarak hastanın kıyafetini değiştirir.\nİş sağlığı ve güvenliği tedbirleri ve mahremiyete özen göstererek işlem basamaklarına uygun olarak hastanın kıyafetini değiştirir.\nİş sağlığı ve güvenliği tedbirleri ve mahremiyete özen göstererek işlem basamaklarına uygun olarak hastanın kıyafetini değiştirir.\nHastanın kıyafetini değiştirmenin amacı açıklanır.\nHastanın kıyafetini değiştirmenin amacı açıklanır.\nHastanın kıyafetini değiştirmenin amacı açıklanır.\nHastanın kıyafetini değiştirmenin amacı açıklanır.\nHastanın kıyafetini değiştirmede kullanılacak malzemeler\nHastanın kıyafetini değiştirmede kullanılacak malzemeler\nHastanın kıyafetini değiştirmede kullanılacak malzemeler\nHastanın kıyafetini değiştirmede kullanılacak malzemeler",
+          "weights": "1,8,8,1,6,6,4,1,5,7,1,1"
         },
         {
           "theme": "Boşaltım İhtiyaçlarının Karşılanması",
           "hours": "24",
-          "E": "Ördek-Sürgü Verme\nİdrar ve Gaitasını Tutamayan hastaya Bakım",
-          "D": "İş sağlığı ve güvenliği tedbirleri doğrultusunda mahremiyete özen göstererek hastaya ördek/sürgü verir.\nÖrdek-sürgü çeşitleri ve özellikleri açıklanır.\nÖrdek-sürgü verme işleminin önemi açıklanır.\nÖrdek-sürgü vermede kullanılacak araç gereçler sıralanır.\nÖrdek-sürgü vermede dikkat edilecek hususlar sıralanır.\nÖrdek ve sürgü temizliğinin yapılışı açıklanır.\nİş sağlığı ve güvenliği tedbirlerini alarak bakım ilkeleri doğrultusunda idrar ve gaitasını tutamayan hastaya bakım yapar.\nİnkontinans çeşitlerini sıralar.\nİdrar inkontinansı nedenlerini açıklar.\nİdrar inkontinansı olan hastada bakım ilkelerini sıralar.\nMesane katateri olan hastalarda idrar torbasının değiştirme işlemini açıklar.\nGaita ve gaz inkontinansı nedenlerini açıklar.\nGaita ve gaz inkontinansı olan hastada bakım ilkelerini sıralar."
+          "E": "Ördek ve Sürgü\nÖrdek ve Sürgü Kullanımında Dikkat Edilecek Noktalar\nÖrdek ve Sürgü Temizliği\nÜriner İnkontinans\nÜriner İnkontinansta Uygulanan Davranışsal Tedavi Yöntemleri\nÜriner İnkontinansı Olan Hastaya Bakım Verilirken Dikkat Edilmesi Gereken Noktalar\nMesane Kateteri/İdrar Sondası Olan Has tada İdrar Torbası Boşaltma\nFekal İnkontinans\nFekal İnkontinansı Olan Hastalarda Dikkat Edilmesi Gereken Noktalar",
+          "D": "İş sağlığı ve güvenliği tedbirleri doğrultusunda mahremiyete özen göstererek hastaya ördek/sürgü verir.\nÖrdek-sürgü çeşitleri ve özellikleri açıklanır.\nÖrdek-sürgü verme işleminin önemi açıklanır.\nÖrdek-sürgü vermede dikkat edilecek hususlar sıralanır.\nÖrdek ve sürgü temizliğinin yapılışı açıklanır.\nİnkontinans çeşitlerini sıralar.\nİdrar inkontinansı nedenlerini açıklar.\nMesane katateri olan hastalarda idrar torbasının değiştirme işlemini açıklar.\nGaita ve gaz inkontinansı nedenlerini açıklar.",
+          "weights": "1,2,4,1,2,5,5,1,1"
         },
         {
           "theme": "Hastanın Beslenmesi",
           "hours": "16",
-          "E": "Oral Yolla Beslenme\nEnteral Yolla Beslenme",
-          "D": "İş sağlığı ve güvenliği tedbirleri doğrultusunda aspirasyona karşı önlem alarak hastayı oral yolla besler.\nBeslenme şekilleri açıklanır.\nBeslenme sorunları sıralanır.\nOral beslenme ilkeleri sıralanır.\nBeslenme şekli ve yoluna uygun besin ve araç gereçler sıralanır.\nHastalıklara özel diyetler açıklanır.\nHasta beslenmesinde dikkat edilmesi gereken hususlar sıralanır.\nİş sağlığı ve güvenliği tedbirlerini alarak nazogastrik- orogastrik sonda ile beslenme ilkelerine göre hastayı enteral yolla besler.\nNazogastrik-Oragastrik sonda ile beslenme açıklanır.\nNazogastrik-Oragastrik sonda ile beslenme ilkeleri açıklanır."
+          "E": "Oral Besleme Yapılırken Dikkat Edilecek Noktalar\nHastalarda Oral Beslenmenin Yeterli Yapılamadığı Durumlar\nOral Yolla Beslenme – Hastalıklara Göre Beslenme İlkeleri\nEnteral Beslenme Endikasyonları ve Komplikasyonları\nEnteral Beslenme Çeşitleri\nEnteral Beslenme Ürünlerinin Verilme Şekilleri\nEnteral Beslenmede Kullanılan Malzemeler\nEnteral Yolla Beslenme – Tüple Beslenen Hastalarda Dikkat Edilmesi Gereken Noktalar",
+          "D": "İş sağlığı ve güvenliği tedbirleri doğrultusunda aspirasyona karşı önlem alarak hastayı oral yolla besler.\nBeslenme şekilleri açıklanır.\nBeslenme sorunları sıralanır.\nOral beslenme ilkeleri sıralanır.\nHastalıklara özel diyetler açıklanır.\nHasta beslenmesinde dikkat edilmesi gereken hususlar sıralanır.\nİş sağlığı ve güvenliği tedbirlerini alarak nazogastrik- orogastrik sonda ile beslenme ilkelerine göre hastayı enteral yolla besler.\nNazogastrik-Oragastrik sonda ile beslenme açıklanır.",
+          "weights": "1,1,7,1,2,2,1,1"
         },
         {
           "theme": "Terminal Dönemde Bakım",
           "hours": "16",
-          "E": "Terminal Dönem ve Bakım İlkeleri\nÖlüm Sonrası İşlemler",
-          "D": "Terminal dönemdeki hasta bakım ilkeleri doğrultusunda hasta ve kendi güvenliğini sağlayarak terminal dönemde hasta bakımına yardım eder.\nTerminal dönem açıklanır.\nTerminal dönemdeki hasta bakımının genel ilkeleri açıklanır.\nTerminal dönemdeki hasta tepkileri açıklanır.\nTerminal dönemdeki hasta ve ailesine yaklaşım açıklanır.\nTerminal dönemde palyatif bakım açıklanır.\nÖlümü yaklaşan hastada ölüm belirtileri sıralanır.\nKesin ölüm belirtileri açıklanır.\nİş sağlığı ve güvenliği tedbirlerini alarak Yataklı Tedavi Kurumları İşletme Yönetmeliği ve kişinin dinî inançlarına uygun ölüm sonrası işlemlere yardım eder.\nÖlümle ilgili kavramlar açıklanır.\nÖlüm sonrası işlemlerde kullanılacak araç gereçler sıralanır.\nÖlüm sonrası yapılması gereken işlemler açıklanır.\nÖlüm sonrası yapılan kayıtlar açıklanır."
+          "E": "Terminal Dönemde Hasta Bakımının Genel İlkeleri\nTerminal Dönemde Görülen Sorunlar ve Hasta Bakımı\nTerminal Dönemdeki Hastanın Kişisel Bakımı\nPalyatif Bakım\nTerminal Dönemdeki Hastanın Tepkileri\nTerminal Dönemdeki Hasta ve Yakınlarına Yaklaşım\nÖlümü Yaklaşan Hastada Ölüm Belirtileri\nÖlüm Sonrası Yapılması Gereken İşlemler",
+          "D": "Terminal dönemdeki hasta bakım ilkeleri doğrultusunda hasta ve kendi güvenliğini sağlayarak terminal dönemde hasta bakımına yardım eder.\nTerminal dönem açıklanır.\nTerminal dönemdeki hasta tepkileri açıklanır.\nTerminal dönemdeki hasta ve ailesine yaklaşım açıklanır.\nÖlümü yaklaşan hastada ölüm belirtileri sıralanır.\nİş sağlığı ve güvenliği tedbirlerini alarak Yataklı Tedavi Kurumları İşletme Yönetmeliği ve kişinin dinî inançlarına uygun ölüm sonrası işlemlere yardım eder.\nÖlümle ilgili kavramlar açıklanır.\nÖlüm sonrası yapılması gereken işlemler açıklanır.",
+          "weights": "1,8,8,1,1,6,1,1"
         }
       ],
       "hash": "39b159d7b54a411f71523eb4c5540e1409473ac568e07c176fb24f531dcc2a1b",
       "formDate": "10.07.2025",
-      "grade": "12",
+      "grade": "10",
       "schoolType": "MTAL",
       "year": "2026-2027",
-      "revision": 1
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/ASEPTİK TEKNİKLER VE KİŞİSEL BAKIM UYGULAMALARI 10 (Sağlık Hizmetleri).pdf",
+      "bookDate": "14.09.2026"
     },
     {
-      "name": "ENFEKSİYON HASTALIKLARI 12",
+      "name": "ENFEKSİYON HASTALIKLARI 10",
       "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf12/saglik.rar",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/saglik.rar",
       "units": [
         {
           "theme": "Virüs Hastalıkları",
           "hours": "20",
-          "E": "Enfeksiyon Zinciri\nVirüslerin Özellikleri\nSık Görülen Virüs Hastalıkları",
-          "D": "Enfeksiyon hastalıkları ile ilgili kavramları ve enfeksiyon zincirini ayırt eder.\nVirüslerin özelliklerini ayırt eder.\nSık görülen virüs hastalıklarını ve korunma yollarını ayırt eder."
+          "E": "Enfeksiyon ve enfeksiyon hastalıkları ile ilgili kavramlar – Hastalıkların oluşmasında rol oynayan faktörleri\nEnfeksiyonlardan korunma – Enfeksiyon hastalıklarında laboratuvar tanı yöntemleri (spesifik, nonspesifik)\nVirüslerin Özellikleri – Virüslerin genel özellikleri, Virüslerin sınıflandırılması\nVirüslerin Özellikleri – Virüs hastalıklarının patogenezi (oluşumunu) – Virüs hastalıklarından korunma yolları\nSık Görülen Virüs Hastalıkları – Virüslerin neden olduğu hastalıklar – Grip hastalığı\nSık Görülen Virüs Hastalıkları – İnfluenza virüs hastalıkları – Salgınlardan korunmak için yapılması gerekenler",
+          "D": "Enfeksiyon hastalıkları ile ilgili kavramları ve enfeksiyon zincirini ayırt eder.\nEnfeksiyon hastalıkları ile ilgili kavramları ve enfeksiyon zincirini ayırt eder.\nVirüslerin özelliklerini ayırt eder.\nVirüslerin özelliklerini ayırt eder.\nSık görülen virüs hastalıklarını ve korunma yollarını ayırt eder.\nSık görülen virüs hastalıklarını ve korunma yollarını ayırt eder."
         },
         {
           "theme": "Bakteri Hastalıkları",
           "hours": "20",
-          "E": "Bakterilerin Özellikleri\nSık Görülen Bakteri Hastalıkları\nMantar Hastalıkları",
-          "D": "Bakterilerin genel özelliklerini ayırt eder.\nSık görülen bakteri hastalıklarını ve korunma yollarını ayırt eder.\nMantarların neden olduğu hastalıkları ve bu hastalıklardan korunma yollarını ayırt eder."
+          "E": "Bakterilerin Özellikleri – Bakterilerin genel özellikleri\nBakterilerin Özellikleri – Bakterilerin sınıflandırma yöntemleri – Bakteri hastalıklarından korunma yolları\nSık Görülen Bakteri Hastalıkları – Bakterilerin neden olduğu hastalıklar – Pnömokok Pnömonisi (zatürre)\nSık Görülen Bakteri Hastalıkları – Epidemik Menenjit hastalığı – Brusellozis hastalığı\nMantar Hastalıkları – Mantarların genel özellikleri – Kutanöz mikozları\nMantar Hastalıkları – Subkutan (deri altı) mikozları – Mantar enfeksiyonlarından genel korunma yolları",
+          "D": "Bakterilerin genel özelliklerini ayırt eder.\nBakterilerin genel özelliklerini ayırt eder.\nSık görülen bakteri hastalıklarını ve korunma yollarını ayırt eder.\nSık görülen bakteri hastalıklarını ve korunma yollarını ayırt eder.\nMantarların neden olduğu hastalıkları ve bu hastalıklardan korunma yollarını ayırt eder.\nMantarların neden olduğu hastalıkları ve bu hastalıklardan korunma yollarını ayırt eder."
         },
         {
           "theme": "Mantar ve Parazit Hastalıkları",
@@ -96,15 +106,17 @@
       ],
       "hash": "abd2cd252be1a3758df170ce2d804c006897284525547862f21d661a69cf71c0",
       "formDate": "10.07.2025",
-      "grade": "12",
+      "grade": "10",
       "schoolType": "MTAL",
       "year": "2026-2027",
-      "revision": 1
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/ENFEKSİYON HASTALIKLARI 10 (Sağlık Hizmetleri).pdf",
+      "bookDate": "14.09.2026"
     },
     {
-      "name": "GENEL BESLENME 12",
+      "name": "GENEL BESLENME 10",
       "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf12/saglik.rar",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/saglik.rar",
       "units": [
         {
           "theme": "Besin Ögeleri ve Besin Grupları",
@@ -115,8 +127,8 @@
         {
           "theme": "Hastalıklara Özel Beslenme",
           "hours": "24",
-          "E": "Gebe Ve Emziklilerde Beslenme\nBebek Ve Çocuklarda Beslenme\nYaşlılarda Beslenme",
-          "D": "Gebe ve emzikli beslenme ilkeleri doğrultusunda gebe ve emziklilerde beslenme ilkelerini ayırt eder.\nYeterli ve dengeli beslenmenin sağlıklı büyüme gelişmeye etkisinin farkında olarak bebek ve çocuklarda besleme ilkelerini ayırt eder.\nYaşlılıkta ortaya çıkan sağlık sorunlarının beslenme ile ilişkisinin bilincinde olarak yaşlılarda beslenme ilkelerini ayırt eder."
+          "E": "Gebe Ve Emziklilerde Beslenme – Gebelikte beslenmenin önemi – Gebe kadının enerji ve besin ögesi gereksinimleri\nGebe Ve Emziklilerde Beslenme – Gebelikte tüketilmesi zararlı maddeler – Emziklilik döneminde beslenmenin önemi\nGebe Ve Emziklilerde Beslenme – Anne sütünün salgılanmasını etkileyen faktörler – Emziren annenin beslenme ilkeleri\nBebek Ve Çocuklarda Beslenme – Süt çocukluğunda beslenmenin önemi – Ek besinlere başlarken dikkat edilecek kurallar\nOkul öncesi çocuklarda beslenmenin önemi – Okul öncesi çocukların günlük beslenme planını açıklar\nOkul öncesi dönem çocuklarda sık görülen beslenme sorunları – Okul çağı çocuklarında ve ergenlerde, beslenmeye bağlı\nYaşlılarda Beslenme – Yaşlılıkta beslenmenin önemi\nYaşlılarda Beslenme – Yaşlılıkta beslenmeyi etkileyen etmenler\nBesin ögelerinin yaşlılıktaki önemi ve alınması gereken miktarları – Yaşlılık döneminde enerji ihtiyacı",
+          "D": "Gebe ve emzikli beslenme ilkeleri doğrultusunda gebe ve emziklilerde beslenme ilkelerini ayırt eder.\nGebe ve emzikli beslenme ilkeleri doğrultusunda gebe ve emziklilerde beslenme ilkelerini ayırt eder.\nGebe ve emzikli beslenme ilkeleri doğrultusunda gebe ve emziklilerde beslenme ilkelerini ayırt eder.\nYeterli ve dengeli beslenmenin sağlıklı büyüme gelişmeye etkisinin farkında olarak bebek ve çocuklarda besleme ilkelerini ayırt eder.\nYeterli ve dengeli beslenmenin sağlıklı büyüme gelişmeye etkisinin farkında olarak bebek ve çocuklarda besleme ilkelerini ayırt eder.\nYeterli ve dengeli beslenmenin sağlıklı büyüme gelişmeye etkisinin farkında olarak bebek ve çocuklarda besleme ilkelerini ayırt eder.\nYaşlılıkta ortaya çıkan sağlık sorunlarının beslenme ile ilişkisinin bilincinde olarak yaşlılarda beslenme ilkelerini ayırt eder.\nYaşlılıkta ortaya çıkan sağlık sorunlarının beslenme ile ilişkisinin bilincinde olarak yaşlılarda beslenme ilkelerini ayırt eder.\nYaşlılıkta ortaya çıkan sağlık sorunlarının beslenme ile ilişkisinin bilincinde olarak yaşlılarda beslenme ilkelerini ayırt eder."
         },
         {
           "theme": "Özel Durumlarda Beslenme",
@@ -127,70 +139,23 @@
       ],
       "hash": "c59bc209b9ca80a953c9dcf78518831a9aebd9eec60710f8dbe428ca0339fa7e",
       "formDate": "10.07.2025",
-      "grade": "12",
+      "grade": "10",
       "schoolType": "MTAL",
       "year": "2026-2027",
-      "revision": 1
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/GENEL BESLENME 10 (Sağlık Hizmetleri).pdf",
+      "bookDate": "14.09.2026"
     },
     {
-      "name": "İLK YARDIM UYGULAMALARI 12",
+      "name": "SAĞLIK HİZMETLERİNDE İLETİŞİM 10",
       "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf12/saglik.rar",
-      "units": [
-        {
-          "theme": "İlkyardımın Temel İlkeleri",
-          "hours": "12",
-          "E": "İlkyardımın Temel İlkelerini Kavrayabilme\nBirinci Değerlendirme\nİkinci Değerlendirme",
-          "D": "Sağlık Bakanlığı İlkyardım Rehberi’ne uygun ilkyardımın temel uygulamalarını gerçekleştirir.\nSağlık Bakanlığı Temel Yaşam Desteği Rehberi’ne uygun hasta/yaralının birinci değerlendirmesini yapar.\nSağlık Bakanlığı Sağlık Bakanlığı İlk Yardım Rehberi’ne uygun hasta/yaralının ikinci değerlendirmesini yapar."
-        },
-        {
-          "theme": "Temel Yaşam Desteği",
-          "hours": "24",
-          "E": "Yetişkinde Temel Yaşam Desteği\nÇocukta Temel Yaşam Desteği\nBebekte Temel Yaşam Desteği",
-          "D": "Sağlık Bakanlığı Temel Yaşam Desteği Rehberi’ne uygun yetişkinde temel yaşam desteği uygular.\nSağlık Bakanlığı Temel Yaşam Desteği Rehberi’ne uygun çocukta temel yaşam desteği uygular.\nSağlık Bakanlığı Temel Yaşam Desteği Rehberi’ne uygun bebekte temel yaşam desteği uygular."
-        },
-        {
-          "theme": "Kanama ve Yaralanmalarda İlkyardım",
-          "hours": "18",
-          "E": "Dış Kanamalarda İlk Yardım\nİç Kanama ve Şokta İlk Yardım\nYaralanmalarda İlk Yardım",
-          "D": "Sağlık Bakanlığı İlkyardım Rehberi’ne uygun dış kanamalarda ilkyardım uygular.\nSağlık Bakanlığı İlkyardım Rehberi’ne uygun iç kanamalarda ve şokta ilkyardım uygular.\nSağlık Bakanlığı İlkyardım Rehberi’ne uygun yaralanmalarda ilkyardım uygular."
-        },
-        {
-          "theme": "Kırık, Çıkık ve Burkulmalarda İlkyardım",
-          "hours": "24",
-          "E": "Acil Bakım Gerektiren Hastalıklarda İlk Yardım\nZehirlenmelerde İlk Yardım\nSıcak Çarpması, Yanık ve Donmalarda İlk Yardım\nYabancı Cisim Kaçmasında İlk Yardım",
-          "D": "Sağlık Bakanlığı İlk Yardım Rehberi’ne uygun acil bakım gerektiren hastalıklarda ilk yardım uygular.\nSağlık Bakanlığı İlk Yardım Rehberi’ne uygun zehirlenmelerde ilk yardım uygular.\nSağlık Bakanlığı İlk Yardım Rehberi’ne uygun sıcak çarpması, yanık ve donmalarda ilk yardım uygular\nSağlık Bakanlığı İlk Yardım Rehberi’ne uygun vücuda yabancı cisim kaçmasında ilk yardım uygular."
-        },
-        {
-          "theme": "Diğer Acil Durumlarda İlkyardım",
-          "hours": "18",
-          "E": "Acil Taşıma Teknikleri ile Hasta/Yaralı Taşıma",
-          "D": "Sağlık Bakanlığı İlk Yardım Rehberi’ne ve vücut mekaniklerine uygun acil taşıma teknikleri ile hasta/yaralı taşır."
-        },
-        {
-          "theme": "Hasta / Yaralı Taşıma",
-          "hours": "12",
-          "E": "Hasta / Yaralı Taşıma",
-          "D": "Hasta / Yaralı Taşıma"
-        }
-      ],
-      "hash": "6a3ce36498d6e5b5efbee5447546cb240d22085f6239ae68d34e215022a2740a",
-      "formDate": "10.07.2025",
-      "grade": "12",
-      "schoolType": "MTAL",
-      "year": "2026-2027",
-      "revision": 1
-    },
-    {
-      "name": "SAĞLIK HİZMETLERİNDE İLETİŞİM 12",
-      "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf12/saglik.rar",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/saglik.rar",
       "units": [
         {
           "theme": "İletişim Süreci",
           "hours": "10",
-          "E": "İletişim Öğeleri Ve Şekilleri\nİletişim Çeşitleri\nKişiler Arası İletişim Engelleri\nKişiler Arası İletişimde Beden Dili\nToplumsal Kurallar\nToplumsal Gruplar\nHasta İle İletişim",
-          "D": "İletişim öğeleri ve şekillerini ayırt eder.\nİletişimin amacı açıklanır.\nİletişimin öğeleri açıklanır.\nİletişim sürecinin işleyişi açıklanır.\nİçsel ( öz iletişim) iletişim açıklanır.\nKişiler arası iletişim açıklanır.\nGrup iletişimi açıklanır.\nKitle iletişimi açıklanır.\nÖrgütsel iletişimi açıklanır.\nİletişim çeşitlerini açıklar.\nİletişim çeşitleri sıralanır.\nİletişim çeşitleri arasındaki farklar açıklanır.\nKişiler arası iletişim engellerini açıklar.\nKişiler arası iletişim engelleri sınıflandırılır.\nKişiler arası iletişimde engelleri aşma yolları açıklanır.\nKişiler arası iletişimde beden dilinin önemini açıklar.\nKendini doğru ifade etme açıklanır.\nDoğru algılama açıklanır.\nDoğru sorma açıklanır.\nBeden dilini etkin kullanma açıklanır.\nİnsan ilişkilerini düzenleyen toplumsal kuralları sıralar.\nGörgü kuralları açıklanır.\nGelenek ve görenekleri açıklanır.\nDini kuralları açıklanır.\nAhlak kuralları açıklanır.\nHukuk kuralları açıklanır.\nİnsan haklarını düzenleyen toplumsal kurallar arasındaki farklılıklar açıklanır.\nToplumsal grupların özelliklerine göre etkin iletişim kurar.\nToplumsal grupların özelliklerine göre sağlıklı iletişim kurma açıklanır\nFarklı gruplar ile sağlıklı iletişim ilişkileri açıklanır.\nToplumun sağlık kurumları ile ilişkileri açıklanır.\nHasta ile etkili iletişim kurar.\nHasta ile iletişim engellerini aşmak için sağlık personelinin dikkat etmesi gereken noktaları sıralanır.\nHasta ile sağlık personeli iletişimindeki davranışları sıralanır.\nÇocuk hasta ile iletişim kurma yolları açıklanır.\nBazı özel durumu olan (öfke yaşayan hasta, panik yaşayan hasta, tedaviyi reddeden hasta, felçli hasta, bilinci kapalı hasta vb.) hastalarla iletişim kurma yolları açıklanır.\nYaşlı hasta ile iletişim kurma yolları"
+          "E": "İletişim Amacı 17 1\nİletişimin Ögeleri 17 ÖĞRENME\nİletişim Süreci ve İşleyişi\nİçsel (Öz) İletişim / Kişiler Arası İletişim\nGrup İletişimi\nKitle İletişimi\nÖrgütsel İletişim / Sözlü İletişim\nSözsüz İletişim\nYazılı İletişim\nSimgesel İletişim / İletişim Çeşitleri Arasındaki Farklar",
+          "D": "İletişim öğeleri ve şekillerini ayırt eder.\nİletişim sürecinin işleyişi açıklanır.\nKitle iletişimi açıklanır.\nİletişim çeşitleri arasındaki farklar açıklanır.\nKişiler arası iletişimde engelleri aşma yolları açıklanır.\nDoğru sorma açıklanır.\nGelenek ve görenekleri açıklanır.\nHukuk kuralları açıklanır.\nFarklı gruplar ile sağlıklı iletişim ilişkileri açıklanır.\nHasta ile sağlık personeli iletişimindeki davranışları sıralanır."
         },
         {
           "theme": "Kişilerarası İletişim",
@@ -201,45 +166,106 @@
         {
           "theme": "Toplumsal İletişim",
           "hours": "10",
-          "E": "Toplumsal İletişim",
-          "D": "Toplumsal İletişim"
+          "E": "Toplumsal Kurallar – Görgü Kuralları\nToplumsal Kurallar – Din Kuralları\nToplumsal Kurallar – Ahlak Kuralları\nToplumsal Kurallar – Hukuk Kuralları\nToplumsal Kurallar – İnsan Haklarını Düzenleyen Kurallar ve Farklılıkları\nToplumsal Grupların Özelliklerine Göre Sağlıklı İletişim\nToplumsal Gruplar – Farklı Gruplarda Sağlıklı İletişim\nToplumsal Gruplar – Toplumun Sağlık Kurumları İle İlişkisi",
+          "D": "Toplumsal İletişim\nToplumsal İletişim\nToplumsal İletişim\nToplumsal İletişim\nToplumsal İletişim\nToplumsal İletişim\nToplumsal İletişim\nToplumsal İletişim",
+          "weights": "2,2,2,1,1,1,4,4"
         },
         {
           "theme": "Sağlıkta İletişim",
           "hours": "12",
-          "E": "Sağlıkta İletişim",
-          "D": "Sağlıkta İletişim"
+          "E": "Hasta ile İletişim\nHasta İle Sağlık Personeli İletişimindeki Davranışlar\nÇocuk Hasta İle İletişim Kurma Yolları\nÖzel Durumu Olan Hastalarla İletişim Kurma Yolları\nYaşlı Hasta İle İletişim Kurma Yolları\nÖzel Durumu Olan Hastaların Yakınları İle İletişim Kurma Yolları\nEngelli Bireylerle İletişim – Görme Yetersizliği Olan Bireyler İle İletişim Kurma Yolları\nEngelli Bireylerle İletişim – Konuşma Yetersizliği Olan Bireyler İle İletişim Kurma Yolları\nEngelli Bireylerle İletişim – İşitme Yetersizliği Olan Bireyler İle İletişim Kurma Yolları\nEngelli Bireylerle İletişim – Zihinsel Yetersizliği Olan Bireyler İle İletişim Kurma Yolları\nAfet Durumlarında İletişim Kurma Yolları\nSalgın Durumlarında İletişim Kurma Yolları",
+          "D": "Sağlıkta İletişim\nSağlıkta İletişim\nSağlıkta İletişim\nSağlıkta İletişim\nSağlıkta İletişim\nSağlıkta İletişim\nSağlıkta İletişim\nSağlıkta İletişim\nSağlıkta İletişim\nSağlıkta İletişim\nSağlıkta İletişim\nSağlıkta İletişim",
+          "weights": "1,1,1,2,3,3,3,1,1,3,2,2"
         },
         {
           "theme": "Meslek Etiği Ve İlkeleri",
           "hours": "10",
-          "E": "Meslek Etiği Ve İlkeleri",
-          "D": "Meslek Etiği Ve İlkeleri"
+          "E": "Etik İlkeler – Sağlık Meslek Etiği İlkeleri\nEtik Sorunlar / Etik Karar Verme Aşamaları\nEtik Kurullar\nHastane Etik Kurullarının Amaç, Görev ve Üyeleri\nEkip Çalışması – Ekibin Özellikleri\nEkip Çalışmasının Önemi\nEkip Çalışması – ğlık Ekibi Üyeleri ve Görevleri\nEkip Çalışması İçin Gerekli Bireysel ve Yönetsel Koşullar\nİnsan Hakları\nDünyada ve Türkiye’de Hasta Haklarının Gelişimi / Hasta Hakları",
+          "D": "Meslek Etiği Ve İlkeleri\nMeslek Etiği Ve İlkeleri\nMeslek Etiği Ve İlkeleri\nMeslek Etiği Ve İlkeleri\nMeslek Etiği Ve İlkeleri\nMeslek Etiği Ve İlkeleri\nMeslek Etiği Ve İlkeleri\nMeslek Etiği Ve İlkeleri\nMeslek Etiği Ve İlkeleri\nMeslek Etiği Ve İlkeleri",
+          "weights": "3,2,2,3,1,2,1,4,3,3"
         },
         {
           "theme": "Sağlık Hizmetleri Ve Personel Yönetimi",
           "hours": "10",
-          "E": "Sağlık Hizmetleri Ve Personel Yönetimi",
-          "D": "Sağlık Hizmetleri Ve Personel Yönetimi"
+          "E": "Türkiye’de Sağlık Hizmetlerinin İşleyişi\nSağlık Bakanlığının Görevleri\nSağlık Bakanlığı Merkez-Taşra Teşkilatı ve Hizmet Birimleri\nağlık Bakanlığına Bağlı Kuruluşlar\nSağlık Bakanlığına Bağlı Kurullar\nSağlıkla İlgili Ulusal ve Uluslararası Kuruluşlar\nSağlık Hizmeti Veren Kurumlar\nSağlık Hizmeti Veren Kurumlarda Çalışanlar\nEbe ve Hemşire Yardımcısı, Sağlık Bakım Teknisyeninin Birlikte Görev\nEbe ve Hemşire Yardımcısı, Sağlık Bakım Teknisyeninin Görev ve",
+          "D": "Sağlık Hizmetleri Ve Personel Yönetimi\nSağlık Hizmetleri Ve Personel Yönetimi\nSağlık Hizmetleri Ve Personel Yönetimi\nSağlık Hizmetleri Ve Personel Yönetimi\nSağlık Hizmetleri Ve Personel Yönetimi\nSağlık Hizmetleri Ve Personel Yönetimi\nSağlık Hizmetleri Ve Personel Yönetimi\nSağlık Hizmetleri Ve Personel Yönetimi\nSağlık Hizmetleri Ve Personel Yönetimi\nSağlık Hizmetleri Ve Personel Yönetimi"
         },
         {
           "theme": "Mesleki Mevzuat Ve Mobbing",
           "hours": "10",
-          "E": "Mesleki Mevzuat Ve Mobbing",
-          "D": "Mesleki Mevzuat Ve Mobbing"
+          "E": "Mevzuat İle İlgili Kavramlar 157 BİRİMİ\nMemurun İstihdam Şekilleri\nMemurun Ödev ve Sorumlulukları\nMobbing Çeşitleri\nMobbing Nedenleri\nMobbing Sayılabilecek Koşullar\nMobbingin Genel Belirtileri\nMobbing Karşısında Yapılacaklar\nMobbing – Sağlık Çalışanlarının Maruz Kaldığı Şiddet Türleri\nMobbing – Sağlık Çalışanlarının Şiddetten Korunması / Beyaz Kod",
+          "D": "Mesleki Mevzuat Ve Mobbing\nMesleki Mevzuat Ve Mobbing\nMesleki Mevzuat Ve Mobbing\nMesleki Mevzuat Ve Mobbing\nMesleki Mevzuat Ve Mobbing\nMesleki Mevzuat Ve Mobbing\nMesleki Mevzuat Ve Mobbing\nMesleki Mevzuat Ve Mobbing\nMesleki Mevzuat Ve Mobbing\nMesleki Mevzuat Ve Mobbing"
         }
       ],
       "hash": "3a8ecd7f66bb9995a82aab0c1a60531bde2f0c5279d367e2a6a51d5a4cf3d2e4",
       "formDate": "10.07.2025",
-      "grade": "12",
+      "grade": "10",
       "schoolType": "MTAL",
       "year": "2026-2027",
-      "revision": 1
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/SAĞLIK HİZMETLERİNDE İLETİŞİM 10 (Sağlık Hizmetleri).pdf",
+      "bookDate": "14.09.2026"
     },
     {
-      "name": "AFETLE MÜCADELE 12",
+      "name": "İLK YARDIM UYGULAMALARI 10",
       "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf12/saglik.rar",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/saglik.rar",
+      "units": [
+        {
+          "theme": "İlkyardımın Temel İlkeleri",
+          "hours": "12",
+          "E": "Temel Yaşam Desteği\nGüvenliğin Sağlanması\nHava Yolu Açıklığının Sağlanması / Solunumun Değerlendirilmesi\nGöğüs Basısı Uygulaması\nErişkinlerde Solunum Desteği (Suni Solunum)\nTemel Yaşam Desteği Uygulamasında Karşılaşılabilecek Sorunlar\nÇocuklarda Hava yolu Açıklığının Sağlanması\nÇocuklarda Solunumun Değerlendirilmesi\nÇocuklarda Solunumun Sağlanması\nOtomatik Şok Cihazı (OED) Uygulama Prensipleri\nErişkinlerde Otomatik Şok Cihazı (OED) Uygulama\nYetişkinlerde Tam Hava Yolu Tıkanıklığında İlk Yardım",
+          "D": "Sağlık Bakanlığı İlkyardım Rehberi’ne uygun ilkyardımın temel uygulamalarını gerçekleştirir.\nSağlık Bakanlığı İlkyardım Rehberi’ne uygun ilkyardımın temel uygulamalarını gerçekleştirir.\nSağlık Bakanlığı İlkyardım Rehberi’ne uygun ilkyardımın temel uygulamalarını gerçekleştirir.\nSağlık Bakanlığı İlkyardım Rehberi’ne uygun ilkyardımın temel uygulamalarını gerçekleştirir.\nSağlık Bakanlığı Temel Yaşam Desteği Rehberi’ne uygun hasta/yaralının birinci değerlendirmesini yapar.\nSağlık Bakanlığı Temel Yaşam Desteği Rehberi’ne uygun hasta/yaralının birinci değerlendirmesini yapar.\nSağlık Bakanlığı Temel Yaşam Desteği Rehberi’ne uygun hasta/yaralının birinci değerlendirmesini yapar.\nSağlık Bakanlığı Temel Yaşam Desteği Rehberi’ne uygun hasta/yaralının birinci değerlendirmesini yapar.\nSağlık Bakanlığı Sağlık Bakanlığı İlk Yardım Rehberi’ne uygun hasta/yaralının ikinci değerlendirmesini yapar.\nSağlık Bakanlığı Sağlık Bakanlığı İlk Yardım Rehberi’ne uygun hasta/yaralının ikinci değerlendirmesini yapar.\nSağlık Bakanlığı Sağlık Bakanlığı İlk Yardım Rehberi’ne uygun hasta/yaralının ikinci değerlendirmesini yapar.\nSağlık Bakanlığı Sağlık Bakanlığı İlk Yardım Rehberi’ne uygun hasta/yaralının ikinci değerlendirmesini yapar.",
+          "weights": "2,2,1,1,1,6,6,1,9,1,12,12"
+        },
+        {
+          "theme": "Temel Yaşam Desteği",
+          "hours": "24",
+          "E": "Dış Kanamalarda İlk Yardım – Kanama ve Çeşitleri\nDış Kanamalarda İlk Yardım – Kanamanın Değerlendirilmesi\nDış Kanamalarda Kanama Durdurma Yöntemleri\nDış Kanamalarda İlk Yardım – Uzuv Kopmasında İlk Yardım\nİç Kanamalarda İlk Yardım\nŞokta İlk Yardım\nBurun ve Kulak Kanamasında İlk Yardım\nYaralanmalarda İlk Yardım – Yara Çeşitleri\nYaralanmalarda İlk Yardım – Baş, Boyun ve Omurga Yaralanmalarında İlk Yardım\nYaralanmalarda İlk Yardım – Göğüs Yaralanmalarında İlk Yardım\nYaralanmalarda İlk Yardım – Karın Yaralanmalarında İlk Yardım\nYaralanmalarda İlk Yardım – Ezilme Yaralanmaları",
+          "D": "Sağlık Bakanlığı Temel Yaşam Desteği Rehberi’ne uygun yetişkinde temel yaşam desteği uygular.\nSağlık Bakanlığı Temel Yaşam Desteği Rehberi’ne uygun yetişkinde temel yaşam desteği uygular.\nSağlık Bakanlığı Temel Yaşam Desteği Rehberi’ne uygun yetişkinde temel yaşam desteği uygular.\nSağlık Bakanlığı Temel Yaşam Desteği Rehberi’ne uygun yetişkinde temel yaşam desteği uygular.\nSağlık Bakanlığı Temel Yaşam Desteği Rehberi’ne uygun çocukta temel yaşam desteği uygular.\nSağlık Bakanlığı Temel Yaşam Desteği Rehberi’ne uygun çocukta temel yaşam desteği uygular.\nSağlık Bakanlığı Temel Yaşam Desteği Rehberi’ne uygun çocukta temel yaşam desteği uygular.\nSağlık Bakanlığı Temel Yaşam Desteği Rehberi’ne uygun çocukta temel yaşam desteği uygular.\nSağlık Bakanlığı Temel Yaşam Desteği Rehberi’ne uygun bebekte temel yaşam desteği uygular.\nSağlık Bakanlığı Temel Yaşam Desteği Rehberi’ne uygun bebekte temel yaşam desteği uygular.\nSağlık Bakanlığı Temel Yaşam Desteği Rehberi’ne uygun bebekte temel yaşam desteği uygular.\nSağlık Bakanlığı Temel Yaşam Desteği Rehberi’ne uygun bebekte temel yaşam desteği uygular.",
+          "weights": "2,2,10,2,1,4,3,2,7,7,1,1"
+        },
+        {
+          "theme": "Kanama ve Yaralanmalarda İlkyardım",
+          "hours": "18",
+          "E": "Kırık ve Çeşitleri\nKırık Belirtileri ve Kırıkta İlk Yardım\nBurkulma ve Belirtileri\nSargı ve Çeşitleri / Sargı Yöntemleri\nBaş ve Omurga Kırıklarında İlk Yardım\nBoyun Bölgesine Tespit Uygulama\nOmuz Çıkığında İlk Yardım Uygulaması\nKol Kemiği (Pazı Kemiği) Kırığında İlk Yardım Uygulaması\nÖn Kol, El Bileği ve El Kemiklerinde Oluşan Kırıklarda İlk Yardım Uygulaması\nKalça Kemiği Kırığında İlk Yardım Uygulamaları\nDiz Kırığında İlk Yardım Uygulamaları\nBaldır Bölgesi Kırıklarında İlk Yardım Uygulamaları",
+          "D": "Sağlık Bakanlığı İlkyardım Rehberi’ne uygun dış kanamalarda ilkyardım uygular.\nSağlık Bakanlığı İlkyardım Rehberi’ne uygun dış kanamalarda ilkyardım uygular.\nSağlık Bakanlığı İlkyardım Rehberi’ne uygun dış kanamalarda ilkyardım uygular.\nSağlık Bakanlığı İlkyardım Rehberi’ne uygun dış kanamalarda ilkyardım uygular.\nSağlık Bakanlığı İlkyardım Rehberi’ne uygun iç kanamalarda ve şokta ilkyardım uygular.\nSağlık Bakanlığı İlkyardım Rehberi’ne uygun iç kanamalarda ve şokta ilkyardım uygular.\nSağlık Bakanlığı İlkyardım Rehberi’ne uygun iç kanamalarda ve şokta ilkyardım uygular.\nSağlık Bakanlığı İlkyardım Rehberi’ne uygun iç kanamalarda ve şokta ilkyardım uygular.\nSağlık Bakanlığı İlkyardım Rehberi’ne uygun yaralanmalarda ilkyardım uygular.\nSağlık Bakanlığı İlkyardım Rehberi’ne uygun yaralanmalarda ilkyardım uygular.\nSağlık Bakanlığı İlkyardım Rehberi’ne uygun yaralanmalarda ilkyardım uygular.\nSağlık Bakanlığı İlkyardım Rehberi’ne uygun yaralanmalarda ilkyardım uygular.",
+          "weights": "2,2,1,12,12,5,5,1,9,1,1,1"
+        },
+        {
+          "theme": "Kırık, Çıkık ve Burkulmalarda İlkyardım",
+          "hours": "24",
+          "E": "Bilinç Bozuklukları / Bilinç Bozukluklarında İlk Yardım\nAteşli Havalede İlk Yardım / İnmede (Felç) İlk Yardım\nŞeker Hastalığına (Diyabet) Bağlı Acil Durumlar\nNefes Darlığı İlk Yardım\nKalp Spazmı İle Kalp Krizi Arasındaki Farklılıklar\nZehirlenmelerde İlk Yardım – Sindirim Yoluyla Zehirlemeler / Enjeksiyon Yoluyla Zehirlenmeler\nZehirlenmelerde İlk Yardım – Ciltten Emilim Yoluyla Zehirlenmeler\nZehirlenmelerde İlk Yardım – Arı Sokmasında İlk Yardım / Akrep Sokmasında İlk Yardım\nDeniz Canlıları Sokmasında İlk Yardım / Sıcak Çarpmasında İlk Yardım\nYanıklarda İlk Yardım / Donmalarda İlk Yardım\nHipotermide İlk Yardım / Kulağa Yabancı Cisim Kaçmasında İlk Yardım\nBurun İçine Yabancı Cisim Kaçmasında İlk Yardım",
+          "D": "Sağlık Bakanlığı İlk Yardım Rehberi’ne uygun acil bakım gerektiren hastalıklarda ilk yardım uygular.\nSağlık Bakanlığı İlk Yardım Rehberi’ne uygun acil bakım gerektiren hastalıklarda ilk yardım uygular.\nSağlık Bakanlığı İlk Yardım Rehberi’ne uygun acil bakım gerektiren hastalıklarda ilk yardım uygular.\nSağlık Bakanlığı İlk Yardım Rehberi’ne uygun zehirlenmelerde ilk yardım uygular.\nSağlık Bakanlığı İlk Yardım Rehberi’ne uygun zehirlenmelerde ilk yardım uygular.\nSağlık Bakanlığı İlk Yardım Rehberi’ne uygun zehirlenmelerde ilk yardım uygular.\nSağlık Bakanlığı İlk Yardım Rehberi’ne uygun sıcak çarpması, yanık ve donmalarda ilk yardım uygular\nSağlık Bakanlığı İlk Yardım Rehberi’ne uygun sıcak çarpması, yanık ve donmalarda ilk yardım uygular\nSağlık Bakanlığı İlk Yardım Rehberi’ne uygun sıcak çarpması, yanık ve donmalarda ilk yardım uygular\nSağlık Bakanlığı İlk Yardım Rehberi’ne uygun vücuda yabancı cisim kaçmasında ilk yardım uygular.\nSağlık Bakanlığı İlk Yardım Rehberi’ne uygun vücuda yabancı cisim kaçmasında ilk yardım uygular.\nSağlık Bakanlığı İlk Yardım Rehberi’ne uygun vücuda yabancı cisim kaçmasında ilk yardım uygular.",
+          "weights": "4,6,4,3,3,2,6,1,7,7,1,1"
+        },
+        {
+          "theme": "Diğer Acil Durumlarda İlkyardım",
+          "hours": "18",
+          "E": "Hasta / Yaralı Taşınmasında Genel Kurallar\nSürükleme Yöntemiyle Hasta / Yaralı Taşıma\nAraç İçinden Hasta / Yaralı Çıkarma (Rentek Manevrası)\nBir Kişiyle Hasta / Yaralı Taşıma Yöntemleri\nİki Kişiyle Hasta / Yaralı TaşımaYöntemleri\nBattaniye ile Sedye Oluşturma Yöntemi\nSedye Üzerine Hasta / Yaralı Yerleştirme Yöntemleri\nSedyeyle Hasta / Yaralı Taşıma",
+          "D": "Sağlık Bakanlığı İlk Yardım Rehberi’ne ve vücut mekaniklerine uygun acil taşıma teknikleri ile hasta/yaralı taşır.\nSağlık Bakanlığı İlk Yardım Rehberi’ne ve vücut mekaniklerine uygun acil taşıma teknikleri ile hasta/yaralı taşır.\nSağlık Bakanlığı İlk Yardım Rehberi’ne ve vücut mekaniklerine uygun acil taşıma teknikleri ile hasta/yaralı taşır.\nSağlık Bakanlığı İlk Yardım Rehberi’ne ve vücut mekaniklerine uygun acil taşıma teknikleri ile hasta/yaralı taşır.\nSağlık Bakanlığı İlk Yardım Rehberi’ne ve vücut mekaniklerine uygun acil taşıma teknikleri ile hasta/yaralı taşır.\nSağlık Bakanlığı İlk Yardım Rehberi’ne ve vücut mekaniklerine uygun acil taşıma teknikleri ile hasta/yaralı taşır.\nSağlık Bakanlığı İlk Yardım Rehberi’ne ve vücut mekaniklerine uygun acil taşıma teknikleri ile hasta/yaralı taşır.\nSağlık Bakanlığı İlk Yardım Rehberi’ne ve vücut mekaniklerine uygun acil taşıma teknikleri ile hasta/yaralı taşır.",
+          "weights": "1,5,3,5,4,4,10,10"
+        },
+        {
+          "theme": "Hasta / Yaralı Taşıma",
+          "hours": "12",
+          "E": "Hasta / Yaralı Taşıma",
+          "D": "Hasta / Yaralı Taşıma"
+        }
+      ],
+      "hash": "6a3ce36498d6e5b5efbee5447546cb240d22085f6239ae68d34e215022a2740a",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/İLK YARDIM UYGULAMALARI 10 (Sağlık Hizmetleri).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "AFETLE MÜCADELE 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/saglik.rar",
       "units": [
         {
           "theme": "Afetlerle Mücadelede Temel Bilgi ve Kavramlar",
@@ -298,17 +324,15 @@
       ],
       "hash": "b60153d0d54e22ca761eecb6dcd2688ea5dbfd030a075d19fdb4085475a18ed3",
       "formDate": "10.07.2025",
-      "grade": "12",
+      "grade": "10",
       "schoolType": "MTAL",
       "year": "2026-2027",
-      "revision": 1,
-      "book": "/upload/dersmateryali/pdf/AFETLE MÜCADELE 11-12 (Sağlık Hizmetleri-Hasta ve Yaşlı Hizmetleri).pdf",
-      "bookDate": "14.09.2026"
+      "revision": 1
     },
     {
       "name": "EBE YARDIMCILIĞI MESLEKİ UYGULAMALAR 11",
       "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf12/saglik.rar",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/saglik.rar",
       "units": [
         {
           "theme": "Kadın Üreme Sağlığı, Gebelik ve Fetüs Fizyolojisi",
@@ -319,68 +343,68 @@
         {
           "theme": "Doğum Öncesi Bakım",
           "hours": "20",
-          "E": "1-Gebelik ve doğum öncesi izlem 2-Gebelik ve doğuma hazırlık eğitimleri",
-          "D": "1- İş sağlığı ve güvenliği tedbirlerini alarak Doğum Öncesi Bakım Yönetim Rehberi doğrultusunda sağlıklı bir gebelik süreci için doğum öncesi bakımda ebeye yardım eder."
+          "E": "Nitelikli doğum öncesi bakım amacı – Doğum öncesi bakım ve izlem takvimi\nİzlem planında yapılacaklar, Doğum öncesi izlemde öykü alma çeşitleri\nDoğum öncesi izlemde fizik muayene – Gebelikte bağışıklamanın önemi\nGebelikte vitamin, mineral desteğinin önemi – Gebelikte meydana gelen değişiklikler\nGebelikle bilgilendirme ve danışmanlığın önemi – Gebelikte bilgilendirme ve danışmanlık yapılacak konular sıralanır. 2-\nGebeliğe hazırlık eğitimi( gebelikte beslenme, beslenme açısından alması – Gebelikte yapılan taramalar",
+          "D": "1- İş sağlığı ve güvenliği tedbirlerini alarak Doğum Öncesi Bakım Yönetim Rehberi doğrultusunda sağlıklı bir gebelik süreci için doğum öncesi bakımda ebeye yardım eder.\n1- İş sağlığı ve güvenliği tedbirlerini alarak Doğum Öncesi Bakım Yönetim Rehberi doğrultusunda sağlıklı bir gebelik süreci için doğum öncesi bakımda ebeye yardım eder.\n1- İş sağlığı ve güvenliği tedbirlerini alarak Doğum Öncesi Bakım Yönetim Rehberi doğrultusunda sağlıklı bir gebelik süreci için doğum öncesi bakımda ebeye yardım eder.\n1- İş sağlığı ve güvenliği tedbirlerini alarak Doğum Öncesi Bakım Yönetim Rehberi doğrultusunda sağlıklı bir gebelik süreci için doğum öncesi bakımda ebeye yardım eder.\n1- İş sağlığı ve güvenliği tedbirlerini alarak Doğum Öncesi Bakım Yönetim Rehberi doğrultusunda sağlıklı bir gebelik süreci için doğum öncesi bakımda ebeye yardım eder.\n1- İş sağlığı ve güvenliği tedbirlerini alarak Doğum Öncesi Bakım Yönetim Rehberi doğrultusunda sağlıklı bir gebelik süreci için doğum öncesi bakımda ebeye yardım eder."
         },
         {
           "theme": "Gebelik ve Doğumla İlgili Riskli Durumlar",
           "hours": "24",
-          "E": "1-Riskli gebelikler 2-Doğum öncesi kanamalar",
-          "D": "1- Sağlık Bakanlığı Riskli Gebelikler Yönetim Rehberi doğrultusunda riskli gebelikleri ayırt eder."
+          "E": "Gebelik öncesi ve gebelik dönemine ait risk faktörleri – Kardiyovasküler hastalıklarda gebeliğin olası riskleri\nRenal hastalıklarda gebeliğin olası riskleri – Diabette gebeliğin olası riskleri\nTiroid hastalıklarında gebeliğin olası riskleri – Astım hastalığında gebeliğin olası riskleri\nEpilepsi hastalığında gebeliğin olası riskleri – Talasemide gebeliğin olası riskleri\nRh uyuşmazlığında olası riskleri – Adölesan gebeliğinin olası risklerini\nİleri yaş gebeliğinin olası riskleri – Sağlık bakanlığı riskli gebelik yönetim rehberi referans alınmalıdır. 2-",
+          "D": "1- Sağlık Bakanlığı Riskli Gebelikler Yönetim Rehberi doğrultusunda riskli gebelikleri ayırt eder.\n1- Sağlık Bakanlığı Riskli Gebelikler Yönetim Rehberi doğrultusunda riskli gebelikleri ayırt eder.\n1- Sağlık Bakanlığı Riskli Gebelikler Yönetim Rehberi doğrultusunda riskli gebelikleri ayırt eder.\n1- Sağlık Bakanlığı Riskli Gebelikler Yönetim Rehberi doğrultusunda riskli gebelikleri ayırt eder.\n1- Sağlık Bakanlığı Riskli Gebelikler Yönetim Rehberi doğrultusunda riskli gebelikleri ayırt eder.\n1- Sağlık Bakanlığı Riskli Gebelikler Yönetim Rehberi doğrultusunda riskli gebelikleri ayırt eder."
         },
         {
           "theme": "Doğum Salonu ve Travay Odası",
           "hours": "12",
-          "E": "1-Travay odası 2-Doğum salonu",
-          "D": "1- İş sağlığı ve güvenliği tedbirleri ve kalite yönetim standartları doğrultusunda travay odasındaki ekipmanların temizlik ve kontrolünü yaparak travay odasını kullanıma hazır hâle getirir."
+          "E": "1-Travay odası 2-Doğum salonu – Travay odasının özellikleri\n1-Travay odası 2-Doğum salonu – Travay odasında bulunan eşyaların özellikleri\n1-Travay odası 2-Doğum salonu – Travay odasındaki teknik ünitelerin özellikleri açıklanır. 2- İş sağlığı\n1-Travay odası 2-Doğum salonu – Doğum salonunun özellikleri",
+          "D": "1- İş sağlığı ve güvenliği tedbirleri ve kalite yönetim standartları doğrultusunda travay odasındaki ekipmanların temizlik ve kontrolünü yaparak travay odasını kullanıma hazır hâle getirir.\n1- İş sağlığı ve güvenliği tedbirleri ve kalite yönetim standartları doğrultusunda travay odasındaki ekipmanların temizlik ve kontrolünü yaparak travay odasını kullanıma hazır hâle getirir.\n1- İş sağlığı ve güvenliği tedbirleri ve kalite yönetim standartları doğrultusunda travay odasındaki ekipmanların temizlik ve kontrolünü yaparak travay odasını kullanıma hazır hâle getirir.\n1- İş sağlığı ve güvenliği tedbirleri ve kalite yönetim standartları doğrultusunda travay odasındaki ekipmanların temizlik ve kontrolünü yaparak travay odasını kullanıma hazır hâle getirir."
         },
         {
           "theme": "Doğum Eyleminde Ebeye Yardım",
           "hours": "36",
-          "E": "1-Doğumda psikolojik destek 2-Normal doğum 3-Yenidoğanın değerlendirilmesi ve bakımı 4-Doğum sonu komplikasyonlar",
-          "D": "1- Etkili iletişim tekniklerini kullanarak doğum sırasında gebenin ağrı ve doğum korkusuyla başa çıkmasına yardım eder."
+          "E": "Gebedeki stres faktörleri – Doğum eyleminin kadın üzerindeki psikolojik etkileri\nStresin doğum eylemine etkisi açıklanır. 2- İş sağlığı ve güvenliği – Normal doğumun özellikleri\nNormal doğumun evreleri – Bebek yönünden doğum\nEpizyotomi – Yenidoğanın bakımında kullanılan araç gereçler\nYenidoğanın bakımında kullanılan araç gereçlerin kullanım amaçları – Yenidoğanın doğum sonu bakım aşamaları sıralanır\nDoğum sonu kanamalarının önemi – Doğum travmaları",
+          "D": "1- Etkili iletişim tekniklerini kullanarak doğum sırasında gebenin ağrı ve doğum korkusuyla başa çıkmasına yardım eder.\n1- Etkili iletişim tekniklerini kullanarak doğum sırasında gebenin ağrı ve doğum korkusuyla başa çıkmasına yardım eder.\n1- Etkili iletişim tekniklerini kullanarak doğum sırasında gebenin ağrı ve doğum korkusuyla başa çıkmasına yardım eder.\n1- Etkili iletişim tekniklerini kullanarak doğum sırasında gebenin ağrı ve doğum korkusuyla başa çıkmasına yardım eder.\n1- Etkili iletişim tekniklerini kullanarak doğum sırasında gebenin ağrı ve doğum korkusuyla başa çıkmasına yardım eder.\n1- Etkili iletişim tekniklerini kullanarak doğum sırasında gebenin ağrı ve doğum korkusuyla başa çıkmasına yardım eder."
         },
         {
           "theme": "Doğum Sonrası Dönemde Anne Bakımı",
           "hours": "20",
-          "E": "1- Lohusa bakımı 2- Meme bakımı ve emzirme tekniği",
-          "D": "1- İş sağlığı ve güvenliği tedbirlerini alarak Doğum Sonu Bakım Yönetim Rehberi’ne göre ebenin önerileri doğrultusunda lohusa bakımına yardımcı olur."
+          "E": "Pueperium ( lohusalık ) dönemi ve özellikleri, İnvolusyon\nLoşia ve karakteri açıklanır. Laktasyon ( süt salgılama ) fizyolojisi – Lohusalık bakımında yapılacaklar\nLohusalık egzersizleri açıklanır. 2- İş sağlığı ve güvenliği tedbirleri – Meme bakımında kullanılacak malzemeler\nMeme bakımının işlem basamakları – Emzirmenin önemi\nEmzirme tekniği – Emzirmede dikkat edilecek hususlar\nEmzirmenin yararları – Emzirme döneminde, memede oluşabilecek sorunlar",
+          "D": "1- İş sağlığı ve güvenliği tedbirlerini alarak Doğum Sonu Bakım Yönetim Rehberi’ne göre ebenin önerileri doğrultusunda lohusa bakımına yardımcı olur.\n1- İş sağlığı ve güvenliği tedbirlerini alarak Doğum Sonu Bakım Yönetim Rehberi’ne göre ebenin önerileri doğrultusunda lohusa bakımına yardımcı olur.\n1- İş sağlığı ve güvenliği tedbirlerini alarak Doğum Sonu Bakım Yönetim Rehberi’ne göre ebenin önerileri doğrultusunda lohusa bakımına yardımcı olur.\n1- İş sağlığı ve güvenliği tedbirlerini alarak Doğum Sonu Bakım Yönetim Rehberi’ne göre ebenin önerileri doğrultusunda lohusa bakımına yardımcı olur.\n1- İş sağlığı ve güvenliği tedbirlerini alarak Doğum Sonu Bakım Yönetim Rehberi’ne göre ebenin önerileri doğrultusunda lohusa bakımına yardımcı olur.\n1- İş sağlığı ve güvenliği tedbirlerini alarak Doğum Sonu Bakım Yönetim Rehberi’ne göre ebenin önerileri doğrultusunda lohusa bakımına yardımcı olur."
         },
         {
           "theme": "Yenidoğanın Değerlendirilmesi",
           "hours": "18",
-          "E": "Yenidoğan ünitesi",
-          "D": "İş sağlığı ve güvenliği tedbirlerini alarak Sağlık Bakanlığı Yenidoğan Bakım Standartları Genelgesi’ne göre yenidoğan ünitesini hazır hâle getirir."
+          "E": "Yenidoğan ünitesi – Yenidoğan ünitesinin fiziksel özellikleri\nYenidoğan ünitesi – Yenidoğan ünitesinde kullanılan araç gereçler\nYenidoğan ünitesi – Kuvözün kullanım amacı\nYenidoğan ünitesi – Kuvözün özellikleri\nYenidoğan ünitesi – Kuvözün bakımı ve temizliği",
+          "D": "İş sağlığı ve güvenliği tedbirlerini alarak Sağlık Bakanlığı Yenidoğan Bakım Standartları Genelgesi’ne göre yenidoğan ünitesini hazır hâle getirir.\nİş sağlığı ve güvenliği tedbirlerini alarak Sağlık Bakanlığı Yenidoğan Bakım Standartları Genelgesi’ne göre yenidoğan ünitesini hazır hâle getirir.\nİş sağlığı ve güvenliği tedbirlerini alarak Sağlık Bakanlığı Yenidoğan Bakım Standartları Genelgesi’ne göre yenidoğan ünitesini hazır hâle getirir.\nİş sağlığı ve güvenliği tedbirlerini alarak Sağlık Bakanlığı Yenidoğan Bakım Standartları Genelgesi’ne göre yenidoğan ünitesini hazır hâle getirir.\nİş sağlığı ve güvenliği tedbirlerini alarak Sağlık Bakanlığı Yenidoğan Bakım Standartları Genelgesi’ne göre yenidoğan ünitesini hazır hâle getirir."
         },
         {
           "theme": "Yenidoğan Sorunları",
           "hours": "16",
-          "E": "Yenidoğanın solunum sorunları\nYenidoğanda hematolojik sorunlar",
-          "D": "İş sağlığı ve güvenliği tedbirlerini alarak ekip anlayışı içinde solunum sorunu olan yenidoğanın bakımında ebe/hemşireye yardım eder.\nİş sağlığı ve güvenliği tedbirlerini alarak ekip anlayışı içinde hematolojik sorunu olan yenidoğanın bakımında ebe/hemşireye yardım eder."
+          "E": "Solunum yolu sorunlarında kullanılacak donanımlar (ekipmanları) – Yenidoğanda asfiksi belirtileri\nYenidoğanda atelektazi risk faktörleri – Respiratuvar Distres Sendromu(Hyalin membran hastalığı) hastalığının\nMekonyum aspirasyonunun belirtileri – Solunum yolu sorunlarının bakımında dikkat edilecek noktalar\nYenidoğanda hematolojik sorunlar – Yenidoğan sarılıklarını sınıflandırılır, Yenidoğan sarılıkları\nYenidoğanda hematolojik sorunlar – Eritroblastozis Fetalis’i (Rh uyuşmazlığı) – Kernikterus\nYenidoğan sarılıklarında uygulanan fototerapi yöntemi – Yeni doğanın hematolojik sorunları bakımında dikkat edilecek",
+          "D": "İş sağlığı ve güvenliği tedbirlerini alarak ekip anlayışı içinde solunum sorunu olan yenidoğanın bakımında ebe/hemşireye yardım eder.\nİş sağlığı ve güvenliği tedbirlerini alarak ekip anlayışı içinde solunum sorunu olan yenidoğanın bakımında ebe/hemşireye yardım eder.\nİş sağlığı ve güvenliği tedbirlerini alarak ekip anlayışı içinde solunum sorunu olan yenidoğanın bakımında ebe/hemşireye yardım eder.\nİş sağlığı ve güvenliği tedbirlerini alarak ekip anlayışı içinde hematolojik sorunu olan yenidoğanın bakımında ebe/hemşireye yardım eder.\nİş sağlığı ve güvenliği tedbirlerini alarak ekip anlayışı içinde hematolojik sorunu olan yenidoğanın bakımında ebe/hemşireye yardım eder.\nİş sağlığı ve güvenliği tedbirlerini alarak ekip anlayışı içinde hematolojik sorunu olan yenidoğanın bakımında ebe/hemşireye yardım eder."
         },
         {
           "theme": "Bebek Bakımı",
           "hours": "24",
-          "E": "Bebeğin günlük fiziksel bakımı\nBebeğin banyosu",
-          "D": "İş sağlığı ve güvenliği tedbirleri, bebek bakım kriterleri doğrultusunda hijyen kurallarına dikkat ederek bebeğin günlük fiziksel bakımına yardım eder.\nİş sağlığı ve güvenliği tedbirleri doğrultusunda uygun banyo ortamı hazırlayarak banyo yaptırma işlem sırasına göre bebeğin banyosuna yardım eder."
+          "E": "Bebeğin günlük fiziksel bakımı – Bebekte göz, ağız, göbek, tırnak ve alt bakımı\nBebeğin büyüme ve gelişmesinde uykunun (güvenli uyku) önemi – Bebek giysilerinin özellikleri\nBebeğin günlük fiziksel bakımı – Bebekte sık karşılaşılan problemler ( pişik, isilik, pamukçuk, konak\nBebeğin ağlama nedenleri – Bebek güvenliği ve iletişimle ilgili dikkat edilecek hususlar\nBebeğin banyosu – Bebek banyosunun önemi\nBebeğin banyosu – Bebek banyosunun çeşitleri, Bebek banyosunda dikkat edilecek hususlar\nBebeğin banyosu – Vücut banyosu işlem aşamaları\nBebeğin banyosu – Silme banyosu işlem aşamaları – Bebeğin banyo sonrası cilt bakımı ve masaj işlemleri",
+          "D": "İş sağlığı ve güvenliği tedbirleri, bebek bakım kriterleri doğrultusunda hijyen kurallarına dikkat ederek bebeğin günlük fiziksel bakımına yardım eder.\nİş sağlığı ve güvenliği tedbirleri, bebek bakım kriterleri doğrultusunda hijyen kurallarına dikkat ederek bebeğin günlük fiziksel bakımına yardım eder.\nİş sağlığı ve güvenliği tedbirleri, bebek bakım kriterleri doğrultusunda hijyen kurallarına dikkat ederek bebeğin günlük fiziksel bakımına yardım eder.\nİş sağlığı ve güvenliği tedbirleri, bebek bakım kriterleri doğrultusunda hijyen kurallarına dikkat ederek bebeğin günlük fiziksel bakımına yardım eder.\nİş sağlığı ve güvenliği tedbirleri doğrultusunda uygun banyo ortamı hazırlayarak banyo yaptırma işlem sırasına göre bebeğin banyosuna yardım eder.\nİş sağlığı ve güvenliği tedbirleri doğrultusunda uygun banyo ortamı hazırlayarak banyo yaptırma işlem sırasına göre bebeğin banyosuna yardım eder.\nİş sağlığı ve güvenliği tedbirleri doğrultusunda uygun banyo ortamı hazırlayarak banyo yaptırma işlem sırasına göre bebeğin banyosuna yardım eder.\nİş sağlığı ve güvenliği tedbirleri doğrultusunda uygun banyo ortamı hazırlayarak banyo yaptırma işlem sırasına göre bebeğin banyosuna yardım eder."
         },
         {
           "theme": "Büyüme ve Gelişme",
           "hours": "22",
-          "E": "Büyüme ve gelişme dönemleri\nBüyüme ve gelişmesinin değerlendirilmesi",
-          "D": "Çocukların gelişim özelliklerinin farkında olarak büyüme ve gelişme dönemlerini ayırt eder.\nÖlçüm kurallarına uyarak Denver gelişim skalası ve persentil tabloları ile normal büyüme gelişme ölçütleri doğrultusunda bebeğin değerlendirilmesine yardım eder."
+          "E": "Büyüme ve gelişme dönemleri – Büyüme, gelişme ve olgunlaşma kavramları\nBüyüme ve gelişme dönemleri – Çocuklarda büyüme ve gelişme takibinin önemi\nBüyüme ve gelişme dönemleri – Çocuklarda büyüme ve gelişme dönemleri ile gelişim özellikleri\nBüyümenin değerlendirilmesinde kullanılan ölçütler\nKilo ölçüm tekniği\nKilo ölçümünde dikkat edilecek kurallar\nBoy ölçüm tekniği, Boy ölçümünde dikkat edilecek kurallar",
+          "D": "Çocukların gelişim özelliklerinin farkında olarak büyüme ve gelişme dönemlerini ayırt eder.\nÇocukların gelişim özelliklerinin farkında olarak büyüme ve gelişme dönemlerini ayırt eder.\nÇocukların gelişim özelliklerinin farkında olarak büyüme ve gelişme dönemlerini ayırt eder.\nÖlçüm kurallarına uyarak Denver gelişim skalası ve persentil tabloları ile normal büyüme gelişme ölçütleri doğrultusunda bebeğin değerlendirilmesine yardım eder.\nÖlçüm kurallarına uyarak Denver gelişim skalası ve persentil tabloları ile normal büyüme gelişme ölçütleri doğrultusunda bebeğin değerlendirilmesine yardım eder.\nÖlçüm kurallarına uyarak Denver gelişim skalası ve persentil tabloları ile normal büyüme gelişme ölçütleri doğrultusunda bebeğin değerlendirilmesine yardım eder.\nÖlçüm kurallarına uyarak Denver gelişim skalası ve persentil tabloları ile normal büyüme gelişme ölçütleri doğrultusunda bebeğin değerlendirilmesine yardım eder."
         },
         {
           "theme": "Çocuklarda Büyüme ve Gelişme Bozuklukları",
           "hours": "24",
-          "E": "Çocuklarda sıvı elektrolit dengesi bozuklukları",
-          "D": "İş sağlığı ve güvenliği tedbirleri doğrultusunda sıvı elektrolit kaybının yaratacağı sorunların bilincinde olarak çocuklarda sıvı elektrolit dengesi bozukluklarının tedavisinde ebe/hemşireye yardım eder."
+          "E": "Suyun vücut için önemini\nVücut sıvıları ile ilgili kavramlar\nVücudun sıvı dengesi\nVücut sıvılarındaki elektrolitleri\nElektrolitlerin vücuttaki görevlerini\nVücut sıvılarındaki anyon ve katyonları",
+          "D": "İş sağlığı ve güvenliği tedbirleri doğrultusunda sıvı elektrolit kaybının yaratacağı sorunların bilincinde olarak çocuklarda sıvı elektrolit dengesi bozukluklarının tedavisinde ebe/hemşireye yardım eder.\nİş sağlığı ve güvenliği tedbirleri doğrultusunda sıvı elektrolit kaybının yaratacağı sorunların bilincinde olarak çocuklarda sıvı elektrolit dengesi bozukluklarının tedavisinde ebe/hemşireye yardım eder.\nİş sağlığı ve güvenliği tedbirleri doğrultusunda sıvı elektrolit kaybının yaratacağı sorunların bilincinde olarak çocuklarda sıvı elektrolit dengesi bozukluklarının tedavisinde ebe/hemşireye yardım eder.\nİş sağlığı ve güvenliği tedbirleri doğrultusunda sıvı elektrolit kaybının yaratacağı sorunların bilincinde olarak çocuklarda sıvı elektrolit dengesi bozukluklarının tedavisinde ebe/hemşireye yardım eder.\nİş sağlığı ve güvenliği tedbirleri doğrultusunda sıvı elektrolit kaybının yaratacağı sorunların bilincinde olarak çocuklarda sıvı elektrolit dengesi bozukluklarının tedavisinde ebe/hemşireye yardım eder.\nİş sağlığı ve güvenliği tedbirleri doğrultusunda sıvı elektrolit kaybının yaratacağı sorunların bilincinde olarak çocuklarda sıvı elektrolit dengesi bozukluklarının tedavisinde ebe/hemşireye yardım eder."
         },
         {
           "theme": "Çocuklarda Koruyucu Önlemler",
           "hours": "20",
-          "E": "Çocuk sağlığını koruma ve geliştirme çalışmaları\nÇocukluk kazaları, Çocuk ihmal ve istismarı",
-          "D": "İş sağlığı ve güvenliği tedbirleri, UNICEF’ in bebek ve çocuk izlem protokolleri doğrultusunda çocuk sağlığını koruma ve geliştirme çalışmalarında sorumluluk alarak ebe/hemşireye yardım eder.\nİş sağlığı ve güvenliği tedbirleri, UNICEF’ in bebek ve çocuk izlem protokolleri doğrultusunda çocukları kazalardan, ihmal ve istismardan koruma önlemleri alır."
+          "E": "Çocuk sağlığının korunması ile ilgili kavramlar – Çocuk nüfusunu etkileyen faktörler\nÇocuk sağlığının korunması için yapılan uygulamalar – Sağlam çocuk izleme ilkeler\nÇocuk izlem sıklığı ve süreleri – Çocukluk dönemi aşıları\nKazalarla ilgili kavramlar – Çocukları yanıklardan korumak için alınması gereken önlemler\nÇocukları zehirlenmelerden korumak için alınması gereken önlemler – Çocukları elektrik çarpmalarından korumak için al\nÇocukları travmalardan/ düşmelerden korumak için alınması gereken önlemler – Çocuk ihmali ve istismarı",
+          "D": "İş sağlığı ve güvenliği tedbirleri, UNICEF’ in bebek ve çocuk izlem protokolleri doğrultusunda çocuk sağlığını koruma ve geliştirme çalışmalarında sorumluluk alarak ebe/hemşireye yardım eder.\nİş sağlığı ve güvenliği tedbirleri, UNICEF’ in bebek ve çocuk izlem protokolleri doğrultusunda çocuk sağlığını koruma ve geliştirme çalışmalarında sorumluluk alarak ebe/hemşireye yardım eder.\nİş sağlığı ve güvenliği tedbirleri, UNICEF’ in bebek ve çocuk izlem protokolleri doğrultusunda çocuk sağlığını koruma ve geliştirme çalışmalarında sorumluluk alarak ebe/hemşireye yardım eder.\nİş sağlığı ve güvenliği tedbirleri, UNICEF’ in bebek ve çocuk izlem protokolleri doğrultusunda çocukları kazalardan, ihmal ve istismardan koruma önlemleri alır.\nİş sağlığı ve güvenliği tedbirleri, UNICEF’ in bebek ve çocuk izlem protokolleri doğrultusunda çocukları kazalardan, ihmal ve istismardan koruma önlemleri alır.\nİş sağlığı ve güvenliği tedbirleri, UNICEF’ in bebek ve çocuk izlem protokolleri doğrultusunda çocukları kazalardan, ihmal ve istismardan koruma önlemleri alır."
         },
         {
           "theme": "Kadın Hastalıkları Muayene Yöntemleri",
@@ -409,9 +433,9 @@
       "revision": 1
     },
     {
-      "name": "ENGELLİ BAKIMI 12",
+      "name": "ENGELLİ BAKIMI 10",
       "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf12/saglik.rar",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/saglik.rar",
       "units": [
         {
           "theme": "Engellilerin Toplumsal Yaşama Hazırlanması",
@@ -464,17 +488,15 @@
       ],
       "hash": "82faa62dae993c87a3376d8d8a17c087c94110d41e7364e4efa2d7bde09c85f3",
       "formDate": "10.07.2025",
-      "grade": "12",
+      "grade": "10",
       "schoolType": "MTAL",
       "year": "2026-2027",
-      "revision": 1,
-      "book": "/upload/dersmateryali/pdf/ENGELLİ BAKIMI 11-12 (Sağlık Hizmetleri-Hasta ve Yaşlı Hizmetleri).pdf",
-      "bookDate": "14.09.2026"
+      "revision": 1
     },
     {
-      "name": "ENGELLİ HİZMETLERİ 12",
+      "name": "ENGELLİ HİZMETLERİ 10",
       "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf12/saglik.rar",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/saglik.rar",
       "units": [
         {
           "theme": "Engelli Bireylerin Özellikleri",
@@ -533,65 +555,63 @@
       ],
       "hash": "d23fc6831d82f2368d00d182eef88436b4212fca3922f751f5a8b2ba79598692",
       "formDate": "10.07.2025",
-      "grade": "12",
+      "grade": "10",
       "schoolType": "MTAL",
       "year": "2026-2027",
-      "revision": 1,
-      "book": "/upload/dersmateryali/pdf/ENGELLİ HİZMETLERİ 11-12 ((Sağlık Hizmetleri-Hasta ve Yaşlı Hizmetleri).pdf",
-      "bookDate": "14.09.2026"
+      "revision": 1
     },
     {
       "name": "HEMŞİRE YARDIMCILIĞI MESLEKİ UYGULAMALAR 11",
       "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf12/saglik.rar",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/saglik.rar",
       "units": [
         {
           "theme": "Ameliyathane, Reanimasyon ve Yoğun Bakım Üniteleri",
           "hours": "38",
-          "E": "Ameliyathane hazırlığı\nReanimasyon ve Yoğun Bakım Üniteleri",
-          "D": "İş sağlığı ve güvenliği tedbirlerini alarak aseptik kurallara uygun olarak ameliyathane çalışma prensipleri doğrultusunda ameliyathanenin hazırlanmasına yardım eder.\nİş sağlığı ve güvenliği, aseptik kurallara uygun kalite yönetim standartları doğrultusunda reanimasyon ve yoğun bakım ünitelerinin hazırlanmasına yardım eder."
+          "E": "Ameliyathane hazırlığı – Ameliyathanenin hastane içindeki yeri ve fizikî yapısı – Ameliyathane içindeki üniteler\nAmeliyathane hazırlığı – Scrap hemşire, Scrap hemşirenin görevleri\nAmeliyathane hazırlığı – Sirkule hemşire, Sirkule hemşirenin görevleri\nAmeliyathane hazırlığı – Ameliyathanede çalışanların taşıması gereken özellikler – Ameliyat odasının hazırlığı\nAmeliyathane hazırlığı – Ameliyat ekibinin hazırlığı – Ameliyathanede kullanılacak tıbbi cihazlar\nAmeliyatta kullanılan cerrahi aletler – Ameliyathanede pozisyon vermede kullanılan yardımcı aparatlar\nReanimasyon ve Yoğun Bakım Üniteleri",
+          "D": "İş sağlığı ve güvenliği tedbirlerini alarak aseptik kurallara uygun olarak ameliyathane çalışma prensipleri doğrultusunda ameliyathanenin hazırlanmasına yardım eder.\nİş sağlığı ve güvenliği tedbirlerini alarak aseptik kurallara uygun olarak ameliyathane çalışma prensipleri doğrultusunda ameliyathanenin hazırlanmasına yardım eder.\nİş sağlığı ve güvenliği tedbirlerini alarak aseptik kurallara uygun olarak ameliyathane çalışma prensipleri doğrultusunda ameliyathanenin hazırlanmasına yardım eder.\nİş sağlığı ve güvenliği tedbirlerini alarak aseptik kurallara uygun olarak ameliyathane çalışma prensipleri doğrultusunda ameliyathanenin hazırlanmasına yardım eder.\nİş sağlığı ve güvenliği tedbirlerini alarak aseptik kurallara uygun olarak ameliyathane çalışma prensipleri doğrultusunda ameliyathanenin hazırlanmasına yardım eder.\nİş sağlığı ve güvenliği tedbirlerini alarak aseptik kurallara uygun olarak ameliyathane çalışma prensipleri doğrultusunda ameliyathanenin hazırlanmasına yardım eder.\nİş sağlığı ve güvenliği, aseptik kurallara uygun kalite yönetim standartları doğrultusunda reanimasyon ve yoğun bakım ünitelerinin hazırlanmasına yardım eder."
         },
         {
           "theme": "Diğer Bakım Uygulamaları",
           "hours": "40",
-          "E": "EKG Çekimi\nEEG Çekimi",
-          "D": "İş sağlığı ve güvenliği tedbirlerini alarak EKG çekiminde sağlık profesyoneline yardım eder.\nİş sağlığı ve güvenliği tedbirlerini alarak EEG çekiminde sağlık profesyoneline yardım eder."
+          "E": "EKG Çekimi – Elektrokardiografi (EKG )\nEKG Çekimi – EKG cihazının genel özellikleri\nEKG Çekimi – EKG çeşitleri\nEKG Çekimi – EKG’nin klinikte kullanım alanları\nEKG Çekimi – EKG çekilmesinde dikkat edilmesi gereken noktalar\nEEG Çekimi – Elektroensefalografi (EEG )\nEEG Çekimi – EEG’nin kullanım alanları\nEEG Çekimi – EEG çekilmesinde dikkat edilmesi gereken noktalar",
+          "D": "İş sağlığı ve güvenliği tedbirlerini alarak EKG çekiminde sağlık profesyoneline yardım eder.\nİş sağlığı ve güvenliği tedbirlerini alarak EKG çekiminde sağlık profesyoneline yardım eder.\nİş sağlığı ve güvenliği tedbirlerini alarak EKG çekiminde sağlık profesyoneline yardım eder.\nİş sağlığı ve güvenliği tedbirlerini alarak EKG çekiminde sağlık profesyoneline yardım eder.\nİş sağlığı ve güvenliği tedbirlerini alarak EKG çekiminde sağlık profesyoneline yardım eder.\nİş sağlığı ve güvenliği tedbirlerini alarak EEG çekiminde sağlık profesyoneline yardım eder.\nİş sağlığı ve güvenliği tedbirlerini alarak EEG çekiminde sağlık profesyoneline yardım eder.\nİş sağlığı ve güvenliği tedbirlerini alarak EEG çekiminde sağlık profesyoneline yardım eder."
         },
         {
           "theme": "Özel Tanı ve Tedavi Amaçlı Üniteler",
           "hours": "46",
-          "E": "Yenidoğan ünitesi\nYenidoğanın özellikleri\nÖzel durumu olan bebekler",
-          "D": "İş sağlığı ve güvenliği tedbirlerini alarak Sağlık Bakanlığı Yenidoğan Bakım Standartları Genelgesi’ne göre yenidoğan ünitesini hazır hâle getirir.\nYenidoğanın özelliklerini ayırt eder.\nÖzel durumu olan bebekleri ayırt eder."
+          "E": "Yenidoğan ünitesi – Yenidoğan ünitesinin fiziksel özellikleri – Yenidoğan ünitesinde kullanılan araç gereçler\nYenidoğan ünitesi – Kuvözün kullanım amacı – Kuvözün bakımı ve temizliği\nYenidoğan ünitesi – Fototerapi cihazının kullanım amacı – Fototerapi cihazının özellikleri ve bakımı\nYenidoğan ünitesi – Radyant ısıtıcılarının kullanım amacı – Pulse oksimetrenin kullanım amacı\nYenidoğan ünitesi – Pulse oksimetrenin özellikleri – Yenidoğan ünitesinde dikkat edilecek noktalar\nYenidoğanın özellikleri – Yenidoğanla ilgili kavramlar\nYenidoğanın özellikleri – Yenidoğanın ilk değerlendirmesi\nYenidoğanın özellikleri – Yenidoğanın fiziksel özellikleri\nYenidoğanın özellikleri – Yenidoğanın fizyolojik özellikleri\nYenidoğanın özellikleri – Yenidoğanın nörolojik özellikleri(algısal /refleksleri)\nÖzel durumu olan bebekler",
+          "D": "İş sağlığı ve güvenliği tedbirlerini alarak Sağlık Bakanlığı Yenidoğan Bakım Standartları Genelgesi’ne göre yenidoğan ünitesini hazır hâle getirir.\nİş sağlığı ve güvenliği tedbirlerini alarak Sağlık Bakanlığı Yenidoğan Bakım Standartları Genelgesi’ne göre yenidoğan ünitesini hazır hâle getirir.\nİş sağlığı ve güvenliği tedbirlerini alarak Sağlık Bakanlığı Yenidoğan Bakım Standartları Genelgesi’ne göre yenidoğan ünitesini hazır hâle getirir.\nİş sağlığı ve güvenliği tedbirlerini alarak Sağlık Bakanlığı Yenidoğan Bakım Standartları Genelgesi’ne göre yenidoğan ünitesini hazır hâle getirir.\nİş sağlığı ve güvenliği tedbirlerini alarak Sağlık Bakanlığı Yenidoğan Bakım Standartları Genelgesi’ne göre yenidoğan ünitesini hazır hâle getirir.\nYenidoğanın özelliklerini ayırt eder.\nYenidoğanın özelliklerini ayırt eder.\nYenidoğanın özelliklerini ayırt eder.\nYenidoğanın özelliklerini ayırt eder.\nYenidoğanın özelliklerini ayırt eder.\nÖzel durumu olan bebekleri ayırt eder."
         },
         {
           "theme": "Yenidoğanın Değerlendirilmesi",
           "hours": "24",
-          "E": "Yenidoğanın solunum sorunları",
-          "D": "İş sağlığı ve güvenliği tedbirlerini alarak ekip anlayışı içinde solunum sorunu olan yenidoğanın bakımında ebe/hemşireye yardım eder."
+          "E": "Yenidoğanın solunum sorunları – Solunum yolu sorunlarında kullanılacak donanımlar (ekipmanları)\nYenidoğanın solunum sorunları – Yenidoğanda asfiksi risk faktörlerini\nYenidoğanın solunum sorunları – Yenidoğanda asfiksi belirtileri\nYenidoğanın solunum sorunları – Yenidoğanda atelektazi risk faktörleri\nYenidoğanın solunum sorunları – Yenidoğanda atelektazi belirtileri",
+          "D": "İş sağlığı ve güvenliği tedbirlerini alarak ekip anlayışı içinde solunum sorunu olan yenidoğanın bakımında ebe/hemşireye yardım eder.\nİş sağlığı ve güvenliği tedbirlerini alarak ekip anlayışı içinde solunum sorunu olan yenidoğanın bakımında ebe/hemşireye yardım eder.\nİş sağlığı ve güvenliği tedbirlerini alarak ekip anlayışı içinde solunum sorunu olan yenidoğanın bakımında ebe/hemşireye yardım eder.\nİş sağlığı ve güvenliği tedbirlerini alarak ekip anlayışı içinde solunum sorunu olan yenidoğanın bakımında ebe/hemşireye yardım eder.\nİş sağlığı ve güvenliği tedbirlerini alarak ekip anlayışı içinde solunum sorunu olan yenidoğanın bakımında ebe/hemşireye yardım eder."
         },
         {
           "theme": "Yenidoğan Sorunları",
           "hours": "24",
-          "E": "Bebeğin günlük fiziksel bakımı\nBebeğin banyosu\nBebeğin beslenmesi",
-          "D": "İş sağlığı ve güvenliği tedbirleri, bebek bakım kriterleri doğrultusunda hijyen kurallarına dikkat ederek bebeğin günlük fiziksel bakımına yardım eder.\nİş sağlığı ve güvenliği tedbirleri doğrultusunda uygun banyo ortamı hazırlayarak banyo yaptırma işlem sırasına göre bebeğin banyosuna yardım eder.\nİş sağlığı ve güvenliği tedbirleri, WHO ve UNICEF kriterleri doğrultusunda hijyen kurallarına uyarak bebeğin beslenmesine yardım eder."
+          "E": "Bebekte göz, ağız, göbek, tırnak ve alt bakımı – Bebeğin büyüme ve gelişmesinde uykunun (güvenli uyku) önemi\nBebek giysilerinin özellikleri – Bebekte sık karşılaşılan problemler ( pişik, isilik, pamukçuk, konak\nBebeğin ağlama nedenleri – Bebek güvenliği ve iletişimle ilgili dikkat edilecek hususlar\nBebeğin banyosu – Bebek banyosunun önemi, Bebek banyosunun çeşitleri\nBebeğin banyosu – Bebek banyosunda dikkat edilecek hususlar – Vücut banyosu işlem aşamaları\nBebeğin banyosu – Silme banyosu işlem aşamaları – Bebeğin banyo sonrası cilt bakımı ve masaj işlemleri\nBebeğin beslenmesi – Anne sütünün özellikleri, Anne sütüyle beslenmenin önemi\nBebeğin beslenmesi – Emzirme ve emzirme sırasında dikkat edilecek noktalar – Meme bakımında dikkat edilecek noktalar\nAnne sütünün sağılması ve saklanması – Mama hazırlama ve mama ile beslenmede dikkat edilecek noktalar",
+          "D": "İş sağlığı ve güvenliği tedbirleri, bebek bakım kriterleri doğrultusunda hijyen kurallarına dikkat ederek bebeğin günlük fiziksel bakımına yardım eder.\nİş sağlığı ve güvenliği tedbirleri, bebek bakım kriterleri doğrultusunda hijyen kurallarına dikkat ederek bebeğin günlük fiziksel bakımına yardım eder.\nİş sağlığı ve güvenliği tedbirleri, bebek bakım kriterleri doğrultusunda hijyen kurallarına dikkat ederek bebeğin günlük fiziksel bakımına yardım eder.\nİş sağlığı ve güvenliği tedbirleri doğrultusunda uygun banyo ortamı hazırlayarak banyo yaptırma işlem sırasına göre bebeğin banyosuna yardım eder.\nİş sağlığı ve güvenliği tedbirleri doğrultusunda uygun banyo ortamı hazırlayarak banyo yaptırma işlem sırasına göre bebeğin banyosuna yardım eder.\nİş sağlığı ve güvenliği tedbirleri doğrultusunda uygun banyo ortamı hazırlayarak banyo yaptırma işlem sırasına göre bebeğin banyosuna yardım eder.\nİş sağlığı ve güvenliği tedbirleri, WHO ve UNICEF kriterleri doğrultusunda hijyen kurallarına uyarak bebeğin beslenmesine yardım eder.\nİş sağlığı ve güvenliği tedbirleri, WHO ve UNICEF kriterleri doğrultusunda hijyen kurallarına uyarak bebeğin beslenmesine yardım eder.\nİş sağlığı ve güvenliği tedbirleri, WHO ve UNICEF kriterleri doğrultusunda hijyen kurallarına uyarak bebeğin beslenmesine yardım eder."
         },
         {
           "theme": "Bebek Bakımı",
           "hours": "26",
-          "E": "Büyüme ve gelişme dönemleri\nBüyüme ve gelişmenin değerlendirilmesi",
-          "D": "Çocukların gelişim özelliklerinin farkında olarak büyüme ve gelişme dönemlerini ayırt eder.\nÖlçüm kurallarına uyarak Denver gelişim skalası ve persentil tabloları ile normal büyüme gelişme ölçütleri doğrultusunda bebeğin değerlendirilmesine yardım eder."
+          "E": "Büyüme ve gelişme dönemleri – Büyüme, gelişme ve olgunlaşma kavramları\nBüyüme ve gelişme dönemleri – Çocuklarda büyüme ve gelişme takibinin önemi\nBüyüme ve gelişme dönemleri – Çocuklarda büyüme ve gelişme dönemleri ile gelişim özellikleri\nBüyümenin değerlendirilmesinde kullanılan ölçütler – Kilo ölçümünde dikkat edilecek kurallar\nBoy ölçüm tekniği – Baş çevresi ölçüm tekniği\nBaş çevresi ölçümünde dikkat edilecek kurallar – Göğüs ve karın çevresi ölçümünde dikkat edilecek kurallar\nVücut bölümlerinin birbirine oranları – Kemiklerin olgunlaşma derecesi",
+          "D": "Çocukların gelişim özelliklerinin farkında olarak büyüme ve gelişme dönemlerini ayırt eder.\nÇocukların gelişim özelliklerinin farkında olarak büyüme ve gelişme dönemlerini ayırt eder.\nÇocukların gelişim özelliklerinin farkında olarak büyüme ve gelişme dönemlerini ayırt eder.\nÖlçüm kurallarına uyarak Denver gelişim skalası ve persentil tabloları ile normal büyüme gelişme ölçütleri doğrultusunda bebeğin değerlendirilmesine yardım eder.\nÖlçüm kurallarına uyarak Denver gelişim skalası ve persentil tabloları ile normal büyüme gelişme ölçütleri doğrultusunda bebeğin değerlendirilmesine yardım eder.\nÖlçüm kurallarına uyarak Denver gelişim skalası ve persentil tabloları ile normal büyüme gelişme ölçütleri doğrultusunda bebeğin değerlendirilmesine yardım eder.\nÖlçüm kurallarına uyarak Denver gelişim skalası ve persentil tabloları ile normal büyüme gelişme ölçütleri doğrultusunda bebeğin değerlendirilmesine yardım eder."
         },
         {
           "theme": "Büyüme ve Gelişme",
           "hours": "24",
-          "E": "Çocuklarda sıvı elektrolit dengesi bozuklukları",
-          "D": "İş sağlığı ve güvenliği tedbirleri doğrultusunda sıvı elektrolit kaybının yaratacağı sorunların bilincinde olarak çocuklarda sıvı elektrolit dengesi bozukluklarının tedavisinde ebe/hemşireye yardım eder."
+          "E": "Suyun vücut için önemini\nVücut sıvıları ile ilgili kavramlar, Vücudun sıvı dengesi\nVücut sıvılarındaki elektrolitleri – Elektrolitlerin vücuttaki görevlerini\nVücut sıvılarındaki anyon ve katyonları\nSıvı elektrolit dengesizliklerini – Çocuklarda dehidratasyon belirtileri\nÇocuklarda Dehidratasyon tedavisinde dikkat edilecek hususları – ORS (Oral Rehidratasyon Sıvısı) tedavisi",
+          "D": "İş sağlığı ve güvenliği tedbirleri doğrultusunda sıvı elektrolit kaybının yaratacağı sorunların bilincinde olarak çocuklarda sıvı elektrolit dengesi bozukluklarının tedavisinde ebe/hemşireye yardım eder.\nİş sağlığı ve güvenliği tedbirleri doğrultusunda sıvı elektrolit kaybının yaratacağı sorunların bilincinde olarak çocuklarda sıvı elektrolit dengesi bozukluklarının tedavisinde ebe/hemşireye yardım eder.\nİş sağlığı ve güvenliği tedbirleri doğrultusunda sıvı elektrolit kaybının yaratacağı sorunların bilincinde olarak çocuklarda sıvı elektrolit dengesi bozukluklarının tedavisinde ebe/hemşireye yardım eder.\nİş sağlığı ve güvenliği tedbirleri doğrultusunda sıvı elektrolit kaybının yaratacağı sorunların bilincinde olarak çocuklarda sıvı elektrolit dengesi bozukluklarının tedavisinde ebe/hemşireye yardım eder.\nİş sağlığı ve güvenliği tedbirleri doğrultusunda sıvı elektrolit kaybının yaratacağı sorunların bilincinde olarak çocuklarda sıvı elektrolit dengesi bozukluklarının tedavisinde ebe/hemşireye yardım eder.\nİş sağlığı ve güvenliği tedbirleri doğrultusunda sıvı elektrolit kaybının yaratacağı sorunların bilincinde olarak çocuklarda sıvı elektrolit dengesi bozukluklarının tedavisinde ebe/hemşireye yardım eder."
         },
         {
           "theme": "Çocuklarda Büyüme ve Gelişme Bozuklukları",
           "hours": "24",
-          "E": "Çocuk sağlığını koruma ve geliştirme çalışmaları\nÇocukluk kazaları, Çocuk ihmal ve istismarı",
-          "D": "İş sağlığı ve güvenliği tedbirleri, UNICEF’ in bebek ve çocuk izlem protokolleri doğrultusunda çocuk sağlığını koruma ve geliştirme çalışmalarında sorumluluk alarak ebe/hemşireye yardım eder.\nİş sağlığı ve güvenliği tedbirleri, UNICEF’ in bebek ve çocuk izlem protokolleri doğrultusunda çocukları kazalardan, ihmal ve istismardan koruma önlemleri alır."
+          "E": "Çocuk sağlığının korunması ile ilgili kavramlar – Çocuk sağlığı düzeyini gösteren demografik ölçütler\nÇocuk nüfusunu etkileyen faktörler – Çocuk sağlığının korunması için yapılan uygulamalar\nSağlam çocuk izleminin amaçları, Sağlam çocuk izleme ilkeler\nÇocuk izlem sıklığı ve süreleri – Çocukluk dönemi aşıları\nKazalarla ilgili kavramlar\nKaza oluşumunu kolaylaştıran faktörler – Çocukları yanıklardan korumak için alınması gereken önlemler\nÇocukları zehirlenmelerden korumak için alınması gereken önlemler – Çocukları boğulmalardan korumak için alınması ger\nÇocukları elektrik çarpmalarından korumak için alınması gereken önlemler – Çocukları travmalardan/ düşmelerden koruma",
+          "D": "İş sağlığı ve güvenliği tedbirleri, UNICEF’ in bebek ve çocuk izlem protokolleri doğrultusunda çocuk sağlığını koruma ve geliştirme çalışmalarında sorumluluk alarak ebe/hemşireye yardım eder.\nİş sağlığı ve güvenliği tedbirleri, UNICEF’ in bebek ve çocuk izlem protokolleri doğrultusunda çocuk sağlığını koruma ve geliştirme çalışmalarında sorumluluk alarak ebe/hemşireye yardım eder.\nİş sağlığı ve güvenliği tedbirleri, UNICEF’ in bebek ve çocuk izlem protokolleri doğrultusunda çocuk sağlığını koruma ve geliştirme çalışmalarında sorumluluk alarak ebe/hemşireye yardım eder.\nİş sağlığı ve güvenliği tedbirleri, UNICEF’ in bebek ve çocuk izlem protokolleri doğrultusunda çocuk sağlığını koruma ve geliştirme çalışmalarında sorumluluk alarak ebe/hemşireye yardım eder.\nİş sağlığı ve güvenliği tedbirleri, UNICEF’ in bebek ve çocuk izlem protokolleri doğrultusunda çocukları kazalardan, ihmal ve istismardan koruma önlemleri alır.\nİş sağlığı ve güvenliği tedbirleri, UNICEF’ in bebek ve çocuk izlem protokolleri doğrultusunda çocukları kazalardan, ihmal ve istismardan koruma önlemleri alır.\nİş sağlığı ve güvenliği tedbirleri, UNICEF’ in bebek ve çocuk izlem protokolleri doğrultusunda çocukları kazalardan, ihmal ve istismardan koruma önlemleri alır.\nİş sağlığı ve güvenliği tedbirleri, UNICEF’ in bebek ve çocuk izlem protokolleri doğrultusunda çocukları kazalardan, ihmal ve istismardan koruma önlemleri alır."
         },
         {
           "theme": "Çocuklarda Koruyucu Önlemler",
@@ -626,9 +646,9 @@
       "revision": 1
     },
     {
-      "name": "HİDROTERAPİ 12",
+      "name": "HİDROTERAPİ 10",
       "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf12/saglik.rar",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/saglik.rar",
       "units": [
         {
           "theme": "Hidroterapi",
@@ -669,17 +689,15 @@
       ],
       "hash": "48773fd7a7e6bfebefbbfa96a4e49fa2b4f4022c694744f91df6043421eb77fc",
       "formDate": "10.07.2025",
-      "grade": "12",
+      "grade": "10",
       "schoolType": "MTAL",
       "year": "2026-2027",
-      "revision": 1,
-      "book": "/upload/dersmateryali/pdf/HİDROTERAPİ 11-12 (Hasta ve Yaşlı Hizmetleri).pdf",
-      "bookDate": "14.09.2026"
+      "revision": 1
     },
     {
-      "name": "KLİNİK EGZERSİZ 12",
+      "name": "KLİNİK EGZERSİZ 10",
       "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf12/saglik.rar",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/saglik.rar",
       "units": [
         {
           "theme": "Kinezyoloji",
@@ -714,17 +732,15 @@
       ],
       "hash": "b8b7420e07c9d714eeb24fa1c951daf2f43296ae6c22a55a0f2c7d8010bac66f",
       "formDate": "10.07.2025",
-      "grade": "12",
+      "grade": "10",
       "schoolType": "MTAL",
       "year": "2026-2027",
-      "revision": 1,
-      "book": "/upload/dersmateryali/pdf/KLİNİK EGZERSİZ 11-12 (Hasta ve Yaşlı Hizmetleri).pdf",
-      "bookDate": "14.09.2026"
+      "revision": 1
     },
     {
-      "name": "MESLEKİ ALMANCA (HYH) 12",
+      "name": "MESLEKİ ALMANCA (HYH) 10",
       "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf12/saglik.rar",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/saglik.rar",
       "units": [
         {
           "theme": "Tanışma Terimleri",
@@ -765,17 +781,15 @@
       ],
       "hash": "c3b83e1f72973f83449f25bbb809ab491aea289169536bfd8c6198866fb31ebf",
       "formDate": "10.07.2025",
-      "grade": "12",
+      "grade": "10",
       "schoolType": "MTAL",
       "year": "2026-2027",
-      "revision": 1,
-      "book": "/upload/dersmateryali/pdf/MESLEKİ ALMANCA 11-12 (Sağlık Hizmetleri)Hasta ve Yaşlı Hizmetleri).pdf",
-      "bookDate": "14.09.2026"
+      "revision": 1
     },
     {
-      "name": "MESLEKİ İNGİLİZCE (HYH) 12",
+      "name": "MESLEKİ İNGİLİZCE (HYH) 10",
       "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf12/saglik.rar",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/saglik.rar",
       "units": [
         {
           "theme": "Tanışma Terimleri",
@@ -786,8 +800,8 @@
         {
           "theme": "Genel Sağlık Terimleri",
           "hours": "24",
-          "E": "Kazalara İlişkin Terimler\nAcil Durumlara ilişkin Terimler",
-          "D": "Tekniğine uygun kazalara ilişkin temel terimleri İngilizce olarak kullanır\nTekniğine uygun acil durumlara ilişkin temel terimleri İngilizce olarak kullanır."
+          "E": "Kazalara İlişkin Terimler – Kazalara ilişkin temel kelime ve terimler seçilir\nKazalara İlişkin Terimler – Kazalara ilişkin temel kelime ve terimler cümle içerisinde uygun şekilde\nAcil Durumlara ilişkin Terimler – Acil durumlara ilişkin temel kelime ve terimler seçilir\nAcil Durumlara ilişkin Terimler – Acil durumlara ilişkin temel kelime ve terimler cümle içerisinde uygun şekilde",
+          "D": "Tekniğine uygun kazalara ilişkin temel terimleri İngilizce olarak kullanır\nTekniğine uygun kazalara ilişkin temel terimleri İngilizce olarak kullanır\nTekniğine uygun acil durumlara ilişkin temel terimleri İngilizce olarak kullanır.\nTekniğine uygun acil durumlara ilişkin temel terimleri İngilizce olarak kullanır."
         },
         {
           "theme": "Vücut Sistemleri Ve Tıp Uygulamalarına İlişkin Terimler",
@@ -816,89 +830,92 @@
       ],
       "hash": "2df73ae95898e670b1e3aa9bfa2b9beb6255a7d8c5da3563cf8abc9fb1628b21",
       "formDate": "10.07.2025",
-      "grade": "12",
+      "grade": "10",
       "schoolType": "MTAL",
       "year": "2026-2027",
-      "revision": 1,
-      "book": "/upload/dersmateryali/pdf/MESLEKİ İNGİLİZCE 11-12 (Hasta ve Yaşlı Hizmetleri_Sağlık Hizmetleri).pdf",
-      "bookDate": "14.09.2026"
+      "revision": 1
     },
     {
       "name": "SAĞLIK BAKIM TEKNİSYENLİĞİ MESLEKİ UYGULAMALAR 11",
       "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf12/saglik.rar",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/saglik.rar",
       "units": [
         {
           "theme": "Mikrobiyoloji Laboratuvar Çalışmaları",
           "hours": "30",
-          "E": "Mikrobiyoloji laboratuvarı\nMikrobiyoloji analizleri\nSeroloji analizleri",
-          "D": "İş sağlığı ve güvenliği tedbirlerini alarak mikrobiyoloji laboratuvar ortamını çalışmaya hazır hâle getirir.\nİş sağlığı ve güvenliği tedbirlerini alarak tıbbi mikrobiyoloji laboratuvarı preanalitik dönem çalışma ilkeleri doğrultusunda mikrobiyoloji analiz çalışmalarında sağlık profesyoneline yardım eder.\nİş sağlığı ve güvenliği tedbirlerini alarak tıbbi mikrobiyoloji laboratuvarı preanalitik dönem çalışma ilkeleri doğrultusunda seroloji analiz çalışmalarında sağlık profesyoneline yardım eder."
+          "E": "Mikrobiyoloji laboratuvarı – Mikrobiyoloji – Mikroorganizma çeşitleri\nMikrobiyoloji laboratuvarı – Mikrobiyoloji laboratuvarının bölümleri – Mikrobiyoloji Laboratuvarında Kullanılan Cihazlar\nMikrobiyoloji Laboratuvar Çalışmalarında Dikkat Edilmesi Gerekenler – Mikrobiyoloji laboratuvarı örnek alımı ile ilgi\nMikrobiyoloji analizleri – Besi yeri hazırlama\nMikrobiyoloji analizleri – Kültür ekimi yöntemleri, Mikrobiyolojik inkübasyon yöntemlerini\nMikrobiyolojik preparat hazırlama yöntemleri – Laboratuvar atık yönetimi ve laboratuvar temizliğini\nSeroloji analizleri – Seroloji ile ilgili temel kavramlar\nSeroloji analizleri – Bağışık Yanıtta Rol Alan Hücre ve Organlar – Bağışıklık Sisteminin Sınıflandırılması\nSeroloji analizleri – Serolojik Testler – Seroloji laboratuvarında Kullanılan Serolojik Tanı Yöntemleri",
+          "D": "İş sağlığı ve güvenliği tedbirlerini alarak mikrobiyoloji laboratuvar ortamını çalışmaya hazır hâle getirir.\nİş sağlığı ve güvenliği tedbirlerini alarak mikrobiyoloji laboratuvar ortamını çalışmaya hazır hâle getirir.\nİş sağlığı ve güvenliği tedbirlerini alarak mikrobiyoloji laboratuvar ortamını çalışmaya hazır hâle getirir.\nİş sağlığı ve güvenliği tedbirlerini alarak tıbbi mikrobiyoloji laboratuvarı preanalitik dönem çalışma ilkeleri doğrultusunda mikrobiyoloji analiz çalışmalarında sağlık profesyoneline yardım eder.\nİş sağlığı ve güvenliği tedbirlerini alarak tıbbi mikrobiyoloji laboratuvarı preanalitik dönem çalışma ilkeleri doğrultusunda mikrobiyoloji analiz çalışmalarında sağlık profesyoneline yardım eder.\nİş sağlığı ve güvenliği tedbirlerini alarak tıbbi mikrobiyoloji laboratuvarı preanalitik dönem çalışma ilkeleri doğrultusunda mikrobiyoloji analiz çalışmalarında sağlık profesyoneline yardım eder.\nİş sağlığı ve güvenliği tedbirlerini alarak tıbbi mikrobiyoloji laboratuvarı preanalitik dönem çalışma ilkeleri doğrultusunda seroloji analiz çalışmalarında sağlık profesyoneline yardım eder.\nİş sağlığı ve güvenliği tedbirlerini alarak tıbbi mikrobiyoloji laboratuvarı preanalitik dönem çalışma ilkeleri doğrultusunda seroloji analiz çalışmalarında sağlık profesyoneline yardım eder.\nİş sağlığı ve güvenliği tedbirlerini alarak tıbbi mikrobiyoloji laboratuvarı preanalitik dönem çalışma ilkeleri doğrultusunda seroloji analiz çalışmalarında sağlık profesyoneline yardım eder."
         },
         {
           "theme": "Biyokimya Laboratuvar Çalışmaları",
           "hours": "30",
-          "E": "Biyokimya laboratuvarı",
-          "D": "İş sağlığı ve güvenliği tedbirlerini alarak biyokimya laboratuvar ortamını çalışmaya hazır hâle getirir."
+          "E": "Biyokimya Laboratuvarı – Laboratuvarda Uyulması Gereken Kurallar\nKlinik Biyokimya Laboratuvarında Bulunması Gereken Bölümler/Birimler\nBiyokimya Laboratuvarı İşleyiş Süreçleri\nBiyokimya Laboratuvarı – Laboratuvar Test Sonuçlarına Etki Eden Faktörler\nBiyokimya Laboratuvarında Bulunan Araç Gereç\nBiyokimya Laboratuvarında Kullanılan Cihazlar\nBiyokimya Laboratuvarı – Çözeltiler\nBiyokimya Laboratuvarı – Laboratuvar Temizlik Kuralları\nBiyokimya Laboratuvarı – Laboratuvardaki Çalışma Alanlarının Dezenfeksiyon İşlemleri",
+          "D": "İş sağlığı ve güvenliği tedbirlerini alarak biyokimya laboratuvar ortamını çalışmaya hazır hâle getirir.\nİş sağlığı ve güvenliği tedbirlerini alarak biyokimya laboratuvar ortamını çalışmaya hazır hâle getirir.\nİş sağlığı ve güvenliği tedbirlerini alarak biyokimya laboratuvar ortamını çalışmaya hazır hâle getirir.\nİş sağlığı ve güvenliği tedbirlerini alarak biyokimya laboratuvar ortamını çalışmaya hazır hâle getirir.\nİş sağlığı ve güvenliği tedbirlerini alarak biyokimya laboratuvar ortamını çalışmaya hazır hâle getirir.\nİş sağlığı ve güvenliği tedbirlerini alarak biyokimya laboratuvar ortamını çalışmaya hazır hâle getirir.\nİş sağlığı ve güvenliği tedbirlerini alarak biyokimya laboratuvar ortamını çalışmaya hazır hâle getirir.\nİş sağlığı ve güvenliği tedbirlerini alarak biyokimya laboratuvar ortamını çalışmaya hazır hâle getirir.\nİş sağlığı ve güvenliği tedbirlerini alarak biyokimya laboratuvar ortamını çalışmaya hazır hâle getirir.",
+          "weights": "2,1,3,1,1,1,4,4,4"
         },
         {
           "theme": "Hematoloji Laboratuvar Çalışmaları",
           "hours": "30",
-          "E": "Hematolojik analizler\nKan merkezi çalışmaları",
-          "D": "İş sağlığı ve güvenliği tedbirlerini alarak hematoloji laboratuvarı preanalitik dönem çalışma ilkeleri doğrultusunda hematoloji analiz çalışmalarında sağlık profesyoneline yardım eder.\nİş sağlığı ve güvenliği tedbirlerini alarak kan merkezi çalışma kuralları doğrultusunda kan merkezi analiz çalışmalarında sağlık profesyoneline yardım eder."
+          "E": "Hematolojik Analizler – Hematoloji Laboratuvarında Yapılan Çalışmalar\nHematolojik Analizler – Klinik Hematoloji Laboratuvarının Fiziki Çalışma Bölümleri\nHematolojik Analizler – Hematoloji Laboratuvarında Kullanılan Araç Gereç\nHematolojik Analizler – Hematoloji Laboratuvarında Kullanılan Araç Gerecin Mekanik ve Kimyasal Temizliği\nHematolojik Analizler – Hematoloji Laboratuvarı Klinik Örnek Türleri\nHematolojik Analizler – Hematoloji Laboratuvarı Biyolojik Materyal Kabul ve Ret Kriterleri\nHematolojik Analizler – Tam Kandan Serum ve Plazma Elde Edilmesi",
+          "D": "İş sağlığı ve güvenliği tedbirlerini alarak hematoloji laboratuvarı preanalitik dönem çalışma ilkeleri doğrultusunda hematoloji analiz çalışmalarında sağlık profesyoneline yardım eder.\nİş sağlığı ve güvenliği tedbirlerini alarak hematoloji laboratuvarı preanalitik dönem çalışma ilkeleri doğrultusunda hematoloji analiz çalışmalarında sağlık profesyoneline yardım eder.\nİş sağlığı ve güvenliği tedbirlerini alarak hematoloji laboratuvarı preanalitik dönem çalışma ilkeleri doğrultusunda hematoloji analiz çalışmalarında sağlık profesyoneline yardım eder.\nİş sağlığı ve güvenliği tedbirlerini alarak hematoloji laboratuvarı preanalitik dönem çalışma ilkeleri doğrultusunda hematoloji analiz çalışmalarında sağlık profesyoneline yardım eder.\nİş sağlığı ve güvenliği tedbirlerini alarak hematoloji laboratuvarı preanalitik dönem çalışma ilkeleri doğrultusunda hematoloji analiz çalışmalarında sağlık profesyoneline yardım eder.\nİş sağlığı ve güvenliği tedbirlerini alarak kan merkezi çalışma kuralları doğrultusunda kan merkezi analiz çalışmalarında sağlık profesyoneline yardım eder.\nİş sağlığı ve güvenliği tedbirlerini alarak kan merkezi çalışma kuralları doğrultusunda kan merkezi analiz çalışmalarında sağlık profesyoneline yardım eder.",
+          "weights": "1,1,2,4,1,4,4"
         },
         {
           "theme": "Patoloji Laboratuvar Çalışmaları",
           "hours": "30",
-          "E": "Histopatolojik preparat hazırlama\nSitolojik preparat hazırlama",
-          "D": "İş sağlığı ve güvenliği tedbirlerini alarak histolojik preparat hazırlama tekniğine göre preparat hazırlama çalışmalarında sağlık profesyoneline yardım eder.\nİş sağlığı ve güvenliği tedbirlerini alarak sitolojik preparat hazırlama tekniğine göre sitolojik çalışmalarda sağlık profesyoneline yardım eder."
+          "E": "Histoloji\nPatoloji Laboratuvarında Yapılan Çalışmalar\nPatoloji Laboratuvarında Kullanılan Araç Gereç\nPatoloji Laboratuvarında Kullanılan Cihazlar\nPatoloji Laboratuvarı Klinik Örnek Türleri\nPatoloji Laboratuvarı Örnek Kabul ve Ret Kriterleri\nFiksasyon (Doku Tespiti)\nMakroskobik Çalışma / Doku Takibi\nOtomatik Doku Takip Cihazıyla (Ototeknikon) Doku Takibi\nDoku Bloklama\nDoku Kesiti Alma\nHistolojik Doku Preparatı Hazırlama / Otomatik Boyama Cihazıyla Boyama",
+          "D": "İş sağlığı ve güvenliği tedbirlerini alarak histolojik preparat hazırlama tekniğine göre preparat hazırlama çalışmalarında sağlık profesyoneline yardım eder.\nİş sağlığı ve güvenliği tedbirlerini alarak histolojik preparat hazırlama tekniğine göre preparat hazırlama çalışmalarında sağlık profesyoneline yardım eder.\nİş sağlığı ve güvenliği tedbirlerini alarak histolojik preparat hazırlama tekniğine göre preparat hazırlama çalışmalarında sağlık profesyoneline yardım eder.\nİş sağlığı ve güvenliği tedbirlerini alarak histolojik preparat hazırlama tekniğine göre preparat hazırlama çalışmalarında sağlık profesyoneline yardım eder.\nİş sağlığı ve güvenliği tedbirlerini alarak histolojik preparat hazırlama tekniğine göre preparat hazırlama çalışmalarında sağlık profesyoneline yardım eder.\nİş sağlığı ve güvenliği tedbirlerini alarak histolojik preparat hazırlama tekniğine göre preparat hazırlama çalışmalarında sağlık profesyoneline yardım eder.\nİş sağlığı ve güvenliği tedbirlerini alarak histolojik preparat hazırlama tekniğine göre preparat hazırlama çalışmalarında sağlık profesyoneline yardım eder.\nİş sağlığı ve güvenliği tedbirlerini alarak sitolojik preparat hazırlama tekniğine göre sitolojik çalışmalarda sağlık profesyoneline yardım eder.\nİş sağlığı ve güvenliği tedbirlerini alarak sitolojik preparat hazırlama tekniğine göre sitolojik çalışmalarda sağlık profesyoneline yardım eder.\nİş sağlığı ve güvenliği tedbirlerini alarak sitolojik preparat hazırlama tekniğine göre sitolojik çalışmalarda sağlık profesyoneline yardım eder.\nİş sağlığı ve güvenliği tedbirlerini alarak sitolojik preparat hazırlama tekniğine göre sitolojik çalışmalarda sağlık profesyoneline yardım eder.\nİş sağlığı ve güvenliği tedbirlerini alarak sitolojik preparat hazırlama tekniğine göre sitolojik çalışmalarda sağlık profesyoneline yardım eder.",
+          "weights": "1,1,1,4,1,5,2,5,1,5,1,1"
         },
         {
           "theme": "Radyoloji Çalışmaları",
           "hours": "30",
-          "E": "Radyoloji üniteleri\nRadyolojide hastaya verilen pozisyonlar",
-          "D": "İş sağlığı ve güvenliği tedbirlerini alarak radyasyondan korunma mevzuatına göre radyoloji ünitelerinin hazırlanmasına yardım eder.\nİş sağlığı ve güvenliği tedbirlerini alarak radyasyondan korunma mevzuatına göre radyolojik incelemelerde sağlık profesyoneline yardım eder."
+          "E": "Radyoloji Üniteleri – Radyasyon Kaynakları\nRadyoloji Üniteleri – Radyasyonun Biyolojik Etkileri\nRadyoloji Üniteleri – Radyasyondan Korunmada Temel İlkeler\nRadyoloji Ünitesinde Radyasyondan Koruyan Ekipmanlar ve Ekipmanların Kullanım\nRadyoloji Üniteleri – Radyasyondan Korunmada Temel Güvenlik Standartları\nRadyoloji Üniteleri – Radyasyon Kaynaklarıyla Çalışan Personelin, Hastaların ve Toplum Üyelerinin\nRadyoloji Üniteleri – Radyografi Çekim Alanlarının Özellikleri\nRadyoloji Üniteleri – Görüntüleme Cihazları ve Özellikleri\nRadyoloji Üniteleri – Radyoterapi Ünitesi\nHastanın Radyolojik İncelemenin Özelliğine Göre Hazırlanması\nRöntgen Çekimlerinde Hasta Pozisyonları",
+          "D": "İş sağlığı ve güvenliği tedbirlerini alarak radyasyondan korunma mevzuatına göre radyoloji ünitelerinin hazırlanmasına yardım eder.\nİş sağlığı ve güvenliği tedbirlerini alarak radyasyondan korunma mevzuatına göre radyoloji ünitelerinin hazırlanmasına yardım eder.\nİş sağlığı ve güvenliği tedbirlerini alarak radyasyondan korunma mevzuatına göre radyoloji ünitelerinin hazırlanmasına yardım eder.\nİş sağlığı ve güvenliği tedbirlerini alarak radyasyondan korunma mevzuatına göre radyoloji ünitelerinin hazırlanmasına yardım eder.\nİş sağlığı ve güvenliği tedbirlerini alarak radyasyondan korunma mevzuatına göre radyoloji ünitelerinin hazırlanmasına yardım eder.\nİş sağlığı ve güvenliği tedbirlerini alarak radyasyondan korunma mevzuatına göre radyoloji ünitelerinin hazırlanmasına yardım eder.\nİş sağlığı ve güvenliği tedbirlerini alarak radyasyondan korunma mevzuatına göre radyolojik incelemelerde sağlık profesyoneline yardım eder.\nİş sağlığı ve güvenliği tedbirlerini alarak radyasyondan korunma mevzuatına göre radyolojik incelemelerde sağlık profesyoneline yardım eder.\nİş sağlığı ve güvenliği tedbirlerini alarak radyasyondan korunma mevzuatına göre radyolojik incelemelerde sağlık profesyoneline yardım eder.\nİş sağlığı ve güvenliği tedbirlerini alarak radyasyondan korunma mevzuatına göre radyolojik incelemelerde sağlık profesyoneline yardım eder.\nİş sağlığı ve güvenliği tedbirlerini alarak radyasyondan korunma mevzuatına göre radyolojik incelemelerde sağlık profesyoneline yardım eder."
         },
         {
           "theme": "Anestezi Ve Reanimasyon Çalışmaları",
           "hours": "30",
-          "E": "Ameliyathanenin anestezi ve cerrahi işlemler için hazırlığı\nAnestezide ve ameliyathanede yapılan işlemlere yardım\nAnestezi ve reanimasyon ünitesi",
-          "D": "İş sağlığı ve güvenliği tedbirlerini alarak ameliyathane çalışma esaslarına uygun ameliyathanenin anestezi işlemleri için hazırlanmasına yardım eder.\nİş sağlığı ve güvenliği tedbirlerini alarak anestezi ve reanimasyon ünitelerinin çalışma esaslarına uygun anestezi ve reanimasyon ünitelerinde yapılan işlemlerde sağlık profesyoneline yardım eder.\nİş sağlığı ve güvenliği tedbirlerini alarak reanimasyon ünitelerinin çalışma esaslarına uygun reanimasyon ve yoğun bakım ünitelerinin hazırlanmasına yardım eder."
+          "E": "Ameliyathanenin Hastane İçindeki Yeri ve Fiziki Yapısı\nAmeliyathane İçindeki Üniteler / Ameliyathane Ekibi\nAmeliyat Odasının Hazırlığı\nAnestezi ve Anestezi Türleri\nAnestezi İçin Kullanılan Araç Gereç\nHastaların Ameliyathaneye Kabulü Esnasında Dikkat Edilmesi Gereken Noktalar\nAnestezi Cihazının Kontrolü\nAmeliyathanede Pozisyon Vermede Kullanılan Ekipmanlar\nUyanma/Derlenme Odasında Hastanın Bakımı / Ameliyat Odasının Temizliği\nAmeliyathanede Tıbbi Atık Yönetimi\nAmeliyathanede Acil Durumlar ve Alınması Gereken Güvenlik Önlemleri\nReanimasyon ve Yoğun Bakıma Gereksinimi Olan Hastalar",
+          "D": "İş sağlığı ve güvenliği tedbirlerini alarak ameliyathane çalışma esaslarına uygun ameliyathanenin anestezi işlemleri için hazırlanmasına yardım eder.\nİş sağlığı ve güvenliği tedbirlerini alarak ameliyathane çalışma esaslarına uygun ameliyathanenin anestezi işlemleri için hazırlanmasına yardım eder.\nİş sağlığı ve güvenliği tedbirlerini alarak ameliyathane çalışma esaslarına uygun ameliyathanenin anestezi işlemleri için hazırlanmasına yardım eder.\nİş sağlığı ve güvenliği tedbirlerini alarak ameliyathane çalışma esaslarına uygun ameliyathanenin anestezi işlemleri için hazırlanmasına yardım eder.\nİş sağlığı ve güvenliği tedbirlerini alarak anestezi ve reanimasyon ünitelerinin çalışma esaslarına uygun anestezi ve reanimasyon ünitelerinde yapılan işlemlerde sağlık profesyoneline yardım eder.\nİş sağlığı ve güvenliği tedbirlerini alarak anestezi ve reanimasyon ünitelerinin çalışma esaslarına uygun anestezi ve reanimasyon ünitelerinde yapılan işlemlerde sağlık profesyoneline yardım eder.\nİş sağlığı ve güvenliği tedbirlerini alarak anestezi ve reanimasyon ünitelerinin çalışma esaslarına uygun anestezi ve reanimasyon ünitelerinde yapılan işlemlerde sağlık profesyoneline yardım eder.\nİş sağlığı ve güvenliği tedbirlerini alarak anestezi ve reanimasyon ünitelerinin çalışma esaslarına uygun anestezi ve reanimasyon ünitelerinde yapılan işlemlerde sağlık profesyoneline yardım eder.\nİş sağlığı ve güvenliği tedbirlerini alarak reanimasyon ünitelerinin çalışma esaslarına uygun reanimasyon ve yoğun bakım ünitelerinin hazırlanmasına yardım eder.\nİş sağlığı ve güvenliği tedbirlerini alarak reanimasyon ünitelerinin çalışma esaslarına uygun reanimasyon ve yoğun bakım ünitelerinin hazırlanmasına yardım eder.\nİş sağlığı ve güvenliği tedbirlerini alarak reanimasyon ünitelerinin çalışma esaslarına uygun reanimasyon ve yoğun bakım ünitelerinin hazırlanmasına yardım eder.\nİş sağlığı ve güvenliği tedbirlerini alarak reanimasyon ünitelerinin çalışma esaslarına uygun reanimasyon ve yoğun bakım ünitelerinin hazırlanmasına yardım eder.",
+          "weights": "1,3,8,4,2,3,3,5,1,1,4,4"
         },
         {
           "theme": "Tanı ve Tedavi Amaçlı İşlemler",
           "hours": "20",
-          "E": "EKG ve EEG çekimi\nDiyaliz uygulamaları\nAğız ve diş sağlığı uygulamaları",
-          "D": "İş sağlığı ve güvenliği tedbirlerini alarak EKG ve EEG çekim tekniğine uygun EKG ve EEG çekiminde sağlık profesyoneline yardım eder.\nİş sağlığı ve güvenliği tedbirleri doğrultusunda kişisel koruyucu önlemleri alarak diyaliz uygulamalarında sağlık profesyoneline yardım eder.\nDiyaliz tanımı ve çeşitleri açıklanır.\nHemodiyaliz tanımı, komplikasyonları, hemodiyaliz makinesi özellikleri ve hemodiyaliz uygulamasında kullanılan malzemeler ve solüsyonlar açıklanır.\nPeriton diyalizi tanımı, komplikasyonları, periton cihazı özellikleri ve periton diyalizinde kullanılan malzemeler ve solüsyonlar açıklanır.\nDiyaliz cihazları ve özellikleri sıralanır.\nDiyaliz işlemlerinde dikkat edilmesi gereken noktalar sıralanır.\nDiyaliz ünitelerinde alınacak güvenlik önlemlerini açıklar.\nİş sağlığı ve güvenliği tedbirlerini alarak ağız ve diş sağlığı çalışma prensipleri doğrultusunda diş kliniklerinde sağlık profesyoneline yardım eder."
+          "E": "Elektrokardiyografi (EKG) Çekimi\nEkg ve Eeg Çekimi – Elektroensefalografi (EEG) Çekimi\nHemodiyaliz\nPeriton Diyalizi\nDiyaliz İşlemlerinde Dikkat Edilmesi Gereken Noktalar\nDiyaliz Ünitelerinde Alınacak Güvenlik Önlemleri\nAğız ve Diş Sağlığıyla İlgili Terimler\nAğız ve Diş Sağlığının Korunmasının Önemi",
+          "D": "İş sağlığı ve güvenliği tedbirlerini alarak EKG ve EEG çekim tekniğine uygun EKG ve EEG çekiminde sağlık profesyoneline yardım eder.\nİş sağlığı ve güvenliği tedbirleri doğrultusunda kişisel koruyucu önlemleri alarak diyaliz uygulamalarında sağlık profesyoneline yardım eder.\nDiyaliz tanımı ve çeşitleri açıklanır.\nHemodiyaliz tanımı, komplikasyonları, hemodiyaliz makinesi özellikleri ve hemodiyaliz uygulamasında kullanılan malzemeler ve solüsyonlar açıklanır.\nPeriton diyalizi tanımı, komplikasyonları, periton cihazı özellikleri ve periton diyalizinde kullanılan malzemeler ve solüsyonlar açıklanır.\nDiyaliz cihazları ve özellikleri sıralanır.\nDiyaliz işlemlerinde dikkat edilmesi gereken noktalar sıralanır.\nDiyaliz ünitelerinde alınacak güvenlik önlemlerini açıklar.",
+          "weights": "7,5,2,2,2,9,1,1"
         },
         {
           "theme": "Yenidoğanın Değerlendirilmesi",
           "hours": "20",
-          "E": "Yenidoğan ünitesi\nYenidoğanın özellikleri\nÖzel durumu olan bebekler",
-          "D": "İş sağlığı ve güvenliği tedbirlerini alarak Sağlık Bakanlığı Yenidoğan Bakım Standartları Genelgesi’ne göre yenidoğan ünitesini hazır hâle getirir.\nYenidoğanın özelliklerini ayırt eder.\nÖzel durumu olan bebekleri ayırt eder."
+          "E": "Yenidoğan ünitesi – Yenidoğan ünitesinin fiziksel özellikleri – Fototerapi cihazının kullanım amacı\nYenidoğan ünitesi – Fototerapi cihazının özellikleri ve bakımı – Yenidoğan ünitesinde dikkat edilecek noktalar\nYenidoğanın özellikleri – Yenidoğanla ilgili kavramlar, Yenidoğanın ilk değerlendirmesi\nYenidoğanın özellikleri – Yenidoğanın fiziksel özellikleri – Yenidoğanın nörolojik özellikleri(algısal /refleksleri)\nPrematüre bebeğin (preterm bebek) özellikleri – Postmatüre (postterm/sürmatüre) bebekte görülen sorunlar\nDüşük doğum ağırlıklı bebeğin (dismatür bebek) özellikleri – Diabetik anne bebeğinde görülen sorunlar",
+          "D": "İş sağlığı ve güvenliği tedbirlerini alarak Sağlık Bakanlığı Yenidoğan Bakım Standartları Genelgesi’ne göre yenidoğan ünitesini hazır hâle getirir.\nİş sağlığı ve güvenliği tedbirlerini alarak Sağlık Bakanlığı Yenidoğan Bakım Standartları Genelgesi’ne göre yenidoğan ünitesini hazır hâle getirir.\nYenidoğanın özelliklerini ayırt eder.\nYenidoğanın özelliklerini ayırt eder.\nÖzel durumu olan bebekleri ayırt eder.\nÖzel durumu olan bebekleri ayırt eder."
         },
         {
           "theme": "Yenidoğan Sorunları",
           "hours": "18",
-          "E": "Yenidoğanın solunum sorunları\nYenidoğanda hematolojik sorunlar",
-          "D": "İş sağlığı ve güvenliği tedbirlerini alarak ekip anlayışı içinde solunum sorunu olan yenidoğanın bakımında ebe/hemşireye yardım eder.\nİş sağlığı ve güvenliği tedbirlerini alarak ekip anlayışı içinde hematolojik sorunu olan yenidoğanın bakımında ebe/hemşireye yardım eder."
+          "E": "Solunum yolu sorunlarında kullanılacak donanımlar (ekipmanları) – Yenidoğanda asfiksi belirtileri\nYenidoğanda atelektazi risk faktörleri – Respiratuvar Distres Sendromu(Hyalin membran hastalığı) hastalığının\nMekonyum aspirasyonunun belirtileri – Solunum yolu sorunlarının bakımında dikkat edilecek noktalar\nYenidoğanda hematolojik sorunlar – Yenidoğan sarılıklarını sınıflandırılır, Yenidoğan sarılıkları\nYenidoğanda hematolojik sorunlar – Eritroblastozis Fetalis’i (Rh uyuşmazlığı), ABO uyuşmazlığı\nYenidoğanda hematolojik sorunlar – Kernikterus, Yenidoğan sarılıklarında uygulanan fototerapi yöntemi",
+          "D": "İş sağlığı ve güvenliği tedbirlerini alarak ekip anlayışı içinde solunum sorunu olan yenidoğanın bakımında ebe/hemşireye yardım eder.\nİş sağlığı ve güvenliği tedbirlerini alarak ekip anlayışı içinde solunum sorunu olan yenidoğanın bakımında ebe/hemşireye yardım eder.\nİş sağlığı ve güvenliği tedbirlerini alarak ekip anlayışı içinde solunum sorunu olan yenidoğanın bakımında ebe/hemşireye yardım eder.\nİş sağlığı ve güvenliği tedbirlerini alarak ekip anlayışı içinde hematolojik sorunu olan yenidoğanın bakımında ebe/hemşireye yardım eder.\nİş sağlığı ve güvenliği tedbirlerini alarak ekip anlayışı içinde hematolojik sorunu olan yenidoğanın bakımında ebe/hemşireye yardım eder.\nİş sağlığı ve güvenliği tedbirlerini alarak ekip anlayışı içinde hematolojik sorunu olan yenidoğanın bakımında ebe/hemşireye yardım eder."
         },
         {
           "theme": "Bebek Bakımı",
           "hours": "26",
-          "E": "Bebeğin günlük fiziksel bakımı\nBebeğin banyosu",
-          "D": "İş sağlığı ve güvenliği tedbirleri, bebek bakım kriterleri doğrultusunda hijyen kurallarına dikkat ederek bebeğin günlük fiziksel bakımına yardım eder.\nİş sağlığı ve güvenliği tedbirleri doğrultusunda uygun banyo ortamı hazırlayarak banyo yaptırma işlem sırasına göre bebeğin banyosuna yardım eder."
+          "E": "Bebeğin günlük fiziksel bakımı – Bebekte göz, ağız, göbek, tırnak ve alt bakımı\nBebeğin büyüme ve gelişmesinde uykunun (güvenli uyku) önemi – Bebek giysilerinin özellikleri\nBebeğin günlük fiziksel bakımı – Bebekte sık karşılaşılan problemler ( pişik, isilik, pamukçuk, konak\nBebeğin ağlama nedenleri – Bebek güvenliği ve iletişimle ilgili dikkat edilecek hususlar\nBebeğin banyosu – Bebek banyosunun önemi\nBebeğin banyosu – Bebek banyosunun çeşitleri, Bebek banyosunda dikkat edilecek hususlar\nBebeğin banyosu – Vücut banyosu işlem aşamaları\nBebeğin banyosu – Silme banyosu işlem aşamaları – Bebeğin banyo sonrası cilt bakımı ve masaj işlemleri",
+          "D": "İş sağlığı ve güvenliği tedbirleri, bebek bakım kriterleri doğrultusunda hijyen kurallarına dikkat ederek bebeğin günlük fiziksel bakımına yardım eder.\nİş sağlığı ve güvenliği tedbirleri, bebek bakım kriterleri doğrultusunda hijyen kurallarına dikkat ederek bebeğin günlük fiziksel bakımına yardım eder.\nİş sağlığı ve güvenliği tedbirleri, bebek bakım kriterleri doğrultusunda hijyen kurallarına dikkat ederek bebeğin günlük fiziksel bakımına yardım eder.\nİş sağlığı ve güvenliği tedbirleri, bebek bakım kriterleri doğrultusunda hijyen kurallarına dikkat ederek bebeğin günlük fiziksel bakımına yardım eder.\nİş sağlığı ve güvenliği tedbirleri doğrultusunda uygun banyo ortamı hazırlayarak banyo yaptırma işlem sırasına göre bebeğin banyosuna yardım eder.\nİş sağlığı ve güvenliği tedbirleri doğrultusunda uygun banyo ortamı hazırlayarak banyo yaptırma işlem sırasına göre bebeğin banyosuna yardım eder.\nİş sağlığı ve güvenliği tedbirleri doğrultusunda uygun banyo ortamı hazırlayarak banyo yaptırma işlem sırasına göre bebeğin banyosuna yardım eder.\nİş sağlığı ve güvenliği tedbirleri doğrultusunda uygun banyo ortamı hazırlayarak banyo yaptırma işlem sırasına göre bebeğin banyosuna yardım eder."
         },
         {
           "theme": "Büyüme ve Gelişme",
           "hours": "22",
-          "E": "Büyüme ve gelişme dönemleri\nBüyüme ve gelişmesinin değerlendirilmesi",
-          "D": "Çocukların gelişim özelliklerinin farkında olarak büyüme ve gelişme dönemlerini ayırt eder.\nÖlçüm kurallarına uyarak Denver gelişim skalası ve persentil tabloları ile normal büyüme gelişme ölçütleri doğrultusunda bebeğin değerlendirilmesine yardım eder."
+          "E": "Büyüme ve gelişme dönemleri – Büyüme, gelişme ve olgunlaşma kavramları\nBüyüme ve gelişme dönemleri – Çocuklarda büyüme ve gelişme takibinin önemi\nBüyüme ve gelişme dönemleri – Çocuklarda büyüme ve gelişme dönemleri ile gelişim özellikleri\nBüyümenin değerlendirilmesinde kullanılan ölçütler\nKilo ölçüm tekniği\nKilo ölçümünde dikkat edilecek kurallar\nBoy ölçüm tekniği, Boy ölçümünde dikkat edilecek kurallar",
+          "D": "Çocukların gelişim özelliklerinin farkında olarak büyüme ve gelişme dönemlerini ayırt eder.\nÇocukların gelişim özelliklerinin farkında olarak büyüme ve gelişme dönemlerini ayırt eder.\nÇocukların gelişim özelliklerinin farkında olarak büyüme ve gelişme dönemlerini ayırt eder.\nÖlçüm kurallarına uyarak Denver gelişim skalası ve persentil tabloları ile normal büyüme gelişme ölçütleri doğrultusunda bebeğin değerlendirilmesine yardım eder.\nÖlçüm kurallarına uyarak Denver gelişim skalası ve persentil tabloları ile normal büyüme gelişme ölçütleri doğrultusunda bebeğin değerlendirilmesine yardım eder.\nÖlçüm kurallarına uyarak Denver gelişim skalası ve persentil tabloları ile normal büyüme gelişme ölçütleri doğrultusunda bebeğin değerlendirilmesine yardım eder.\nÖlçüm kurallarına uyarak Denver gelişim skalası ve persentil tabloları ile normal büyüme gelişme ölçütleri doğrultusunda bebeğin değerlendirilmesine yardım eder."
         },
         {
           "theme": "Çocuklarda Büyüme ve Gelişme Bozuklukları",
           "hours": "22",
-          "E": "Çocuklarda sıvı elektrolit dengesi bozuklukları",
-          "D": "İş sağlığı ve güvenliği tedbirleri doğrultusunda sıvı elektrolit kaybının yaratacağı sorunların bilincinde olarak çocuklarda sıvı elektrolit dengesi bozukluklarının tedavisinde ebe/hemşireye yardım eder."
+          "E": "Suyun vücut için önemini\nVücut sıvıları ile ilgili kavramlar, Vücudun sıvı dengesi\nVücut sıvılarındaki elektrolitleri\nElektrolitlerin vücuttaki görevlerini – Vücut sıvılarındaki anyon ve katyonları\nSıvı elektrolit dengesizliklerini\nÇocuklarda dehidratasyon belirtileri – Çocuklarda Dehidratasyon tedavisinde dikkat edilecek hususları",
+          "D": "İş sağlığı ve güvenliği tedbirleri doğrultusunda sıvı elektrolit kaybının yaratacağı sorunların bilincinde olarak çocuklarda sıvı elektrolit dengesi bozukluklarının tedavisinde ebe/hemşireye yardım eder.\nİş sağlığı ve güvenliği tedbirleri doğrultusunda sıvı elektrolit kaybının yaratacağı sorunların bilincinde olarak çocuklarda sıvı elektrolit dengesi bozukluklarının tedavisinde ebe/hemşireye yardım eder.\nİş sağlığı ve güvenliği tedbirleri doğrultusunda sıvı elektrolit kaybının yaratacağı sorunların bilincinde olarak çocuklarda sıvı elektrolit dengesi bozukluklarının tedavisinde ebe/hemşireye yardım eder.\nİş sağlığı ve güvenliği tedbirleri doğrultusunda sıvı elektrolit kaybının yaratacağı sorunların bilincinde olarak çocuklarda sıvı elektrolit dengesi bozukluklarının tedavisinde ebe/hemşireye yardım eder.\nİş sağlığı ve güvenliği tedbirleri doğrultusunda sıvı elektrolit kaybının yaratacağı sorunların bilincinde olarak çocuklarda sıvı elektrolit dengesi bozukluklarının tedavisinde ebe/hemşireye yardım eder.\nİş sağlığı ve güvenliği tedbirleri doğrultusunda sıvı elektrolit kaybının yaratacağı sorunların bilincinde olarak çocuklarda sıvı elektrolit dengesi bozukluklarının tedavisinde ebe/hemşireye yardım eder."
         },
         {
           "theme": "Çocuklarda Koruyucu Önlemler",
@@ -919,7 +936,7 @@
     {
       "name": "SAĞLIK PSİKOLOJİSİ 11",
       "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf12/saglik.rar",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/saglik.rar",
       "units": [
         {
           "theme": "PSİKOLOJİ İLE İLGİLİ TEMEL KAVRAM VE OLGULAR",
@@ -968,9 +985,9 @@
       "bookDate": "14.09.2026"
     },
     {
-      "name": "SAĞLIK SİGORTA VE FİNANSMANI 12",
+      "name": "SAĞLIK SİGORTA VE FİNANSMANI 10",
       "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf12/saglik.rar",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/saglik.rar",
       "units": [
         {
           "theme": "Sağlık Hizmetleri Finansman Kaynakları",
@@ -1005,17 +1022,15 @@
       ],
       "hash": "723c5240cf9252b88d1c49a07e448637b5c9282b074bd8f15d55f057d8427ef1",
       "formDate": "10.07.2025",
-      "grade": "12",
+      "grade": "10",
       "schoolType": "MTAL",
       "year": "2026-2027",
-      "revision": 1,
-      "book": "/upload/dersmateryali/pdf/SAĞLIK SİGORTA VE FİNANSMANI 11-12 (Sağlık Hizmetleri-Hasta ve Yaşlı Hizmetleri).pdf",
-      "bookDate": "14.09.2026"
+      "revision": 1
     },
     {
-      "name": "SAĞLIK TURİZMİ MERKEZLERİ 12",
+      "name": "SAĞLIK TURİZMİ MERKEZLERİ 10",
       "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf12/saglik.rar",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/saglik.rar",
       "units": [
         {
           "theme": "Sağlık Turizmi Kavramı",
@@ -1044,17 +1059,15 @@
       ],
       "hash": "3ef7679eae22043a385551176e04357a671f7773cdf0fb9dbfe83f6c2f708bdc",
       "formDate": "10.07.2025",
-      "grade": "12",
+      "grade": "10",
       "schoolType": "MTAL",
       "year": "2026-2027",
-      "revision": 1,
-      "book": "/upload/dersmateryali/pdf/SAĞLIK TURİZMİ MERKEZLERİ 11-12 (Sağlık Hizmetleri-Hasta ve Yaşlı Hizmetleri).pdf",
-      "bookDate": "14.09.2026"
+      "revision": 1
     },
     {
-      "name": "SAĞLIK TURİZMİ SÜREÇ YÖNETİMİ 12",
+      "name": "SAĞLIK TURİZMİ SÜREÇ YÖNETİMİ 10",
       "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf12/saglik.rar",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/saglik.rar",
       "units": [
         {
           "theme": "Sağlık Turizm Türleri",
@@ -1089,17 +1102,15 @@
       ],
       "hash": "94fc704794d0ab5fb2673cdf0e26651fe9f01730a3a77b241f2eb4511aed164c",
       "formDate": "10.07.2025",
-      "grade": "12",
+      "grade": "10",
       "schoolType": "MTAL",
       "year": "2026-2027",
-      "revision": 1,
-      "book": "/upload/dersmateryali/pdf/SAĞLIK TURİZMİ SÜREÇ YÖNETİMİ 11-12 (Sağlık Hizmetleri-Hasta ve Yaşlı Hizmetleri).pdf",
-      "bookDate": "14.09.2026"
+      "revision": 1
     },
     {
       "name": "SİSTEM HASTALIKLARI 11",
       "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf12/saglik.rar",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/saglik.rar",
       "units": [
         {
           "theme": "SOLUNUM SİSTEMİ HASTALIKLARI",
@@ -1110,8 +1121,9 @@
         {
           "theme": "DOLAŞIM SİSTEMİ ve KAN HASTALIKLARI",
           "hours": "18",
-          "E": "Hipofiz Bezi Hastalıkları\nTiroid ve Paratiroid Bezi Hastalıkları\nPankreas Hastalıkları\nSürrenal Bez Hastalıkları",
-          "D": "Hipofiz bezi hastalıklarını açıklar.\nHipofiz bezi hastalıkları sıralanır.\nHipofiz bezi hastalıklarının nedenleri sıralanır.\nHipofiz bezi hastalıklarının belirtileri sıralanır.\nHipofiz bezi hastalıklarının komplikasyonları sıralanır.\nHipofiz bezi hastalıklarının tanı ve tedavi yöntemleri sıralanır.\nHipofiz bezi hastalıklarında uygulanan bakımlar sıralanır.\nTiroid ve paratiroid bezi hastalıklarını açıklar.\nTiroid ve paratiroid bezi hastalıkları sıralanır.\nTiroid ve paratiroid bezi hastalıklarının nedenleri sıralanır.\nTiroid ve paratiroid bezi hastalıklarının belirtileri sıralanır.\nTiroid ve paratiroid bezi hastalıklarının komplikasyonları sıralanır.\nTiroid ve paratiroid bezi hastalıklarının tanı ve tedavi yöntemleri sıralanır.\nTiroid ve paratiroid bezi hastalıklarında uygulanan bakımlar sıralanır.\nPankreas hastalıklarını açıklar.\nPankreas hastalıkları sıralanır.\nPankreas hastalıklarının nedenleri sıralanır.\nPankreas hastalıklarının belirtileri ve bulguları sıralanır.\nPankreas hastalıklarının komplikasyonları sıralanır.\nPankreas hastalıklarının tanı ve tedavi yöntemleri sıralanır.\nPankreas hastalıklarında uygulanan bakımlar sıralanır.\nSürrenal bez hastalıklarını açıklar.\nSürrenal bez hastalıkları sıralanır.\nSürrenal bez hastalıklarının nedenleri sıralanır.\nSürrenal bez hastalıklarının belirtileri sıralanır.\nSürrenal bez hastalıklarının komplikasyonları sıralanır.\nSürrenal bez hastalıklarının tanı ve tedavi yöntemleri sıralanır.\nSürrenal bez hastalıklarında uygulanan bakımlar sıralanır."
+          "E": "Tonsilit\nFarenjit\nLarenjit\nSinüzit\nBronşektazi\nPnömoni (Zatürre)\nAtelektazi\nAmfizem\nKronik Obstrüktif Akciğer Hastalığı (KOAH)\nAstım\nAkciğer Kanseri",
+          "D": "Hipofiz bezi hastalıklarını açıklar.\nHipofiz bezi hastalıklarının nedenleri sıralanır.\nHipofiz bezi hastalıklarının tanı ve tedavi yöntemleri sıralanır.\nTiroid ve paratiroid bezi hastalıklarını açıklar.\nTiroid ve paratiroid bezi hastalıklarının belirtileri sıralanır.\nTiroid ve paratiroid bezi hastalıklarının tanı ve tedavi yöntemleri sıralanır.\nPankreas hastalıkları sıralanır.\nPankreas hastalıklarının belirtileri ve bulguları sıralanır.\nPankreas hastalıklarında uygulanan bakımlar sıralanır.\nSürrenal bez hastalıkları sıralanır.\nSürrenal bez hastalıklarının komplikasyonları sıralanır.",
+          "weights": "1,2,2,5,1,1,1,1,2,1,1"
         },
         {
           "theme": "SİNDİRİM SİSTEMİ HASTALIKLARI",
@@ -1146,8 +1158,9 @@
         {
           "theme": "İMMUNOLOJİK VE ALLERJİK HASTALIKLAR",
           "hours": "9",
-          "E": "İMMUNOLOJİK VE ALLERJİK HASTALIKLAR",
-          "D": "İMMUNOLOJİK VE ALLERJİK HASTALIKLAR"
+          "E": "Otoimmün Bozukluklar – Ailesel Akdeniz Ateşi (AAA)\nDiğer Otoimmün Hastalıklar\nAlerjik Hastalıklar – Gıda Alerjileri\nAlerjik Rinit\nAlerjik Hastalıklar – İlaç Alerjileri\nAlerjik Hastalıklar – Arı ve Böcek Alerjileri",
+          "D": "İMMUNOLOJİK VE ALLERJİK HASTALIKLAR\nİMMUNOLOJİK VE ALLERJİK HASTALIKLAR\nİMMUNOLOJİK VE ALLERJİK HASTALIKLAR\nİMMUNOLOJİK VE ALLERJİK HASTALIKLAR\nİMMUNOLOJİK VE ALLERJİK HASTALIKLAR\nİMMUNOLOJİK VE ALLERJİK HASTALIKLAR",
+          "weights": "1,5,3,2,2,2"
         }
       ],
       "hash": "80125d5059eab87359c4fff84de0a55e1264aa9b81c83d454aa74ac25782281d",
@@ -1162,37 +1175,42 @@
     {
       "name": "TEMEL İLAÇ BİLGİSİ 11",
       "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf12/saglik.rar",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/saglik.rar",
       "units": [
         {
           "theme": "Farmakoloji İle İlgili Temel Kavramlar",
           "hours": "22",
-          "E": "1-Farmakolojik kavramlar- İlaçların farmasötik şekilleri 2-İlaçların veriliş yolları",
-          "D": "1-Avrupa Farmakopesi’ne uygun olarak farmakoloji ile ilgili temel kavramları ve ilaçların farmasötik şekillerini ayırt eder."
+          "E": "Farmakolojinin Bölümleri\nİlaç\nİlaçların Farmasötik Şekilleri\nİlaçların Veriliş Yolları – Lokal (Topik) Uygulama Yolları\nİlaçların Veriliş Yolları – Sistemik Uygulama Yolları\nİlaçların Farmasötik Şekillerine Göre Uygulama Yolları\nİlaçların Farmakokinetik Özellikleri\nİlaçların Farmakodinamik Özellikleri\nİlaçların Veriliş Yolları – İlaçlar Arasındaki Etkileşimler\nİlaçların Veriliş Yolları – Reçete\nİlaçların Veriliş Yolları – İlaç Doz Bilgileri",
+          "D": "1-Avrupa Farmakopesi’ne uygun olarak farmakoloji ile ilgili temel kavramları ve ilaçların farmasötik şekillerini ayırt eder.\n1-Avrupa Farmakopesi’ne uygun olarak farmakoloji ile ilgili temel kavramları ve ilaçların farmasötik şekillerini ayırt eder.\n1-Avrupa Farmakopesi’ne uygun olarak farmakoloji ile ilgili temel kavramları ve ilaçların farmasötik şekillerini ayırt eder.\n1-Avrupa Farmakopesi’ne uygun olarak farmakoloji ile ilgili temel kavramları ve ilaçların farmasötik şekillerini ayırt eder.\n1-Avrupa Farmakopesi’ne uygun olarak farmakoloji ile ilgili temel kavramları ve ilaçların farmasötik şekillerini ayırt eder.\n1-Avrupa Farmakopesi’ne uygun olarak farmakoloji ile ilgili temel kavramları ve ilaçların farmasötik şekillerini ayırt eder.\n1-Avrupa Farmakopesi’ne uygun olarak farmakoloji ile ilgili temel kavramları ve ilaçların farmasötik şekillerini ayırt eder.\n1-Avrupa Farmakopesi’ne uygun olarak farmakoloji ile ilgili temel kavramları ve ilaçların farmasötik şekillerini ayırt eder.\n1-Avrupa Farmakopesi’ne uygun olarak farmakoloji ile ilgili temel kavramları ve ilaçların farmasötik şekillerini ayırt eder.\n1-Avrupa Farmakopesi’ne uygun olarak farmakoloji ile ilgili temel kavramları ve ilaçların farmasötik şekillerini ayırt eder.\n1-Avrupa Farmakopesi’ne uygun olarak farmakoloji ile ilgili temel kavramları ve ilaçların farmasötik şekillerini ayırt eder.",
+          "weights": "4,8,6,2,2,1,4,2,2,1,1"
         },
         {
           "theme": "Sinir ve Endokrin Sisteme Etkili İlaçlar",
           "hours": "28",
-          "E": "Otonom sinir sistemi ilaçları\nSantral sinir sistemi ilaçları\nEndokrin sistem ilaçları",
-          "D": "1-Otonom sinir sistemine etkili ilaçları doğru şekilde ayırt eder."
+          "E": "Hipofizden Salınan Hormolar\nOtonom Sinir Sistemine Etki Eden İlaçların Sınıflandırılması\nAnksiyolitik ve Hipnotik Etkili İlaçlar\nAntikonvülsan (Antiepileptik) Etkili İlaçlar\nParkinson Tedavisinde Kullanılan İlaçlar\nAlzheimer Hastalığı Tedavisinde Kullanılan İlaçlar\nNöroleptik İlaçlar\nAntidepresan Etkili İlaçlar\nOpioid Analjezikler ve Antagonistleri\nAnestezik İlaçlar\nNöromüsküler Bloke Edici İlaçlar\nSantral Etkili Kas Gevşeticiler (Myorelaksanlar/Spazmolitikler)",
+          "D": "1-Otonom sinir sistemine etkili ilaçları doğru şekilde ayırt eder.\n1-Otonom sinir sistemine etkili ilaçları doğru şekilde ayırt eder.\n1-Otonom sinir sistemine etkili ilaçları doğru şekilde ayırt eder.\n1-Otonom sinir sistemine etkili ilaçları doğru şekilde ayırt eder.\n1-Otonom sinir sistemine etkili ilaçları doğru şekilde ayırt eder.\n1-Otonom sinir sistemine etkili ilaçları doğru şekilde ayırt eder.\n1-Otonom sinir sistemine etkili ilaçları doğru şekilde ayırt eder.\n1-Otonom sinir sistemine etkili ilaçları doğru şekilde ayırt eder.\n1-Otonom sinir sistemine etkili ilaçları doğru şekilde ayırt eder.\n1-Otonom sinir sistemine etkili ilaçları doğru şekilde ayırt eder.\n1-Otonom sinir sistemine etkili ilaçları doğru şekilde ayırt eder.\n1-Otonom sinir sistemine etkili ilaçları doğru şekilde ayırt eder.",
+          "weights": "23,17,2,2,3,3,2,3,7,4,1,1"
         },
         {
           "theme": "Dolaşım ve Solunum Sistemine Etkili İlaçlar",
           "hours": "20",
-          "E": "Dolaşım sistemi ilaçları\nSolunum sistemi ilaçları",
-          "D": "1-Dolaşım sistemine etkili ilaçları ayırt eder."
+          "E": "Antitüsif İlaçlar (Öksürük Kesici İlaçlar)\nEkspektoran İlaçlar (Balgam Söktürücü İlaçlar)\nBronkodilatörler (Bronş ve Bronşiyol Gevşetici İlaçlar)\nMast Hücresi Stabilizatörleri\nKonjestif Kalp Yetmezliği (KKY) Tedavisinde Kullanılan İlaçlar\nAntiaritmik İlaçlar\nAntianjinal İlaçlar\nAntihiperlipidemik İlaçlar\nAntihipertansif İlaçlar\nHematopoietik Sisteme Etkili İlaçlar",
+          "D": "1-Dolaşım sistemine etkili ilaçları ayırt eder.\n1-Dolaşım sistemine etkili ilaçları ayırt eder.\n1-Dolaşım sistemine etkili ilaçları ayırt eder.\n1-Dolaşım sistemine etkili ilaçları ayırt eder.\n1-Dolaşım sistemine etkili ilaçları ayırt eder.\n1-Dolaşım sistemine etkili ilaçları ayırt eder.\n1-Dolaşım sistemine etkili ilaçları ayırt eder.\n1-Dolaşım sistemine etkili ilaçları ayırt eder.\n1-Dolaşım sistemine etkili ilaçları ayırt eder.\n1-Dolaşım sistemine etkili ilaçları ayırt eder.",
+          "weights": "2,3,5,6,7,5,5,2,6,6"
         },
         {
           "theme": "Sindirim ve Üriner Sisteme Etkili İlaçlar",
           "hours": "20",
-          "E": "Sindirim sistemi ilaçları\nÜriner sistem ilaçları",
-          "D": "1-Sindirim sistemine etkili ilaçları doğru şekilde ayırt eder."
+          "E": "Sindirim Sistemi İlaçları – Dijestanlar\nSindirim Sistemi İlaçları – Peptik Ülsere Etkili İlaçlar\nSindirim Sistemi İlaçları – Laksatif ve Purgatifler\nSindirim Sistemi İlaçları – Antidiyareik ilaçlar\nSindirim Sistemi İlaçları – Emetik İlaçlar\nSindirim Sistemi İlaçları – Antiemetik İlaçlar\nÜriner Sistem İlaçları – Diüretik İlaçlar\nÜriner Sistem İlaçları – Su ve Elektrolit Dengesi Bozukluklarında Kullanılan İlaçlar\nÜriner Sistem İlaçları – Asit-Baz Dengesi Bozukluklarında Kullanılan İlaçlar\nÜriner Sistem İlaçları – Plazma Yerini Tutan Solüsyonlar",
+          "D": "1-Sindirim sistemine etkili ilaçları doğru şekilde ayırt eder.\n1-Sindirim sistemine etkili ilaçları doğru şekilde ayırt eder.\n1-Sindirim sistemine etkili ilaçları doğru şekilde ayırt eder.\n1-Sindirim sistemine etkili ilaçları doğru şekilde ayırt eder.\n1-Sindirim sistemine etkili ilaçları doğru şekilde ayırt eder.\n1-Sindirim sistemine etkili ilaçları doğru şekilde ayırt eder.\n1-Sindirim sistemine etkili ilaçları doğru şekilde ayırt eder.\n1-Sindirim sistemine etkili ilaçları doğru şekilde ayırt eder.\n1-Sindirim sistemine etkili ilaçları doğru şekilde ayırt eder.\n1-Sindirim sistemine etkili ilaçları doğru şekilde ayırt eder.",
+          "weights": "4,7,5,2,1,4,6,8,1,1"
         },
         {
           "theme": "Kemoterapötik İlaçlar",
           "hours": "18",
-          "E": "1-Kemoterapötik ilaçlar 2-Kemoterapötiklerin kullanım alanları",
-          "D": "1-Avrupa Farmakopesi doğrultusunda kemoterapötik ilaçları sınıflandırır."
+          "E": "Kemoterapötik İlaçların Sınıflandırılması\nKemoterapötik İlaçların Etki Mekanizması ve Yan Etkileri\nAntibakteriyel İlaçlar\nAntiviral İlaçlar\nAntiparaziter İlaçlar\nAntifungal İlaçlar\nAntineoplastik (Antikanser) İlaçlar",
+          "D": "1-Avrupa Farmakopesi doğrultusunda kemoterapötik ilaçları sınıflandırır.\n1-Avrupa Farmakopesi doğrultusunda kemoterapötik ilaçları sınıflandırır.\n1-Avrupa Farmakopesi doğrultusunda kemoterapötik ilaçları sınıflandırır.\n1-Avrupa Farmakopesi doğrultusunda kemoterapötik ilaçları sınıflandırır.\n1-Avrupa Farmakopesi doğrultusunda kemoterapötik ilaçları sınıflandırır.\n1-Avrupa Farmakopesi doğrultusunda kemoterapötik ilaçları sınıflandırır.\n1-Avrupa Farmakopesi doğrultusunda kemoterapötik ilaçları sınıflandırır.",
+          "weights": "1,5,11,4,1,3,3"
         }
       ],
       "hash": "98f052873ab618a807ea9dfa45b40696e6145f00d6406e9ee5b67e51037820b4",
@@ -1205,15 +1223,15 @@
       "bookDate": "14.09.2026"
     },
     {
-      "name": "TERMAL UYGULAMALAR 12",
+      "name": "TERMAL UYGULAMALAR 10",
       "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf12/saglik.rar",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/saglik.rar",
       "units": [
         {
           "theme": "Termal Sağlık Uygulamaları",
           "hours": "36",
-          "E": "Termal Sağlık Uygulamaları\nTermal Sular\nDünyada Termal Sağlık Uygulamaları\nTürkiye’de Termal Sağlık Uygulamaları\nİnternal Balneoterapi Uygulamaları",
-          "D": "Termal sağlık uygulamalarını sınıflandırır.\nTermal suları etkilerini sıralar.\nDünyadaki termal sağlık uygulamalarının gelişimini açıklar.\nTürkiye’deki termal sağlık uygulamalarının gelişimini açıklar.\nİnternal balneoterapi uygulamalarını açıklar."
+          "E": "Termal Sağlık Uygulamaları – Termal uygulamaların sağlık alanında kullanım nedenleri\nTermal Sağlık Uygulamaları – Termal uygulamaların kullanım alanları\nTermal Sular – Termal suların özelliklerini\nTermal Sular – Termal suların sistemlere etkisini\nDünyadaki termal sağlık uygulamalarının gelişimi\nDünyada termal sağlık uygulamalarında önemli merkezler ve uygulamaları\nTürkiye’deki termal sağlık uygulamalarının gelişimi\nTürkiye’deki termal sağlık uygulamalarında önemli merkezler ve uygulamaları\nBalneoterapi uygulamalarında kullanılan araç-gereçlerin ve ortamın – Mineralli suların içme kürleri ile ilgili sağlık\nMineralli suların içme kürlerinde hijyen kurallarına uyarak sağlık – İnhalasyon uygulamalarında hijyen kurallarına uy",
+          "D": "Termal sağlık uygulamalarını sınıflandırır.\nTermal sağlık uygulamalarını sınıflandırır.\nTermal suları etkilerini sıralar.\nTermal suları etkilerini sıralar.\nDünyadaki termal sağlık uygulamalarının gelişimini açıklar.\nDünyadaki termal sağlık uygulamalarının gelişimini açıklar.\nTürkiye’deki termal sağlık uygulamalarının gelişimini açıklar.\nTürkiye’deki termal sağlık uygulamalarının gelişimini açıklar.\nİnternal balneoterapi uygulamalarını açıklar.\nİnternal balneoterapi uygulamalarını açıklar."
         },
         {
           "theme": "Dünyada Ve Türkiye’de Termal Sağlık Uygulamaları",
@@ -1236,17 +1254,15 @@
       ],
       "hash": "eee7cee268f2974f19fac9769142e2fd8809b13365fca3151550a119b4d734fa",
       "formDate": "10.07.2025",
-      "grade": "12",
+      "grade": "10",
       "schoolType": "MTAL",
       "year": "2026-2027",
-      "revision": 1,
-      "book": "/upload/dersmateryali/pdf/TERMAL UYGULAMALAR 11-12 (Hasta ve Yaşlı Hizmetleri_Sağlık Hizmetleri).pdf",
-      "bookDate": "14.09.2026"
+      "revision": 1
     },
     {
-      "name": "ANATOMİ VE FİZYOLOJİ 12",
+      "name": "ANATOMİ VE FİZYOLOJİ 10",
       "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf12/saglik.rar",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/saglik.rar",
       "units": [
         {
           "theme": "Vücudun temel yapısı",
@@ -1311,80 +1327,80 @@
       ],
       "hash": "f1fd8f327e6ef024ca3a5ffa53b4a5eb33fc26077cf328f631a88362f29c82aa",
       "formDate": "10.07.2025",
-      "grade": "12",
+      "grade": "10",
       "schoolType": "MTAL",
       "year": "2026-2027",
       "revision": 1
     },
     {
-      "name": "TEMEL MESLEKİ UYGULAMALAR 12",
+      "name": "TEMEL MESLEKİ UYGULAMALAR 10",
       "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf12/saglik.rar",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/saglik.rar",
       "units": [
         {
           "theme": "Hasta Odası Hazırlama",
           "hours": "16",
-          "E": "1- Hasta odası 2- Hasta yatağı yapımı 3- İçinde hasta olan yatağın yapımı",
-          "D": "1- İş sağlığı ve güvenliği tedbirlerini alarak Sağlık Bakanlığı Hizmet Kalite Standartları Rehberi doğrultusunda hasta odasını kullanıma hazır hâle getirir."
+          "E": "Standart hasta odasının özellikleri – Hasta odasının temizliği\nKişisel koruyucu ekipmanların kullanımı – Hasta odasının temizliğinin yapılması sağlanır. 2- İş sağlığı ve güvenliği\nYatak yapımında genel ilkeler – Ameliyat yatağı\nŞok yatağı – Boş hasta yatağı\nKapalı yatak açık yatak hâline getirilir – İçinde hasta bulunan yatak yapımında dikkat",
+          "D": "1- İş sağlığı ve güvenliği tedbirlerini alarak Sağlık Bakanlığı Hizmet Kalite Standartları Rehberi doğrultusunda hasta odasını kullanıma hazır hâle getirir.\n1- İş sağlığı ve güvenliği tedbirlerini alarak Sağlık Bakanlığı Hizmet Kalite Standartları Rehberi doğrultusunda hasta odasını kullanıma hazır hâle getirir.\n1- İş sağlığı ve güvenliği tedbirlerini alarak Sağlık Bakanlığı Hizmet Kalite Standartları Rehberi doğrultusunda hasta odasını kullanıma hazır hâle getirir.\n1- İş sağlığı ve güvenliği tedbirlerini alarak Sağlık Bakanlığı Hizmet Kalite Standartları Rehberi doğrultusunda hasta odasını kullanıma hazır hâle getirir.\n1- İş sağlığı ve güvenliği tedbirlerini alarak Sağlık Bakanlığı Hizmet Kalite Standartları Rehberi doğrultusunda hasta odasını kullanıma hazır hâle getirir."
         },
         {
           "theme": "Muayene ve Müdahale Odaları",
           "hours": "12",
-          "E": "1- Muayene odası 2- Müdahale odası",
-          "D": "1-İş sağlığı ve güvenliği tedbirlerini alarak Sağlık Bakanlığı Hizmet Kalite Standartları Rehberi doğrultusunda muayene odasını hazır hâle getirir."
+          "E": "Muayene odasının özellikleri – Muayene odasında bulunan araç gereçler ve özellikler\nMuayene odasında bulunan araç gereçlerin temizliği ve bakımı – Muayene masasının örtüleri değiştirilir. 2-İş sağlığı\nMüdahale odasının özellikleri – Müdahale odasında bulunan araç gereçler ve özellikler\nMüdahale odasında bulunan araç gereçlerin temizliği ve bakımı – Muayene masasının örtüleri değiştirilir",
+          "D": "1-İş sağlığı ve güvenliği tedbirlerini alarak Sağlık Bakanlığı Hizmet Kalite Standartları Rehberi doğrultusunda muayene odasını hazır hâle getirir.\n1-İş sağlığı ve güvenliği tedbirlerini alarak Sağlık Bakanlığı Hizmet Kalite Standartları Rehberi doğrultusunda muayene odasını hazır hâle getirir.\n1-İş sağlığı ve güvenliği tedbirlerini alarak Sağlık Bakanlığı Hizmet Kalite Standartları Rehberi doğrultusunda muayene odasını hazır hâle getirir.\n1-İş sağlığı ve güvenliği tedbirlerini alarak Sağlık Bakanlığı Hizmet Kalite Standartları Rehberi doğrultusunda muayene odasını hazır hâle getirir."
         },
         {
           "theme": "Hasta Nakli",
           "hours": "18",
-          "E": "1- Vücut mekanikleri 2- Hastayı yataktan sedyeye/sedyeden yatağa alma 3- Hastayı yataktan sandalyeye/ sandalyeden yatağa alma",
-          "D": "1- Eklem ve kasları doğru kullanarak vücut mekaniğini korumaya yönelik tedbirleri alır."
+          "E": "Vücut mekaniği – Hastanın vücut mekaniğini koruma ilkeleri\nAğırlığı kaldırırken vücut mekaniğini doğru kullanır – Hastayı yataktan sedyeye, sedyeden yatağa almada kullanılan ma\nHastayı yataktan sedyeye almanın işlem basamakları – Kullanacağı malzemeler hazırlanır\nGüvenlik önlemlerini – Nakil sürecinde hastadaki genel durum değişikliklerini gözlemlenir. 3-İş\nHastayı yataktan sandalyeye, sandalyeden yatağa almanın amacı ve önemi – Hastayı yataktan sandalyeye, sandalyeden yat\nKullanacağı malzemeler hazırlar – Hastayı yataktan sandalyeye /sandalyeden yatağa alma uygulaması yapması",
+          "D": "1- Eklem ve kasları doğru kullanarak vücut mekaniğini korumaya yönelik tedbirleri alır.\n1- Eklem ve kasları doğru kullanarak vücut mekaniğini korumaya yönelik tedbirleri alır.\n1- Eklem ve kasları doğru kullanarak vücut mekaniğini korumaya yönelik tedbirleri alır.\n1- Eklem ve kasları doğru kullanarak vücut mekaniğini korumaya yönelik tedbirleri alır.\n1- Eklem ve kasları doğru kullanarak vücut mekaniğini korumaya yönelik tedbirleri alır.\n1- Eklem ve kasları doğru kullanarak vücut mekaniğini korumaya yönelik tedbirleri alır."
         },
         {
           "theme": "Ekipman ve Sarf Malzemeleri",
           "hours": "20",
-          "E": "1- Ekipman hazırlığı 2- Sarf malzemeleri",
-          "D": "1- Sağlık Bakanlığı Hizmet Kalite Standartları Rehberi ve cihazların kullanma talimatına göre ekipmanları kullanıma hazır bulundurur."
+          "E": "Teşhis ve tedavide sık kullanılan cihazlar – Aspiratör cihazı ve temizliği\nDropmatlar (sıvı takibinde kullanılan cihazlar) ve temizliği – Nebülizatör ve temizliği\nOksijen tüpleri ve donanımlarının(ekipmanlarının) temizliği/ bakımı – Tansiyon aleti ve steteskop\nAteş ölçme cihazları – Aspirasyon sondalarının kullanım amaçları\nMesane kateterlerinin kullanım amaçları – Kan tüplerinin özellikleri\nTrakeostomi kanülleri – Sarf malzemelerin temini ,depoya yerleştirilmesi",
+          "D": "1- Sağlık Bakanlığı Hizmet Kalite Standartları Rehberi ve cihazların kullanma talimatına göre ekipmanları kullanıma hazır bulundurur.\n1- Sağlık Bakanlığı Hizmet Kalite Standartları Rehberi ve cihazların kullanma talimatına göre ekipmanları kullanıma hazır bulundurur.\n1- Sağlık Bakanlığı Hizmet Kalite Standartları Rehberi ve cihazların kullanma talimatına göre ekipmanları kullanıma hazır bulundurur.\n1- Sağlık Bakanlığı Hizmet Kalite Standartları Rehberi ve cihazların kullanma talimatına göre ekipmanları kullanıma hazır bulundurur.\n1- Sağlık Bakanlığı Hizmet Kalite Standartları Rehberi ve cihazların kullanma talimatına göre ekipmanları kullanıma hazır bulundurur.\n1- Sağlık Bakanlığı Hizmet Kalite Standartları Rehberi ve cihazların kullanma talimatına göre ekipmanları kullanıma hazır bulundurur."
         },
         {
           "theme": "Biyolojik Örnek Alma ve Nakli",
           "hours": "16",
-          "E": "1- Steril olmayan örnek alma",
-          "D": "1- İş sağlığı ve güvenliği tedbirlerini alarak steril olmayan biyolojik örnekleri yöntemine uygun olarak alır."
+          "E": "1- Steril olmayan örnek alma – Klinik tıbbi laboratuvar çeşitleri\nKlinik biyokimya laboratuvarının görevleri – Klinik mikrobiyoloji laboratuvarının görevleri\n1- Steril olmayan örnek alma – Klinik hematoloji laboratuvarının görevleri – Patoloji laboratuvarının görevleri\n1- Steril olmayan örnek alma – Hastadan alınan biyolojik analiz örnekleri – Laboratuvar testlerini etkileyen faktörler\nLaboratuvar tetkikleri öncesinde dikkat edilmesi gereken kurallar – Numune kapları ve özellikleri",
+          "D": "1- İş sağlığı ve güvenliği tedbirlerini alarak steril olmayan biyolojik örnekleri yöntemine uygun olarak alır.\n1- İş sağlığı ve güvenliği tedbirlerini alarak steril olmayan biyolojik örnekleri yöntemine uygun olarak alır.\n1- İş sağlığı ve güvenliği tedbirlerini alarak steril olmayan biyolojik örnekleri yöntemine uygun olarak alır.\n1- İş sağlığı ve güvenliği tedbirlerini alarak steril olmayan biyolojik örnekleri yöntemine uygun olarak alır.\n1- İş sağlığı ve güvenliği tedbirlerini alarak steril olmayan biyolojik örnekleri yöntemine uygun olarak alır."
         },
         {
           "theme": "Hastanın Genel Durum Değişiklikleri",
           "hours": "26",
-          "E": "1- Yaşam bulguları 2- Bilinç değişiklikleri 3- Deri değişiklikleri",
-          "D": "1- İş sağlığı ve güvenliği tedbirlerini alarak hastanın yaşam bulguları ile ilgili değişiklikleri fark ederek sağlık profesyoneline haber verir."
+          "E": "Yaşam bulguları (vital) – Vücut sıcaklığının ölçüldüğü bölgeler\nVücut sıcaklığını ölçen araçlar – Nabız alınan bölgeler\nNabız sayma tekniğini açıklar – Kan basıncını (tansiyonu) ve özellikleri\nKan basıncı ölçme aletleri – Bilinç ve bilinçle ilgili kavramlar\nBilincin değerlendirilmesi – Hastanın bilinç kontrolü ve bilinç değişiklikleri\nBilinçsiz hastalar için yatakta alınacak güvenlik önlemleri açıklanır – Hastanın pozisyonuna göre basınç bölgeleri",
+          "D": "1- İş sağlığı ve güvenliği tedbirlerini alarak hastanın yaşam bulguları ile ilgili değişiklikleri fark ederek sağlık profesyoneline haber verir.\n1- İş sağlığı ve güvenliği tedbirlerini alarak hastanın yaşam bulguları ile ilgili değişiklikleri fark ederek sağlık profesyoneline haber verir.\n1- İş sağlığı ve güvenliği tedbirlerini alarak hastanın yaşam bulguları ile ilgili değişiklikleri fark ederek sağlık profesyoneline haber verir.\n1- İş sağlığı ve güvenliği tedbirlerini alarak hastanın yaşam bulguları ile ilgili değişiklikleri fark ederek sağlık profesyoneline haber verir.\n1- İş sağlığı ve güvenliği tedbirlerini alarak hastanın yaşam bulguları ile ilgili değişiklikleri fark ederek sağlık profesyoneline haber verir.\n1- İş sağlığı ve güvenliği tedbirlerini alarak hastanın yaşam bulguları ile ilgili değişiklikleri fark ederek sağlık profesyoneline haber verir."
         },
         {
           "theme": "Pozisyon ve Egzersizler",
           "hours": "26",
-          "E": "1- Muayene/ tedavi amaçlı pozisyonlar 2- Muayene/ tedavi amaçlı egzersizler",
-          "D": "1- İş sağlığı ve güvenliği tedbirlerini alarak vücut mekaniklerine uygun hastaya, sağlık profesyonelinin önerdiği pozisyonları verir."
+          "E": "Hastaya pozisyon vermenin amacı – Lateral ve sims pozisyonunun veriliş tekniği\nFowler pozisyonunun veriliş tekniğini – Trendelenburg pozisyonunun veriliş tekniği\nŞok pozisyonunun veriliş tekniği – Büzük dudak solunumu\nDiyafragma solunumu – Öksürme egzersizi yapılmayacak durumlar\nÖksürme egzersizi işlem basamakları – Preoperatif dönemde Antiembolizm / kompresyon çorabı giydirmenin amacı\nDerin solunum egzersizleri yaptırılır – Antiembolizm / kompresyon çorabı giydirilir",
+          "D": "1- İş sağlığı ve güvenliği tedbirlerini alarak vücut mekaniklerine uygun hastaya, sağlık profesyonelinin önerdiği pozisyonları verir.\n1- İş sağlığı ve güvenliği tedbirlerini alarak vücut mekaniklerine uygun hastaya, sağlık profesyonelinin önerdiği pozisyonları verir.\n1- İş sağlığı ve güvenliği tedbirlerini alarak vücut mekaniklerine uygun hastaya, sağlık profesyonelinin önerdiği pozisyonları verir.\n1- İş sağlığı ve güvenliği tedbirlerini alarak vücut mekaniklerine uygun hastaya, sağlık profesyonelinin önerdiği pozisyonları verir.\n1- İş sağlığı ve güvenliği tedbirlerini alarak vücut mekaniklerine uygun hastaya, sağlık profesyonelinin önerdiği pozisyonları verir.\n1- İş sağlığı ve güvenliği tedbirlerini alarak vücut mekaniklerine uygun hastaya, sağlık profesyonelinin önerdiği pozisyonları verir."
         },
         {
           "theme": "Girişimsel İşlem Öncesi Hazırlık",
           "hours": "16",
-          "E": "1- Girişimsel işlemlerde kullanılan malzemeler",
-          "D": "1- İş sağlığı ve güvenliği tedbirlerini alarak, aseptik kurallara dikkat ederek girişimsel işlemlerde kullanılan malzemeleri eksiksiz olarak hazır hâle getirir."
+          "E": "Girişimsel işlemler özelliklerine göre\nGirişimsel işlemlerde kullanılan araç ve gereçler\nHastaya uygulanan tanısal invaziv işlemler\nHastaya uygulanan tanısal non invaziv işlemler\nÖzel tanısal girişimler – Girişimsel işlemlerde kullanılan malzemeler hazırlanır",
+          "D": "1- İş sağlığı ve güvenliği tedbirlerini alarak, aseptik kurallara dikkat ederek girişimsel işlemlerde kullanılan malzemeleri eksiksiz olarak hazır hâle getirir.\n1- İş sağlığı ve güvenliği tedbirlerini alarak, aseptik kurallara dikkat ederek girişimsel işlemlerde kullanılan malzemeleri eksiksiz olarak hazır hâle getirir.\n1- İş sağlığı ve güvenliği tedbirlerini alarak, aseptik kurallara dikkat ederek girişimsel işlemlerde kullanılan malzemeleri eksiksiz olarak hazır hâle getirir.\n1- İş sağlığı ve güvenliği tedbirlerini alarak, aseptik kurallara dikkat ederek girişimsel işlemlerde kullanılan malzemeleri eksiksiz olarak hazır hâle getirir.\n1- İş sağlığı ve güvenliği tedbirlerini alarak, aseptik kurallara dikkat ederek girişimsel işlemlerde kullanılan malzemeleri eksiksiz olarak hazır hâle getirir."
         },
         {
           "theme": "Girişimsel İşlem Sonrası Bakım",
           "hours": "16",
-          "E": "1- Muayene ve tetkik sonrası hasta bakımı 2- Ameliyat sonrası hasta bakımı",
-          "D": "1-İş sağlığı ve güvenliği tedbirlerini alarak hastanın psikolojik durumuna uygun muayene ve tetkik sonrası hasta bakımına yardım eder."
+          "E": "Muayene ve tetkik sonrası hasta bakımının amacı\nMuayene ve tetkik sonrası hasta bakımında dikkat edilecek noktalar\nMuayene ve tetkik sonrası hasta giydirilir\nMuayene ve tetkik sonrası hastanın bakım ve beslenmesi sağlanır. 2-İş",
+          "D": "1-İş sağlığı ve güvenliği tedbirlerini alarak hastanın psikolojik durumuna uygun muayene ve tetkik sonrası hasta bakımına yardım eder.\n1-İş sağlığı ve güvenliği tedbirlerini alarak hastanın psikolojik durumuna uygun muayene ve tetkik sonrası hasta bakımına yardım eder.\n1-İş sağlığı ve güvenliği tedbirlerini alarak hastanın psikolojik durumuna uygun muayene ve tetkik sonrası hasta bakımına yardım eder.\n1-İş sağlığı ve güvenliği tedbirlerini alarak hastanın psikolojik durumuna uygun muayene ve tetkik sonrası hasta bakımına yardım eder."
         },
         {
           "theme": "Yatak Yaraları ve Koruyucu Önlemler",
           "hours": "14",
-          "E": "1- Hastanın mobilizasyonu 2- Yatak yaraları ve yatak yaralarını önleyici malzemeler",
-          "D": "1- İş sağlığı ve güvenliği tedbirlerini alarak hareketsizliğe bağlı gelişebilecek problemlerin farkında olarak hastayı mobilize eder."
+          "E": "Mobilizasyonun tanımı ve erken mobilizasyonun amacı – Mobilizasyon öncesi ve sonrası dikkat edilecek noktaları\nHastaya işlem hakkında bilgi – Hastanın terlikleri giydirilir\nHastanın kolundan destekleyerek yürümesine yardımcı olunur – Yatak yarası (dekübitüs)\nYatak yarası evreleri – Yatak yarasının komplikasyonları\nYatak yarasını önleyici araç ve gereçler – Yatak yarasını önlemeye yönelik yapılacak girişimleri",
+          "D": "1- İş sağlığı ve güvenliği tedbirlerini alarak hareketsizliğe bağlı gelişebilecek problemlerin farkında olarak hastayı mobilize eder.\n1- İş sağlığı ve güvenliği tedbirlerini alarak hareketsizliğe bağlı gelişebilecek problemlerin farkında olarak hastayı mobilize eder.\n1- İş sağlığı ve güvenliği tedbirlerini alarak hareketsizliğe bağlı gelişebilecek problemlerin farkında olarak hastayı mobilize eder.\n1- İş sağlığı ve güvenliği tedbirlerini alarak hareketsizliğe bağlı gelişebilecek problemlerin farkında olarak hastayı mobilize eder.\n1- İş sağlığı ve güvenliği tedbirlerini alarak hareketsizliğe bağlı gelişebilecek problemlerin farkında olarak hastayı mobilize eder."
         }
       ],
       "hash": "efa2b9bfedc134ac135ea67d9eb53ad29fefb524b83813cfa37f3c87111c2421",
       "formDate": "10.07.2025",
-      "grade": "12",
+      "grade": "10",
       "schoolType": "MTAL",
       "year": "2026-2027",
       "revision": 1

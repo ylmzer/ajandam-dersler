@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 1,
+  "version": 2,
   "area": "Doğu Anadolu Gastronomi ve Mutfak Sanatları",
   "courses": [
     {
@@ -11,58 +11,64 @@
         {
           "theme": "Besin Ögeleri",
           "hours": "4",
-          "D": "Besin Ögelerini Açıklayabilme",
-          "E": "Beslenme Karbonhidra tlar Proteinler Yağlar Vitaminler Mineraller Su",
+          "D": "Besin Ögelerini Açıklayabilme\nBesin Ögelerini Açıklayabilme\nBesin Ögelerini Açıklayabilme\nBesin Ögelerini Açıklayabilme",
+          "E": "Yeterli ve Dengeli Beslenme\nKarbonhidratların Yetersiz veya Fazla Tüketiminin Sağlığa Etkileri\nYağ Türleri / Vitaminlerin Vücut Çalışmasındaki Görevleri\nVitaminlerin Yetersiz veya Fazla Tüketiminin Sağlığa Etkileri",
           "steps": "Bazal metabolizma oranının hesaplamasını yapmak Fiziksel aktivite ile harcanan enerjinin hesaplamasını yapmak Günlük enerji ihtiyacını hesaplamak Beden Kitle İndeksi’nin (BKİ) hesaplamasını yapmak",
           "skills": "SDB2.1, SDB2.2",
           "values": "D13.1, D16.3, D17.1",
-          "literacy": "OB1, OB4"
+          "literacy": "OB1, OB4",
+          "weights": "13,8,11,11"
         },
         {
           "theme": "Besin Grupları",
           "hours": "4",
-          "D": "Besin Gruplarını Açıklayabilme",
-          "E": "Et, yumurta, kuru baklagiller ve yağlı tohumlar Süt ve türevleri Tahıllar ve türevleri Sebzeler ve meyveler Yağlar ve şekerler",
+          "D": "Besin Gruplarını Açıklayabilme\nBesin Gruplarını Açıklayabilme\nBesin Gruplarını Açıklayabilme\nBesin Gruplarını Açıklayabilme",
+          "E": "Etler ve Önemi / Yağlı Tohumlar\nSüt ve Türevlerinin Gruplandırılması\nTahıl ve Türevlerinin Menüde Kullanımı\nSebze ve Meyvelerin Günlük Porsiyon Miktarı",
           "steps": "Besin piramidi görseli hazırlamak Besin gruplarından oluşan görseller hazırlamak Besin gruplarından oluşan örnekleri sınıfta incelemek",
           "skills": "SDB2.1, SDB2.2",
           "values": "D13.1, D17.1",
-          "literacy": "OB1, OB4"
+          "literacy": "OB1, OB4",
+          "weights": "11,11,5,5"
         },
         {
           "theme": "Menü Planlama",
           "hours": "4",
-          "D": "Menü Planlayabilme",
-          "E": "Menü çeşitleri ve özellikleri Menü planlama Menü kartları hazırlama",
+          "D": "Menü Planlayabilme\nMenü Planlayabilme\nMenü Planlayabilme\nMenü Planlayabilme",
+          "E": "Menünün Tarihçesi / Menü Çeşitleri\nYemek Gruplarının Oluşturulması\nMenü Planlama ve Kontrol Süreci / Menü Kartı Çeşitleri\nMenü Kartı Hazırlarken Dikkat Edilmesi Gerekenler",
           "steps": "Yemeklerin günlük porsiyon miktarı ve besin ögesi içeriğini belirlemek Günlük, haftalık ve aylık menü planlamak Kurum menü örnekleri incelemek Örnek menü hazırlamak Menü kartları tasarlamak",
           "skills": "SDB2.1",
-          "values": "D13.4, D16.3, D17.1, D17.2"
+          "values": "D13.4, D16.3, D17.1, D17.2",
+          "weights": "10,11,4,4"
         },
         {
           "theme": "İşlevsel Besinler",
           "hours": "4",
-          "D": "İşlevsel Besinleri Açıklayabilme",
-          "E": "İşlevsel besinler İşlevsel besinlerin gruplandırılması",
+          "D": "İşlevsel Besinleri Açıklayabilme\nİşlevsel Besinleri Açıklayabilme\nİşlevsel Besinleri Açıklayabilme\nİşlevsel Besinleri Açıklayabilme",
+          "E": "İşlevsel Besinlerin Tarihsel Gelişimi / İşlevsel Besinlerin Önemi\nİşlevsel Besinlerin Özellikleri / İşlevsel Besinlerin Görevleri\nİşlevsel Besinler, Yararlı Bileşenler ve Sağlığa Faydaları\nBitkisel Kaynaklı İşlevsel Besinler",
           "steps": "İşlevsel besinler ile ilgili sunum hazırlamak İşlevsel besinler ile ilgili örnek senaryolar oluşturarak bunlara çözüm bulmak",
           "skills": "SDB2.1, SDB2.2",
-          "values": "D16.3"
+          "values": "D16.3",
+          "weights": "3,4,2,2"
         },
         {
           "theme": "Gıdalara Karşı Gelişen Toksik Olmayan Durumlar",
           "hours": "4",
-          "D": "Gıdalara Karşı Gelişen Toksik Olmayan Durumları Açıklayabilme",
-          "E": "Gıda alerjileri Gıda hassasiyeti (intoleransı)",
+          "D": "Gıdalara Karşı Gelişen Toksik Olmayan Durumları Açıklayabilme\nGıdalara Karşı Gelişen Toksik Olmayan Durumları Açıklayabilme\nGıdalara Karşı Gelişen Toksik Olmayan Durumları Açıklayabilme\nGıdalara Karşı Gelişen Toksik Olmayan Durumları Açıklayabilme",
+          "E": "Gıda Alerjisinin Önemi / Gıda Alerjisinin Sınıflandırılması\nGıda Alerjisine Sebep Olan Besinler ve Özellikleri\nGıda Hassasiyetinin Önemi\nGıda Hassasiyeti İçin Menü Oluştururken Dikkat Edilecek Noktalar",
           "steps": "Gıda alerjenleri ile ilgili sunum hazırlamak Gıda alerjenleri ile ilgili örnek senaryolar oluşturarak bunlara çözüm bulmak Gıda hassasiyeti ile ilgili sunum hazırlamak Gıda hassasiyeti ile ilgili örnek senaryolar oluşturarak bunlara çözüm bulmak",
           "skills": "SDB3.2, SDB3.3",
           "values": "D13.1, D16.1",
-          "literacy": "OB1"
+          "literacy": "OB1",
+          "weights": "2,12,6,6"
         },
         {
           "theme": "Özel Durumlarda Beslenme",
           "hours": "4",
-          "D": "Özel Durumlarda Beslenme",
-          "E": "Gebe ve emziren kadınlarda beslenmeyi açıklar. Gebe ve emziren kadınlarda beslenmenin önemi açıklanır. Gebe ve emziren kadınların enerji ve besin ögelerine gereksinimleri açıklanır. Menü oluştururken dikkat edilecek noktalar açıklanır. Gebe ve emziren kadınlar için örnek menü oluşturulur. Çocuk ve gençlerde beslenmeyi açıklar. Çocuk ve gençlerdeki beslenmenin önemi açıklanır. Çocuk ve gençlerdeki beslenme bozuklukları ve oluşan hastalıklar açıklanır. Çocuk ve gençlerin alması gereken enerji miktarı ve besin ögeleri açıklanır. Menü oluştururken dikkat edilecek noktalar açıklanır. Çocuk ve gençler için örnek menü oluşturulur. Yaşlılarda beslenmeyi açıklar. Yaşlılarda beslenmenin önemi açıklanır. Yaşlılarda fizyolojik ve metabolik değişiklikler açıklanır. Yaşlıların enerji ve besin ögelerine gereksinimleri açıklanır. Menü oluştururken dikkat edilecek noktalar açıklanır. Yaşlılar için örnek menü oluşturulur.",
+          "D": "Özel Durumlarda Beslenme\nÖzel Durumlarda Beslenme\nÖzel Durumlarda Beslenme\nÖzel Durumlarda Beslenme",
+          "E": "Gebe ve Emziren Kadınlarda Enerji ve Besin Ögesi Gereksinimi\nÇocuk ve Gençler İçin Menü Planlama / Yaşlılık Döneminde Menü Planlama\nHastalık Durumundaki Bireylerin Fizyolojik ve Metabolik Değişiklikleri\nİşçi ve Sporcu Bireylerin Enerji ve Besin Ögesi Gereksinimi",
           "steps": "Özel durumlarda beslenme ile ilgili sunum hazırlamak Özel durumlarda beslenme ile ilgili örnek senaryolar oluşturarak bunlara çözüm bulmak",
-          "literacy": "OB1"
+          "literacy": "OB1",
+          "weights": "5,10,9,9"
         }
       ],
       "hash": "355c1b27fc034c691d763c2e40749f2688981d98c023447ba0c3f2b7bb532bab",
@@ -129,76 +135,84 @@
         {
           "theme": "Mutfak Sanatları Terimleri",
           "hours": "18",
-          "D": "Mutfak Sanatları Terimlerini Açıklayabilme",
-          "E": "Mutfakta Kullanılan Terimler Pastacılıkta Kullanılan Terimler Serviste Kullanılan Terimler",
+          "D": "Mutfak Sanatları Terimlerini Açıklayabilme\nMutfak Sanatları Terimlerini Açıklayabilme\nMutfak Sanatları Terimlerini Açıklayabilme\nMutfak Sanatları Terimlerini Açıklayabilme\nMutfak Sanatları Terimlerini Açıklayabilme\nMutfak Sanatları Terimlerini Açıklayabilme\nMutfak Sanatları Terimlerini Açıklayabilme\nMutfak Sanatları Terimlerini Açıklayabilme\nMutfak Sanatları Terimlerini Açıklayabilme\nMutfak Sanatları Terimlerini Açıklayabilme\nMutfak Sanatları Terimlerini Açıklayabilme",
+          "E": "Mutfakta Kullanılan Terimler – Gastronomi Kavramı ve Önemi\nMutfakta Kullanılan Ekipmanlar\nMutfakta Kullanılan Terimler – Mutfak Üniteleri (Fonksiyonel Alanlar)\nMutfakta Kullanılan Terimler – Mutfağın Bölümleri (İstasyonlar)\nPastanede Kullanılan Terimler\nPastacılık ve Ekmekçilik\nPastanede Kullanılan Ekipmanlar\nPastane Üniteleri ve Bölümleri\nServiste Kullanılan Terimler – Servisin Önemi\nServiste Kullanılan Terimler – Servis Ekipmanları\nServiste Kullanılan Terimler – Servis Üniteleri ve Alanları",
           "steps": "Mutfak üniteleri sunumu hazırlamak Atölyelerde kullanılan mutfak üniteleri ve araç gereçleri öğrencilere gösterilerek anlatmak Serviste kullanılan üniteleri, araç gereçleri öğrencilere gösterilerek anlatmak Mutfakta kullanılan araç gereç ile ilgili görseller hazırlamak Serviste kullanılan araç gereç ile ilgili görseller hazırlamak Pastanede kullanılan üniteleri öğrencilere göstererek anlatmak Pastanede kullanılan araç gereci öğrencilere göstererek anlatmak Pastanede kullanılan araç gereç ile ilgili görseller hazırlamak",
           "skills": "SDB2.1",
-          "literacy": "OB4"
+          "literacy": "OB4",
+          "weights": "1,6,1,2,2,1,4,4,1,1,1"
         },
         {
           "theme": "İşletmelerde Organizasyon Yapısı",
           "hours": "18",
-          "D": "İşletmelerde Organizasyon Yapısını Açıklayabilme",
-          "E": "Otel, Restoran ve Pastanelerde Organizasyon Yapısı Hiyerarşik Yapıya Göre Görev Tanımları",
+          "D": "İşletmelerde Organizasyon Yapısını Açıklayabilme\nİşletmelerde Organizasyon Yapısını Açıklayabilme\nİşletmelerde Organizasyon Yapısını Açıklayabilme\nİşletmelerde Organizasyon Yapısını Açıklayabilme\nİşletmelerde Organizasyon Yapısını Açıklayabilme\nİşletmelerde Organizasyon Yapısını Açıklayabilme",
+          "E": "Organizasyon Kavramı ve Önemi\nOtel İşletmesinin Organizasyon Yapısı\nOtel Yiyecek İçecek Departmanı Organizasyon Yapısı\nMutfak Bölümünün Hiyerarşik Yapısı ve Görev Tanımları\nPastane Bölümünün Hiyerarşik Yapısı ve Görev Tanımları\nServis Bölümünün Hiyerarşik Yapısı ve Görev Tanımları",
           "steps": "İşletmede organizasyon tablosu oluşturmak İşletmelerdeki hiyerarşi ile ilgili sunum hazırlamak",
           "skills": "SDB2.1",
-          "literacy": "OB4"
+          "literacy": "OB4",
+          "weights": "1,3,6,4,2,2"
         },
         {
           "theme": "Servis Hazırlıkları",
           "hours": "36",
-          "D": "Servis Hazırlıkları Yapabilme",
-          "E": "Salon İle İlgili Gerekli Düzenlemeler Masa Örtüsü Serme Masa Üstü Servis Takımlarını Hazırlama Peçeteleri Katlama Kuver Açma Taşıma ve Boş Toplama",
+          "D": "Servis Hazırlıkları Yapabilme\nServis Hazırlıkları Yapabilme\nServis Hazırlıkları Yapabilme\nServis Hazırlıkları Yapabilme\nServis Hazırlıkları Yapabilme\nServis Hazırlıkları Yapabilme\nServis Hazırlıkları Yapabilme\nServis Hazırlıkları Yapabilme\nServis Hazırlıkları Yapabilme\nServis Hazırlıkları Yapabilme\nServis Hazırlıkları Yapabilme\nServis Hazırlıkları Yapabilme",
+          "E": "Masaların Hazırlanması\nSandalyelerin Hazırlanması / Servantların Hazırlanması\nServiste Kullanılan Arabaların Hazırlanması / Masa Alt Örtüsü\nMasa Örtüsü / Runner\nAmerikan Servisi / Masa-Büfe Eteği\nMasa Süsleme / Metal Servis Takımları\nTabaklar\nBardaklar / Menajlar\nPeçeteleri Katlama – Peçete Katlama / Peçeteyi Kuvere Yerleştirme\nKuver Malzemelerinin Yerleştirilmesi / Kuver Çeşitleri\nTepsi Taşıma / Tabak Taşıma\nTaşıma ve Boş Toplama – Servis Yapma / Boşları Toplama",
           "steps": "Masaları temizleme, taşıma, yerleştirmek Servis arabalarını temizlemek Servantların hazırlığını yapmak Masa ve büfe örtülerini katlama, serme ,toplama ve değiştirmek Metal servis takımlarını temizleme, taşıma, yerleştirmek. Tabakları, bardakları, menaj takımlarını temizleme, taşıma, yerleştirmek Peçeteleri kullanım yerlerine göre seçme, katlama, yerleştirmek Kuver çeşidine uygun olarak tabakları, bardakları, metal servis takımlarını ve menaj takımlarını servis çeşitlerine uygun masaya yerleştirmek Tepsileri taşıma, kuver malzemelerini tepsiyle taşıma, boşları toplamak",
           "skills": "SDB2.1, SDB2.2",
           "values": "D3.4, D16.3, D18.2",
-          "literacy": "OB4"
+          "literacy": "OB4",
+          "weights": "6,8,6,3,1,10,5,8,7,6,3,3"
         },
         {
           "theme": "Bulaşık Yıkama ve Atık Yönetimi",
           "hours": "18",
-          "D": "Bulaşık Yıkama ve Atık Yönetimi Yapabilme",
-          "E": "Bulaşık Yıkama Atık Yönetimi",
+          "D": "Bulaşık Yıkama ve Atık Yönetimi Yapabilme\nBulaşık Yıkama ve Atık Yönetimi Yapabilme",
+          "E": "Elde Bulaşık Yıkama\nMakinede Bulaşık Yıkama",
           "steps": "Bulaşıkları sıyırma, gruplara ayırma, elde veya makinede yıkama ve yerleştirmek Bulaşık yıkama işlem basamaklarına göre uygulamasını yapmak Sıfır atık ilkesine uygun olarak atıkları ortamdan uzaklaştırmak Öğrencilere geri dönüşümün önemi anlatılarak ve farklı atık türlerini (kâğıt, plastik, cam vb.) sınıflandırmak Atık azaltma için neler yapabileceklerini tartışmak Öğrencide atık yönetiminde sürdürülebilirlik bilinci oluşturmak için çöpleri ayrıştırmak Atıklar ve renk kodlarıyla ilgili afiş yaptırmak",
           "values": "D5.2",
-          "literacy": "OB4"
+          "literacy": "OB4",
+          "weights": "3,3"
         },
         {
           "theme": "Temel Doğrama Teknikleri",
           "hours": "24",
-          "D": "Temel doğrama tekniklerini uygulayabilme",
-          "E": "Mutfakta Bıçak Kullanımı Temel Doğrama teknikleri",
+          "D": "Temel doğrama tekniklerini uygulayabilme\nTemel doğrama tekniklerini uygulayabilme\nTemel doğrama tekniklerini uygulayabilme\nTemel doğrama tekniklerini uygulayabilme\nTemel doğrama tekniklerini uygulayabilme\nTemel doğrama tekniklerini uygulayabilme",
+          "E": "Bıçak Bilgisi – Bıçağın Yapısı\nBıçak Bilgisi – Bıçağı Tutuş Teknikleri\nYemek Hazırlamada Kullanılan Bıçak Çeşitleri ve Doğrama Aletleri\nBıçak Seçiminde Dikkat Edilecek Noktalar\nTemel Doğrama Teknikleri – Doğrama Öncesi Hazırlık ve Ortam Güvenliği\nTemel Doğrama Teknikleri – Sebzelerde Kullanılan Doğrama Teknikleri",
           "steps": "Bıçak çeşitlerini tanıtmak Doğrama teknikleri görselleri göstererek anlatmak Tekniğine uygun olarak sebzeleri doğramak Kibrit çöpü, toplu iğne başı, bıçak sırtı, zar doğrama, parmak şeklinde, halka, iri parçalı doğrama uluslararası usullerini uygulamak",
           "values": "D3.4",
-          "literacy": "OB4"
+          "literacy": "OB4",
+          "weights": "2,2,5,3,1,1"
         },
         {
           "theme": "Bitkisel Ürünlerde Pişirme Teknikleri",
           "hours": "36",
-          "D": "Bitkisel ürünleri uygun pişirme teknikleri kullanarak hazırlayabilme",
-          "E": "Sebzeleri Pişirme Tahılları Pişirme Kurubaklagilleri Pişirme",
+          "D": "Bitkisel ürünleri uygun pişirme teknikleri kullanarak hazırlayabilme\nBitkisel ürünleri uygun pişirme teknikleri kullanarak hazırlayabilme\nBitkisel ürünleri uygun pişirme teknikleri kullanarak hazırlayabilme\nBitkisel ürünleri uygun pişirme teknikleri kullanarak hazırlayabilme\nBitkisel ürünleri uygun pişirme teknikleri kullanarak hazırlayabilme\nBitkisel ürünleri uygun pişirme teknikleri kullanarak hazırlayabilme\nBitkisel ürünleri uygun pişirme teknikleri kullanarak hazırlayabilme\nBitkisel ürünleri uygun pişirme teknikleri kullanarak hazırlayabilme\nBitkisel ürünleri uygun pişirme teknikleri kullanarak hazırlayabilme\nBitkisel ürünleri uygun pişirme teknikleri kullanarak hazırlayabilme",
+          "E": "Sebzelerin Ön Hazırlık Aşamaları\nSebzeleri Pişirmenin Genel Kuralları\nSebzeleri Pişirmek – Sebzelere Uygulanan Pişirme Teknikleri\nSebzeleri Pişirmek – Sebzelerde Pişirme Süresinde Meydana Gelen Değişiklikler\nTahılların Ön Hazırlık Aşamaları\nTahılları Pişirmenin Genel Kuralları\nTahılları Pişirmek – Tahıllara Uygulanan Pişirme Teknikleri\nKuru Baklagillerin Ön Hazırlık Aşamaları\nKuru Baklagilleri Pişirmenin Genel Kuralları\nKuru Baklagillere Uygulanan Pişirme Teknikleri",
           "steps": "Tekniğine uygun sebzeleri pişirmek Mevsimine uygun sebzelerle ilgili görsel hazırlamak Farklı pişirme teknikleriyle tahıl çeşitlerini pişirmek Farklı pişirme teknikleriyle kurubaklagil çeşitlerini pişirmek",
           "skills": "SDB2.2",
           "values": "D3.4, D18.2",
-          "literacy": "OB4"
+          "literacy": "OB4",
+          "weights": "1,1,6,16,1,1,11,2,1,1"
         },
         {
           "theme": "Hayvansal Ürünlerde Pişirme Teknikleri",
           "hours": "36",
-          "D": "Hayvansal ürünleri uygun pişirme teknikleri kullanarak hazırlayabilme",
-          "E": "Et Pişirme Kümes Hayvanlarını Pişirme Balıkları Pişirme Su Ürünlerini Pişirme",
+          "D": "Hayvansal ürünleri uygun pişirme teknikleri kullanarak hazırlayabilme\nHayvansal ürünleri uygun pişirme teknikleri kullanarak hazırlayabilme\nHayvansal ürünleri uygun pişirme teknikleri kullanarak hazırlayabilme\nHayvansal ürünleri uygun pişirme teknikleri kullanarak hazırlayabilme\nHayvansal ürünleri uygun pişirme teknikleri kullanarak hazırlayabilme\nHayvansal ürünleri uygun pişirme teknikleri kullanarak hazırlayabilme\nHayvansal ürünleri uygun pişirme teknikleri kullanarak hazırlayabilme\nHayvansal ürünleri uygun pişirme teknikleri kullanarak hazırlayabilme\nHayvansal ürünleri uygun pişirme teknikleri kullanarak hazırlayabilme\nHayvansal ürünleri uygun pişirme teknikleri kullanarak hazırlayabilme",
+          "E": "Etlerin Ön Hazırlık Aşamaları\nEtlere Uygulanan Pişirme Teknikleri\nEtlerde Pişirme Süresinde Meydana Gelen Değişiklikler\nKümes Hayvanlarının Ön Hazırlık Aşaması\nKümes Hayvanlarına Uygulanan Pişirme Teknikleri\nBalıkların Ön Hazırlık Aşamaları\nBalıkları Pişirme Yöntemleri\nBalıkların Saklanması\nSu Ürünlerinin Ön Hazırlığı\nSu Ürünlerinin Pişirilmesi",
           "steps": "Tekniğine uygun hayvansal ürünleri pişirmek Et çeşitlerini ile ilgili görselleri öğrencilere göstererek anlatmak Farklı et türlerinin marinasyonunu yapmak Et piştikten sonra iç sıcaklık kontrolünü yapmak Kümes hayvanlarını pişirme öncesi ön hazırlığını yapmak Kümes hayvanları ile ilgili görselleri öğrencilere göstererek anlatmak Kümes hayvanlarının marinasyonunu yapmak Kümes hayvanları piştikten sonra iç sıcaklık kontrolünü yapmak Balıklar ile ilgili görselleri öğrencilere göstererek anlatmak Balıkları temizlemek ve porsiyonlamak Balıkları tekniğine uygun olarak pişirmek Balıkları tekniğine uygun saklamak Kabuklu ve kabuksuz su ürünleri ile ilgili görselleri öğrencilere göstererek anlatmak Kabuklu ve kabuksuz su ürünlerinin ön hazırlığını yapma ve pişirmek",
           "skills": "SDB2.2",
-          "values": "D3.4"
+          "values": "D3.4",
+          "weights": "5,2,8,3,9,1,3,6,2,2"
         },
         {
           "theme": "Soslar",
           "hours": "36",
-          "D": "Sosları Hazırlayabilme",
-          "E": "Sosların Ön Hazırlığı Temel Soslar Türk Mutfağında Soslar Uluslararası Mutfaklarda Soslar",
+          "D": "Sosları Hazırlayabilme\nSosları Hazırlayabilme\nSosları Hazırlayabilme\nSosları Hazırlayabilme\nSosları Hazırlayabilme\nSosları Hazırlayabilme\nSosları Hazırlayabilme\nSosları Hazırlayabilme\nSosları Hazırlayabilme\nSosları Hazırlayabilme\nSosları Hazırlayabilme\nSosları Hazırlayabilme",
+          "E": "Sosların İşlevi\nSosların Yapısı\nSosların Ön Hazırlığı – Soslarda Kullanılan Önemli Teknikler\nTemel Soslar – Sütten Yapılan Soslar\nTemel Soslar – Domatesten Yapılan Soslar\nTemel Soslar – Sıvı Yağdan Yapılan Soslar / Beyaz Fond ile Yapılan Soslar\nTemel Soslar – Kahverengi Fondla Yapılan Soslar\nTemel Soslar – Tereyağıyla Yapılan Soslar\nTürk Mutfağında Sos Yapımında Kullanılan Başlıca Malzemeler\nTürk Mutfağında Sosların Sınıflandırılması\nUzak Doğu Mutfağı Sosları\nLatin Amerika Mutfağı Sosları",
           "steps": "Sütle yapılan soslar ve türevlerini hazırlamak Sıvı yağla yapılan soslar ve türevlerini hazırlamak Beyaz fondla yapılan soslar ve türevlerini hazırlamak Kahverengi fondla yapılan soslar ve türevlerini hazırlamak Tereyağı ile yapılan soslar ve türevlerini hazırlamak Türk mutfağındaki sosları hazırlamak Uluslararası mutfaklardan soslar hazırlamak",
           "skills": "SDB2.1, SDB2.2",
-          "values": "D3.4"
+          "values": "D3.4",
+          "weights": "1,2,3,3,3,6,3,4,2,22,2,2"
         }
       ],
       "hash": "b15474c8293fe9ff6cefa492a96dd8f02b8e914040b6f115477f41ac1ba3dc5b",

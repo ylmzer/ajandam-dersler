@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 1,
+  "version": 2,
   "area": "Siber Güvenlik",
   "courses": [
     {
@@ -81,42 +81,46 @@
         {
           "theme": "Programlama Yapıları",
           "hours": "30",
-          "D": "Programlama yapılarını kullanabilme",
-          "E": "Algoritma Programlamanın Temel Yapıları",
+          "D": "Programlama yapılarını kullanabilme\nProgramlama yapılarını kullanabilme\nProgramlama yapılarını kullanabilme\nProgramlama yapılarını kullanabilme\nProgramlama yapılarını kullanabilme\nProgramlama yapılarını kullanabilme\nProgramlama yapılarını kullanabilme\nProgramlama yapılarını kullanabilme\nProgramlama yapılarını kullanabilme\nProgramlama yapılarını kullanabilme\nProgramlama yapılarını kullanabilme\nProgramlama yapılarını kullanabilme",
+          "E": "Algoritma Kavramı\nAkış Diyagramları / Yazılım Geliştirme Yaşam Döngüsü\nTemiz Kod\nDeğişkenler / Veri Tipleri\nOperatörler\nVeri Tipi Dönüşümleri / Liste Veri Yapıları\nDemet Veri Yapısı / Küme Veri Yapısı\nKarar Yapıları\nTekrarlı Yapılar / Fonksiyonlar\nÖzel Fonksiyonlar\nModüller / Hazır Modüller\nHata Yakalama / Dosya İşlemleri",
           "steps": "Farklı problemleri çözmek için algoritmalar hazırlamak Hazırlanan algoritmalar için akış diyagramları oluşturma uygulaması yapmak Farklı veri tiplerinde değişken tanımlama uygulaması yapmak Veri tipi dönüştürme uygulamaları yapmak Kullanıcıdan girdi alma ve kullanıcıdan aldığı girdiyi ekrana yazdırma uygulaması yapmak Veri yapıları (liste, sözlük, demet vb.) ile ilgili uygulamalar yapmak Karar yapıları ile ilgili uygulamalar yapmak Tekrarlı yapılar (döngüler) ile ilgili uygulamalar yapmak Fonksiyon uygulamaları yapmak Özyinelemeli (Recursive) fonksiyon uygulaması yapmak Lambda fonksiyon uygulaması yapmak Özel fonksiyonlar (filter, map, reduce, zip) ile ilgili uygulamalar yapmak Hazır modüller (random, time, datetime, math, sys, os vb.) ile ilgili uygulamalar yapmak Hata yakalama (try-except-finally) uygulamaları yapmak Dosya okuma, oluşturma ve yazma işlemleri yapmak",
           "skills": "SDB3.3",
           "values": "D3.1",
-          "literacy": "OB2"
+          "literacy": "OB2",
+          "weights": "4,10,2,4,4,7,6,8,16,4,12,12"
         },
         {
           "theme": "Nesneye Yönelik Programlama İşlemleri",
           "hours": "60",
-          "D": "Nesneye yönelik programlama işlemlerini yapabilme",
-          "E": "Nesneye Yönelik Programlama Versiyon Kontrol Sistemleri",
+          "D": "Nesneye yönelik programlama işlemlerini yapabilme\nNesneye yönelik programlama işlemlerini yapabilme\nNesneye yönelik programlama işlemlerini yapabilme\nNesneye yönelik programlama işlemlerini yapabilme\nNesneye yönelik programlama işlemlerini yapabilme\nNesneye yönelik programlama işlemlerini yapabilme\nNesneye yönelik programlama işlemlerini yapabilme\nNesneye yönelik programlama işlemlerini yapabilme\nNesneye yönelik programlama işlemlerini yapabilme\nNesneye yönelik programlama işlemlerini yapabilme\nNesneye yönelik programlama işlemlerini yapabilme\nNesneye yönelik programlama işlemlerini yapabilme",
+          "E": "Nesneye Yönelik Programlama – Sınıf Kavramı ve Sınıf Üyeleri\nNesneye Yönelik Programlama – Erişim Belirleyiciler, Kapsüllemeyle Bilgi Gizleme\nNesneye Yönelik Programlama – Nesne Kavramıyla Örnekleme\nNesneye Yönelik Programlama – Soyut Sınıflar\nVersiyon Sistemi Nedir?\nVersiyon Kontrol Sisteminin Sağladığı Faydalar\nGit Versiyon Kontrol Sistemi\nVersiyon Kontrol Sistemleri – Git Kullanan Depolama Hizmetleri\nVersiyon Kontrol Sistemleri – Git Kurulumu ve VS Code Entegrasyonu / Git Temel Kavramları\nVersiyon Kontrol Sistemleri – Git Çalışma Mantığıyla İş Akışı\nVersiyon Kontrol Sistemleri – Git Komutları\nVersiyon Kontrol Sistemleri – GitHub'da Depo Oluşturma / PyQt6 Projesini GitHub'a Gönderme",
           "steps": "Sınıf tanımlama ve örnekleme (Instantiation) uygulamaları yapmak Setter ve Getter metotları ile kapsülleme uygulaması yapmak Kalıtım uygulamaları yapmak Çok biçimlilik ile ilgili uygulama yapmak Soyut sınıf ile ilgili uygulama yapmak. Nesne yönelimli programlama yaklaşımı ile PyQt kütüphanesini kullanarak uygulama yapmak Git versiyon kontrol sisteminin kurulumunu yapmak. GitHub depolama servisinde repo oluşturmak Hazırlanan uygulamaları Git komutlarını kullanarak versiyon kontrol sistemine gönderme işlemini gerçekleştirmek",
           "skills": "SDB2.2",
           "values": "D4.1",
-          "literacy": "OB2"
+          "literacy": "OB2",
+          "weights": "7,13,30,14,1,3,2,1,6,3,8,8"
         },
         {
           "theme": "Uygulama Geliştirme",
           "hours": "65",
-          "D": "Web ve mobil uygulamalar geliştirebilme",
-          "E": "Web Uygulamaları Mobil Uygulamalar",
+          "D": "Web ve mobil uygulamalar geliştirebilme\nWeb ve mobil uygulamalar geliştirebilme\nWeb ve mobil uygulamalar geliştirebilme\nWeb ve mobil uygulamalar geliştirebilme\nWeb ve mobil uygulamalar geliştirebilme\nWeb ve mobil uygulamalar geliştirebilme\nWeb ve mobil uygulamalar geliştirebilme\nWeb ve mobil uygulamalar geliştirebilme\nWeb ve mobil uygulamalar geliştirebilme\nWeb ve mobil uygulamalar geliştirebilme\nWeb ve mobil uygulamalar geliştirebilme\nWeb ve mobil uygulamalar geliştirebilme",
+          "E": "Web Teknolojisinin Temelleri / Web Tarihinin Gelişim Süreci\nWeb Uygulamaları – HTTP Protokolü / HTTP Request ve HTTP Response Yapısı\nWeb Uygulamaları – HTTP Metotları / Durum Kodları\nWeb Uygulamaları – Çerez Kavramı / Oturum Kavramı\nWeb Uygulamaları – API / Veri Değişim Formatları\nWeb Uygulamaları – API Mimarileri / CSS\nWeb Uygulamaları – Javascrıpt / Backend Programlama\nMobil İşletim Sistemi Mimari Yapısı / APK ve Bileşenleri\nMobil Uygulamanın Temel Bileşenleri / Mobil Uygulama Derleme İşlemleri\nMobil Uygulama Geliştirme Ortamının Kurulumu / Emülatör\nYeni Proje Oluşturma\nGeliştirme Programında Hedef Platformun Belirlenmesi / Mobil Uygulama",
           "steps": "Web tarayıcı geliştirici araçlarını kullanarak HTTP request ve HTTP response inceleme uygulaması yapmak Web teknolojilerini kullanarak kişisel portföy sitesi (hakkında, iletişim, proje sayfaları) geliştirme uygulaması yapmak Javascript programlama yapılarını kullanarak uygulamalar yapmak Esnek, ölçeklenebilir ve modern web tasarımları yapmak için css ve js kütüphaneleri kullanarak uygulamalar yapmak REST API geliştirme uygulaması yapmak Geliştirilen API’nin testini postman aracını kullanarak yapmak Mobil uygulama geliştirme ortamının kurulumunu yapmak Emülatör kurulumunu yapmak Farklı tasarım yapılarını kullanarak yeni proje oluşturma uygulamaları yapmak Mobil programlama dili yapılarını kullanarak uygulamalar yapmak",
           "skills": "SDB2.1, SDB3.3",
           "values": "D3.2",
-          "literacy": "OB1, OB2"
+          "literacy": "OB1, OB2",
+          "weights": "4,8,9,5,3,30,30,2,1,5,4,4"
         },
         {
           "theme": "Otomatik İşlem Uygulamaları",
           "hours": "25",
-          "D": "Otomatik işlem uygulamaları gerçekleştirebilme",
-          "E": "Web Kazıma Bot Geliştirme",
+          "D": "Otomatik işlem uygulamaları gerçekleştirebilme\nOtomatik işlem uygulamaları gerçekleştirebilme\nOtomatik işlem uygulamaları gerçekleştirebilme\nOtomatik işlem uygulamaları gerçekleştirebilme\nOtomatik işlem uygulamaları gerçekleştirebilme\nOtomatik işlem uygulamaları gerçekleştirebilme",
+          "E": "Web Kazıma Süreci\nWeb Kazımada Kullanılan Kütüphaneler ve Çalışma Ortamının Hazırlanması\nTemel Web Kazıma Komutları\nBot Yazılımları ve Kullanım Alanları\nBot Geliştirmede Kullanılan Kütüphaneler\nBot Geliştirme – Temel Selenium Komutları",
           "steps": "Selenium kütüphanesi ile kullanıcıların parolalarını toplayan, parola gücünü analiz eden ve zayıf parolaları raporlayan bot uygulaması yapmak USOM (usom.gov.tr) web sitesinde paylaşılan zararlı bağlantıları ağ güvenliği ekibine (Telegram, Slack vb.) periyodik olarak gönderen bot uygulaması yapmak",
           "skills": "SDB2.1",
           "values": "D5.1",
-          "literacy": "OB2"
+          "literacy": "OB2",
+          "weights": "2,1,6,6,6,6"
         }
       ],
       "hash": "78da40d37cb03387cd77ff0aa09b6b17a2bdcb58ca986ac43d0a0e937bdd2a1a",
@@ -127,165 +131,6 @@
       "revision": 1,
       "book": "/upload/dersmateryali/pdf/YAZILIM UYGULAMALARI 9 (SİBER GÜVENLİK) .pdf",
       "bookDate": "14.09.2026"
-    },
-    {
-      "name": "10_Ağ_Teknolojileri_DBF 10",
-      "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf10/siber.rar",
-      "units": [
-        {
-          "theme": "Ağ Anahtarlama",
-          "hours": "40",
-          "E": "Anahtarlama Süreci\nSanal Yerel Alan Ağlar (VLAN)\nLAN Yedekliliği",
-          "D": "Ethernet çerçevesinin iletim işlemlerini açıklar.\nEthernet çerçevesinin switch portundan girip, çıkış portuna iletilinceye kadar olan süreç açıklanır.\nMAC adres tablosunun oluşturulma süreci açıklanır.\nBroadcast ve collision domain açıklanır.\nYönergelere uygun VLAN’lar oluşturarak yönlendirme işlemleri yapar.\nVLAN ve türleri (Default VLAN, Data VLAN, Management VLAN, Native VLAN, Voice VLAN) açıklanır.\nTrunk ve access modları açıklanır.\nDTP protokolü açıklanır.\nVLAN oluşturma ve anahtar portlarının VLAN’lara aktarılması uygulaması yaptırılır.\nİki anahtar cihazı üzerinde aynı VLAN’ları oluşturup, anahtarlar arası Trunk yapılandırılarak aynı VLAN’ların haberleşmesi ve DTP protokolünün devre dışı bırakılması uygulaması yaptırılır.\nAnahtar yönetimi için SVI ve TELNET yapılandırması yaptırılır.\nVLAN’lar arası yönlendirme çeşitleri açıklanır.\nVLAN’lar arası yönlendirme uygulaması (Geleneksel IVR, Router on a stick, Katman 3 anahtar ile IVR) yaptırılır.\nAnahtarlamada LAN yedekliliği işlemlerini yapar.\nLAN yedekliliği açıklanır.\nPort kümeleme (Link Aggregation) açıklanır.\nPAgP, LACP ile port kümeleme açıklanır.\nPort kümeleme uygulaması yaptırılır.\nSTP protokolünün kullanım amacı ve önemi açıklanır.\nSTP protokolünün çalışma süreci açıklanır.\nSTP türleri açıklanır.\nSTP protokolü ile ilgili uygulama yaptırılır."
-        },
-        {
-          "theme": "Ağ Yönlendirme",
-          "hours": "40",
-          "E": "Statik Yönlendirme\nDinamik Yönlendirme",
-          "D": "Ağlar arası statik yönlendirme yapar.\nStatik yönlendirme ve türleri açıklanır.\nVarsayılan rota açıklanır.\nStatik yönlendirme uygulaması (Next hop IP adresine göre yönlendirme, Exit interface adına göre yönlendirme, Fully specified rota, Floating static rota, Default rota) yaptırılır.\nAğlar arası dinamik yönlendirme yapar.\nDinamik yönlendirmeyi açıklanır.\nDinamik yönlendirme protokollerinin iç ve dış (Interior and Exterior Gateway Protocols) network kullanımı ile en uygun yolu seçme (Distance Vector, Link State) yöntemine göre sınıflandırılması açıklanır.\nDinamik yönlendirme protokolleri açıklanır.\nDinamik yönlendirme protokollerinin yönetimsel mesafe (AD) değerleri ve metrik hesaplama parametreleri açıklanır.\nOSPF protokolü açıklanır.\nOSPF paketleri açıklanır.\nOSPF durumları açıklanır."
-        },
-        {
-          "theme": "Kablosuz Ağ Teknolojileri",
-          "hours": "16",
-          "E": "Kablosuz Ağ Teknolojileri\nKablosuz Ağ Yapılandırması",
-          "D": "Kablosuz ağ teknolojilerini açıklar.\nKablosuz ağ türleri (WPAN, WLAN, WMAN, WWAN) açıklanır.\nKablosuz ağ teknolojileri (Zigbee, Bluetooth, Wimax, RF, NFC, Lora, Uydu, Cellular, Wi-Fi) açıklanır.\nKablosuz ağ cihazları açıklanır.\nWLAN (IEEE 802.11) standartları açıklanır.\nWLAN (IEEE 802.11) topoloji modları (Ad-Hoc modu ve Infrastructure modu) açıklanır.\nWLAN (IEEE 802.11) çerçeve yapısı açıklanır.\nCSMA/CA kablosuz ağ ortamına erişim yöntemi açıklanır.\n2.4 GHz ve 5 GHz frekanslarının kanal yapısı açıklanır.\nKablosuz LAN yapılandırmasını yapar.\nAd-Hoc modu kablosuz LAN uygulaması yaptırılır.\nInfrastructure modu kablosuz LAN uygulaması yaptırılır."
-        },
-        {
-          "theme": "Sanal Özel Ağlar (VPN)",
-          "hours": "28",
-          "E": "Sanal Özel Ağlar (VPN) ve Türleri\nSanal Özel Ağ (VPN) Uygulamaları",
-          "D": "Sanal özel ağları açıklar.\nSanal özel ağlar (VPN) açıklanır.\nSanal özel ağ türleri açıklanır.\nUzaktan erişim (Remote Access) sanal özel ağları açıklanır.\nSiteden siteye sanal özel ağlar açıklanır.\nGRE IP tüneli açıklanır.\nIPsec VPN açıklanır.\nIPsec çerçevesi açıklanır.\nIPsec üzerinden GRE açıklanır.\nMPLS sanal özel ağlar açıklanır.\nSanal özel ağ uygulamalarını yapar.\nİstemcisiz SSL VPN uygulaması yaptırılır.\nGRE IP tünel uygulaması yaptırılır.\nIPsec VPN uygulaması yaptırılır.\nIPsec üzerinden GRE tünel uygulaması yaptırılır."
-        },
-        {
-          "theme": "Yazılım Tabanlı Ağ (SDN) Teknolojisi",
-          "hours": "20",
-          "E": "Yazılım Tabanlı Ağlar\nSpine-Leaf Teknolojisi",
-          "D": "Yazılım tabanlı ağ (SDN) mimarisini açıklar.\nAğ otomasyonu açıklanır.\nYazılım tabanlı ağ mimarisi açıklanır.\nYazılım tabanlı ağ mimarisinde kontrol düzlemi açıklanır.\nYazılım tabanlı ağ mimarisinde veri düzlemi açıklanır.\nYazılım tabanlı ağ mimarisinde yönetim düzlemi açıklanır."
-        }
-      ],
-      "hash": "fecde63998aad64adde2723cffa42dbcb5be4219acf172b5a75c8bf06277b09a",
-      "formDate": "10.07.2025",
-      "grade": "10",
-      "schoolType": "MTAL",
-      "year": "2026-2027",
-      "revision": 1
-    },
-    {
-      "name": "10_Siber Güvenlik Atölyesi_DBF 10",
-      "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf10/siber.rar",
-      "units": [
-        {
-          "theme": "Siber Güvenliğe Giriş",
-          "hours": "36",
-          "E": "Siber Güvenlik Etik İlkeleri\nSiber Güvenlik Kavramları\nFiziksel Güvenlik\nBilgi Güvenliği Standartları\nDijital Arşivleme\nAdli Bilişim\nSiber Güvenlik Sertifika Programları\nTehdit ve Risk Değerlendirme",
-          "D": "Siber güvenlik etik ilkelerini açıklar.\nEtik ve bilgi gizliliği kavramları açıklanır.\nBilgi güvenliği uygulamasıyla ilgili yasal problemler ve telif hakları açıklanır.\nSiber güvenlik uzmanının sorumlulukları açıklanır.\nSiber güvenlik kavramlarını açıklar.\nSiber güvenlik kavramı açıklanır.\nGüvenli dijital vatandaşlık ile ilgili kavramlar açıklanır.\nSiber zorbalık kavramı açıklanır.\nBilgi güvenliği açıklanır.\nBilgi güvenliği unsurları açıklanır.\nBilgi güvenliği ile siber güvenlik arasındaki farklar açıklanır.\nHacker ve hacker türleri açıklanır.\nSiber saldırı ve siber saldırı yaşam döngüsü açıklanır.\nSiber saldırı türleri açıklanır.\nOrtadaki adam atağı (ARP zehirlemesi) yaptırılır.\nArka kapı ve zararlı yazılım özellikleri açıklanır.\nZafiyet testi kavramı açıklanır.\nSızma testi kavramı açıklanır.\nZafiyet testi ile sızma testi arasındaki farklar açıklanır.\nSiber güvenlikte saldırılara karşı güvenliği sağlayacak takımlar (kırmızı, mavi ve mor takım) açıklanır.\nKırmızı takım hizmeti ile sızma testi hizmeti arasındaki farklar açıklanır.\nFiziksel güvenlik ile ilgili kavramları açıklar.\nFiziksel güvenliğin önemi açıklanır.\nFiziksel güvenlik önlemleri açıklanır.\nBilgi güvenliği standartlarını açıklar.\nKişisel Verilerin Korunması Kanunu açıklanır.\nBilgi güvenliği yönetim sistemi (ISO/IEC\naçıklanır.\nBilgi güvenliği kontrolleri (ISO/IEC\naçıklanır.\nSiber güvenlik ve internet güvenliğine ilişkin yönergeler (ISO/IEC\naçıklanır.\nDijital arşivlemeyi açıklar.\nFiziksel ve dijital arşivleme açıklanır.\nDijital arşivleme adımları açıklanır.\nAdli bilişim ile ilgili kavramları açıklar.\nAdli bilişim açıklanır."
-        },
-        {
-          "theme": "Kriptografi",
-          "hours": "18",
-          "E": "Kriptolojiye Giriş\nKlasik Kriptografi\nHash Fonksiyonları\nSimetrik Kriptografi\nAsimetrik Kriptografi\nDijital İmza ve Sertifikalar\nVeri Gizleme (Steganografi)",
-          "D": "Kriptoloji kavramlarını açıklar.\nKriptografi kavramı açıklanır.\nKriptanaliz kavramı açıklanır.\nEncoding kavramı açıklanır.\nŞifreleme kavramları (Encrypt, Decrypt, Key, Plain Text) açıklanır.\nBlok şifreleme açıklanır.\nAkış şifreleme açıklanır.\nKlasik kriptografi sistemlerini açıklar.\nKlasik kriptografi sistemleri açıklanır."
-        },
-        {
-          "theme": "Ağ ve Sistem Güvenliği",
-          "hours": "81",
-          "E": "Ağ Güvenliği İlkeleri\nAğ ve Sistem Güvenliği Cihazları\nAğ Güvenlik Mimarileri\nAğ Erişim Kontrolü\nAğ Cihazlarının Sıkılaştırılması\nYerel Ağ Zafiyetleri ve Güvenlik Önlemleri",
-          "D": "Ağ güvenliği ilkelerini açıklar.\nAğ güvenliğinin önemi açıklanır.\nAğ güvenlik planı oluşturma adımları açıklanır.\nÖrnek ağ güvenlik planı oluşturulur.\nAğ ve sistem güvenliği cihazlarını açıklar.\nGüvenlik duvarı cihazı ve bu cihazın türleri (Paket filtrelemeli, UTM, NGFW, SMLI, NAT, WAF) açıklanır."
-        },
-        {
-          "theme": "Kablosuz Yerel Alan Ağı Güvenliği",
-          "hours": "18",
-          "E": "İşletim Sistemi Güvenlik İlkeleri\nSunucu Sistemleri Güvenlik İlkeleri\nDonanım Güvenliği İlkeleri",
-          "D": "Saldırı tespit sistemleri (IDS) ve bu sistemlerin türleri açıklanır.\nSaldırı önleme sistemleri (IPS) ve bu sistemlerin türleri açıklanır.\nProxy sunucu açıklanır.\nVeri kaybı önleme [Data Loss Prevention (DLP )] teknolojisi açıklanır.\nSecure Mail Gateway açıklanır.\nVPN Router açıklanır.\nLoad Balancer açıklanır.\nJump Server açıklanır.\nBastion host açıklanır.\nEDR, NDR, XDR ve MDR güvenlik çözümleri açıklanır.\nAğ güvenlik mimarilerini açıklar.\nAğ güvenlik mimarilerinin amacı açıklanır.\nSanal yerel alan ağ kullanımı ile gerçekleşmiş ağ mimarisi modeli açıklanır.\nTek yönlendirici ile gerçeklenmiş ağ mimarisi modeli açıklanır.\nTek güvenlik duvarı ile gerçeklenmiş ağ mimarisi modelleri (DMZ kullanılmayan ağ mimarisi modeli, iki veya daha fazla DMZ bölgesine ayrılmış ağ mimarisi modeli) açıklanır.\nİki güvenlik duvarı ile gerçeklenmiş ağ mimarisi modeli açıklanır.\nSaldırı tespit ve önleme sistemleri ile gerçeklenmiş ağ mimari modeli açıklanır.\nSanal özel ağ cihazları ile gerçeklenmiş ağ mimari modeli açıklanır.\nHoneypot ile gerçeklenmiş ağ mimari modeli açıklanır.\nProxy sunucu ile gerçeklenmiş ağ mimari modeli açıklanır.\nLoad Balancer ile gerçeklenmiş ağ mimari modeli açıklanır.\nDLP sistemi ile gerçeklenmiş ağ mimari modeli açıklanır.\nFarklı tür ağ ve güvenlik cihazları ile gerçeklenmiş ağ mimari modeli açıklanır.\nGüvenli ağ topolojisi oluşturulur.\nAğ erişim kontrolünün uygulamasını yapar.\nSıfır Güven (Zero Trust) güvenlik yaklaşımı açıklanır.\nZero Trust güvenliğinin temel ilkeleri (Hiçbir Şeye Güvenme, Her Şeyi Doğrula, En Az Ayrıcalık, Saldırı Yüzeyini Daraltma, Her Şeyi İzle, Dinamik Politika Geliştirme vb.) açıklanır.\nErişim kontrol modelleri (DAC, MAC, RBAC, ABAC, TAC) açıklanır.\nKimlik doğrulama süreci [Authentication Authorization Accounting (AAA)] açıklanır.\nYerel kimlik doğrulama açıklanır.\nYerel kimlik doğrulama uygulaması yaptırılır.\nSunucu tabanlı kimlik doğrulama açıklanır."
-        },
-        {
-          "theme": "Veri Tabanı Sistemleri ve Güvenliği",
-          "hours": "27",
-          "E": "Kablosuz Yerel Alan Ağı Zafiyetleri\nKablosuz Yerel Alan Ağlarında Keşif\nKablosuz Yerel Alan Ağı Saldırıları ve Güvenlik Önlemleri",
-          "D": "Kablosuz yerel alan ağı teknolojisinin zafiyetlerini açıklar.\nKablosuz yerel alan ağı teknolojisi ve güvenliği ile ilgili kavramlar (AP, STA, Channel, SSID, BSSID, ESSID, WEP, WPA, WPA2, WPA3, WPS vb.) açıklanır.\nWLAN zafiyetleri (herkese açık ağlar, yetersiz fiziksel güvenlik, zayıf ve varsayılan parolalar, zayıf şifreleme protokolleri, yanlış"
-        },
-        {
-          "theme": "Yazılım Güvenliği",
-          "hours": "18",
-          "E": "Veri Tabanı Yönetim Sistemleri\nVeri Tabanı Yönetim Sistemlerinin Kullanımı\nSQL ve NoSQL Sorgu İşlemleri\nVeri Tabanı Güvenliği",
-          "D": "Veri tabanı yönetim sistemlerini açıklar.\nVeri ve bilgi kavramları açıklanır.\nYapılarına göre veri türleri (yapılandırılmış veri, yarı yapılandırılmış veri, yapılandırılmamış veri) açıklanır.\nVeri tabanı kavramı açıklanır.\nVeri tabanı yönetim sistemi açıklanır.\nVeri tabanı yönetim sistemi türleri (ilişkisel veri tabanı, ilişkisel olmayan (NoSQL) veri tabanı) açıklanır.\nVeri tabanı yönetim sistemlerini kullanır.\nİlişkisel veri tabanı yönetim sistemi kurulumu yaptırılır.\nİlişkisel veri tabanı yönetim sistemi arayüzü kullanılarak uygulama (veri tabanı oluşturma, tablo oluşturma, tablolar arası ilişkilendirme vb.) yaptırılır.\nİlişkisel veri tabanını komut satırından kullanma uygulaması yaptırılır."
-        },
-        {
-          "theme": "Web Uygulama Güvenliği",
-          "hours": "72",
-          "E": "Güvenli Yazılım Geliştirme Yaşam Döngüsü ve Yaklaşımlar\nGüvenli Kodlama Teknikleri\nGüvenli Kod Gözden Geçirme\nUygulama Güvenlik Testleri",
-          "D": "Güvenli yazılım geliştirme yaşam döngüsünü açıklar.\nGüvenli yazılım geliştirme yaşam döngüsü açıklanır.\nGüvenli yazılım geliştirme yaşam döngüsü modelleri (Microsoft SDL, OWASP SAMM) açıklanır.\nDevOps ve DevSecOps yaklaşımları karşılaştırılarak açıklanır.\nYazılım güvenliği ilkeleri açıklanır.\nGüvenli kodlama tekniklerini açıklar.\nGüvenli girdi denetimi yöntemleri (pozitif girdi denetimi, negatif girdi denetimi, sunucu taraflı girdi denetimi, istemci tabanlı girdi denetimi, girdi doğrulama, düzenli ifadelerin kullanımı, girdi temizleme, whitelist/blacklist ile girdi sınırlama ve filtreleme, girdi kodlama, dosya yükleme kontrolü vb.) açıklanır."
-        },
-        {
-          "theme": "Mobil Uygulama Güvenliği",
-          "hours": "18",
-          "E": "Web Uygulama Güvenliği ve İlkeleri\nWeb Uygulama Zafiyetleri\nWeb Uygulama Güvenlik Önlemleri\nGüvenli Web Uygulaması Geliştirme",
-          "D": "Web uygulama güvenliğini açıklar.\nWeb uygulama güvenliğinin önemi açıklanır.\nWeb API güvenliğinin önemi açıklanır.\nWeb uygulama güvenliği ilkeleri açıklanır.\nWeb uygulama güvenliği temel kavramları (HTTP metotları, HTTP güvenlik başlıkları, URL analizi, HTTP cevabı analizi, whatweb aracı ile web sitesi analizi, cookie analizi, HTTPS, SSL/TLS, Same Origin Policy, Content Security Policy, Domain Object Model, CORS, Proxy sunucu, oturum sabitleme, cookie oluşturma yöntemleri, JSON Web Tokens vb.) açıklanır.\nOWASP (Açık Web Uygulama Güvenliği Projesi) açıklanır.\nWeb uygulamalarda zafiyetleri tespit etmek için gerekli adımları uygular."
-        },
-        {
-          "theme": "IoT Güvenliği",
-          "hours": "18",
-          "E": "Mobil Uygulamadan Bilgi Toplama\nMobil Sistemlerde Zararlı Yazılım Analizi\nGüvenli Mobil Uygulama Geliştirme",
-          "D": "Güvenlik denetimleri için mobil uygulamalardan bilgi toplar.\nMobil uygulamalardan bilgi toplamak için kullanılan araçlar (Android Studio, Android Emulator, Android Debug Bridge-ADB, APKTool, HTTP ToolKit, Burp Suite, Drozer, Logcat) açıklanır.\nMobil uygulamalardan bilgi toplama işlemi yaptırılır.\nMobil sistemlerde zararlı yazılım analiz yöntemlerini kullanır.\nOWASP Top 10 Mobil Uygulama Güvenliği risk ve zafiyetleri açıklanır.\nStatik analiz yöntemi ve araçları (MobSF, AndroBugs vb.) açıklanır.\nMobil (Android) uygulamanın statik analizi yaptırılır.\nDinamik analiz yöntemi ve araçları (Frida vb.) açıklanır."
-        },
-        {
-          "theme": "Bulut Bilişim Güvenliği",
-          "hours": "18",
-          "E": "Nesnelerin İnterneti (IoT) Mimarisi\nIoT Zafiyetleri\nIoT Güvenlik Tedbirleri\nIoT Güvenlik Testi",
-          "D": "Nesnelerin İnterneti (IoT) mimarisi kavramlarını açıklar.\nIoT referans mimarisi modeli ve güvenlik yaklaşımları açıklanır.\nBeş katmanlı IoT mimarisi açıklanır.\nÜç katmanlı IoT mimarisi açıklanır.\nSOAP temelli IoT mimarisi açıklanır.\nMiddleware temelli IoT mimarisi açıklanır.\nIoT protokolleri (MQTT, CoAP vb.) açıklanır.\nIoT topolojisi oluşturma uygulaması yaptırılır.\nMQTT uygulaması yaptırılır.\nCoAP uygulaması yaptırılır.\nIoT zafiyetlerini tespit ederek tehditleri açıklar.\nOWASP Top 10 IoT Güvenliği risk ve zafiyetleri açıklanır.\nIoT zafiyet tespiti uygulaması yaptırılır.\nIoT güvenlik tedbirlerini açıklar.\nIoT saldırı türleri ve bu saldırılara karşı alınabilecek güvenlik önlemleri açıklanır.\nIoT topolojisinde güvenlik önlemlerini alma uygulaması yaptırılır.\nIoT güvenlik testini yapar.\nIoT güvenlik testi açıklanır.\nIoT protokollerine yönelik güvenlik testi (Wireshark ile MQTT paketleri inceleme vb.) yaptırılır.\nShodan arama motoru ile yazılım ve donanım güvenlik analizi yaptırılır."
-        }
-      ],
-      "hash": "6c5fa9d000adbeb4dfb4e6c3adfe2ee6000f0c785274ddd37d7b5048fb88dab2",
-      "formDate": "10.07.2025",
-      "grade": "10",
-      "schoolType": "MTAL",
-      "year": "2026-2027",
-      "revision": 1
-    },
-    {
-      "name": "9_Yazılım Uygulamaları_DBF 9",
-      "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf10/siber.rar",
-      "units": [
-        {
-          "theme": "Programlama Yapıları",
-          "hours": "30",
-          "E": "Programlama Yapıları",
-          "D": "Programlama Yapıları"
-        },
-        {
-          "theme": "Nesneye Yönelik Programlama İşlemleri",
-          "hours": "40",
-          "E": "Nesneye Yönelik Programlama İşlemleri",
-          "D": "Nesneye Yönelik Programlama İşlemleri"
-        },
-        {
-          "theme": "Otomatik İşlem Uygulamaları",
-          "hours": "20",
-          "E": "Otomatik İşlem Uygulamaları",
-          "D": "Otomatik İşlem Uygulamaları"
-        },
-        {
-          "theme": "Web Uygulamaları",
-          "hours": "60",
-          "E": "Web Uygulamaları",
-          "D": "Web Uygulamaları"
-        },
-        {
-          "theme": "Mobil Uygulamalar",
-          "hours": "30",
-          "E": "Mobil Uygulamalar",
-          "D": "Mobil Uygulamalar"
-        }
-      ],
-      "hash": "74e89de42764b46df59262a43404bbfe3318b3a2eb2e136d3e709894b4473299",
-      "formDate": "10.07.2025",
-      "grade": "9",
-      "schoolType": "MTAL",
-      "year": "2026-2027",
-      "revision": 1
     }
   ]
 }

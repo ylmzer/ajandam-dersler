@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 1,
+  "version": 2,
   "area": "Basım Teknolojileri",
   "courses": [
     {
@@ -11,62 +11,69 @@
         {
           "theme": "Basım Teknolojilerine Giriş",
           "hours": "15",
-          "D": "Basım teknolojileri alanının temel özelliklerini açıklayabilme",
-          "E": "Matbaacılığın tarihi gelişimi Basım sürecinde temel iş birimleri Baskı sistemlerini karşılaştırma",
+          "D": "Basım teknolojileri alanının temel özelliklerini açıklayabilme\nBasım teknolojileri alanının temel özelliklerini açıklayabilme\nBasım teknolojileri alanının temel özelliklerini açıklayabilme\nBasım teknolojileri alanının temel özelliklerini açıklayabilme\nBasım teknolojileri alanının temel özelliklerini açıklayabilme\nBasım teknolojileri alanının temel özelliklerini açıklayabilme\nBasım teknolojileri alanının temel özelliklerini açıklayabilme\nBasım teknolojileri alanının temel özelliklerini açıklayabilme\nBasım teknolojileri alanının temel özelliklerini açıklayabilme\nBasım teknolojileri alanının temel özelliklerini açıklayabilme\nBasım teknolojileri alanının temel özelliklerini açıklayabilme\nBasım teknolojileri alanının temel özelliklerini açıklayabilme",
+          "E": "Dünyada Matbaanın Ortaya Çıkışı\nOsmanlı Devleti’nden Bugüne Türkiye’de Matbaanın Gelişimi\nBasım Teknolojilerinde Dijitalleşme ve Yenilikler\nBaskı Öncesi Süreç\nBaskı Süreci\nBaskı Sonrası Süreç\nBasım Alanında Görev ve Sorumluluklar\nYüksek Baskı Sistemi\nDüz Baskı Sistemi\nÇukur Baskı Sistemi\nElek Baskı Sistemi\nDijital Baskı Sistemi",
           "steps": "Matbaanın tarihsel gelişimini gösteren pano veya dijital sunum hazırlamak Baskı öncesi, baskı ve baskı sonrası aşamalarında yapılan işlemleri belirleyerek basım süreci akış şeması hazırlamak Farklı baskı sistemlerinin özelliklerini karşılaştırarak karşılaştırma tablosu oluşturmak",
           "skills": "SDB2.2",
-          "literacy": "OB4"
+          "literacy": "OB4",
+          "weights": "1,1,3,3,1,1,4,1,1,1,1,1"
         },
         {
           "theme": "Basım Teknolojilerinin Çevre Üzerindeki Etkileri",
           "hours": "10",
-          "D": "Basım teknolojilerinin çevre üzerindeki etkilerini açıklayabilme",
-          "E": "Atık yönetimi ve geri dönüşüm süreci Basım teknolo- jilerinde enerji tüketimi",
+          "D": "Basım teknolojilerinin çevre üzerindeki etkilerini açıklayabilme\nBasım teknolojilerinin çevre üzerindeki etkilerini açıklayabilme\nBasım teknolojilerinin çevre üzerindeki etkilerini açıklayabilme\nBasım teknolojilerinin çevre üzerindeki etkilerini açıklayabilme\nBasım teknolojilerinin çevre üzerindeki etkilerini açıklayabilme\nBasım teknolojilerinin çevre üzerindeki etkilerini açıklayabilme",
+          "E": "Basım Sektöründe Oluşan Atık Türleri\nAtıkların Çevresel Etkileri\nAtıkların Geri Dönüşüm Süreci\nBasım Sürecinde Enerji Kullanım Alanları\nEnerji Verimliliği ve Tasarruf Önlemleri\nBasım Atölyelerinde Enerji Verimliliği Uygulamaları",
           "steps": "Kâğıt, karton, mürekkep ve kimyasal atıkları özelliklerine göre sınıflandırarak atık sınıflandırma tablosu hazırlamak Basım atölyelerinde enerji verimliliğini destekleyen bilgilendirici kartlar hazırlamak",
           "values": "D5.2, D17.2",
-          "literacy": "OB8"
+          "literacy": "OB8",
+          "weights": "1,1,3,1,1,1"
         },
         {
           "theme": "Baskı Malzemesi Olarak Kâğıt",
           "hours": "25",
-          "D": "Baskı malzemesi olarak kâğıdın özelliklerini belirleyebilme",
-          "E": "Kâğıt üretim süreci Kâğıt türleri Kâğıdın su yönü Kâğıt gramajı",
+          "D": "Baskı malzemesi olarak kâğıdın özelliklerini belirleyebilme\nBaskı malzemesi olarak kâğıdın özelliklerini belirleyebilme\nBaskı malzemesi olarak kâğıdın özelliklerini belirleyebilme\nBaskı malzemesi olarak kâğıdın özelliklerini belirleyebilme\nBaskı malzemesi olarak kâğıdın özelliklerini belirleyebilme\nBaskı malzemesi olarak kâğıdın özelliklerini belirleyebilme\nBaskı malzemesi olarak kâğıdın özelliklerini belirleyebilme\nBaskı malzemesi olarak kâğıdın özelliklerini belirleyebilme\nBaskı malzemesi olarak kâğıdın özelliklerini belirleyebilme",
+          "E": "Kâğıt ve Ham Maddeleri\nKâğıt Üretim Aşamaları\nISO Kâğıt Serilerinin Sınıflandırılması\nISO Kâğıt Boyutları\nKâğıt Türleri – Kâğıdın Temel Özellikleri\nKâğıdın Su Yönünün Kullanım Alanlarına Etkisi\nKâğıdın Su Yönü – Su Yönü Belirleme Yöntemleri\nKâğıt Gramajının Önemi\nKâğıt Gramajı Hesaplama",
           "steps": "Atık kâğıtlardan kâğıt yapımı uygulaması yapmak Kâğıt türlerini kullanım alanlarına göre sınıflandırarak sınıflandırma tablosu hazırlamak Farklı kâğıt örnekleri üzerinde kâğıdın su yönünü belirlemek Verilen ölçü ve ağırlık bilgilerine göre kâğıt gramajını hesaplamak",
           "values": "D5.2",
-          "literacy": "OB4, OB7, OB8"
+          "literacy": "OB4, OB7, OB8",
+          "weights": "1,3,1,3,3,1,3,1,1"
         },
         {
           "theme": "Kâğıt Kesim İşlemleri",
           "hours": "25",
-          "D": "Basım sürecinde temel el işlemlerini uygulayabilme",
-          "E": "Kâğıdı havalandırma ve toplama Kâğıt katlama işlemleri Harman çekme işlemi",
+          "D": "Basım sürecinde temel el işlemlerini uygulayabilme\nBasım sürecinde temel el işlemlerini uygulayabilme\nBasım sürecinde temel el işlemlerini uygulayabilme\nBasım sürecinde temel el işlemlerini uygulayabilme\nBasım sürecinde temel el işlemlerini uygulayabilme\nBasım sürecinde temel el işlemlerini uygulayabilme\nBasım sürecinde temel el işlemlerini uygulayabilme\nBasım sürecinde temel el işlemlerini uygulayabilme\nBasım sürecinde temel el işlemlerini uygulayabilme\nBasım sürecinde temel el işlemlerini uygulayabilme\nBasım sürecinde temel el işlemlerini uygulayabilme\nBasım sürecinde temel el işlemlerini uygulayabilme",
+          "E": "Basım İşletmelerinde Genel Güvenlik Kuralları\nKesim İşlemi Sırasında Oluşabilecek İş Kazaları ve Önlemler\nGiyotin Makinelerinde Özel Güvenlik Kuralları\nEl Aletleriyle Kâğıt Kesimi – Kesim İşlemleri\nElle Kesim İşleminde Kullanılan Araç Gereç\nÖlçü Alma ve İşaretleme / Elle Kesim Uygulaması\nEl Aletleriyle Kâğıt Kesimi – Kâğıt Makasları\nGiyotin Makinelerinin Temel Bölümleri ve Görevleri\nGiyotin Makinelerinde Kesim Prensibi\nGiyotin Çeşitleri\nGiyotin Makinelerinde Alınması Gereken Güvenlik Önlemleri\nGiyotinde Tabaka Kâğıt Kesim İşlemi / Kesim Hataları",
           "steps": "Kâğıdı tekniğine uygun şekilde havalandırmak Kâğıdı poza ve makas yönüne göre toplamak Farklı gramajlardaki kâğıtlara uygun katlama (kırım) işlemleri yapmak İşin niteliğine uygun harman çekme işlemini yapmak Oluşturulan kâğıt bloklarını düzenli şekilde istiflemek",
-          "literacy": "OB4"
+          "literacy": "OB4",
+          "weights": "1,1,3,1,1,2,4,1,1,1,1,1"
         },
         {
           "theme": "Ofset Baskı Hazırlığı",
           "hours": "25",
-          "D": "Kâğıt kesim işlemlerini iş sağlığı ve güvenliği kurallarına uygun biçimde uygulayabilme",
-          "E": "Kâğıt kesiminde iş sağlığı ve güvenliği El aletleriyle kâğıt kesimi Giyotinle tabaka kâğıt kesimi",
+          "D": "Kâğıt kesim işlemlerini iş sağlığı ve güvenliği kurallarına uygun biçimde uygulayabilme\nKâğıt kesim işlemlerini iş sağlığı ve güvenliği kurallarına uygun biçimde uygulayabilme\nKâğıt kesim işlemlerini iş sağlığı ve güvenliği kurallarına uygun biçimde uygulayabilme\nKâğıt kesim işlemlerini iş sağlığı ve güvenliği kurallarına uygun biçimde uygulayabilme\nKâğıt kesim işlemlerini iş sağlığı ve güvenliği kurallarına uygun biçimde uygulayabilme\nKâğıt kesim işlemlerini iş sağlığı ve güvenliği kurallarına uygun biçimde uygulayabilme\nKâğıt kesim işlemlerini iş sağlığı ve güvenliği kurallarına uygun biçimde uygulayabilme\nKâğıt kesim işlemlerini iş sağlığı ve güvenliği kurallarına uygun biçimde uygulayabilme\nKâğıt kesim işlemlerini iş sağlığı ve güvenliği kurallarına uygun biçimde uygulayabilme",
+          "E": "Orijinallerin Sınıflandırılması\nOrijinalde Teknik Uygunluk ve Baskıya Etkileri\nOfset Baskıya Uygun Orijinal Hazırlama Süreci\nOfset Baskı Kalıbı Hazırlama – Görüntü Aktarım Yöntemleri\nOfset Baskı Kalıp Çeşitleri\nOfset Baskı Kalıbı Hazırlama – Pozlama İşlemi\nOfset Baskı Kalıbı Hazırlama – Kalıp Banyo İşlemi\nOfset Baskı Kalıbı Hazırlama – Rötuş İşlemi\nOfset Baskı Kalıbı Hazırlama – Zamklama İşlemi",
           "steps": "Kâğıt kesim işlemlerinde uyulması gereken iş sağlığı ve güvenliği kurallarını gösteren bir pano oluşturmak Kâğıt kesim işlemlerinde uyulması gereken iş güvenliği kurallarını gösteren bir pano hazırlamak El aletleri kullanarak kâğıdı ölçüsüne uygun şekilde kesmek Giyotin makinesi ile tabaka kâğıtları istenen ölçülerde kesmek",
           "values": "D13.4, D16.3",
-          "literacy": "OB4"
+          "literacy": "OB4",
+          "weights": "2,2,4,3,2,4,5,1,1"
         },
         {
           "theme": "Ofset Baskı Tekniğiyle Tek Renk Bloknot Baskısı",
           "hours": "30",
-          "D": "Ofset baskı öncesi hazırlık işlemlerini yapabilme",
-          "E": "Ofset baskıya orijinal hazırlama Ofset baskı kalıbı hazırlama",
+          "D": "Ofset baskı öncesi hazırlık işlemlerini yapabilme\nOfset baskı öncesi hazırlık işlemlerini yapabilme\nOfset baskı öncesi hazırlık işlemlerini yapabilme\nOfset baskı öncesi hazırlık işlemlerini yapabilme\nOfset baskı öncesi hazırlık işlemlerini yapabilme\nOfset baskı öncesi hazırlık işlemlerini yapabilme\nOfset baskı öncesi hazırlık işlemlerini yapabilme\nOfset baskı öncesi hazırlık işlemlerini yapabilme\nOfset baskı öncesi hazırlık işlemlerini yapabilme\nOfset baskı öncesi hazırlık işlemlerini yapabilme\nOfset baskı öncesi hazırlık işlemlerini yapabilme\nOfset baskı öncesi hazırlık işlemlerini yapabilme",
+          "E": "İstif Asansörü / Kâğıt Giriş Sistemi\nKâğıt Giriş Ayarları / Emici, Üfleyici ve Taşıyıcı Ayarları\nKâğıt Besleme Problemleri / Kâğıt Çıkış Ünitesi\nKâğıt Çıkış Ayarları / Kalıp Takmada Kullanılan Temel Bölümler\nKalıp Takma Öncesi Hazırlıklar / Kalıbın Kalıp Kazanına Takılması\nKalıp Gerginlik ve Poza Kontrolü / Yağ ve Suyun Birbirini İtme Prensibi\nOfset Baskı Mürekkepleri / Mürekkepleme Sistemi\nNemlendirme Sistemi / Hazne Suyu ve Nemlendirme Çözeltisi\nNemlendirme ve Mürekkepleme Sistemlerinin Kontrolü\nBaskı Öncesi Hazırlıklar / Tek Renk Baskıda Temel Baskı Ayarları\nTek Renk Bloknot Baskısı – Ayar Baskısının Alınması / Ayar Baskısında Kontrol Edilen Özellikler\nTek Renk Bloknot Baskısı – Tiraj Baskısının Yapılması",
           "steps": "Ofset baskıya uygun bir orijinal hazırlamak Hazırlanan orijinali kullanarak kalıp pozlama işlemini yapmak Pozlanan kalıp üzerinde banyo işlemini uygulamak Kalıp üzerinde gerekli rötuş işlemlerini yapmak ve zamklama işlemini uygulamak",
-          "literacy": "OB4"
+          "literacy": "OB4",
+          "weights": "3,3,4,5,2,4,3,4,7,3,3,3"
         },
         {
           "theme": "Bloknot Hazırlama",
           "hours": "25",
-          "D": "Ofset baskı tekniğiyle tek renk bloknot baskısı yapabilme",
-          "E": "Ofset baskı sisteminde kâğıt akış ayarı Ofset baskı sisteminde kalıp takma Ofset baskı sisteminde su ve mürekkep dengesi Tek renk bloknot baskısı",
+          "D": "Ofset baskı tekniğiyle tek renk bloknot baskısı yapabilme\nOfset baskı tekniğiyle tek renk bloknot baskısı yapabilme\nOfset baskı tekniğiyle tek renk bloknot baskısı yapabilme\nOfset baskı tekniğiyle tek renk bloknot baskısı yapabilme\nOfset baskı tekniğiyle tek renk bloknot baskısı yapabilme\nOfset baskı tekniğiyle tek renk bloknot baskısı yapabilme\nOfset baskı tekniğiyle tek renk bloknot baskısı yapabilme\nOfset baskı tekniğiyle tek renk bloknot baskısı yapabilme\nOfset baskı tekniğiyle tek renk bloknot baskısı yapabilme\nOfset baskı tekniğiyle tek renk bloknot baskısı yapabilme\nOfset baskı tekniğiyle tek renk bloknot baskısı yapabilme\nOfset baskı tekniğiyle tek renk bloknot baskısı yapabilme",
+          "E": "İç Blok Hazırlığında Kullanılan Malzemeler\nİç Blok Hazırlık Çalışmaları – Bloknot Yapımında Kullanılan Araç Gereç ve Makineler\nİç Blok Hazırlık Süreci\nTutkalla Birleştirme\nTutkalla Birleştirmede Dikkat Edilmesi Gereken Noktalar\nTutkal Sürme Yöntemleri / Tutkallı Bloknot Çeşitleri\nSpiralle Bloknot Hazırlama – Plastik Spiral Ciltleme\nSpiralle Bloknot Hazırlama – Tel Spiral Ciltleme\nSpiralle Bloknot Hazırlama – Yay Spiral Ciltleme\nTel Dikiş Makineleri\nTel Dikiş Yöntemleri\nTel Dikiş Makinelerinde Güvenli Çalışma",
           "steps": "Ofset baskı makinesinde kâğıt giriş ve çıkış ünitesi ayarlarını yaparak kâğıt akışını sağlamak Tek renk baskı için hazırlanmış ofset baskı kalıbını makineye doğru poza ve uygun gerginlikte takmak Tek renk baskı için mürekkebi uygun kıvamda hazırlayarak mürekkep haznesine yüklemek ve nemlendirme suyu ayarını yapmak Ayar baskısı alarak poza, su-mürekkep dengesi ve baskı kalitesini kontrol etmek Gerekli ayarları yaptıktan sonra belirlenen tirajda tek renk bloknot baskısı yapmak ve baskı sonrası ürünleri uygun şekilde istiflemek",
-          "literacy": "OB4"
+          "literacy": "OB4",
+          "weights": "1,2,3,1,1,4,2,1,2,1,2,2"
         }
       ],
       "hash": "0c5b7a0c893b9aabf8f06d94aa2ffa7ef91dcd67c31fe390c421762c76589abf",

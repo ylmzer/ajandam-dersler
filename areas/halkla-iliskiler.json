@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 1,
+  "version": 2,
   "area": "Halkla İlişkiler",
   "courses": [
     {
@@ -132,41 +132,45 @@
         {
           "theme": "Yazılı Anlatım",
           "hours": "27",
-          "D": "Yazılı anlatım yapabilme",
-          "E": "Yazılı Anlatımın Temel Yapısı ve Önemi Resmî Olmayan (İnformal) Yazılar Resmî (Formal) Yazılar",
+          "D": "Yazılı anlatım yapabilme\nYazılı anlatım yapabilme\nYazılı anlatım yapabilme\nYazılı anlatım yapabilme\nYazılı anlatım yapabilme\nYazılı anlatım yapabilme\nYazılı anlatım yapabilme\nYazılı anlatım yapabilme",
+          "E": "Yazı Dili\nYazılı Anlatımın Unsurları\nHalkla İlişkilerde Yazılı Anlatım\nHalkla İlişkiler Yazarlığı\nHalkla İlişkilerde Resmî Olmayan Yazı Türleri\nHalkla İlişkilerde Yaratıcı Yazı Türleri\nHalkla İlişkilerde Resmî Yazı Türleri\nResmî Yazıları Dosyalama ve Arşivleme",
           "steps": "Belirli bir tema çerçevesinde kurumsal blog yazısı yazmak Halkla ilişkilerde kullanılan yaratıcı yazıları yazmak Halkla ilişkilerde kullanılan resmi yazı türlerinden birisi olan basın bülteni türünde yazı yazmak",
           "skills": "SDB2.1",
           "values": "D3.2, D3.3",
-          "literacy": "OB2"
+          "literacy": "OB2",
+          "weights": "1,3,2,3,8,8,17,17"
         },
         {
           "theme": "Diksiyon",
           "hours": "30",
-          "D": "Diksiyon kurallarını uygulayabilme",
-          "E": "Sesi Doğru ve Etkili Kullanma Boğumlama (Artikülasyon) Konuşmayı Anlamlı Kılan Ögeler Türkçenin Doğru ve Etkili Kullanımı",
+          "D": "Diksiyon kurallarını uygulayabilme\nDiksiyon kurallarını uygulayabilme\nDiksiyon kurallarını uygulayabilme\nDiksiyon kurallarını uygulayabilme\nDiksiyon kurallarını uygulayabilme\nDiksiyon kurallarını uygulayabilme\nDiksiyon kurallarını uygulayabilme\nDiksiyon kurallarını uygulayabilme\nDiksiyon kurallarını uygulayabilme\nDiksiyon kurallarını uygulayabilme\nDiksiyon kurallarını uygulayabilme\nDiksiyon kurallarını uygulayabilme",
+          "E": "Diksiyon ve Diksiyonun İletişimdeki Önemi\nSes ve Nefes Denetimi\nDiyafram / Doğru Ses Kullanımının Ses Sağlığı Üzerindeki Etkisi\nSesi Etkili Kullanma\nFarklı Yöntemlerle Sesi Etkili Kullanma / Boğumlamanın Konuşmadaki Yeri\nBoğumlama (artikülasyon) – Konuşmayı Sağlayan Organlar\nBoğumlama (artikülasyon) – Harflerin ve Kelimelerin Anlaşılır Söylenişi\nTürkçedeki Zor Sesleri Doğru Seslendirme\nİfadeyi Kuvvetlendirme\nSesin Duygu ve Anlama Göre Kullanımı\nKonuşma Kusurlarının Nedenleri\nTürkçedeki Konuşma Bozukluklarını Giderme / Telaffuz",
           "steps": "Diyafram nefesi alabilmek için nefes egzersizleri yapmak Farklı türlerdeki metinleri diksiyon kurallarına uygun olarak seslendirmek Dudak, çene ve dil kaslarını çalıştıran egzersizler yapmak Harfleri ve belirli kelime grubunu diksiyon kurallarına uygun olarak seslendirmek Türkçedeki zor seslerin doğru söylenişi ile ilgili seslendirme çalışmaları yapmak Farklı zorluk seviyelerinde tekerleme çalışmaları yapmak Nefes kontrolü, tonlama, vurgulama, duraklama tekniklerine dikkat ederek konuşma, haber metni, şiir gibi metinleri seslendirmek Türkçede sıkça yanlış telaffuz edilen kelimeleri doğru telaffuz etmek",
           "skills": "SDB2.1",
           "values": "D3.3, D3.4",
-          "literacy": "OB2"
+          "literacy": "OB2",
+          "weights": "3,3,8,3,5,6,4,4,6,6,1,1"
         },
         {
           "theme": "Sözlü Anlatım",
           "hours": "27",
-          "D": "Sözlü anlatım yapabilme",
-          "E": "Etkili Okuma Hazırlıklı Konuşma Hazırlıksız Konuşma",
+          "D": "Sözlü anlatım yapabilme\nSözlü anlatım yapabilme\nSözlü anlatım yapabilme\nSözlü anlatım yapabilme\nSözlü anlatım yapabilme\nSözlü anlatım yapabilme\nSözlü anlatım yapabilme",
+          "E": "Etkili Okuma – Sözlü Anlatımın Önemi, Amacı ve Temel Özellikleri\nEtkili Okuma – Sözlü Anlatım ve Yazılı Anlatım Arasındaki Farklar\nEtkili Okuma Türleri ve Yöntemleri\nHazırlıklı Konuşmanın Aşamaları\nHalkla İlişkiler Alanındaki Hazırlıklı Konuşma Türleri\nHazırlıksız Konuşmada Temel Aşamalar\nHalkla İlişkiler Alanındaki Hazırlıksız Konuşma Türleri",
           "steps": "Bir tiyatro metni üzerinde sesli ve sessiz okuma yapmak Belirlenecek bir konuyla ilgili hazırlıklı konuşma yapmak Bir kriz anı planlayarak hazırlıksız kriz açıklaması yapmak",
           "values": "D3.3",
-          "literacy": "OB2"
+          "literacy": "OB2",
+          "weights": "4,2,13,3,11,2,2"
         },
         {
           "theme": "Sunum",
           "hours": "24",
-          "D": "Sunum yapabilme",
-          "E": "Sunumu Planlama Sunum Uygulamaları",
+          "D": "Sunum yapabilme\nSunum yapabilme\nSunum yapabilme\nSunum yapabilme",
+          "E": "Sunumu Planlama – Halkla İlişkilerde Kullanılan Sunum Türleri\nSunumu Planlama – Sunum Planlama Süreci Aşamaları\nSunum Ortamını Hazırlama\nSunum Esnasında Etkili İletişim",
           "steps": "Aşamalarına uygun sunum planlaması yapmak Halkla ilişkilerdeki sunum türlerine uygun olarak diksiyon ve beden dili kullanımına dikkat ederek farklı ortamlarda (kamera karşısında, sahnede, çevrimiçi ortamlarda vb.) sunum yapmak Sunum sonrasında sunum değerlendirme raporu hazırlamak",
           "skills": "SDB2.1",
           "values": "D3.2, D3.3",
-          "literacy": "OB2"
+          "literacy": "OB2",
+          "weights": "4,12,3,3"
         }
       ],
       "hash": "1e44698f3061ee7d0281f5afa645da370f5a49fd9b096a6553a1c689a253ce34",
@@ -186,8 +190,8 @@
         {
           "theme": "Medya Okuryazarlığı",
           "hours": "36",
-          "E": "Geleneksel Medyayı anlamak\nDijital Medyayı anlamak\nMedya okuryazarlığında analiz\nMedya Okuryazarlığında Sentez\nMedyayı Kavramak",
-          "D": "Geleneksel medya araçlarında veri taraması yapar.\nDijital medya araçlarında veri taraması yapar.\nMedya araçlarında topladığı verileri analiz eder.\nMedya araçlarından topladığı verileri sentez eder.\nMedya araçlarından enformasyon raporu hazırlar."
+          "E": "Geleneksel Medyayı anlamak – Medya okuryazarlığı hakkında bilgi – Geleneksel medya araçlarının tanınması sağlanır\nMedyada işleyiş, aktörler ve ahlaki ilkelerin aktarılması sağlanır – Enformasyon ve dezenformasyon kavramları hakkınd\nDijital Medyayı anlamak – Dijital medya araçları, İnternet haberciliği ile ilgili bilgiler\nSosyal medya araçları ve kullanım amaçları – Sosyal medyada enformasyon ve dezenformasyon kavramları\nMedyada içeriğin oluşum süreci ve aşamaları kavratılır – Medya haberlerinde içerik oluşumunu etkileyen unsurlar\nMedya dili hakkında bilgi – Geleneksel ve dijital medya organlarında toplanan verilerin çözümleme\nMedya Okuryazarlığında Sentez – Öğrencilere basit düzeyde kupür toplama uygulaması yaptırılır\nMedya Okuryazarlığında Sentez – Medya araçlarının aynı habere ayırdıkları yer ve zaman kıyaslanır\nMedyanın toplum üzerindeki etkisi – Kitle iletişim araçlarının bireylerde oluşturabileceği olumsuz davranışlar\nBireylerde sosyal medya bağımlılığı konusu aktarılır – Medyanın oluşturduğu kültürel yozlaşma aktarılır",
+          "D": "Geleneksel medya araçlarında veri taraması yapar.\nGeleneksel medya araçlarında veri taraması yapar.\nDijital medya araçlarında veri taraması yapar.\nDijital medya araçlarında veri taraması yapar.\nMedya araçlarında topladığı verileri analiz eder.\nMedya araçlarında topladığı verileri analiz eder.\nMedya araçlarından topladığı verileri sentez eder.\nMedya araçlarından topladığı verileri sentez eder.\nMedya araçlarından enformasyon raporu hazırlar.\nMedya araçlarından enformasyon raporu hazırlar."
         },
         {
           "theme": "Halkla İlişkilerde Medya Analizi",
@@ -198,8 +202,8 @@
         {
           "theme": "Halkla İlişkilerde Medya Araçları",
           "hours": "36",
-          "E": "Halkla İlişkiler Çalışmalarında Geleneksel Medya Araçları\nHalkla İlişkiler Çalışmalarında Dijital Medya Araçları",
-          "D": "Halkla ilişkiler çalışmalarında geleneksel medya araçlarını kullanır.\nHalkla ilişkiler çalışmalarında dijital medya araçlarını kullanır."
+          "E": "Kurumsal iletişimde kullanılabilecek geleneksel medya araçları aktarılır\nBir halkla ilişkiler çalışmasında kullanılabilecek en uygun geleneksel\nSeçilen medya araçlarına uygun bülten ve haberlerin formatına uygun\nHalkla ilişkiler çalışmalarında kullanılabilecek dijital medya araçları\nBir halkla ilişkiler çalışmasında kullanılabilecek en uygun dijital medya\nSosyal medya araçlarının kurumsal kullanımı ile ilgili içerik üretme\nSosyal medya araçlarında paylaşım ve etkileşim almak üzerine örnek\nBelirlenen bir kurum için kısa süreli (1-4 hafta) geleneksel ve sosyal",
+          "D": "Halkla ilişkiler çalışmalarında geleneksel medya araçlarını kullanır.\nHalkla ilişkiler çalışmalarında geleneksel medya araçlarını kullanır.\nHalkla ilişkiler çalışmalarında geleneksel medya araçlarını kullanır.\nHalkla ilişkiler çalışmalarında dijital medya araçlarını kullanır.\nHalkla ilişkiler çalışmalarında dijital medya araçlarını kullanır.\nHalkla ilişkiler çalışmalarında dijital medya araçlarını kullanır.\nHalkla ilişkiler çalışmalarında dijital medya araçlarını kullanır.\nHalkla ilişkiler çalışmalarında dijital medya araçlarını kullanır."
         }
       ],
       "hash": "9467a83256dee0357c26fef50019a32f0a64ceca9817d1114e31217c15beed4d",
@@ -223,8 +227,8 @@
         {
           "theme": "Halkla İlişkiler Yaklaşımları",
           "hours": "14",
-          "E": "Proaktif İletişim Planı\nReaktif İletişim Planı",
-          "D": "Halkla ilişkiler uygulamalarında proaktif iletişim yaklaşımını uygular.\nHalkla ilişkiler uygulamalarında reaktif iletişim yaklaşımını uygular."
+          "E": "Krizin tanımını yapması ve önemini açıklaması sağlanır – Kriz planını hazırlamanın önemini kavraması sağlanır\nÖrnek bir proaktif iletişim planı hazırlayarak, proaktif iletişim planında – Proaktif iletişimin yararlarını örneklen\nKriz anında ve sonrasında neler yapılacağını açıklaması sağlanır – Reaktif iletişim ile ilgili kavramları açıklaması\nReaktif iletişimcinin hangi özelliklere sahip olması gerektiği kavratılır – Reaktif iletişim için en uygun iletişim t",
+          "D": "Halkla ilişkiler uygulamalarında proaktif iletişim yaklaşımını uygular.\nHalkla ilişkiler uygulamalarında proaktif iletişim yaklaşımını uygular.\nHalkla ilişkiler uygulamalarında reaktif iletişim yaklaşımını uygular.\nHalkla ilişkiler uygulamalarında reaktif iletişim yaklaşımını uygular."
         },
         {
           "theme": "Organizasyon ve Çeşitleri",
@@ -272,20 +276,20 @@
         {
           "theme": "Temel Hukuk Bilgileri",
           "hours": "28",
-          "E": "Toplumsal Düzen Kuralları\nTemel Hukuk Kavramları ve Kaynakları",
-          "D": "Birey olarak yaşadığı toplumsal hayat içerisinde düzen kurallarını açıklar.\nHukuk, temel hukuk kavramlarını ve hukukun kaynaklarını açıklar."
+          "E": "Toplumsal Düzen Kuralları – Örnekler üzerinden din, ahlak, görgü ve hukuk kurallarının sıralanması\nToplumsal Düzen Kuralları – Öğrencinin hukukun toplumsal düzen kurallarına göre şekillendiğini ve bu\nHukuku kavramsal olarak tanımlanması ve hukukun amacı\nHukukun türlerine ve dallarına girilmez – Hukukun beslendiği kaynaklar üzerinde durulur; ancak sadece yazılı ve\nHukukun kaynakları arasındaki sıralamaya ve özellikle normlar\nKişilerin, gerçek, tüzel vs. şeklinde sıralanıp ayrıştırılması sağlanır – Hakların türlerine detaylıca girilmez. Kısa\nÖrnekler incelenerek borcu sona erdiren haller – Örnekler üzerinden suç ve ceza kavramları açıklanarak suçun unsurları",
+          "D": "Birey olarak yaşadığı toplumsal hayat içerisinde düzen kurallarını açıklar.\nBirey olarak yaşadığı toplumsal hayat içerisinde düzen kurallarını açıklar.\nHukuk, temel hukuk kavramlarını ve hukukun kaynaklarını açıklar.\nHukuk, temel hukuk kavramlarını ve hukukun kaynaklarını açıklar.\nHukuk, temel hukuk kavramlarını ve hukukun kaynaklarını açıklar.\nHukuk, temel hukuk kavramlarını ve hukukun kaynaklarını açıklar.\nHukuk, temel hukuk kavramlarını ve hukukun kaynaklarını açıklar."
         },
         {
           "theme": "Anayasal Hak ve Sorumluluklar",
           "hours": "16",
-          "E": "Anayasanın Temel İlkeleri\nKişinin Anayasal Hak ve Sorumlulukları",
-          "D": "Türkiye Cumhuriyeti Anayasasının temel ilkelerini açıklar.\nVatandaş olarak anayasal hak ve sorumluluklarını sıralar."
+          "E": "Anayasanın Temel İlkeleri\nÖğrencin kişilik haklarının farkında olarak saldırı durumlarında bilinçli\nÖğrencinin anayasal sorumluluklarını bilinçli bir şekilde yerine\nBireyin gündelik yaşamında karşılaştığı durumları anayasal sorumlulukları",
+          "D": "Türkiye Cumhuriyeti Anayasasının temel ilkelerini açıklar.\nVatandaş olarak anayasal hak ve sorumluluklarını sıralar.\nVatandaş olarak anayasal hak ve sorumluluklarını sıralar.\nVatandaş olarak anayasal hak ve sorumluluklarını sıralar."
         },
         {
           "theme": "Halkla İlişkiler Etik Yasaları ve Sorumlulukları",
           "hours": "28",
-          "E": "Halkla ilişkiler Etiği ve Standartları\nHalkla İlişkilerde Uluslararası Meslek Kuruluşları ve Yasaları\nHalkla İlişkiler Meslek ilkeleri ve Disiplin Yönetmeliği\nHalkla İlişkilerde Mesleki Sorumluluklar",
-          "D": "Halkla ilişkiler mesleğinin ve elemanının etik standartlarını açıklar.\nHalkla ilişkilerle ilgili uluslararası meslek kuruluşlarını ve yasalarını sıralar.\nUlusal halkla ilişkilerin meslek ilkelerini ve disiplin yönetmeliğini açıklar.\nHalkla ilişkiler öğrencisi ya da elemanı olarak mesleki sorumluluklarını yerine getirir."
+          "E": "Etik kavramının bilinmesi ve halkla ilişkiler ile etik ilişkisinin\nHalkla ilişkilerde etiğin standartlarını sıralatır\nHalkla İlişkilerde Uluslararası Meslek Kuruluşları ve Yasaları\nTürkiye’deki halkla ilişkiler meslek kuruluşlarının (dernek vs.) yapısını\nYönetmeliğin meslek mensuplarının uymaları gereken ticari ahlak, dürüst – Ulusal halkla ilişkiler meslek kuruluşların\nÖğrencinin Halkla ilişkiler çalışanlarının ilkeleri ile sorumluluk – Okul ve özel hayattaki yaşantısında, proje-ödev\nGünlük hayattaki sorumluluk alanlarıyla meslek elemanlarının sorumluluk – Özellikle kendi kurumunun, rakibinin ya da",
+          "D": "Halkla ilişkiler mesleğinin ve elemanının etik standartlarını açıklar.\nHalkla ilişkiler mesleğinin ve elemanının etik standartlarını açıklar.\nHalkla ilişkilerle ilgili uluslararası meslek kuruluşlarını ve yasalarını sıralar.\nUlusal halkla ilişkilerin meslek ilkelerini ve disiplin yönetmeliğini açıklar.\nUlusal halkla ilişkilerin meslek ilkelerini ve disiplin yönetmeliğini açıklar.\nHalkla ilişkiler öğrencisi ya da elemanı olarak mesleki sorumluluklarını yerine getirir.\nHalkla ilişkiler öğrencisi ya da elemanı olarak mesleki sorumluluklarını yerine getirir."
         }
       ],
       "hash": "b976b9d8d936f8cdff76fed30590d77b54d20cfc64f2690a4800872c04634190",
@@ -450,43 +454,6 @@
       "revision": 1
     },
     {
-      "name": "Seçmeli_İnsan Kaynakları Faaliyetleri 11-12",
-      "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf10/halklailiskiler.rar",
-      "units": [
-        {
-          "theme": "İnsan Kaynakları Kavramı",
-          "hours": "16",
-          "E": "İnsan Kaynakları Kavramı\nİnsan Kaynaklarının Faaliyet Alanları Amaçları\nİnsan Kaynakları Faaliyetlerinin Kuruma ve Çalışana Faydaları",
-          "D": "İnsan kaynakları kavramını ve kurumsal açıdan önemini açıklar.\nİnsan kaynakları ile ilgili kavramlar, rolü ve önemi açıklanır.\nİnsan kaynaklarının organizasyonlarındaki yeri, yapısıörnek modellemeler üzerinden açıklanır.\nİnsan kaynaklarınınişletmedeki diğer birimlerle işbirliği örnek modellemeler üzerinden açıklanır.\nİnsan kaynakları elemanında bulunması gereken özellikleri sıralaması sağlanır.\nİnsan kaynaklarını etkileyen iç ve dış faktörleri şema ile panoda sergilemesi sağlanır.\nİnsan kaynaklarının faaliyet alanlarını, işlevlerini ve amaçlarını açıklar.\nTemel faaliyet alanları(örgüt, iş ve insanlar için planlama yapılması,insan kaynağının elde edilmesi,insan kaynağının elde tutulması,bireysel ve örgütsel performansın artırılması) açıklanır.\nTemel işlevler(Personel bulma, seçme,İşe yerleştirme,işe alıştırma ve sosyalizasyon) açıklanır.\nYapılan faaliyetlerin amaçları açıklanır.\nİnsan kaynakları yönetiminde ilkeleri araştırarak sıralaması sağlanır.\nFaaliyetlerin kuruma ve çalışanlara ne gibi fayda sunduğunu açıklar. (cid:0) İnsan kaynaklarının kuruma sağladığı yararlar ( işçilik maliyetinin,işgücü devri oranı, işe devamsızlık ve temarüz, iş kazaları,hatalı üretimin düşmesi;üretim kalitesi,rekabet edebilirliğin yükselmesi vb) açıklanır. (cid:0) İnsan kaynaklarının çalışana sağladığı yararlar( moral ve motivasyonun,işyeri tatmini artması,işyeri atmosferinin iyileşmesi,çalışma barışının sağlanması vb) açıklanır."
-        },
-        {
-          "theme": "İşe Alma, İşe Alıştırma ve İşten Çıkarma İşlemleri",
-          "hours": "20",
-          "E": "İşe Alma Süreci\nİşe Alıştırma Süreci ve Süreçte Karşılaşılan Sorunlar\nİşe Alıştırmada Kullanılan Araç ve Yöntemler\nİşten çıkış süreci",
-          "D": "Kuruma alınacak personelin işe alım sürecini ve bu süreci etkileyen faktörleri elaman bulma yöntemlerinin neler olduğunu ve işe alma aşamalarını açıklar.\nAday araştırma ve bulmayıetkileyen faktörleri\nİşgören temin kaynaklarının(İç kaynaklardan ve dış kaynaklardan bulma) araştırılarak sıralanması sağlanır.\nİşgören seçimi(\nBaşvuruların kabulü ve ilk görüşme\nBaşvuru Formu Doldurtma(CV Hazırlama),Öz Geçmiş ve Başvuru Formlarının Değerlendirilmesi3. Sınavlar: Testler\nİş Görüşmesi ( Mülakat)teknikleri ve çeşitleri ) açıklanır."
-        },
-        {
-          "theme": "İnsan Kaynakları (İK) Bilgi Sistemi",
-          "hours": "16",
-          "E": "2.\n4. KariyerKavramı Kariyer Planlama Süreci Ve Amaçları Mesleki Kariyer Ve Performans Değerlendirme Disiplin SistemiVeDisiplini Gerektiren Nedenler",
-          "D": "2. Kariyer kavramını, yaklaşımlarını ve hangi evrelere ayrıldığını açıklar.\nKariyer kavramı örnekler üzerinden açıklanır.\nKariyer gelişiminde roller açıklanır.\nKariyer evreleriyle ilgili tablo hazırlanması sağlanır. Kariyer planlamanın aşamalarını, amaçlarını ve önemini açıklar.\nKariyer planlamayla ilgili form hazırlayarak arkadaşları ile paylaşması sağlanır.\nKariyer planlamanın aşamaları şema hazırlanarak açıklanır. Mesleki kariyer seçimi için yapılması gerekenleri ve performans değerlendirme sürecini açıklar.\nPerformans kavramı örneklerle açıklanır.\nPerformans değerlendirmenin önemi ve amaçları sıralanır.\nPerformans değerlendirme yöntemleri hazırlayarak sınıfta sunum yaparak paylaşması sağlanır.\nPerformans değerlendirme formu hazırlayarak uygulaması ve rapor olarak sınıfta paylaşması sağlanır.\nPerformans değerlendirme kriterleri araştırması yapılarak arkadaşlarıyla paylaşılması sağlanır."
-        },
-        {
-          "theme": "Kariyer Planlama ve Disiplin Sistemi",
-          "hours": "20",
-          "E": "Kariyer Planlama ve Disiplin Sistemi",
-          "D": "Kariyer Planlama ve Disiplin Sistemi"
-        }
-      ],
-      "hash": "467c130542a3e6af492f4d4855b243c809ad2eba76e2315813284d57d53b181e",
-      "formDate": "10.07.2025",
-      "grade": "11-12",
-      "schoolType": "MTAL",
-      "year": "2026-2027",
-      "revision": 1
-    },
-    {
       "name": "Seçmeli_Müşteri Temsilciliği 11-12",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf10/halklailiskiler.rar",
@@ -641,6 +608,43 @@
       "revision": 1
     },
     {
+      "name": "Seçmeli_İnsan Kaynakları Faaliyetleri 11-12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/halklailiskiler.rar",
+      "units": [
+        {
+          "theme": "İnsan Kaynakları Kavramı",
+          "hours": "16",
+          "E": "İnsan Kaynakları Kavramı\nİnsan Kaynaklarının Faaliyet Alanları Amaçları\nİnsan Kaynakları Faaliyetlerinin Kuruma ve Çalışana Faydaları",
+          "D": "İnsan kaynakları kavramını ve kurumsal açıdan önemini açıklar.\nİnsan kaynakları ile ilgili kavramlar, rolü ve önemi açıklanır.\nİnsan kaynaklarının organizasyonlarındaki yeri, yapısıörnek modellemeler üzerinden açıklanır.\nİnsan kaynaklarınınişletmedeki diğer birimlerle işbirliği örnek modellemeler üzerinden açıklanır.\nİnsan kaynakları elemanında bulunması gereken özellikleri sıralaması sağlanır.\nİnsan kaynaklarını etkileyen iç ve dış faktörleri şema ile panoda sergilemesi sağlanır.\nİnsan kaynaklarının faaliyet alanlarını, işlevlerini ve amaçlarını açıklar.\nTemel faaliyet alanları(örgüt, iş ve insanlar için planlama yapılması,insan kaynağının elde edilmesi,insan kaynağının elde tutulması,bireysel ve örgütsel performansın artırılması) açıklanır.\nTemel işlevler(Personel bulma, seçme,İşe yerleştirme,işe alıştırma ve sosyalizasyon) açıklanır.\nYapılan faaliyetlerin amaçları açıklanır.\nİnsan kaynakları yönetiminde ilkeleri araştırarak sıralaması sağlanır.\nFaaliyetlerin kuruma ve çalışanlara ne gibi fayda sunduğunu açıklar. (cid:0) İnsan kaynaklarının kuruma sağladığı yararlar ( işçilik maliyetinin,işgücü devri oranı, işe devamsızlık ve temarüz, iş kazaları,hatalı üretimin düşmesi;üretim kalitesi,rekabet edebilirliğin yükselmesi vb) açıklanır. (cid:0) İnsan kaynaklarının çalışana sağladığı yararlar( moral ve motivasyonun,işyeri tatmini artması,işyeri atmosferinin iyileşmesi,çalışma barışının sağlanması vb) açıklanır."
+        },
+        {
+          "theme": "İşe Alma, İşe Alıştırma ve İşten Çıkarma İşlemleri",
+          "hours": "20",
+          "E": "İşe Alma Süreci\nİşe Alıştırma Süreci ve Süreçte Karşılaşılan Sorunlar\nİşe Alıştırmada Kullanılan Araç ve Yöntemler\nİşten çıkış süreci",
+          "D": "Kuruma alınacak personelin işe alım sürecini ve bu süreci etkileyen faktörleri elaman bulma yöntemlerinin neler olduğunu ve işe alma aşamalarını açıklar.\nAday araştırma ve bulmayıetkileyen faktörleri\nİşgören temin kaynaklarının(İç kaynaklardan ve dış kaynaklardan bulma) araştırılarak sıralanması sağlanır.\nİşgören seçimi(\nBaşvuruların kabulü ve ilk görüşme\nBaşvuru Formu Doldurtma(CV Hazırlama),Öz Geçmiş ve Başvuru Formlarının Değerlendirilmesi3. Sınavlar: Testler\nİş Görüşmesi ( Mülakat)teknikleri ve çeşitleri ) açıklanır."
+        },
+        {
+          "theme": "İnsan Kaynakları (İK) Bilgi Sistemi",
+          "hours": "16",
+          "E": "2.\n4. KariyerKavramı Kariyer Planlama Süreci Ve Amaçları Mesleki Kariyer Ve Performans Değerlendirme Disiplin SistemiVeDisiplini Gerektiren Nedenler",
+          "D": "2. Kariyer kavramını, yaklaşımlarını ve hangi evrelere ayrıldığını açıklar.\nKariyer kavramı örnekler üzerinden açıklanır.\nKariyer gelişiminde roller açıklanır.\nKariyer evreleriyle ilgili tablo hazırlanması sağlanır. Kariyer planlamanın aşamalarını, amaçlarını ve önemini açıklar.\nKariyer planlamayla ilgili form hazırlayarak arkadaşları ile paylaşması sağlanır.\nKariyer planlamanın aşamaları şema hazırlanarak açıklanır. Mesleki kariyer seçimi için yapılması gerekenleri ve performans değerlendirme sürecini açıklar.\nPerformans kavramı örneklerle açıklanır.\nPerformans değerlendirmenin önemi ve amaçları sıralanır.\nPerformans değerlendirme yöntemleri hazırlayarak sınıfta sunum yaparak paylaşması sağlanır.\nPerformans değerlendirme formu hazırlayarak uygulaması ve rapor olarak sınıfta paylaşması sağlanır.\nPerformans değerlendirme kriterleri araştırması yapılarak arkadaşlarıyla paylaşılması sağlanır."
+        },
+        {
+          "theme": "Kariyer Planlama ve Disiplin Sistemi",
+          "hours": "20",
+          "E": "Kariyer Planlama ve Disiplin Sistemi",
+          "D": "Kariyer Planlama ve Disiplin Sistemi"
+        }
+      ],
+      "hash": "467c130542a3e6af492f4d4855b243c809ad2eba76e2315813284d57d53b181e",
+      "formDate": "10.07.2025",
+      "grade": "11-12",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
       "name": "Yeni Medyada Halkla İlişkiler 11 dbf",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf10/halklailiskiler.rar",
@@ -710,8 +714,8 @@
         {
           "theme": "İletişim Bilgisi",
           "hours": "20",
-          "E": "İletişimin Önemi\nİletişim Süreci\nİletişim Türleri",
-          "D": "İletişim kavramının önemini açıklar.\nİletişim sürecindeki öğeleri şema çizerek açıklar.\nİletişim kurarken alıcıya göre doğru türün seçimini yapar."
+          "E": "Öğrenciye iletişimin ne anlama geldiğini, neden ihtiyaç duyulduğunu ve – Medyada yer alan haberler ya da günlük yaşam\nÖrnekler üzerindeki incelemeler sonucunda iletişim ihtiyacının nereden – Sonucu sınıftaki arkadaşlarıyla tahta önünde\nİletişim Süreci – Öğrencinin iletişim sürecinde yer alan kaynak, mesaj, hedef, kanal, ortam\nİletişim Süreci – Öğrencinin iletişimin başlangıcından sonuna kadarki süreçte yer alan\nİletişim Türleri – İletişim türlerinin sözlü, sözsüz ve yazılı olmak üzere 3’e ayrıldığını ve\nÖğrencinin kuracağı ya da çevresinde kurulan iletişimlerde sözlü, sözsüz – Örnekler üzerinden seçilen iletişim türünü",
+          "D": "İletişim kavramının önemini açıklar.\nİletişim kavramının önemini açıklar.\nİletişim sürecindeki öğeleri şema çizerek açıklar.\nİletişim sürecindeki öğeleri şema çizerek açıklar.\nİletişim kurarken alıcıya göre doğru türün seçimini yapar.\nİletişim kurarken alıcıya göre doğru türün seçimini yapar."
         },
         {
           "theme": "Etkin İletişim",
@@ -728,8 +732,8 @@
         {
           "theme": "Müşteri ile İletişim",
           "hours": "12",
-          "E": "Müşteri İsteklerinin Tespiti\nMüşteri İletişimini Sağlama",
-          "D": "Belirlenen bir müşteri grubunun istek ve beklentilerini belirler.\nBelirlenen bir müşteri grubu ile iletişim kurar."
+          "E": "Tüketim, tüketici ve müşteri kavramları ile ilgili broşür çalışması – Müşteri ilişkilerinde gelişen yeni anlayışla mü\nMüşteri istek ve beklentilerinin belirlenen bir grup üzerinden yapılması – Müşteri istek ve beklentilerinin gerçekleş\nBir işletme için iç müşteri ve dış müşteri kimler, nasıl iletişim – Müşteri ile iletişimde kullanılan araçlar ile ilg\nMüşterilerle (hedef, yeni, mevcut ve işletmeyi terk eden müşteri) – Hangi müşteri tipiyle nasıl ilişki kurulmasının d",
+          "D": "Belirlenen bir müşteri grubunun istek ve beklentilerini belirler.\nBelirlenen bir müşteri grubunun istek ve beklentilerini belirler.\nBelirlenen bir müşteri grubu ile iletişim kurar.\nBelirlenen bir müşteri grubu ile iletişim kurar."
         },
         {
           "theme": "İletişimde Yaratıcı Drama",

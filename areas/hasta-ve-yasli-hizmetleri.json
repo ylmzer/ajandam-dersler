@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 1,
+  "version": 2,
   "area": "Hasta ve Yaşlı Hizmetleri",
   "courses": [
     {
@@ -11,44 +11,47 @@
         {
           "theme": "İlk Yardımın Temel İlkeleri",
           "hours": "21",
-          "E": "İlkyardımın Temel Uygulamaları\nBirinci Değerlendirme\nİkinci Değerlendirme",
-          "D": "Sağlık Bakanlığı İlkyardım Rehberi’ne uygun ilkyardımın temel uygulamalarını gerçekleştirir.\nSağlık Bakanlığı Temel Yaşam Desteği Rehberi’ne uygun hasta/yaralının birinci değerlendirmesini yapar.\nSağlık Bakanlığı Sağlık Bakanlığı İlk Yardım Rehberi’ne uygun hasta/yaralının ikinci değerlendirmesini yapar."
+          "E": "İlkyardımın Temel Uygulamaları – İlkyardım ile ilgili tanım ve kavramlar – İlk yardım ile acil yardım arasındaki farklar\nİlk yardımın amaçları – İlkyardımcının koruma, bildirme, kurtarma ile ilgili görev ve sorumlulukları\nBirinci Değerlendirme – Yaşam bulguları – Hasta/ yaralının (yetişkin, çocuk, bebek) bilincinin değerlendirilmesi\nHasta/ yaralının (yetişkin, çocuk, bebek) havayolu açıklığının sağlaması – Hasta/yaralıya koma pozisyonu verme\nHasta/ yaralı ve/ veya yakınlarıyla görüşülerek bilgi edinme – Hasta/ yaralıya baş ve boyun muayenesi yapılması\nHasta/ yaralıya göğüs ve karın muayenesi yapılması – Hasta/ yaralıya kol ve bacak muayenesi yapılması",
+          "D": "Sağlık Bakanlığı İlkyardım Rehberi’ne uygun ilkyardımın temel uygulamalarını gerçekleştirir.\nSağlık Bakanlığı İlkyardım Rehberi’ne uygun ilkyardımın temel uygulamalarını gerçekleştirir.\nSağlık Bakanlığı Temel Yaşam Desteği Rehberi’ne uygun hasta/yaralının birinci değerlendirmesini yapar.\nSağlık Bakanlığı Temel Yaşam Desteği Rehberi’ne uygun hasta/yaralının birinci değerlendirmesini yapar.\nSağlık Bakanlığı Sağlık Bakanlığı İlk Yardım Rehberi’ne uygun hasta/yaralının ikinci değerlendirmesini yapar.\nSağlık Bakanlığı Sağlık Bakanlığı İlk Yardım Rehberi’ne uygun hasta/yaralının ikinci değerlendirmesini yapar."
         },
         {
           "theme": "Temel Yaşam Desteği",
           "hours": "35",
-          "E": "Yetişkinde Temel Yaşam Desteği",
-          "D": "Sağlık Bakanlığı Temel Yaşam Desteği Rehberi’ne uygun yetişkinde temel yaşam desteği uygular."
+          "E": "Temel Yaşam Desteği\nHavayolu Açıklığının Sağlanması\nTemel Yaşam Desteğini Sonlandırma Ölçütleri\nÇocuklarda Solunumun Sağlanması\nErişkinlerde Otomatik Şok Cihazı (OED) Uygulama\nDış Kanamalarda Kanama Durdurma Yöntemleri / Şokta İlk Yardım\nBurun ve Kulak Kanamasında İlk Yardım\nKarın Yaralanmalarında İlk Yardım\nÇıkık Belirtileri ve Çıkıkta İlk Yardım / Sargı Yöntemleri\nBaş ve Omurga Kırıklarında İlk Yardım\nKol Kemiği (Pazı Kemiği) Kırığında İlk Yardım Uygulaması\nUyluk Kemiği Kırığında İlk Yardım Uygulamaları",
+          "D": "Sağlık Bakanlığı Temel Yaşam Desteği Rehberi’ne uygun yetişkinde temel yaşam desteği uygular.\nSağlık Bakanlığı Temel Yaşam Desteği Rehberi’ne uygun yetişkinde temel yaşam desteği uygular.\nSağlık Bakanlığı Temel Yaşam Desteği Rehberi’ne uygun yetişkinde temel yaşam desteği uygular.\nSağlık Bakanlığı Temel Yaşam Desteği Rehberi’ne uygun yetişkinde temel yaşam desteği uygular.\nSağlık Bakanlığı Temel Yaşam Desteği Rehberi’ne uygun yetişkinde temel yaşam desteği uygular.\nSağlık Bakanlığı Temel Yaşam Desteği Rehberi’ne uygun yetişkinde temel yaşam desteği uygular.\nSağlık Bakanlığı Temel Yaşam Desteği Rehberi’ne uygun yetişkinde temel yaşam desteği uygular.\nSağlık Bakanlığı Temel Yaşam Desteği Rehberi’ne uygun yetişkinde temel yaşam desteği uygular.\nSağlık Bakanlığı Temel Yaşam Desteği Rehberi’ne uygun yetişkinde temel yaşam desteği uygular.\nSağlık Bakanlığı Temel Yaşam Desteği Rehberi’ne uygun yetişkinde temel yaşam desteği uygular.\nSağlık Bakanlığı Temel Yaşam Desteği Rehberi’ne uygun yetişkinde temel yaşam desteği uygular.\nSağlık Bakanlığı Temel Yaşam Desteği Rehberi’ne uygun yetişkinde temel yaşam desteği uygular.",
+          "weights": "2,3,6,11,24,17,12,8,16,5,10,10"
         },
         {
           "theme": "Kanama Ve Yaralanmalarda İlk Yardım",
           "hours": "35",
-          "E": "Dış Kanamalarda İlk Yardım\nİç Kanama Ve Şokta İlk Yardım",
-          "D": "Sağlık Bakanlığı İlkyardım Rehberi’ne uygun dış kanamalarda ilkyardım uygular.\nSağlık Bakanlığı İlkyardım Rehberi’ne uygun iç kanamalarda ve şokta ilkyardım uygular."
+          "E": "Dış Kanamalarda İlk Yardım – Kanama ve çeşitleri\nDış Kanamalarda İlk Yardım – Kanama değerlendirilmesi\nDış Kanamalarda İlk Yardım – Dış kanamada kanama durdurma yöntemleri[kanayan yer üzerine\nDış Kanamalarda İlk Yardım – Uzuv kopması durumunda ilkyardım uygulaması\nDış Kanamalarda İlk Yardım – Kopan uzuv taşınmasında dikkat edilecek noktaların üzerinde önemle durulur\nİç Kanama Ve Şokta İlk Yardım – İç kanama belirtileri\nİç Kanama Ve Şokta İlk Yardım – Şok ve nedenleri\nİç Kanama Ve Şokta İlk Yardım – Şok çeşitleri\nİç Kanama Ve Şokta İlk Yardım – Şok belirtileri\nİç Kanama Ve Şokta İlk Yardım – Şokta ilkyardım uygulaması\nİç Kanama Ve Şokta İlk Yardım – Burun kanamalarında ilkyardım uygulaması",
+          "D": "Sağlık Bakanlığı İlkyardım Rehberi’ne uygun dış kanamalarda ilkyardım uygular.\nSağlık Bakanlığı İlkyardım Rehberi’ne uygun dış kanamalarda ilkyardım uygular.\nSağlık Bakanlığı İlkyardım Rehberi’ne uygun dış kanamalarda ilkyardım uygular.\nSağlık Bakanlığı İlkyardım Rehberi’ne uygun dış kanamalarda ilkyardım uygular.\nSağlık Bakanlığı İlkyardım Rehberi’ne uygun dış kanamalarda ilkyardım uygular.\nSağlık Bakanlığı İlkyardım Rehberi’ne uygun iç kanamalarda ve şokta ilkyardım uygular.\nSağlık Bakanlığı İlkyardım Rehberi’ne uygun iç kanamalarda ve şokta ilkyardım uygular.\nSağlık Bakanlığı İlkyardım Rehberi’ne uygun iç kanamalarda ve şokta ilkyardım uygular.\nSağlık Bakanlığı İlkyardım Rehberi’ne uygun iç kanamalarda ve şokta ilkyardım uygular.\nSağlık Bakanlığı İlkyardım Rehberi’ne uygun iç kanamalarda ve şokta ilkyardım uygular.\nSağlık Bakanlığı İlkyardım Rehberi’ne uygun iç kanamalarda ve şokta ilkyardım uygular."
         },
         {
           "theme": "Kırık Çıkık Ve Burkulmalarda İlk Yardım",
           "hours": "35",
-          "E": "Kırık, Çıkık Ve Burkulmada Temel Uygulamalar\nBaş Ve Omurga Kırıklarında İlk Yardım Uygulamaları\nÜst Ekstremite Kırık, Çıkık Ve Burkulmalarında İlk Yardım Uygulamaları\nKalça Ve Alt Ekstremite Kırık, Çıkık Ve Burkulmalarında İlk Yardım Uygulamaları",
-          "D": "Sağlık Bakanlığı İlkyardım Rehberi’ne uygun kırık, çıkık ve burkulmalarda temel ilkyardım uygulamalarını gerçekleştirir.\nSağlık Bakanlığı İlkyardım Rehberi’ne uygun baş ve omurga kırıklarında ilkyardım uygular.\nSağlık Bakanlığı İlkyardım Rehberi’ne uygun üst ekstremite kırık, çıkık ve burkulmalarında ilkyardım uygular.\nSağlık Bakanlığı İlk Yardım Rehberi’ne uygun kalça ve alt ekstremite kırık, çıkık ve burkulmalarında ilkyardım uygular."
+          "E": "Kırık ve çeşitleri (açık, kapalı)\nKırık belirtileri ve kırıkta ilkyardım uygulaması\nÇıkık belirtileri ve çıkıkta ilkyardım uygulaması – Burkulma belirtileri ve burkulmada ilkyardım uygulaması\nBaş ve omurga kırıklarında ilkyardım uygulaması\nÜçgen sargı kullanımı (şerit sargı, simit sargı)\nSargı yöntemleri, Boyun bölgesine tespit uygulama işlemi\nKöprücük kemiği kırığında ilkyardım uygulaması\nOmuz çıkığında ilkyardım uygulaması – Kol kemiği kırığında ilkyardım uygulaması\nDirsek kırığında ilkyardım uygulaması – Ön kol, el bileği ve el kemiklerinde görülen kırıklarda ilk yardım uygulaması\nKalça kemiği kırığında ilkyardım uygulaması – Uyluk kemiği kırığında ilkyardım uygulaması\nDiz kapağı kırığında ilkyardım uygulaması – Baldır bölgesi kırıklarında ilkyardım uygulaması\nAyak ve ayak bileği kırığında ilkyardım uygulaması – Ayak bileği burkulmasında ilkyardım uygulaması",
+          "D": "Sağlık Bakanlığı İlkyardım Rehberi’ne uygun kırık, çıkık ve burkulmalarda temel ilkyardım uygulamalarını gerçekleştirir.\nSağlık Bakanlığı İlkyardım Rehberi’ne uygun kırık, çıkık ve burkulmalarda temel ilkyardım uygulamalarını gerçekleştirir.\nSağlık Bakanlığı İlkyardım Rehberi’ne uygun kırık, çıkık ve burkulmalarda temel ilkyardım uygulamalarını gerçekleştirir.\nSağlık Bakanlığı İlkyardım Rehberi’ne uygun baş ve omurga kırıklarında ilkyardım uygular.\nSağlık Bakanlığı İlkyardım Rehberi’ne uygun baş ve omurga kırıklarında ilkyardım uygular.\nSağlık Bakanlığı İlkyardım Rehberi’ne uygun baş ve omurga kırıklarında ilkyardım uygular.\nSağlık Bakanlığı İlkyardım Rehberi’ne uygun üst ekstremite kırık, çıkık ve burkulmalarında ilkyardım uygular.\nSağlık Bakanlığı İlkyardım Rehberi’ne uygun üst ekstremite kırık, çıkık ve burkulmalarında ilkyardım uygular.\nSağlık Bakanlığı İlkyardım Rehberi’ne uygun üst ekstremite kırık, çıkık ve burkulmalarında ilkyardım uygular.\nSağlık Bakanlığı İlk Yardım Rehberi’ne uygun kalça ve alt ekstremite kırık, çıkık ve burkulmalarında ilkyardım uygular.\nSağlık Bakanlığı İlk Yardım Rehberi’ne uygun kalça ve alt ekstremite kırık, çıkık ve burkulmalarında ilkyardım uygular.\nSağlık Bakanlığı İlk Yardım Rehberi’ne uygun kalça ve alt ekstremite kırık, çıkık ve burkulmalarında ilkyardım uygular."
         },
         {
           "theme": "Diğer Acil Durumlarda İlk Yardım",
           "hours": "35",
-          "E": "Acil Bakım Gerektiren Hastalıklarda İlk Yardım",
-          "D": "Sağlık Bakanlığı İlk Yardım Rehberi’ne uygun acil bakım gerektiren hastalıklarda ilk yardım uygular."
+          "E": "Bilinç Bozuklukları / Bilinç Bozukluklarında İlk Yardım\nAteşli Havalede İlk Yardım / İnmede (Felç) İlk Yardım\nŞeker Hastalığına (Diyabet) Bağlı Acil Durumlar\nNefes Darlığı İlk Yardım\nKalp Spazmı İle Kalp Krizi Arasındaki Farklılıklar\nZehirlenmelerde İlk Yardım – Sindirim Yoluyla Zehirlemeler / Enjeksiyon Yoluyla Zehirlenmeler\nZehirlenmelerde İlk Yardım – Ciltten Emilim Yoluyla Zehirlenmeler\nZehirlenmelerde İlk Yardım – Arı Sokmasında İlk Yardım / Akrep Sokmasında İlk Yardım\nDeniz Canlıları Sokmasında İlk Yardım / Sıcak Çarpmasında İlk Yardım\nYanıklarda İlk Yardım / Donmalarda İlk Yardım\nHipotermide İlk Yardım / Kulağa Yabancı Cisim Kaçmasında İlk Yardım\nBurun İçine Yabancı Cisim Kaçmasında İlk Yardım",
+          "D": "Sağlık Bakanlığı İlk Yardım Rehberi’ne uygun acil bakım gerektiren hastalıklarda ilk yardım uygular.\nSağlık Bakanlığı İlk Yardım Rehberi’ne uygun acil bakım gerektiren hastalıklarda ilk yardım uygular.\nSağlık Bakanlığı İlk Yardım Rehberi’ne uygun acil bakım gerektiren hastalıklarda ilk yardım uygular.\nSağlık Bakanlığı İlk Yardım Rehberi’ne uygun acil bakım gerektiren hastalıklarda ilk yardım uygular.\nSağlık Bakanlığı İlk Yardım Rehberi’ne uygun acil bakım gerektiren hastalıklarda ilk yardım uygular.\nSağlık Bakanlığı İlk Yardım Rehberi’ne uygun acil bakım gerektiren hastalıklarda ilk yardım uygular.\nSağlık Bakanlığı İlk Yardım Rehberi’ne uygun acil bakım gerektiren hastalıklarda ilk yardım uygular.\nSağlık Bakanlığı İlk Yardım Rehberi’ne uygun acil bakım gerektiren hastalıklarda ilk yardım uygular.\nSağlık Bakanlığı İlk Yardım Rehberi’ne uygun acil bakım gerektiren hastalıklarda ilk yardım uygular.\nSağlık Bakanlığı İlk Yardım Rehberi’ne uygun acil bakım gerektiren hastalıklarda ilk yardım uygular.\nSağlık Bakanlığı İlk Yardım Rehberi’ne uygun acil bakım gerektiren hastalıklarda ilk yardım uygular.\nSağlık Bakanlığı İlk Yardım Rehberi’ne uygun acil bakım gerektiren hastalıklarda ilk yardım uygular.",
+          "weights": "4,6,4,3,3,2,6,1,7,7,1,1"
         },
         {
           "theme": "Hasta / Yaralı Taşıma",
           "hours": "28",
-          "E": "Acil Taşıma Teknikleri İle Hasta/Yaralı Taşıma\nKısa Mesafede Hızlı Taşıma Teknikleri İle Hasta/Yaralı Taşıma\nSedye Oluşturarak Hasta/Yaralı Taşıma",
-          "D": "Sağlık Bakanlığı İlk Yardım Rehberi’ne ve vücut mekaniklerine uygun acil taşıma teknikleri ile hasta/yaralı taşır.\nSağlık Bakanlığı İlk Yardım Rehberi’ne ve vücut mekaniklerine uygun kısa mesafede hızlı taşıma teknikleri ile hasta/ yaralı taşır.\nSağlık Bakanlığı İlk Yardım Rehberi’ne ve vücut mekaniklerine uygun sedye oluşturarak hasta/yaralı taşır."
+          "E": "Hasta/Yaralı Taşınmasında Genel Kurallar\nSürükleme Yöntemiyle Hasta/Yaralı Taşıma\nAraç İçinden Hasta/Yaralı Çıkarma (Rentek Manevrası)\nBir Kişiyle Hasta/Yaralı Taşıma Yöntemleri\nİki Kişiyle Hasta/Yaralı TaşımaYöntemleri\nBattaniye ile Sedye Oluşturma Yöntemi\nSedye Üzerine Hasta/Yaralı Yerleştirme Yöntemleri\nSedyeyle Hasta/Yaralı Taşıma Yöntemleri",
+          "D": "Sağlık Bakanlığı İlk Yardım Rehberi’ne ve vücut mekaniklerine uygun acil taşıma teknikleri ile hasta/yaralı taşır.\nSağlık Bakanlığı İlk Yardım Rehberi’ne ve vücut mekaniklerine uygun acil taşıma teknikleri ile hasta/yaralı taşır.\nSağlık Bakanlığı İlk Yardım Rehberi’ne ve vücut mekaniklerine uygun acil taşıma teknikleri ile hasta/yaralı taşır.\nSağlık Bakanlığı İlk Yardım Rehberi’ne ve vücut mekaniklerine uygun kısa mesafede hızlı taşıma teknikleri ile hasta/ yaralı taşır.\nSağlık Bakanlığı İlk Yardım Rehberi’ne ve vücut mekaniklerine uygun kısa mesafede hızlı taşıma teknikleri ile hasta/ yaralı taşır.\nSağlık Bakanlığı İlk Yardım Rehberi’ne ve vücut mekaniklerine uygun kısa mesafede hızlı taşıma teknikleri ile hasta/ yaralı taşır.\nSağlık Bakanlığı İlk Yardım Rehberi’ne ve vücut mekaniklerine uygun sedye oluşturarak hasta/yaralı taşır.\nSağlık Bakanlığı İlk Yardım Rehberi’ne ve vücut mekaniklerine uygun sedye oluşturarak hasta/yaralı taşır.",
+          "weights": "1,5,3,5,4,4,10,10"
         },
         {
           "theme": "Hasta/Yaşlının Beslenmesi",
           "hours": "63",
-          "E": "Oral Yolla Besleme\nEnteral Yolla Besleme",
-          "D": "Hasta/yaşlıyı tekniğine uygun oral yolla besler.\nHasta/yaşlıyı tekniğine uygun enteral yolla besler."
+          "E": "Oral Besleme Yapılırken Dikkat Edilecek Noktalar\nOral Yolla Beslenme – Bakıma Muhtaç, Yatağa Bağımlı veya Engelli Bireylerde Beslenme\nOral Yolla Beslenme – Hastalıklara Göre Beslenme İlkeleri\nOral Yolla Beslenme – Depresyonda Olan Hasta/Yaşlıda Beslenme\nOral Yolla Beslenme – Kanser Hastalığı Olan Hasta/Yaşlılarda Beslenme\nDiyabet Hastalığı Olan Hasta/Yaşlıda Beslenme\nEnteral Beslenme Endikasyonları ve Komplikasyonları\nEnteral Beslenme Ürünlerinin Verilme Şekilleri\nEnteral Yolla Beslenme – Tüple Beslenen Hasta/Yaşlılarda Dikkat Edilmesi Gereken Noktalar\nParenteral Yolla Beslenme\nEnteral Yolla Beslenme – Hasta/Yaşlıyı Nazogastrik Tüp/Sonda ile Besleme Uygulaması\nEnteral Yolla Beslenme – Oral Alımı Olmayan ve Tüp Takılı Olan Hasta/Yaşlıda",
+          "D": "Hasta/yaşlıyı tekniğine uygun oral yolla besler.\nHasta/yaşlıyı tekniğine uygun oral yolla besler.\nHasta/yaşlıyı tekniğine uygun oral yolla besler.\nHasta/yaşlıyı tekniğine uygun oral yolla besler.\nHasta/yaşlıyı tekniğine uygun oral yolla besler.\nHasta/yaşlıyı tekniğine uygun oral yolla besler.\nHasta/yaşlıyı tekniğine uygun enteral yolla besler.\nHasta/yaşlıyı tekniğine uygun enteral yolla besler.\nHasta/yaşlıyı tekniğine uygun enteral yolla besler.\nHasta/yaşlıyı tekniğine uygun enteral yolla besler.\nHasta/yaşlıyı tekniğine uygun enteral yolla besler.\nHasta/yaşlıyı tekniğine uygun enteral yolla besler."
         }
       ],
       "hash": "9f58d3c27f8df112b60d2fe8f2371133e51215a6039e55149613ef3bbb2b7b21",
@@ -68,14 +71,15 @@
         {
           "theme": "Enfeksiyon Hastalıkları",
           "hours": "36",
-          "E": "Enfeksiyon Hastalıkları Temel Kavramları\nEnfeksiyon Etkeni Ve Bulaşma Yolları\nEnfeksiyon Hastalıkları Belirti Ve Bulguları\nBulaşıcı Hastalıklar Ve Korunma Yolları\nBireye Yönelik Koruyucu Önlemler",
-          "D": "Enfeksiyon hastalıklarında temel kavramları ve enfeksiyon zincirini açıklar.\nEnfeksiyon etkenlerini ve bulaşma yollarını açıklar.\nEnfeksiyon hastalıklarının genel belirti ve bulgularını açıklar.\nBulaşma yoluna göre enfeksiyon hastalıklarından korunma yollarını açıklar.\nBireye yönelik koruyucu önlemleri açıklar."
+          "E": "Hastalık ve sağlık kavramları – Enfeksiyon ve enfeksiyon hastalıkları ile ilgili kavramları\nEnfeksiyon zinciri, Bulaşıcı hastalıkların önemi\nEnfeksiyon etkenlerini (bakteriler, virüsler, parazitler, mantarlar – Hastalıkların oluşmasında rol oynayan faktörler\nDoğrudan bulaşma, Dolaylı bulaşma\nVirüs kaynaklı enfeksiyon hastalıklarının genel belirti, bulgu, tanı – Mantar kaynaklı enfeksiyon hastalıklarının gen\nParaziter kaynaklı enfeksiyon hastalıklarının genel belirti, bulgu, tanı – Enfeksiyon hastalıkları tedavisinde uygula\nBulaşıcı hastalıkları sınıflandırılır\nBulaşma yolları ve bulaşıcı hastalıklardan korunma yolları – Bulaşıcı Hastalıklar Sürveyans ve Kontrol Esasları Yönet\nBireye yönelik koruyucu önlemler – Bireye yönelik koruyucu önlemlerin bulaşıcı hastalıklardan korunmadaki önemi\nBireye Yönelik Koruyucu Önlemler – Bağışıklamanın önemi, Bağışıklama çeşitleri (aktif ve pasif)",
+          "D": "Enfeksiyon hastalıklarında temel kavramları ve enfeksiyon zincirini açıklar.\nEnfeksiyon hastalıklarında temel kavramları ve enfeksiyon zincirini açıklar.\nEnfeksiyon etkenlerini ve bulaşma yollarını açıklar.\nEnfeksiyon etkenlerini ve bulaşma yollarını açıklar.\nEnfeksiyon hastalıklarının genel belirti ve bulgularını açıklar.\nEnfeksiyon hastalıklarının genel belirti ve bulgularını açıklar.\nBulaşma yoluna göre enfeksiyon hastalıklarından korunma yollarını açıklar.\nBulaşma yoluna göre enfeksiyon hastalıklarından korunma yollarını açıklar.\nBireye yönelik koruyucu önlemleri açıklar.\nBireye yönelik koruyucu önlemleri açıklar."
         },
         {
           "theme": "Enfeksiyon Hastalıklarında Koruyucu Önlemler",
           "hours": "16",
-          "E": "Enfeksiyon Hastalıklarında Koruyucu Önlemler",
-          "D": "Enfeksiyon Hastalıklarında Koruyucu Önlemler"
+          "E": "Bireye Yönelik Koruyucu Önlemlerin Önemi ____________\nBağışıklama ______________________________________\nBağışıklama Çeşitleri _______________________________\nAşı ile Serum Arasındaki Farklar ______________________\nÇevreye Yönelik Koruyucu Önlemlerin Önemi ___________\nEnfeksiyon Kontrol Yönetmeliği ______________________",
+          "D": "Enfeksiyon Hastalıklarında Koruyucu Önlemler\nEnfeksiyon Hastalıklarında Koruyucu Önlemler\nEnfeksiyon Hastalıklarında Koruyucu Önlemler\nEnfeksiyon Hastalıklarında Koruyucu Önlemler\nEnfeksiyon Hastalıklarında Koruyucu Önlemler\nEnfeksiyon Hastalıklarında Koruyucu Önlemler",
+          "weights": "2,1,4,2,4,4"
         },
         {
           "theme": "Enfeksiyon Kontrolü",
@@ -107,8 +111,8 @@
         {
           "theme": "Hastalıklara Özel Beslenme",
           "hours": "24",
-          "E": "Gebe Ve Emziklilerde Beslenme\nBebek Ve Çocuklarda Beslenme\nYaşlılarda Beslenme",
-          "D": "Gebe ve emzikli beslenme ilkeleri doğrultusunda gebe ve emziklilerde beslenme ilkelerini ayırt eder.\nYeterli ve dengeli beslenmenin sağlıklı büyüme gelişmeye etkisinin farkında olarak bebek ve çocuklarda besleme ilkelerini ayırt eder.\nYaşlılıkta ortaya çıkan sağlık sorunlarının beslenme ile ilişkisinin bilincinde olarak yaşlılarda beslenme ilkelerini ayırt eder."
+          "E": "Gebe Ve Emziklilerde Beslenme – Gebelikte beslenmenin önemi – Gebe kadının enerji ve besin ögesi gereksinimleri\nGebe Ve Emziklilerde Beslenme – Gebelikte tüketilmesi zararlı maddeler – Emziklilik döneminde beslenmenin önemi\nGebe Ve Emziklilerde Beslenme – Anne sütünün salgılanmasını etkileyen faktörler – Emziren annenin beslenme ilkeleri\nBebek Ve Çocuklarda Beslenme – Süt çocukluğunda beslenmenin önemi – Ek besinlere başlarken dikkat edilecek kurallar\nOkul öncesi çocuklarda beslenmenin önemi – Okul öncesi çocukların günlük beslenme planını açıklar\nOkul öncesi dönem çocuklarda sık görülen beslenme sorunları – Okul çağı çocuklarında ve ergenlerde, beslenmeye bağlı\nYaşlılarda Beslenme – Yaşlılıkta beslenmenin önemi\nYaşlılarda Beslenme – Yaşlılıkta beslenmeyi etkileyen etmenler\nBesin ögelerinin yaşlılıktaki önemi ve alınması gereken miktarları – Yaşlılık döneminde enerji ihtiyacı",
+          "D": "Gebe ve emzikli beslenme ilkeleri doğrultusunda gebe ve emziklilerde beslenme ilkelerini ayırt eder.\nGebe ve emzikli beslenme ilkeleri doğrultusunda gebe ve emziklilerde beslenme ilkelerini ayırt eder.\nGebe ve emzikli beslenme ilkeleri doğrultusunda gebe ve emziklilerde beslenme ilkelerini ayırt eder.\nYeterli ve dengeli beslenmenin sağlıklı büyüme gelişmeye etkisinin farkında olarak bebek ve çocuklarda besleme ilkelerini ayırt eder.\nYeterli ve dengeli beslenmenin sağlıklı büyüme gelişmeye etkisinin farkında olarak bebek ve çocuklarda besleme ilkelerini ayırt eder.\nYeterli ve dengeli beslenmenin sağlıklı büyüme gelişmeye etkisinin farkında olarak bebek ve çocuklarda besleme ilkelerini ayırt eder.\nYaşlılıkta ortaya çıkan sağlık sorunlarının beslenme ile ilişkisinin bilincinde olarak yaşlılarda beslenme ilkelerini ayırt eder.\nYaşlılıkta ortaya çıkan sağlık sorunlarının beslenme ile ilişkisinin bilincinde olarak yaşlılarda beslenme ilkelerini ayırt eder.\nYaşlılıkta ortaya çıkan sağlık sorunlarının beslenme ile ilişkisinin bilincinde olarak yaşlılarda beslenme ilkelerini ayırt eder."
         },
         {
           "theme": "Özel Durumlarda Beslenme",
@@ -134,8 +138,8 @@
         {
           "theme": "İletişim Süreci",
           "hours": "10",
-          "E": "İletişim Öğeleri Ve Şekilleri\nİletişim Çeşitleri\nKişiler Arası İletişim Engelleri\nKişiler Arası İletişimde Beden Dili\nToplumsal Kurallar\nToplumsal Gruplar\nHasta İle İletişim",
-          "D": "İletişim öğeleri ve şekillerini ayırt eder.\nİletişimin amacı açıklanır.\nİletişimin öğeleri açıklanır.\nİletişim sürecinin işleyişi açıklanır.\nİçsel ( öz iletişim) iletişim açıklanır.\nKişiler arası iletişim açıklanır.\nGrup iletişimi açıklanır.\nKitle iletişimi açıklanır.\nÖrgütsel iletişimi açıklanır.\nİletişim çeşitlerini açıklar.\nİletişim çeşitler sıralanır.\nİletişim çeşitleri arasındaki farklar açıklanır.\nKişiler arası iletişim engellerini açıklar.\nKişiler arası iletişim engelleri sınıflandırılır.\nKişiler arası iletişimde engelleri aşma yolları açıklanır.\nKişiler arası iletişimde beden dilinin önemini açıklar.\nKendini doğru ifade etme açıklanır.\nDoğru algılama açıklanır.\nDoğru sorma açıklanır.\nBeden dilini etkin kullanma açıklanır.\nİnsan ilişkilerini düzenleyen toplumsal kuralları sıralayarak açıklar.\nGörgü kuralları açıklanır.\nGelenek ve görenekleri açıklanır.\nDini kuralları açıklanır.\nAhlak kuralları açıklanır.\nHukuk kuralları açıklanır.\nİnsan hakları açıklanır.\nİnsan haklarını düzenleyen toplumsal kurallar arasındaki farklılıklar açıklanır.\nToplumsal grupların özelliklerine göre etkin iletişim kurar.\nToplumsal grupların özelliklerine göre sağlıklı iletişim kurma açıklanır\nFarklı gruplar ile sağlıklı iletişim ilişkileri açıklanır.\nToplumun sağlık kurumları ile ilişkileri açıklanır.\nHasta ile etkili iletişim kurar.\nHasta ile iletişim engellerini aşmak için sağlık personelinin dikkat etmesi gereken noktaları sıralanır.\nHasta ile sağlık personeli iletişimindeki davranışları sıralanır.\nÇocuk hasta ile iletişim kurma yolları açıklanır.\nBazı özel durumu olan (öfke yaşayan hasta,"
+          "E": "İletişim Amacı 17 1\nİletişimin Ögeleri 17 ÖĞRENME\nİletişim Süreci ve İşleyişi\nİçsel (Öz) İletişim / Kişiler Arası İletişim\nGrup İletişimi\nKitle İletişimi\nÖrgütsel İletişim / Sözlü İletişim\nSözsüz İletişim\nYazılı İletişim\nSimgesel İletişim / İletişim Çeşitleri Arasındaki Farklar",
+          "D": "İletişim öğeleri ve şekillerini ayırt eder.\nİletişim sürecinin işleyişi açıklanır.\nKitle iletişimi açıklanır.\nİletişim çeşitleri arasındaki farklar açıklanır.\nKişiler arası iletişimde engelleri aşma yolları açıklanır.\nDoğru sorma açıklanır.\nGelenek ve görenekleri açıklanır.\nHukuk kuralları açıklanır.\nToplumsal grupların özelliklerine göre sağlıklı iletişim kurma açıklanır\nHasta ile iletişim engellerini aşmak için sağlık personelinin dikkat etmesi gereken noktaları sıralanır."
         },
         {
           "theme": "Kişilerarası İletişim",
@@ -146,26 +150,30 @@
         {
           "theme": "Toplumsal İletişim",
           "hours": "10",
-          "E": "Toplumsal İletişim",
-          "D": "Toplumsal İletişim"
+          "E": "Toplumsal Kurallar – Görgü Kuralları\nToplumsal Kurallar – Din Kuralları\nToplumsal Kurallar – Ahlak Kuralları\nToplumsal Kurallar – Hukuk Kuralları\nToplumsal Kurallar – İnsan Haklarını Düzenleyen Kurallar ve Farklılıkları\nToplumsal Grupların Özelliklerine Göre Sağlıklı İletişim\nToplumsal Gruplar – Farklı Gruplarda Sağlıklı İletişim\nToplumsal Gruplar – Toplumun Sağlık Kurumları İle İlişkisi",
+          "D": "Toplumsal İletişim\nToplumsal İletişim\nToplumsal İletişim\nToplumsal İletişim\nToplumsal İletişim\nToplumsal İletişim\nToplumsal İletişim\nToplumsal İletişim",
+          "weights": "2,2,2,1,1,1,4,4"
         },
         {
           "theme": "Sağlıkta İletişim",
           "hours": "12",
-          "E": "Sağlıkta İletişim",
-          "D": "Sağlıkta İletişim"
+          "E": "Hasta ile İletişim\nHasta İle Sağlık Personeli İletişimindeki Davranışlar\nÇocuk Hasta İle İletişim Kurma Yolları\nÖzel Durumu Olan Hastalarla İletişim Kurma Yolları\nYaşlı Hasta İle İletişim Kurma Yolları\nÖzel Durumu Olan Hastaların Yakınları İle İletişim Kurma Yolları\nEngelli Bireylerle İletişim – Görme Yetersizliği Olan Bireyler İle İletişim Kurma Yolları\nEngelli Bireylerle İletişim – Konuşma Yetersizliği Olan Bireyler İle İletişim Kurma Yolları\nEngelli Bireylerle İletişim – İşitme Yetersizliği Olan Bireyler İle İletişim Kurma Yolları\nEngelli Bireylerle İletişim – Zihinsel Yetersizliği Olan Bireyler İle İletişim Kurma Yolları\nAfet Durumlarında İletişim Kurma Yolları\nSalgın Durumlarında İletişim Kurma Yolları",
+          "D": "Sağlıkta İletişim\nSağlıkta İletişim\nSağlıkta İletişim\nSağlıkta İletişim\nSağlıkta İletişim\nSağlıkta İletişim\nSağlıkta İletişim\nSağlıkta İletişim\nSağlıkta İletişim\nSağlıkta İletişim\nSağlıkta İletişim\nSağlıkta İletişim",
+          "weights": "1,1,1,2,3,3,3,1,1,3,2,2"
         },
         {
           "theme": "Yaşlı Hizmetleri",
           "hours": "16",
-          "E": "Yaşlı Hizmetleri",
-          "D": "Yaşlı Hizmetleri"
+          "E": "Yaşlıya Hizmet Veren Kurum ve Kuruluşların Görev, Yetki ve Sorumlulukları\nSosyal Hizmet\nSosyal Hizmet Veren Kurum ve Kuruluşlar\nYaşlı Hakları İle İlgili Mevzuat ve Önemi\nHasta Hakları İle İlgili Mevzuat\nYaşlılarla İlgili Ulusal ve Uluslararası Politika\nSağlıkla İlgili Ulusal ve Uluslararası Kuruluşlar",
+          "D": "Yaşlı Hizmetleri\nYaşlı Hizmetleri\nYaşlı Hizmetleri\nYaşlı Hizmetleri\nYaşlı Hizmetleri\nYaşlı Hizmetleri\nYaşlı Hizmetleri",
+          "weights": "6,1,7,2,3,2,2"
         },
         {
           "theme": "Etik Kavramlar Ve Mesleki Değerler",
           "hours": "14",
-          "E": "Etik Kavramlar Ve Mesleki Değerler",
-          "D": "Etik Kavramlar Ve Mesleki Değerler"
+          "E": "Etik Kavramları 126 Öğrenme – Tıp Etiği ve İlkeleri\nEtik Kurullar ve İşleyişi\nMesleki Etik ve Mesleki Değerler\nEtik Sorunlar\nEtik Kavramları 126 Öğrenme – İş Birliğinin Mesleğe Katkıları / Ekip Çalışmasının Önemi\nEtik Kavramları 126 Öğrenme – Ekip Çalışmasının Özellikleri\nEtik Kavramları 126 Öğrenme – Sağlık Ekibinin Amaçları\nSağlık Ekibi Üyeleri ve Görevleri\nHasta/Yaşlı Bakım Elemanının Görev ve Sorumlulukları\nYaşlı/Hasta Bakımı Mesleği İle İlgili Mevzuat\nYaşlı İhmal ve İstismarında Çözüm Yolları\nYaşlı Bakım Elemanlarının Genel Mesleki Sorunları",
+          "D": "Etik Kavramlar Ve Mesleki Değerler\nEtik Kavramlar Ve Mesleki Değerler\nEtik Kavramlar Ve Mesleki Değerler\nEtik Kavramlar Ve Mesleki Değerler\nEtik Kavramlar Ve Mesleki Değerler\nEtik Kavramlar Ve Mesleki Değerler\nEtik Kavramlar Ve Mesleki Değerler\nEtik Kavramlar Ve Mesleki Değerler\nEtik Kavramlar Ve Mesleki Değerler\nEtik Kavramlar Ve Mesleki Değerler\nEtik Kavramlar Ve Mesleki Değerler\nEtik Kavramlar Ve Mesleki Değerler",
+          "weights": "1,2,4,1,1,1,1,4,1,4,4,4"
         }
       ],
       "hash": "246aa166ab252e86a968413db1f1395ce973f602aa0613e290bc955c4f300a40",
@@ -252,44 +260,50 @@
         {
           "theme": "Yaşam Bulguları",
           "hours": "96",
-          "E": "Tansiyon Ölçme\nVücut Sıcaklığını Ölçme\nNabız Sayma",
-          "D": "İş sağlığı ve güvenliği tedbirlerini alarak tekniğine uygun tansiyon ölçer.\nKan basıncı kavramı açıklanır.\nKan basıncının nasıl oluştuğunu açıklanır.\nKan basıncı ölçüm yerleri sıralanır.\nKan basıncının, yaşam bulguları açısından önemi açıklanır.\nTansiyon aletleri çeşitleri ve özellikleri açıklanır.\nTansiyon aletinin özelliğine göre, tekniğine uygun olarak tansiyon ölçme işlemi açıklanır.\nTansiyon ölçme işleminden önce hastanın fiziki durumuna göre 10 dakikalık dinlenmesinin sağlanması üzerinde önemle durulur.\nÖlçüm sırasındaki hata unsurlarını ortadan kaldırmak adına ölçüm aletinin kalibrasyonunun test edilmesinin sıklıkla yapılması üzerinde önemle durulur.\nKan basıncı ölçüm işleminde dikkat edilmesi gereken noktaları sıralanır.\nİş sağlığı ve güvenliği tedbirlerini alarak tekniğine uygun vücut sıcaklığını ölçer.\nVücut ısısı kavramı, oluşumu, düzenlenmesi açıklanır.\nVücut sıcaklığı sınıflandırılması açıklanır.\nVücut ısısı ölçüm araçlarının çeşitleri ve özellikleri açıklanır.\nVücut ısısı referans değerlerinin ölçüm yapılan bölgeye göre değiştiği ve ön değerlendirmede bu durumun dikkate alınması üzerinde önemle durulur.\nVücut ısısı ölçüm araçlarının özelliklerine göre, tekniğine uygun olarak vücut ısını ölçme işlemi açıklanır.\nVücut sıcaklığı ölçüm işleminde dikkat edilecek noktaları sıralanır.\nİş sağlığı ve güvenliği tedbirlerini alarak tekniğine uygun nabız sayar.\nNabız kavramı açıklanır.\nNabzın değerlendirilmesi açıklanır.\nNabız alınacak bölgeleri ve nabız almanın önemi açıklanır.\nİşlem basamaklarına uygun olarak nabız sayma işlemi açıklanır.\nYapılan nabız sayma işleminde sonucun hatalı çıkmaması için dikkat edilmesi gerekenler açıklanır."
+          "E": "Vücut Sıcaklığının Oluşumu ve Düzenlenmesi\nVücut Sıcaklığının Sınıflandırılması\nVücut Sıcaklığı Ölçüm Araçları ve Özellikleri\nÖlçüm Yapılan Bölgeye Göre Vücut Sıcaklık Referans Değerleri\nVücut Sıcaklığı Ölçümünde Dikkat Edilecek Noktalar",
+          "D": "İş sağlığı ve güvenliği tedbirlerini alarak tekniğine uygun tansiyon ölçer.\nKan basıncının, yaşam bulguları açısından önemi açıklanır.\nKan basıncı ölçüm işleminde dikkat edilmesi gereken noktaları sıralanır.\nVücut ısısı ölçüm araçlarının çeşitleri ve özellikleri açıklanır.\nNabız kavramı açıklanır.",
+          "weights": "2,2,1,3,3"
         },
         {
           "theme": "Hasta/ Yaşlının Transferi",
           "hours": "84",
-          "E": "Sıcak ve Soğuk Basit Uygulamalar\nOksijen verme\nEvde Bakım Hizmetleri",
-          "D": "Sağlık personeli denetiminde önerilen sıcak ve soğuk basit uygulamayı yapar.\nVücut sıcaklığı mekanizması açıklanır.\nYaş (ıslak) ve kuru uygulamaların avantaj ve dezavantajları sıralanır.\nSıcak ve soğuk uygulamalarda risk faktörleri sıralanır.\nSıcak basit uygulamalar açıklanır.\nSıcak uygulamaların amaçları, sıcak uygulama yapılması gereken durumlar ve sıcak uygulamanın sakıncalı olduğu durumlar sıralanır.\nKuru sıcak uygulama işleminde kullanılacak malzemeler ve kullanım şekilleri açıklanır.\nYaş sıcak uygulama işleminde kullanılacak malzemeler ve kullanım şekilleri açıklanır.\nSoğuk basit uygulamalar açıklanır.\nSoğuk uygulamaların amaçları, soğuk uygulama yapılması gereken durumlar ve soğuk uygulamanın sakıncalı olduğu durumlar sıralanır.\nKuru soğuk uygulama işleminde kullanılacak malzemeler ve kullanım şekilleri açıklanır.\nYaş soğuk uygulama işleminde kullanılacak malzemeler ve kullanım şekilleri açıklanır.\nSağlık personeli denetiminde oksijen verir.\nOksijen tedavisinin amacı açıklanır.\nOksijen tedavisi gereken durumlar açıklanır.\nOksijen vermede kullanılan malzemeler ve özellikleri açıklanır.\nOksijen tedavisi uygularken dikkat edilecek noktalar sıralanır.\nUygulama esnasında hijyen kurallarına özen gösterilmesi üzerinde durulur.\nEvde bakım hizmetlerini yürütür.\nEvde bakım hizmetlerinin sınıflandırılması açıklanır.\nEvde Hasta/Yaşlı bakımı ile ilgili kavramları açıklanır.\nEvde bakımın önemi ve faydaları açıklanır.\nEvde bakımın kapsamı açıklanır.\nTürkiye’de evde sağlık hizmeti veren kuruluşlar açıklanır.\nEvde sağlık hizmeti alabilecek gruplar açıklanır.\nEve bakım hizmeti verilemeyecek"
+          "E": "Vücut Mekaniği İlkeleri\nHasta/Yaşlıda Vücut Mekaniğini Koruma İlkeleri\nVücut Mekaniğinin Doğru Kullanımı\nVücut Mekaniğinin Doğru Kullanılmadığı Durumlarda Görülen Bozukluklar\nVücut Mekaniği – Hasta/Yaşlıda Fiziksiksel Aktivitenin Önemi",
+          "D": "Sağlık personeli denetiminde önerilen sıcak ve soğuk basit uygulamayı yapar.\nSıcak uygulamaların amaçları, sıcak uygulama yapılması gereken durumlar ve sıcak uygulamanın sakıncalı olduğu durumlar sıralanır.\nKuru soğuk uygulama işleminde kullanılacak malzemeler ve kullanım şekilleri açıklanır.\nOksijen vermede kullanılan malzemeler ve özellikleri açıklanır.\nEvde Hasta/Yaşlı bakımı ile ilgili kavramları açıklanır.",
+          "weights": "4,3,4,3,3"
         },
         {
           "theme": "Sıcak Soğuk Ve Oksijen Bakım Uygulamaları",
           "hours": "40",
-          "E": "Sıcak Soğuk Ve Oksijen Bakım Uygulamaları",
-          "D": "Sıcak Soğuk Ve Oksijen Bakım Uygulamaları"
+          "E": "Yaş (Islak) ve Kuru Uygulamalar\nSıcak ve Soğuk Uygulama Risk Faktörleri\nSıcak Uygulamalar\nSıcak Uygulama Yöntemleri",
+          "D": "Sıcak Soğuk Ve Oksijen Bakım Uygulamaları\nSıcak Soğuk Ve Oksijen Bakım Uygulamaları\nSıcak Soğuk Ve Oksijen Bakım Uygulamaları\nSıcak Soğuk Ve Oksijen Bakım Uygulamaları",
+          "weights": "1,1,2,2"
         },
         {
           "theme": "Evde Bakım Hizmetleri",
           "hours": "32",
-          "E": "Evde Bakım Hizmetleri",
-          "D": "Evde Bakım Hizmetleri"
+          "E": "Evde Bakım Hizmetlerinin Sınıflandırılması\nEvde Hasta/Yaşlı Bakımıyla İlgili Kavramlar\nEvde Bakımın Önemi ve Faydaları\nEvde Bakımın Kapsamı\nTürkiye’de Evde Sağlık Hizmeti Veren Kuruluşlar\nEvde Sağlık Hizmeti Alabilecek Gruplar\nEvde Bakım Hizmeti Verilemeyecek Durumlar ve Evde Bakım Hizmetinin\nEvde Hasta/Yaşlı Bakımı Konusunda Aileye Eğitim Verilmesinin Önemi\nKronik Hastalığı Olanlarda Evde Bakım\nYoğun Bakım Sonrası Evde Bakım İlkeleri\nDüzenli Uykunun Önemi\nUyku Sorunlarının Nedenleri ve Uyku Sorunlarına Yol Açan Durumlar",
+          "D": "Evde Bakım Hizmetleri\nEvde Bakım Hizmetleri\nEvde Bakım Hizmetleri\nEvde Bakım Hizmetleri\nEvde Bakım Hizmetleri\nEvde Bakım Hizmetleri\nEvde Bakım Hizmetleri\nEvde Bakım Hizmetleri\nEvde Bakım Hizmetleri\nEvde Bakım Hizmetleri\nEvde Bakım Hizmetleri\nEvde Bakım Hizmetleri"
         },
         {
           "theme": "Rehabilitasyon Hizmetleri",
           "hours": "32",
-          "E": "Rehabilitasyon Hizmetleri",
-          "D": "Rehabilitasyon Hizmetleri"
+          "E": "Yaşlanma\nDünyada ve Türkiyede Yaşlı Nüfus Oranı / Rehabilitasyon Ekibi\nRehabilitasyon Hizmet Türleri / Sosyal Rehabilitasyon\nYaşlı Bireyin Geriatrik Değerlendirilmesi\nTürkiye’de Yaşlı Bakım Hizmetleri / Yaşlı Bireyin Kurum Psikolojisi\nYaşlı Bireyler İçin Sosyal Rehabilitasyon Etkinlikleri\nYaşlılıkta Fizyolojik Değişiklikler ve Bunların Sistemlere Etkisi\nFiziksel Egzersiz Türleri\nSedanter Yaşlıya Yaklaşım\nFiziksel Egzersiz Programının Temel Özellikleri\nFiziksel Egzersiz Programının Planlanmasındaki Temel Unsurlar\nHasta/Yaşlının Egzersiz Programında Dikkat Etmesi Gereken Noktalar",
+          "D": "Rehabilitasyon Hizmetleri\nRehabilitasyon Hizmetleri\nRehabilitasyon Hizmetleri\nRehabilitasyon Hizmetleri\nRehabilitasyon Hizmetleri\nRehabilitasyon Hizmetleri\nRehabilitasyon Hizmetleri\nRehabilitasyon Hizmetleri\nRehabilitasyon Hizmetleri\nRehabilitasyon Hizmetleri\nRehabilitasyon Hizmetleri\nRehabilitasyon Hizmetleri",
+          "weights": "2,7,2,4,2,5,2,7,3,3,3,3"
         },
         {
           "theme": "Aktivite Ve Uğraş Terapisi",
           "hours": "44",
-          "E": "Aktivite Ve Uğraş Terapisi",
-          "D": "Aktivite Ve Uğraş Terapisi"
+          "E": "El Becerileri Aktiviteleri\nGünlük Yaşam Aktivitelerinin Temel Prensipleri\nFiziksel Aktivitelerin Olumlu Etkileri\nBiyomekanik Yaklaşımlar\nZihinsel Aktivitelerin Temel Prensipleri\nZihinsel Aktivitelerin Olumlu Etkileri\nBellek İdmanları (Eğitimleri)\nHasta/Yaşlıya Uygulanabilecek Zihinsel Aktiviteler\nZihinsel Aktiviteyi Artırıcı Çeşitli Müdahale Yöntemleri",
+          "D": "Aktivite Ve Uğraş Terapisi\nAktivite Ve Uğraş Terapisi\nAktivite Ve Uğraş Terapisi\nAktivite Ve Uğraş Terapisi\nAktivite Ve Uğraş Terapisi\nAktivite Ve Uğraş Terapisi\nAktivite Ve Uğraş Terapisi\nAktivite Ve Uğraş Terapisi\nAktivite Ve Uğraş Terapisi",
+          "weights": "4,11,11,3,2,1,3,7,7"
         },
         {
           "theme": "Terminal Dönem Ve Sonrası İşlemler",
           "hours": "32",
-          "E": "Terminal Dönem Ve Sonrası İşlemler",
-          "D": "Terminal Dönem Ve Sonrası İşlemler"
+          "E": "Terminal Dönemde Görülen Sorunlar ve Hasta Bakımı\nTerminal Dönemdeki Hastanın Kişisel Bakımı\nPalyatif Bakım\nTerminal Dönemdeki Hastanın Tepkileri\nTerminal Dönemdeki Hasta ve Yakınlarına Yaklaşım\nÖlümü Yaklaşan Hastada Ölüm Belirtileri\nÖlüm Sonrası Yapılması Gereken İşlemler",
+          "D": "Terminal Dönem Ve Sonrası İşlemler\nTerminal Dönem Ve Sonrası İşlemler\nTerminal Dönem Ve Sonrası İşlemler\nTerminal Dönem Ve Sonrası İşlemler\nTerminal Dönem Ve Sonrası İşlemler\nTerminal Dönem Ve Sonrası İşlemler\nTerminal Dönem Ve Sonrası İşlemler",
+          "weights": "9,9,2,2,5,1,1"
         }
       ],
       "hash": "289ea50dadef3ebef2bf7e88ed56cced80223e57c167af1967c89c6b47808395",
@@ -712,8 +726,8 @@
         {
           "theme": "Genel Sağlık Terimleri",
           "hours": "24",
-          "E": "Kazalara İlişkin Terimler\nAcil Durumlara ilişkin Terimler",
-          "D": "Tekniğine uygun kazalara ilişkin temel terimleri İngilizce olarak kullanır\nTekniğine uygun acil durumlara ilişkin temel terimleri İngilizce olarak kullanır."
+          "E": "Kazalara İlişkin Terimler – Kazalara ilişkin temel kelime ve terimler seçilir\nKazalara İlişkin Terimler – Kazalara ilişkin temel kelime ve terimler cümle içerisinde uygun şekilde\nAcil Durumlara ilişkin Terimler – Acil durumlara ilişkin temel kelime ve terimler seçilir\nAcil Durumlara ilişkin Terimler – Acil durumlara ilişkin temel kelime ve terimler cümle içerisinde uygun şekilde",
+          "D": "Tekniğine uygun kazalara ilişkin temel terimleri İngilizce olarak kullanır\nTekniğine uygun kazalara ilişkin temel terimleri İngilizce olarak kullanır\nTekniğine uygun acil durumlara ilişkin temel terimleri İngilizce olarak kullanır.\nTekniğine uygun acil durumlara ilişkin temel terimleri İngilizce olarak kullanır."
         },
         {
           "theme": "Vücut Sistemleri Ve Tıp Uygulamalarına İlişkin Terimler",
@@ -878,8 +892,8 @@
         {
           "theme": "Termal Sağlık Uygulamaları",
           "hours": "36",
-          "E": "Termal Sağlık Uygulamaları\nTermal Sular\nDünyada Termal Sağlık Uygulamaları\nTürkiye’de Termal Sağlık Uygulamaları\nİnternal Balneoterapi Uygulamaları",
-          "D": "Termal sağlık uygulamalarını sınıflandırır.\nTermal suları etkilerini sıralar.\nDünyadaki termal sağlık uygulamalarının gelişimini açıklar.\nTürkiye’deki termal sağlık uygulamalarının gelişimini açıklar.\nİnternal balneoterapi uygulamalarını açıklar."
+          "E": "Termal Sağlık Uygulamaları – Termal uygulamaların sağlık alanında kullanım nedenleri\nTermal Sağlık Uygulamaları – Termal uygulamaların kullanım alanları\nTermal Sular – Termal suların özelliklerini\nTermal Sular – Termal suların sistemlere etkisini\nDünyadaki termal sağlık uygulamalarının gelişimi\nDünyada termal sağlık uygulamalarında önemli merkezler ve uygulamaları\nTürkiye’deki termal sağlık uygulamalarının gelişimi\nTürkiye’deki termal sağlık uygulamalarında önemli merkezler ve uygulamaları\nBalneoterapi uygulamalarında kullanılan araç-gereçlerin ve ortamın – Mineralli suların içme kürleri ile ilgili sağlık\nMineralli suların içme kürlerinde hijyen kurallarına uyarak sağlık – İnhalasyon uygulamalarında hijyen kurallarına uy",
+          "D": "Termal sağlık uygulamalarını sınıflandırır.\nTermal sağlık uygulamalarını sınıflandırır.\nTermal suları etkilerini sıralar.\nTermal suları etkilerini sıralar.\nDünyadaki termal sağlık uygulamalarının gelişimini açıklar.\nDünyadaki termal sağlık uygulamalarının gelişimini açıklar.\nTürkiye’deki termal sağlık uygulamalarının gelişimini açıklar.\nTürkiye’deki termal sağlık uygulamalarının gelişimini açıklar.\nİnternal balneoterapi uygulamalarını açıklar.\nİnternal balneoterapi uygulamalarını açıklar."
         },
         {
           "theme": "Dünyada Ve Türkiye’de Termal Sağlık Uygulamaları",
@@ -988,8 +1002,8 @@
         {
           "theme": "Yaşam Alanlarını Düzenleme",
           "hours": "60",
-          "E": "Çalışma Alanında Bireysel İş Sağlığı Ve Güvenliği\nHasta/Yaşlının Fiziksel Yaşam Alanını Düzenleme\nHasta Yatağı Yapma",
-          "D": "Çalışma alanında bireysel iş sağlığı ve güvenliğini sağlar.\nHasta/yaşlının fiziksel yaşam alanını düzenler.\nYatak yapma tekniğine göre hasta yatağı yapar."
+          "E": "Çalışma güvenliği\nÇalışma ortamında güvenlik tedbirleri\nEl yıkama çeşitleri ve kişisel koruyucu ekipman kullanımı\nMobbing kavramını açıklayarak, etkilerinin\nFiziksel yaşam alanı\nFiziksel yaşam alanının düzenlenmesinin önemi\nHasta/Yaşlının engeline uygun fiziksel yaşam alanı düzenlenmesi temel ilkeleri\nHasta Yatağı Yapma – İşlem sırasında kullanılacak yatak takımlarının özellikleri\nHasta Yatağı Yapma – Hasta/Yaşlı açısından yatak yapılmasının önemi – Yapılış şekline göre yatak yapma çeşitleri\nİçinde Hasta/Yaşlı olmayan(boş) yatak yapma işlem basamakları – Uygulama öncesi ve sonrası elleri yıkanması sağlatılı\nİçinde hasta/yaşlı olmayan(boş) yatak yapma işlemi uygulatılır – İşlem esnasında kirli ve kirli olması muhtemel takım\nYatak yapımı esnasında kendisinin de enfeksiyon durumları için güvenlik – Yatak yapma işlemi esnasında kontaminasyona",
+          "D": "Çalışma alanında bireysel iş sağlığı ve güvenliğini sağlar.\nÇalışma alanında bireysel iş sağlığı ve güvenliğini sağlar.\nÇalışma alanında bireysel iş sağlığı ve güvenliğini sağlar.\nÇalışma alanında bireysel iş sağlığı ve güvenliğini sağlar.\nHasta/yaşlının fiziksel yaşam alanını düzenler.\nHasta/yaşlının fiziksel yaşam alanını düzenler.\nHasta/yaşlının fiziksel yaşam alanını düzenler.\nYatak yapma tekniğine göre hasta yatağı yapar.\nYatak yapma tekniğine göre hasta yatağı yapar.\nYatak yapma tekniğine göre hasta yatağı yapar.\nYatak yapma tekniğine göre hasta yatağı yapar.\nYatak yapma tekniğine göre hasta yatağı yapar."
         },
         {
           "theme": "Kişisel Bakım İhtiyaçları",

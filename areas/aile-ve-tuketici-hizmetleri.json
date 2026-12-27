@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 1,
+  "version": 2,
   "area": "Aile ve Tüketici Hizmetleri",
   "courses": [
     {
@@ -29,8 +29,8 @@
         {
           "theme": "Yaşlılarda Beslenme",
           "hours": "56",
-          "E": "Yaşlı Bireylerin Beslenmesi\nYaşlı Bireylere Yönelik Menü Planlaması\nYaşlı Bireylere Yönelik",
-          "D": "Yaşlı bireylerin beslenme ilkelerini açıklar.\nYaşlılıkta ortaya çıkan değişikliklerin beslenme ile ilişkisi açıklanır."
+          "E": "0-2 Yaş Bebeklik Dönemi Beslenmede Kullanılabilecek\nErken Çocukluk Döneminde Sağlıklı Beslenme Alışkanlığı\nErken Çocukluk Dönemi Beslenmede Kullanılabilecek\nOkul Çağı Çocuklarının Beslenmesinde Karşılaşılan Güçlükler .71\nOkul Çağı Çocukluklarda Beslenmede Kullanılabilecek Örnek",
+          "D": "Yaşlı bireylerin beslenme ilkelerini açıklar.\nYaşlı bireylerin beslenme ilkelerini açıklar.\nYaşlı bireylerin beslenme ilkelerini açıklar.\nYaşlılıkta ortaya çıkan değişikliklerin beslenme ile ilişkisi açıklanır.\nYaşlılıkta ortaya çıkan değişikliklerin beslenme ile ilişkisi açıklanır."
         }
       ],
       "hash": "dc1c55fe7b6f77658c3ab4797b26144475e55294e8054bcbbd993234d04bdc50",
@@ -164,14 +164,16 @@
         {
           "theme": "Belge Akışı",
           "hours": "36",
-          "E": "Belge Çeşitleri\nGelen belge\nGiden belge",
-          "D": "Belge çeşitlerini sıralar.\nBelge ve belge çeşitleri açıklanır.\nGelen belge akış sistemi sürecini açıklar.\nZamanı etkili kullanma açıklanır.\nGelen evrak tarih verme ve numaralandırma süreci açıklanır.\nGelen evrakın dağıtım ve dolaşım süreci açıklanır.\nGelen evrak elle kayıt ve bilgisayarda kayıt yapma esasları açıklanır.\nGelen evrak kayıt defterinin kullanımı açıklanır.\nElektronik imza ve sertifika kullanımı açıklanır.\nGiden belge akış sistemi sürecini açıklar.\nGiden evrak işlem süreçleri açıklanır.\nGiden evrak tarihleme ve numaralandırma işlemleri açıklanır.\nGiden evrakın dağıtım ve dolaşım süreci açıklanır.\nGiden evrak elle kayıt ve bilgisayarda kayıt yapma esasları açıklanır.\nGiden evrak kayıt defterinin kullanımı açıklanır.\nElektronik imza ve sertifika işlemleri açıklanır."
+          "E": "Acele Belge\nGizli Belge\nÖnemli Belge\nDeğerli (Kıymetli) Belge / Normal Belge\nGelen Evrak Tarih Verme ve Numaralandırma\nGelen Evrak Dağıtım ve Dolaşım\nGelen Evrak Kayıt\nGelen Belge Kayıt Defterinin Kullanımı / Elektronik İmza\nGiden Evrak Tarih Verme ve Numaralandırma\nGiden Evrak Dağıtım ve Dolaşım\nGiden Belge Kayıt\nGiden Belge Kayıt Defterinin Kullanımı / Zarflama ve Paketleme",
+          "D": "Belge çeşitlerini sıralar.\nBelge ve belge çeşitleri açıklanır.\nGelen belge akış sistemi sürecini açıklar.\nGelen evrak tarih verme ve numaralandırma süreci açıklanır.\nGelen evrakın dağıtım ve dolaşım süreci açıklanır.\nGelen evrak elle kayıt ve bilgisayarda kayıt yapma esasları açıklanır.\nElektronik imza ve sertifika kullanımı açıklanır.\nGiden belge akış sistemi sürecini açıklar.\nGiden evrak işlem süreçleri açıklanır.\nGiden evrakın dağıtım ve dolaşım süreci açıklanır.\nGiden evrak elle kayıt ve bilgisayarda kayıt yapma esasları açıklanır.\nGiden evrak kayıt defterinin kullanımı açıklanır.",
+          "weights": "1,2,2,6,1,1,2,7,7,1,4,4"
         },
         {
           "theme": "Dosyalama Sistemi ve Arşivleme",
           "hours": "36",
-          "E": "Dosyalama Sistemleri\nArşivleme İşlemleri\nBelge Kayıt Sistemleri\nBelgeleri İmha İşlemleri",
-          "D": "İşletme prosedürüne göre dosyalama araçlarını kullanarak belgeleri dosyaya yerleştirir.\nDosya ve türleri açıklanır.\nDosyalama sistemlerinin amacı ve önemi açıklanır.\nDosyalama araçları açıklanır.\nDosyalama sisteminin özellikleri açıklanır.\nDosyalama sistemi türleri açıklanır.\nDosyalama sistemi seçim ilkeleri açıklanır.\nDosyalama sürecinin planlanması sağlanır.\nBelgelerin sınıflandırılması ve sıralanması yaptırılır.\nBelge kontrolü sağlanır.\nDosya açılması sağlanır.\nFihrist hazırlatılır.\nDosyanın kodlanması, ödünç verilmesi, izlenmesi, kontrol edilmesi ve saklanması işlemlerinin takip edilmesi sağlanır.\nKurum ve kuruluşlarda belge çeşitlerine göre arşivleme yapar.\nDosyaların arşivde saklanma koşulları ve yasal süreleri açıklanır."
+          "E": "Dosyalama Araçları / Dosyalama Sisteminin Amacı ve Önemi\nDosyalama Sisteminin Özellikleri / Dosyalama Türleri\nDosyalama Sistemi Seçim İlkeleri\nDosyalama – Belgelerin Sınıflandırılması ve Sıralanması\nDosyalama – Dosya Açılması / Fihrist Hazırlama\nDosyalama – Dosyanın Kodlanması / Dosyanın Ödünç Verilmesi\nBelgelerin Arşiv İşlemleri – Dosyaların Arşivde Saklanma Koşulları\nArşiv İşlev ve Türleri / Fihrist Oluşturma\nArşiv Sistemleri / Arşiv Belge Sayısı ve Kayıt Numarası\nGeleneksel Arşiv Kayıt Sistemi / Elektronik Arşiv Kayıt Sistemi\nBelgelerin İmha İşlemleri – Arşivlerde Ayıklama ve İmha Süreci\nArşiv Malzemesinin Saklanma Süresi",
+          "D": "İşletme prosedürüne göre dosyalama araçlarını kullanarak belgeleri dosyaya yerleştirir.\nDosya ve türleri açıklanır.\nDosyalama sistemlerinin amacı ve önemi açıklanır.\nDosyalama araçları açıklanır.\nDosyalama sistemi türleri açıklanır.\nDosyalama sistemi seçim ilkeleri açıklanır.\nDosyalama sürecinin planlanması sağlanır.\nBelgelerin sınıflandırılması ve sıralanması yaptırılır.\nDosya açılması sağlanır.\nFihrist hazırlatılır.\nDosyanın kodlanması, ödünç verilmesi, izlenmesi, kontrol edilmesi ve saklanması işlemlerinin takip edilmesi sağlanır.\nKurum ve kuruluşlarda belge çeşitlerine göre arşivleme yapar.",
+          "weights": "8,12,12,1,2,5,9,12,3,6,1,1"
         }
       ],
       "hash": "03847fe0ef2157e2437e14fc0cef688c7c155c08124d28a9477624fc57a08af4",
@@ -230,20 +232,21 @@
         {
           "theme": "Uyuşturucu ve Uyarıcı Maddelerden Korunma",
           "hours": "26",
-          "E": "Uyuşturucu ve Uyarıcı Madde Bağımlılığı\nUyuşturucu ve Uyarıcı Maddeleri Bağımlılık Sebepleri\nUyuşturucu ve Uyarıcı Maddelerin Sosyolojik, Fizyolojik ve Psikolojik Etkileri\nUyuşturucu ve Uyarıcı Maddelerden Korunma Yolları\nTürkiye’de Uyuşturucu Sorunu ve Mücadele Politikaları",
-          "D": "Uyuşturucu ve uyarıcı madde bağımlılığını açıklar.\nUyuşturucu ve uyarı maddeler açıklanır.\nUyuşturucu ve uyarıcı maddeleri bağımlılık sebeplerini sınıflandırır.\nUyuşturucu ve uyarıcı maddeler sınıflandırılır.\nUyuşturucu ve uyarıcı maddelerinin zararları açıklanır.\nUyuşturucu ve uyarıcı madde bağımlılık sebepleri açıklanır."
+          "E": "Uyuşturucu ve Uyarıcı Madde Bağımlılığı\nUyuşturucu ve Uyarıcı Maddelerin Bağımlılık Sebepleri\nUyuşturucu ve Uyarıcı Maddelerin\nUyuşturucudan ve Uyarıcı Maddelerden Korunma Yolları\nTürkiye’de Uyuşturucu Sorunu ve Uyuşturuyla",
+          "D": "Uyuşturucu ve uyarıcı madde bağımlılığını açıklar.\nUyuşturucu ve uyarı maddeler açıklanır.\nUyuşturucu ve uyarıcı maddeleri bağımlılık sebeplerini sınıflandırır.\nUyuşturucu ve uyarıcı maddeler sınıflandırılır.\nUyuşturucu ve uyarıcı maddelerinin zararları açıklanır."
         },
         {
           "theme": "Tütün ve Sigara Bağımlılığından Korunma",
           "hours": "24",
-          "E": "Tütün ve Sigara Bağımlılığı\nTütün ve Sigaranın Sosyolojik, Fizyolojik ve Psikolojik Etkileri\nTütün ve Sigara Bağımlılığına Karşı Alınabilecek Önlemler Korunma Yolları\nTütün ve Sigaranın Sebep Olduğu Sağlık Sorunları\nTürkiye’de Tütün ve Sigara Mücadele Politikaları",
-          "D": "Tütün ve sigara bağımlılığının etkilerini açıklar.\nTütün ve sigaraya başlama nedenleri açıklanır.\nTütün ve sigaranın sosyolojik, fizyolojik ve psikolojik etkilerini analiz eder.\nTütün ve sigara bağımlılığına karşı alınabilecek önlemleri tartışır.\nTütün ve sigara bağımlılığına karşı alınabilecek bireysel ve toplumsal önlemler tartışılır.\nTütün ve sigaranın sebep olduğu sağlık sorunlarını irdeler.\nTütün ve sigaranın neden olduğu hastalıklar incelenir.\nTürkiye de tütün ve sigaraya bağımlılığına karşı yürütülen çalışmaları araştırır.\nTütün ve sigara bağımlılığıyla"
+          "E": "Tütün ve Sigara Bağımlılığı\nTütün ve Sigaranın Sosyolojik, Fizyolojik ve Psikolojik Etkileri\nTütün ve Sigara Bağımlılığına Karşı Alınabilecek\nTütün ve Sigaranın Sebep Olduğu Sağlık Sorunları\nTürkiye’de Tütün ve Sigara ile Mücadele Politikaları",
+          "D": "Tütün ve sigara bağımlılığının etkilerini açıklar.\nTütün ve sigaraya başlama nedenleri açıklanır.\nTütün ve sigara bağımlılığına karşı alınabilecek önlemleri tartışır.\nTütün ve sigaranın sebep olduğu sağlık sorunlarını irdeler.\nTürkiye de tütün ve sigaraya bağımlılığına karşı yürütülen çalışmaları araştırır."
         },
         {
           "theme": "Alkol Bağımlılığından Korunma",
           "hours": "22",
-          "E": "Alkol Bağımlılığı\nAlkol Bağımlılığına Karşı Alınabilecek Önemler\nAlkolün Neden Olduğu Sağlık Sorunları\nTürkiye’de Alkol Bağımlılığına Karşı Yürütülen Çalışmalar",
-          "D": "Alkol bağımlılığının etkilerini açıklar.\nAlkolizm tanımlanır.\nAlkolizmin nedenleri açıklanır.\nAlkol bağımlılığına karşı alınabilecek önlemleri tartışır.\nBireysel önlemler irdelenir.\nAilesel düzeyde önlemler tartışılır.\nToplumsal önlemler tartışılır.\nAlkolün neden olduğu sağlık sorunlarını irdeler.\nAlkolün neden olduğu sorunları incelenir.\nTürkiye de alkol bağımlılığına karşı yürütülen çalışmaları araştırır.\nAlkol bağımlılığıyla mücadele veren kurum ve kuruluşlar incelenir.\nKurum ve kuruluşlarca alınabilecek önlemler tartışılır."
+          "E": "Alkol Bağımlılığı\nAlkol Bağımlılığına Karşı Alınabilecek Önlemler\nAlkolün Neden Olduğu Sağlık Sorunları\nTürkiye’de Alkol Bağımlılığına Karşı Yürütülen Çalışmalar",
+          "D": "Alkol bağımlılığının etkilerini açıklar.\nAlkol bağımlılığına karşı alınabilecek önlemleri tartışır.\nToplumsal önlemler tartışılır.\nTürkiye de alkol bağımlılığına karşı yürütülen çalışmaları araştırır.",
+          "weights": "7,8,7,7"
         }
       ],
       "hash": "aba8f61d087e4afd6dd2043bd6a5594188ec995515b92abad1a9b8dc037e9975",
@@ -263,8 +266,8 @@
         {
           "theme": "El iĢi Etkinlikleri",
           "hours": "116",
-          "E": "El İşi Etkinlikleri\nÖrgü Teknikleri\nBoyama Çeşitleri\nTakı Tasarımı\nBasit Dikiş Teknikleri\nElde İğne Çalışması\nOya Çalışması\nKeçe Çalışması\nGeri Dönüşüm Çalışmaları",
-          "D": "El iĢi etkinliklerinin çeĢitleri ve önemini açıklar.\nÖrgü tekniklerini uygular.\nTekniğine ve çeĢidine göre boya uygulaması yapar.\nTakı tasarımını teknikleri ve çeĢitlerini açıklayarak yapar.\nBasit dikiĢ tekniklerini uygular.\nElde iğne teknikleri çalıĢmaları yapar.\nOya tekniğini (Ġğne oyası, Firkete oyası, Tığ oyası, Mekik oyası) uygular.\nKeçe ile dekoratif ürünler yapar.\nGeri dönüĢüm çalıĢmaları yapar."
+          "E": "El İşi Etkinlikleri – El işi etkinlik çeşitleri\nEl İşi Etkinlikleri – El işi yapmanın yararları\nEl İşi Etkinlikleri – El işi etkinliklerinin yürütüldüğü kurum ve kuruluşlar\nEl işi etkinliğinin çocuklar, gençler, yaşlı ve engelli bireyler açısından – El işi etkinlik çeşitlerinin örnekleri\nÖrgü Teknikleri\nBoyama Çeşitleri\nTakı Tasarımı\nBasit Dikiş Teknikleri\nElde İğne Çalışması\nOya Çalışması\nKeçe Çalışması\nGeri Dönüşüm Çalışmaları",
+          "D": "El iĢi etkinliklerinin çeĢitleri ve önemini açıklar.\nEl iĢi etkinliklerinin çeĢitleri ve önemini açıklar.\nEl iĢi etkinliklerinin çeĢitleri ve önemini açıklar.\nEl iĢi etkinliklerinin çeĢitleri ve önemini açıklar.\nÖrgü tekniklerini uygular.\nTekniğine ve çeĢidine göre boya uygulaması yapar.\nTakı tasarımını teknikleri ve çeĢitlerini açıklayarak yapar.\nBasit dikiĢ tekniklerini uygular.\nElde iğne teknikleri çalıĢmaları yapar.\nOya tekniğini (Ġğne oyası, Firkete oyası, Tığ oyası, Mekik oyası) uygular.\nKeçe ile dekoratif ürünler yapar.\nGeri dönüĢüm çalıĢmaları yapar."
         },
         {
           "theme": "Sanatsal ve Kültürel Etkinlikler",
@@ -275,8 +278,8 @@
         {
           "theme": "Sportif Etkinlikler",
           "hours": "86",
-          "E": "Spor\nSpor Yapmanın Önemi\nSportif Etkinliklerin Yürütüldüğü Kurum Ve Kuruluşlar\nSportif Etkinlik Türleri ve Planlaması",
-          "D": "Spor kavramını açıklar.\nSpor yapmanın birey açısından önemini açıklar.\nSportif etkinliklerin yürütüldüğü kurum ve kuruluĢları açıklar.\nSportif etkinlik türlerine (Tırmanma, Bisiklete binme, YürüyüĢ, Tenis, Okçuluk, Atletizm, Squash, Orientring, Binicilik, Kayak, Futbol, Voleybol, Hentbol, Basketbol) ve özelliklerine uygun etkinlik planlar."
+          "E": "Spor\nSpor Yapmanın Önemi\nSportif Etkinliklerin Yürütüldüğü Kurum Ve Kuruluşlar\nSportif etkinliklerin türleri – Bisiklete binerken çalışan kas sistemleri\nBisiklete binmenin sosyal ve psikolojik açıdan yararları – Doğa yürüyüşü etkinliği örneklerle\nTenis kavramı ve çeşitleri – Okçuluğun geçmişten günümüze kadarki değişim süreci\nAtletizm çeşitleri – Orientring sportif etkinlik süreci ve ekipmanları\nBinicilik sportif faaliyeti – Güvenli bir kayak süreci için dikkat edilmesi gereken noktalar ve gerekli\nBölgesel düzeyde kayak merkezleri – Bölgesel düzeyde faaliyet gösteren futbol merkezlerinde",
+          "D": "Spor kavramını açıklar.\nSpor yapmanın birey açısından önemini açıklar.\nSportif etkinliklerin yürütüldüğü kurum ve kuruluĢları açıklar.\nSportif etkinlik türlerine (Tırmanma, Bisiklete binme, YürüyüĢ, Tenis, Okçuluk, Atletizm, Squash, Orientring, Binicilik, Kayak, Futbol, Voleybol, Hentbol, Basketbol) ve özelliklerine uygun etkinlik planlar.\nSportif etkinlik türlerine (Tırmanma, Bisiklete binme, YürüyüĢ, Tenis, Okçuluk, Atletizm, Squash, Orientring, Binicilik, Kayak, Futbol, Voleybol, Hentbol, Basketbol) ve özelliklerine uygun etkinlik planlar.\nSportif etkinlik türlerine (Tırmanma, Bisiklete binme, YürüyüĢ, Tenis, Okçuluk, Atletizm, Squash, Orientring, Binicilik, Kayak, Futbol, Voleybol, Hentbol, Basketbol) ve özelliklerine uygun etkinlik planlar.\nSportif etkinlik türlerine (Tırmanma, Bisiklete binme, YürüyüĢ, Tenis, Okçuluk, Atletizm, Squash, Orientring, Binicilik, Kayak, Futbol, Voleybol, Hentbol, Basketbol) ve özelliklerine uygun etkinlik planlar.\nSportif etkinlik türlerine (Tırmanma, Bisiklete binme, YürüyüĢ, Tenis, Okçuluk, Atletizm, Squash, Orientring, Binicilik, Kayak, Futbol, Voleybol, Hentbol, Basketbol) ve özelliklerine uygun etkinlik planlar.\nSportif etkinlik türlerine (Tırmanma, Bisiklete binme, YürüyüĢ, Tenis, Okçuluk, Atletizm, Squash, Orientring, Binicilik, Kayak, Futbol, Voleybol, Hentbol, Basketbol) ve özelliklerine uygun etkinlik planlar."
         }
       ],
       "hash": "3307869522ec42a8c77240d0d506691c6e5672e41cdef7875507ce2ce85aab1d",
@@ -296,26 +299,27 @@
         {
           "theme": "Ambalaj Malzemeleri",
           "hours": "56",
-          "E": "Ambalaj Malzemeleri ve Kullanım Alanları\nAmbalaj ve Tüketici Davranışı\nAmbalajın Fonksiyonları\nAmbalaj Malzemeleri",
-          "D": "Ambalajın tanımını ve kullanım alanlarını açıklar.\nTüketicinin satın alma davranıĢı ve ambalaj iliĢkisini kurar.\nAmbalajın temel fonksiyonlarına uygun olarak ambalaj malzemelerini seçer.\nAmbalaj türlerine uygun olarak çeĢitli ambalaj malzemelerini seçer."
+          "E": "Ambalajın önemi\nAmbalajın tarihçesi\nGıda, kimya, giyim, tekstil, deri, elektrik-elektronik araç ve diğer\nTürkiye’de ambalaj sektörü\nAmbalaj ve Tüketici Davranışı\nAmbalajın Fonksiyonları – Ambalajın yararları\nAmbalajın Fonksiyonları – Koruma, satış, iletişim, kolaylık ve bilgi verme fonksiyonları\nAmbalaj Malzemeleri – Birincil ambalaj (İç ambalaj )açıklanır\nAmbalaj Malzemeleri – İç ambalajın tutundurma ve koruma görevleri\nAmbalaj Malzemeleri – İkincil ambalaj (Dış ambalaj)\nAmbalaj Malzemeleri – Üçüncül ambalaj (Nakliye ambalajı)\nTahta (Ahşap), kâğıt, karton, cam, teneke, plastik, alüminyum ve diğer – Biyoplastikler ve oxo bozunur plastikler kav",
+          "D": "Ambalajın tanımını ve kullanım alanlarını açıklar.\nAmbalajın tanımını ve kullanım alanlarını açıklar.\nAmbalajın tanımını ve kullanım alanlarını açıklar.\nAmbalajın tanımını ve kullanım alanlarını açıklar.\nTüketicinin satın alma davranıĢı ve ambalaj iliĢkisini kurar.\nAmbalajın temel fonksiyonlarına uygun olarak ambalaj malzemelerini seçer.\nAmbalajın temel fonksiyonlarına uygun olarak ambalaj malzemelerini seçer.\nAmbalaj türlerine uygun olarak çeĢitli ambalaj malzemelerini seçer.\nAmbalaj türlerine uygun olarak çeĢitli ambalaj malzemelerini seçer.\nAmbalaj türlerine uygun olarak çeĢitli ambalaj malzemelerini seçer.\nAmbalaj türlerine uygun olarak çeĢitli ambalaj malzemelerini seçer.\nAmbalaj türlerine uygun olarak çeĢitli ambalaj malzemelerini seçer."
         },
         {
           "theme": "Ambalajlama",
           "hours": "84",
-          "E": "Ambalajlamada Genel İlkeler\nAmbalajda Görsellik Ve Maliyet\nAmbalaj İşaretleri\nAmbalaj Tasarım Uygulamaları",
-          "D": "Ambalajlamada genel ilkeleri açıklar.\nAmbalajlamada görselliği ve maliyeti açıklar.\nAmbalaj üzerindeki iĢaretlerini ve anlamlarını açıklar."
+          "E": "Ambalajlamada Görselliğin Önemi\nAmbalajda Görsel Unsurlar\nAmbalajlamada Maliyeti Oluşturan Unsurlar\nAmbalaj Seçimindeki Kriterler\nAmbalaj Tasarımında Dikkat Edilecek Kurallar\nAmbalaj Uygulamaları",
+          "D": "Ambalajlamada genel ilkeleri açıklar.\nAmbalajlamada genel ilkeleri açıklar.\nAmbalajlamada görselliği ve maliyeti açıklar.\nAmbalajlamada görselliği ve maliyeti açıklar.\nAmbalaj üzerindeki iĢaretlerini ve anlamlarını açıklar.\nAmbalaj üzerindeki iĢaretlerini ve anlamlarını açıklar.",
+          "weights": "1,3,8,1,1,1"
         },
         {
           "theme": "Ambalaj ve Çevre",
           "hours": "28",
-          "E": "Ambalaj Standartlarıyla İlgili Kuruluşlar\nAtıkları Değerlendirme\nAmbalajda Geri Dönüşüm ve Sürdürülebilirlik",
-          "D": "Ambalaj standartlarıyla ilgili kuruluĢları açıklar.\nAtıkları değerlendirme Ģekillerini açıklar.\nAmbalajlamada geri dönüĢümü ve sürdürülebilirliği açıklar."
+          "E": "Ambalajlama standartlarıyla ilgili kuruluşlar\nAmbalajlamaya ilişkin ulusal ve uluslararası ilkeleri\nAtıkları Değerlendirme – Yeniden kullanım, geri dönüşüm, enerji geri kazanımı ve kompost (organik\nAtıkları Değerlendirme – Ambalaj atıklarının kontrolü yönetmeliği\nGeri dönüşüm kavramları\nKâğıt, karton, kompozit, plastik, metal vb. ambalaj malzemelerinin geri",
+          "D": "Ambalaj standartlarıyla ilgili kuruluĢları açıklar.\nAmbalaj standartlarıyla ilgili kuruluĢları açıklar.\nAtıkları değerlendirme Ģekillerini açıklar.\nAtıkları değerlendirme Ģekillerini açıklar.\nAmbalajlamada geri dönüĢümü ve sürdürülebilirliği açıklar.\nAmbalajlamada geri dönüĢümü ve sürdürülebilirliği açıklar."
         },
         {
           "theme": "Paketleme",
           "hours": "84",
-          "E": "Ürün Paketleme\nPaket Hazırlama\nÜrün Paketi Tasarımı",
-          "D": "Ürün paketlemenin önemini açıklar.\nÜrünün özelliğine uygun olarak paketleme yapar.\nÜrün çeĢidine göre paketi tasarımı yapar."
+          "E": "Ürün Paketleme – Endüstriyel ve özel paketleme çeşitleri\nÜrün Paketleme – Paketleme aşamaları\nÜrün Paketleme – İyi bir paketin özellikleri\nÜrün Paketleme – Ürün paketlemede kullanılan araç ve gereçleri\nPaket Hazırlama – Paket çeşitleri\nPaket Hazırlama – Elektronik paketleme açıklandıktan sonra elektronik paketleme yapılması\nPaket Hazırlama – Hediye paketleme yapılması sağlanır\nÜrün Paketi Tasarımı – Ürünün paket tasarımında dikkat edilmesi gereken noktalar\nÜrün Paketi Tasarımı – Ürün paket tasarı süreci (Paketleme katmanlarına karar verme, doğru",
+          "D": "Ürün paketlemenin önemini açıklar.\nÜrün paketlemenin önemini açıklar.\nÜrün paketlemenin önemini açıklar.\nÜrün paketlemenin önemini açıklar.\nÜrünün özelliğine uygun olarak paketleme yapar.\nÜrünün özelliğine uygun olarak paketleme yapar.\nÜrünün özelliğine uygun olarak paketleme yapar.\nÜrün çeĢidine göre paketi tasarımı yapar.\nÜrün çeĢidine göre paketi tasarımı yapar."
         }
       ],
       "hash": "c78b2404563f12d141165ce195abcd9278dbfe4c1614fbec13e224e4bd7c5ae9",
@@ -326,6 +330,73 @@
       "revision": 1,
       "book": "/upload/dersmateryali/pdf/ATÖLYE UYGULAMALARI (TÜKETİCİ HİZMETLERİ) 11 (Aile ve Tüketici Hizmetleri).pdf",
       "bookDate": "14.09.2026"
+    },
+    {
+      "name": "Seçmeli_ATIKLAR 11-12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/aile.rar",
+      "units": [
+        {
+          "theme": "Katı Atıklar",
+          "hours": "12",
+          "E": "Katı atıkların kaynakları, bileşenleri ve çeşitleri – Katı atıkların insan ve çevre sağlığına olumsuz etkileri örnekl\nKatı atıkların biriktirilmesinin, toplanmasının ve taşınmasının nasıl – Katı atıkların kontrolü yönetmeliği\nKatı Atıkların Bertarafı – Berataraf – Katı atık bertaraf tesislerinin yer seçiminde dikkat edilmesi gereken unsurlar\nKatı Atıkların Bertarafı – Katı atık bertaraf yöntemleri – Katı atık yönetimi ve entegre atık yönetimi",
+          "D": "Katı atıkları açıklar.\nKatı atıkları açıklar.\nKatı atıkları yasal uygulamalara uygun Ģekilde toplama ve yok etme yöntemlerini açıklar.\nKatı atıkları yasal uygulamalara uygun Ģekilde toplama ve yok etme yöntemlerini açıklar."
+        },
+        {
+          "theme": "Organik Atıklar",
+          "hours": "12",
+          "E": "Organik Atıklar ve Çevre – Organik atıklar, Organik atık çeşitleri\nOrganik atıkların çevreye bırakılmasının çevre ve toplum sağlığına etkileri – Organik atıkların gübreye dönüşümü\nBiyogaz oluşumu, Biyogaz üretiminde kullanılan materyaller\nBiyogaz üretimini etkileyen faktörler – Biyoreaktörler ve biyogazın kullanım amaçları",
+          "D": "Organik atıkların gübreye dönüĢümünü açıklar.\nOrganik atıkların gübreye dönüĢümünü açıklar.\nOrganik atıklardan biyogaz oluĢumu sürecini açıklar.\nOrganik atıklardan biyogaz oluĢumu sürecini açıklar."
+        },
+        {
+          "theme": "Tıbbi Atıklar",
+          "hours": "12",
+          "E": "Tıbbi Atıklar – Tıbbi atıklar, Tıbbi atıkların kaynakları\nTıbbi Atıklar – Tıbbi atık çeşitleri – Tıbbi atık yönetmeli\nTıbbi Atıkların Bertarafı",
+          "D": "Tıbbi atıkları açıklar.\nTıbbi atıkları açıklar.\nTıbbi atıkların bertarafını açıklar."
+        },
+        {
+          "theme": "Atık Piller/Aküler",
+          "hours": "12",
+          "E": "Atık piller, Atık pillerin özellikleri\nAtık pillerin toplası ve taşınma yöntemleri – Atık pillerin toplanması ile ilgili olan kurum ve kuruluşlar\nAkülerin Toplanması – Atık akümülatörleri ayrıştırma ve taşıma yöntemleri – Geçici depo ve depo alanlarının özellikleri\nAkülerin Toplanması – Atık akü taşıma araçlarının özellikleri – Yükümlülükleri olan kurum ve kuruluşlar",
+          "D": "Atık pillerin özelliklerini ve toplanmasını açıklar.\nAtık pillerin özelliklerini ve toplanmasını açıklar.\nAkülerin toplanmasının önemini açıklar.\nAkülerin toplanmasının önemini açıklar."
+        },
+        {
+          "theme": "Atık Yağlar",
+          "hours": "12",
+          "E": "Bitkisel Atık Yağlar – Bitkisel atık yağlar, Bitkisel atık yağ oluşum süreci\nBitkisel atık yağların çevresel etkileri ve alınabilecek önlemler – Bitkisel atık yağların kontrolü yönetmeliği\nMadeni Atık Yağlar – Madeni atıkların tanımı, Madeni atıkların özellikleri\nMadeni Atık Yağlar – Madeni atık yağların geri kazanımı – Madeni atık yağların kontrolü yönetmeliği",
+          "D": "Bitkisel atık yağların toplama iĢlemlerini açıklar.\nBitkisel atık yağların toplama iĢlemlerini açıklar.\nMadeni atık yağların toplama iĢlemlerini açıklar.\nMadeni atık yağların toplama iĢlemlerini açıklar."
+        },
+        {
+          "theme": "Arıtma Çamurları",
+          "hours": "12",
+          "E": "Arıtma Çamurlarının Toplanması – Arıtma çamurlarının tanımı, Çamur kaynakları\nArıtma Çamurlarının Toplanması – Arıtma çamurlarının genel özellikleri – Arıtma çamurlarının bertaraf etme yöntemleri\nArıtma çamurlarının kullanım alanları\nKompostlaştırma, Toprak kirliliğinin kontrolü yönetmeliği",
+          "D": "Arıtma çamurlarının toplanmasını açıklar.\nArıtma çamurlarının toplanmasını açıklar.\nArıtma çamurlarının geri dönüĢümünü sağlama iĢlem basamaklarını açıklar.\nArıtma çamurlarının geri dönüĢümünü sağlama iĢlem basamaklarını açıklar."
+        },
+        {
+          "theme": "Atık Lastikler",
+          "hours": "12",
+          "E": "Atık Lastiklerin Toplanması – Atık lastiklerin tanımı, Atık lastiklerin özellikleri\nAtık lastiklerin insan sağlığına ve çevre kirliliğine etkileri – Ömrünü tamamlanmış lastiklerin kontrolü yönetmeliği\nAtık Lastiklerin Geri Dönüşümü – Geri değerlendirme yöntemleri\nAtık Lastiklerin Geri Dönüşümü – Piroliz yöntemi, Piroliz lastik geri dönüşüm tesisinin özellikleri",
+          "D": "Atık lastiklerin toplanmasını açıklar.\nAtık lastiklerin toplanmasını açıklar.\nAtık lastiklerin geri dönüĢümünü sağlama iĢlem basamaklarını açıklar.\nAtık lastiklerin geri dönüĢümünü sağlama iĢlem basamaklarını açıklar."
+        },
+        {
+          "theme": "Atık Sular",
+          "hours": "12",
+          "E": "Atık suların fiziksel, kimyasal ve biyolojik özellikleri – Evsel nitelikli atık suların arıtma yöntemleri\nEvsel nitelikli atık suların arıtılma yöntemleri ve esasları – Arıtılmış su dezenfeksiyon işlemleri\nEndüstriyel nitelikli atık suların özellikleri\nEndüstriyel nitelikli atık su oluşturan tesislerin özellikleri – Endüstriyel nitelikli atık suların arıtılma amaçları",
+          "D": "Evsel nitelikli atık suların fiziksel, kimyasal ve biyolojik özelliklerini açıklar.\nEvsel nitelikli atık suların fiziksel, kimyasal ve biyolojik özelliklerini açıklar.\nEndüstriyel nitelikli atık suların arıtılma yöntemlerini açıklar.\nEndüstriyel nitelikli atık suların arıtılma yöntemlerini açıklar."
+        },
+        {
+          "theme": "Diğer Atıklar",
+          "hours": "12",
+          "E": "Hurda Otomobillerin Toplanması\nCRT ve Elektronik Ürünlerin Toplanması\nAtık Flüoresanların Toplanması",
+          "D": "Hurda otomobilleri toplanmasını açıklar.\nCRT ve elektronik ürünlerin toplanmasını açıklar.\nAtık flüoresanların toplanmasını açıklar."
+        }
+      ],
+      "hash": "a536baf9cf0a2d6c09858f1ab5a008cd2e3fcd3f5fffab8e2ca16e227c06d237",
+      "formDate": "10.07.2025",
+      "grade": "11-12",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
     },
     {
       "name": "Seçmeli_AİLE EKONOMİSİ 11-12",
@@ -372,14 +443,14 @@
         {
           "theme": "Aile Kaynaklarını Kullanma",
           "hours": "18",
-          "E": "Ailenin İhtiyaçları\nAilenin Kaynakları",
-          "D": "Ailenin ihtiyaçlarını açıklar.\nAilenin sahip olduğu kaynakları açıklar."
+          "E": "Ailenin İhtiyaçları – Ailenin tanımı ve önemi\nAilenin İhtiyaçları – Ailenin ihtiyaçlarının özellikleri\nAilenin İhtiyaçları – İhtiyaçların çeşitleri, İhtiyaca etki eden faktörler\nAilenin Kaynakları – Bireysel kaynaklar (para, zaman ve enerji, bilgi, beceri)\nAilenin Kaynakları – Teknolojik kaynaklar (araç-gereç, materyaller)\nAilenin Kaynakları – Toplumsal kaynaklar (kütüphane, sergi, konferans, gösteri)",
+          "D": "Ailenin ihtiyaçlarını açıklar.\nAilenin ihtiyaçlarını açıklar.\nAilenin ihtiyaçlarını açıklar.\nAilenin sahip olduğu kaynakları açıklar.\nAilenin sahip olduğu kaynakları açıklar.\nAilenin sahip olduğu kaynakları açıklar."
         },
         {
           "theme": "Bütçe Hazırlama",
           "hours": "18",
-          "E": "Bütçe Hazırlama\nBütçe Uygulama Sonuçları",
-          "D": "Bütçe hazırlamayı açıklar.\nBütçe uygulama sonuçlarını açıklar."
+          "E": "Bütçe Hazırlama – Bütçenin tanımı ve önemi\nBütçe Hazırlama – Bütçenin çeşitleri, Bütçe hazırlamanın yararları\nBütçe planlama aşamaları (ekonomik amaçların belirlenmesi, tahmini gelir – Örnek bütçe hazırlanması sağlanır\nBütçe Uygulama Sonuçları – Açık bütçe, Açık bütçenin nedenleri\nBütçe Uygulama Sonuçları – Alınabilecek önlemler, Artırım\nBütçe Uygulama Sonuçları – Artırımın nedenleri – Bütçede denklik",
+          "D": "Bütçe hazırlamayı açıklar.\nBütçe hazırlamayı açıklar.\nBütçe hazırlamayı açıklar.\nBütçe uygulama sonuçlarını açıklar.\nBütçe uygulama sonuçlarını açıklar.\nBütçe uygulama sonuçlarını açıklar."
         },
         {
           "theme": "Ailede AlıĢveriĢ",
@@ -389,73 +460,6 @@
         }
       ],
       "hash": "e55f852b50352545c983552aef257aa16258dca05956ce8aa93f68d9b5eb71f4",
-      "formDate": "10.07.2025",
-      "grade": "11-12",
-      "schoolType": "MTAL",
-      "year": "2026-2027",
-      "revision": 1
-    },
-    {
-      "name": "Seçmeli_ATIKLAR 11-12",
-      "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf10/aile.rar",
-      "units": [
-        {
-          "theme": "Katı Atıklar",
-          "hours": "12",
-          "E": "Katı Atıklar\nKatı Atıkların Bertarafı",
-          "D": "Katı atıkları açıklar.\nKatı atıkları yasal uygulamalara uygun Ģekilde toplama ve yok etme yöntemlerini açıklar."
-        },
-        {
-          "theme": "Organik Atıklar",
-          "hours": "12",
-          "E": "Organik Atıklar ve Çevre\nOrganik Atıklardan Biyogaz Oluşumu",
-          "D": "Organik atıkların gübreye dönüĢümünü açıklar.\nOrganik atıklardan biyogaz oluĢumu sürecini açıklar."
-        },
-        {
-          "theme": "Tıbbi Atıklar",
-          "hours": "12",
-          "E": "Tıbbi Atıklar\nTıbbi Atıkların Bertarafı",
-          "D": "Tıbbi atıkları açıklar.\nTıbbi atıkların bertarafını açıklar."
-        },
-        {
-          "theme": "Atık Piller/Aküler",
-          "hours": "12",
-          "E": "Atık Pillerin Özellikleri ve Toplanması\nAkülerin Toplanması",
-          "D": "Atık pillerin özelliklerini ve toplanmasını açıklar.\nAkülerin toplanmasının önemini açıklar."
-        },
-        {
-          "theme": "Atık Yağlar",
-          "hours": "12",
-          "E": "Bitkisel Atık Yağlar\nMadeni Atık Yağlar",
-          "D": "Bitkisel atık yağların toplama iĢlemlerini açıklar.\nMadeni atık yağların toplama iĢlemlerini açıklar."
-        },
-        {
-          "theme": "Arıtma Çamurları",
-          "hours": "12",
-          "E": "Arıtma Çamurlarının Toplanması\nArıtma Çamurlarının Geri Dönüşümü",
-          "D": "Arıtma çamurlarının toplanmasını açıklar.\nArıtma çamurlarının geri dönüĢümünü sağlama iĢlem basamaklarını açıklar."
-        },
-        {
-          "theme": "Atık Lastikler",
-          "hours": "12",
-          "E": "Atık Lastiklerin Toplanması\nAtık Lastiklerin Geri Dönüşümü",
-          "D": "Atık lastiklerin toplanmasını açıklar.\nAtık lastiklerin geri dönüĢümünü sağlama iĢlem basamaklarını açıklar."
-        },
-        {
-          "theme": "Atık Sular",
-          "hours": "12",
-          "E": "Evsel Atık Suların Özellikleri\nEndüstriyel Atık Suların Arıtılma Töntemleri",
-          "D": "Evsel nitelikli atık suların fiziksel, kimyasal ve biyolojik özelliklerini açıklar.\nEndüstriyel nitelikli atık suların arıtılma yöntemlerini açıklar."
-        },
-        {
-          "theme": "Diğer Atıklar",
-          "hours": "12",
-          "E": "Hurda Otomobillerin Toplanması\nCRT ve Elektronik Ürünlerin Toplanması\nAtık Flüoresanların Toplanması",
-          "D": "Hurda otomobilleri toplanmasını açıklar.\nCRT ve elektronik ürünlerin toplanmasını açıklar.\nAtık flüoresanların toplanmasını açıklar."
-        }
-      ],
-      "hash": "a536baf9cf0a2d6c09858f1ab5a008cd2e3fcd3f5fffab8e2ca16e227c06d237",
       "formDate": "10.07.2025",
       "grade": "11-12",
       "schoolType": "MTAL",
@@ -494,14 +498,14 @@
         {
           "theme": "Konut Temizliği",
           "hours": "12",
-          "E": "Temizlik\nKonut Alanlarının Temizliği ve Düzenlenmesi",
-          "D": "Temizlik programı hazırlar.\nĠĢ sağlığı ve güvenliği tedbirlerini alarak konut alanlarının temizliğini yapar."
+          "E": "Temizlik – Temizliğin sınıflandırılması (fiziksel, kimyasal, bakteriyolojik – Ortamın havalandırılması\nTemizlik – Süpürme ve toz alma işlemleri – Temizlik programı hazırlamanın önem\nYaşam alanlarının temizliği ve düzenlenmesi – Yatak odalarının temizliği ve düzenlenmesi\nMutfak temizliği ve düzenlenmesi – Evin diğer bölümlerinin (depolama alanları, hol, teras, balkon, antre",
+          "D": "Temizlik programı hazırlar.\nTemizlik programı hazırlar.\nĠĢ sağlığı ve güvenliği tedbirlerini alarak konut alanlarının temizliğini yapar.\nĠĢ sağlığı ve güvenliği tedbirlerini alarak konut alanlarının temizliğini yapar."
         },
         {
           "theme": "Leke Çıkarma",
           "hours": "12",
-          "E": "Leke Çıkarma\nLeke Çıkarma Uygulamaları",
-          "D": "Leke çıkarmanın önemini açıklar.\nLeke çıkarma uygulamalarını açıklar."
+          "E": "Leke Çıkarma – Lekelerin gruplandırılması, Leke çıkarma yöntemleri\nLeke Çıkarma – Leke çıkarmada dikkat edilecek ilkeler – Leke çıkarmada kullanılan araç ve gereçler\nLeke Çıkarma Uygulamaları – Kumaş üzerinde leke çıkarma uygulamaları – Cilt üzerinden leke çıkarma uygulamaları\nYer döşemeleri çeşidine göre leke çıkarma uygulamaları – Cam üzerinden leke çıkarma uygulamaları",
+          "D": "Leke çıkarmanın önemini açıklar.\nLeke çıkarmanın önemini açıklar.\nLeke çıkarma uygulamalarını açıklar.\nLeke çıkarma uygulamalarını açıklar."
         },
         {
           "theme": "Tekstil Lifleri",
@@ -512,8 +516,8 @@
         {
           "theme": "ÇamaĢır Yıkama",
           "hours": "12",
-          "E": "Çamaşır Yıkama\nÇamaşır Kurutma",
-          "D": "ĠĢ sağlığı ve güvenliği tedbirlerini alarak ev ve giyim eĢyalarını yıkar.\nĠĢ sağlığı ve güvenliği tedbirlerini alarak ev ve"
+          "E": "Çamaşır Yıkama – Çamaşır yıkamada kullanılan araç ve gereçler, Çamaşır yıkama aşamaları\nÇamaşır Yıkama – Çamaşırları elde ve makinede yıkama – Hatalı yıkama sonucu oluşabilecek bozulmalar\nÇamaşır Kurutma",
+          "D": "ĠĢ sağlığı ve güvenliği tedbirlerini alarak ev ve giyim eĢyalarını yıkar.\nĠĢ sağlığı ve güvenliği tedbirlerini alarak ev ve giyim eĢyalarını yıkar.\nĠĢ sağlığı ve güvenliği tedbirlerini alarak ev ve"
         },
         {
           "theme": "Ütü Yapma",
@@ -543,8 +547,8 @@
         {
           "theme": "Cam Ambalaj",
           "hours": "18",
-          "E": "Cam Ambalaj\nCam Ambalajın Geri Dönüşümü ve Geri Kazanımı\nCam Ambalajın Geri Dönüşümünü Sağlama",
-          "D": "Cam ambalajın özelliklerini ayırt eder.\nCam ambalajın geri dönüĢümünü ve geri kazanımını açıklar.\nĠĢ sağlığı ve güvenliği tedbirlerine mevzuata ve tekniğine uygun olarak cam ambalajın geri dönüĢümü sağlar."
+          "E": "Cam Ambalaj – Camın tanımı ve özellikleri\nCam Ambalaj – Cam ambalaj tipleri, Geri kazanılmayan cam ve mamulleri\nCamın toplanması ve ayrıştırılması\nCam ambalajın geri dönüşümü ve geri kazanım avantajları – Cam ambalaj geri dönüşüm ve geri kazanım döngüsü\nCam ambalajların geri dönüşümle ilgili mevzuat\nTürkiye’de cam ambalaj geri dönüşümü ve geri kazanımı – Mevzuata ve tekniğine göre cam ambalajın geri dönüşümü sağlanır",
+          "D": "Cam ambalajın özelliklerini ayırt eder.\nCam ambalajın özelliklerini ayırt eder.\nCam ambalajın geri dönüĢümünü ve geri kazanımını açıklar.\nCam ambalajın geri dönüĢümünü ve geri kazanımını açıklar.\nĠĢ sağlığı ve güvenliği tedbirlerine mevzuata ve tekniğine uygun olarak cam ambalajın geri dönüĢümü sağlar.\nĠĢ sağlığı ve güvenliği tedbirlerine mevzuata ve tekniğine uygun olarak cam ambalajın geri dönüĢümü sağlar."
         },
         {
           "theme": "Kâğıt Ambalaj",
@@ -566,74 +570,6 @@
         }
       ],
       "hash": "a487b2a074fd4dc80367943aec8f9a9f1f6c2179c7fed075ea08adbfaa35ee10",
-      "formDate": "10.07.2025",
-      "grade": "11-12",
-      "schoolType": "MTAL",
-      "year": "2026-2027",
-      "revision": 1
-    },
-    {
-      "name": "Seçmeli_İLETİŞİMDE ETKİLİ DRAMA 11-12",
-      "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf10/aile.rar",
-      "units": [
-        {
-          "theme": "Yaratıcı Drama",
-          "hours": "57",
-          "E": "Drama\nYaratıcı Drama\nYaratıcı Drama Aşamaları\nYaratıcı Dramada Kullanılan Yöntem ve Teknikler\nDramada Kullanılabilecek Araç ve Gereçleri Hazırlama\nYaratıcı Drama Uygulamaları",
-          "D": "Drama ile ilgili kavramları açıklar.\nDrama ile ilgili kavramlar açıklanır.\nDrama ile oyun arasındaki ilişki açıklanır.\nDrama ile tiyatro arasındaki ilişki açıklanır.\nDrama çeşitleri açıklanır.\nYaratıcı dramayı açıklar.\nYaratıcı dramayla ilgili kavramlar açıklanır.\nYaratıcı dramanın kullanım alanları ve önemi açıklanır.\nEğitimde yaratıcı drama kullanmanın önemi ve etkisi açıklanır.\nYaratıcı dramanın öğeleri (lider, katılımcılar, ortam, malzeme) açıklanır.\nYaratıcı drama aşamalarını açıklar.\nIsınma ve hazırlık aşaması açıklanır.\nCanlandırma aşaması açıklanır.\nDeğerlendirme ve tartışma aşaması açıklanır.\nYaratıcı drama yöntem ve teknikleri açıklar.\nDoğaçlama tekniği açıklanır.\nRol oynama açıklanır.\nRol değiştirme açıklanır.\nEş zamanlı doğaçlama açıklanır.\nSıcak sandalye açıklanır.\nBilinç koridoru açıklanır.\nDonuk imge açıklanır.\nDuvardaki rol açıklanır.\nUzman görüşü açıklanır.\nPandomim (sözsüz oyun) açıklanır.\nDramada kullanılabilecek araç gereçleri hazırlar.\nDramada kullanılan araç gereçleri hazırlar.\nRitim araçları (marakas, tef, zil, ritim sopası, davul, kanstanyet, pipetlerle mızıka yapımı, atık materyallerle çeşitli ritim araçları) hazırlatılır.\nKostüm ve maske hazırlatılır.\nKukla hazırlatılır.\nVerilen senaryoya uygun olarak yaratıcı dramayı uygular."
-        },
-        {
-          "theme": "Yaratıcı Drama İle Öfke Kontrolü",
-          "hours": "17",
-          "E": "Öfke Çeşitleri ve Nedenleri\nÖfke Kontrolü",
-          "D": "Öfke çeşitleri ve nedenlerini açıklar.\nÖfke ve öfke yönetimiyle ilgili kavramlar açıklanır.\nÖfkenin nedenleri açıklanır.\nÖfkenin belirtileri açıklanır.\nÖfke çeşitleri açıklanır.\nYaratıcı dramayı kullanarak öfke kontrolüne yönelik örnek durumlar oluşturur.\nÖfke kontrolü stratejileri açıklanır.\nÖfke kontrolü gelişim dönemlerine göre açıklanır.\nÖfke kontrolü çevresel faktörler açıklanır.\nÖfke kontrolü sağlanmasında yaratıcı drama etkinlikleri uygulatılır."
-        },
-        {
-          "theme": "Yaratıcı Drama ve Stres Yönetimi",
-          "hours": "17",
-          "E": "Stres\nStresle Başa Çıkma Yolları\nStres Kaynaklarına Göre Yaratıcı Drama Uygulamaları",
-          "D": "Stres ile ilgili kavramları açıklar.\nStres, stres yönetimi kavramları açıklanır.\nBireysel, örgütsel ve çevresel stres kaynakları açıklanır.\nStresle başa çıkma yollarını açıklar.\nStres oluşumu açıklanır.\nFiziksel, psikolojik ve davranışsal stres belirtileri açıklanır.\nVerilen stres kaynaklarına uygun yaratıcı drama uygulamaları yapar.\nStresle baş etmede yaratıcı drama etkinlikleri uygulatılır."
-        },
-        {
-          "theme": "Yaratıcı Drama ve Zaman Yönetimi",
-          "hours": "17",
-          "E": "Zaman ve Zaman Yönetimi\nZamanı Planlama ve Zaman Yönetiminde Yaratıcı Drama Uygulamaları",
-          "D": "Zaman ve zaman yönetimi ile ilgili kavramları açıklar.\nZaman ve zaman yönetimi kavramları açıklanır.\nZaman çeşitleri açıklanır.\nZamanı planlama ve zamanı yönetmede yaratıcı dramayı kullanır.\nZaman yönetimi süreci açıklanır.\nZamanı planlamanın bireye kazandırdıkları açıklanır.\nZaman planının uygulanmasını aksatan engeller açıklanır.\nZaman yönetimi teknikleri açıklanır.\nZaman yönetiminde yaratıcı drama etkinlikleri uygulatılır."
-        }
-      ],
-      "hash": "7dcb56f8063edfabf4d3652a9c430a3aa13d6c7ead413625bb315d1d1d2aa207",
-      "formDate": "10.07.2025",
-      "grade": "11-12",
-      "schoolType": "MTAL",
-      "year": "2026-2027",
-      "revision": 1
-    },
-    {
-      "name": "Seçmeli_İŞ HAYATINDA İLETİŞİM 11-12",
-      "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf10/aile.rar",
-      "units": [
-        {
-          "theme": "ĠletiĢimin Temelleri",
-          "hours": "24",
-          "E": "İletişim Kavramı ve Temel Öğeleri\nİletişim Engelleri\nEtkin Dinleme (Anla- Yansıt)\nSen Dili-Ben Dili\nOlumlu İfadeler",
-          "D": "ĠletiĢim kavramını ve temel öğelerini açıklar.\nĠletiĢim sürecini sekteye uğratan durum ve davranıĢları açıklar.\nĠletiĢimde dinlemenin önemini ve etkin bir dinlemenin nasıl yapılabileceğini açıklar.\nSen dili kullanımının sonuçlarını, ben dili kullanarak kendini ifade etmenin önemini ve ben dili kullanım esaslarını açıklar.\nTalepleri “olumlu” ifadelerle nasıl daha etkili bir biçimde dile getirebileceğini açıklar."
-        },
-        {
-          "theme": "ÇatıĢma Yönetimi",
-          "hours": "24",
-          "E": "Çatışma ve Rekabet\nÇatışma Süreci\nÇatışma Nedenleri\nÇatışma Türleri\nÇatışma Yönetim Stratejileri",
-          "D": "ÇatıĢma kavramını ve rekabeti açıklar.\nÇatıĢma sürecinin öğelerini açıklar.\nÇatıĢmanın nedenlerini açıklar.\nÇatıĢma türlerini açıklar.\nÇatıĢmaları yöntem ve stratejilerini açıklar."
-        },
-        {
-          "theme": "ĠĢ Ortamında",
-          "hours": "24",
-          "E": "İzlenim (İmaj) Yönetimi\nAst, Üst ve Diğer Kişililerle İletişim Kurma\nSınır Koyma\nİş Ortamında Eleştiri\nİkna\nİş Yerinde Yıldırma (Mobbing)",
-          "D": "ĠĢ ortamında olumlu izlenimin önemini ve nasıl geliĢtirilebileceğini açıklar.\nAst, üst ve diğer kiĢilerle iletiĢim kurulurken dikkat edilmesi gereken konuları açıklar."
-        }
-      ],
-      "hash": "289449a77d942060c491dc29047e5dd6da4d5b85989efd39b2fc70b612727120",
       "formDate": "10.07.2025",
       "grade": "11-12",
       "schoolType": "MTAL",
@@ -709,8 +645,8 @@
         {
           "theme": "Örgütsel Davranış",
           "hours": "36",
-          "E": "Örgüt Kavramı\nÖrgüt Kültürü ve Örgütsel Çatışma\nÖrgütsel Stres Kaynakları ve Çatışmalar Çözüm Yolları\nÖrgütsel Öğrenme, Vatandaşlık ve Adalet",
-          "D": "Örgütle ilgili kavramsal tanımları yapar.\nÖrgüt kültürünü ve örgütsel çatışmayı açıklar.\nÖrgütsel stres kaynaklarını ve çatışmalara çözüm yollarını değerlendirir.\nÖrgütsel öğrenme, vatandaşlık ve adalet kavramlarını değerlendirir."
+          "E": "Örgüt Kavramı – Örgüt\nÖrgüt Kavramı – Örgütsel davranış bilimi, ilgi alanı ve amacı\nÖrgüt Kavramı – Birey ve örgütlerin ekonomiden, iş gücü yapısından ve teknolojik\nÖrgüt kültürü ve örgütsel çatışma kavramları\nÖrgütlerde çatışma türleri\nÖrgütlerde çatışma alanları – Örgütlerde çatışmanın ortaya çıkış nedenleri\nStres kavramının tanımı ve kapsamı – Örgütsel stresin nedenleri ve stres belirtileri\nStresle başa çıkma yöntemleri – Örgütlerde çatışmanın yararları ve sakıncaları\nÖrgütsel çatışmanın nedenleri – Çatışmalara çözüm yolları\nÖrgütsel Öğrenme, Vatandaşlık ve Adalet",
+          "D": "Örgütle ilgili kavramsal tanımları yapar.\nÖrgütle ilgili kavramsal tanımları yapar.\nÖrgütle ilgili kavramsal tanımları yapar.\nÖrgüt kültürünü ve örgütsel çatışmayı açıklar.\nÖrgüt kültürünü ve örgütsel çatışmayı açıklar.\nÖrgüt kültürünü ve örgütsel çatışmayı açıklar.\nÖrgütsel stres kaynaklarını ve çatışmalara çözüm yollarını değerlendirir.\nÖrgütsel stres kaynaklarını ve çatışmalara çözüm yollarını değerlendirir.\nÖrgütsel stres kaynaklarını ve çatışmalara çözüm yollarını değerlendirir.\nÖrgütsel öğrenme, vatandaşlık ve adalet kavramlarını değerlendirir."
         }
       ],
       "hash": "2285c05a705a0857fb582daf58acc571c5afd2e345a7fdaa95d4e85c580b1859",
@@ -926,14 +862,14 @@
         {
           "theme": "YaĢam Dönemleri",
           "hours": "45",
-          "E": "Gelişimin Temel Kavramları ve Yaşlılık Dönemi İle İlişkisi\nYaşlılık ve Yaşam Dönemleri\nYaşlılık Psikolojisi",
-          "D": "GeliĢimin temel kavramlarını açıklayıp yaĢlılık dönemi ile iliĢki kurar.\nYaĢlılıkla ilgili kavramları ve yaĢam dönemlerini açıklar.\nYaĢlılıkta fiziksel, biliĢsel, psikososyal (kiĢilik, sosyal) geliĢimi tartıĢır."
+          "E": "Gelişimin temel kavramları\nYaşam boyu gelişim ilkeleri\nYaşlılık ve Yaşam Dönemleri – Yaşlılık ve yaşlanma süreci ile ilgili kavramlar\nYaşlılık ve Yaşam Dönemleri – Yaşlılık tipleri ve yaşam dönemleri\nYaşlılık ve Yaşam Dönemleri – Yaşlanmayı açıklayan kuramlar\nYaşlılık Psikolojisi",
+          "D": "GeliĢimin temel kavramlarını açıklayıp yaĢlılık dönemi ile iliĢki kurar.\nGeliĢimin temel kavramlarını açıklayıp yaĢlılık dönemi ile iliĢki kurar.\nYaĢlılıkla ilgili kavramları ve yaĢam dönemlerini açıklar.\nYaĢlılıkla ilgili kavramları ve yaĢam dönemlerini açıklar.\nYaĢlılıkla ilgili kavramları ve yaĢam dönemlerini açıklar.\nYaĢlılıkta fiziksel, biliĢsel, psikososyal (kiĢilik, sosyal) geliĢimi tartıĢır."
         },
         {
           "theme": "YaĢlı Bireylerde Stres Yönetimi",
           "hours": "63",
-          "E": "Stres ve Stresle Başa Çıkma Yolları\nYaşlı Bireylerde Psikolojik İhtiyaçlar\nYaşlı Bireylerde Stres, Öfke, Kaygı, Tükenmişlik ve Başa Çıkma Yolları\nYaşlı Bireylerde Serbest Zaman Etkinliklerinin Düzenlenmesi",
-          "D": "Stres kavramını ve stresle baĢa çıkma yollarını açıklar.\nYaĢlı bireylerin psikolojik ihtiyaçlarını etkileyen faktörleri açıklar.\nYaĢlı bireylerde stres, öfke, kaygı, tükenmiĢlik kavramlarını tanımlayıp stres, öfke, kaygı, tükenmiĢlik ile baĢa çıkma yolarını değerlendirir.\nYaĢlı bireylerin uyum sorunlarının aĢılmasında serbest zaman etkinliklerini planlar."
+          "E": "Stres\nStresin olumsuz etkileri\nStresle başa çıkmada etkili olmayan yöntemler\nStresle başa çıkmada etkili yöntemler\nPsikolojik ihtiyaç kuramları\nYaşlı bireylerin psikolojik ihtiyaçları ve yaşlılık döneminde ailenin rolü\nStres, öfke, kaygı ve tükenmişlik kavramları\nYaşlı bireylerde stres kaynakları, stresi yaşlılar üzerindeki etkileri ve\nYaşlı bireylerde öfke ve kaygı yaratan nedenler\nYaşlı bireylerde öfke ve kaygıyla baş etme yolları\nYaşlı bireylerde tükenmişlik belirtileri, tükenmişlik yaratan durumlar ve\nYaşlı Bireylerde Serbest Zaman Etkinliklerinin Düzenlenmesi",
+          "D": "Stres kavramını ve stresle baĢa çıkma yollarını açıklar.\nStres kavramını ve stresle baĢa çıkma yollarını açıklar.\nStres kavramını ve stresle baĢa çıkma yollarını açıklar.\nStres kavramını ve stresle baĢa çıkma yollarını açıklar.\nYaĢlı bireylerin psikolojik ihtiyaçlarını etkileyen faktörleri açıklar.\nYaĢlı bireylerin psikolojik ihtiyaçlarını etkileyen faktörleri açıklar.\nYaĢlı bireylerde stres, öfke, kaygı, tükenmiĢlik kavramlarını tanımlayıp stres, öfke, kaygı, tükenmiĢlik ile baĢa çıkma yolarını değerlendirir.\nYaĢlı bireylerde stres, öfke, kaygı, tükenmiĢlik kavramlarını tanımlayıp stres, öfke, kaygı, tükenmiĢlik ile baĢa çıkma yolarını değerlendirir.\nYaĢlı bireylerde stres, öfke, kaygı, tükenmiĢlik kavramlarını tanımlayıp stres, öfke, kaygı, tükenmiĢlik ile baĢa çıkma yolarını değerlendirir.\nYaĢlı bireylerde stres, öfke, kaygı, tükenmiĢlik kavramlarını tanımlayıp stres, öfke, kaygı, tükenmiĢlik ile baĢa çıkma yolarını değerlendirir.\nYaĢlı bireylerde stres, öfke, kaygı, tükenmiĢlik kavramlarını tanımlayıp stres, öfke, kaygı, tükenmiĢlik ile baĢa çıkma yolarını değerlendirir.\nYaĢlı bireylerin uyum sorunlarının aĢılmasında serbest zaman etkinliklerini planlar."
         }
       ],
       "hash": "7b9f903bdd3769beea48dd01b3f54c3193ce241edb883c673ece31a3736eb62b",
@@ -963,8 +899,8 @@
         {
           "theme": "Besin Saklama",
           "hours": "20",
-          "E": "Besinleri İşleme\nBesinleri İşleme Yöntemleri",
-          "D": "Besinleri besin öğelerinin özelliğine göre işlemeye hazır hale getirir.\nBesin öğelerinin özelliklerine göre besin işleme yöntemlerini uygulayarak besinleri saklar."
+          "E": "Besinleri İşleme – Besinlerin güvenliği ve kirlenmesi\nBesinleri İşleme – Besinleri (süt ve süt ürünleri, et çeşitleri, baklagiller ve tahıllar\nBesinleri İşleme – Besinlere katılan katkı maddelerinin yararları, riskleri ve çeşitleri\nBesinleri İşleme Yöntemleri – Besinleri işleyerek saklamanın önemi\nBesinleri İşleme Yöntemleri – Besinleri saklama yöntemleri (ısıl işlem uygulama, dondurarak saklama\nBesinleri İşleme Yöntemleri – Evde kışlık erzak uygulamaları (tarhana, erişte, salça, ketçap, reçel",
+          "D": "Besinleri besin öğelerinin özelliğine göre işlemeye hazır hale getirir.\nBesinleri besin öğelerinin özelliğine göre işlemeye hazır hale getirir.\nBesinleri besin öğelerinin özelliğine göre işlemeye hazır hale getirir.\nBesin öğelerinin özelliklerine göre besin işleme yöntemlerini uygulayarak besinleri saklar.\nBesin öğelerinin özelliklerine göre besin işleme yöntemlerini uygulayarak besinleri saklar.\nBesin öğelerinin özelliklerine göre besin işleme yöntemlerini uygulayarak besinleri saklar."
         },
         {
           "theme": "Çorbalar",
@@ -987,8 +923,8 @@
         {
           "theme": "Türk Mutfağına Özgü Sebze Yemekleri",
           "hours": "30",
-          "E": "Sıcak Sebze Yemekleri\nSoğuk Sebze Yemekleri\nSebze Salatası ve Garnitürleri",
-          "D": "Reçetesine uygun şekilde istenilen lezzet, kıvam ve görünümde Türk mutfağına özgü sıcak sebze yemeklerini pişirir.\nReçetesine uygun şekilde istenilen lezzet, kıvam ve görünümde Türk mutfağına özgü soğuk sebze yemeklerini pişirir.\nYemek çeşidine uygun olarak sebze salatasını ve garnitürlerini yapar."
+          "E": "Sıcak Sebze Yemekleri\nSoğuk Sebze Yemekleri\nSebze Salatası ve Garnitürleri – Salata hazırlamada dikkat edilecek huşular\nSebze Salatası ve Garnitürleri – Sebze garnitürü ve salata uygulamalarının (pırasa salatası, havuç tarator",
+          "D": "Reçetesine uygun şekilde istenilen lezzet, kıvam ve görünümde Türk mutfağına özgü sıcak sebze yemeklerini pişirir.\nReçetesine uygun şekilde istenilen lezzet, kıvam ve görünümde Türk mutfağına özgü soğuk sebze yemeklerini pişirir.\nYemek çeşidine uygun olarak sebze salatasını ve garnitürlerini yapar.\nYemek çeşidine uygun olarak sebze salatasını ve garnitürlerini yapar."
         }
       ],
       "hash": "d4f5f5bc8f1523a8ddc85cfdbd713e25a3b892c1d32ec7439ba459a91a1495e8",
@@ -1012,8 +948,8 @@
         {
           "theme": "Yöresel Mutfaklar",
           "hours": "60",
-          "E": "Türkiye’de Yöresel Mutfakların Özellikleri\nYöresel Mutfak Uygulamaları",
-          "D": "Türkiye’de yöresel mutfakların özelliklerini açıklar.\nBulunduğu yörenin mutfak kültürünün özelliklerini açıklayarak o yöreye ait yemekleri yapar."
+          "E": "Yöresel Mutfak\nYöresel mutfakların oluşumuna etki eden faktörler – İç Anadolu Mutfağını ve İç Anadolu Mutfak yemeklerini açıklar\nDoğu Anadolu Mutfağını ve Doğu Anadolu Mutfak yemeklerini açıklar\nGüneydoğu Anadolu Mutfağını ve Güneydoğu Anadolu Mutfak yemeklerini açıklar – Akdeniz Mutfağını ve Akdeniz Mutfak yem\nEge Mutfağını ve Ege Mutfak yemeklerini açıklar\nKaradeniz Bölgesi Mutfağını ve Karadeniz Mutfak yemeklerini açıklar – Trakya Mutfağını ve Trakya Mutfak yemeklerini a\nYöresel Mutfak Uygulamaları – Kayseri Mantısı, Yağlama, Ankara Tava, Çiğ Börek, Keşkek, Gazete\nYöresel Mutfak Uygulamaları – Evelik sarması, Accin, Keldoş, Murtuğa, Doğaba, Bükmeli Sırın, Çiriş\nYöresel Mutfak Uygulamaları – Üzlemeli Pilav, Elma Aşı, Külünçe, Ezme Kebabı, Kıymalı Semsek, Tepsi\nYöresel Mutfak Uygulamaları – Babagannuş, Taratorlu Piyaz, Laba, Gülgas, Mahluta, Fıstıklı Köfte\nYöresel Mutfak Uygulamaları – Kabak Çiçeği Dolması, Şevketi Bostan, Börülce, İzmir Köfte, Zeytinyağlı\nHamsili Pilav, Akçaabat Köftesi, Hoşkıran Kavurması, Pileki Ekmeği – Oğlak Kebabı, Zirva, Mutancana, Bıldırcın Kebabı",
+          "D": "Türkiye’de yöresel mutfakların özelliklerini açıklar.\nTürkiye’de yöresel mutfakların özelliklerini açıklar.\nTürkiye’de yöresel mutfakların özelliklerini açıklar.\nTürkiye’de yöresel mutfakların özelliklerini açıklar.\nTürkiye’de yöresel mutfakların özelliklerini açıklar.\nTürkiye’de yöresel mutfakların özelliklerini açıklar.\nBulunduğu yörenin mutfak kültürünün özelliklerini açıklayarak o yöreye ait yemekleri yapar.\nBulunduğu yörenin mutfak kültürünün özelliklerini açıklayarak o yöreye ait yemekleri yapar.\nBulunduğu yörenin mutfak kültürünün özelliklerini açıklayarak o yöreye ait yemekleri yapar.\nBulunduğu yörenin mutfak kültürünün özelliklerini açıklayarak o yöreye ait yemekleri yapar.\nBulunduğu yörenin mutfak kültürünün özelliklerini açıklayarak o yöreye ait yemekleri yapar.\nBulunduğu yörenin mutfak kültürünün özelliklerini açıklayarak o yöreye ait yemekleri yapar."
         }
       ],
       "hash": "c1ea023f48f45c427d17089cec3b21c900fda4559c75ab3334a6fe8ac5349ab2",
@@ -1031,35 +967,103 @@
         {
           "theme": "Yüz ve Vücut Boyama Aktiviteleri",
           "hours": "24",
-          "E": "Yüz ve Vücut Boyama Hazırlığı\nYüz ve Vücut Boyama Uygulaması",
-          "D": "Tekniğine ve iş sağlığı ve güvenliği kurallarına uygun olarak yüz ve vücut boyama hazırlığı yapar.\nTekniğine ve iş sağlığı ve güvenliği kurallarına uygun olarak yüz ve vücut boyama uygulaması yapar."
+          "E": "Yüz ve Vücut Boyama Hazırlığı – Yüz ve vücut boyama figürleri listeletilir\nYüz ve Vücut Boyama Hazırlığı – Figürler seçtirilir\nYüz ve Vücut Boyama Hazırlığı – Seçilen figürlere uygun malzemeler ve çalışma alanı belirletilir\nYüz ve Vücut Boyama Uygulaması – Seçilen figürlerin malzemeleri ve çalışma ortamı hazırlatılır\nYüz ve Vücut Boyama Uygulaması – Yüz ve vücut boyama uygulaması yaptırılır",
+          "D": "Tekniğine ve iş sağlığı ve güvenliği kurallarına uygun olarak yüz ve vücut boyama hazırlığı yapar.\nTekniğine ve iş sağlığı ve güvenliği kurallarına uygun olarak yüz ve vücut boyama hazırlığı yapar.\nTekniğine ve iş sağlığı ve güvenliği kurallarına uygun olarak yüz ve vücut boyama hazırlığı yapar.\nTekniğine ve iş sağlığı ve güvenliği kurallarına uygun olarak yüz ve vücut boyama uygulaması yapar.\nTekniğine ve iş sağlığı ve güvenliği kurallarına uygun olarak yüz ve vücut boyama uygulaması yapar."
         },
         {
           "theme": "Çocuk Oyunları",
           "hours": "28",
-          "E": "Çocuk Oyun Aktivitesi Uygulaması\nTürkiye’deki Geleneksel Çocuk Oyun Aktivitesi Uygulaması",
-          "D": "Standartlara ve iş sağlığı ve güvenliği kurallarına uygun olarak çocuk oyun aktivitesini uygular.\nStandartlara ve iş sağlığı ve güvenliği kurallarına uygun olarak Türkiye’deki geleneksel çocuk oyun aktivitesini uygular."
+          "E": "Çocuk Oyun Aktivitesi Uygulaması – Çocuk oyun aktivitelerinde dikkat edilecek noktalar listeletilir\nÇocuk Oyun Aktivitesi Uygulaması – Çocuk oyunları listeletilir\nÇocuk Oyun Aktivitesi Uygulaması – Çocuk oyunu seçtirilir\nÇocuk Oyun Aktivitesi Uygulaması – Oyun malzemelerini hazırlar ve güvenlik önlemleri aldırılır\nÇocuk Oyun Aktivitesi Uygulaması – Çocuk oyun aktivitesi uygulatılır\nGeleneksel çocuk oyun aktivitelerinde dikkat edilecek noktalar listeletilir\nGeleneksel çocuk oyunları listeletilir\nÇocuk oyununu seçtirilir\nOyun malzemelerini hazırlar ve güvenlik önlemlerini aldırılır\nGeleneksel çocuk oyun aktivitesini uygulatılır",
+          "D": "Standartlara ve iş sağlığı ve güvenliği kurallarına uygun olarak çocuk oyun aktivitesini uygular.\nStandartlara ve iş sağlığı ve güvenliği kurallarına uygun olarak çocuk oyun aktivitesini uygular.\nStandartlara ve iş sağlığı ve güvenliği kurallarına uygun olarak çocuk oyun aktivitesini uygular.\nStandartlara ve iş sağlığı ve güvenliği kurallarına uygun olarak çocuk oyun aktivitesini uygular.\nStandartlara ve iş sağlığı ve güvenliği kurallarına uygun olarak çocuk oyun aktivitesini uygular.\nStandartlara ve iş sağlığı ve güvenliği kurallarına uygun olarak Türkiye’deki geleneksel çocuk oyun aktivitesini uygular.\nStandartlara ve iş sağlığı ve güvenliği kurallarına uygun olarak Türkiye’deki geleneksel çocuk oyun aktivitesini uygular.\nStandartlara ve iş sağlığı ve güvenliği kurallarına uygun olarak Türkiye’deki geleneksel çocuk oyun aktivitesini uygular.\nStandartlara ve iş sağlığı ve güvenliği kurallarına uygun olarak Türkiye’deki geleneksel çocuk oyun aktivitesini uygular.\nStandartlara ve iş sağlığı ve güvenliği kurallarına uygun olarak Türkiye’deki geleneksel çocuk oyun aktivitesini uygular."
         },
         {
           "theme": "Resim ve El İşi Etkinlikleri",
           "hours": "32",
-          "E": "Çocuklara Yönelik Resim ve El İşi Etkinliği Hazırlığı\nÇocuklara Yönelik Resim ve El İşi Etkinliği Uygulaması",
-          "D": "Standartlara ve iş sağlığı ve güvenliği kurallarına uygun olarak çocuklara yönelik resim ve el işi etkinliği hazırlığı yapar.\nStandartlara ve iş sağlığı ve güvenliği kurallarına uygun olarak çocuklara yönelik resim ve el işi etkinliği uygulaması yapar."
+          "E": "Boya çalışmaları, kağıt işleri, kolaj uygulamaları ve yoğurma çalışmaları\nEtkinliği seçtirilir\nEtkinlik malzemelerini, çalışma alanını ve güvenlik önlemleri belirletilir\nUygulama sırasında dikkat edilecek unsurlar açıklatılır\nSeçilen etkinliğin malzemeleri ve çalışma ortamı hazırlatılır\nGüvenlik önlemleri aldırılır\nEtkinlik uygulatılır",
+          "D": "Standartlara ve iş sağlığı ve güvenliği kurallarına uygun olarak çocuklara yönelik resim ve el işi etkinliği hazırlığı yapar.\nStandartlara ve iş sağlığı ve güvenliği kurallarına uygun olarak çocuklara yönelik resim ve el işi etkinliği hazırlığı yapar.\nStandartlara ve iş sağlığı ve güvenliği kurallarına uygun olarak çocuklara yönelik resim ve el işi etkinliği hazırlığı yapar.\nStandartlara ve iş sağlığı ve güvenliği kurallarına uygun olarak çocuklara yönelik resim ve el işi etkinliği hazırlığı yapar.\nStandartlara ve iş sağlığı ve güvenliği kurallarına uygun olarak çocuklara yönelik resim ve el işi etkinliği uygulaması yapar.\nStandartlara ve iş sağlığı ve güvenliği kurallarına uygun olarak çocuklara yönelik resim ve el işi etkinliği uygulaması yapar.\nStandartlara ve iş sağlığı ve güvenliği kurallarına uygun olarak çocuklara yönelik resim ve el işi etkinliği uygulaması yapar."
         },
         {
           "theme": "Müzik ve Dans Aktiviteleri",
           "hours": "24",
-          "E": "Çocuklara yönelik müzik aktiviteleri\nÇocuklara yönelik dans aktiviteleri",
-          "D": "Çocuklara yönelik müzik aktivitesi uygular.\nÇocuklara yönelik dans aktivitesi uygular."
+          "E": "Çocuklara yönelik müzik aktivitelerini (şarkı söyleme, müzikli öykü, müzik\nMüzik aktivitesini seçtirilir\nAktivite malzemeleri ve alan hazırlatılır\nÇocuklara yönelik müzik aktivitesi uygulatılır\nÇocuklara yönelik dans aktivitelerini (mini disko, koreografi vb.)\nDans aktivitesini seçtirilir\nAktivite malzemeleri ve alan hazırlatılır\nÇocuklara yönelik dans aktivitesi uygulatılır",
+          "D": "Çocuklara yönelik müzik aktivitesi uygular.\nÇocuklara yönelik müzik aktivitesi uygular.\nÇocuklara yönelik müzik aktivitesi uygular.\nÇocuklara yönelik müzik aktivitesi uygular.\nÇocuklara yönelik dans aktivitesi uygular.\nÇocuklara yönelik dans aktivitesi uygular.\nÇocuklara yönelik dans aktivitesi uygular.\nÇocuklara yönelik dans aktivitesi uygular."
         },
         {
           "theme": "Sahne Aktiviteleri",
           "hours": "36",
-          "E": "Çocuklara yönelik dramatik aktiviteler\nÇocuklara yönelik yarışma aktiviteleri\nÇocuklara yönelik özel yetenek gösterileri",
-          "D": "İş sağlığı ve kurallarına ve tekniğine uygun olarak çocuklara yönelik dramatik aktivite yapar.\nİş sağlığı ve kurallarına ve tekniğine uygun olarak çocuklara yönelik yarışma aktiviteleri yapar.\nİş sağlığı ve kurallarına ve tekniğine uygun olarak çocuklara özel yetenek gösterileri yapar."
+          "E": "Çocuklara yönelik dramatik aktiviteleri listeletilir\nDramatik aktiviteyi seçtirilir\nAktivite malzemelerini, çalışma alanını ve güvenlik önlemleri belirletilir\nProva aldırılır, Dramatik aktivite uygulatılır\nYarışma aktiviteleri listeletilir\nHedef kitleye uygun şekilde aktivite seçtirilir\nAktivite malzemeleri, kuralları çalışma alanı ve güvenlik önlemleri\nAktivite uygulatılır\nÖzel yetenek gösterileri (sihirbazlık, akrobasi, jonglör, standup vb.)\nHedef kitleye uygun şekilde gösteri seçtirilir\nGösteri malzemeleri, çalışma alanı ve güvenlik önlemleri belirletilir ve\nÖzel yetenek gösterisi uygulatılır",
+          "D": "İş sağlığı ve kurallarına ve tekniğine uygun olarak çocuklara yönelik dramatik aktivite yapar.\nİş sağlığı ve kurallarına ve tekniğine uygun olarak çocuklara yönelik dramatik aktivite yapar.\nİş sağlığı ve kurallarına ve tekniğine uygun olarak çocuklara yönelik dramatik aktivite yapar.\nİş sağlığı ve kurallarına ve tekniğine uygun olarak çocuklara yönelik dramatik aktivite yapar.\nİş sağlığı ve kurallarına ve tekniğine uygun olarak çocuklara yönelik yarışma aktiviteleri yapar.\nİş sağlığı ve kurallarına ve tekniğine uygun olarak çocuklara yönelik yarışma aktiviteleri yapar.\nİş sağlığı ve kurallarına ve tekniğine uygun olarak çocuklara yönelik yarışma aktiviteleri yapar.\nİş sağlığı ve kurallarına ve tekniğine uygun olarak çocuklara yönelik yarışma aktiviteleri yapar.\nİş sağlığı ve kurallarına ve tekniğine uygun olarak çocuklara özel yetenek gösterileri yapar.\nİş sağlığı ve kurallarına ve tekniğine uygun olarak çocuklara özel yetenek gösterileri yapar.\nİş sağlığı ve kurallarına ve tekniğine uygun olarak çocuklara özel yetenek gösterileri yapar.\nİş sağlığı ve kurallarına ve tekniğine uygun olarak çocuklara özel yetenek gösterileri yapar."
         }
       ],
       "hash": "f4bf8c55f075c0b4078565e2eed6ab669db0779cb04b228d4903b812d0c29c9e",
+      "formDate": "10.07.2025",
+      "grade": "11-12",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "Seçmeli_İLETİŞİMDE ETKİLİ DRAMA 11-12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/aile.rar",
+      "units": [
+        {
+          "theme": "Yaratıcı Drama",
+          "hours": "57",
+          "E": "Drama\nYaratıcı Drama\nYaratıcı Drama Aşamaları\nYaratıcı Dramada Kullanılan Yöntem ve Teknikler\nDramada Kullanılabilecek Araç ve Gereçleri Hazırlama\nYaratıcı Drama Uygulamaları",
+          "D": "Drama ile ilgili kavramları açıklar.\nDrama ile ilgili kavramlar açıklanır.\nDrama ile oyun arasındaki ilişki açıklanır.\nDrama ile tiyatro arasındaki ilişki açıklanır.\nDrama çeşitleri açıklanır.\nYaratıcı dramayı açıklar.\nYaratıcı dramayla ilgili kavramlar açıklanır.\nYaratıcı dramanın kullanım alanları ve önemi açıklanır.\nEğitimde yaratıcı drama kullanmanın önemi ve etkisi açıklanır.\nYaratıcı dramanın öğeleri (lider, katılımcılar, ortam, malzeme) açıklanır.\nYaratıcı drama aşamalarını açıklar.\nIsınma ve hazırlık aşaması açıklanır.\nCanlandırma aşaması açıklanır.\nDeğerlendirme ve tartışma aşaması açıklanır.\nYaratıcı drama yöntem ve teknikleri açıklar.\nDoğaçlama tekniği açıklanır.\nRol oynama açıklanır.\nRol değiştirme açıklanır.\nEş zamanlı doğaçlama açıklanır.\nSıcak sandalye açıklanır.\nBilinç koridoru açıklanır.\nDonuk imge açıklanır.\nDuvardaki rol açıklanır.\nUzman görüşü açıklanır.\nPandomim (sözsüz oyun) açıklanır.\nDramada kullanılabilecek araç gereçleri hazırlar.\nDramada kullanılan araç gereçleri hazırlar.\nRitim araçları (marakas, tef, zil, ritim sopası, davul, kanstanyet, pipetlerle mızıka yapımı, atık materyallerle çeşitli ritim araçları) hazırlatılır.\nKostüm ve maske hazırlatılır.\nKukla hazırlatılır.\nVerilen senaryoya uygun olarak yaratıcı dramayı uygular."
+        },
+        {
+          "theme": "Yaratıcı Drama İle Öfke Kontrolü",
+          "hours": "17",
+          "E": "Öfke Çeşitleri ve Nedenleri\nÖfke Kontrolü",
+          "D": "Öfke çeşitleri ve nedenlerini açıklar.\nÖfke ve öfke yönetimiyle ilgili kavramlar açıklanır.\nÖfkenin nedenleri açıklanır.\nÖfkenin belirtileri açıklanır.\nÖfke çeşitleri açıklanır.\nYaratıcı dramayı kullanarak öfke kontrolüne yönelik örnek durumlar oluşturur.\nÖfke kontrolü stratejileri açıklanır.\nÖfke kontrolü gelişim dönemlerine göre açıklanır.\nÖfke kontrolü çevresel faktörler açıklanır.\nÖfke kontrolü sağlanmasında yaratıcı drama etkinlikleri uygulatılır."
+        },
+        {
+          "theme": "Yaratıcı Drama ve Stres Yönetimi",
+          "hours": "17",
+          "E": "Stres\nStresle Başa Çıkma Yolları\nStres Kaynaklarına Göre Yaratıcı Drama Uygulamaları",
+          "D": "Stres ile ilgili kavramları açıklar.\nStres, stres yönetimi kavramları açıklanır.\nBireysel, örgütsel ve çevresel stres kaynakları açıklanır.\nStresle başa çıkma yollarını açıklar.\nStres oluşumu açıklanır.\nFiziksel, psikolojik ve davranışsal stres belirtileri açıklanır.\nVerilen stres kaynaklarına uygun yaratıcı drama uygulamaları yapar.\nStresle baş etmede yaratıcı drama etkinlikleri uygulatılır."
+        },
+        {
+          "theme": "Yaratıcı Drama ve Zaman Yönetimi",
+          "hours": "17",
+          "E": "Zaman ve Zaman Yönetimi\nZamanı Planlama ve Zaman Yönetiminde Yaratıcı Drama Uygulamaları",
+          "D": "Zaman ve zaman yönetimi ile ilgili kavramları açıklar.\nZaman ve zaman yönetimi kavramları açıklanır.\nZaman çeşitleri açıklanır.\nZamanı planlama ve zamanı yönetmede yaratıcı dramayı kullanır.\nZaman yönetimi süreci açıklanır.\nZamanı planlamanın bireye kazandırdıkları açıklanır.\nZaman planının uygulanmasını aksatan engeller açıklanır.\nZaman yönetimi teknikleri açıklanır.\nZaman yönetiminde yaratıcı drama etkinlikleri uygulatılır."
+        }
+      ],
+      "hash": "7dcb56f8063edfabf4d3652a9c430a3aa13d6c7ead413625bb315d1d1d2aa207",
+      "formDate": "10.07.2025",
+      "grade": "11-12",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "Seçmeli_İŞ HAYATINDA İLETİŞİM 11-12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/aile.rar",
+      "units": [
+        {
+          "theme": "ĠletiĢimin Temelleri",
+          "hours": "24",
+          "E": "İletişim Kavramı ve Temel Öğeleri\nİletişim Engelleri\nEtkin Dinleme (Anla- Yansıt)\nSen Dili-Ben Dili\nOlumlu İfadeler",
+          "D": "ĠletiĢim kavramını ve temel öğelerini açıklar.\nĠletiĢim sürecini sekteye uğratan durum ve davranıĢları açıklar.\nĠletiĢimde dinlemenin önemini ve etkin bir dinlemenin nasıl yapılabileceğini açıklar.\nSen dili kullanımının sonuçlarını, ben dili kullanarak kendini ifade etmenin önemini ve ben dili kullanım esaslarını açıklar.\nTalepleri “olumlu” ifadelerle nasıl daha etkili bir biçimde dile getirebileceğini açıklar."
+        },
+        {
+          "theme": "ÇatıĢma Yönetimi",
+          "hours": "24",
+          "E": "Çatışma ve Rekabet\nÇatışma Süreci\nÇatışma Nedenleri\nÇatışma Türleri\nÇatışma Yönetim Stratejileri",
+          "D": "ÇatıĢma kavramını ve rekabeti açıklar.\nÇatıĢma sürecinin öğelerini açıklar.\nÇatıĢmanın nedenlerini açıklar.\nÇatıĢma türlerini açıklar.\nÇatıĢmaları yöntem ve stratejilerini açıklar."
+        },
+        {
+          "theme": "ĠĢ Ortamında",
+          "hours": "24",
+          "E": "İzlenim (İmaj) Yönetimi\nAst, Üst ve Diğer Kişililerle İletişim Kurma\nSınır Koyma\nİş Ortamında Eleştiri\nİkna\nİş Yerinde Yıldırma (Mobbing)",
+          "D": "ĠĢ ortamında olumlu izlenimin önemini ve nasıl geliĢtirilebileceğini açıklar.\nAst, üst ve diğer kiĢilerle iletiĢim kurulurken dikkat edilmesi gereken konuları açıklar."
+        }
+      ],
+      "hash": "289449a77d942060c491dc29047e5dd6da4d5b85989efd39b2fc70b612727120",
       "formDate": "10.07.2025",
       "grade": "11-12",
       "schoolType": "MTAL",
@@ -1074,20 +1078,22 @@
         {
           "theme": "Kelime İşlemci",
           "hours": "30",
-          "E": "Kelime İşlemci Programı\nTemel Dosya İşlemleri\nMetin İşlemleri\nParagraf, Sekme Ve Sütunlar\nSayfayı Biçimlendirme\nStiller\nTablolar\nResimler Ve Çizimler\nGrafikler\nSayfa Düzeni\nDoküman Bölümleri ve Görünüm\nDoküman İçerisi",
-          "D": "Kelime işlemci programını ve programı oluşturan temel kavramlarını kullanır.\nKelime işlemci programını kullanır.\nKelime işlemci programını çalıştırır.\nDosya sekmesini kullanır.\nDosya işlemleri kullanır.\nYazdırma ve dışa aktarma işlemleri yapar.\nSeçenekler komutlarını yapar.\nHızlı erişim araç çubuğunu kullanır.\nŞeritlerle çalışır.\nBaşlık çubuğu ile çalışır.\nDurum çubuğu ile çalışır.\nKaydırma çubukları ile çalışır.\nCetvelleri kullanır.\nPencere kontrol elemanlarını kullanır.\nFare sağ tuşu ile gelen kısa yol menüsünü kullanır.\nTemel dosya işlemlerini yapar.\nYeni bir doküman açar.\nAktif dokümanı kaydeder.\nAktif dokümanı kapatmadan kaydedilmiş bir dokümanı açar.\nDokümanı farklı kaydeder.\nDosya menüsünden işlem yapmadan çıkar.\nMetin işlemlerini yapar.\nMetin seçme işlemleri yapar.\nMetinleri kopyalar, keser ve yapıştırır.\nPano kullanılarak metin üzerinde kopyalama, kesme ve yapıştırma işlemleri yapar.\nFare kullanarak metin taşıma ve kopyalama işlemleri yapar.\nYazı tipini seçer.\nYazı boyutunu seçer.\nYazıyı kalın yapar.\nYazıyı eğik yapar\nYazının altını çizer.\nYazının üzerini çizer.\nÜst simge ve alt simge yazar.\nYazı tipi efektlerini kullanır.\nYazı vurgu rengini seçer.\nYazı tipi rengini seçer.\nYazıda büyük/küçük harf değiştirir.\nBiçimlendirmeyi temizler.\nParagraf sekme ve sütunlar ile çalışır.\nSatırlara madde işareti uygular.\nSatırlara numara ekleme uygular.\nParagrafa girinti azaltma/artırma uygular.\nParagrafa sıralama işlemi uygular.\nParagraf hizalar.\nParagraf arası ve satırlar arası boşluğu belirler.\nParagrafta gölgelendirme uygular."
+          "E": "Kelime İşlemci Programı ve Programı Oluşturan Temel\nTemel Dosya İşlemleri – Aktif Belgeyi Kaydetme / Aktif Belgeyi Kapatma\nMetin Seçme İşlemi / Metin Biçimlendirme İşlemi\nMadde İşareti ve Numaralandırma / Paragrafta Sıralama\nParagrafta Hizalama / Paragraf Gölgelendirme\nSayfaya Filigran Ekleme / Sayfa Kenarlığı Oluşturma\nTablolar – Tablo Ekleme / Tabloyu Taşıma ve Boyutlandırma\nTablo Araçları Şeridi / Görsel Bileşen Ekleme\nGrafikler – Grafik Ekleme / Grafik Türünü Değiştirme\nSayfa Kenar Boşlukları, Yönü ve Boyutu\nKlavye Tuşları İle Doküman İçerisinde Dolaşma\nDoküman İçerisinde Belli Bir Noktaya Gitme",
+          "D": "Kelime işlemci programını ve programı oluşturan temel kavramlarını kullanır.\nDosya sekmesini kullanır.\nHızlı erişim araç çubuğunu kullanır.\nKaydırma çubukları ile çalışır.\nTemel dosya işlemlerini yapar.\nDokümanı farklı kaydeder.\nMetinleri kopyalar, keser ve yapıştırır.\nYazı tipini seçer.\nYazının altını çizer.\nYazı vurgu rengini seçer.\nParagraf sekme ve sütunlar ile çalışır.\nParagrafa sıralama işlemi uygular."
         },
         {
           "theme": "Elektronik Tablolama",
           "hours": "21",
-          "E": "Elektronik Tablolama\nHücreleri ve Çalışma Sayfalarını Biçimlendirme\nÇalışma Sayfaları ve Kitapları\nVerilerle\nGrafikler ile Çalışma\nFonksiyonlar ile Çalışma\nYazdırma İşlemleri Yapma",
-          "D": "Elektronik tablolama programını tanır.\nElektronik tablolama programının çalıştırır.\nHücre adresleri ile çalışır.\nReferans adresleri ile çalışır.\nHücre, satır, sütun ve sayfa seçer.\nElektronik tablolama programında veri türleri ile çalışır.\nVeri giriş işlemlerini yapar.\nVerilerin kopyalar.\nVerileri taşır.\nVerileri fare ile kopyalar ve taşır.\nKesilen veya kopyalanan verilerin özel yapıştırır.\nAritmetiksel operatörler ile çalışır.\nKarşılaştırma operatörleri ile çalışır.\nMetin birleştirme operatörü ile çalışır.\nBaşvuru operatörleri ile çalışır\nElektronik tablolama programında hesaplama yapar.\nOtomatik hesaplama yapar.\nHesaplamalarda karşılaştırma yapar.\nFormülleri otomatik çoğaltır.\nÖzel liste oluşturur.\nHücreleri ve çalışma sayfalarını biçimlendirir.\nYazı tipinin belirler.\nSatır ve sütun genişliklerinin ayarlar.\nHücre biçimlerinin belirler.\nVerileri hücre içerisinde hizalar.\nSayısal verilerin biçimlerinin belirler.\nBiçim boyacısının kullanır.\nOtomatik biçim verir.\nHücrelere koşullu biçimler verir.\nVerileri, biçimleri ve açıklamaları siler.\nHücre kenarlarının çizer.\nHücrelere renk ve desen verir.\nHücre, satır ve sütun ekler.\nHücre, satır ve sütun siler.\nHücrelere açıklama ekler.\nHücrelere isim verir.\nÇalışma sayfaları ile çalışır.\nYeni çalışma sayfası ekler.\nÇalışma sayfalarına isim verir.\nÇalışma sayfasını gizler.\nÇalışma sayfasını siler.\nÇalışma sayfalarının taşır ve kopyalar.\nSekme renklerini belirler.\nÇalışma sayfaları ve kitapları ile çalışır.\nÇalışma sayfaları ve kitapları arasında işlem yapar.\nÇalışma sayfaları arasında işlem yapar.\nÇalışma kitapları arasında işlem yapar.\nLinkler ile çalışır.\nBir metne link kurar.\nBir nesneye link kurar.\nLinkleri düzenler.\nKöprü kurar."
+          "E": "Elektronik Tablolama Programının Çalıştırılması\nVeri İşlemleri / Elektronik Tablolama Programında Hesaplama İşlemleri\nYazı Tipini Belirleme / Çalışma Sayfaları İle Çalışma\nÇalışma Sayfaları ve Kitapları Arasındaki İşlemler / Köprü Kurma\nBaşka Bir Programda Hazırlanan Verileri Sayfaya Ekleme\nVerileri Süzme / Grafik Boyutlandırma\nGrafiklerle Çalışma – Grafik Alanını Biçimlendirme / Grafiğe Veri Değerlerini Ekleme\nGrafiklerle Çalışma – Veri Serilerini Biçimlendirme / Grafiklere Hata Çubukları Ekleme\nGrafiklerle Çalışma – Grafiğe Veri Tablosu Ekleme / Üç Boyutlu Grafik Oluşturma\nFonksiyon Kullanımı / Matematik ve Trigonometrik Fonksiyonları\nİstatistiksel Fonksiyonlar / Metin Fonksiyonları\nMantıksal Fonksiyonlar / Yazdırma İşlemi",
+          "D": "Elektronik tablolama programını tanır.\nHücre, satır, sütun ve sayfa seçer.\nVerileri taşır.\nMetin birleştirme operatörü ile çalışır.\nHesaplamalarda karşılaştırma yapar.\nYazı tipinin belirler.\nBiçim boyacısının kullanır.\nHücre kenarlarının çizer.\nHücrelere açıklama ekler.\nÇalışma sayfasını gizler.\nÇalışma sayfaları ve kitapları ile çalışır.\nLinkler ile çalışır.",
+          "weights": "12,16,19,6,8,10,4,5,8,6,4,4"
         },
         {
           "theme": "Sunu Hazırlama",
           "hours": "21",
-          "E": "Sunu Hazırlama Programı\nSlaytla Çalışma\nSlayt Tasarımı Yapma\nSlayt Nesneleri İle Çalışma\nGösteri Ayarlarını Yapma\nYazdırma Yapma",
-          "D": "Sunu hazırlama programını tanır.\nSunu hazırlama programını çalıştırır.\nAçılış ekranı ile çalışır.\nÇalışma alanı ile çalışır.\nYeni bir sunu açar.\nKayıtlı bir sunuyu açar.\nSunu kaydeder ve kapatır.\nSlaytla çalışır.\nYeni slayt ekler\nSlayt çoğaltır.\nSlayt siler.\nSlayt gizler veya gösterir.\nFarklı bir sunumdan slayt ekler.\nSlayt düzenini değiştirir.\nFotoğraf albümü oluşturur.\nAsıl slayt oluşturur.\nSlayt tasarımı yapar.\nSlayt boyutunu ayarlar.\nTemalar ile çalışır.\nArka plan ayarları yapar.\nSunu görünümleri ile çalışır.\nSlayt nesneleri ile çalışır.\nMetin ekler.\nMetinleri biçimlendirir.\nÜstbilgi ve altbilgi ekler.\nTarih-saat, slayt numarası ekler.\nŞekil ve simge ekler.\nŞekilleri taşıma ve boyutlandırır.\nŞekilleri gruplandırır.\nŞekilleri biçimlendirir.\nResim ekler.\nSes dosyası ve film ekler.\nTablo ekler.\nElektronik tablo ekler.\nGrafik ekler."
+          "E": "Sunu Hazırlama Programını Çalıştırma / Sunu Programı Açılış Ekranı\nSunu Programı Çalışma Alanı / Kayıtlı Sunuyu Açma\nSayfayı Kaydetme ve Kapatma / Slayt Çoğaltma\nSlayt Silme / Slayt Gizleme\nFarklı Bir Sunudan Slayt Ekleme / Fotoğraf Albümü Oluşturma\nAsıl Slayt Oluşturma / Temalar\nSlayt Tasarımı – Arka Plan Ayarı / Sunu Görünümleri\nSlayt Nesneleri – Metin Ekleme ve Biçimlendirme / Şekil ve Simge Ekleme\nSlayt Nesneleri – Resim Ekleme / Tablo Ekleme\nGrafik Ekleme / Geçiş Efekti\nGösteri Ayarları – Özel Animasyon / Köprü Ekleme\nEylem Düğmesi Ekleme / Sunu Paketleme",
+          "D": "Sunu hazırlama programını tanır.\nAçılış ekranı ile çalışır.\nKayıtlı bir sunuyu açar.\nYeni slayt ekler\nSlayt gizler veya gösterir.\nFotoğraf albümü oluşturur.\nSlayt boyutunu ayarlar.\nSunu görünümleri ile çalışır.\nMetinleri biçimlendirir.\nŞekil ve simge ekler.\nŞekilleri biçimlendirir.\nTablo ekler.",
+          "weights": "3,2,5,1,2,5,4,6,5,4,7,7"
         }
       ],
       "hash": "7a3e5fe84f5423b5f548e6122e6a7f691e04ff75742dfcc04f69f8457564eadf",
@@ -1107,32 +1113,36 @@
         {
           "theme": "Temel Hukuk Kuralları",
           "hours": "24",
-          "E": "Hukuk Kavramı\nAnayasal Hak ve Sorumluluklar",
-          "D": "Hukuk kavramını açıklar."
+          "E": "Hukuk Kavramı – Toplumsal Hayatı Düzenleyen Kurallar\nHak ve Hukuk Kavramı\nHukukun Kaynakları / Hukukun Fonksiyonları\nHukukun Çeşitleri\nHukukta Yaptırım Türleri\nHukuk Sistemleri / Hukuk Devleti ve Hukukun Üstünlüğü İlkesi\nHukuk Kavramı – Türkiye’nin Yönetim Yapısı\nHukuk Kavramı – Demokrasilerde Yargının Bağımsızlığı ve İşleyişi\nİnsan Haklarının Özellikleri ve Önemi\nTürkiye’de Anayasal Gelişmeler\nAnayasal İlkeler\nAnayasal Ödevler ile Temel Hak ve Hürriyetler",
+          "D": "Hukuk kavramını açıklar.\nHukuk kavramını açıklar.\nHukuk kavramını açıklar.\nHukuk kavramını açıklar.\nHukuk kavramını açıklar.\nHukuk kavramını açıklar.\nHukuk kavramını açıklar.\nHukuk kavramını açıklar.\nHukuk kavramını açıklar.\nHukuk kavramını açıklar.\nHukuk kavramını açıklar.\nHukuk kavramını açıklar.",
+          "weights": "6,2,10,4,5,5,5,3,8,3,3,3"
         },
         {
           "theme": "Hukukta Kişi ve Haklar",
           "hours": "30",
-          "E": "Hukukta Kişi Kavramı\nHak Kavramı\nHukukta Borç Kavramı",
-          "D": "Hukukta kişi kavramını açıklar.\nHak kavramını açıklar.\nHukukta borç kavramını açıklar."
+          "E": "Hukukta Kişi Kavramı – Gerçek Kişi\nHukukta Kişi Kavramı – Tüzel Kişi\nHak Türleri\nMutlak ve Nisbi Hak\nMutlak ve Nisbi Hak Arasındaki Farklar\nHukukta Borç Kavramı – Borç İlişkisi Kavramı ve Unsurları\nHukukta Borç Kavramı – Borcu Doğuran Olay\nHukukta Borç Kavramı – Kıymetli Evrak Hukuku ve Özellikleri\nHukukta Borç Kavramı – Kıymetli Evrak Türleri",
+          "D": "Hukukta kişi kavramını açıklar.\nHukukta kişi kavramını açıklar.\nHukukta kişi kavramını açıklar.\nHak kavramını açıklar.\nHak kavramını açıklar.\nHak kavramını açıklar.\nHukukta borç kavramını açıklar.\nHukukta borç kavramını açıklar.\nHukukta borç kavramını açıklar.",
+          "weights": "4,4,6,3,1,1,4,1,1"
         },
         {
           "theme": "Hukuk Dili ve Adli Yazışma",
           "hours": "36",
-          "E": "Hukuk Dili Kavramı\nResmî Yazışma ve Dilekçeler\nAdli Yazışma\nHukuki Belgeler",
-          "D": "Hukuk dili kavramını açıklar.\nResmî yazışma kurallarına uyarak dilekçe yazar.\nAdli yazışma ilkelerine göre adli yazışma örneklerini inceler.\nHukuki belgeleri listeler."
+          "E": "Hukuk Dili Kavramı – Konuşma Dili\nHukuk Dili Kavramı – Yazı Dili\nHukuk Dili Kavramı – Günlük Dil\nHukuk Dili\nResmî Yazışmanın Bölümleri\nRESMî YAZIŞMA VE DİLEKÇELER – Dilekçe\nAdli Yazışmanın Genel İlkeleri\nAdli Yazışma Türleri",
+          "D": "Hukuk dili kavramını açıklar.\nResmî yazışma kurallarına uyarak dilekçe yazar.\nResmî yazışma kurallarına uyarak dilekçe yazar.\nResmî yazışma kurallarına uyarak dilekçe yazar.\nAdli yazışma ilkelerine göre adli yazışma örneklerini inceler.\nAdli yazışma ilkelerine göre adli yazışma örneklerini inceler.\nAdli yazışma ilkelerine göre adli yazışma örneklerini inceler.\nHukuki belgeleri listeler.",
+          "weights": "1,1,1,2,8,3,8,8"
         },
         {
           "theme": "Kamu ve Özel Hukuk",
           "hours": "22",
-          "E": "Özel Hukuk ve Karma Hukuk\nKamu Hukuku",
-          "D": "Özel hukuku ve dallarını açıklar.\nKamu Hukuku ve dallarını açıklar."
+          "E": "Özel Hukuk ve Karma Hukuk – Özel hukuk kavramı ve özel hukukun ilkeleri\nÖzel Hukuk ve Karma Hukuk – Özel hukuk ve karma hukukun dalları\nKamu Hukuku – Kamu hukukunun tanımı ve kamu hukukunun kaynakları\nKamu Hukuku – Kamu hukukunun dalları\nKamu Hukuku – Kamu hukuku ve özel hukuk arasındaki farklar",
+          "D": "Özel hukuku ve dallarını açıklar.\nÖzel hukuku ve dallarını açıklar.\nKamu Hukuku ve dallarını açıklar.\nKamu Hukuku ve dallarını açıklar.\nKamu Hukuku ve dallarını açıklar."
         },
         {
           "theme": "Devlet Yapısı ve Ulusal Yargı Ağı",
           "hours": "32",
-          "E": "Devletin Temel Organları ve İşlevleri\nUlusal Yargı Ağı Bilişim Sistemi (UYAP)",
-          "D": "Devletin temel organlarını ve işlevlerini açıklar.\nUlusal Yargı Ağı Bilişim Sistemini açıklar."
+          "E": "Yasama Organı ve İşlevi\nYürütme Organı ve İşlevi\nYargı Organı ve İşlevi\nUYAP Bilişim Sistemi’nin Kuruluşu, Amacı ve Faydaları\nE-İmza (Elektronik İmza) ve Özellikleri\nBilişim Ağları ve Donanım Altyapısı\nUYAP Bilişim Sistemi Vatandaş Portalı\nUYAP Bilişim Sistemi Avukat Portalı\nUYAP Bilişim Sistemi Bilgi Güvenliği",
+          "D": "Devletin temel organlarını ve işlevlerini açıklar.\nDevletin temel organlarını ve işlevlerini açıklar.\nDevletin temel organlarını ve işlevlerini açıklar.\nDevletin temel organlarını ve işlevlerini açıklar.\nUlusal Yargı Ağı Bilişim Sistemini açıklar.\nUlusal Yargı Ağı Bilişim Sistemini açıklar.\nUlusal Yargı Ağı Bilişim Sistemini açıklar.\nUlusal Yargı Ağı Bilişim Sistemini açıklar.\nUlusal Yargı Ağı Bilişim Sistemini açıklar.",
+          "weights": "3,3,10,2,1,1,1,1,1"
         }
       ],
       "hash": "c785fdf37037671ad3105a49eb50c068824658548ee611c579dadd42dd86aaeb",
@@ -1185,8 +1195,9 @@
         {
           "theme": "Yaşlılıkta Temel İhtiyaçlar",
           "hours": "36",
-          "E": "Yaşlılık ve Yaşlanma Süreci\nYaşlılıkta Kişisel Bakım\nYaşlı Bireylerin Özellikleri\nYaşlı Bireylerin Yaşam Alanlarının Güvenliği",
-          "D": "Yaşlılık özellikleri ve yaşlanma sürecini açıklar.\nYaş, yaşlı, yaşlılık ve yaşlanma kavramları açıklanır.\nYaşlılık dönemleri açıklanır.\nYaşlılık tipleri açıklanır.\nYaşlılıkta sık görülen hastalıklar açıklanır.\nYaşlılıkta kişisel bakım sürecini açıklar.\nYaşlılıkta doğru beslenme açıklanır.\nSpor ve etkinlik yapmanın yaşlı bireylere etkisi açıklanır.\nDoktor kontrolü ve ilaç kullanımı yaşlı bireyler açısından değerlendirilir.\nTemiz çevrenin yaşlı bireylerin yaşamlarına etkisi açıklanır.\nYaşlı bireylerin banyo, diş fırçalama, giyinme ve soyunmasına yardım, uyku ve dinlenme ihtiyaçları örneklerle açıklanır.\nYaşlı bireylerin özelliklerini açıklar.\nFiziksel, duygusal, psikolojik ve toplumsal değişim özellikleri açıklanır.\nYaşlı bireylerin yaşam alanlarının güvenliğini açıklar.\nYaşlı bireylerin yaşam alanlarında güvenlik önlemleri alma nedenleri üzerinde durulur.\nOrtak alanların güvenli düzenlenmesi açıklanır.\nYatak odasının, tuvalet ve banyonun, mutfağın güvenli düzenlenmesi açıklanır."
+          "E": "Yaşlanmayla İlgili Kavramlar – Yaşlılık Dönemleri\nYaşlanmayla İlgili Kavramlar – Yaşlılık Türleri\nYaşlanmayla İlgili Kavramlar – Yaşlılıkta Sık Görülen Hastalıklar\nYaşlılıkta Doğru Beslenme\nSpor ve Etkinlik Yapmanın Yaşlı Bireylere Etkisi\nYaşlılıkta Doktor Kontrolü ve İlaç Kullanımı\nYaşlı Bireylerin Kişisel Bakımı\nYaşlılıkta Uyku ve Dinlenme İhtiyacı\nYaşlı Bireylerin Özellikleri – Fiziksel Özellikler\nYaşlı Bireylerin Özellikleri – Duygusal Özellikler\nYaşlı Bireylerin Özellikleri – Sosyal Özellikler\nOrtak Yaşam Alanlarında Güvenli Düzenlemeler",
+          "D": "Yaşlılık özellikleri ve yaşlanma sürecini açıklar.\nYaş, yaşlı, yaşlılık ve yaşlanma kavramları açıklanır.\nYaşlılık dönemleri açıklanır.\nYaşlılıkta sık görülen hastalıklar açıklanır.\nYaşlılıkta kişisel bakım sürecini açıklar.\nSpor ve etkinlik yapmanın yaşlı bireylere etkisi açıklanır.\nDoktor kontrolü ve ilaç kullanımı yaşlı bireyler açısından değerlendirilir.\nTemiz çevrenin yaşlı bireylerin yaşamlarına etkisi açıklanır.\nYaşlı bireylerin özelliklerini açıklar.\nFiziksel, duygusal, psikolojik ve toplumsal değişim özellikleri açıklanır.\nYaşlı bireylerin yaşam alanlarında güvenlik önlemleri alma nedenleri üzerinde durulur.\nOrtak alanların güvenli düzenlenmesi açıklanır.",
+          "weights": "1,3,4,1,2,2,3,1,1,1,3,3"
         },
         {
           "theme": "Yaşlılıkta Görülebilen Uyum Sorunları",
@@ -1197,26 +1208,30 @@
         {
           "theme": "Yaşlı Bireylere Sosyal Destek Veren Kurum ve Kuruluşlar",
           "hours": "18",
-          "E": "Türkiye’de Yaşlı Bireylerin Durumu\nTürkiye’de Yaşlı Bireylere Götürülen Hizmetler\nTürkiye’de Yaşlı Bireylere Yönelik Sosyal Politika Uygulamaları",
-          "D": "Türkiye’de yaşlı bireylerin durumunu açıklar.\nTürkiye’de yaşlı bireylere hizmet veren kamu kurum ve kuruluşlarını açıklar.\nKamu kurum ve kuruluşların yaşlı bireylere verdikleri hizmetler (Sosyal güvenlik, sosyal yardım, sosyal hizmet, sağlık hizmetleri) açıklanır.\nSivil toplum kuruluşları ve özel kuruluşlarca götürülen hizmetler açıklanır.\nÜlkemizde yaşlı bireylere yönelik sosyal politika uygulamalarını ihtiyaç alanlarına göre analiz eder."
+          "E": "Demografik Yapı ve Yaşlı Nüfus\nAktif Yaşlanma ve Yaşlı İş Gücü\nYaşlı ve Kentleşme\nKırsal ve Şehirsel Yaşlı Nüfus\nYaşlı Bireylerin Eğitim Durumları\nYaşlılara Yönelik Sosyal Politika Oluşturmanın Nedenleri\nTürkiye’de Yaşlılara Yönelik Sosyal Politikalar\nAile ve Sosyal Hizmetler Bakanlığının Yaşlılara Yönelik Hizmetleri\nSağlık Bakanlığınca Verilen Hizmetler\nBelediye ve Diğer Kamu Kurum ve Kuruluşlarınca Verilen Hizmetler\nSivil Toplum Kuruluşlarınca Verilen Hizmetler\nÖzel Kurum ve Kuruluşlarca Verilen Hizmetler",
+          "D": "Türkiye’de yaşlı bireylerin durumunu açıklar.\nTürkiye’de yaşlı bireylerin durumunu açıklar.\nTürkiye’de yaşlı bireylerin durumunu açıklar.\nTürkiye’de yaşlı bireylere hizmet veren kamu kurum ve kuruluşlarını açıklar.\nTürkiye’de yaşlı bireylere hizmet veren kamu kurum ve kuruluşlarını açıklar.\nKamu kurum ve kuruluşların yaşlı bireylere verdikleri hizmetler (Sosyal güvenlik, sosyal yardım, sosyal hizmet, sağlık hizmetleri) açıklanır.\nKamu kurum ve kuruluşların yaşlı bireylere verdikleri hizmetler (Sosyal güvenlik, sosyal yardım, sosyal hizmet, sağlık hizmetleri) açıklanır.\nKamu kurum ve kuruluşların yaşlı bireylere verdikleri hizmetler (Sosyal güvenlik, sosyal yardım, sosyal hizmet, sağlık hizmetleri) açıklanır.\nSivil toplum kuruluşları ve özel kuruluşlarca götürülen hizmetler açıklanır.\nSivil toplum kuruluşları ve özel kuruluşlarca götürülen hizmetler açıklanır.\nÜlkemizde yaşlı bireylere yönelik sosyal politika uygulamalarını ihtiyaç alanlarına göre analiz eder.\nÜlkemizde yaşlı bireylere yönelik sosyal politika uygulamalarını ihtiyaç alanlarına göre analiz eder.",
+          "weights": "1,4,1,1,1,2,2,2,2,2,2,2"
         },
         {
           "theme": "Engelli Bireylerde Temel İhtiyaçlar",
           "hours": "18",
-          "E": "Engellilik Nedenleri\nEngellilik Grupları\nEngelli Bireylerde Kişisel Bakım\nEngelli Bireylerin Yaşam Alanlarının Düzenlenmesi",
-          "D": "Engellilik nedenlerini açıklar.\nEngellilikle ilgili tanım ve kavram üzerinde durulur.\nEngelliliğe neden olan faktörler üzerinde durulur.\nEngel gruplarını sıralayarak genel özelliklerini açıklar.\n3. Engelli bireylerde kişisel bakım sürecini açıklar.\nEngelli bireylerin vücut temizliği, banyo, diş fırçalama, giyinme ve soyunmaya yardım, uyku ve dinlenme gibi kişisel bakım süreçleri örneklerle açıklanır.\nEngelli bireylerin yaşam alanlarının güvenliğini açıklar.\nEngel durumlarına göre güvenlik önlemleri almanın nedenleri açıklanır.\nOrtak alanların, yatak odasının, tuvalet ve banyonun, mutfağın güvenli düzenlenmesi açıklanır."
+          "E": "Engellilikle İlgili Tanım ve Kavramlar\nEngellilik Nedenleri – Engelliliğe Neden Olan Faktörler\nGörme Engeli / İşitme Engeli\nZihinsel Engel\nEngel Grupları – Dil ve Konuşma Bozuklukları\nEngel Grupları – Yaygın Gelişimsel Bozukluk\nEngel Grupları – Dikkat Eksikliği ve Hiperaktivite Bozukluğu\nÜstün Zekâlı ve Özel Yetenekli Bireyler / Vücut Temizliği\nBanyo\nAğız ve Diş Bakımı / Giyinme ve Soyunmaya Yardım\nUyku ve Dinlenme\nEngel Durumuna Göre Güvenlik Önlemi Almanın Nedenleri",
+          "D": "Engellilik nedenlerini açıklar.\nEngellilik nedenlerini açıklar.\nEngellilikle ilgili tanım ve kavram üzerinde durulur.\nEngelliliğe neden olan faktörler üzerinde durulur.\nEngel gruplarını sıralayarak genel özelliklerini açıklar.\nEngel gruplarını sıralayarak genel özelliklerini açıklar.\n3. Engelli bireylerde kişisel bakım sürecini açıklar.\nEngelli bireylerin vücut temizliği, banyo, diş fırçalama, giyinme ve soyunmaya yardım, uyku ve dinlenme gibi kişisel bakım süreçleri örneklerle açıklanır.\nEngelli bireylerin yaşam alanlarının güvenliğini açıklar.\nEngelli bireylerin yaşam alanlarının güvenliğini açıklar.\nEngel durumlarına göre güvenlik önlemleri almanın nedenleri açıklanır.\nOrtak alanların, yatak odasının, tuvalet ve banyonun, mutfağın güvenli düzenlenmesi açıklanır.",
+          "weights": "2,5,3,2,3,1,1,7,7,2,3,3"
         },
         {
           "theme": "Engelli Bireylerde Toplumsal Uyum",
           "hours": "18",
-          "E": "Engelli Bireylerin Sorunları\nEngelli Bireylerde Yaşam Kalitesi",
-          "D": "Engelli bireylerin karşılaştığı sorunları açıklar.\nEngelli bireylerin günlük yaşamda karşılaşılan sorunlar açıklanır.\nEngelli bireylerde yaşam kalitesi kavramını açıklar.\nEngelli bireylerde yaşam kalitesini yükseltmenin önemi açıklanır.\nEngelli bireylerde yaşam kalitesini etkileyen faktörler açıklanır.\nEngelli bireylere karşı tutum ve davranış önerileri açıklanır."
+          "E": "Engelli Bireylerin Sorunları – Fiziksel Çevre ve Ulaşım Problemleri\nKonutların Engelli Bireylere Uygun Olmaması\nEngelli Bireylerin Sorunları – Rehabilitasyon Programlarına Erişim Yetersizliği\nEngelli Bireylerin Sorunları – Eğitim Olanaklarından Yararlanmada Sınırlılıklar\nEngelli Bireylerin Sorunları – Toplumsal Ayrımcılık\nEngelli Bireylerin Sorunları – Sosyal Hayata Katılım Problemleri\nEngelli Bireylerin Sorunları – Ailede ve Özel Yaşamda Problemler\nEngelli Bireylerin Sorunları – İstihdama Katılım\nEngelli Bireylerin Sorunları – Teknolojiye Erişimde Sınırlılıklar\nEngelli Bireylerin Yaşam Kalitesini Yükseltmenin Önemi\nEngelli Bireylerde Yaşam Kalitesini Etkileyen Faktörler\nEngelli Bireylere Karşı Tutum ve Davranış Önerileri",
+          "D": "Engelli bireylerin karşılaştığı sorunları açıklar.\nEngelli bireylerin karşılaştığı sorunları açıklar.\nEngelli bireylerin günlük yaşamda karşılaşılan sorunlar açıklanır.\nEngelli bireylerin günlük yaşamda karşılaşılan sorunlar açıklanır.\nEngelli bireylerde yaşam kalitesi kavramını açıklar.\nEngelli bireylerde yaşam kalitesi kavramını açıklar.\nEngelli bireylerde yaşam kalitesini yükseltmenin önemi açıklanır.\nEngelli bireylerde yaşam kalitesini yükseltmenin önemi açıklanır.\nEngelli bireylerde yaşam kalitesini etkileyen faktörler açıklanır.\nEngelli bireylerde yaşam kalitesini etkileyen faktörler açıklanır.\nEngelli bireylere karşı tutum ve davranış önerileri açıklanır.\nEngelli bireylere karşı tutum ve davranış önerileri açıklanır.",
+          "weights": "2,1,1,1,1,1,1,1,3,1,1,1"
         },
         {
           "theme": "Engelli Bireylere Sosyal Destek Veren Kurum ve Kuruluşlar",
           "hours": "18",
-          "E": "Engelli Bireylere Yönelik Yasal Uygulamalar\nUlusal Kurum Ve Kuruluşlar\nUluslararası Kurum Ve Kuruluşlar",
-          "D": "Engelli bireylere yönelik düzenlenen yasal uygulamaları açıklar.\nÜlkemizde engelli bireylere yönelik verilen ulaşım, iletişim, eğitim, iş, rehabilitasyon, sağlık ve koruyucu hizmetler, bakım hizmetleri, sosyal yardımlar vb. alanlarda yapılan yasal düzenlemeler açıklanır.\nEngelli bireylere destek veren ulusal kurum ve kuruluşların görev ve sorumluluklarını açıklar.\nÜlkemizde engelli bireylere yönelik sosyal destek veren kurum ve kuruluşların yürüttüğü faaliyetler açıklanır.\nEngelli bireylere destek veren uluslararası kurum ve kuruluşların görev ve sorumluluklarını açıklar.\nEngelli bireylere yönelik sosyal destek veren uluslararası kurum ve kuruluşların yürüttüğü faaliyetler açıklanır."
+          "E": "Erişilebilirlik\nÇalışma ve İstihdam / Habilitasyon ve Rehabilitasyon\nErken Tanı ve Koruyucu Hizmetler / Destek ve Bakım Hizmetleri\nSosyal Yardımlar\nUlaşım Hizmetleri / Eğitim ve Öğretim Hizmetleri\nT.C. Aile ve Sosyal Hizmetler Bakanlığı / T.C. Sağlık Bakanlığı\nT.C. Millî Eğitim Bakanlığı\nT.C. Ulaştırma ve Altyapı Bakanlığı / T.C. Kültür ve Turizm Bakanlığı\nYerel Yönetimler / Engelliler Konfederasyonu\nAltı Nokta Körler Derneği\nTürkiye İşitme Engelliler Derneği\nBirleşmiş Milletler [United Nations (UN)]",
+          "D": "Engelli bireylere yönelik düzenlenen yasal uygulamaları açıklar.\nEngelli bireylere yönelik düzenlenen yasal uygulamaları açıklar.\nÜlkemizde engelli bireylere yönelik verilen ulaşım, iletişim, eğitim, iş, rehabilitasyon, sağlık ve koruyucu hizmetler, bakım hizmetleri, sosyal yardımlar vb. alanlarda yapılan yasal düzenlemeler açıklanır.\nÜlkemizde engelli bireylere yönelik verilen ulaşım, iletişim, eğitim, iş, rehabilitasyon, sağlık ve koruyucu hizmetler, bakım hizmetleri, sosyal yardımlar vb. alanlarda yapılan yasal düzenlemeler açıklanır.\nEngelli bireylere destek veren ulusal kurum ve kuruluşların görev ve sorumluluklarını açıklar.\nEngelli bireylere destek veren ulusal kurum ve kuruluşların görev ve sorumluluklarını açıklar.\nÜlkemizde engelli bireylere yönelik sosyal destek veren kurum ve kuruluşların yürüttüğü faaliyetler açıklanır.\nÜlkemizde engelli bireylere yönelik sosyal destek veren kurum ve kuruluşların yürüttüğü faaliyetler açıklanır.\nEngelli bireylere destek veren uluslararası kurum ve kuruluşların görev ve sorumluluklarını açıklar.\nEngelli bireylere destek veren uluslararası kurum ve kuruluşların görev ve sorumluluklarını açıklar.\nEngelli bireylere yönelik sosyal destek veren uluslararası kurum ve kuruluşların yürüttüğü faaliyetler açıklanır.\nEngelli bireylere yönelik sosyal destek veren uluslararası kurum ve kuruluşların yürüttüğü faaliyetler açıklanır.",
+          "weights": "5,2,2,2,6,2,1,2,1,1,3,3"
         }
       ],
       "hash": "8245eab2dbd3eec72d0b28276f7bb962d4ab8f76418ed875c5f146227a7016f6",
@@ -1236,14 +1251,16 @@
         {
           "theme": "Gelişim Alanları",
           "hours": "28",
-          "E": "Gelişim İlkeleri\nGelişim Dönemleri\nGelişim Alanları\nGelişim Kuramları",
-          "D": "Gelişimi ilkelerini açıklar.\nGelişim ile ilgili temel kavramlar açıklanır.\nGelişime etki eden faktörler açıklanır.\nGelişim ilkeleri açıklanır.\nGelişim dönemlerini gruplandırır.\nGelişim dönemleri açıklanır.\nÇocukların gelişim alanlarını açıklar.\nGelişim dönemlerine göre çocukların gelişim alanları açıklanır.\nGelişimi farklı kuramlara göre analiz eder."
+          "E": "Gelişimle İlgili Temel Kavramlar\nGelişime Etki Eden Faktörler\nGelişim Dönemleri – Doğum Öncesi Dönem / Bebeklik Dönemi\nGelişim Dönemleri – İlk Çocukluk Dönemi\nGelişim Dönemleri – Son Çocukluk Dönemi\nGelişim Dönemleri – Ergenlik Dönemi / Genç Yetişkinlik Dönemi\nGelişim Dönemleri – Orta Yetişkinlik Dönemi\nGelişim Dönemleri – İleri Yetişkinlik Dönemi\nFiziksel Gelişim / Bilişsel Gelişim\nDuygusal ve Sosyal Gelişim\nGelişim Kuramları – Psikanalitik Kuramlar\nBilişsel Kuramlar / Ahlak Gelişimi Kuramı",
+          "D": "Gelişimi ilkelerini açıklar.\nGelişimi ilkelerini açıklar.\nGelişim ile ilgili temel kavramlar açıklanır.\nGelişime etki eden faktörler açıklanır.\nGelişim ilkeleri açıklanır.\nGelişim ilkeleri açıklanır.\nGelişim dönemlerini gruplandırır.\nGelişim dönemleri açıklanır.\nÇocukların gelişim alanlarını açıklar.\nÇocukların gelişim alanlarını açıklar.\nGelişim dönemlerine göre çocukların gelişim alanları açıklanır.\nGelişimi farklı kuramlara göre analiz eder.",
+          "weights": "2,11,11,11,1,1,1,1,15,6,5,5"
         },
         {
           "theme": "Çocukların Temel İhtiyaçları",
           "hours": "24",
-          "E": "Bebek ve Çocukların Fiziksel, Sosyal, Psikolojik Temel İhtiyaçları\nBebek ve Çocuklarda Uyum Problemleri\nBebek ve Çocuklarda Kişisel Bakım\nBebek ve Çocuklarda Sık Görülebilecek Sağlık Sorunları\nBebek ve Çocukların Sosyal ve Psikolojik İhtiyaçlarının Giderilmesi",
-          "D": "Bebek ve çocukların temel ihtiyaçlarını fiziksel, sosyal ve psikolojik açıdan inceler.\nÇocukların fiziksel, sosyal ve psikolojik ihtiyaçları örnek verilerek açıklanır.\nBebek ve çocukların temel ihtiyaçların karşılanmadığı durumlarda bireylerin yaşadığı problemleri araştırır.\nBebek ve çocuklarda kişisel bakım ihtiyaçlarının giderilmesini gösterir.\nBebeklerde kişisel bakım sürecini inceler.\nBebeklerde kişisel bakımın nasıl olması gerektiği uygulamayla gösterilir.\nÇocuklarda tuvalet eğitimi, saç bakımı, el ve ayak bakımı ağız ve diş bakımı, banyo süreci, giyinme ve soyunma ihtiyaçları örneklerle açıklanır.\nÇocuklarda kişisel bakımın nasıl olması gerektiği uygulamayla gösterilir.\nBebek ve çocuklarda sık görülebilecek sağlık sorunlarını açıklar.\nBebek ve çocuklarda sık görülebilecek sağlık sorunları açıklanır.\nAşı takipleri açıklanır.\nBebek ve çocuklara yönelik koruyucu sağlık hizmeti veren kurum ve kuruluşlar açıklanır.\nBebek ve çocukların sosyal ve psikolojik ihtiyaçlarının giderilmesine yönelik tedbirleri planlar.\nBebek ve çocukların sosyal ve psikolojik ihtiyaçlarının giderilmesinde dikkat edilecek hususlar incelenir.\nSosyal ve psikolojik ihtiyaçların giderilmesine yönelik uygulanacak düzenlemeleri planlar."
+          "E": "Bebek ve Çocukların Fiziksel İhtiyaçları\nBebek ve Çocukların Sosyal İhtiyaçları\nBebek ve Çocuklarda Beslenme Sorunları\nBebek ve Çocuklarda Psikolojik/ Sosyal Uyum Problemleri\nBebek ve Çocuklarda Aşı\nSevme ve Sevilme İhtiyacının Giderilmesi\nÖğrenme İhtiyacının Giderilmesi / Başarı İhtiyacının Giderilmesi\nBağlılık İhtiyacının Giderilmesi\nÇocuk Haklarının Tarihsel Gelişimi\nUluslararası Çocuk Hakları Sözleşmesi’nde Yer Alan Maddeler\nÇocuk Koruma Kanunu / Koruyucu ve Destekleyici Tedbirler\nÇocuk İhmali / Çocuk İstismarı",
+          "D": "Bebek ve çocukların temel ihtiyaçlarını fiziksel, sosyal ve psikolojik açıdan inceler.\nÇocukların fiziksel, sosyal ve psikolojik ihtiyaçları örnek verilerek açıklanır.\nBebek ve çocukların temel ihtiyaçların karşılanmadığı durumlarda bireylerin yaşadığı problemleri araştırır.\nBebek ve çocuklarda kişisel bakım ihtiyaçlarının giderilmesini gösterir.\nBebeklerde kişisel bakımın nasıl olması gerektiği uygulamayla gösterilir.\nÇocuklarda tuvalet eğitimi, saç bakımı, el ve ayak bakımı ağız ve diş bakımı, banyo süreci, giyinme ve soyunma ihtiyaçları örneklerle açıklanır.\nÇocuklarda kişisel bakımın nasıl olması gerektiği uygulamayla gösterilir.\nBebek ve çocuklarda sık görülebilecek sağlık sorunlarını açıklar.\nAşı takipleri açıklanır.\nBebek ve çocuklara yönelik koruyucu sağlık hizmeti veren kurum ve kuruluşlar açıklanır.\nBebek ve çocukların sosyal ve psikolojik ihtiyaçlarının giderilmesine yönelik tedbirleri planlar.\nBebek ve çocukların sosyal ve psikolojik ihtiyaçlarının giderilmesinde dikkat edilecek hususlar incelenir.",
+          "weights": "5,5,3,20,8,2,1,6,6,7,3,3"
         },
         {
           "theme": "Çocuk Hakları ve Hukuku",
@@ -1260,14 +1277,16 @@
         {
           "theme": "Gençlere Sosyal Destek Veren Kurum ve Kuruluşlar",
           "hours": "20",
-          "E": "Ulusal Kurum ve Kuruluşlar\nUluslararası Kurum ve Kuruluşlar",
-          "D": "Gençlik hizmeti veren ulusal kurum ve kuruluşların görev ve sorumluluklarını açıklar.\nGençlik hizmetlerinin önemi açıklanır.\nUlusal düzeyde gençlik hizmeti veren kurum ve kuruluşlar açıklanır.\nGençlik hizmeti veren uluslararası kurum ve kuruluşların görev ve sorumluluklarını açıklar.\nUluslararası düzeyde gençlik hizmeti veren kurum ve kuruluşların görev ve sorumluluklar açıklanır."
+          "E": "Ulusal Kurum ve Kuruluşlar – Gençlik Hizmetlerinin Önemi\nUlusal Düzeyde Gençlik Hizmeti Veren Kurum ve Kuruluşlar\nUluslararası Organizasyonlar ve Dış İlişkiler Genel Müdürlüğü\nAvrupa Birliği Eğitim ve Gençlik Programları Merkezi (Türkiye Ulusal Ajansı)\nEurodesk (Avrupa Bilgi Ağı)",
+          "D": "Gençlik hizmeti veren ulusal kurum ve kuruluşların görev ve sorumluluklarını açıklar.\nGençlik hizmetlerinin önemi açıklanır.\nUlusal düzeyde gençlik hizmeti veren kurum ve kuruluşlar açıklanır.\nGençlik hizmeti veren uluslararası kurum ve kuruluşların görev ve sorumluluklarını açıklar.\nUluslararası düzeyde gençlik hizmeti veren kurum ve kuruluşların görev ve sorumluluklar açıklanır.",
+          "weights": "1,10,10,3,3"
         },
         {
           "theme": "Çocuklarda ve Gençlerde Uyum Problemleri",
           "hours": "24",
-          "E": "Çocuklarda Uyum ve Uyumsuzluk\nGençlerde Uyum\nGençlerde Sık Görülen Uyum Problemleri",
-          "D": "Çocuklarda uyum ve uyumsuzluğu açıklar.\nÇocuklarda uyum ve uyumsuzluğu açıklanır.\nDavranış ve uyum problemlerini sınıflandırılır.\nDavranış ve uyum problemlerine çözüm yolları geliştirilir.\nGençlerde uyum kavramını açıklar.\nErgenlikte uyum kavramı açıklanır.\nErgenin toplumsal uyumuna etki eden faktörler açıklanır.\nGençlerde sık görülen uyum problemlerini açıklar.\nErgenlik döneminde en sık rastlanan heyecan biçimleri açıklanır.\nErgenin kaygıları açıklanır.\nAilenin ve çevrenin ergene karşı tutum ve davranışlarına öneriler örneklerle açıklanır."
+          "E": "Davranış ve Uyum Problemlerinin Sınıflandırılması ve Çözüm Yolları\nGençlerde Uyum – Ergenlikte Uyum\nGençlerde Uyum – Ergenin Toplumsal Uyumuna Etki Eden Faktörler\nErgenlik Döneminde En Sık Rastlanan Heyecan Biçimleri\nErgenin Kaygıları\nAilenin ve Çevrenin Ergene Karşı Tutum ve Davranışlarına Öneriler",
+          "D": "Çocuklarda uyum ve uyumsuzluğu açıklar.\nÇocuklarda uyum ve uyumsuzluğu açıklanır.\nDavranış ve uyum problemlerine çözüm yolları geliştirilir.\nErgenlikte uyum kavramı açıklanır.\nGençlerde sık görülen uyum problemlerini açıklar.\nErgenin kaygıları açıklanır.",
+          "weights": "10,3,4,3,2,2"
         }
       ],
       "hash": "97c3c404f9ef5dcda875a5634626b6fefe2ba2b709815e6f30b4df052e19aac0",
@@ -1287,20 +1306,22 @@
         {
           "theme": "Müşteri Şikâyetleri",
           "hours": "24",
-          "E": "Müşteri Şikâyetleri\nMüşteri Şikâyetlerinin Değerlendirilmesi",
-          "D": "Müşteri şikâyetlerini şikâyet tiplerine uygun olarak sınıflandırır. ● Müşteri kavramı açıklanır. ● Şikâyet nedenleri ve çeşitleri açıklanır. ● Müşteri şikâyet kanaları açıklanır. ● Müşteri şikâyet düzeyleri açıklanır. ● Müşteri tipleri açıklanır. ● Müşteri şikâyet yöntemleri açıklanır.\nMüşteri şikâyetlerinin değerlendirme ölçütlerine uygun olarak değerlendirir."
+          "E": "Müşteri Tanımı ve Müşteri Şikâyet Yöntemleri\nMüşteri Tipleri\nMüşteri Şikâyet Nedenleri ve Çeşitleri\nMüşteri Şikâyetleri – Şikâyet Kanalları\nMüşteri Şikâyetleri – Şikâyet Düzeyleri\nMüşteri Şikâyetlerinin Değerlendirilmesi ve Çözümlenmesi\nKuruluşların Müşteri Şikâyetlerine Yaklaşımları\nMüşteri Şikâyetlerine Cevap Verme ve Etkin Şikâyet Yönetimi",
+          "D": "Müşteri şikâyetlerini şikâyet tiplerine uygun olarak sınıflandırır. ● Müşteri kavramı açıklanır. ● Şikâyet nedenleri ve çeşitleri açıklanır. ● Müşteri şikâyet kanaları açıklanır. ● Müşteri şikâyet düzeyleri açıklanır. ● Müşteri tipleri açıklanır. ● Müşteri şikâyet yöntemleri açıklanır.\nMüşteri şikâyetlerini şikâyet tiplerine uygun olarak sınıflandırır. ● Müşteri kavramı açıklanır. ● Şikâyet nedenleri ve çeşitleri açıklanır. ● Müşteri şikâyet kanaları açıklanır. ● Müşteri şikâyet düzeyleri açıklanır. ● Müşteri tipleri açıklanır. ● Müşteri şikâyet yöntemleri açıklanır.\nMüşteri şikâyetlerini şikâyet tiplerine uygun olarak sınıflandırır. ● Müşteri kavramı açıklanır. ● Şikâyet nedenleri ve çeşitleri açıklanır. ● Müşteri şikâyet kanaları açıklanır. ● Müşteri şikâyet düzeyleri açıklanır. ● Müşteri tipleri açıklanır. ● Müşteri şikâyet yöntemleri açıklanır.\nMüşteri şikâyetlerini şikâyet tiplerine uygun olarak sınıflandırır. ● Müşteri kavramı açıklanır. ● Şikâyet nedenleri ve çeşitleri açıklanır. ● Müşteri şikâyet kanaları açıklanır. ● Müşteri şikâyet düzeyleri açıklanır. ● Müşteri tipleri açıklanır. ● Müşteri şikâyet yöntemleri açıklanır.\nMüşteri şikâyetlerinin değerlendirme ölçütlerine uygun olarak değerlendirir.\nMüşteri şikâyetlerinin değerlendirme ölçütlerine uygun olarak değerlendirir.\nMüşteri şikâyetlerinin değerlendirme ölçütlerine uygun olarak değerlendirir.\nMüşteri şikâyetlerinin değerlendirme ölçütlerine uygun olarak değerlendirir.",
+          "weights": "4,3,2,2,5,1,1,1"
         },
         {
           "theme": "Tüketici Hakem Heyeti",
           "hours": "24",
-          "E": "Tüketici Hakem Heyeti Kurulum Amacı\nTüketici Hakem Heyeti ve Tüketici Mahkemeleri Çalışma, Usul ve Esasları\nTüketicinin Korunması Kanunu",
-          "D": "Tüketici Hakem Heyetinin kurulma amaçlarını açıklar. ● Tüketici Hakem Heyetlerinin kuruluş amaçları açıklanır.\nTüketici Hakem Heyeti ve Tüketici Mahkemelerinin çalışma, usul ve esaslarını açıklar. ● Tüketici Hakem Heyetlerinin üyeleri ve görevleri açıklanır. ● Tüketici Hakem Heyeti raportörünün görev ve sorumlukları açıklanır. ● Tüketici mahkemesine başvuru süreci ve başvuru yolları açıklanır. ● Tüketici mahkemesine başvuru dilekçesinin nasıl yazılacağı örneklerle açıklanır. ● Tüketici mahkemelerinin işleyişi açıklanır.\nTüketicinin Korunması Kanununun kapsamını açıklar. ● Tüketicinin Korunması Kanunu’na göre tüketicinin seçim hakları açıklanır."
+          "E": "Tüketici Hakem Heyetlerinin Üyeleri ve Görevleri\nTüketici Hakem Heyeti Raportörünün Görev ve Sorumlukları\nTüketici Mahkemesine Başvuru Süreci ve Başvuru Yolları\nTüketici Mahkemesine Başvuru Dilekçesi Yazımı\nTüketici Mahkemelerinin İşleyişi\nTüketicinin Korunması Hakkındaki Kanun’a Göre Tüketicinin",
+          "D": "Tüketici Hakem Heyetinin kurulma amaçlarını açıklar. ● Tüketici Hakem Heyetlerinin kuruluş amaçları açıklanır.\nTüketici Hakem Heyetinin kurulma amaçlarını açıklar. ● Tüketici Hakem Heyetlerinin kuruluş amaçları açıklanır.\nTüketici Hakem Heyeti ve Tüketici Mahkemelerinin çalışma, usul ve esaslarını açıklar. ● Tüketici Hakem Heyetlerinin üyeleri ve görevleri açıklanır. ● Tüketici Hakem Heyeti raportörünün görev ve sorumlukları açıklanır. ● Tüketici mahkemesine başvuru süreci ve başvuru yolları açıklanır. ● Tüketici mahkemesine başvuru dilekçesinin nasıl yazılacağı örneklerle açıklanır. ● Tüketici mahkemelerinin işleyişi açıklanır.\nTüketici Hakem Heyeti ve Tüketici Mahkemelerinin çalışma, usul ve esaslarını açıklar. ● Tüketici Hakem Heyetlerinin üyeleri ve görevleri açıklanır. ● Tüketici Hakem Heyeti raportörünün görev ve sorumlukları açıklanır. ● Tüketici mahkemesine başvuru süreci ve başvuru yolları açıklanır. ● Tüketici mahkemesine başvuru dilekçesinin nasıl yazılacağı örneklerle açıklanır. ● Tüketici mahkemelerinin işleyişi açıklanır.\nTüketicinin Korunması Kanununun kapsamını açıklar. ● Tüketicinin Korunması Kanunu’na göre tüketicinin seçim hakları açıklanır.\nTüketicinin Korunması Kanununun kapsamını açıklar. ● Tüketicinin Korunması Kanunu’na göre tüketicinin seçim hakları açıklanır."
         },
         {
           "theme": "Ürün İade ve Değişim",
           "hours": "24",
-          "E": "Ürün İadesi ve Değişim\nAyıplı Ürün İşlemleri",
-          "D": "Ürün iadesinin ve değişimin gerçekleşme koşullarını açıklar. ● Ayıplı mal/hizmet kavramı açıklanır. ● Ayıplı mal/hizmet çeşitleri açıklanır. ● Ayıplı mal iadesi zamanaşımı açılanır. ● Ayıplı mal/hizmet mevzuatı açıklanır.\nAyıplı ürün iade ve değişim işlemlerinin koşullarına uygun olarak gerçekleştirilmesini tarif eder. ● Ürünün nasıl alınacağı açıklanır. ● Alışveriş şekline göre ürünün ayıbını tespit etmede izlenmesi gereken yollar tarif edilir. ● Ürün iadesi için gerekli satış belgelerinin neler olduğu açıklanır."
+          "E": "Ürün İadesi ve Değişim – Ayıplı Mal ve Hizmet\nÜrün İadesi ve Değişim – Ayıplı Mal ve Hizmet Çeşitleri\nÜrün İadesi ve Değişim – Ayıplı Mal İadesi Zaman Aşımı\nÜrün İadesi ve Değişim – Ayıplı Mal/Hizmet Mevzuatı\nÜrünün Alınması\nAlışveriş Şekline Göre Ürünün Ayıbını Tespit Etme Yolları\nÜrün İadesi İçin Gerekli Satış Belgeleri",
+          "D": "Ürün iadesinin ve değişimin gerçekleşme koşullarını açıklar. ● Ayıplı mal/hizmet kavramı açıklanır. ● Ayıplı mal/hizmet çeşitleri açıklanır. ● Ayıplı mal iadesi zamanaşımı açılanır. ● Ayıplı mal/hizmet mevzuatı açıklanır.\nÜrün iadesinin ve değişimin gerçekleşme koşullarını açıklar. ● Ayıplı mal/hizmet kavramı açıklanır. ● Ayıplı mal/hizmet çeşitleri açıklanır. ● Ayıplı mal iadesi zamanaşımı açılanır. ● Ayıplı mal/hizmet mevzuatı açıklanır.\nÜrün iadesinin ve değişimin gerçekleşme koşullarını açıklar. ● Ayıplı mal/hizmet kavramı açıklanır. ● Ayıplı mal/hizmet çeşitleri açıklanır. ● Ayıplı mal iadesi zamanaşımı açılanır. ● Ayıplı mal/hizmet mevzuatı açıklanır.\nÜrün iadesinin ve değişimin gerçekleşme koşullarını açıklar. ● Ayıplı mal/hizmet kavramı açıklanır. ● Ayıplı mal/hizmet çeşitleri açıklanır. ● Ayıplı mal iadesi zamanaşımı açılanır. ● Ayıplı mal/hizmet mevzuatı açıklanır.\nAyıplı ürün iade ve değişim işlemlerinin koşullarına uygun olarak gerçekleştirilmesini tarif eder. ● Ürünün nasıl alınacağı açıklanır. ● Alışveriş şekline göre ürünün ayıbını tespit etmede izlenmesi gereken yollar tarif edilir. ● Ürün iadesi için gerekli satış belgelerinin neler olduğu açıklanır.\nAyıplı ürün iade ve değişim işlemlerinin koşullarına uygun olarak gerçekleştirilmesini tarif eder. ● Ürünün nasıl alınacağı açıklanır. ● Alışveriş şekline göre ürünün ayıbını tespit etmede izlenmesi gereken yollar tarif edilir. ● Ürün iadesi için gerekli satış belgelerinin neler olduğu açıklanır.\nAyıplı ürün iade ve değişim işlemlerinin koşullarına uygun olarak gerçekleştirilmesini tarif eder. ● Ürünün nasıl alınacağı açıklanır. ● Alışveriş şekline göre ürünün ayıbını tespit etmede izlenmesi gereken yollar tarif edilir. ● Ürün iadesi için gerekli satış belgelerinin neler olduğu açıklanır.",
+          "weights": "2,2,1,4,2,3,3"
         }
       ],
       "hash": "662f12f72d32f224c399d3bb6cdda7f0c3ea1a627f8bb8c98f6305b9f42858dc",

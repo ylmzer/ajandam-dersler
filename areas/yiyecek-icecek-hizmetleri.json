@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 1,
+  "version": 2,
   "area": "Yiyecek İçecek Hizmetleri",
   "courses": [
     {
@@ -11,70 +11,77 @@
         {
           "theme": "Mutfakta Sağlık ve Güvenlik Sistemleri",
           "hours": "10",
-          "D": "Mutfakta sağlık ve güvenlik sistemlerini açıklayabilme",
-          "E": "Mutfakta Güvenlik Sistemleri Mutfaktaki Tehlike ve Kazalar Gıda Zehirlenmesi Mutfakta İlkyardım",
+          "D": "Mutfakta sağlık ve güvenlik sistemlerini açıklayabilme\nMutfakta sağlık ve güvenlik sistemlerini açıklayabilme\nMutfakta sağlık ve güvenlik sistemlerini açıklayabilme\nMutfakta sağlık ve güvenlik sistemlerini açıklayabilme\nMutfakta sağlık ve güvenlik sistemlerini açıklayabilme\nMutfakta sağlık ve güvenlik sistemlerini açıklayabilme\nMutfakta sağlık ve güvenlik sistemlerini açıklayabilme\nMutfakta sağlık ve güvenlik sistemlerini açıklayabilme\nMutfakta sağlık ve güvenlik sistemlerini açıklayabilme\nMutfakta sağlık ve güvenlik sistemlerini açıklayabilme",
+          "E": "Mutfakta Güvenlik Sistemleri – Güvenlik Sistemlerinin Önemi\nMutfakta Güvenli Ortam Sağlamak İçin Uyulması Gereken Kurallar\nKaza ve Tehlike Kavramları / Kazalara Sebep Olan Faktörler\nMutfakta Meydana Gelen Yaygın Kazalar\nKazaları Önlemek İçin Alınması Gereken Tedbirler\nGıda Zehirlenmesi Belirtileri\nMutfakta İlk Yardım Gerektiren Durumlar\nMutfakta İlk Yardım – Kanamalarda İlk Yardım / Yaralanmalarda İlk Yardım\nMutfakta İlk Yardım – Yanıklarda İlk Yardım\nMutfakta İlk Yardım – Zehirlenmelerde İlk Yardım / Solunum Yolu Tıkanıklıklarında İlk Yardım",
           "steps": "Mutfakta oluşabilecek tehlike ve kazalara yönelik senaryolar oluşturmak Mutfaktaki tehlike ve kazalara karşı oluşturulan senaryolara karşı önlem ve tedbirleri almak Mutfak atölyesinde riskleri belirlemek üzere çeşitli öğrenme etkinlikleri (ramak kala vb.) düzenlemek Gıda zehirlenmesi türleri ile zehirlenmeye neden olan etmenleri ilişkilendirmek Mutfakta oluşabilecek dış kanamalara, yaralanmalara ve zehirlenmelere karşı örnek senaryolar oluşturularak değerlendirme yapmak",
           "skills": "SDB2.2, SDB3.3",
-          "values": "D16.3"
+          "values": "D16.3",
+          "weights": "2,5,8,1,7,2,2,3,3,3"
         },
         {
           "theme": "Kişisel Hijyen",
           "hours": "8",
-          "D": "Kişisel hijyeni yapabilme",
-          "E": "Kişisel Bakım İş Kıyafetleri Vücut Mekaniğine Uygun Hareketler",
+          "D": "Kişisel hijyeni yapabilme\nKişisel hijyeni yapabilme\nKişisel hijyeni yapabilme\nKişisel hijyeni yapabilme\nKişisel hijyeni yapabilme\nKişisel hijyeni yapabilme\nKişisel hijyeni yapabilme\nKişisel hijyeni yapabilme",
+          "E": "Kişisel Hijyenin Önemi\nKişisel Bakım – Vücut Temizliği / El ve Ayak Bakımı\nKişisel Bakım – Ağız ve Diş Bakımı / Saç Bakımı\nCilt Bakımı / İş Kıyafeti ve Kullanımı\nİş Kıyafetinin Bakımı ve Temizliği\nDoğru Teknikle Eklem ve Kasların Kullanılması\nDoğru Taşıma ve Ağırlık Kaldırma Teknikleri / Sırt ve Bel Egzersizleri\nPersonelin Üzerinde Bulundurması Gereken İşe Uygun Araç Gereç ve Özellikleri",
           "steps": "El bakımı ile ilgili malzemeleri hazırlamak ve el bakımını yapmak Ağız ve diş bakımı ile ilgili malzemeleri hazırlamak Vücut egzersizleri yapmak Doğru oturma ve ayakta durma tekniklerini uygulamak Vücut mekaniklerine uygun taşıma ve ağırlık kaldırmak Sırt ve bel egzersizleri yapmak",
           "skills": "SDB2.1",
           "values": "D16.3, D13.4",
-          "literacy": "OB1, OB7"
+          "literacy": "OB1, OB7",
+          "weights": "1,5,3,8,2,3,1,1"
         },
         {
           "theme": "Hijyen ve Sanitasyon",
           "hours": "10",
-          "D": "Hijyen ve sanitasyon kurallarını açıklayabilme",
-          "E": "Hijyen ve Sanitasyon ile İlgili Mevzuat ve Sistemler Gıda Hijyeni Çalışma Ortamı Hijyeni Ekipman Hijyeni",
+          "D": "Hijyen ve sanitasyon kurallarını açıklayabilme\nHijyen ve sanitasyon kurallarını açıklayabilme\nHijyen ve sanitasyon kurallarını açıklayabilme\nHijyen ve sanitasyon kurallarını açıklayabilme\nHijyen ve sanitasyon kurallarını açıklayabilme\nHijyen ve sanitasyon kurallarını açıklayabilme\nHijyen ve sanitasyon kurallarını açıklayabilme\nHijyen ve sanitasyon kurallarını açıklayabilme\nHijyen ve sanitasyon kurallarını açıklayabilme\nHijyen ve sanitasyon kurallarını açıklayabilme",
+          "E": "Mevzuat ve Sistemler – Hijyen ve Sanitasyon ile İlgili Kavramlar\nMevzuat ve Sistemler – Hijyen ve Sanitasyon Kuralları / Gıda Güvenliği ve Önemi\nGıda Güvenliğinin Sağlanmasında Kullanılan Mevzuatlar\nMevzuat ve Sistemler – Türkiye’de Gıda Güvenliğinin Sağlanmasında Yetkili Olan Kuruluşlar\nGıda Hijyeni ile İlgili Ulusal Mevzuat\nBesin Hijyen İlkeleri\nÇalışma Ortamı Hijyeni – Mutfak Ortamında Uyulması Gereken Hijyen ve Sanitasyon İlkeleri\nÇalışma Ortamı Temizliğinde Dikkat Edilmesi Gereken Noktalar\nMutfak Ekipmanının Çeşitleri, Temizliği ve Önemi\nEkipmanın Temizliğinde Kullanılacak Araç Gereç ve Uyulması Gereken İlkeler",
           "steps": "Ulusal ve uluslararası gıda mevzuatları incelemek Türk Gıda Kodeksi ile ilgili sunu hazırlamak Gıda hijyeninde bulunan tehlikeli ısı noktaları çizelgesini incelemek ve hazırlamak Gıda hijyeninde kullanılan renkler ile ilgili görseller hazırlamak",
           "skills": "SDB2.1",
           "values": "D3.3",
-          "literacy": "OB1, OB4"
+          "literacy": "OB1, OB4",
+          "weights": "1,2,1,2,4,6,1,2,2,2"
         },
         {
           "theme": "Mutfak Üniteleri",
           "hours": "10",
-          "D": "Mutfak ünitelerini açıklayabilme",
-          "E": "Mutfak ve Mutfak Çeşitleri Hazırlık Ünitesi Pişirme Ünitesi Bulaşık Yıkama Ünitesi Mutfak Depoları",
+          "D": "Mutfak ünitelerini açıklayabilme\nMutfak ünitelerini açıklayabilme\nMutfak ünitelerini açıklayabilme\nMutfak ünitelerini açıklayabilme\nMutfak ünitelerini açıklayabilme\nMutfak ünitelerini açıklayabilme\nMutfak ünitelerini açıklayabilme",
+          "E": "Mutfak ve Mutfak Çeşitleri – Mutfağın Tarihsel Gelişimi\nMutfak Çeşitleri\nMutfak Üniteleri\nMutfak Çeşitlerine Uygun Mutfak Ünitelerinin Planlanması\nHazırlık Ünitesinde Kullanılan Araç Gereç ve Özellikleri\nPişirme Ünitesinde Kullanılan Araç Gereç ve Özellikleri\nMutfak Depoları – Depo Çeşitleri",
           "steps": "Atölyelerde bulunan mutfak üniteleri ve araç gereç öğrencilere gösterilerek anlatmak Mutfakta bulunan araç gereçten oluşan görseller hazırlamak",
           "skills": "SDB2.1",
-          "literacy": "OB1, OB4"
+          "literacy": "OB1, OB4",
+          "weights": "2,4,4,3,8,16,16"
         },
         {
           "theme": "Besin Ögeleri",
           "hours": "12",
-          "D": "Besin ögelerini açıklayabilme",
-          "E": "Beslenme Karbonhidratlar Proteinler Yağlar Vitaminler Mineraller Su",
+          "D": "Besin ögelerini açıklayabilme\nBesin ögelerini açıklayabilme\nBesin ögelerini açıklayabilme\nBesin ögelerini açıklayabilme\nBesin ögelerini açıklayabilme\nBesin ögelerini açıklayabilme\nBesin ögelerini açıklayabilme\nBesin ögelerini açıklayabilme\nBesin ögelerini açıklayabilme\nBesin ögelerini açıklayabilme\nBesin ögelerini açıklayabilme\nBesin ögelerini açıklayabilme",
+          "E": "Yeterli ve Dengeli Beslenme / Yaşam İçin Gerekli Besin ve Besin Ögeleri\nBesinlerin Vücuda Alımı ve Kullanımı\nKarbonhidratların Sindirimi / Karbonhidrat Kaynakları\nKarbonhidratların Yetersizliği ve Aşırı Tüketiminin Sağlık Üzerindeki Etkileri\nProteinlerin Sindirimi / Proteinlerin Vücut Çalışmasındaki Görevleri\nProteinler – Protein Kaynakları / Günlük Protein İhtiyacının Belirlenmesi\nYağların Yapısı / Yağların Sindirimi\nYağların Vücut Çalışmasındaki Görevleri\nGünlük Yağ İhtiyacının Belirlenmesi / Vitaminlerin Görevleri\nVitaminlerin Gruplandırılması / Minerallerin Görevleri\nMinerallerin Gruplandırılması / Suyun Vücut Çalışmasındaki Görevleri\nMineraller – Su Kaynakları / Su Gereksinimi",
           "steps": "Bazal metabolizma oranının hesaplamasını yapmak Fiziksel aktivite ile harcanan enerjinin hesaplanmasını yapmak Günlük enerji ihtiyacını hesaplamak Beden kitle indeksinin hesaplamasını yapmak",
           "skills": "SDB2.1, SDB2.2",
           "values": "D3.3, D13.1",
-          "literacy": "OB1, OB4"
+          "literacy": "OB1, OB4",
+          "weights": "2,11,2,3,2,4,5,1,4,9,11,11"
         },
         {
           "theme": "Besin Grupları",
           "hours": "12",
-          "D": "Besin gruplarını açıklayabilme",
-          "E": "Et, Yumurta, Kuru Baklagiller ve Yağlı Tohumlar Süt ve Türevleri Tahıllar ve Türevleri Sebzeler ve Meyveler Yağlar ve Şekerler",
+          "D": "Besin gruplarını açıklayabilme\nBesin gruplarını açıklayabilme\nBesin gruplarını açıklayabilme\nBesin gruplarını açıklayabilme\nBesin gruplarını açıklayabilme\nBesin gruplarını açıklayabilme\nBesin gruplarını açıklayabilme\nBesin gruplarını açıklayabilme\nBesin gruplarını açıklayabilme\nBesin gruplarını açıklayabilme\nBesin gruplarını açıklayabilme\nBesin gruplarını açıklayabilme",
+          "E": "Etler\nYumurta\nKuru Baklagiller\nYağlı Tohumlar / Süt ve Türevlerinin Gruplandırılması\nSüt ve Türevlerinin Besin Değeri\nSüt ve Türevlerinin Günlük Porsiyon Miktarları\nTahıllar ve Türevleri – Tahıl ve Türevlerinin Besin Değeri\nTahıllar ve Türevlerinin Günlük Porsiyon Miktarları\nSebzeler ve Meyveler – Sebze ve Meyvelerin Besin Değeri\nSebzeler ve Meyveler – Sebze ve Meyvelerin Günlük Porsiyon Miktarları\nYağlar ve Şekerler – Yağ ve Şeker Kaynaklarının Gruplandırılması\nYağlar ve Şekerlerin Besin Değeri",
           "steps": "Besin piramidi görseli hazırlamak Besin gruplarından oluşan görseller hazırlamak Besin gruplarından oluşan örnekleri sınıfta incelemek",
           "skills": "SDB2.1",
           "values": "D3.3, D13.1, D13.4",
-          "literacy": "OB1, OB4"
+          "literacy": "OB1, OB4",
+          "weights": "2,3,2,6,1,3,1,3,1,2,3,3"
         },
         {
           "theme": "Menü Oluşturma",
           "hours": "10",
-          "D": "Menü oluşturabilme",
-          "E": "Menü Oluşturma Menü Kartları Hazırlama",
+          "D": "Menü oluşturabilme\nMenü oluşturabilme\nMenü oluşturabilme\nMenü oluşturabilme",
+          "E": "Menü Çeşitleri\nYemek Grupları\nGünlük, Haftalık, Aylık Yemek Listesi Hazırlama İlkeleri\nMenü Kartları Hazırlamada Dikkat Edilecek Noktalar",
           "steps": "Yemeklerin günlük porsiyon miktarı ve besin ögesi içeriğini belirlemek Günlük, haftalık ve aylık menü planlamak Kurum menü örnekleri incelemek Örnek menü hazırlamak Menü kartları tasarlamak",
           "skills": "SDB2.1",
           "values": "D13.1, D13.4",
-          "literacy": "OB1, OB4"
+          "literacy": "OB1, OB4",
+          "weights": "4,1,4,4"
         }
       ],
       "hash": "5b6dd3aa7d77f2c55d38bdfbf495bb4f432f1381ac29e65d11fde67609e94000",
@@ -147,8 +154,8 @@
         {
           "theme": "Servis Hazırlıkları",
           "hours": "36",
-          "D": "Servis hazırlık- ları yapabilme",
-          "E": "Salon Düzenlemesi Masa Üstü Servis Takımları Masa Örtüsü Serme Peçeteleri Katlama Kuver Açma Taşıma Ve Boş Toplama İçecek Bankosu",
+          "D": "Servis hazırlık- ları yapabilme\nServis hazırlık- ları yapabilme\nServis hazırlık- ları yapabilme\nServis hazırlık- ları yapabilme\nServis hazırlık- ları yapabilme\nServis hazırlık- ları yapabilme\nServis hazırlık- ları yapabilme",
+          "E": "Salon Düzenlemesi İşlemleri\nServis Takımlarını Servis Kurallarına Göre Masaya Yerleştirme\nMasa Üstü Servis Takımlarını Yerleştirme\nPeçeteleri Katlama – Kullanılacağı Yere ve Kullanım Amacına Uygun Peçete Katlama\nMenüye Uygun Kuver Açma\nMasa Üstü Servis Takımlarını Servis Kurallarına Uygun Şekilde Taşıma ve Boşları\nİçecek Bankosu Temizleme ve İçecek Malzemeleri Temin Etme",
           "steps": "Masaları temizlemek, taşımak ve yerleştirmek Metal servis takımlarını temizlemek, taşımak ve yerleştirmek. Tabakları, bardakları, servis takımlarını temizlemek, taşımak ve yerleştirmek Masa ve büfe örtülerini katlamak, sermek ve toplamak Peçeteleri kullanım yerlerine göre seçmek, katlamak ve yerleştirmek Tabakları, bardakları, metal servis takımlarını ve menaj takımlarını servis çeşitlerine uygun şekilde masaya yerleştirmek",
           "skills": "SDB2.1, SDB3.2",
           "values": "D3.1, D3.4"
@@ -156,46 +163,51 @@
         {
           "theme": "Bulaşık Yıkama ve Atık Yönetimi",
           "hours": "12",
-          "D": "Bulaşık yıkama ve atık yönetimi yapabilme",
-          "E": "Bulaşık Yıkama Atık Yönetimi",
-          "values": "D7.1"
+          "D": "Bulaşık yıkama ve atık yönetimi yapabilme\nBulaşık yıkama ve atık yönetimi yapabilme",
+          "E": "Elde ve Makinede Bulaşık Yıkama\nAtıkların Ayrıştırılması, Toplanması ve Ortamdan Uzaklaştırılması",
+          "values": "D7.1",
+          "weights": "8,8"
         },
         {
           "theme": "Garnitürler",
           "hours": "60",
-          "D": "Garnitürleri hazırlayabilme",
-          "E": "Uluslararası Doğrama Tekniklerinde Bıçak Kullanımı Uluslararası Pişirme Tekniklerini Kullanarak Garnitürleri Hazırlama Lezzet Verici Karışımları Hazırlama Sebzeleri Saklama",
+          "D": "Garnitürleri hazırlayabilme\nGarnitürleri hazırlayabilme\nGarnitürleri hazırlayabilme\nGarnitürleri hazırlayabilme",
+          "E": "Bıçak Kullanımında Temel İkeler\nUluslararası Pişirme Teknikleri\nLezzet Verici Karışımlar\nSebzeleri Tekniğine Uygun Saklama",
           "steps": "Bulaşıkları sıyırmak, gruplara ayırmak, elde veya makinede yıkamak ve yerleştirmek Bulaşık yıkama işlem basamaklarına göre bunların uygulamasını yapmak Sıfır atık ilkesine uygun olarak atıkları ortamdan uzaklaştırmak Öğrencilere geri dönüşümün önemi anlatmak ve farklı atık türlerini (kâğıt, plastik, cam vb.) sınıflandırmak Organik atıklardan kompost yapılabileceğini öğretmek ve basit bir kompost kutusu yapmak Atıkları azaltmak için neler yapabileceğini tartışmak Öğrencilerin çevre temizliği ve atık yönetimi bilincini artırmak için kampanyalar düzenlemek ve topluluk içinde farkındalık yaratmalarını sağlamak",
           "values": "D5.2",
-          "literacy": "OB8"
+          "literacy": "OB8",
+          "weights": "21,9,5,5"
         },
         {
           "theme": "Çorbalar",
           "hours": "60",
-          "D": "Çorbaları hazırlayabilme",
-          "E": "Çorba Ön Hazırlığı Temel Çorbalar Türk Mutfağına Özgü Çorbalar Uluslararası Çorbalar",
+          "D": "Çorbaları hazırlayabilme\nÇorbaları hazırlayabilme\nÇorbaları hazırlayabilme\nÇorbaları hazırlayabilme\nÇorbaları hazırlayabilme",
+          "E": "Çorba Ön Hazırlığı Yapma\nTemel Çorbaları Hazırlama\nTürk Mutfağına Özgü Çorbalar Hazırlama\nUluslararası Sıcak Çorbalar\nUluslararası Soğuk Çorbalar",
           "steps": "Sebzeleri ayıklamak, yıkamak ve soymak Kibrit çöpü (julienne), toplu iğne başı (brunoise), bıçak sırtı (paysane), zar doğrama (dice), parmak şeklinde (batonnnet), halka (vichy) ve iri parçalı doğrama (mirpoix) uluslararası usullerini uygulamak Farklı pişirme tekniklerini uygulayarak garnitürleri pişirmek ve servis etmek Sebze buketi, sebze grubu, defneli soğan, konkase domates, baharat torbası hazırlamak ve bunları uygun yemeklerde kullanmak Otları ve baharatları gruplandırarak uygun yemeklerde kullanmak Konserve, salamura, kurutma ve dondurma işlemlerini yaptırarak uygun sebze ve meyveleri saklamak",
           "skills": "SDB2.1, SDB2.2",
           "values": "D3.3, D7.2",
-          "literacy": "OB4"
+          "literacy": "OB4",
+          "weights": "10,9,8,3,3"
         },
         {
           "theme": "Yumurtalar",
           "hours": "24",
-          "D": "Yumurta pişirebilme",
-          "E": "Yumurtayı Pişirmeye Hazırlama Yumurtadan Ürünler Hazırlama",
+          "D": "Yumurta pişirebilme\nYumurta pişirebilme\nYumurta pişirebilme\nYumurta pişirebilme\nYumurta pişirebilme\nYumurta pişirebilme",
+          "E": "Yumurtanın Yapısı ve Besin Değeri\nYumurtanın Mutfaktaki Yeri ve Önemi\nYumurtanın Tazelik ve Bayatlık Kontrolü\nYumurtanın Saklanması\nYumurtaları Satın Alma ve Depolama İlkeleri\nYumurtadan Ürünler Hazırlama – Yumurtayla Hazırlanan Temel Ürünler",
           "steps": "Kahverengi, beyaz ve sebze fondları hazırlamak ve saklamak Berrak, kremalı, taneli, püreli çorba çeşitleri hazırlamak Türk mutfağına özgü et-tavuk suyu çorbaları hazırlamak Türk mutfağına özgü süzme çorbalar hazırlamak Türk mutfağına özgü yoğurtlu çorbalar hazırlamak Türk mutfağına özgü terbiyeli çorbalar hazırlamak Türk mutfağına özgü meyaneli çorbalar hazırlamak Tarhana çorbası hazırlamak Uluslararası soğuk ve sıcak çorba çeşitlerini hazırlamak",
-          "skills": "SDB2.1, SDB2.2"
+          "skills": "SDB2.1, SDB2.2",
+          "weights": "2,2,1,1,2,2"
         },
         {
           "theme": "Kolay Hamur İşleri",
           "hours": "24",
-          "D": "Kolay hamur işleri hazırlaya- bilme",
-          "E": "Kolay Hamur İşleri Hazırlama Hazır Ürünlerle Kolay Hamur İşleri Hazırlama",
+          "D": "Kolay hamur işleri hazırlaya- bilme\nKolay hamur işleri hazırlaya- bilme\nKolay hamur işleri hazırlaya- bilme\nKolay hamur işleri hazırlaya- bilme\nKolay hamur işleri hazırlaya- bilme\nKolay hamur işleri hazırlaya- bilme",
+          "E": "Kolay Hamur İşleri Hazırlama – Kek Çeşitleri ve Yapım Aşamaları\nKolay Hamur İşleri Hazırlama – Basit Kurabiye Çeşitleri ve Yapım Aşamaları\nKolay Hamur İşleri Hazırlama – Pizza Çeşitleri ve Yapım Aşamaları\nKolay Hamur İşleri Hazırlama – Poğaça Çeşitleri ve Yapım Aşamaları\nHazır Ürünlerle İstenen Pişkinlik, Renk, Tat ve Görünümde Ürünler Hazırlama\nHazır Yufka Kullanılarak Börek Çeşitleri Hazırlama",
           "steps": "Taze ve bayat yumurta testi yapmak Haşlama yumurta pişirmek Sahanda yumurta pişirmek Omlet pişirmek Krep çeşitleri pişirmek Pancake çeşitlerini pişirmek",
           "skills": "SDB2.2",
           "values": "D3.3, D3.4",
-          "literacy": "OB4"
+          "literacy": "OB4",
+          "weights": "10,8,7,7,6,6"
         }
       ],
       "hash": "69136e52e92b7ba6e3c20dc50c5529b373509512fda6352751da83c45ebab88e",
@@ -215,44 +227,44 @@
         {
           "theme": "Sıcak ve Soğuk",
           "hours": "39",
-          "E": "Sütten Yapılan Soslar\nDomatesten Yapılan Soslar\nSıvıyağdan Yapılan Soslar\nBeyaz fond İle Yapılan Soslar\nKahverengi fond İle Yapılan Soslar",
-          "D": "Reçetesine uygun şekilde sütle yapılan soslar hazırlayarak servis eder.\nReçetesine uygun şekilde domatesle yapılan soslar hazırlayarak hazırladığı sosları servis eder.\nReçetesine uygun şekilde sıvı yağla yapılan soslar hazırlayarak hazırladığı sosları servis eder.\nReçetesine uygun şekilde beyaz fondla yapılan soslar hazırlayarak hazırladığı sosları servis eder.\nKahverengi fondla yapılan soslar hazırlayarak hazırladığı sosları servis eder."
+          "E": "Sütten Yapılan Soslar – Sos kavramı ve çeşitleri, Soslar içeriğine göre sınıflandırılır\nSütten Yapılan Soslar – Sütten yapılan sos ve türeyenleri, türeyenlerin kullanım yerleri ve yapım – Servis teknikleri\nDomatesten Yapılan Soslar – Domatesten yapılan sos ve türeyenleri, türeyenlerin kullanım yerleri ve\nDomatesten Yapılan Soslar – Hazırlanan sosların; reçetesine uygun şekilde istenilen kıvam, renk ve\nSıvıyağdan Yapılan Soslar – Sıvı yağla yapılan sos ve türeyenleri, türeyenlerin kullanım yerleri ve\nSıvıyağdan Yapılan Soslar – Hazırlanan sosların; reçetesine uygun şekilde istenilen kıvam, renk ve\nBeyaz fond İle Yapılan Soslar – Sıvı yağla yapılan sos ve türeyenleri, türeyenlerin kullanım yerleri ve\nBeyaz fond İle Yapılan Soslar – Hazırlanan sosların; reçetesine uygun şekilde istenilen kıvam, renk ve\nKahverengi fondla yapılan sos ve türeyenleri, türeyenlerin kullanım\nHazırlanan sosların; reçetesine uygun şekilde istenilen kıvam, renk ve",
+          "D": "Reçetesine uygun şekilde sütle yapılan soslar hazırlayarak servis eder.\nReçetesine uygun şekilde sütle yapılan soslar hazırlayarak servis eder.\nReçetesine uygun şekilde domatesle yapılan soslar hazırlayarak hazırladığı sosları servis eder.\nReçetesine uygun şekilde domatesle yapılan soslar hazırlayarak hazırladığı sosları servis eder.\nReçetesine uygun şekilde sıvı yağla yapılan soslar hazırlayarak hazırladığı sosları servis eder.\nReçetesine uygun şekilde sıvı yağla yapılan soslar hazırlayarak hazırladığı sosları servis eder.\nReçetesine uygun şekilde beyaz fondla yapılan soslar hazırlayarak hazırladığı sosları servis eder.\nReçetesine uygun şekilde beyaz fondla yapılan soslar hazırlayarak hazırladığı sosları servis eder.\nKahverengi fondla yapılan soslar hazırlayarak hazırladığı sosları servis eder.\nKahverengi fondla yapılan soslar hazırlayarak hazırladığı sosları servis eder."
         },
         {
           "theme": "Et Yemekleri",
           "hours": "88",
-          "E": "Pilav Pişirme Teknikleri\nUluslararası Mutfaklarından Pilavlar\nTürk Mutfağına Özgü Pilavlar",
-          "D": "Pilav ile ilgili ön hazırlıkları yaparak tekniğine uygun pilav pişirir.\nReçetesine uygun uluslararası mutfaklara özgü pilavlar pişirir.\nReçetesine uygun Türk mutfağına özgü pilavlar pişirir."
+          "E": "Pilav Pişirme Teknikleri – Pilav pişirmede kullanılan tahıllar ve tahıl ürünlerini listeleyerek\nPilav Pişirme Teknikleri – Pilav pişirmede kullanılan araçlar ve gereçleri listeletir.ve pilav\nPilav Pişirme Teknikleri – Pilav pişirme için malzemelerin ön hazırlığını yaptırtır\nPilav Pişirme Teknikleri – Çeşitli teknikler ile pilavları pişirtir\nPilav Pişirme Teknikleri – Pişirdiği pilavları dinlendirerek Servise hazır hale getirtir\nUluslararası mutfaklarda pilavların yeri ve önemini açıklatır\nÇeşitli Uluslararası pilavlardan ürünler hazırlatır\nHazırlanan Uluslar arası pilavları servise hazır hale getirtir\nTürk Mutfağına Özgü Pilavlar – Türk mutfağında pilavların yeri ve önemini açıklatır\nTürk Mutfağına Özgü Pilavlar – Türk mutfağına özgü pilavların çeşitlerini sıralar ve servise hazırlamada\nTürk Mutfağına Özgü Pilavlar – Türk mutfağına özgü pilavları hazırlar ve servise hazır hale getirtir",
+          "D": "Pilav ile ilgili ön hazırlıkları yaparak tekniğine uygun pilav pişirir.\nPilav ile ilgili ön hazırlıkları yaparak tekniğine uygun pilav pişirir.\nPilav ile ilgili ön hazırlıkları yaparak tekniğine uygun pilav pişirir.\nPilav ile ilgili ön hazırlıkları yaparak tekniğine uygun pilav pişirir.\nPilav ile ilgili ön hazırlıkları yaparak tekniğine uygun pilav pişirir.\nReçetesine uygun uluslararası mutfaklara özgü pilavlar pişirir.\nReçetesine uygun uluslararası mutfaklara özgü pilavlar pişirir.\nReçetesine uygun uluslararası mutfaklara özgü pilavlar pişirir.\nReçetesine uygun Türk mutfağına özgü pilavlar pişirir.\nReçetesine uygun Türk mutfağına özgü pilavlar pişirir.\nReçetesine uygun Türk mutfağına özgü pilavlar pişirir."
         },
         {
           "theme": "Pilavlar",
           "hours": "33",
-          "E": "Ön Hazırlık\nSıcak Kuru Baklagil Yemekleri\nSoğuk Kuru Baklagil Yemekleri",
-          "D": "Kuru baklagilleri yöntem ve tekniğine uygun olarak pişirmeye hazırlar.\nReçetesine uygun Türk mutfağına özgü sıcak kuru baklagil yemeklerini pişirir.\nReçetesine uygun Türk mutfağına özgü soğuk kuru baklagil yemeklerini pişirir."
+          "E": "Ön Hazırlık – Pişirmeye başlamandan önce kuru baklagillerin ön hazırlıklarını yaptırır\nÖn Hazırlık – Ön hazırlığı yapılmış kuru baklagilleri kullanıma kadar saklatır\nSıcak Kuru Baklagil Yemekleri\nSoğuk Kuru Baklagil Yemekleri – Türk mutfağına özgü soğuk kurubaklagil yemeklerini pişirir ve servise\nSoğuk Kuru Baklagil Yemekleri – İşlem basamaklarını uygulayarak kuru baklagiller ile hazırlanan salataları",
+          "D": "Kuru baklagilleri yöntem ve tekniğine uygun olarak pişirmeye hazırlar.\nKuru baklagilleri yöntem ve tekniğine uygun olarak pişirmeye hazırlar.\nReçetesine uygun Türk mutfağına özgü sıcak kuru baklagil yemeklerini pişirir.\nReçetesine uygun Türk mutfağına özgü soğuk kuru baklagil yemeklerini pişirir.\nReçetesine uygun Türk mutfağına özgü soğuk kuru baklagil yemeklerini pişirir."
         },
         {
           "theme": "Kuru Baklagil Yemekleri",
           "hours": "33",
-          "E": "Uluslararası Mutfaklara Özgü Makarna Çeşitleri\nTürk Mutfağına Özgü Makarna Çeşitleri",
-          "D": "Reçetesine uygun uluslararası mutfaklara özgü makarnaları hazırlayarak servis yapar.\nReçetesine uygun Türk mutfağına özgü makarnaları hazırlayarak servis yapar."
+          "E": "Uluslararası makarna çeşitlerinin hamurunu hazırlatır\nReçeteye uygun şekil verdirtir\nTekniğine uygun pişirtir\nTekniğine uygun servisi yaptırır\nTürk mutfağına özgü makarna çeşitlerinin hamurunu hazırlatır\nReçeteye uygun şekil verdirtir\nTekniğine uygun pişirtir\nTekniğine uygun servis yaptırtır",
+          "D": "Reçetesine uygun uluslararası mutfaklara özgü makarnaları hazırlayarak servis yapar.\nReçetesine uygun uluslararası mutfaklara özgü makarnaları hazırlayarak servis yapar.\nReçetesine uygun uluslararası mutfaklara özgü makarnaları hazırlayarak servis yapar.\nReçetesine uygun uluslararası mutfaklara özgü makarnaları hazırlayarak servis yapar.\nReçetesine uygun Türk mutfağına özgü makarnaları hazırlayarak servis yapar.\nReçetesine uygun Türk mutfağına özgü makarnaları hazırlayarak servis yapar.\nReçetesine uygun Türk mutfağına özgü makarnaları hazırlayarak servis yapar.\nReçetesine uygun Türk mutfağına özgü makarnaları hazırlayarak servis yapar."
         },
         {
           "theme": "Makarnalar",
           "hours": "44",
-          "E": "Sütlü Tatlılar Hazırlama ve Servisi\nMeyve Tatlıları Hazırlama Ve Servisi\nHamur Tatlıları Hazırlama Ve Servisi",
-          "D": "Tekniğine uygun sütlü tatlıları hazırlayarak servis yapar.\nTekniğine uygun meyve tatlılarını hazırlayarak servis yapar.\nTekniğine uygun hamur tatlılarını hazırlayarak ve servis yapar."
+          "E": "Türk mutfağına özgü sütlü tatlılar hazırlatır\nUluslararası sütlü tatlıları hazırlatır\nUluslararası meyve tatlılarını hazırlatır\nTürk mutfağına özgü sütlü tatlılarını hazırlatır\nMayalı hamurlardan tatlılar hazırlatır ve servisini yaptırır\nPişirilerek yapılan hamurlardan tatlılar hazırlatır ve servisini yaptırır\nÇırpılarak yapılan hamurlardan tatlılar hazırlatır ve servis yaptırtır",
+          "D": "Tekniğine uygun sütlü tatlıları hazırlayarak servis yapar.\nTekniğine uygun sütlü tatlıları hazırlayarak servis yapar.\nTekniğine uygun meyve tatlılarını hazırlayarak servis yapar.\nTekniğine uygun meyve tatlılarını hazırlayarak servis yapar.\nTekniğine uygun hamur tatlılarını hazırlayarak ve servis yapar.\nTekniğine uygun hamur tatlılarını hazırlayarak ve servis yapar.\nTekniğine uygun hamur tatlılarını hazırlayarak ve servis yapar."
         },
         {
           "theme": "Tatlılar",
           "hours": "77",
-          "E": "Modern Usullerde Servis\nKlasik Usullerde Servis",
-          "D": "Servis ve nezaket kurallarına uygun şekilde modern usullerde yiyecek servisi yapar.\nServis ve nezaket kurallarına uygun şekilde klasik usullerde yiyecek servisi yapar."
+          "E": "Modern Usullerde Servis – İş sağlığı ve güvenliği tedbirlerini alarak servis kurallarına uygun\nModern Usullerde Servis – İş sağlığı ve güvenliği tedbirlerini alarak özel durumlarda (yaşlı\nKlasik Usullerde Servis",
+          "D": "Servis ve nezaket kurallarına uygun şekilde modern usullerde yiyecek servisi yapar.\nServis ve nezaket kurallarına uygun şekilde modern usullerde yiyecek servisi yapar.\nServis ve nezaket kurallarına uygun şekilde klasik usullerde yiyecek servisi yapar."
         },
         {
           "theme": "Modern ve Klasik Usüllerle Servis",
           "hours": "33",
-          "E": "Rezervasyon almak ve konukları kabul etmek\nMenü siparişi alma\nKonukları Uğurlama",
-          "D": "Nezaket ve görgü kurallarına göre müşterinin istekleri doğrultusunda rezervasyon yaparak konukları kabul eder.\nNezaket ve görgü kurallarına göre misafirlere menü sunarken ve siparişlerini alırken, kibar, güler yüzlü ve davranışlarında ölçülü olmaya özen gösterir.\nNezaket ve görgü kurallarına göre hesap işlemlerini yaparak konukları uğurlar."
+          "E": "Konukların isteklerine uygun olarak eksiksiz rezervasyon alınıp ilgili\nKonukların isteklerine uygun olarak eksiksiz grup rezervasyonu alınıp\nNezaket kurallarına uygun olarak konuklar karşılatılır\nGörgü ve protokol kurallarına uygun olarak konuklar masalarına yerleştirdir\nMenü siparişi alma – Görgü kurallarına uyarak konuklara menü kartlarını takdim edip menü\nKonuklara gerektiğinde yemek tercihleri hakkında önerilerde bulunup – Konuklara gerektiğinde içecek tercihleri hakkın\nMenü siparişi alma – Servis kurallarına uyarak kahvaltı siparişi\nKonuklara gerektiğinde tatlı, meyve (dessert) tercihleri hakkında – Servis kurallarına uygun olarak aperatif yiyecekl\nKonukları Uğurlama – Restoran ortamında konuğun istek ve şikâyetlerini usulüne uygun olarak\nKonukları Uğurlama – Restoran ortamında konuğun isteği doğrultusunda hesabı hazırlanıp usulüne\nKonukları Uğurlama – Servis sonunda görgü kurallarına uygun olarak konuğun hesabı hazırlanıp\nKonukları Uğurlama – Restoran ortamında protokol ve nezaket kurallarına uygun olarak konuk",
+          "D": "Nezaket ve görgü kurallarına göre müşterinin istekleri doğrultusunda rezervasyon yaparak konukları kabul eder.\nNezaket ve görgü kurallarına göre müşterinin istekleri doğrultusunda rezervasyon yaparak konukları kabul eder.\nNezaket ve görgü kurallarına göre müşterinin istekleri doğrultusunda rezervasyon yaparak konukları kabul eder.\nNezaket ve görgü kurallarına göre müşterinin istekleri doğrultusunda rezervasyon yaparak konukları kabul eder.\nNezaket ve görgü kurallarına göre misafirlere menü sunarken ve siparişlerini alırken, kibar, güler yüzlü ve davranışlarında ölçülü olmaya özen gösterir.\nNezaket ve görgü kurallarına göre misafirlere menü sunarken ve siparişlerini alırken, kibar, güler yüzlü ve davranışlarında ölçülü olmaya özen gösterir.\nNezaket ve görgü kurallarına göre misafirlere menü sunarken ve siparişlerini alırken, kibar, güler yüzlü ve davranışlarında ölçülü olmaya özen gösterir.\nNezaket ve görgü kurallarına göre misafirlere menü sunarken ve siparişlerini alırken, kibar, güler yüzlü ve davranışlarında ölçülü olmaya özen gösterir.\nNezaket ve görgü kurallarına göre hesap işlemlerini yaparak konukları uğurlar.\nNezaket ve görgü kurallarına göre hesap işlemlerini yaparak konukları uğurlar.\nNezaket ve görgü kurallarına göre hesap işlemlerini yaparak konukları uğurlar.\nNezaket ve görgü kurallarına göre hesap işlemlerini yaparak konukları uğurlar."
         },
         {
           "theme": "Yiyecek İçecek İşletmelerinde Konuk Döngüsü",
@@ -447,32 +459,32 @@
         {
           "theme": "Bulaşık Yıkama Ve Çöp Atımı",
           "hours": "14",
-          "E": "Bulaşık yıkama\nAtık Yönetimi",
-          "D": "Aşamalarına uygun elde ve makinada bulaşık yıkar\nAtıkları yöntemine uygun toplayarak ortamdan uzaklaştırır."
+          "E": "Bulaşık yıkama – Elde yıkama sıralamasına uygun bulaşık yıkatılır\nBulaşık yıkama – Makinada kullanma talimatına uygun bulaşık yıkatılır ve makine kullanımdan\nAtık Yönetimi – Geri dönüşüm atıklar ayrıştırılır\nAtık Yönetimi – Sıfır atık ilkesine uygun olarak atıklar ortamdan uzaklaştırılır",
+          "D": "Aşamalarına uygun elde ve makinada bulaşık yıkar\nAşamalarına uygun elde ve makinada bulaşık yıkar\nAtıkları yöntemine uygun toplayarak ortamdan uzaklaştırır.\nAtıkları yöntemine uygun toplayarak ortamdan uzaklaştırır."
         },
         {
           "theme": "Garnitürler",
           "hours": "49",
-          "E": "Bıçak kullanma ve uluslararası doğrama tekniklerini uygulama\nUluslararası pişirme tekniklerini kullanarak garnitürleri hazırlama",
-          "D": "Tekniğine uygun bıçak kullanıp uluslararası doğrama tekniklerini uygular.\nUluslararası pişirme tekniklerini kullanarak garnitürleri yemeğe hazırlar."
+          "E": "Sebzeler uygulamaya hazır hale getirtilir\nUluslararası doğrama yöntemlerine uygun sebzeler doğrattırılır\nAz ve çok suda pişirme yöntemi kullanılarak garnitürler servise\nBuharda pişirme yöntemi kullanılarak garnitürler servise hazırlattırılır",
+          "D": "Tekniğine uygun bıçak kullanıp uluslararası doğrama tekniklerini uygular.\nTekniğine uygun bıçak kullanıp uluslararası doğrama tekniklerini uygular.\nUluslararası pişirme tekniklerini kullanarak garnitürleri yemeğe hazırlar.\nUluslararası pişirme tekniklerini kullanarak garnitürleri yemeğe hazırlar."
         },
         {
           "theme": "Çorbalar",
           "hours": "63",
-          "E": "Çorba fondları hazırlama\nTemel Çorbalar",
-          "D": "Çorba fondlarını yapım aşamalarına uygun hazırlar\nReçetelere göre yapım aşamalarına uygun temel çorbaları hazırlar."
+          "E": "Çorba fondları hazırlama – Kahverengi fondlar hazırlama tekniklerine göre yaptırılır ve uygun\nÇorba fondları hazırlama – Beyaz fondlar hazırlama tekniklerine göre yaptırılır ve uygun koşullarda\nÇorba fondları hazırlama – Sebze fondu hazırlama tekniklerine göre yaptırılır ve uygun koşullarda\nTemel Çorbalar – Berrak Çorbalar yapım aşamalarına göre hazırlatılır ve servis yaptırılır\nTemel Çorbalar – Kremalı çorbalar yapım aşamalarına göre hazırlatılır ve servis yaptırılır\nTemel Çorbalar – Taneli çorbalar yapım aşamalarına göre hazırlatılır ve servis yaptırılır\nTemel Çorbalar – Püreli çorbalar yapım aşamalarına göre hazırlatılır ve servis yaptırılır",
+          "D": "Çorba fondlarını yapım aşamalarına uygun hazırlar\nÇorba fondlarını yapım aşamalarına uygun hazırlar\nÇorba fondlarını yapım aşamalarına uygun hazırlar\nReçetelere göre yapım aşamalarına uygun temel çorbaları hazırlar.\nReçetelere göre yapım aşamalarına uygun temel çorbaları hazırlar.\nReçetelere göre yapım aşamalarına uygun temel çorbaları hazırlar.\nReçetelere göre yapım aşamalarına uygun temel çorbaları hazırlar."
         },
         {
           "theme": "Yumurtalar",
           "hours": "35",
-          "E": "Yumurta Pişirmeye hazırlama\nYumurtadan ürünler hazırlama",
-          "D": "Yumurtaları kontrol aşamalarına göre pişirmeye hazırlar.\nYumurtadan reçetelere göre yapım aşamalarına uygun ürünler hazırlar."
+          "E": "Yumurta Pişirmeye hazırlama\nYumurtadan ürünler hazırlama – Haşlama yöntemlerine Uygun yumurtalar pişirtilir ve servis yaptırılır\nYumurtadan ürünler hazırlama – Sahanda Yumurta yapım aşamalarına uygun yumurtalar pişirtilir ve servis\nYumurtadan ürünler hazırlama – Çırpılarak yapılan yumurta çeşitleri yapım aşamalarına uygun pişirtilir ve\nYumurtadan ürünler hazırlama – Krep yapım aşamalarına uygun pişirtilir ve servis yaptırılır\nYumurtadan ürünler hazırlama – Pancake yapım aşamalarına uygun pişirtilir ve servis yaptırılır",
+          "D": "Yumurtaları kontrol aşamalarına göre pişirmeye hazırlar.\nYumurtadan reçetelere göre yapım aşamalarına uygun ürünler hazırlar.\nYumurtadan reçetelere göre yapım aşamalarına uygun ürünler hazırlar.\nYumurtadan reçetelere göre yapım aşamalarına uygun ürünler hazırlar.\nYumurtadan reçetelere göre yapım aşamalarına uygun ürünler hazırlar.\nYumurtadan reçetelere göre yapım aşamalarına uygun ürünler hazırlar."
         },
         {
           "theme": "Kolay Hamur İşleri",
           "hours": "35",
-          "E": "Kolay hamur ürünleri hazırlama\nHazır ürünlerle kolay hamur ürünleri hazırlama",
-          "D": "Kolay hamur ürünlerini reçetelere göre işlem basamaklarına uygun ürünler hazırlar.\nHazır ürünleri kullanarak reçetelere göre işlem basamaklarına uygun yiyecekleri hazırlar."
+          "E": "Kolay hamur ürünleri hazırlama – Kek çeşitleri yapım aşamalarına göre pişirtilir ve servis yaptırılır\nKolay hamur ürünleri hazırlama – Basit kurabiye çeşitleri yapım aşamalarına göre pişirtilir ve servis\nKolay hamur ürünleri hazırlama – Pizza çeşitleri yapım aşamalarına göre pişirtilir ve servis yaptırılır\nKolay hamur ürünleri hazırlama – Poğaça çeşitleri yapım aşamalarına göre pişirtilir ve servis yaptırılır\nHazır ürünlerle kolay hamur ürünleri hazırlama",
+          "D": "Kolay hamur ürünlerini reçetelere göre işlem basamaklarına uygun ürünler hazırlar.\nKolay hamur ürünlerini reçetelere göre işlem basamaklarına uygun ürünler hazırlar.\nKolay hamur ürünlerini reçetelere göre işlem basamaklarına uygun ürünler hazırlar.\nKolay hamur ürünlerini reçetelere göre işlem basamaklarına uygun ürünler hazırlar.\nHazır ürünleri kullanarak reçetelere göre işlem basamaklarına uygun yiyecekleri hazırlar."
         }
       ],
       "hash": "37d8eccd463f7542732b29b37bcde9a38cdde536665d3b50ffffd0dea73de8f5",
@@ -491,37 +503,43 @@
           "theme": "Uluslararası Özel",
           "hours": "12",
           "E": "Uluslararası Mutfaklar\nUluslararası Sıcak Özel Çorbalar\nUluslararası Soğuk Özel Çorbalar",
-          "D": "Uluslararası düzeyde kabul görmüş ve kültürlerin özelliğini taşıyan mutfakları açıklar.\nMutfak kültürünü (coğrafi konum, gelenek görenek, inanç sistemi vb.) Etkileyen unsurları açıklar.\nUluslararası mutfakları listeler.\nUluslararası mutfakların özelliklerini açıklar.\nReçetesine uygun şekilde uluslararası sıcak özel çorbaları hazırlar.\nFarklı uluslara ait sıcak özel çorba çeşitleri listeler.\nUluslararası sıcak özel çorbaların özelliklerini açıklar.\nFarklı uluslara ait sıcak özel çorbaların yapım aşamalarını açıklar."
+          "D": "Uluslararası düzeyde kabul görmüş ve kültürlerin özelliğini taşıyan mutfakları açıklar.\nUluslararası mutfakları listeler.\nFarklı uluslara ait sıcak özel çorba çeşitleri listeler.",
+          "weights": "3,4,4"
         },
         {
           "theme": "Sıcak ve Soğuk Soslar",
           "hours": "24",
-          "E": "Sütten Yapılan Soslar\nDomatesten Yapılan Soslar\nSıvıyağdan Yapılan Soslar\nBeyaz Fond ile Yapılan Soslar\nKahverengi Fond ile Yapılan Soslar\nTereyağı ile Yapılan Soslar",
-          "D": "Reçetesine uygun şekilde sütle yapılan soslar hazırlar.\nSos kavramı ve çeşitleri açıklar.\nSoslar içeriğine göre sınıflar.\nSütten yapılan sos ve türeyenleri, türeyenlerin kullanım yerleri ve yapım aşamaları açıklar.\nReçetesine uygun şekilde domatesle yapılan soslar hazırlar.\nDomatesten yapılan sos ve türeyenleri, türeyenlerin kullanım yerleri ve yapım aşamaları açıklar.\nReçetesine uygun şekilde sıvıyağdan yapılan soslar hazırlar.\nSıvı yağla yapılan sos ve türeyenleri, türeyenlerin kullanım yerleri ve yapım aşamaları açıklar.\nReçetesine uygun şekilde beyaz fond ile yapılan soslar hazırlar.\nSıvı yağla yapılan sos ve türeyenleri, türeyenlerin kullanım yerleri ve yapım aşamaları açıklar.\nReçetesine uygun şekilde kahverengi fond ile yapılan soslar hazırlar.\nKahverengi fondla yapılan sos ve türeyenleri, türeyenlerin kullanım yerleri ve yapım aşamaları açıklar.\nReçetesine uygun şekilde tereyağı ile yapılan soslar hazırlar.\nTereyağı ile yapılan sos ve türeyenleri, türeyenlerin kullanım yerleri ve yapım aşamaları açıklar."
+          "E": "Sütten Yapılan Soslar – Bechamel Sosun Kullanıldığı Yerler\nSütten Yapılan Soslar – Bechamel Sosun Türevleri / Bechamel Sosun Saklanması\nDomatesten Yapılan Soslar – Domates Sosun Kullanıldığı Yerler\nDomatesten Yapılan Soslar – Domates Sosun Türevleri / Domates Sosun Saklanması\nSıvı Yağdan Yapılan Soslar – Mayonez Sosun Kullanıldığı Yerler\nSıvı Yağdan Yapılan Soslar – Mayonez Sosun Türevleri / Mayonez Sosun Saklanması\nVeloute Sosun Kullanıldığı Yerler\nVeloute Sosun Türevleri / Veloute Sosun Saklanması\nDemi Glace Sosun Kullanıldığı Yerler\nDemi Glace Sosun Türevleri / Demi Glace Sosun Saklanması\nTereyağı ile Yapılan Soslar – Hollandaise Sosun Kullanıldığı Yerler\nTereyağı ile Yapılan Soslar – Hollandaise Sosun Türevleri / Hollandaise Sosun Saklanması",
+          "D": "Reçetesine uygun şekilde sütle yapılan soslar hazırlar.\nSos kavramı ve çeşitleri açıklar.\nSoslar içeriğine göre sınıflar.\nSütten yapılan sos ve türeyenleri, türeyenlerin kullanım yerleri ve yapım aşamaları açıklar.\nReçetesine uygun şekilde domatesle yapılan soslar hazırlar.\nDomatesten yapılan sos ve türeyenleri, türeyenlerin kullanım yerleri ve yapım aşamaları açıklar.\nSıvı yağla yapılan sos ve türeyenleri, türeyenlerin kullanım yerleri ve yapım aşamaları açıklar.\nReçetesine uygun şekilde beyaz fond ile yapılan soslar hazırlar.\nSıvı yağla yapılan sos ve türeyenleri, türeyenlerin kullanım yerleri ve yapım aşamaları açıklar.\nReçetesine uygun şekilde kahverengi fond ile yapılan soslar hazırlar.\nKahverengi fondla yapılan sos ve türeyenleri, türeyenlerin kullanım yerleri ve yapım aşamaları açıklar.\nReçetesine uygun şekilde tereyağı ile yapılan soslar hazırlar.",
+          "weights": "2,3,3,3,3,3,3,3,3,3,3,3"
         },
         {
           "theme": "Patates Garnitürleri",
           "hours": "28",
-          "E": "Yağda Kızartarak Hazırlanan Garnitürler\nHaşlayarak Hazırlanan Garnitürler\nSote Ederek",
-          "D": "Reçetesine uygun şekilde istenilen kıvam, renk, lezzet ve görünümde patates garnitürlerini bol yağda kızartarak (frit) hazırlar.\nBol yağda kızaran patates garnitürlerini hazırlama ilkelerini açıklar.\nBir kere kızaran patates garnitürlerini açıklar."
+          "E": "Bol Yağda Kızaran Patates Garnitürlerini Hazırlama İlkeleri\nBir Kere Kızaran Patates Garnitürleri\nÖn Kızartması Yapılmış Patateslerin Bekletilme İlkeleri\nHaşlanarak Hazırlanan Patates Garnitürlerinin Çeşitleri\nSote Edilerek Hazırlanan Patates Garnitürlerinin Özellikleri\nSote Edilerek Hazırlanan Patates Garnitürlerinin Çeşitleri\nPüre Hâline Getirilerek Hazırlanan Patates Garnitürlerinin Özellikleri\nPüre Hâline Getirilerek Hazırlanan Patates Garnitürlerinin Pişirilmesi\nKroket Çeşitleri\nKroketin Kullanıldığı Yerler\nFırında Hazırlanan Patates Garnitürlerinin Çeşitleri\nŞekillendirildikten Sonra İşlem Gören Patates Garnitürleri Hazırlama Tekniği",
+          "D": "Reçetesine uygun şekilde istenilen kıvam, renk, lezzet ve görünümde patates garnitürlerini bol yağda kızartarak (frit) hazırlar.\nReçetesine uygun şekilde istenilen kıvam, renk, lezzet ve görünümde patates garnitürlerini bol yağda kızartarak (frit) hazırlar.\nReçetesine uygun şekilde istenilen kıvam, renk, lezzet ve görünümde patates garnitürlerini bol yağda kızartarak (frit) hazırlar.\nReçetesine uygun şekilde istenilen kıvam, renk, lezzet ve görünümde patates garnitürlerini bol yağda kızartarak (frit) hazırlar.\nBol yağda kızaran patates garnitürlerini hazırlama ilkelerini açıklar.\nBol yağda kızaran patates garnitürlerini hazırlama ilkelerini açıklar.\nBol yağda kızaran patates garnitürlerini hazırlama ilkelerini açıklar.\nBol yağda kızaran patates garnitürlerini hazırlama ilkelerini açıklar.\nBir kere kızaran patates garnitürlerini açıklar.\nBir kere kızaran patates garnitürlerini açıklar.\nBir kere kızaran patates garnitürlerini açıklar.\nBir kere kızaran patates garnitürlerini açıklar.",
+          "weights": "2,1,3,3,3,3,3,3,3,3,3,3"
         },
         {
           "theme": "Etlerin Hazırlanması",
           "hours": "20",
-          "E": "Gövde Etleri\nSığır ve Dana Eti\nKoyun ve Kuzu Eti\nKümes Hayvanları\nSakatatlar",
-          "D": "Kullanım amacına ve pişirme usulüne göre gövde etlerini kullanıma hazırlar.\nEti tanımlar.\nEtleri sınıflandırır.\nEtin yapısı ve özelliklerini sıralar.\nEtin kalitesine etki eden etmenleri sıralar.\nEt işlemede kullanılan araçları listeler.\nEtin satın alınmasında dikkat edilecek noktaları listeler.\nEtlerle ilgili terimleri açıklar.\nEtlere uygulanan terbiye (marinad) yöntemlerini açıklar.\nKullanım amacına göre etleri listeler.\nEt saklama yöntemlerini açıklar.\nEtten hazırlanan ürünleri listeler.\nKullanım amacına ve pişirme usulüne göre sığır ve dana eti parçalarını kullanıma hazırlar.\nSığır ve dana eti parçalarını kullanımının mutfaktaki yeri ve önemi açıklar.\nSığır ve dana etinin özellikleri açıklar\nSığır ve danadan elde edilen et parçaları ve uygulanan uluslararası pişirme usullerini açıklar.\nKullanım amacına ve pişirme usulüne göre koyun ve kuzu eti parçalarını kullanıma hazırlar.\nKoyun ve kuzu etinin mutfakta yeri ve önemini açıklar.\nKoyun ve kuzu etinin diğer kasap etlerinden"
+          "E": "Gövde Etleri – Etlerin Sınıflandırılması\nGövde Etleri – Et Satın Alınırken Dikkat Edilmesi Gerekenler\nGövde Etleri – Et İşlemede Kullanılan Araçlar\nGövde Etlerinin Kullanım Amacına Göre Sınıflandırılması\nGövde Etleri – Et Saklama Yöntemleri\nGövde Etleri – Etlere Uygulanan (Terbiye) Marinat Yöntemleri\nKümes Hayvanlarının Parçalanması\nKümes Hayvanlarının Bağlanması",
+          "D": "Kullanım amacına ve pişirme usulüne göre gövde etlerini kullanıma hazırlar.\nEtleri sınıflandırır.\nEtin kalitesine etki eden etmenleri sıralar.\nEtlerle ilgili terimleri açıklar.\nKullanım amacına göre etleri listeler.\nEtten hazırlanan ürünleri listeler.\nSığır ve dana etinin özellikleri açıklar\nKullanım amacına ve pişirme usulüne göre koyun ve kuzu eti parçalarını kullanıma hazırlar.",
+          "weights": "2,2,3,1,5,10,2,2"
         },
         {
           "theme": "Et Pişirme",
           "hours": "36",
-          "E": "Haşlayarak Pişirilen Etler\nKavurarak Sos İçinde Pişirilen Etler\nBuharda ve Kendi Suyunda Pişirilen Etler\nGraten Ederek Pişirilen Etler\nBol Yağda Pişirilen Etler\nFırında Çevirerek Pişirilen Etler\nSote Ederek Pişirilen Etler\nAz Yağda Uzun Süre Pişirilen Etler\nIzgarada Pişirilen Etler",
-          "D": "Reçetesine uygun şekilde istenilen kıvam, renk, lezzet ve görünümde haşlama yöntemi ile eti pişirir.\nEtlerin uluslararası haşlama usullerini açıklar.\nEtlerin basınçlı tencerede haşlanmasında dikkat edilecek noktaları açıklar.\nBouilli pişirme yöntemini ve pişirmeye uygun etleri açıkalar.\nPoché pişirme yöntemini ve pişirmeye uygun etleri açıklar.\nReçetesine uygun şekilde istenilen kıvam, renk, lezzet ve görünümde kavurarak sos içinde eti pişirir.\nYağda kavurup sos içinde (braisé) pişirme tekniğini açıklar.\nPişirmede dikkat edilecek noktaları açıklar.\nReçetesine uygun şekilde istenilen kıvam, renk, lezzet ve görünümde buharda ve kendi suyunda eti pişirir\nBuharda (etüve vapeur) ve kendi suyunda (etüvé) pişirme tekniklerini açıklar.\nBuharda ve kendi suyunda (etüvé) pişirme tekniklerinde kullanılan araçları sıralar.\nBuharda ve kendi suyunda (etüvé) pişirme tekniklerinde dikkat edilecek noktaları açıklar.\nBuharda pişirmenin sağlık ve besin değeri"
+          "E": "Haşlanarak Pişirilen Etler\nKavrularak Sos İçinde Pişirilen Etler\nBuharda ve Kendi Suyunda Pişirilen Etler\nBol Yağda Pişirilen Etler\nAz Yağda Uzun Süre Pişirilen Etler\nSote Edilerek Pişirilen Etler\nGraten Edilerek Pişirilen Etler\nFırında Çevrilerek Pişirilen Etler\nIzgarada Pişirilen Etler",
+          "D": "Reçetesine uygun şekilde istenilen kıvam, renk, lezzet ve görünümde haşlama yöntemi ile eti pişirir.\nEtlerin uluslararası haşlama usullerini açıklar.\nEtlerin basınçlı tencerede haşlanmasında dikkat edilecek noktaları açıklar.\nPoché pişirme yöntemini ve pişirmeye uygun etleri açıklar.\nReçetesine uygun şekilde istenilen kıvam, renk, lezzet ve görünümde kavurarak sos içinde eti pişirir.\nPişirmede dikkat edilecek noktaları açıklar.\nReçetesine uygun şekilde istenilen kıvam, renk, lezzet ve görünümde buharda ve kendi suyunda eti pişirir\nBuharda ve kendi suyunda (etüvé) pişirme tekniklerinde kullanılan araçları sıralar.\nBuharda ve kendi suyunda (etüvé) pişirme tekniklerinde dikkat edilecek noktaları açıklar.",
+          "weights": "7,4,6,4,4,4,4,4,4"
         },
         {
           "theme": "Balıklar ve Su Ürünleri",
           "hours": "16",
-          "E": "Balıkları Pişirmeye Hazırlık\nBalık Pişirme\nKabuklu ve Kabuksuz Su Ürünlerini Pişirmeye Hazırlık\nKabuklu ve Kabuksuz Su Ürünlerini Pişirme",
-          "D": "Reçeteye göre balıkları pişirmeye hazırlar.\nBalıkların menüdeki yeri ve önemini açıklar.\nBalıkların özellikleri, çeşitleri ve sınıflandırılmasını listeler.\nSatın alınmasında dikkat edilecek noktaları listeler.\nBalığın temizlenmesi açıklar.\nBalıkların porsiyonlanması açıklar.\nBalıkların saklanması açıklar.\nİşlenmiş balıkların saklanması ve kullanımını açıklar.\nHavyar çeşitlerini, özelliklerini, saklanmasını ve kullanımını açıklar.\nBalığı temizler ve porsiyonlar.\nReçetesine uygun şekilde balıkları pişirir\nBalıkları pişirmede dikkat edilecek noktaları sıralar.\nBalıkları pişirme tekniklerini açıklar.\nBalık garnitürlerini sıralar.\nBalık ile verilen sosları sıralar.\nUygun pişirme teknikleri ile balıkları pişirir.\nTekniğine uygun kabuklu ve kabuksuz su ürünlerini pişirmeye hazırlar.\nKabuklu-kabuksuz su ürünlerinin mutfaktaki yeri ve önemini açıklar.\nKabuklu-kabuksuz su ürünlerinin özellikleri, çeşitlerini sıralar.\nSu ürünlerinin satın alınmasında dikkat edilecek noktaları sıralar.\nSu ürünlerinin temizlenmesi ve ayıklanmasını açıklar.\nCanlı beklemesi gereken su ürünlerini açıklar.\nSu ürünlerinin saklanmasını açıklar.\nHazır işlenmiş (fresh/dondurulmuş) su ürünlerinin saklanması ve kullanılmasını açıklar.\nKabuklu kabuksuz su ürünlerini pişirmek için temizler.\nKabuklu kabuksuz su ürünlerini pişirmek için ayıklar.\nReçetesine uygun kabuklu-kabuksuz su ürünlerini pişirir.\nSu ürünlerinin menüdeki yeri ve önemi açıklar.\nKabuklu-kabuksuz su ürünlerini pişirmede dikkat edilecek noktalar sıralar.\nKabuklu ve kabuksuz su ürünlerini pişirme usulleri ve işlem basamakları sıralar.\nHazırlanmış su ürünlerinin kullanıldığı yerler"
+          "E": "Balıkların Menüdeki Yeri ve Önemi\nBalıkların Sınıflandırılması\nBalık Satın Alınırken Dikkat Edilecek Noktalar\nBalıkların Saklanması\nBalıkları Pişirmeye Hazırlık – İşlenmiş Balıklar ve Kullanım Alanları\nBalık Pişirilirken Dikkat Edilecek Noktalar\nBalıkların Marinasyonu\nBalıkların Yanında Servis Yapılan Garnitür ve Soslar\nSu Ürünlerinin Mutfakta ve Menülerdeki Yeri, Önemi\nSu Ürünlerinin Sınıflandırılması\nSu Ürünlerinin Temizlenmesi ve Ayıklanması\nSu Ürünlerinin Saklanması",
+          "D": "Reçeteye göre balıkları pişirmeye hazırlar.\nBalıkların özellikleri, çeşitleri ve sınıflandırılmasını listeler.\nBalıkların porsiyonlanması açıklar.\nİşlenmiş balıkların saklanması ve kullanımını açıklar.\nReçetesine uygun şekilde balıkları pişirir\nBalıkları pişirme tekniklerini açıklar.\nUygun pişirme teknikleri ile balıkları pişirir.\nKabuklu-kabuksuz su ürünlerinin özellikleri, çeşitlerini sıralar.\nSu ürünlerinin temizlenmesi ve ayıklanmasını açıklar.\nHazır işlenmiş (fresh/dondurulmuş) su ürünlerinin saklanması ve kullanılmasını açıklar.\nKabuklu kabuksuz su ürünlerini pişirmek için ayıklar.\nKabuklu-kabuksuz su ürünlerini pişirmede dikkat edilecek noktalar sıralar.",
+          "weights": "1,1,6,6,4,4,1,13,13,1,3,3"
         },
         {
           "theme": "Salata ve Salata Sosları",
@@ -532,26 +550,30 @@
         {
           "theme": "Pilavlar",
           "hours": "12",
-          "E": "Pilav Pişirme teknikleri\nUluslararası Mutfaklardan Pilavlar\nTürk Mutfağına Özgü Pilavlar",
-          "D": "Pilav ile ilgili ön hazırlıkları yaparak tekniğine uygun pilavlar hazırlar.\nPilav pişirmede kullanılan tahıllar ve tahıl ürünlerini listeleyerek pirinçlerin sınıflandırılmasını yapar.\nPilav pişirmede kullanılan araçlar ve gereçleri listeler ve pilav pişirmede dikkat edilecek noktaları açıklar.\nPilav pişirme için malzemelerin ön hazırlığını yapar.\nÇeşitli teknikler ile pilavları pişirir.\nReçetesine uygun uluslararası mutfaklara özgü pilavlar hazırlar.\nUluslararası mutfaklarda pilavların yeri ve önemini açıklar.\nUluslararası çeşitli pilavlardan ürünler hazırlar.\nReçetesine uygun Türk mutfağına özgü pilavlar hazırlar.\nTürk mutfağında pilavların yeri ve önemini açıklar.\nTürk mutfağından çeşitli pilavlardan ürünler hazırlar."
+          "E": "Türk Mutfağına Özgü Pilavlar – Sebzeli Pilavlar\nTürk Mutfağına Özgü Pilavlar – Etli Pilavlar\nTürk Mutfağına Özgü Pilavlar – Kuru Baklagil Kullanılan Pilavlar\nTürk Mutfağına Özgü Pilavlar – Hamur ve Yufkalı Pilavlar",
+          "D": "Pilav ile ilgili ön hazırlıkları yaparak tekniğine uygun pilavlar hazırlar.\nPilav pişirmede kullanılan araçlar ve gereçleri listeler ve pilav pişirmede dikkat edilecek noktaları açıklar.\nReçetesine uygun uluslararası mutfaklara özgü pilavlar hazırlar.\nReçetesine uygun Türk mutfağına özgü pilavlar hazırlar.",
+          "weights": "4,2,2,2"
         },
         {
           "theme": "Makarna ve Makarna Sosları",
           "hours": "8",
-          "E": "Makarna Sosları\nUluslararası Mutfaklara Özgü Makarna Çeşitleri",
-          "D": "Reçetesine uygun şekilde makarna sosları hazırlar.\nMakarna soslarını açıklar.\nMakarna soslarını sıralar.\nReçetesine uygun şekilde uluslararası mutfaklara özgü makarnaları hazırlar.\nUluslararası makarna çeşitlerinin hamurunu hazırlar.\nİşlem basamaklarını uygulayarak uluslararası mutfaklara özgü makarnalar yapar."
+          "E": "Makarna Hamurunun Hazırlanması\nMakarna Şekilleri\nMakarnanın Pişirilmesi",
+          "D": "Reçetesine uygun şekilde makarna sosları hazırlar.\nMakarna soslarını sıralar.\nUluslararası makarna çeşitlerinin hamurunu hazırlar.",
+          "weights": "1,2,2"
         },
         {
           "theme": "Tatlı Yapım Teknikleri",
           "hours": "24",
-          "E": "Sütlü Tatlılar\nMeyve Tatlıları\nHamur tatlıları\nTahıl tatlıları\nKadayıf Çeşitleri\nBaklava",
-          "D": "Tekniğine uygun sütlü tatlıları hazırlar.\nTürk mutfağına özgü sütlü tatlılar hazırlar.\nUluslararası sütlü tatlıları hazırlar.\nTekniğine uygun meyve tatlıları hazırlar.\nUluslararası meyve tatlılarını hazırlar.\nTürk mutfağına özgü meyve tatlıları hazırlar.\nTekniğine uygun hamur tatlılarını hazırlar.\nMayalı hamurlardan tatlılar hazırlar.\nPişirilerek yapılan hamurlardan tatlılar hazırlar."
+          "E": "Türk Mutfağına Özgü Sütlü Tatlılar\nUluslararası Sütlü Tatlılar\nTürk Mutfağına Özgü Meyve Tatlıları\nUluslararası Meyve Tatlıları\nMayalı Hamur Tatlıları\nPişirilerek Hazırlanan Hamur Tatlıları\nÇırpılarak Hazırlanan Hamur Tatlıları\nBisküvi Hamurundan Hazırlanan Tatlılar",
+          "D": "Tekniğine uygun sütlü tatlıları hazırlar.\nTürk mutfağına özgü sütlü tatlılar hazırlar.\nUluslararası sütlü tatlıları hazırlar.\nTekniğine uygun meyve tatlıları hazırlar.\nUluslararası meyve tatlılarını hazırlar.\nTürk mutfağına özgü meyve tatlıları hazırlar.\nTekniğine uygun hamur tatlılarını hazırlar.\nMayalı hamurlardan tatlılar hazırlar.",
+          "weights": "5,4,7,2,3,3,3,3"
         },
         {
           "theme": "Yeni Yemek Reçeteleri",
           "hours": "12",
-          "E": "Yeni Yemek Reçeteleri Oluşturma\nYeni Yapılan Yemek Tadımı\nYapılan yemeği Fotoğraflama",
-          "D": "Mesleği ile ilgili doküman ve bilgi birikimini kullanarak yeni yemek reçeteleri tasarlar.\nYemek reçetesinin tanımını yapar.\nYeni reçetelerin standart reçetelere dönüştürülme aşamalarını sıralar.\nYemek reçetesi tasarlamanın nedenleri ve önemi açıklar.\nYeni yemek reçetesi tasarlamak için araştırılması gereken dokümanları listeler.\nÖrnek yemek reçetesi tasarımları açıklar.\nYeni tasarladığı ve pişirdiği yemeği tadıma sunarak yapılan değerlendirmeleri kayıt altına alır.\nYeni tasarlanan yemeğin tadıma sunulmasının önemini açıklar.\nYemeğin değerlendirilmesinde yer alacak kişiler ve özelliklerini açıklar.\nYeni tasarlanan reçetelerin demo işlem basamaklarını sıralar.\nDeğerlendirme formu hazırlama ve değerlendirmede dikkat edilecek noktaları listeler.\nHazırladığı yemeği tekniğine uygun olarak çeşitli açılardan fotoğraflar.\nYeni tasarlanan yemeği fotoğraflamanın önemini açıklar.\nYemek fotoğrafı çekme tekniği açıklar.\nFotoğraflarda oluşan hataların analizini listeler.\nYemek reçetelerini arşivleme işlemlerini listeler."
+          "E": "Yeni Yapılan Yemek Tadımı – Panelist Seçimi\nYeni Yapılan Yemek Tadımı – Test Ortamının Hazırlanması\nYeni Yapılan Yemek Tadımı – Tadımı Yapılacak Ürünlerin Hazırlanması\nYeni Yapılan Yemek Tadımı – Reçetelerin Test Edilmesi",
+          "D": "Mesleği ile ilgili doküman ve bilgi birikimini kullanarak yeni yemek reçeteleri tasarlar.\nYeni yemek reçetesi tasarlamak için araştırılması gereken dokümanları listeler.\nYemeğin değerlendirilmesinde yer alacak kişiler ve özelliklerini açıklar.\nYeni tasarlanan yemeği fotoğraflamanın önemini açıklar.",
+          "weights": "2,2,1,1"
         }
       ],
       "hash": "c0949ae5a887a549f695383aa75a5f9a61294e4c951c48a8b5b77c95351d3247",
@@ -741,8 +763,8 @@
         {
           "theme": "ÖZEL GÜN YEMEKLERİ",
           "hours": "42",
-          "E": "Osmanlıdan günümüze özel gün yemekleri ve gelenekler\nÖzel gün yemeklerini hazırlar.",
-          "D": "Osmanlıdan günümüze özel gün ve yemeklerini açıklar.\nBelirlenen özel güne ilişkin özel gün yemek menüsünü hazırlar."
+          "E": "Dini bayramlar ve özel günler\nMevsimlik bayramlar (Hıdırellez, Nevruz, koç katımı)\nEvlenme\nDoğum, sünnet, diş, ölüm\nYağmur duası\nÖzel gün yemeklerini hazırlar.",
+          "D": "Osmanlıdan günümüze özel gün ve yemeklerini açıklar.\nOsmanlıdan günümüze özel gün ve yemeklerini açıklar.\nOsmanlıdan günümüze özel gün ve yemeklerini açıklar.\nOsmanlıdan günümüze özel gün ve yemeklerini açıklar.\nOsmanlıdan günümüze özel gün ve yemeklerini açıklar.\nBelirlenen özel güne ilişkin özel gün yemek menüsünü hazırlar."
         }
       ],
       "hash": "d8808dd203f345c23e4d8f75b7ebc82570eefebcd689b8728a54dff1cb0a249a",
@@ -766,8 +788,8 @@
         {
           "theme": "Mutfağın Planlanması ve Kurulumu",
           "hours": "14",
-          "E": "Mutfak Tasarımı\nMutfak Türleri",
-          "D": "Mutfak tasarımında dikkat edilecek noktaları açıklar.\nMutfak türlerini açıklar."
+          "E": "Mutfak Tasarımı – Mutfakta ölçü alınması, Mutfak mimarisi\nMutfak kurulacak mekanın analizi – Mutfak kurulumunda bütçenin belirlenmesinde dikkat edilecek noktalar\nMutfak Türleri – Mutfak tipleri, Büyüklerine göre mutfak çeşitleri\nMutfak Türleri – Türlerine göre mutfak çeşitleri, Sınıflarına göre mutfak çeşitleri",
+          "D": "Mutfak tasarımında dikkat edilecek noktaları açıklar.\nMutfak tasarımında dikkat edilecek noktaları açıklar.\nMutfak türlerini açıklar.\nMutfak türlerini açıklar."
         },
         {
           "theme": "Mutfak Organizasyonu",
@@ -778,14 +800,14 @@
         {
           "theme": "Mutfakta Sağlık ve Güvenlik Sistemleri",
           "hours": "14",
-          "E": "Mutfakta güvenlik sistemleri",
-          "D": "Mutfakta güvenlik sistemlerini açıklar."
+          "E": "Mutfakta güvenlik sistemleri – Mutfakta bulunan güvenlik sistemleri\nMutfakta güvenlik sistemleri – Güvenlik sistemlerinin önemi\nMutfakta güvenlik sistemleri – Çalışanların alması gereken güvenlik sistemleri\nMutfakta güvenlik sistemleri – Yöneticinin alması gereken güvenlik sistemleri\nMutfakta güvenlik sistemleri – Mutfakta güvenli ortam sağlamak için uyulması gereken kurallar",
+          "D": "Mutfakta güvenlik sistemlerini açıklar.\nMutfakta güvenlik sistemlerini açıklar.\nMutfakta güvenlik sistemlerini açıklar.\nMutfakta güvenlik sistemlerini açıklar.\nMutfakta güvenlik sistemlerini açıklar."
         },
         {
           "theme": "Standart Reçeteler ve Maliyet Kontrolü",
           "hours": "20",
-          "E": "Maliyet Kavramı\nTemel Maliyet Bileşenleri\nMaliyet Kontrolü",
-          "D": "Maliyeti tanımlar.\nTemel maliyet bileşenlerini açıklar.\nMaliyet kontrolünü açıklar."
+          "E": "Maliyet Kavramı – Mutfaktaki maliyet ile kavramlar\nMaliyet Kavramı – Maliyet oluşturmada dikkat edilecek noktaları sırlar – Temel maliyet bileşenleri fonksiyonu\nTemel Maliyet Bileşenleri – İlk Madde ve Malzeme Maliyetleri\nTemel Maliyet Bileşenleri – İşçilik Maliyetleri, Genel Üretim Maliyetleri\nMaliyet Kontrolü – Maliyet kontrolü, İşletmelerde maliyet kontrolünün rolü\nMaliyet Kontrolü – Maliyet Kontrol Süreci, Maliyet Kontrol Yöntemleri",
+          "D": "Maliyeti tanımlar.\nMaliyeti tanımlar.\nTemel maliyet bileşenlerini açıklar.\nTemel maliyet bileşenlerini açıklar.\nMaliyet kontrolünü açıklar.\nMaliyet kontrolünü açıklar."
         }
       ],
       "hash": "b6da527b48d6b09b38fe3839b70d0ecb9b53006b8fdebef9b0ea192a2406e51f",
@@ -999,32 +1021,32 @@
         {
           "theme": "Yaş Pastalar",
           "hours": "112",
-          "E": "Yaş pasta yapımında ön hazırlık yapma\nGato pasta\nBaton pasta\nRulo pasta",
-          "D": "Yapılacak pastanın özelliklerine uygun olarak malzeme seçer.\nUlusal Meslek Standartlarına göre reçeteye göre istenilen renk, pişkinlik, lezzet ve görünüşte gato pasta hazırlar.\nUlusal Meslek Standartlarına göre reçeteye göre istenilen renk, pişkinlik, lezzet ve görünüşte baton pasta hazırlar.\nUlusal Meslek Standartlarına göre reçeteye göre istenilen renk, pişkinlik, lezzet ve görünüşte rulo pasta hazırlar."
+          "E": "Yaş pasta yapımında kullanılacak araç ve gereçleri hazırlatır\nYaş pasta yapımında kullanılan ıslatma şuruplarını hazırlatır\nYaş pasta yapımında kullanılan krema çeşitlerini hazırlatır\nYaş pasta yapımında kullanılan iç malzemeleri hazırlatır\nYaş pasta yapımında kullanılan süsleme ve dekor malzemelerini hazırlatır\nYaş pasta yapımında kullanılan kaplama malzemelerini hazırlatır\nGato pasta – Gato pasta hazırlanmasında kullanılan araç ve gereçleri seçtirir\nGato pasta – Kremayı hazırlatır, Islatma şurubunu hazırlatır\nGato pasta – Gato pastayı hazırlatır\nGato pasta – Gato pastayı süsletir, Gato pastayı muhafaza ettirir\nBaton pasta\nRulo pasta",
+          "D": "Yapılacak pastanın özelliklerine uygun olarak malzeme seçer.\nYapılacak pastanın özelliklerine uygun olarak malzeme seçer.\nYapılacak pastanın özelliklerine uygun olarak malzeme seçer.\nYapılacak pastanın özelliklerine uygun olarak malzeme seçer.\nYapılacak pastanın özelliklerine uygun olarak malzeme seçer.\nYapılacak pastanın özelliklerine uygun olarak malzeme seçer.\nUlusal Meslek Standartlarına göre reçeteye göre istenilen renk, pişkinlik, lezzet ve görünüşte gato pasta hazırlar.\nUlusal Meslek Standartlarına göre reçeteye göre istenilen renk, pişkinlik, lezzet ve görünüşte gato pasta hazırlar.\nUlusal Meslek Standartlarına göre reçeteye göre istenilen renk, pişkinlik, lezzet ve görünüşte gato pasta hazırlar.\nUlusal Meslek Standartlarına göre reçeteye göre istenilen renk, pişkinlik, lezzet ve görünüşte gato pasta hazırlar.\nUlusal Meslek Standartlarına göre reçeteye göre istenilen renk, pişkinlik, lezzet ve görünüşte baton pasta hazırlar.\nUlusal Meslek Standartlarına göre reçeteye göre istenilen renk, pişkinlik, lezzet ve görünüşte rulo pasta hazırlar."
         },
         {
           "theme": "Çikolatanın Pastacılıkta Kullanımı",
           "hours": "28",
-          "E": "Çikolatadan spesiyal ürünler\nÇikolatadan pasta dekorları",
-          "D": "Ulusal Meslek Standartlarına göre çeşitli spesiyal çikolataları hazırlar.\nUlusal Meslek Standartlarına göre çikolatadan çeşitli pasta dekorları hazırlar."
+          "E": "Çikolatadan spesiyal ürünler – Spesiyal çikolata hazırlamada uygun araç ve gereçleri seçtirir\nÇikolatadan spesiyal ürünler – Spesiyal çikolatayı tekniğine uygun şekilde hazırlatır\nÇikolatadan spesiyal ürünler – Spesiyal çikolataları uygun koşullarda saklatır\nÇikolatadan pasta dekorları – Hazırlanacak dekor çeşidine göre uygun araç ve gereçleri seçtirtir\nÇikolatadan pasta dekorları – Seçilen dekoru tekniğine uygun olarak hazırlatır\nÇikolatadan pasta dekorları – Hazırlanan dekoru uygun şekilde pastaya yerleştirtir",
+          "D": "Ulusal Meslek Standartlarına göre çeşitli spesiyal çikolataları hazırlar.\nUlusal Meslek Standartlarına göre çeşitli spesiyal çikolataları hazırlar.\nUlusal Meslek Standartlarına göre çeşitli spesiyal çikolataları hazırlar.\nUlusal Meslek Standartlarına göre çikolatadan çeşitli pasta dekorları hazırlar.\nUlusal Meslek Standartlarına göre çikolatadan çeşitli pasta dekorları hazırlar.\nUlusal Meslek Standartlarına göre çikolatadan çeşitli pasta dekorları hazırlar."
         },
         {
           "theme": "Pasta ve Kurabiye Dekorları",
           "hours": "56",
-          "E": "Kaplama hamurlarını (şeker hamuru ve badem hamuru) hazırlama\nKaplama hamurlarından modeller",
-          "D": "Ulusal Meslek Standartlarına göre kaplama hamurlarını kullanılacağı yere göre hazırlar.\nUlusal Meslek Standartlarına göre kaplama hamurundan amaca uygun modellemeler yapar."
+          "E": "Kaplama hamurunda kullanılacak araç gereçleri seçtirtir\nŞeker hamurunu kullanıma hazırlatır\nBadem (marzipan) hamurunu kullanıma hazırlatır\nKaplama hamurlarını uygun koşullarda saklatır\nKaplama hamurlarından modeller – Kaplama hamurlarından modelleme yaparken kullanılan araç gereçleri seçtirir\nKaplama hamurlarından modeller – Şeker hamurundan modelleri yaptırtır\nKaplama hamurlarından modeller – Marzipan hamurundan modelleri yaptırır\nKaplama hamurlarından modeller – Yapılan modelleri ürüne göre kullandırır",
+          "D": "Ulusal Meslek Standartlarına göre kaplama hamurlarını kullanılacağı yere göre hazırlar.\nUlusal Meslek Standartlarına göre kaplama hamurlarını kullanılacağı yere göre hazırlar.\nUlusal Meslek Standartlarına göre kaplama hamurlarını kullanılacağı yere göre hazırlar.\nUlusal Meslek Standartlarına göre kaplama hamurlarını kullanılacağı yere göre hazırlar.\nUlusal Meslek Standartlarına göre kaplama hamurundan amaca uygun modellemeler yapar.\nUlusal Meslek Standartlarına göre kaplama hamurundan amaca uygun modellemeler yapar.\nUlusal Meslek Standartlarına göre kaplama hamurundan amaca uygun modellemeler yapar.\nUlusal Meslek Standartlarına göre kaplama hamurundan amaca uygun modellemeler yapar."
         },
         {
           "theme": "Şekerlemeler",
           "hours": "28",
-          "E": "Krokant çeşitleri\nMeyve şekerlemeleri",
-          "D": "Türk Gıda Kodeksi’ne ve HACCP uygulamalarına göre istenilen renk, görünüş ve lezzette krokant çeşitleri hazırlar.\nTürk Gıda Kodeksi’ne ve HACCP uygulamalarına göre istenilen renk, görünüş ve lezzette meyve şekerlemeleri hazırlar."
+          "E": "Krokant çeşitleri – Krokant hazırlamada kullanılan araç gereci seçtirir\nKrokant çeşitleri – Krokant çeşitleri hazırlatır\nKrokant çeşitleri – Krokantı uygun koşullarda saklatır\nKrokant çeşitleri – Uygun yerlerde kullandırtır\nMeyve şekerlemeleri – Meyve şekerlemeleri hazırlarken kullanılan araç gereci seçtirir\nMeyve şekerlemeleri – Çeşitli meyve şekerlemeleri hazırlatır\nMeyve şekerlemeleri – Uygun koşullarda saklatır",
+          "D": "Türk Gıda Kodeksi’ne ve HACCP uygulamalarına göre istenilen renk, görünüş ve lezzette krokant çeşitleri hazırlar.\nTürk Gıda Kodeksi’ne ve HACCP uygulamalarına göre istenilen renk, görünüş ve lezzette krokant çeşitleri hazırlar.\nTürk Gıda Kodeksi’ne ve HACCP uygulamalarına göre istenilen renk, görünüş ve lezzette krokant çeşitleri hazırlar.\nTürk Gıda Kodeksi’ne ve HACCP uygulamalarına göre istenilen renk, görünüş ve lezzette krokant çeşitleri hazırlar.\nTürk Gıda Kodeksi’ne ve HACCP uygulamalarına göre istenilen renk, görünüş ve lezzette meyve şekerlemeleri hazırlar.\nTürk Gıda Kodeksi’ne ve HACCP uygulamalarına göre istenilen renk, görünüş ve lezzette meyve şekerlemeleri hazırlar.\nTürk Gıda Kodeksi’ne ve HACCP uygulamalarına göre istenilen renk, görünüş ve lezzette meyve şekerlemeleri hazırlar."
         },
         {
           "theme": "Yeni Pastane Ürünleri Hazırlama",
           "hours": "28",
-          "E": "Yeni pastane ürünleri reçetesi oluşturma\nYeni yapılan pastane ürünleri tadımı\nYapılan pastane ürünlerini fotoğraflama",
-          "D": "Mesleği ile ilgili dokümanları ve bilgi birikimini kullanarak yeni pasta reçeteleri tasarlar.\nYeni tasarladığı ve pişirdiği pastayı tadıma sunup yapılan değerlendirmeleri kayıt altına alır.\nHazırladığı pastayı tekniğine uygun şekilde sergilenmek üzere çeşitli açılardan fotoğraflar."
+          "E": "Mesleki bilgi ve becerisini kullanarak yeni pastane ürünlerini tasarlatır\nYeni tasarladığı pastane ürününü pişirtir\nGeliştirilen pastane ürününü format dahilinde yazılı hale getirtir\nYeni tasarlanan pastane ürünün pişirerek tadıma sunuma hazırlatır\nDeğerlendirme sonuçlarına göre gerekli düzeltmeleri yaptırtır\nGeliştirilen pasta ürününü fotoğraflamak için gerekli ön hazırlığı yaptırtır\nTabakta ve çeşitli açılardan geliştirilen pasta ürününün fotoğrafını çektirtir",
+          "D": "Mesleği ile ilgili dokümanları ve bilgi birikimini kullanarak yeni pasta reçeteleri tasarlar.\nMesleği ile ilgili dokümanları ve bilgi birikimini kullanarak yeni pasta reçeteleri tasarlar.\nMesleği ile ilgili dokümanları ve bilgi birikimini kullanarak yeni pasta reçeteleri tasarlar.\nYeni tasarladığı ve pişirdiği pastayı tadıma sunup yapılan değerlendirmeleri kayıt altına alır.\nYeni tasarladığı ve pişirdiği pastayı tadıma sunup yapılan değerlendirmeleri kayıt altına alır.\nHazırladığı pastayı tekniğine uygun şekilde sergilenmek üzere çeşitli açılardan fotoğraflar.\nHazırladığı pastayı tekniğine uygun şekilde sergilenmek üzere çeşitli açılardan fotoğraflar."
         }
       ],
       "hash": "0c6477dc8c5e3ac95f16a038694f06b3165332187f0ed5cfa49307fc4ad5c03c",
@@ -1146,20 +1168,20 @@
         {
           "theme": "Et Ve Et Ürünlerinden Hazırlanan Coğrafi İşaret Tescilli Yemekler",
           "hours": "23",
-          "E": "Etlerden coğrafi işaret tescilli yiyecekler hazırlama\nEt ürünlerinden coğrafi işaret tescilli yiyecekler hazırlama",
-          "D": "Reçeteye göre etlerden yiyecekler hazırlayarak servis yapar.\nReçeteye göre et ürünlerinden yiyecekler hazırlayarak servis yapar."
+          "E": "Etlerden yapılacak coğrafi işaret tescilli yiyecekleri işlem basamaklarına\nEtlerden yapılacak coğrafi işaret tescilli yemekleri uygun yöntemleri\nEtlerden hazırlanan coğrafi işaret tescilli yemekleri yöntemine uygun\nEt ürünlerinden yapılacak coğrafi işaret tescilli yemekleri işlem\nEt ürünlerinden yapılacak coğrafi işaret tescilli yemekleri uygun\nEt ürünlerinden hazırlanan coğrafi işaret tescilli yemekleri yöntemine",
+          "D": "Reçeteye göre etlerden yiyecekler hazırlayarak servis yapar.\nReçeteye göre etlerden yiyecekler hazırlayarak servis yapar.\nReçeteye göre etlerden yiyecekler hazırlayarak servis yapar.\nReçeteye göre et ürünlerinden yiyecekler hazırlayarak servis yapar.\nReçeteye göre et ürünlerinden yiyecekler hazırlayarak servis yapar.\nReçeteye göre et ürünlerinden yiyecekler hazırlayarak servis yapar."
         },
         {
           "theme": "Meyve ve Sebzelerden Hazırlanan Coğrafi İşaret Tescilli Yemekler",
           "hours": "23",
-          "E": "Tahıllar ve türevlerinden coğrafi işaret tescilli yemekler hazırlama\nYağlı tohumlardan hazırlanan coğrafi işaret tescilli yemekleri hazırlama",
-          "D": "Reçeteye göre tahıllar ve türevlerinden coğrafi işaret tescilli yemekler hazırlar.\nReçeteye göre istenilen renk, ve görünüşte Coğrafi işaret tescilli tahıllarla hazırlanan yemekleri servis yapar."
+          "E": "Tahıllar ve türevlerinden yapılacak coğrafi işaret tescilli yemekleri\nTahıllar ve türevlerinden hazırlanan coğrafi işaret tescilli yemekleri\nYağlı tohumlardan yapılacak coğrafi işaret tescilli yemekleri işlem\nYağlı tohumlardan yapılacak coğrafi işaret tescilli yemekleri uygun",
+          "D": "Reçeteye göre tahıllar ve türevlerinden coğrafi işaret tescilli yemekler hazırlar.\nReçeteye göre tahıllar ve türevlerinden coğrafi işaret tescilli yemekler hazırlar.\nReçeteye göre istenilen renk, ve görünüşte Coğrafi işaret tescilli tahıllarla hazırlanan yemekleri servis yapar.\nReçeteye göre istenilen renk, ve görünüşte Coğrafi işaret tescilli tahıllarla hazırlanan yemekleri servis yapar."
         },
         {
           "theme": "Tahıllar ve Yağlı Tohumlardan Hazırlanan Coğrafi",
           "hours": "23",
-          "E": "Coğrafi işaret tescilli yöresel yemekler çorbaları hazırlama\nCoğrafi işaret tescilli yöresel yemekler",
-          "D": "Reçeteye göre istenilen renk, lezzet ve görünüşte coğrafi işaret tescilli çorbaları hazırlar.\nReçeteye göre istenilen renk, lezzet ve görünüşte coğrafi işaret tescilli yöresel yemekleri hazırlar."
+          "E": "Coğrafi işaret tescilli çorbaları işlem basamaklarına göre hazırlatır\nCoğrafi işaret tescilli çorbaları uygun yöntemleri kullanarak pişirtir\nCoğrafi işaret tescilli çorbaları yöntemine uygun servis yaptırır\nCoğrafi işaret tescilli yemekleri işlem basamaklarına göre hazırlatır\nCoğrafi işaret tescilli yemekleri uygun yöntemleri kullanarak pişirtir\nCoğrafi işaret tescilli yemekleri uygun yöntemleri kullanarak servis yaptırır",
+          "D": "Reçeteye göre istenilen renk, lezzet ve görünüşte coğrafi işaret tescilli çorbaları hazırlar.\nReçeteye göre istenilen renk, lezzet ve görünüşte coğrafi işaret tescilli çorbaları hazırlar.\nReçeteye göre istenilen renk, lezzet ve görünüşte coğrafi işaret tescilli çorbaları hazırlar.\nReçeteye göre istenilen renk, lezzet ve görünüşte coğrafi işaret tescilli yöresel yemekleri hazırlar.\nReçeteye göre istenilen renk, lezzet ve görünüşte coğrafi işaret tescilli yöresel yemekleri hazırlar.\nReçeteye göre istenilen renk, lezzet ve görünüşte coğrafi işaret tescilli yöresel yemekleri hazırlar."
         },
         {
           "theme": "Coğrafi İşaret Tescilli Yöresel Yemekler",
@@ -1170,8 +1192,8 @@
         {
           "theme": "Kurubaklagiller ve Kuruyemişlerle Hazırlanan Coğrafi İşaret Tescilli Yemekler",
           "hours": "22",
-          "E": "Sütten coğrafi işaret tescilli yiyecekler hazırlama\nSüt ürünleriyle coğrafi işaret tescilli yiyecekler hazırlama",
-          "D": "Reçeteye göre sütten coğrafi işaret tescilli yiyecekler hazırlar.\nReçeteye göre süt ürünlerinden coğrafi işaret tescilli yiyecekler hazırlar."
+          "E": "Sütten yapılacak coğrafi işaret tescilli yiyecekleri işlem basamaklarına\nSütten yapılacak coğrafi işaret tescilli yiyecekleri uygun yöntemleri\nSütten hazırlanan coğrafi işaret tescilli yiyecekleri yöntemine uygun\nSüt ürünlerinden yapılacak coğrafi işaret tescilli yiyecekleri işlem\nSüt ürünlerinden yapılacak coğrafi işaret tescilli yiyecekleri uygun\nSüt ürünlerinden hazırlanan coğrafi işaret tescilli yiyecekleri yöntemine",
+          "D": "Reçeteye göre sütten coğrafi işaret tescilli yiyecekler hazırlar.\nReçeteye göre sütten coğrafi işaret tescilli yiyecekler hazırlar.\nReçeteye göre sütten coğrafi işaret tescilli yiyecekler hazırlar.\nReçeteye göre süt ürünlerinden coğrafi işaret tescilli yiyecekler hazırlar.\nReçeteye göre süt ürünlerinden coğrafi işaret tescilli yiyecekler hazırlar.\nReçeteye göre süt ürünlerinden coğrafi işaret tescilli yiyecekler hazırlar."
         },
         {
           "theme": "Süt ve Süt Ürünlerinden Hazırlanan Coğrafi İşaret Tescilli Yemekler",
@@ -1207,38 +1229,38 @@
         {
           "theme": "Et ve Et Ürünlerinden Hazırlanan Sokak Lezzetleri",
           "hours": "29",
-          "E": "Et Çeşitlerinden Hazırlanan Sokak Lezzetleri\nEt Ürünlerinden Hazırlanan Sokak Lezzetleri\nSakatatlardan Hazırlanan Sokak Lezzetleri",
-          "D": "Reçeteye göre et çeşitlerinden sokak lezzetleri hazırlar.\nReçeteye göre et ürünlerinden sokak lezzetleri hazırlar.\nReçeteye göre sakatatlardan sokak lezzetleri hazırlar."
+          "E": "Et çeşitlerinden işlem basamaklarına uygun sokak lezzetleri hazırlatır\nEt çeşitlerinden hazırlanan sokak lezzetlerini yöntemine uygun pişirtir\nEt çeşitlerinden hazırlanan sokak lezzetlerini usulüne uygun servis yaptırır\nEt Ürünlerinden yapılan sokak lezzetlerini işlem basamaklarına göre hazırlatır\nEt Ürünlerinden hazırlanan sokak lezzetlerini yöntemine uygun pişirtir\nEt ürünlerinden hazırlanan sokak lezzetlerini usulüne uygun servis yaptırır\nSakatatlardan yapılan sokak lezzetlerini işlem başmaklarına uygun hazırlatır\nSakatatlardan hazırlanan sokak lezzetlerini yöntemine uygun pişirtir\nSakatatlardan hazırlanan sokak lezzetlerini usulüne uygun servis yaptırır",
+          "D": "Reçeteye göre et çeşitlerinden sokak lezzetleri hazırlar.\nReçeteye göre et çeşitlerinden sokak lezzetleri hazırlar.\nReçeteye göre et çeşitlerinden sokak lezzetleri hazırlar.\nReçeteye göre et ürünlerinden sokak lezzetleri hazırlar.\nReçeteye göre et ürünlerinden sokak lezzetleri hazırlar.\nReçeteye göre et ürünlerinden sokak lezzetleri hazırlar.\nReçeteye göre sakatatlardan sokak lezzetleri hazırlar.\nReçeteye göre sakatatlardan sokak lezzetleri hazırlar.\nReçeteye göre sakatatlardan sokak lezzetleri hazırlar."
         },
         {
           "theme": "Sebze ve Meyvelerden Hazırlanan Sokak Lezzetleri",
           "hours": "21",
-          "E": "Tahıllarla Yapılan Sokak Lezzetleri\nTahıl Türevleriyle Hazırlanan Sokak Lezzetleri",
-          "D": "Reçeteye göre tahıllarla sokak lezzetlerini hazırlayarak servis yapar.\nReçeteye göre tahıl türevleriyle sokak lezzetleri hazırlayarak servis yapar."
+          "E": "Tahıllarla yapılan sokak lezzetlerini işlem basamaklarına uygun hazırlatır\nTahıllarla hazırlanan sokak lezzetlerini yöntemine uygun pişirtir\nTahıllarla hazırlanan sokak lezzetlerini usulüne uygun servis yaptırır\nTahıl türevleriyle yapılan sokak lezzetlerini işlem basamaklarına uygun\nTahıl türevleriyle hazırlanan sokak lezzetlerini yöntemine uygun pişirtir\nTahıl türevleriyle hazırlanan sokak lezzetlerini usulüne uygun servis yaptırır",
+          "D": "Reçeteye göre tahıllarla sokak lezzetlerini hazırlayarak servis yapar.\nReçeteye göre tahıllarla sokak lezzetlerini hazırlayarak servis yapar.\nReçeteye göre tahıllarla sokak lezzetlerini hazırlayarak servis yapar.\nReçeteye göre tahıl türevleriyle sokak lezzetleri hazırlayarak servis yapar.\nReçeteye göre tahıl türevleriyle sokak lezzetleri hazırlayarak servis yapar.\nReçeteye göre tahıl türevleriyle sokak lezzetleri hazırlayarak servis yapar."
         },
         {
           "theme": "Tahıl ve Türevlerinden Hazırlanan Sokak Lezzetleri",
           "hours": "21",
-          "E": "Kurubaklagillerle Yapılan Sokak Lezzetleri\nYağlı Tohumlarla Yapılan Sokak Lezzetleri",
-          "D": "Reçeteye göre kurubaklagillerle sokak lezzetlerini hazırlayarak servis yapar.\nReçeteye göre yağlı tohumlarla sokak lezzetlerini hazırlayarak servis yapar."
+          "E": "Kurubaklagillerle yapılan sokak lezzetlerini işlem basamaklarına uygun\nKurubaklagilerle hazırlanan sokak lezzetlerini yöntemine uygun pişirtir\nKurubaklagillerle hazırlanan sokak lezzetlerini usulüne uygun servis yaptırır\nYağlı tohumlarla yapılan sokak lezzetlerini işlem basamaklarına uygun\nYağlı tohumlarla hazırlanan sokak lezzetlerini yöntemine uygun pişirtir\nYağlı tohumlarla hazırlanan sokak lezzetlerini usulüne uygun servis yaptırır",
+          "D": "Reçeteye göre kurubaklagillerle sokak lezzetlerini hazırlayarak servis yapar.\nReçeteye göre kurubaklagillerle sokak lezzetlerini hazırlayarak servis yapar.\nReçeteye göre kurubaklagillerle sokak lezzetlerini hazırlayarak servis yapar.\nReçeteye göre yağlı tohumlarla sokak lezzetlerini hazırlayarak servis yapar.\nReçeteye göre yağlı tohumlarla sokak lezzetlerini hazırlayarak servis yapar.\nReçeteye göre yağlı tohumlarla sokak lezzetlerini hazırlayarak servis yapar."
         },
         {
           "theme": "Kurubaklagillerden Hazırlanan Sokak Lezzetleri",
           "hours": "21",
-          "E": "Şekerleme Çeşitleriyle Hazırlanan Sokak Lezzetleri\nTatlı Çeşitleriyle Hazırlanan Sokak Lezzetleri",
-          "D": "Reçeteye göre sokak lezzetlerine uygun Şekerlemeler hazırlayarak servis yapar.\nReçeteye göre sokak lezzetlerine uygun tatlılar hazırlayarak servis yapar."
+          "E": "Şekerlemelerle yapılan sokak lezzetlerini işlem basamaklarına uygun hazırlatır\nŞekerlemelerle hazırlanan sokak lezzetlerini usulüne uygun servis yaptırır\nTatlılarla yapılan sokak lezzetlerini işlem basamaklarına uygun hazırlatır\nTatlılarla hazırlanan sokak lezzetlerini usulüne uygun servis yaptırır",
+          "D": "Reçeteye göre sokak lezzetlerine uygun Şekerlemeler hazırlayarak servis yapar.\nReçeteye göre sokak lezzetlerine uygun Şekerlemeler hazırlayarak servis yapar.\nReçeteye göre sokak lezzetlerine uygun tatlılar hazırlayarak servis yapar.\nReçeteye göre sokak lezzetlerine uygun tatlılar hazırlayarak servis yapar."
         },
         {
           "theme": "Tatlılar İle İlgili Sokak Lezzetleri",
           "hours": "9",
-          "E": "Sütle Hazırlanan Sokak Lezzetleri",
-          "D": "Reçeteye göre sütle sokak lezzetlerini hazırlayarak servis yapar."
+          "E": "Sütle yapılan sokak lezzetlerini işlem basamaklarına uygun hazırlatır\nSütle hazırlanan sokak lezzetlerini yöntemine uygun pişirtir",
+          "D": "Reçeteye göre sütle sokak lezzetlerini hazırlayarak servis yapar.\nReçeteye göre sütle sokak lezzetlerini hazırlayarak servis yapar."
         },
         {
           "theme": "Süt ve Türevlerinden Hazırlanan Sokak Lezzetleri",
           "hours": "29",
-          "E": "Sıcak Sokak İçecekleri\nSoğuk Sokak İçecekleri",
-          "D": "Reçeteye göre sıcak sokak içeceklerini hazırlar.\nReçeteye göre soğuk sokak içeceklerini hazırlar."
+          "E": "Sıcak Sokak İçecekleri – Sıcak sokak içeceklerini reçetesine uygun hazırlatır\nSıcak Sokak İçecekleri – Sıcak sokak içeceklerini usulüne uygun servis yaptırır\nSoğuk Sokak İçecekleri – Soğuk sokak içeceklerini reçetesine uygun hazırlatır\nSoğuk Sokak İçecekleri – Soğuk sokak içeceklerini usulüne uygun servis yaptırır",
+          "D": "Reçeteye göre sıcak sokak içeceklerini hazırlar.\nReçeteye göre sıcak sokak içeceklerini hazırlar.\nReçeteye göre soğuk sokak içeceklerini hazırlar.\nReçeteye göre soğuk sokak içeceklerini hazırlar."
         },
         {
           "theme": "Sokak İçecekleri",
@@ -1268,20 +1290,23 @@
         {
           "theme": "Türk Mutfağına",
           "hours": "58",
-          "E": "Sebze Çorbaları\nTahıl ve Tahıl Ürünleri Çorbaları\nSütlü ve Yoğurtlu Çorbalar\nKuru Baklagil Çorbaları\nEt Çorbaları",
-          "D": "Reçetesine uygun Türk mutfağına özgü sebze çorbaları hazırlar.\nTürk mutfağında çorbanın yeri ve önemi açıklatılır.\nTürk mutfağına özgü çorbalar sınıflandırılır.\nTürk mutfağına özgü sebze çorbaları aşamalarına göre hazırlatılır.\nReçetesine uygun Türk mutfağına özgü tahıl ve tahıl ürünlerinden çorbalar hazırlar.\nTürk mutfağına özgü tahıl ve tahıl ürünleri çorbaları aşamalarına göre hazırlatılır.\nReçetesine uygun Türk mutfağına özgü sütlü ve yoğurtlu çorbalar hazırlar.\nTürk mutfağına özgü sütlü ve yoğurtlu çorbaları aşamalarına göre hazırlatılır.\nReçetesine uygun Türk mutfağına özgü"
+          "E": "Et Çorbaları – Musakkalar\nEt Çorbaları – Oturtmalar\nEt Çorbaları – Bastılar\nEt Çorbaları – Mücverler\nEt Çorbaları – Silkmeler\nEt Çorbaları – Tavalar\nEt Çorbaları – Kavurmalar\nEt Çorbaları – Güveçler\nEt Çorbaları – Pilakiler",
+          "D": "Reçetesine uygun Türk mutfağına özgü sebze çorbaları hazırlar.\nTürk mutfağında çorbanın yeri ve önemi açıklatılır.\nTürk mutfağına özgü çorbalar sınıflandırılır.\nTürk mutfağına özgü sebze çorbaları aşamalarına göre hazırlatılır.\nReçetesine uygun Türk mutfağına özgü tahıl ve tahıl ürünlerinden çorbalar hazırlar.\nTürk mutfağına özgü tahıl ve tahıl ürünleri çorbaları aşamalarına göre hazırlatılır.\nReçetesine uygun Türk mutfağına özgü sütlü ve yoğurtlu çorbalar hazırlar.\nTürk mutfağına özgü sütlü ve yoğurtlu çorbaları aşamalarına göre hazırlatılır.\nReçetesine uygun Türk mutfağına özgü",
+          "weights": "1,1,1,1,1,1,1,13,13"
         },
         {
           "theme": "Türk Mutfağına Özgü Sebze Yemekleri",
           "hours": "24",
-          "E": "Sıcak Sebze Yemekleri\nSoğuk Sebze Yemekleri",
-          "D": "Reçetesine uygun Türk mutfağına özgü sıcak sebze yemeklerini pişirir.\nTürk mutfağına özgü sıcak sebze yemeklerinin yeri ve önemini açıklattırır.\nTürk mutfağına özgü sıcak sebze yemeklerini sıralattırır.\nTürk mutfağına özgü sıcak sebze yemeklerini hazırlatılır.\nReçetesine uygun Türk mutfağına özgü soğuk sebze yemeklerini pişirir.\nTürk mutfağına özgü soğuk sebze yemeklerinin yeri ve önemini açıklattırır.\nTürk mutfağına özgü soğuk sebze yemeklerini sıralattırır.\nTürk mutfağına özgü soğuk sebze yemeklerini hazırlatılır."
+          "E": "Zeytinyağlı Dolma ve Sarma İçi\nZeytinyağlı Dolma ve Sarmalarda Kullanılan Sebze ve Meyveler\nEtli Dolma ve Sarma İçi\nEtli Dolma ve Sarmalarda Kullanılan Sebze ve Meyveler\nEt Dolma ve Et Sarma İçi\nEt Dolma ve Sarmalarında Kullanılan Etler\nKümes Hayvanlarında Kullanılan Dolma ve Sarma İçi\nKümes Hayvanlarının Dolma ve Sarma Olarak Hazırlanması",
+          "D": "Reçetesine uygun Türk mutfağına özgü sıcak sebze yemeklerini pişirir.\nTürk mutfağına özgü sıcak sebze yemeklerinin yeri ve önemini açıklattırır.\nTürk mutfağına özgü sıcak sebze yemeklerini sıralattırır.\nTürk mutfağına özgü sıcak sebze yemeklerini hazırlatılır.\nReçetesine uygun Türk mutfağına özgü soğuk sebze yemeklerini pişirir.\nTürk mutfağına özgü soğuk sebze yemeklerinin yeri ve önemini açıklattırır.\nTürk mutfağına özgü soğuk sebze yemeklerini sıralattırır.\nTürk mutfağına özgü soğuk sebze yemeklerini hazırlatılır.",
+          "weights": "1,6,6,6,6,4,4,4"
         },
         {
           "theme": "Türk Mutfağına Özgü Kuru Baklagil Yemekleri",
           "hours": "24",
-          "E": "Sıcak Kuru Baklagil Yemekleri\nSoğuk Kuru Baklagil Yemekleri",
-          "D": "Reçetesine uygun Türk mutfağına özgü sıcak kuru baklagil yemeklerini pişirir.\nPişirmeye başlamandan önce kuru baklagillerin ön hazırlıklarını yaptırır.\nTürk mutfağına özgü sıcak kuru baklagil yemeklerini hazırlatılır.\nReçetesine uygun Türk mutfağına özgü soğuk kuru baklagil yemeklerini pişirir.\nTürk mutfağına özgü soğuk kuru baklagil yemeklerini hazırlatılır."
+          "E": "Erişte Hamuru Hazırlama\nMantı Hamuru Hazırlama\nIzgara Kebapları\nFırın Kebapları\nTencere Kebapları\nKuru Köfteler\nSulu Köfteler",
+          "D": "Reçetesine uygun Türk mutfağına özgü sıcak kuru baklagil yemeklerini pişirir.\nReçetesine uygun Türk mutfağına özgü sıcak kuru baklagil yemeklerini pişirir.\nPişirmeye başlamandan önce kuru baklagillerin ön hazırlıklarını yaptırır.\nTürk mutfağına özgü sıcak kuru baklagil yemeklerini hazırlatılır.\nTürk mutfağına özgü sıcak kuru baklagil yemeklerini hazırlatılır.\nReçetesine uygun Türk mutfağına özgü soğuk kuru baklagil yemeklerini pişirir.\nTürk mutfağına özgü soğuk kuru baklagil yemeklerini hazırlatılır.",
+          "weights": "2,15,4,3,3,3,3"
         },
         {
           "theme": "Türk Mutfağına Özgü Dolma ve Sarmalar",
@@ -1310,8 +1335,9 @@
         {
           "theme": "Hamur Ürünleri",
           "hours": "82",
-          "E": "Kıyılarak Yapılan Hamurlardan Ürünler Hazırlama\nMayalı Hamurlardan Ürünler Hazırlama\nEkmek Çeşitleri\nÖzleştirilerek Yapılan Hamurlardan Ürünler Hazırlama\nÇırpılarak Yapılan Hamurlarla Ürünler Hazırlama\nPişirilerek Yapılan Hamurlarla Ürünler Hazırlama\nYağlı Hamur ile Ürünler Hazırlama",
-          "D": "Reçeteye göre kıyılarak yapılan hamurlardan ürünler (bisküvi, kurabiye, tulip, tulie, tart ve kiş) hazırlar.\nKıyılarak yapılan hamurlardan hazırlanan ürünlerin (bisküvi, kurabiye, tulip, tulie, tart ve kiş) tanımını yapar.\nKıyılarak yapılan hamurların hazırlanmasında dikkat edilecek noktaları açıklatırır.\nKıyılarak yapılan hamurlardan hazırlanan ürününlerde aranan özellikleri açıklatırır.\nPişen üründe aranan özellikler ve ürünü süsleme açıklatılır.\nKıyılarak yapılan hamurlardan ürünler (bisküvi, kurabiye, tulip, tulie, tart ve kiş) hazırlatılır.\nReçeteye göre mayalı hamurlardan ürünler hazırlar.\nMaya tanımlatılır, mayanın hamurdaki etkileri ve mayalandırma yöntemleri açıklatılır.\nMayalandırmaya etki eden etmenler, mayalı hamurun özellikleri ve mayalı hamurun kalitesine etki eden etmenler açıklatılır.\nMayalı hamur hazırlatılır.\nMayalı hamurun pişirilmesinde dikkat edilecek noktalar açıklatılır."
+          "E": "Kıyılarak Yapılan Hamurların Hazırlanmasında Dikkat Edilecek Noktalar\nHazırlanan Ürünlerde Aranan Özellikler ve Ürünü Süsleme\nMayalandırmaya Etki Eden Etmenler\nMayalı Hamur Hazırlama / Mayalı Hamuru Pişirme\nEkmeğin Tanımı ve Tarihçesi\nEkmek Hazırlama / Özleştirilerek Yapılan Hamur Çeşitleri ve Özellikleri\nÖzleştirilerek Yapılan Hamurların Hazırlanmasında Dikkat Edilecek Noktalar\nÇırpılarak Yapılan Hamur Ürünleri Çeşitleri\nÇırpılarak Yapılan Hamurların Hazırlanmasında Dikkat Edilecek Noktalar\nPataşu Hamuru Hazırlama / Pataşu Hamurunu Pişirme\nKrema ve Sos Hazırlama / Yağlı Hamur Hazırlama\nİç Harcı Hazırlama ve Hamura Şekil Verme",
+          "D": "Reçeteye göre kıyılarak yapılan hamurlardan ürünler (bisküvi, kurabiye, tulip, tulie, tart ve kiş) hazırlar.\nReçeteye göre kıyılarak yapılan hamurlardan ürünler (bisküvi, kurabiye, tulip, tulie, tart ve kiş) hazırlar.\nKıyılarak yapılan hamurlardan hazırlanan ürünlerin (bisküvi, kurabiye, tulip, tulie, tart ve kiş) tanımını yapar.\nKıyılarak yapılan hamurların hazırlanmasında dikkat edilecek noktaları açıklatırır.\nKıyılarak yapılan hamurlardan hazırlanan ürününlerde aranan özellikleri açıklatırır.\nPişen üründe aranan özellikler ve ürünü süsleme açıklatılır.\nKıyılarak yapılan hamurlardan ürünler (bisküvi, kurabiye, tulip, tulie, tart ve kiş) hazırlatılır.\nReçeteye göre mayalı hamurlardan ürünler hazırlar.\nMaya tanımlatılır, mayanın hamurdaki etkileri ve mayalandırma yöntemleri açıklatılır.\nMayalandırmaya etki eden etmenler, mayalı hamurun özellikleri ve mayalı hamurun kalitesine etki eden etmenler açıklatılır.\nMayalı hamur hazırlatılır.\nMayalı hamurun pişirilmesinde dikkat edilecek noktalar açıklatılır.",
+          "weights": "1,19,1,14,1,8,14,1,24,1,16,16"
         },
         {
           "theme": "Açık Büfe",
@@ -1327,6 +1353,76 @@
       "year": "2026-2027",
       "revision": 1,
       "book": "/upload/dersmateryali/pdf/AŞÇILIK ATÖLYESİ 11 (YİYECEK İÇECEK HİZMETLERİ).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "Parekende Paket Programları 12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf12/yiyecek.rar",
+      "units": [
+        {
+          "theme": "Paket Program Kurulum ve Tanımlamalar",
+          "hours": "8",
+          "E": "Program Seçme ve Yükleme\nProgram Çalıştırma\nProgram Yedekleme",
+          "D": "Perakende paket programını yükleme kurallarına göre yükler.\nPerakende paket programını çalışma kurallarına göre çalıştırır.\nPerakende paket programını yedekleme ve geri yükleme kurallarına göre yedekler."
+        },
+        {
+          "theme": "Stok ve Cari",
+          "hours": "20",
+          "E": "Stok Programları\nCari Programlar",
+          "D": "Paket program çalışma kurallarına göre stok programını kullanır."
+        },
+        {
+          "theme": "Sipariş, İrsaliye ve Fatura",
+          "hours": "20",
+          "E": "Sipariş Programı\nİrsaliyeProgramı\nFatura Programı",
+          "D": "Paket program çalışma kurallarına göre sipariş programını kullanır.\nPaket program çalışma kurallarına göre irsaliye programını kullanır."
+        },
+        {
+          "theme": "Kasa, Banka ve Bordro",
+          "hours": "19",
+          "E": "Kasa işlemleri – Kasa – Kasa programı kısa yol tuşları\nKasa işlemleri – Kasa programı ara yüzü – Kasa rapor dökümleri\nBanka işlemleri – Banka hesapları – Banka\nBanka işlemleri – Banka programı kısa yol tuşları – Banka rapor dökümleri\nBordro",
+          "D": "Perakende paket program çalışma kurallarına göre kasa programını kullanır.\nPerakende paket program çalışma kurallarına göre kasa programını kullanır.\nPerakende paket program çalışma kurallarına göre banka programını kullanır.\nPerakende paket program çalışma kurallarına göre banka programını kullanır.\nÇalışanlarla ilgili mevzuatlar perakende paket program çalışma kurallarına göre bordro programını kullanır."
+        },
+        {
+          "theme": "Servis Süreci",
+          "hours": "5",
+          "E": "Program Bakım ve onarım\nProgramı Yedekleme ve Geri Yükleme\nProgram güncelleme",
+          "D": "Perakende paket programını program bakım ve onarımı yapılır.\nPerakende paket programını yedekleme ve geri yükleme kurallarına göre yedekler.\nPerakende paket programına güncelleme yapılır."
+        }
+      ],
+      "hash": "b0d3e8a2f309967161444207aaf43ca16e2de5272cd298e367903ed4f0c45e5b",
+      "formDate": "10.07.2025",
+      "grade": "12",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "SERVİS ATÖLYESİ 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf12/yiyecek.rar",
+      "units": [
+        {
+          "theme": "Yemek Gruplarının",
+          "hours": "252",
+          "E": "Kıymetli antrelerin servisi\nOrdövrlerin servisi\nSalataların servisi\nÇorbaların servisi\nHamur işlerinin servisi\nKıymetli sebzelerin servisi\nMeyve ve tatlıların servisi",
+          "D": "İş sağlığı ve güvenliği tedbirlerini alarak servis ve nezaket kurallarına uygun şekilde kıymetli antrelerin servisini yapar.\nİstiridye servisi yaptırır.\nIstakoz servisini yaptırır.\nHavyar servisini yaptırır.\nSalyangoz servisini yaptırır.\nKurbağa bacağı servisini yaptırır.\nYengeç servisini yaptırır.\nPate ve terin servisini yaptırır.\nKarides servisini yaptırır.\nİş sağlığı ve güvenliği tedbirlerini alarak servis ve nezaket kurallarına uygun şekilde ordövr ve peynirlerin servisini yapar.\nSoğuk ordövrlerin servisini yaptırır.\nSıcak ordövrlerin servisini yaptırır.\nPeynir servisi yaptırır.\nİş sağlığı ve güvenliği tedbirlerini alarak servis ve nezaket kurallarına uygun şekilde salataların servisini yapar.\nMutfakta hazırlanan salataların servisini yaptırır.\nİş sağlığı ve güvenliği tedbirlerini alarak servis ve nezaket kurallarına uygun şekilde çorba servisi yapar.\nÇorba servisi yaptırır.\nÖzel çorbaların servisini yaptırır.\nİş sağlığı ve güvenliği tedbirlerini alarak servis ve nezaket kurallarına uygun şekilde hamur işlerinin servisini yapar.\nBörek türü hamur işi yemeklerinin servisini yaptırır.\nMantı türü hamur işi yemeklerinin servisini yaptırır.\nPide ve pizza türü hamur işi yemeklerinin servisini yaptırır.\nMakarna türü hamur işi yemeklerinin servisini yaptırır.\nİş sağlığı ve güvenliği tedbirlerini alarak servis ve nezaket kurallarına uygun şekilde kıymetli sebzelerin servisini yapar.\nKuşkonmaz yemeklerinin servisini yaptırır.\nEnginar yemeklerinin servisini yaptırır.\nİş sağlığı ve güvenliği tedbirlerini alarak servis ve nezaket kurallarına uygun şekilde meyve ve tatlı servisi yapar.\nMeyve servisi yaptırır.\nTatlı servisi yaptırır."
+        },
+        {
+          "theme": "İçecek Servisi",
+          "hours": "108",
+          "E": "İçecek makineleri\nSoğuk içecekler\nSıcak içecekler",
+          "D": "İş sağlığı ve güvenliği kurallarına dikkat ederek içecek makinelerini hazırlar.\nSoğuk içecek makinelerini servise hazır hâle getirtir.\nSıcak içecek makinelerini servise hazır hâle getirtir.\nİş sağlığı ve güvenliği tedbirlerini alarak hijyen ve servis kurallarına uygun şekilde porsiyon ölçüsünde soğuk içecek servisi yapar.\nMeşrubat servisi yaptırır.\nAyran servisi yaptırır.\nBoza servisi yaptırır.\nMilk shake servisi yaptırır.\nİş sağlığı ve güvenliği kurallarına uyarak sıcak içecekleri hazırlayıp servisini yapar.\nÇay çeşitlerini hazırlayıp servisini yaptırır.\nKahve çeşitlerini hazırlayıp servisini yaptırır.\nSütlü sıcak içecekleri hazırlayıp servisini yaptırır."
+        }
+      ],
+      "hash": "0943f9eb013426f6ce845ab533111fbef98ad1c7b521d80bf00fd5034a064fda",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/AŞÇILIK VE SERVİS ATÖLYESİ 11 (Yiyecek İçecek Hizmetleri).pdf",
       "bookDate": "14.09.2026"
     },
     {
@@ -1377,76 +1473,6 @@
       "schoolType": "MTAL",
       "year": "2026-2027",
       "revision": 1
-    },
-    {
-      "name": "Parekende Paket Programları 12",
-      "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf12/yiyecek.rar",
-      "units": [
-        {
-          "theme": "Paket Program Kurulum ve Tanımlamalar",
-          "hours": "8",
-          "E": "Program Seçme ve Yükleme\nProgram Çalıştırma\nProgram Yedekleme",
-          "D": "Perakende paket programını yükleme kurallarına göre yükler.\nPerakende paket programını çalışma kurallarına göre çalıştırır.\nPerakende paket programını yedekleme ve geri yükleme kurallarına göre yedekler."
-        },
-        {
-          "theme": "Stok ve Cari",
-          "hours": "20",
-          "E": "Stok Programları\nCari Programlar",
-          "D": "Paket program çalışma kurallarına göre stok programını kullanır."
-        },
-        {
-          "theme": "Sipariş, İrsaliye ve Fatura",
-          "hours": "20",
-          "E": "Sipariş Programı\nİrsaliyeProgramı\nFatura Programı",
-          "D": "Paket program çalışma kurallarına göre sipariş programını kullanır.\nPaket program çalışma kurallarına göre irsaliye programını kullanır."
-        },
-        {
-          "theme": "Kasa, Banka ve Bordro",
-          "hours": "19",
-          "E": "Kasa işlemleri\nBanka işlemleri\nBordro",
-          "D": "Perakende paket program çalışma kurallarına göre kasa programını kullanır.\nPerakende paket program çalışma kurallarına göre banka programını kullanır.\nÇalışanlarla ilgili mevzuatlar perakende paket program çalışma kurallarına göre bordro programını kullanır."
-        },
-        {
-          "theme": "Servis Süreci",
-          "hours": "5",
-          "E": "Program Bakım ve onarım\nProgramı Yedekleme ve Geri Yükleme\nProgram güncelleme",
-          "D": "Perakende paket programını program bakım ve onarımı yapılır.\nPerakende paket programını yedekleme ve geri yükleme kurallarına göre yedekler.\nPerakende paket programına güncelleme yapılır."
-        }
-      ],
-      "hash": "b0d3e8a2f309967161444207aaf43ca16e2de5272cd298e367903ed4f0c45e5b",
-      "formDate": "10.07.2025",
-      "grade": "12",
-      "schoolType": "MTAL",
-      "year": "2026-2027",
-      "revision": 1
-    },
-    {
-      "name": "SERVİS ATÖLYESİ 11",
-      "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf12/yiyecek.rar",
-      "units": [
-        {
-          "theme": "Yemek Gruplarının",
-          "hours": "252",
-          "E": "Kıymetli antrelerin servisi\nOrdövrlerin servisi\nSalataların servisi\nÇorbaların servisi\nHamur işlerinin servisi\nKıymetli sebzelerin servisi\nMeyve ve tatlıların servisi",
-          "D": "İş sağlığı ve güvenliği tedbirlerini alarak servis ve nezaket kurallarına uygun şekilde kıymetli antrelerin servisini yapar.\nİstiridye servisi yaptırır.\nIstakoz servisini yaptırır.\nHavyar servisini yaptırır.\nSalyangoz servisini yaptırır.\nKurbağa bacağı servisini yaptırır.\nYengeç servisini yaptırır.\nPate ve terin servisini yaptırır.\nKarides servisini yaptırır.\nİş sağlığı ve güvenliği tedbirlerini alarak servis ve nezaket kurallarına uygun şekilde ordövr ve peynirlerin servisini yapar.\nSoğuk ordövrlerin servisini yaptırır.\nSıcak ordövrlerin servisini yaptırır.\nPeynir servisi yaptırır.\nİş sağlığı ve güvenliği tedbirlerini alarak servis ve nezaket kurallarına uygun şekilde salataların servisini yapar.\nMutfakta hazırlanan salataların servisini yaptırır.\nİş sağlığı ve güvenliği tedbirlerini alarak servis ve nezaket kurallarına uygun şekilde çorba servisi yapar.\nÇorba servisi yaptırır.\nÖzel çorbaların servisini yaptırır.\nİş sağlığı ve güvenliği tedbirlerini alarak servis ve nezaket kurallarına uygun şekilde hamur işlerinin servisini yapar.\nBörek türü hamur işi yemeklerinin servisini yaptırır.\nMantı türü hamur işi yemeklerinin servisini yaptırır.\nPide ve pizza türü hamur işi yemeklerinin servisini yaptırır.\nMakarna türü hamur işi yemeklerinin servisini yaptırır.\nİş sağlığı ve güvenliği tedbirlerini alarak servis ve nezaket kurallarına uygun şekilde kıymetli sebzelerin servisini yapar.\nKuşkonmaz yemeklerinin servisini yaptırır.\nEnginar yemeklerinin servisini yaptırır.\nİş sağlığı ve güvenliği tedbirlerini alarak servis ve nezaket kurallarına uygun şekilde meyve ve tatlı servisi yapar.\nMeyve servisi yaptırır.\nTatlı servisi yaptırır."
-        },
-        {
-          "theme": "İçecek Servisi",
-          "hours": "108",
-          "E": "İçecek makineleri\nSoğuk içecekler\nSıcak içecekler",
-          "D": "İş sağlığı ve güvenliği kurallarına dikkat ederek içecek makinelerini hazırlar.\nSoğuk içecek makinelerini servise hazır hâle getirtir.\nSıcak içecek makinelerini servise hazır hâle getirtir.\nİş sağlığı ve güvenliği tedbirlerini alarak hijyen ve servis kurallarına uygun şekilde porsiyon ölçüsünde soğuk içecek servisi yapar.\nMeşrubat servisi yaptırır.\nAyran servisi yaptırır.\nBoza servisi yaptırır.\nMilk shake servisi yaptırır.\nİş sağlığı ve güvenliği kurallarına uyarak sıcak içecekleri hazırlayıp servisini yapar.\nÇay çeşitlerini hazırlayıp servisini yaptırır.\nKahve çeşitlerini hazırlayıp servisini yaptırır.\nSütlü sıcak içecekleri hazırlayıp servisini yaptırır."
-        }
-      ],
-      "hash": "0943f9eb013426f6ce845ab533111fbef98ad1c7b521d80bf00fd5034a064fda",
-      "formDate": "10.07.2025",
-      "grade": "11",
-      "schoolType": "MTAL",
-      "year": "2026-2027",
-      "revision": 1,
-      "book": "/upload/dersmateryali/pdf/AŞÇILIK VE SERVİS ATÖLYESİ 11 (Yiyecek İçecek Hizmetleri).pdf",
-      "bookDate": "14.09.2026"
     }
   ]
 }

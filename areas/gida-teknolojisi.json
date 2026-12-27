@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 1,
+  "version": 2,
   "area": "Gıda Teknolojisi",
   "courses": [
     {
@@ -11,18 +11,19 @@
         {
           "theme": "Gıda Endüstrisinde Hijyen ve Sanitasyon",
           "hours": "12",
-          "D": "Gıda endüstrisinde hijyen ve sanitasyon ilkelerini uygulayabilme",
-          "E": "Gıda İşletmelerinin Bölümleri Kişisel Hijyen Kuralları İşletme Hijyeni ve Sanitasyonu",
+          "D": "Gıda endüstrisinde hijyen ve sanitasyon ilkelerini uygulayabilme\nGıda endüstrisinde hijyen ve sanitasyon ilkelerini uygulayabilme\nGıda endüstrisinde hijyen ve sanitasyon ilkelerini uygulayabilme",
+          "E": "Gıda İşletmelerinde Bölümlerin Sınıflandırılması\nKişisel Hijyen Kuralları – Hijyen ve Sanitasyonun Önemi\nİşletme Ortamında Hijyen Kuralları",
           "steps": "Gıda işletmelerinde hijyen ve sanitasyonun yasal dayanakları ve temel ilkeleri ile ilgili görsel materyal hazırlamak. Tekniğine uygun olarak kişisel temizlik uygulaması yapmak. Gıda işletmesinin özelliğine uygun temizlik planı oluşturmak.",
           "skills": "SDB3.3",
           "values": "D13.4, D16.2",
-          "literacy": "OB1"
+          "literacy": "OB1",
+          "weights": "6,11,11"
         },
         {
           "theme": "Temizlik ve Dezenfeksiyon Malzemeleri",
           "hours": "16",
-          "D": "Temizlik ve dezenfeksiyon malzemelerini kullanabilme",
-          "E": "Temizlik ve Dezenfeksiyon Malzemelerinin Seçimi",
+          "D": "Temizlik ve dezenfeksiyon malzemelerini kullanabilme\nTemizlik ve dezenfeksiyon malzemelerini kullanabilme\nTemizlik ve dezenfeksiyon malzemelerini kullanabilme\nTemizlik ve dezenfeksiyon malzemelerini kullanabilme\nTemizlik ve dezenfeksiyon malzemelerini kullanabilme\nTemizlik ve dezenfeksiyon malzemelerini kullanabilme",
+          "E": "Temizlik İşleminde Kullanılan Maddeler\nDezenfeksiyon İşleminde Kullanılan Malzemeler\nTemizlik Çeşitleri\nTemizlik ve Dezenfeksiyon Aşamaları\nTemizlik ve Dezenfeksiyonda Kullanılan\nİşletme Özelliğine Göre Uygun Temizlik Planı",
           "steps": "Laboratuvar veya gıda üretim atölyesinde temizlik ve dezenfeksiyon planı hazırlamak. Laboratuvar veya gıda üretim atölyesinde yüzey dezenfeksiyonu yapmak.",
           "values": "D5.2, D18.2",
           "literacy": "OB1"
@@ -30,28 +31,31 @@
         {
           "theme": "Atıkların Uzaklaştırılması ve Haşerelerle Mücadele",
           "hours": "12",
-          "D": "Atıkların uzaklaştırılması ve haşerelerle mücadele edebilme",
-          "E": "Gıda Endüstrisinde Atık Maddeler Gıda Endüstrisinde Haşerelerle Mücadele",
+          "D": "Atıkların uzaklaştırılması ve haşerelerle mücadele edebilme\nAtıkların uzaklaştırılması ve haşerelerle mücadele edebilme",
+          "E": "Gıda Endüstrisinde Ortaya Çıkan Atık Maddelerin Sınıflandırılması\nGıda Endüstrisinde Haşerelerle Mücadele Yöntemleri",
           "steps": "Atıkları sınıflandırma ve atık yönetimi süreçlerine ilişkin bir sunum hazırlamak. Okul ve laboratuvarda haşere istilasına maruz kalabilecek alanları tespit etmek. Olası bir haşere istilasına karşı çözüm planı hazırlamak.",
           "values": "D16.3, D18.3",
-          "literacy": "OB4"
+          "literacy": "OB4",
+          "weights": "5,5"
         },
         {
           "theme": "Gıda İşletmelerinde Su ve Hava Hijyeni",
           "hours": "16",
-          "D": "Gıda işletmelerinde su ve hava hijyenini sağlayabilme",
-          "E": "Gıda İşletmelerinde Kullanılan Su Gıda İşletmelerinde Hava Hijyen İlişkisi",
+          "D": "Gıda işletmelerinde su ve hava hijyenini sağlayabilme\nGıda işletmelerinde su ve hava hijyenini sağlayabilme",
+          "E": "Gıda İşletmelerinde Kullanılan Suyun Özellikleri\nGıda İşletmelerinde Hava Hijyen İlişkisinin Önemi",
           "steps": "Su hijyeni için kullanılan test yöntemleri ile ilgili sunum hazırlamak. Basit su arıtma sistemlerinden birini hazırlamak. Hava hijyenini sağlamada kullanılan yöntemlerle ilgili sunum hazırlamak.",
-          "literacy": "OB1, OB4, OB7"
+          "literacy": "OB1, OB4, OB7",
+          "weights": "19,19"
         },
         {
           "theme": "Gıda Endüstrisinde Kalite Yönetim Sistemleri",
           "hours": "16",
-          "D": "Gıda endüstrisinde kalite yönetim sistemlerine ilişkin temel farkındalık geliştirebilme",
-          "E": "Kalite Yönetim Sistemleri Ulusal Kalite Yönetim Sistemleri Uluslararası Kalite Yönetim Sistemleri",
+          "D": "Gıda endüstrisinde kalite yönetim sistemlerine ilişkin temel farkındalık geliştirebilme\nGıda endüstrisinde kalite yönetim sistemlerine ilişkin temel farkındalık geliştirebilme\nGıda endüstrisinde kalite yönetim sistemlerine ilişkin temel farkındalık geliştirebilme",
+          "E": "Kalite Yönetim Sistemlerinin Gıda Güvenliği Açısından Önemi\nUlusal Kalite Güvence Sistemi\nUluslararası Kalite ve Gıda Güvenliği Sistemleri",
           "steps": "Kalite yönetim sistemlerinin gıda güvenliği ve tüketici güveni açısından önemini açıklayan kısa bir afiş veya sunum hazırlamak. Seçilen bir işletme uygulaması için doğru uygulama adımlarını içeren kısa bir uygulama yönergesi hazırlamak.",
           "values": "D16.2",
-          "literacy": "OB6"
+          "literacy": "OB6",
+          "weights": "10,1,1"
         }
       ],
       "hash": "ff26e06ec118a9d047ac41d02c317f3f6e9d240a648b8ffefb0c57714f2f966b",
@@ -71,21 +75,23 @@
         {
           "theme": "Temel Mikrobiyoloji",
           "hours": "72",
-          "D": "Temel mikrobiyolojik gözlemler yapabilme",
-          "E": "Virüs, Alg ve Protozoalar",
+          "D": "Temel mikrobiyolojik gözlemler yapabilme\nTemel mikrobiyolojik gözlemler yapabilme\nTemel mikrobiyolojik gözlemler yapabilme\nTemel mikrobiyolojik gözlemler yapabilme\nTemel mikrobiyolojik gözlemler yapabilme\nTemel mikrobiyolojik gözlemler yapabilme\nTemel mikrobiyolojik gözlemler yapabilme\nTemel mikrobiyolojik gözlemler yapabilme\nTemel mikrobiyolojik gözlemler yapabilme",
+          "E": "Mikrobiyoloji ve Gıda Mikrobiyolojisi\nGıda Mikrobiyolojisi – Mikroorganizmaların İsimlendirilmesi\nGıda Mikrobiyolojisi – Mikroorganizmaların Sınıflandırılması\nBakterilerin Genel Özellikleri\nBakterilerin Hücre Yapısı\nBakterilerde Çoğalma\nBakterilerin Sınıflandırılması\nBakterilerin Gıda Endüstrisindeki Önemi\nGıda Endüstrisinde Önemli Bazı Bakteriler",
           "steps": "Mikroskobu güvenli biçimde kurarak doğru şekilde odaklamak ve hazır preparatta görüntü elde etmek. Mikroskopta gözlemlenen bakterilerin hücre yapılarını çizerek deney raporu hazırlamak. Mikroskopta gözlemlenen mayaların hücre yapılarını çizerek deney raporu hazırlamak. Mikroskopta gözlemlenen küflerin hücre yapılarını çizerek deney raporu hazırlamak. Ekmek mayasının hamurun kabarmasına etkisini uygulama örneği üzerinde gözlemlemek. Hazır preparat yardımıyla alg ve protozoaları mikroskopta ayırt ederek hücre yapılarını çizmek.",
           "values": "D16.3",
-          "literacy": "OB1, OB4"
+          "literacy": "OB1, OB4",
+          "weights": "1,1,5,1,1,4,4,1,1"
         },
         {
           "theme": "Gıda Mikroorganizma İlişkisi",
           "hours": "72",
-          "D": "Gıda- mikroorganizm a ilişkisini kurabilme",
-          "E": "Gıdalarda Mikroorganizmaları n Gelişmesini Etkileyen İç ve Dış Faktörler Gıdalarda Mikrobiyal Bozulma Kaynakları Mikrobiyal Gıda Zehirlenmeleri",
+          "D": "Gıda- mikroorganizm a ilişkisini kurabilme\nGıda- mikroorganizm a ilişkisini kurabilme\nGıda- mikroorganizm a ilişkisini kurabilme\nGıda- mikroorganizm a ilişkisini kurabilme\nGıda- mikroorganizm a ilişkisini kurabilme\nGıda- mikroorganizm a ilişkisini kurabilme\nGıda- mikroorganizm a ilişkisini kurabilme\nGıda- mikroorganizm a ilişkisini kurabilme\nGıda- mikroorganizm a ilişkisini kurabilme\nGıda- mikroorganizm a ilişkisini kurabilme\nGıda- mikroorganizm a ilişkisini kurabilme",
+          "E": "Gıdalarda Mikrobiyal Gelişmeyi Etkileyen Faktörler\nGıdalarda Mikrobiyal Bozulma İndikatörleri\nGıdalarda Mikrobiyal Bulaşma Kaynakları\nGıdalarda Mikrobiyal Gelişme – Mikrobiyolojik Bulaşmayı Engelleyici Önlemler\nEt ve Et Ürünlerinde Mikrobiyal Bozulmalar\nSüt ve Süt Ürünlerinde Mikrobiyal Bozulmalar\nYumurtada Mikrobiyal Bozulmalar\nMeyve ve Sebzelerde Mikrobiyal Bozulmalar\nSu Ürünlerinde Mikrobiyal Bozulmalar\nTahıl Ürünlerinde Mikrobiyal Bozulmalar\nGıda Zehirlenmelerinin Sınıflandırılması",
           "steps": "Süt, et, sebze-meyve, yumurta, deniz ürünleri veya tahıllar arasından seçeceğiniz bir gıda grubunda yaygın görülen bozulma etmeni mikroorganizmalar üzerine bir araştırma ve sınıf sunumu hazırlayınız. Gıdalarda mikrobiyal bozulma sürecini gözlemleyerek mikroskobik inceleme yapmak. Gıdalarda mikrobiyal bulaşmaya bağlı bozulmaları önlemeye yönelik önlemler almak. Mikrobiyal Gıda Zehirlenmelerinin Önlenmesine dair uygulama yaptırınız",
           "skills": "SDB2.2",
           "values": "D13, D16.3",
-          "literacy": "OB1"
+          "literacy": "OB1",
+          "weights": "18,5,4,6,7,10,4,10,2,7,7"
         }
       ],
       "hash": "c1ab401f6bfbc17010aef78eb4fe1bd745f14320a1a9645b13c6a64619da5fe7",
@@ -174,20 +180,20 @@
         {
           "theme": "Karbonhidratlar",
           "hours": "18",
-          "E": "Karbonhidratların Yapıları ve Çeşitleri\nKarbonhidratların Fiziksel ve Kimyasal Özellikleri",
-          "D": "Bilimsel yöntemlere uygun olarak karbonhidratların yapıları, çeşitleri, genel özellikleri ve vücuttaki görevlerini tanımlar.\nBilimsel yöntemlere uygun olarak karbonhidratların fiziksel ve kimyasal özelliklerini örneklerle açıklar."
+          "E": "Karbonhidratların oluşumunun, genel özelliklerinin, çeşitlerinin\nKarbonhidratlarla ilgili enerji değeri hesaplamalarını yaptırır – Karbonhidratların vücuttaki görevlerinin açıklanmas\nKarbonhidrat kaynaklarını açıklatır – Karbonhidratların gıda endüstrisinde kullanımları\nMonosakkaritlerin; yapısının, sınıflandırılmasının ve özelliklerinin\nDisakkartilerin; yapısının, sınıflandırılmasının ve özelliklerinin\nPolisakkaritlerin; yapısının, sınıflandırılmasının ve özelliklerinin – Sakkarozu karamelize ettirir",
+          "D": "Bilimsel yöntemlere uygun olarak karbonhidratların yapıları, çeşitleri, genel özellikleri ve vücuttaki görevlerini tanımlar.\nBilimsel yöntemlere uygun olarak karbonhidratların yapıları, çeşitleri, genel özellikleri ve vücuttaki görevlerini tanımlar.\nBilimsel yöntemlere uygun olarak karbonhidratların yapıları, çeşitleri, genel özellikleri ve vücuttaki görevlerini tanımlar.\nBilimsel yöntemlere uygun olarak karbonhidratların fiziksel ve kimyasal özelliklerini örneklerle açıklar.\nBilimsel yöntemlere uygun olarak karbonhidratların fiziksel ve kimyasal özelliklerini örneklerle açıklar.\nBilimsel yöntemlere uygun olarak karbonhidratların fiziksel ve kimyasal özelliklerini örneklerle açıklar."
         },
         {
           "theme": "Lipitler",
           "hours": "18",
-          "E": "Lipitlerin Yapıları ve Çeşitleri\nLipitlerin Fiziksel ve Kimyasal Özellikleri",
-          "D": "Bilimsel yöntemlere uygun olarak lipitlerin yapıları, çeşitleri, genel özellikleri ve vücuttaki görevlerini tanımlar.\nBilimsel yöntemlere uygun olarak lipitlerin fiziksel ve kimyasal özelliklerini örneklerle gösterir."
+          "E": "Lipitlerin Yapıları ve Çeşitleri – Lipitlerin, genel özelliklerinin, çeşitlerinin açıklanması sağlanır\nLipitlerin Yapıları ve Çeşitleri – Lipitlerle ilgili enerji değeri hesaplamaları yaptırır – Lipit kaynaklarını açıklatır\nLipitlerin vücuttaki görevlerinin açıklanması sağlanır – Lipitlerin gıda işlemedeki fonksiyonlarını açıklatır\nYağların fiziksel ve kimyasal özelliklerinin açıklanması sağlanır\nÇeşitli yağların özelliklerinin ayırt edilmesi istenir\nYağların kalite indekslerini açıklatır",
+          "D": "Bilimsel yöntemlere uygun olarak lipitlerin yapıları, çeşitleri, genel özellikleri ve vücuttaki görevlerini tanımlar.\nBilimsel yöntemlere uygun olarak lipitlerin yapıları, çeşitleri, genel özellikleri ve vücuttaki görevlerini tanımlar.\nBilimsel yöntemlere uygun olarak lipitlerin yapıları, çeşitleri, genel özellikleri ve vücuttaki görevlerini tanımlar.\nBilimsel yöntemlere uygun olarak lipitlerin fiziksel ve kimyasal özelliklerini örneklerle gösterir.\nBilimsel yöntemlere uygun olarak lipitlerin fiziksel ve kimyasal özelliklerini örneklerle gösterir.\nBilimsel yöntemlere uygun olarak lipitlerin fiziksel ve kimyasal özelliklerini örneklerle gösterir."
         },
         {
           "theme": "Proteinler",
           "hours": "18",
-          "E": "Proteinlerin Yapıları ve Çeşitleri\nProteinlerin Fiziksel ve Kimyasal Özellikleri",
-          "D": "Bilimsel yöntemlere uygun olarak proteinlerin yapılarını, çeşitlerini, genel özelliklerini ve vücuttaki görevlerini tanımlar.\nBilimsel yöntemlere uygun olarak proteinlerin fiziksel ve kimyasal özelliklerini örneklerle açıklar."
+          "E": "Aminoasitlerin, yapısı, fiziksel ve kimyasal özelliklerin açıklanması sağlanır\nAminoasitlerin sınıflandırılma şemasını çizdirir\nProteinlerin, genel özelliklerinin, çeşitlerinin açıklanması sağlanır – Proteinler ile ilgili enerji değeri hesaplama\nProtein kaynaklarının açıklanması sağlanır – Proteinlerin vücuttaki görevlerinin açıklanması sağlanır\nProteinlerin gıda sanayinde kullanımını açıklatır – Peptid bağının oluşumunu göstertir",
+          "D": "Bilimsel yöntemlere uygun olarak proteinlerin yapılarını, çeşitlerini, genel özelliklerini ve vücuttaki görevlerini tanımlar.\nBilimsel yöntemlere uygun olarak proteinlerin yapılarını, çeşitlerini, genel özelliklerini ve vücuttaki görevlerini tanımlar.\nBilimsel yöntemlere uygun olarak proteinlerin fiziksel ve kimyasal özelliklerini örneklerle açıklar.\nBilimsel yöntemlere uygun olarak proteinlerin fiziksel ve kimyasal özelliklerini örneklerle açıklar.\nBilimsel yöntemlere uygun olarak proteinlerin fiziksel ve kimyasal özelliklerini örneklerle açıklar."
         },
         {
           "theme": "Vitamin ve Mineraller",
@@ -198,8 +204,8 @@
         {
           "theme": "Enzimler",
           "hours": "12",
-          "E": "Enzimler\nEnzim Aktivitesi",
-          "D": "Bilimsel yöntemlere göre enzim yapısını açıklar.\nBilimsel yöntemlere göre enzim faaliyetlerini kontrol altına alma yollarını açıklar."
+          "E": "Enzimler – Enzimlerin yapısını ve özelliklerini açıklatır – Enzim–substrat ilişkisini (anahtar-kilit) açıklatır\nEnzimler – Enzimlerin sınıflandırma şemasını çizdirir – Gıda sanayinde kullanılan enzimler ve işlevlerini sıralatır\nEnzim aktivitesini etkileyen etmenleri sıralatır – Enzim faaliyetlerini kontrol altına alma yöntemlerinin açıklanması\nGıda kontrolünde enzimlerin önemi ve kullanımının açıklanması istenir – Enzimatik kararmayı deneysel olarak uygulatır",
+          "D": "Bilimsel yöntemlere göre enzim yapısını açıklar.\nBilimsel yöntemlere göre enzim yapısını açıklar.\nBilimsel yöntemlere göre enzim faaliyetlerini kontrol altına alma yollarını açıklar.\nBilimsel yöntemlere göre enzim faaliyetlerini kontrol altına alma yollarını açıklar."
         },
         {
           "theme": "Gıdalardaki Toksik Maddeler",
@@ -210,14 +216,14 @@
         {
           "theme": "Gıdalardaki Pigmentler ve Fenolik Bileşikler",
           "hours": "12",
-          "E": "Gıdalarda Bulunan Doğal Renk Maddeleri\nHayvansal Pigmentler",
-          "D": "Bitkilerdeki fenolik bileşikleri ve doğal renk maddelerini açıklar.\nHayvansal gıdalardaki doğal renk maddelerini açıklar."
+          "E": "Gıdalarda bulunan doğal renk maddelerini açıklatır\nBitkisel pigmentlerin kimyasal ve fonksiyonel özelliklerini açıklatır – Gıda sanayinde kullanılan bitkisel pigmentler\nHayvansal Pigmentler – Hayvansal pigmentlerin kimyasal ve fonksiyonel özelliklerini açıklatır\nHayvansal Pigmentler – Gıda sanayinde kullanılan hayvansal pigmentler ve işlevlerini açıklatır",
+          "D": "Bitkilerdeki fenolik bileşikleri ve doğal renk maddelerini açıklar.\nBitkilerdeki fenolik bileşikleri ve doğal renk maddelerini açıklar.\nHayvansal gıdalardaki doğal renk maddelerini açıklar.\nHayvansal gıdalardaki doğal renk maddelerini açıklar."
         },
         {
           "theme": "Su",
           "hours": "12",
-          "E": "İçilebilir Nitelikteki Suyun Özellikleri\nGıdada Bulunan Su",
-          "D": "İnsani tüketim amaçlı sular hakkındaki yönetmeliğe ve bilimsel yöntemlere uygun olarak içilebilir suyun özelliklerini tarif eder.\nBilimsel yöntemlere uygun olarak gıda bileşimindeki suyu, su kirliliğini ve suyun kimyasal yapısının düzeltilmesi yöntemlerini izah eder."
+          "E": "İçilebilir nitelikteki suyun özelliklerini sıralatır\nSuyun duyusal, fiziksel, kimyasal ve mikrobiyolojik özelliklerin – Sertlik birimlerinin birbirine dönüştürülmesi istenir\nGıdada Bulunan Su – Gıda da bulunan su çeşitlerinin sıralanması istenir\nGıdada Bulunan Su – Su aktivitesi tanımlatılarak, gıda teknolojisindeki öneminin açıklanması",
+          "D": "İnsani tüketim amaçlı sular hakkındaki yönetmeliğe ve bilimsel yöntemlere uygun olarak içilebilir suyun özelliklerini tarif eder.\nİnsani tüketim amaçlı sular hakkındaki yönetmeliğe ve bilimsel yöntemlere uygun olarak içilebilir suyun özelliklerini tarif eder.\nBilimsel yöntemlere uygun olarak gıda bileşimindeki suyu, su kirliliğini ve suyun kimyasal yapısının düzeltilmesi yöntemlerini izah eder.\nBilimsel yöntemlere uygun olarak gıda bileşimindeki suyu, su kirliliğini ve suyun kimyasal yapısının düzeltilmesi yöntemlerini izah eder."
         }
       ],
       "hash": "85302a67fa15a1273bc12d7a715934707b07c94387dbba280ea8ee12641d2971",
@@ -393,39 +399,6 @@
       "revision": 1
     },
     {
-      "name": "GIDA İŞLEME MAKİNELERİ-11",
-      "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf10/gida.rar",
-      "units": [
-        {
-          "theme": "Gıda Hammadde Hazırlama Makineleri",
-          "hours": "32",
-          "E": "Tartma ve ölçme makineleri\nTaşıma ve iletim sistemleri\nYıkama ve sınıflama makineleri",
-          "D": "Kullanım talimatlarına uygun olarak tartma ve ölçme makinelerini kullanır.\nGıda ürünlerinin fiziksel özelliklerinin sıralanması sağlanır.\nBirim sistemlerini ve ölçü birimlerinin açıklanması sağlanır.\nSanayi tipi tartma ve ölçme aletlerini gruplar ve özelliklerinin açıklanması sağlanır.\nBir gıda maddesinin fiziksel özelliklerini belirlemek için gerekli olan tartma ve ölçme aletlerini (sanayi tipi) belirleyerek işlemlerinin yapılması sağlanır.\nKullanım talimatlarına uygun olarak taşıma, iletim sistemlerinin çalışma prensibini açıklar.\nAkış olayı ve akış tiplerinin sıralanması sağlanır.\nTaşıyıcıları gruplar ve özelliklerinin açıklanması sağlanır.\nBoru ile akışkanların taşınması sağlanır.\nİşlenecek gıda ürününe uygun taşıyıcıyı kullanılması sağlanır.\nTaşıyıcıların basit bakımını ve temizliğinin yapılması sağlanır.\nKullanım talimatlarına uygun olarak yıkama, ayıklama ve sınıflama makinelerinin çalışma prensibini açıklar.\nYıkamada kullanılan suyun özellikleri, yıkama aşamalarını ve yıkama sistemlerinin çalışma ilkelerinin açıklanması sağlanır.\nSınıflama ve ayıklamanın amaç ve yöntemlerinin açıklanması sağlanır."
-        },
-        {
-          "theme": "Gıda Üretim Süreci Makineleri",
-          "hours": "24",
-          "E": "Boyut küçültme makineleri\nKarıştırma makineleri\nIsıl işlem makineleri",
-          "D": "Kullanım talimatlarına uygun olarak boyut küçültme makinelerinin çalışma prensibini açıklar.\nBoyut küçültme makinalarının amaçlarını ve çalışma ilkelerinin açıklanması sağlanır.\nKullanım talimatlarına uygun olarak karıştırma makinelerinin çalışma prensibini açıklar.\nKarışım çeşitlerini sıralanması sağlanır.\nKarıştırma makinalarının çalışma ilkeleri ve özelliklerinin açıklanması sağlanır.\nKullanım talimatlarına uygun olarak ısıl işlem makinelerinin çalışma prensibini açıklar.\nGıda endüstrisinde ısı aktarımının kullanım yerlerini anlatılmasını ve ısı aktarım araçlarının sıralanması sağlanır."
-        },
-        {
-          "theme": "Gıda Dolum ve Ambalajlama Makineleri",
-          "hours": "16",
-          "E": "Gıda endüstrisinde ambalaj\nDolum ve kapama makineleri\nAseptik ambalajlama sistemleri",
-          "D": "Kullanım talimatlarına uygun olarak dolum ve kapama makinelerinin çalışma prensibini açıklar.\nGıda endüstrisinde ambalajın önemini ve kullanılan ambalaj çeşitlerinin açıklanması sağlanır.\nAmbalaj dolum makinaları, kapak kapama makinaları ve etiketleme makinalarını sınıflanması ve özelliklerinin açıklanması sağlanır.\nKullanım talimatlarına uygun olarak aseptik ambalajlama sistemlerinin çalışma prensiplerini açıklar.\nAseptik ambalajlamanın tanımını, amacını ve öneminin açıklanması sağlanır.\nAseptik ambalajlamada kullanılan ambalaj çeşitlerini sıralanması ve özelliklerinin açıklanması sağlanır.\nAseptik ambalajlama sistemleri çalışma ilkesini ve tiplerinin açıklanması sağlanır."
-        }
-      ],
-      "hash": "7f8b492b1dd50102e20fa6ea138930a8a539eea94a403dc4758d44fd68af00f3",
-      "formDate": "10.07.2025",
-      "grade": "11",
-      "schoolType": "MTAL",
-      "year": "2026-2027",
-      "revision": 1,
-      "book": "/upload/dersmateryali/pdf/GIDA İŞLEME MAKİNELERİ 11 (Gıda Teknolojisi).pdf",
-      "bookDate": "14.09.2026"
-    },
-    {
       "name": "GIDA ÜRETİM TEKNOLOJİLERİ-11",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf10/gida.rar",
@@ -433,8 +406,8 @@
         {
           "theme": "Süt ve Ürünleri Teknolojisi",
           "hours": "56",
-          "E": "İçme Sütü\nYoğurt, Ayran ve Kefir\nKrema ve Tereyağı\nPeynir\nDondurma ve Süttozu",
-          "D": "İçme sütleri standartlarına uygun pastörize ve sterilize süt üretim sürecini açıklar.\nYoğurt, ayran ve kefir üretim akış şemasını çizerek yoğurt yapar.\nTereyağı ve krema üretim akış şemasını çizerek tereyağı yapar.\nPeynir üretim akış şemasını çizerek beyaz peynir yapar.\nDondurma ve süt tozu üretim sürecini açıklar."
+          "E": "İçme Sütü – Sütün yapısı, özellikleri ve bileşimini etkileyen faktörlerin açıklanması\nİçme Sütü – Süt alımında yapılması gereken işlem ve kontrollerin açıklanması sağlanır\nİçme Sütü – Pastörize ve sterilize içme sütü üretim akış şemasının çizdirilerek\nİçme Sütü – Sütte görünüş, kıvam, renk, koku, özgül ağırlık, asitlik kontrolleri\nYoğurt, Ayran ve Kefir – Yoğurt, ayran ve kefir üretim akış şemasının çizdirilerek açıklanması sağlanır\nYoğurt, Ayran ve Kefir – Yoğurt üretimi yapılması sağlanır\nKrema ve Tereyağı – Krema ve tereyağı çeşitlerinin sıralanması sağlanır\nKrema ve Tereyağı – Krema ve tereyağı üretimi akış şemasının çizdirilerek açıklanması sağlanır\nKrema ve Tereyağı – Hazır kremadan tereyağı üretimi yapılması sağlanır\nPeynir – Peynir çeşitlerinin sıralanması sağlanır – Beyaz peynir üretim akış şemasının çizdirilerek açıklanması sağlanır\nPeynir – Peynir kusurlarının nedenlerinin sıralanması sağlanarak alınacak – Beyaz peynir üretimi yapılması sağlanır\nDondurma ve Süttozu",
+          "D": "İçme sütleri standartlarına uygun pastörize ve sterilize süt üretim sürecini açıklar.\nİçme sütleri standartlarına uygun pastörize ve sterilize süt üretim sürecini açıklar.\nİçme sütleri standartlarına uygun pastörize ve sterilize süt üretim sürecini açıklar.\nİçme sütleri standartlarına uygun pastörize ve sterilize süt üretim sürecini açıklar.\nYoğurt, ayran ve kefir üretim akış şemasını çizerek yoğurt yapar.\nYoğurt, ayran ve kefir üretim akış şemasını çizerek yoğurt yapar.\nTereyağı ve krema üretim akış şemasını çizerek tereyağı yapar.\nTereyağı ve krema üretim akış şemasını çizerek tereyağı yapar.\nTereyağı ve krema üretim akış şemasını çizerek tereyağı yapar.\nPeynir üretim akış şemasını çizerek beyaz peynir yapar.\nPeynir üretim akış şemasını çizerek beyaz peynir yapar.\nDondurma ve süt tozu üretim sürecini açıklar."
         },
         {
           "theme": "Meyve ve Sebze Ürünleri Teknolojisi",
@@ -451,20 +424,20 @@
         {
           "theme": "Bitkisel Yağ Teknolojisi",
           "hours": "30",
-          "E": "Bitkisel Yağ Üretimi\nZeytinyağı\nRafinasyon ve Vinterizasyon",
-          "D": "Üretim tekniğine uygun bitkisel yemeklik sıvı yağ üretim sürecini açıklar.\nÜretim tekniğine uygun zeytinyağı üretim akış şemasını çizerek zeytinyağı elde eder.\nÜretim tekniğine uygun rafinasyon ve vinterizasyon teknolojisi üretim aşamalarını açıklar."
+          "E": "Bitkisel Yağ Üretimi – Yağların fiziksel ve kimyasal özelliklerin sıralanması sağlanır\nBitkisel Yağ Üretimi – Bitkisel yağ üretim akış şemasının açıklanması sağlanır\nBitkisel Yağ Üretimi – Yağ elde etme yöntemlerinin sıralanması sağlanır\nZeytinyağı – Zeytinyağının kimyasal yapısı ve duyusal, fiziksel özelliklerinin\nZeytinyağlarının sınıflandırması sağlanır – Zeytin hasat zamanı ve türünün yağ kalitesine etkisinin açıklanması sağla\nZeytinyağı üretim yöntemlerini sıralanması sağlanır – Üretim tekniğine uygun zeytinyağı elde edilmesi sağlanır\nRafinasyon ve Vinterizasyon",
+          "D": "Üretim tekniğine uygun bitkisel yemeklik sıvı yağ üretim sürecini açıklar.\nÜretim tekniğine uygun bitkisel yemeklik sıvı yağ üretim sürecini açıklar.\nÜretim tekniğine uygun bitkisel yemeklik sıvı yağ üretim sürecini açıklar.\nÜretim tekniğine uygun zeytinyağı üretim akış şemasını çizerek zeytinyağı elde eder.\nÜretim tekniğine uygun zeytinyağı üretim akış şemasını çizerek zeytinyağı elde eder.\nÜretim tekniğine uygun zeytinyağı üretim akış şemasını çizerek zeytinyağı elde eder.\nÜretim tekniğine uygun rafinasyon ve vinterizasyon teknolojisi üretim aşamalarını açıklar."
         },
         {
           "theme": "Et ve Et Ürünleri Teknolojisi",
           "hours": "30",
-          "E": "Tüketime Hazır Taze Et\nFermente Et Ürünleri\nIsıl İşlem Görmüş Sucuk Benzeri Et Ürünü",
-          "D": "Tekniğine uygun çiğ et çeşitlerini hazırlama sürecini açıklar.\nÜretim tekniğine uygun sucuk ve pastırma üretim akış şemasını çizerek sucuk yapar.\nÜretim tekniğine uygun ısıl işlem görmüş sucuk benzeri et ürünün üretim sürecini açıklar."
+          "E": "Etin yapısı, genel özellikleri ve bileşimini etkileyen faktörlerin – Ete uygulanan testlerin ilkelerini ve yapılışlar\nRigor mortis olayını ve et kalitesine etkisinin açıklanması sağlanır – Et damgalarının tanıtılması sağlanır\nKasaplık taze etleri tüketime hazırlama akış şemasının açıklanması sağlanır – Kıyma ve kuşbaşı hazırlanması sağlanır\nFermente Et Ürünleri – Sucuk çeşitlerinin sınıflandırılması sağlanır\nSucuk üretim akış şemasının açıklanması sağlanır – Pastırma üretim akış şemasının açıklanması sağlanır\nFermente Et Ürünleri – Pastırma çeşitlerinin sınıflandırılması sağlanır – Sucuk yapılması sağlanır\nSalam ve sosis çeşitlerinin sınıflandırılması sağlanır\nSalam, sosis üretim akış şemasının açıklanması sağlanır",
+          "D": "Tekniğine uygun çiğ et çeşitlerini hazırlama sürecini açıklar.\nTekniğine uygun çiğ et çeşitlerini hazırlama sürecini açıklar.\nTekniğine uygun çiğ et çeşitlerini hazırlama sürecini açıklar.\nÜretim tekniğine uygun sucuk ve pastırma üretim akış şemasını çizerek sucuk yapar.\nÜretim tekniğine uygun sucuk ve pastırma üretim akış şemasını çizerek sucuk yapar.\nÜretim tekniğine uygun sucuk ve pastırma üretim akış şemasını çizerek sucuk yapar.\nÜretim tekniğine uygun ısıl işlem görmüş sucuk benzeri et ürünün üretim sürecini açıklar.\nÜretim tekniğine uygun ısıl işlem görmüş sucuk benzeri et ürünün üretim sürecini açıklar."
         },
         {
           "theme": "Fermantasyon Teknolojisi",
           "hours": "20",
-          "E": "Sirke\nTurşu",
-          "D": "Üretim tekniğine uygun sirke üretim akış şemasını çizerek sirke yapar.\nÜretim tekniğine uygun asit fermantasyon ürünlerinin üretim akış şemasını çizerek, turşu yapar."
+          "E": "Sirke – Fermantasyonun çeşitlerinin özelliklerinin açıklanması sağlanır\nFermantasyon mikroorganizmalarının özelliklerini yazılı ve sözlü olarak – Sirke üretim yöntemlerinin açıklanması sağl\nSirke – Sirke üretim akış şemasının açıklanması sağlanır – Sirke üretimi yapılması sağlanır\nTurşu – Turşu üretim akış şemasının açıklanması sağlanır\nTurşu – Turşu üretimi yapılması sağlanır\nTurşu – Fermente ürünler üretiminde örnek alınacak yerlerin belirtilmesi sağlanır",
+          "D": "Üretim tekniğine uygun sirke üretim akış şemasını çizerek sirke yapar.\nÜretim tekniğine uygun sirke üretim akış şemasını çizerek sirke yapar.\nÜretim tekniğine uygun sirke üretim akış şemasını çizerek sirke yapar.\nÜretim tekniğine uygun asit fermantasyon ürünlerinin üretim akış şemasını çizerek, turşu yapar.\nÜretim tekniğine uygun asit fermantasyon ürünlerinin üretim akış şemasını çizerek, turşu yapar.\nÜretim tekniğine uygun asit fermantasyon ürünlerinin üretim akış şemasını çizerek, turşu yapar."
         }
       ],
       "hash": "36f76b257a878327b93165c6bc2e7bb970868b9e6968ff5c22861e430e5222e7",
@@ -474,6 +447,40 @@
       "year": "2026-2027",
       "revision": 1,
       "book": "/upload/dersmateryali/pdf/GIDA ÜRETİM TEKNOLOJİLERİ 11 (Gıda Teknolojisi).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "GIDA İŞLEME MAKİNELERİ-11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/gida.rar",
+      "units": [
+        {
+          "theme": "Gıda Hammadde Hazırlama Makineleri",
+          "hours": "32",
+          "E": "Tartma ve Ölçme Makineleri – Gıdaların Fiziksel Özellikleri\nTartma ve Ölçme Makineleri – Birim Sistemleri ve Ölçü Birimleri\nSanayi Tipi Tartma ve Ölçme Aletleri\nGıdaların Fiziksel Özelliklerinin Belirlenmesi İçin Kullanılacak Tartma ve",
+          "D": "Kullanım talimatlarına uygun olarak tartma ve ölçme makinelerini kullanır.\nSanayi tipi tartma ve ölçme aletlerini gruplar ve özelliklerinin açıklanması sağlanır.\nTaşıyıcıları gruplar ve özelliklerinin açıklanması sağlanır.\nTaşıyıcıların basit bakımını ve temizliğinin yapılması sağlanır."
+        },
+        {
+          "theme": "Gıda Üretim Süreci Makineleri",
+          "hours": "24",
+          "E": "Boyut Küçültme İşleminin Amaçları\nKatı Gıdalarda Boyut Küçültme Makineleri\nSıvı Gıdalarda Boyut Küçültme Makineleri\nKarıştırma Makineleri – Karışım Çeşitleri / Düşük ve Orta Viskoziteli Sıvıların Karıştırılması\nKarıştırma Makineleri – Yüksek Viskoziteli Sıvıların ve Macunların Karıştırılması\nKarıştırma Makineleri – Kuru Partiküllü Katıların Karıştırılması\nKarıştırma Makineleri – Gazların ve Sıvıların Karıştırılması\nIsıl İşlem Makineleri – Ceketli Kazanlar / Isıtma Bobinli Kazanlar\nIsıl İşlem Makineleri – Isı Değiştiriciler (Eşanjörler)\nIsıl İşlem Makineleri – Ohmik Isıtma Ekipmanı\nIsıl İşlem Makineleri – Pişirme ve Kavurma Ekipmanı\nIsıl İşlem Makineleri – Kızartma Ekipmanı / Isı Aktarım Uygulamaları",
+          "D": "Kullanım talimatlarına uygun olarak boyut küçültme makinelerinin çalışma prensibini açıklar.\nKullanım talimatlarına uygun olarak boyut küçültme makinelerinin çalışma prensibini açıklar.\nBoyut küçültme makinalarının amaçlarını ve çalışma ilkelerinin açıklanması sağlanır.\nBoyut küçültme makinalarının amaçlarını ve çalışma ilkelerinin açıklanması sağlanır.\nKullanım talimatlarına uygun olarak karıştırma makinelerinin çalışma prensibini açıklar.\nKullanım talimatlarına uygun olarak karıştırma makinelerinin çalışma prensibini açıklar.\nKarışım çeşitlerini sıralanması sağlanır.\nKarıştırma makinalarının çalışma ilkeleri ve özelliklerinin açıklanması sağlanır.\nKarıştırma makinalarının çalışma ilkeleri ve özelliklerinin açıklanması sağlanır.\nKullanım talimatlarına uygun olarak ısıl işlem makinelerinin çalışma prensibini açıklar.\nKullanım talimatlarına uygun olarak ısıl işlem makinelerinin çalışma prensibini açıklar.\nGıda endüstrisinde ısı aktarımının kullanım yerlerini anlatılmasını ve ısı aktarım araçlarının sıralanması sağlanır.",
+          "weights": "1,6,6,4,2,1,6,1,5,1,1,1"
+        },
+        {
+          "theme": "Gıda Dolum ve Ambalajlama Makineleri",
+          "hours": "16",
+          "E": "Gıda Endüstrisinde Ambalajın Önemi\nGıda Endüstrisinde Kullanılan Ambalaj Çeşitleri\nAmbalaj Dolum Makineleri, Kapak Kapama Makineleri ve Etiketleme\nAseptik Ambalajlamanın Tanımı, Amacı ve Önemi\nAseptik Ambalajlamada Kullanılan Ambalaj Çeşitleri ve Özellikleri\nAseptik Ambalajlama Sistemlerinin Çalışma İlkesi ve Tipleri",
+          "D": "Kullanım talimatlarına uygun olarak dolum ve kapama makinelerinin çalışma prensibini açıklar.\nGıda endüstrisinde ambalajın önemini ve kullanılan ambalaj çeşitlerinin açıklanması sağlanır.\nAmbalaj dolum makinaları, kapak kapama makinaları ve etiketleme makinalarını sınıflanması ve özelliklerinin açıklanması sağlanır.\nKullanım talimatlarına uygun olarak aseptik ambalajlama sistemlerinin çalışma prensiplerini açıklar.\nAseptik ambalajlamanın tanımını, amacını ve öneminin açıklanması sağlanır.\nAseptik ambalajlamada kullanılan ambalaj çeşitlerini sıralanması ve özelliklerinin açıklanması sağlanır."
+        }
+      ],
+      "hash": "7f8b492b1dd50102e20fa6ea138930a8a539eea94a403dc4758d44fd68af00f3",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/GIDA İŞLEME MAKİNELERİ 11 (Gıda Teknolojisi).pdf",
       "bookDate": "14.09.2026"
     },
     {
@@ -509,20 +516,20 @@
         {
           "theme": "Çiğ Et Çeşitleri",
           "hours": "85",
-          "E": "Taze Et çeşitleri\nKanatlı Hayvan Etleri\nSu Ürünleri",
-          "D": "Tekniğe uygun çiğ kırmızı etleri hazırlar.\nTekniğe uygun çiğ kanatlı etlerini hazırlar.\nTekniğe uygun çiğ su ürünlerini hazırlar."
+          "E": "Taze Et çeşitleri – Et ile ilgili terimlerin açıklanması sağlanır\nTaze etlerin hazırlanması ile ilgili araç-gereçlerin, alet ekipmanların – Küçükbaş ve büyükbaş karkasın parçalamasını\nKıyma, kuşbaşı üretim akım şemalarının çizilmesi sağlanır – Hamburger ve diğer köfte üretim akım şemalarının çizilmes\nSatış için gövde etlerin parçalara ayrılması uygulamalarının yapılması – Yenebilen iç organların hazırlanması ve satı\nKıyma hazırlama ve satışa sunma uygulamalarının yapılması sağlanır – Kuşbaşı et hazırlama ve satışa sunma uygulamalar\nHamburger ve diğer köfte üretimi ve satışa sunulması uygulamalarının – Ambalajlama, depolama işlemleri uygulamasının\nKanatlı Hayvan Etleri – Kanatlı et üretim akım şemasınının çizilmesi sağlanır\nKanatlı Hayvan Etleri – Kanatlı hayvanların satışa hazırlanmasında kullanılan araç gereçlerin\nKanatlı Hayvan Etleri – Satış için kanatlı hayvan gövde etlerinin parçalanması uygulamalarının\nKanatlı Hayvan Etleri – Yenebilen iç organların satışa hazırlanması uygulamalarının yapılması sağlanır\nBalıkların, kabuklu deniz ürünlerinin ve yumuşakçaların özelliklerinin – Balıkların, kabuklu deniz ürünlerinin ve yum\nTuzlama işlemi uygulamalarının yapılması sağlanır – Ambalajlama ve muhafaza etme uygulamalarının yapılması sağlanır",
+          "D": "Tekniğe uygun çiğ kırmızı etleri hazırlar.\nTekniğe uygun çiğ kırmızı etleri hazırlar.\nTekniğe uygun çiğ kırmızı etleri hazırlar.\nTekniğe uygun çiğ kırmızı etleri hazırlar.\nTekniğe uygun çiğ kırmızı etleri hazırlar.\nTekniğe uygun çiğ kırmızı etleri hazırlar.\nTekniğe uygun çiğ kanatlı etlerini hazırlar.\nTekniğe uygun çiğ kanatlı etlerini hazırlar.\nTekniğe uygun çiğ kanatlı etlerini hazırlar.\nTekniğe uygun çiğ kanatlı etlerini hazırlar.\nTekniğe uygun çiğ su ürünlerini hazırlar.\nTekniğe uygun çiğ su ürünlerini hazırlar."
         },
         {
           "theme": "Emülsiyon tipi et ürünleri üretimi",
           "hours": "40",
-          "E": "Sosis Üretimi\nSalam Üretimi",
-          "D": "Tekniğine uygun sosis yapar.\nTekniğine uygun salam yapar."
+          "E": "Sosis Üretimi – Sosis yapımında kullanılan araç ve gereçlerin özelliklerinin açıklanması\nSosis Üretimi – Sosis yapımı akım şemasının çizilmesi sağlanır\nSosis Üretimi – Sosis yapımı uygulamalarının yapılması sağlanır\nSalam Üretimi – Salam yapımında kullanılan araç ve gereçlerin özelliklerinin açıklanması\nSalam Üretimi – Salam yapımı akım şemasının çizilmesi sağlanır\nSalam Üretimi – Salam yapımı uygulamalarının yapılması sağlanır",
+          "D": "Tekniğine uygun sosis yapar.\nTekniğine uygun sosis yapar.\nTekniğine uygun sosis yapar.\nTekniğine uygun salam yapar.\nTekniğine uygun salam yapar.\nTekniğine uygun salam yapar."
         },
         {
           "theme": "Sucuk üretimi",
           "hours": "30",
-          "E": "Sucuk ve sucuk benzeri ürünlerde ön işlemler\nSucuk hamurunu hazırlama ve kılıflama\nOlgunlaştırma ve satışa hazırlama",
-          "D": "Tekniğine uygun olarak sucuk ve sucuk benzeri ürünlerde ön işlemleri uygular.\nTekniğine uygun olarak sucuk hamurunu kılıflara doldurur.\nTekniğine uygun olarak sucuğu olgunlaştırır."
+          "E": "Sucuk bileşenlerinin açıklanması sağlanır\nSucuk karışımına giren bileşenlerin miktar ve hesaplama kontrollerinin\nSucuk hamuru ve kılıfları özelliklerinin açıklanması sağlanır\nSucuk hamuru hazırlama uygulamalarının yapılması sağlanır\nSucuk hamurunun kılıflara doldurulması uygulamalarının yapılması sağlanır\nSucukta fermantasyon sürecinin açıklanması sağlanır\nSucukta fermantasyon uygulamalarının yapılması sağlanır",
+          "D": "Tekniğine uygun olarak sucuk ve sucuk benzeri ürünlerde ön işlemleri uygular.\nTekniğine uygun olarak sucuk ve sucuk benzeri ürünlerde ön işlemleri uygular.\nTekniğine uygun olarak sucuk hamurunu kılıflara doldurur.\nTekniğine uygun olarak sucuk hamurunu kılıflara doldurur.\nTekniğine uygun olarak sucuk hamurunu kılıflara doldurur.\nTekniğine uygun olarak sucuğu olgunlaştırır.\nTekniğine uygun olarak sucuğu olgunlaştırır."
         },
         {
           "theme": "Pastırma üretimi",
@@ -558,8 +565,8 @@
         {
           "theme": "Süt ve süt Ürünlerinde Kalite Kontrol Analizleri",
           "hours": "32",
-          "E": "Sütte kalite kontrol analizleri\nSüt ürünlerinde kalite kontrol analizleri",
-          "D": "Analiz metoduna uygun sütte istenen kalite kontrol analizini yapar.\nAnaliz metoduna uygun süt ürünlerinde istenen kalite kontrol analizini yapar."
+          "E": "Sütte kalite kontrol analizleri – Laktodansimetre ile sütte özgül ağırlık tayini yapılması sağlanır\nSütte karbonat arama uygulamasının yapılması sağlanır – Sütte formaldehit arama uygulamasının yapılması sağlanır\nSütte kalite kontrol analizleri – Sütte peroksidaz testi yapılması sağlanır – Sütte fosfotaz testi yapılması sağlanır\nSütte kalite kontrol analizleri – Sütte albümin testi yapılması sağlanır – Sütte metilen mavisi testi yapılması sağlanır\nSütte kalite kontrol analizleri – Sütte rezasurin testi yapılması sağlanır – Sütte alizarin testi yapılması sağlanır\nSüt ürünleri analizleri için örnek alınması ve örneğin analize\nAnaliz için araç gereç ve ortamın hazırlanması sağlanır\nSüt ürünlerine duyusal analizlerin uygulanması sağlanır\nSüt ürünlerine fiziksel analizlerin uygulanması sağlanır\nSüt ürünlerine kimyasal analizlerin uygulanması sağlanır",
+          "D": "Analiz metoduna uygun sütte istenen kalite kontrol analizini yapar.\nAnaliz metoduna uygun sütte istenen kalite kontrol analizini yapar.\nAnaliz metoduna uygun sütte istenen kalite kontrol analizini yapar.\nAnaliz metoduna uygun sütte istenen kalite kontrol analizini yapar.\nAnaliz metoduna uygun sütte istenen kalite kontrol analizini yapar.\nAnaliz metoduna uygun süt ürünlerinde istenen kalite kontrol analizini yapar.\nAnaliz metoduna uygun süt ürünlerinde istenen kalite kontrol analizini yapar.\nAnaliz metoduna uygun süt ürünlerinde istenen kalite kontrol analizini yapar.\nAnaliz metoduna uygun süt ürünlerinde istenen kalite kontrol analizini yapar.\nAnaliz metoduna uygun süt ürünlerinde istenen kalite kontrol analizini yapar."
         },
         {
           "theme": "Meyve, Sebze ve Konservede Kalite Kontrol Analizleri",
@@ -570,20 +577,20 @@
         {
           "theme": "Bitkisel Yağlarda Kalite Kontrol Analizleri",
           "hours": "30",
-          "E": "Zeytinyağında kalite kontrol analizleri\nYemeklik bitkisel yağların kalite kontrol analizleri\nMargarinde kalite kontrol analizleri",
-          "D": "Analiz metoduna uygun zeytinyağında kalite kontrol analizlerini yapar.\nAnaliz metoduna uygun yemeklik yağlarda sabunlaşma sayısı tayini yapar.\nAnaliz metoduna uygun margarin analizlerini yapar."
+          "E": "Zeytinyağında, duyusal testlerin yapılması sağlanır – Zeytinyağında, kırılma indisini tayini yapılması sağlanır\nZeytinyağında, serbest yağ asitliğinin saptanması sağlanır – Zeytinyağında, sabunlaşma sayısı tayini yapılması sağlanır\nZeytinyağında, mineral yağ tayini yapılması sağlanır – Zeytinyağında, prina yağı tespiti yapılması sağlanır\nAnaliz için örnek alınması ve örneğin analize hazırlanması sağlanır\nYağda sabunlaşma sayısı tayini yapılması sağlanır\nAnaliz sonucunun standartlara göre değerlendirilmesi sağlanır\nMargarinde, duyusal analizlerin yapılması sağlanır – Margarinde, pH ölçümü yapılması sağlanır\nMargarinde, rutubet tayini yapılması sağlanır – Margarinde, tuz tayini yapılması sağlanır\nMargarinde, yağ miktarı tayini yapılması sağlanır – Margarinde, peroksit tayini yapılması sağlanır",
+          "D": "Analiz metoduna uygun zeytinyağında kalite kontrol analizlerini yapar.\nAnaliz metoduna uygun zeytinyağında kalite kontrol analizlerini yapar.\nAnaliz metoduna uygun zeytinyağında kalite kontrol analizlerini yapar.\nAnaliz metoduna uygun yemeklik yağlarda sabunlaşma sayısı tayini yapar.\nAnaliz metoduna uygun yemeklik yağlarda sabunlaşma sayısı tayini yapar.\nAnaliz metoduna uygun yemeklik yağlarda sabunlaşma sayısı tayini yapar.\nAnaliz metoduna uygun margarin analizlerini yapar.\nAnaliz metoduna uygun margarin analizlerini yapar.\nAnaliz metoduna uygun margarin analizlerini yapar."
         },
         {
           "theme": "Un ve Unlu Mamullerde Kalite Kontrol Analizleri",
           "hours": "30",
-          "E": "Un analizleri\nEkmek analizleri",
-          "D": "Analiz metoduna uygun unda duyusal, fiziksel, kimyasal ve enstrümantal analizleri yapar.\nAnaliz metoduna ve kimyasal kurallara göre ekmek analizlerini yapar."
+          "E": "Un analizleri – Unda duyusal analizlerin (renk, koku, yabancı madde) yapılması sağlanır\nUn analizleri – Unda fiziksel ve kimyasal analizlerin (kül, asitlik, rob, glüten, ham\nUn analizleri – Unda enstrümental analizlerin (farinograf, ekstrensograf, amilograf\nEkmek analizleri – Ekmek hamurunda enstrümental analizlerin (Farinograf, ekstensograf\nEkmek analizleri – Ekmekte kimyasal, fiziksel analizlerin (tuz, su, kül, asitlik, gözenek\nEkmek analizleri – Ekmekte duyusal analizlerin (renk, tat, koku) yapılması sağlanır",
+          "D": "Analiz metoduna uygun unda duyusal, fiziksel, kimyasal ve enstrümantal analizleri yapar.\nAnaliz metoduna uygun unda duyusal, fiziksel, kimyasal ve enstrümantal analizleri yapar.\nAnaliz metoduna uygun unda duyusal, fiziksel, kimyasal ve enstrümantal analizleri yapar.\nAnaliz metoduna ve kimyasal kurallara göre ekmek analizlerini yapar.\nAnaliz metoduna ve kimyasal kurallara göre ekmek analizlerini yapar.\nAnaliz metoduna ve kimyasal kurallara göre ekmek analizlerini yapar."
         },
         {
           "theme": "Et ve Et Ürünlerinde Kalite Kontrol Analizleri",
           "hours": "27",
-          "E": "Kırmızı ette kalite testleri\nEt ürünleri analizleri\nSu ürünleri ve kanatlı etler analizleri",
-          "D": "Analiz metoduna uygun taze ette kalite testlerini yapar.\nAnaliz metoduna uygun et ürünlerinde kalite kontrol analizlerini yapar.\nAnaliz metoduna uygun kanatlı etleri ve su ürünlerinde duyusal, fiziksel ve kimyasal analizleri yapar."
+          "E": "Kırmızı ette kalite testleri – Kanın iyi akıtılıp akıtılmadığının belirlenmesi sağlanır\nEt ürünlerinde kokuşma varlığının belirlenmesi sağlanır – Nessler ile amonyak varlığını belirlenmesi sağlanır\nEtin sululuk özelliğinin saptanması sağlanır – Ette sarılık testlerinin yapılması sağlanır\nEt ürünleri analizleri – Analiz için örnek alınması ve örneğin analize hazırlanması sağlanır\nEt ürünleri analizleri – Analiz için araç gereç ve ortamın hazırlanması sağlanır\nAnaliz için gerekli kimyasalların hazırlanması sağlanır – Et ürünlerinde(sucuk, pastırma, salam, sosis vb) duyusal, f\nBalık tazeliğinin saptanması uygulamalarının yapılması sağlanır\nBalıkta kokuşma testinin yapılması sağlanır\nPH ve asitlik ölçümünün yapılması sağlanır",
+          "D": "Analiz metoduna uygun taze ette kalite testlerini yapar.\nAnaliz metoduna uygun taze ette kalite testlerini yapar.\nAnaliz metoduna uygun taze ette kalite testlerini yapar.\nAnaliz metoduna uygun et ürünlerinde kalite kontrol analizlerini yapar.\nAnaliz metoduna uygun et ürünlerinde kalite kontrol analizlerini yapar.\nAnaliz metoduna uygun et ürünlerinde kalite kontrol analizlerini yapar.\nAnaliz metoduna uygun kanatlı etleri ve su ürünlerinde duyusal, fiziksel ve kimyasal analizleri yapar.\nAnaliz metoduna uygun kanatlı etleri ve su ürünlerinde duyusal, fiziksel ve kimyasal analizleri yapar.\nAnaliz metoduna uygun kanatlı etleri ve su ürünlerinde duyusal, fiziksel ve kimyasal analizleri yapar."
         },
         {
           "theme": "Alkolsüz İçeceklerde Kalite Kontrol Analizleri",
@@ -594,14 +601,14 @@
         {
           "theme": "Balda Kalite Kontrol Analizleri",
           "hours": "18",
-          "E": "Duyusal analizler\nFiziksel ve kimyasal analizler",
-          "D": "Analiz metoduna uygun balda duyusal analizleri yapar.\nAnaliz metoduna uygun balda fiziksel ve kimyasal analizleri yapar."
+          "E": "Duyusal analizler – Duyusal analiz için örnek alınması ve örneğin analize hazırlanması sağlanır\nDuyusal analizler – Analiz için araç gereç ve ortamın hazırlanması sağlanır\nDuyusal analizler – Balda duyusal analizlerin yapılması sağlanır\nFiziksel ve kimyasal analizler – Balda rutubet tayini yapılması sağlanır\nFiziksel ve kimyasal analizler – Balda asitlik tayini yapılması sağlanır – Balda HMF tayini yapılması sağlanır\nFiziksel ve kimyasal analizler – Balda şeker tayini yapılması sağlanır – Balda dekstrin tayinini yapılması sağlanır",
+          "D": "Analiz metoduna uygun balda duyusal analizleri yapar.\nAnaliz metoduna uygun balda duyusal analizleri yapar.\nAnaliz metoduna uygun balda duyusal analizleri yapar.\nAnaliz metoduna uygun balda fiziksel ve kimyasal analizleri yapar.\nAnaliz metoduna uygun balda fiziksel ve kimyasal analizleri yapar.\nAnaliz metoduna uygun balda fiziksel ve kimyasal analizleri yapar."
         },
         {
           "theme": "Çayda Kalite Kontrol Analizleri",
           "hours": "18",
-          "E": "Duyusal analizler\nFiziksel ve kimyasal analizler",
-          "D": "Analiz metoduna uygun çayda duyusal analizleri yapar.\nAnaliz metoduna uygun çayda fiziksel ve kimyasal analizleri yapar."
+          "E": "Duyusal analizler – Örnek alınması ve örneğin analize hazırlanması sağlanır\nDuyusal analizler – Analiz için araç gereç ve ortamın hazırlanması sağlanır\nDuyusal analizler – Çayda duyusal analizlerin yapılması sağlanır\nFiziksel ve kimyasal analizler – Analiz için örnek alınması ve örneğin analize hazırlanması sağlanır\nFiziksel ve kimyasal analizler – Analiz için araç gereç ve ortamın hazırlanması sağlanır\nÇayda toplam toz çay miktarı, çöp, sap ve okside olmamış parça – Çayda nem, kül, HCl de çözünmeyen kül ve su ekstratı",
+          "D": "Analiz metoduna uygun çayda duyusal analizleri yapar.\nAnaliz metoduna uygun çayda duyusal analizleri yapar.\nAnaliz metoduna uygun çayda duyusal analizleri yapar.\nAnaliz metoduna uygun çayda fiziksel ve kimyasal analizleri yapar.\nAnaliz metoduna uygun çayda fiziksel ve kimyasal analizleri yapar.\nAnaliz metoduna uygun çayda fiziksel ve kimyasal analizleri yapar."
         }
       ],
       "hash": "e74342f41580caff630724a1b37a2e7e44ba674240e928dbdc1e7581ca010043",
@@ -686,8 +693,8 @@
         {
           "theme": "Meyve ve Sebze Konservesi Üretimi",
           "hours": "42",
-          "E": "Sebze Ve Meyvelerde Ön İşlemler\nKonserve Dolgu Sıvısı Hazırlama\nKonservelerde Dolum Ve Kapama İşlemleri\nKonservede Isıl İşlem\nKonserveleri Depolama",
-          "D": "Sebze ve meyvelerde ön işlemleri yapar.\nKonserve dolgu sıvısı hazırlar.\nKonservelerde dolum ve kapama işlemlerini yapar.\nKonservede ısıl işlem yapar.\nKonserveleri depolar."
+          "E": "Sebze Ve Meyvelerde Ön İşlemler\nKonserve Dolgu Sıvısı Hazırlama\nKonservelerde dolum ve kapama işleminin önemin belirtilmesi sağlanır\nÜretim tekniğine ve kullanılan ambalaja uygun olarak, konservelerde dolum\nKonservede Isıl İşlem – Isıl işlemin tanımı, önemi ve çeşitlerinin açıklanması sağlanır\nKonservede Isıl İşlem – Üretim tekniğine ve işlenen sebze/ meyve cinsine uygun olarak sebze ve\nKonserveleri Depolama",
+          "D": "Sebze ve meyvelerde ön işlemleri yapar.\nKonserve dolgu sıvısı hazırlar.\nKonservelerde dolum ve kapama işlemlerini yapar.\nKonservelerde dolum ve kapama işlemlerini yapar.\nKonservede ısıl işlem yapar.\nKonservede ısıl işlem yapar.\nKonserveleri depolar."
         },
         {
           "theme": "Meyve-Sebze Suyu Üretimi",
@@ -832,14 +839,14 @@
         {
           "theme": "Yeşil Çay Üretimi",
           "hours": "42",
-          "E": "Yaş Çay Yapraklarında Havalandırma Ve Şoklama\nYaş Çayı Kurutma Ve Kıvırma\nYeşil Çayı Sınıflandırma",
-          "D": "Yeşil çayda tekniğine uygun havalandırma ve şoklama işlemini yapar.\nYeşil çayda tekniğine uygun kurutma ve kıvırma işlemini yapar.\nTekniğine uygun yeşil çayı eleklerden geçirerek sınıflandırır."
+          "E": "Yeşil ve siyah çay üretim farklarının açıklanması sağlanır\nYaş çay yapraklarında havalandırma işleminin ve şoklama işleminin – Şoklanmış çayın soğutulması ve muhafazasının açık\nYeşil çay üretim akım şemasının çizilmesi sağlanır – Yeşil çayı havalandırma depolarına alıp soğuk hava pompalama işl\nYaş çayı havalandırıp kuru sıcak hava verilmesi sağlanır – Çay yapraklarını soldurma işlemi yapılarak uygun şekilde m\nYaş çayı soğutma işleminin yapılması sağlanır – Sudan arındırılan yaş çaylar kuru havayla kurutulması sağlanır\nYaş Çayı Kurutma Ve Kıvırma – Yeşil çayda kıvırma ve kurutma işleminin açıklanması sağlanır\nYaş Çayı Kurutma Ve Kıvırma – Soğutma yapılmış yeşil çaylarda kıvırma işlem basamaklarının sıralanması\nYaş Çayı Kurutma Ve Kıvırma – Kıvrılmış yeşil çayları kurutma (fırına) alma işlem basamaklarının\nYaş Çayı Kurutma Ve Kıvırma – Birinci ve ikinci kıvırma işlemlerini yaptıktan sonra çayları kurutma\nYeşil çayın çöp ayırma eleğinden geçirilmesi sağlanır – Yeşil çayın sınıflandırılması sağlanır\nTasnif eleğinin temizliğinin yapılması sağlanır – Yeşil çayı, çöp ve liflerden arındırmak için helezondan çöp ayırma\nEleğin titreşimi sağlanır – Yeşil çayın çöp ayırma eleklerinden geçirip sınıflandırılması sağlanır",
+          "D": "Yeşil çayda tekniğine uygun havalandırma ve şoklama işlemini yapar.\nYeşil çayda tekniğine uygun havalandırma ve şoklama işlemini yapar.\nYeşil çayda tekniğine uygun havalandırma ve şoklama işlemini yapar.\nYeşil çayda tekniğine uygun havalandırma ve şoklama işlemini yapar.\nYeşil çayda tekniğine uygun havalandırma ve şoklama işlemini yapar.\nYeşil çayda tekniğine uygun kurutma ve kıvırma işlemini yapar.\nYeşil çayda tekniğine uygun kurutma ve kıvırma işlemini yapar.\nYeşil çayda tekniğine uygun kurutma ve kıvırma işlemini yapar.\nYeşil çayda tekniğine uygun kurutma ve kıvırma işlemini yapar.\nTekniğine uygun yeşil çayı eleklerden geçirerek sınıflandırır.\nTekniğine uygun yeşil çayı eleklerden geçirerek sınıflandırır.\nTekniğine uygun yeşil çayı eleklerden geçirerek sınıflandırır."
         },
         {
           "theme": "Bitkisel Çay Üretimi",
           "hours": "41",
-          "E": "Çayı Yapılan Bitkilerin Toplanması Ve Kurutulması\nFormülasyona Göre Çay Karışımı Hazırlama\nBitkisel Çay Ambalajlama Ve Kolileme",
-          "D": "Bitkisel çayları tekniğine uygun şekilde toplayarak kurutur.\nFormülasyona uygun bitkisel çay karışımı hazırlar.\nBitkisel çay karışımını standardına uygun ambalajlar."
+          "E": "Çayı yapılan bitkilerin özelliklerinin, doğada toplanma yöntemlerinin\nBitkisel çay üretimi akım şemasının çizilmesi sağlanır\nÇayı yapılan bitkilerin tekniğe uygun şekilde toplanması, ayıklanması\nBitkisel süzme poşet çayı hakkında bilgi verilmesi ve formülasyonunun\nBitkisel süzme poşet çay yapımında kullanılan poşet materyallerin ve\nFormülasyona göre çay karışımı hazırlanması sağlanır\nBitkisel çay ambalajlama ve kolileme materyallerinin, ambalajlama ve\nÜretime hazır bitkisel çayların ambalajlanması, kolilenmesi ve depolanması",
+          "D": "Bitkisel çayları tekniğine uygun şekilde toplayarak kurutur.\nBitkisel çayları tekniğine uygun şekilde toplayarak kurutur.\nBitkisel çayları tekniğine uygun şekilde toplayarak kurutur.\nFormülasyona uygun bitkisel çay karışımı hazırlar.\nFormülasyona uygun bitkisel çay karışımı hazırlar.\nFormülasyona uygun bitkisel çay karışımı hazırlar.\nBitkisel çay karışımını standardına uygun ambalajlar.\nBitkisel çay karışımını standardına uygun ambalajlar."
         }
       ],
       "hash": "f051ede64d82811384775b45b2e39c957681af82edafaa5b254ec31b1bdc9a53",
@@ -882,14 +889,14 @@
         {
           "theme": "Gıdalarda Ambalaj Kontrolü",
           "hours": "48",
-          "E": "Ambalaj kontrolü\nAseptik ambalajlama\nAmbalajda dayanıklılık testi",
-          "D": "Gelen ambalajın şartnameye ve standartlara uygunluğunu ve ambalajlanmış son ürünleri kontrol eder.\nAseptik ambalajlamayı kontrol eder.\nİşletmenin belirlediği ambalajda dayanıklılık testi uygular."
+          "E": "Ambalaj kontrolü – Farklı gıdaların ambalajlanmasında kullanılan ambalaj tiplerinin\nAmbalaj kontrolü – Gıda ambalajına uygunluğu kontrol etmek için yapılan testlerin açıklanması\nAmbalaj kontrolü – Ambalajlarda görülen kusurların açıklanması sağlanır\nAmbalaj kontrolü – Ambalaj kusurlarının kontrolü sağlanır\nAseptik ambalajlama – Aseptik ambalajlamada kullanılan ambalaj malzemelerinde aranan\nAseptik ambalajlama – Aseptik ambalaj tiplerini özelliklerinin sözlü / yazılı / görsel olarak\nAseptik ambalajlama – Aseptik ambalaj kontrollerinin açıklanması sağlanır\nAseptik ambalajlama – Sızdırmazlık testinin yapılması sağlanır\nAseptik ambalajlama – H O kalıntı testinin uygulanması sağlanır. 2 2\nKalaylı teneke levha korozyon kontrol testlerinin yazılı ve görsel olarak – Kutu hatalarını yazılı ve görsel olarak s\nKalaylı tenekede gözeneklilik testini uygulanması sağlanır – Lak yapışma testinin uygulanması sağlanır\nLakın aside dayanıklılık testinin uygulanması sağlanır – Kenet yüksekliğinin ölçümü sağlanır",
+          "D": "Gelen ambalajın şartnameye ve standartlara uygunluğunu ve ambalajlanmış son ürünleri kontrol eder.\nGelen ambalajın şartnameye ve standartlara uygunluğunu ve ambalajlanmış son ürünleri kontrol eder.\nGelen ambalajın şartnameye ve standartlara uygunluğunu ve ambalajlanmış son ürünleri kontrol eder.\nGelen ambalajın şartnameye ve standartlara uygunluğunu ve ambalajlanmış son ürünleri kontrol eder.\nAseptik ambalajlamayı kontrol eder.\nAseptik ambalajlamayı kontrol eder.\nAseptik ambalajlamayı kontrol eder.\nAseptik ambalajlamayı kontrol eder.\nAseptik ambalajlamayı kontrol eder.\nİşletmenin belirlediği ambalajda dayanıklılık testi uygular.\nİşletmenin belirlediği ambalajda dayanıklılık testi uygular.\nİşletmenin belirlediği ambalajda dayanıklılık testi uygular."
         },
         {
           "theme": "Gıda Ambalajlarında Etiket ve İşaretleme Kontrolü",
           "hours": "24",
-          "E": "Etiketin fonksiyonları\nEtiket kontrolü",
-          "D": "Gıda etiketlerinin özelliklerini ve işlevlerini açıklar.\nGıda ambalajların işaretlenmesi ve etiketlenmesini kontrol eder."
+          "E": "Etiketin fonksiyonları – Gıda ambalajı baskısında dikkat edilecek hususların açıklanması sağlanır\nEtiketin fonksiyonları – Ambalaj materyaline uygun etiket seçilmesi sağlanır\nEtiketin fonksiyonları – Etiketi ambalaj üzerine yapıştırılması sağlanır\nEtiket kontrolü – Barkod çeşitlerinin açıklanması sağlanır\nEtiket kontrolü – Kare kod un açıklanması sağlanır\nEtiket kontrolü – Etiket bilgilerinin doğruluğunu kontrolünün yapılması sağlanır",
+          "D": "Gıda etiketlerinin özelliklerini ve işlevlerini açıklar.\nGıda etiketlerinin özelliklerini ve işlevlerini açıklar.\nGıda etiketlerinin özelliklerini ve işlevlerini açıklar.\nGıda ambalajların işaretlenmesi ve etiketlenmesini kontrol eder.\nGıda ambalajların işaretlenmesi ve etiketlenmesini kontrol eder.\nGıda ambalajların işaretlenmesi ve etiketlenmesini kontrol eder."
         }
       ],
       "hash": "fd1849a2783fbdfa24f405f92156e4fb936ab37c37d1f051ea546ed61b24ddae",
@@ -907,8 +914,8 @@
         {
           "theme": "Organik Bileşiklerin Yapıları",
           "hours": "32",
-          "E": "Organik Bileşiklerde Nitel Analiz Yapma\nOrganik Bileşiklerde Mol Kütlesini Bulma",
-          "D": "Kimyasal kurallara göre çözünme ve yanma ile organik maddelerin tayinini yapar.\nKimyasal kurallara göre ebülyoskopi ve kriyoskopi yöntemleriyle organik bileşiklerin mol kütlesini bulur."
+          "E": "Organik ve inorganik bileşiklerin farkının açıklanması sağlanır\nKimyasal bağları sınıflar ve oluşumunu açıklatır\nOrganik maddelerin varlığını ve özelliklerinin nitel olarak belirlenmesini\nHibritleşmeyi, çeşitlerini ve önemini açıklatır\nGerekli işlemleri yaparak çözünme ve yanma ile organik maddelerin tayin\nEbülyoskopi ( Kaynama noktası yükselmesi) ve kriyoskopi (Donma noktası\nGerekli işlemleri yaparak ebülyoskopi ve kriyoskopi yöntemleriyle organik",
+          "D": "Kimyasal kurallara göre çözünme ve yanma ile organik maddelerin tayinini yapar.\nKimyasal kurallara göre çözünme ve yanma ile organik maddelerin tayinini yapar.\nKimyasal kurallara göre çözünme ve yanma ile organik maddelerin tayinini yapar.\nKimyasal kurallara göre çözünme ve yanma ile organik maddelerin tayinini yapar.\nKimyasal kurallara göre çözünme ve yanma ile organik maddelerin tayinini yapar.\nKimyasal kurallara göre ebülyoskopi ve kriyoskopi yöntemleriyle organik bileşiklerin mol kütlesini bulur.\nKimyasal kurallara göre ebülyoskopi ve kriyoskopi yöntemleriyle organik bileşiklerin mol kütlesini bulur."
         },
         {
           "theme": "Alifatik Hidrokarbonlar",
@@ -919,8 +926,8 @@
         {
           "theme": "Alkol ve Eterler",
           "hours": "26",
-          "E": "Alkollerin Özelliklerini belirleme\nEterlerin özelliklerini belirleme",
-          "D": "Kimyasal kurallara göre tepkime farklılıklarından yararlanarak alkolleri ayırt eder.\nKimyasal kurallara göre eterlerde peroksit kontrolü yapar."
+          "E": "Alkollerin sınıflandırılması ve özelliklerinin açıklanması sağlanır\nAlkollerin adlandırılması, açık ve kapalı formüllerinin çizilmesi sağlanır\nAlkollerin elde ediliş yöntemleri ve denklemlerinin yazılması sağlanır\nAlkollerin fiziksel ve kimyasal özelliklerinin açıklanması sağlanır – Günlük hayatta ve gıda teknolojisinde alkolleri\nEterlerin sınıflandırılması ve özelliklerini açıklatır\nEterlerin adlandırılması, açık ve kapalı formüllerinin çizilmesi sağlanır\nEterlerin elde ediliş yöntemleri ve denklemlerinin yazılması sağlanır\nEterlerin fiziksel ve kimyasal özelliklerini açıklatır – Günlük hayatta ve gıda teknolojisinde eterlerin önemini ve k",
+          "D": "Kimyasal kurallara göre tepkime farklılıklarından yararlanarak alkolleri ayırt eder.\nKimyasal kurallara göre tepkime farklılıklarından yararlanarak alkolleri ayırt eder.\nKimyasal kurallara göre tepkime farklılıklarından yararlanarak alkolleri ayırt eder.\nKimyasal kurallara göre tepkime farklılıklarından yararlanarak alkolleri ayırt eder.\nKimyasal kurallara göre eterlerde peroksit kontrolü yapar.\nKimyasal kurallara göre eterlerde peroksit kontrolü yapar.\nKimyasal kurallara göre eterlerde peroksit kontrolü yapar.\nKimyasal kurallara göre eterlerde peroksit kontrolü yapar."
         },
         {
           "theme": "Aldehit ve Ketonlar",
@@ -931,8 +938,8 @@
         {
           "theme": "Karboksilli Asitler ve Esterler",
           "hours": "24",
-          "E": "Karboksilli Asitlerin Özelliklerini belirleme\nEsterlerin özelliklerini belirleme",
-          "D": "Kimyasal kurallara göre asetik asidin özelliklerini belirler.\nKimyasal kurallara göre sabun elde ederek esterleşme olayını gerçekleştirir."
+          "E": "Karbonil grubunu ve öneminin açıklatır\nKarboksilli asitlerin adlandırılması, açık ve kapalı formüllerinin\nKarboksilli asitlerin elde ediliş yöntemlerini ve denklemlerinin yazılması\nKarboksilli asitlerin fiziksel ve kimyasal özelliklerini açıklanması sağlanır – Günlük hayatta ve gıda teknolojisinde\nEsterleri sınıflandırarak özelliklerini açıklanması sağlanır\nEsterleri adlandırılması, açık ve kapalı formüllerinin çizilmesi sağlanır – Esterlerin elde ediliş yöntemlerinin ve d\nEsterlerin fiziksel ve kimyasal özelliklerini açıklanması sağlanır – Günlük hayatta ve gıda teknolojisinde esterlerin\nSabunlar, deterjan ve yağlı boyaların elde ediliş yöntemlerinin ve – Kimyasal kurallara göre sabun üretimi yapılması",
+          "D": "Kimyasal kurallara göre asetik asidin özelliklerini belirler.\nKimyasal kurallara göre asetik asidin özelliklerini belirler.\nKimyasal kurallara göre asetik asidin özelliklerini belirler.\nKimyasal kurallara göre asetik asidin özelliklerini belirler.\nKimyasal kurallara göre sabun elde ederek esterleşme olayını gerçekleştirir.\nKimyasal kurallara göre sabun elde ederek esterleşme olayını gerçekleştirir.\nKimyasal kurallara göre sabun elde ederek esterleşme olayını gerçekleştirir.\nKimyasal kurallara göre sabun elde ederek esterleşme olayını gerçekleştirir."
         }
       ],
       "hash": "85d37af7249c9c6ab756db4f6357b16183fbf856ba407e912a0898afb432cf03",

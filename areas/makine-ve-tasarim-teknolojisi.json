@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 1,
+  "version": 2,
   "area": "Makine ve Tasarım Teknolojisi",
   "courses": [
     {
@@ -11,38 +11,41 @@
         {
           "theme": "Teknik Resim Temel Kavramları",
           "hours": "8",
-          "D": "Teknik resmin temel kavramlarını açıklayabilme",
-          "E": "Teknik Resim ve Önemi Teknik Resimde Kullanılan Kalem ve Silgiler Teknik Resimde Kullanılan Cetveller Teknik Resimde Kullanılan Gönyeler Teknik Resimde Kullanılan Pergel ve Şablonlar Teknik Resimde Kullanılan Resim Kâğıtları Teknik Resimde Kullanılan Çizim Araçlarının Saklanması",
+          "D": "Teknik resmin temel kavramlarını açıklayabilme\nTeknik resmin temel kavramlarını açıklayabilme\nTeknik resmin temel kavramlarını açıklayabilme\nTeknik resmin temel kavramlarını açıklayabilme\nTeknik resmin temel kavramlarını açıklayabilme",
+          "E": "Teknik Resmin Sektörel Önemi\nTeknik Resme Özgü Kalemler, Silgiler ve Özellikleri\nTeknik Resme Özgü Cetveller ve Özellikleri\nTeknik Resme Özgü Pergeller, Şablonlar ve Özellikleri\nTeknik Resme Özgü Resim Kâğıtlarının Temel Özellikleri",
           "steps": "Teknik resmin tarihsel gelişimine yönelik pano hazırlamak. Teknik resimde var olan standartların listesini yapmak. Teknik resimde kullanılan kalemler, silgiler ve bunların kullanıldığı yerlerin listesini / tablosunu yapmak. Teknik resimde kullanılan cetvel ve gönyelerin listesini yapmak. Teknik resimde kullanılan pergel ve şablon listelerini yapmak. Kâğıt çeşitlerinin dosyalama uygulamalarını yapmak.",
           "skills": "SDB3.1, SDB3.3",
           "values": "D3.2, D17.2",
-          "literacy": "OB1, OB4"
+          "literacy": "OB1, OB4",
+          "weights": "3,5,4,5,5"
         },
         {
           "theme": "Geometrik Çizimler",
           "hours": "10",
-          "D": "Geometrik çizimler Yapabilme",
-          "E": "Eğik ve Dik Standart Yazı",
+          "D": "Geometrik çizimler Yapabilme\nGeometrik çizimler Yapabilme",
+          "E": "Serbest Elle ve Çizim Takımlarıyla Çizgi Çalışmaları\nTeknik Resim Kurallarına Uygun Geometrik Şekiller Çizme",
           "steps": "Eğik ve dik standart yazı ile alfabe uygulaması yapmak. Eğik ve dik standart yazı ile çeşitli metin uygulamaları yapmak . Serbest elle çizgi çizme uygulaması yapmak. Teknik resim çizim araçları ile çeşitli çizgiler çizmek. Paralel ve dik doğruların çizimini yapmak. Doğru parçalarının bölünmesine ilişkin uygulamalar yapmak. Daire içine çokgen çizmek. Teğet çizim uygulamaları yapmak.",
           "skills": "SDB3.3",
           "values": "D3.1",
-          "literacy": "OB4"
+          "literacy": "OB4",
+          "weights": "13,13"
         },
         {
           "theme": "Görünüş Çıkarma ve Kesit Görünüşler",
           "hours": "30",
-          "D": "Görünüş çıkarma ve kesit işlemini yapabilme",
-          "E": "Görünüş Çıkarma Kesit Görünüşler",
+          "D": "Görünüş çıkarma ve kesit işlemini yapabilme\nGörünüş çıkarma ve kesit işlemini yapabilme\nGörünüş çıkarma ve kesit işlemini yapabilme\nGörünüş çıkarma ve kesit işlemini yapabilme\nGörünüş çıkarma ve kesit işlemini yapabilme\nGörünüş çıkarma ve kesit işlemini yapabilme\nGörünüş çıkarma ve kesit işlemini yapabilme",
+          "E": "Görünüş Çıkarma – İzdüşümler\nGörünüş Çıkarma – Temel İzdüşüm Düzlemleri\nGörünüş Çıkarma – Cisimlerin İzdüşümleri\nGörünüşler\nKesit Düzlemi\nKesit Alma Kuralları\nKesit Alındığı Hâlde Taranmayan Parçalar",
           "steps": "Noktanın izdüşümünü çizmek. Doğrunun izdüşümünü çizmek. Düzlemlerin izdüşümünü çizmek. Cisimlerin izdüşümünü çizmek. Serbest el Teknik resim çizim araçları kullanarak üç görünüş çizmek. Teknik resim çizim araçları kullanarak tek görünüşün yeterli olduğu çizim uygulaması yapmak. Teknik resim çizim araçları kullanarak iki veya daha fazla görünüş çizmek. Yardımcı, detay ve özel görünüş uygulamaları yapmak. Serbest el ve çizim takımlarıyla parçanın özelliğine uygun türde kesit alma uygulamaları yapmak.",
           "skills": "SDB3.3",
           "values": "D3.1",
-          "literacy": "OB4"
+          "literacy": "OB4",
+          "weights": "1,2,26,30,1,13,13"
         },
         {
           "theme": "Ölçülendirme, Yüzey İşlemleri ve Tolerans",
           "hours": "14",
-          "D": "Ölçülendirme, Yüzey ve Tolerans İşlemlerini Yapabilme",
-          "E": "Ölçülendirme Yüzey İşlemleri Tolerans",
+          "D": "Ölçülendirme, Yüzey ve Tolerans İşlemlerini Yapabilme\nÖlçülendirme, Yüzey ve Tolerans İşlemlerini Yapabilme\nÖlçülendirme, Yüzey ve Tolerans İşlemlerini Yapabilme\nÖlçülendirme, Yüzey ve Tolerans İşlemlerini Yapabilme\nÖlçülendirme, Yüzey ve Tolerans İşlemlerini Yapabilme\nÖlçülendirme, Yüzey ve Tolerans İşlemlerini Yapabilme\nÖlçülendirme, Yüzey ve Tolerans İşlemlerini Yapabilme\nÖlçülendirme, Yüzey ve Tolerans İşlemlerini Yapabilme\nÖlçülendirme, Yüzey ve Tolerans İşlemlerini Yapabilme\nÖlçülendirme, Yüzey ve Tolerans İşlemlerini Yapabilme\nÖlçülendirme, Yüzey ve Tolerans İşlemlerini Yapabilme\nÖlçülendirme, Yüzey ve Tolerans İşlemlerini Yapabilme",
+          "E": "Teknik Resim Kurallarına Uygun Ölçülendirme\nYüzey İşleme Sembollerinin Yapısı ve Çeşitleri\nBoyut Toleransları\nToleranslar – İSO Alıştırmaları\nŞekil ve Konum Toleransları\nİmalatta Kroki Çiziminin Önemi\nKroki Çiziminde İşlem Sırası\nPerspektif Çeşitleri\nParalel Perspektif\nMerkezî Perspektif\nİmalat Resminde Bulunması Gereken Özellikler\nTeknik Resim Kurallarına Uygun Ölçülendirme 217 adını gösterir",
           "steps": "Teknik resim kurallarına göre çizilen iş parçasının ölçülendirme uygulamalarını yapmak. Teknik resim kurallarına göre çizilen iş parçası resmi üzerine uygun yüzey işleme işaretleri çizmek.",
           "skills": "SDB3.3",
           "values": "D12.1",
@@ -151,9 +154,9 @@
       "bookDate": "14.09.2026"
     },
     {
-      "name": "Bilgisayar Destekli Çizim_DBF 11",
+      "name": "Bilgisayar Destekli Çizim_DBF 10",
       "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf11/makine.rar",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/makine.rar",
       "units": [
         {
           "theme": "İki Boyutlu Çizim",
@@ -176,15 +179,58 @@
       ],
       "hash": "b53eebef25e02f582bee500c3d1d2ffe5bb514be9c36f3bcbc57edb13fb7ba16",
       "formDate": "10.07.2025",
-      "grade": "11",
+      "grade": "10",
       "schoolType": "MTAL",
       "year": "2026-2027",
       "revision": 1
     },
     {
-      "name": "İmalat İşlemleri_DBF 11",
+      "name": "Makine_Meslek Resmi_DBF 10",
       "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf11/makine.rar",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/makine.rar",
+      "units": [
+        {
+          "theme": "Birleştirme Elemanları",
+          "hours": "30",
+          "E": "Vidalı çizimleri\nVidalı birleştirme çizimleri\nPimli ve pernolu birleştirmeler çizimleri\nKamalı birleştirme çizimleri\nPerçinli birleştirme çizimleri\nKaynaklı birleştirme çizimleri",
+          "D": "Temrin kağıdına vida dişleri çizer.\nVidalarla ilgili araştırma yapması istenir.\nÖğrenciye vida ile cıvata arasındaki fark açıklanır.\nDiş dibi ve diş üstü çapı kavramları anlatılır.\nCıvata başı ve cıvata boyu kavramları açıklanır.\nCıvata hesaplamalarına göre çizim yapılır.\nÇizim sırasında işlem sırasına dikkat etmeleri sağlanır.\nAnahtar ağzı kavramı açıklanır.\nSomun elemanlarını çizmeye başlarken hesaplamalara göre çizim yapmaları sağlanır\nÇizgi kalınlıklarına dikkat etmeleri sağlanır.\nDiş diplerini gösterirken çizgi kalınlıklarına uymaları sağlanır.\nStandart tablolardan ölçü alma işlemi açıklanır.\nTemrin kağıdına vidalı birleştirme resmi çizer.\nVidalı birleştirmelerle ilgili araştırma yapması istenir.\nCıvatalı birleştirme çizimlerinde çizimden önce birleştirme örnekleri görsel olarak anlatılır.\nÇizim sırasında kolaylık sağlaması için parçaların imalatı sırasındaki işlem basamakları açıklanır.\nBirleştirilecek parçalara önce delik delindiği, sonra cıvatanın takıldığı sonra da rondela ve somunun takıldığını anlatılır.\nÖğrencinin çizdiği her örnek bir port folyo dosyasına kaydedilir.\nTemrin kağıdına pimli ve pernolu birleştirme resmi çizer.\nTablolardan standart pim ölçülerini doğru tespit etmesi sağlanır.\nPimlerle ilgili araştırma yapması istenir.\nÇizimler ve çizimler üzerindeki düzenlemeler önce çizilerek gösterilir sonra öğrencilerin yapması sağlanır.\nTablolardan standart perno ölçülerini doğru tespit etmesi sağlanır.\nPernolarla ilgili araştırma yapması istenir.\nÇizimler ve çizimler üzerindeki düzenlemeler önce çizilerek gösterilir sonra öğrencilerin yapması sağlanır.\nTemrin kağıdına kamalı birleştirme resmi çizer.\nKamalarla ilgili araştırma yapması istenir.\nTablolardan standart kama ölçülerini doğru tespit etmesi sağlanır.\nKamalı birleştirme resimlerinde bırakılacak boşluğa dikkat etmesi istenir.\nÇizimler ve çizimler üzerindeki düzenlemeler önce çizilerek gösterilir sonra öğrencilerin yapması sağlanır.\nKamalı birleştirmenin ön görünüşünün kesit olarak çizilmesi sağlanır.\nTemrin kağıdına perçinli birleştirme resmi çizer."
+        },
+        {
+          "theme": "Yataklar",
+          "hours": "12",
+          "E": "Kayma dirençli yataklar\nYuvarlanma dirençli yataklar",
+          "D": "Temrin kağıdına kayma dirençli yatak resmi çizer.\nKayma dirençli yataklar hakkında bilgi toplaması istenir.\nMillerin yataklandırılmış kısmına muylu dendiğini açıklar.\nTablolardan kayma dirençli yatak ölçülerini doğru tespit etmesi sağlanır.\nKayma dirençli yataklar resimlerde tek görünüşle ifade edilmesi gerektiği anlatılır. Çizimler ve çizimler üzerindeki düzenlemeler önce çizilerek gösterilir sonra öğrencilerin yapması sağlanır.\nÖğrencinin çizdiği her örnek bir port folyo dosyasına kaydedilir ve bir örneğini öğretmen alır.\nTemrin kağıdına yuvarlanma dirençli yatak resmi çizer.\nYuvarlanma dirençli yataklar hakkında bilgi toplaması istenir.\nTablolardan yuvarlanma dirençli yatak ölçülerini doğru tespit etmesi sağlanır.\nYuvarlanmalı dirençli yatak resimleri montaj resimlerinde kesit görünüş olarak çizilmesi sağlanır.\nÇizimler ve çizimler üzerindeki düzenlemeler önce çizilerek gösterilir sonra öğrencilerin yapması sağlanır.\nÖğrencinin çizdiği her örnek bir port folyo dosyasına kaydedilir ve bir örneğini öğretmen alır."
+        },
+        {
+          "theme": "Dişli Çarklar",
+          "hours": "33",
+          "E": "Düz dişli çark\nKremayer dişliler\nHelis dişli çark\nKonik dişli çark\nSonsuz vida ve karşılık dişlisi\nZincir dişli",
+          "D": "Temrin kağıdına düz dişli resmi çizer.\nDüz dişli çarklar hakkında araştırma yapması istenir.\nDüz dişlilerin hesaplamalara göre çizilmesi sağlanır.\nÖn görüşün kesit alınması sağlanmalıdır.\nResmin altına dişli tablosu çizilir.\nÇizimler ve çizimler üzerindeki düzenlemeler önce çizilerek gösterilir sonra öğrencilerin yapması sağlanır.\nÖğrencinin çizdiği her örnek bir port folyo dosyasına kaydedilir ve bir örneğini öğretmen alır.\nTemrin kağıdına kremayer dişli resmi çizer.\nKremayer dişli çarklar hakkında araştırma yapması istenir.\nKremayer dişlilerin hesaplamalara göre çizilmesi sağlanır.\nHelis kremayer dişlilerin açısı ve yönü birbirine paralel 3 çizgi ile ifade edilir.\nÇizimler ve çizimler üzerindeki düzenlemeler önce çizilerek gösterilir sonra öğrencilerin yapması sağlanır.\nDişli tablosunun çizilerek doldurulması sağlanır.\nÖğrencinin çizdiği her örnek bir port folyo dosyasına kaydedilir ve bir örneğini öğretmen alır.\nTemrin kağıdına helis dişli resmi çizer.\nHelis dişli çarklar hakkında araştırma yapması istenir.\nBüyük güçlerin yüksek devirlerde iletilmesi açıklanır.\nDüz dişli çarklara göre daha sessiz çalıştıkları anlatılır.\nHelis dişli çarların hesaplamalara göre çizilmesi sağlanır.\nÖn görünüşü yarım kesit olarak çizildiği açıklanır.\nHelis açısı ve yönü birbirine paralel 3 çizgi ile ifade edilmelidir.\nÇizimler ve çizimler üzerindeki düzenlemeler önce çizilerek gösterilir sonra öğrencilerin yapması sağlanır.\nÖğrencinin çizdiği her örnek bir port folyo dosyasına kaydedilir ve bir örneğini öğretmen alır.\nTemrin kağıdına konik dişli resmi çizer.\nKonik dişli çarklar hakkında araştırma yapması istenir.\nKonik dişli çarkların hesaplamalara göre çizilmesi sağlanır.\nİki dişli çark, birbiri üzerinde çalışırken çapları bölüm daireleri kadar olan iki silindir beraberce çalışıyor kabul edilmelidir.\nKonik dişli çarkların tam kesit olarak çizilmesi sağlanır.\nDişli tablosunun çizilerek doldurulması sağlanır."
+        },
+        {
+          "theme": "Ara Kesitler ve Açınımlar",
+          "hours": "9",
+          "E": "Açınımlar\nAra Kesitler",
+          "D": "Temrin kağıdına kapalı yüzey ve şekillerin açınımlarını çizer.\nParalel doğru açınımları öğrencilerin yapması sağlanır.\nBir noktada kesişen doğru (merkezi) açınımlarını öğrencilerin yapması sağlanır.\nÜçgenleme yöntemi ile açınımları öğrencilerin yapması sağlanır.\nTemrin kağıdına birbiri ile kesişen parçaların ara kesitlerini çizer.\nCisimlerin arakesitleri öğrencilerin yapması sağlanır.\nParalel düzlemler yöntemi öğrencilerin yapması sağlanır.\nMerkezi düzlemler yöntemi öğrencilerin yapması sağlanır.\nKüreler yöntemi öğrencilerin yapması sağlanır.\nEksenleri ile birlikte dik kesişen konilerin arakesitini çizme öğrencilerin yapması sağlanır."
+        },
+        {
+          "theme": "Detay ve Komple Resimler",
+          "hours": "24",
+          "E": "Detay resimleri çizmek\nKomple resimleri (montaj) çizmek",
+          "D": "Temrin kağıdına makine parçalarının detay resimlerini çizer.\nTeknik resim kurallarına göre çizim yaptırılır.\nResim yaprağı üzerindeki görünüşlerde belirtilmeyen veya belirtilmesi uygun görülmeyen çeşitli bilgiler yazı alanında açıklanır.\nResim yaprağı üzerindeki görünüşlerde belirtilmeyen veya belirtilmesi uygun görülmeyen çeşitli bilgilerin yazı alanında açıklanması sağlanır.\nTolerans ve yüzey işleme işaretleri anlatılır.\nÇizimler ve çizimler üzerindeki düzenlemeler önce çizilerek gösterilir sonra öğrencilerin yapması sağlanır.\nÖğrencinin çizdiği her örnek bir port folyo dosyasına kaydedilir ve bir örneğini öğretmen alır.\nTemrin kağıdına makine parçalarının montaj (komple) resimlerini çizer.\nYazı alanında çizgi kalınlıklarını doğru çizer.\nMontaj numaraları aşağıdan başlanıp yukarıya doğru yazılır.\nNumaralandırma montaj sırası dikkate alınarak yazılır.\nBir parça birden fazla kullanılıyorsa bir kez numalandırılması sağlanır.\nMontaj resimleri mümkün olduğu kadar en az görünüşle ifade edilmesi sağlanır.\nKarmaşık kısımları anlatmak için detay veya özel bakış açılarıyla çizilen özel görünüşlerde çizilebilir.\nMontaj çizimlerinde kesik çizgi kullanmaktan kaçınır.\nMontaj resimlerine mümkün olduğu kadar ölçü verilmemesi sağlanır.\nHer öğrenciye komple resim çizimleri yapması sağlanır.\nÖğrencinin çizdiği her örnek bir port folyo dosyasına kaydedilir ve bir örneğini öğretmen alır"
+        }
+      ],
+      "hash": "580b251a1f5d8bc9199c06913b9fe0b85eafc4efe3a73cd96e7e8ca8662a9858",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "İmalat İşlemleri_DBF 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/makine.rar",
       "units": [
         {
           "theme": "Ölçme ve Kontrol",
@@ -237,58 +283,15 @@
       ],
       "hash": "1c995dee86127e36888229c59754c935285ffdcf9208acb5a5b6ab7e4d7de91b",
       "formDate": "10.07.2025",
-      "grade": "11",
+      "grade": "10",
       "schoolType": "MTAL",
       "year": "2026-2027",
       "revision": 1
     },
     {
-      "name": "Makine_Meslek Resmi_DBF 11",
+      "name": "Fotoğraf ve Sunu_DBF 10",
       "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf11/makine.rar",
-      "units": [
-        {
-          "theme": "Birleştirme Elemanları",
-          "hours": "30",
-          "E": "Vidalı çizimleri\nVidalı birleştirme çizimleri\nPimli ve pernolu birleştirmeler çizimleri\nKamalı birleştirme çizimleri\nPerçinli birleştirme çizimleri\nKaynaklı birleştirme çizimleri",
-          "D": "Temrin kağıdına vida dişleri çizer.\nVidalarla ilgili araştırma yapması istenir.\nÖğrenciye vida ile cıvata arasındaki fark açıklanır.\nDiş dibi ve diş üstü çapı kavramları anlatılır.\nCıvata başı ve cıvata boyu kavramları açıklanır.\nCıvata hesaplamalarına göre çizim yapılır.\nÇizim sırasında işlem sırasına dikkat etmeleri sağlanır.\nAnahtar ağzı kavramı açıklanır.\nSomun elemanlarını çizmeye başlarken hesaplamalara göre çizim yapmaları sağlanır\nÇizgi kalınlıklarına dikkat etmeleri sağlanır.\nDiş diplerini gösterirken çizgi kalınlıklarına uymaları sağlanır.\nStandart tablolardan ölçü alma işlemi açıklanır.\nTemrin kağıdına vidalı birleştirme resmi çizer.\nVidalı birleştirmelerle ilgili araştırma yapması istenir.\nCıvatalı birleştirme çizimlerinde çizimden önce birleştirme örnekleri görsel olarak anlatılır.\nÇizim sırasında kolaylık sağlaması için parçaların imalatı sırasındaki işlem basamakları açıklanır.\nBirleştirilecek parçalara önce delik delindiği, sonra cıvatanın takıldığı sonra da rondela ve somunun takıldığını anlatılır.\nÖğrencinin çizdiği her örnek bir port folyo dosyasına kaydedilir.\nTemrin kağıdına pimli ve pernolu birleştirme resmi çizer.\nTablolardan standart pim ölçülerini doğru tespit etmesi sağlanır.\nPimlerle ilgili araştırma yapması istenir.\nÇizimler ve çizimler üzerindeki düzenlemeler önce çizilerek gösterilir sonra öğrencilerin yapması sağlanır.\nTablolardan standart perno ölçülerini doğru tespit etmesi sağlanır.\nPernolarla ilgili araştırma yapması istenir.\nÇizimler ve çizimler üzerindeki düzenlemeler önce çizilerek gösterilir sonra öğrencilerin yapması sağlanır.\nTemrin kağıdına kamalı birleştirme resmi çizer.\nKamalarla ilgili araştırma yapması istenir.\nTablolardan standart kama ölçülerini doğru tespit etmesi sağlanır.\nKamalı birleştirme resimlerinde bırakılacak boşluğa dikkat etmesi istenir.\nÇizimler ve çizimler üzerindeki düzenlemeler önce çizilerek gösterilir sonra öğrencilerin yapması sağlanır.\nKamalı birleştirmenin ön görünüşünün kesit olarak çizilmesi sağlanır.\nTemrin kağıdına perçinli birleştirme resmi çizer."
-        },
-        {
-          "theme": "Yataklar",
-          "hours": "12",
-          "E": "Kayma dirençli yataklar\nYuvarlanma dirençli yataklar",
-          "D": "Temrin kağıdına kayma dirençli yatak resmi çizer.\nKayma dirençli yataklar hakkında bilgi toplaması istenir.\nMillerin yataklandırılmış kısmına muylu dendiğini açıklar.\nTablolardan kayma dirençli yatak ölçülerini doğru tespit etmesi sağlanır.\nKayma dirençli yataklar resimlerde tek görünüşle ifade edilmesi gerektiği anlatılır. Çizimler ve çizimler üzerindeki düzenlemeler önce çizilerek gösterilir sonra öğrencilerin yapması sağlanır.\nÖğrencinin çizdiği her örnek bir port folyo dosyasına kaydedilir ve bir örneğini öğretmen alır.\nTemrin kağıdına yuvarlanma dirençli yatak resmi çizer.\nYuvarlanma dirençli yataklar hakkında bilgi toplaması istenir.\nTablolardan yuvarlanma dirençli yatak ölçülerini doğru tespit etmesi sağlanır.\nYuvarlanmalı dirençli yatak resimleri montaj resimlerinde kesit görünüş olarak çizilmesi sağlanır.\nÇizimler ve çizimler üzerindeki düzenlemeler önce çizilerek gösterilir sonra öğrencilerin yapması sağlanır.\nÖğrencinin çizdiği her örnek bir port folyo dosyasına kaydedilir ve bir örneğini öğretmen alır."
-        },
-        {
-          "theme": "Dişli Çarklar",
-          "hours": "33",
-          "E": "Düz dişli çark\nKremayer dişliler\nHelis dişli çark\nKonik dişli çark\nSonsuz vida ve karşılık dişlisi\nZincir dişli",
-          "D": "Temrin kağıdına düz dişli resmi çizer.\nDüz dişli çarklar hakkında araştırma yapması istenir.\nDüz dişlilerin hesaplamalara göre çizilmesi sağlanır.\nÖn görüşün kesit alınması sağlanmalıdır.\nResmin altına dişli tablosu çizilir.\nÇizimler ve çizimler üzerindeki düzenlemeler önce çizilerek gösterilir sonra öğrencilerin yapması sağlanır.\nÖğrencinin çizdiği her örnek bir port folyo dosyasına kaydedilir ve bir örneğini öğretmen alır.\nTemrin kağıdına kremayer dişli resmi çizer.\nKremayer dişli çarklar hakkında araştırma yapması istenir.\nKremayer dişlilerin hesaplamalara göre çizilmesi sağlanır.\nHelis kremayer dişlilerin açısı ve yönü birbirine paralel 3 çizgi ile ifade edilir.\nÇizimler ve çizimler üzerindeki düzenlemeler önce çizilerek gösterilir sonra öğrencilerin yapması sağlanır.\nDişli tablosunun çizilerek doldurulması sağlanır.\nÖğrencinin çizdiği her örnek bir port folyo dosyasına kaydedilir ve bir örneğini öğretmen alır.\nTemrin kağıdına helis dişli resmi çizer.\nHelis dişli çarklar hakkında araştırma yapması istenir.\nBüyük güçlerin yüksek devirlerde iletilmesi açıklanır.\nDüz dişli çarklara göre daha sessiz çalıştıkları anlatılır.\nHelis dişli çarların hesaplamalara göre çizilmesi sağlanır.\nÖn görünüşü yarım kesit olarak çizildiği açıklanır.\nHelis açısı ve yönü birbirine paralel 3 çizgi ile ifade edilmelidir.\nÇizimler ve çizimler üzerindeki düzenlemeler önce çizilerek gösterilir sonra öğrencilerin yapması sağlanır.\nÖğrencinin çizdiği her örnek bir port folyo dosyasına kaydedilir ve bir örneğini öğretmen alır.\nTemrin kağıdına konik dişli resmi çizer.\nKonik dişli çarklar hakkında araştırma yapması istenir.\nKonik dişli çarkların hesaplamalara göre çizilmesi sağlanır.\nİki dişli çark, birbiri üzerinde çalışırken çapları bölüm daireleri kadar olan iki silindir beraberce çalışıyor kabul edilmelidir.\nKonik dişli çarkların tam kesit olarak çizilmesi sağlanır.\nDişli tablosunun çizilerek doldurulması sağlanır."
-        },
-        {
-          "theme": "Ara Kesitler ve Açınımlar",
-          "hours": "9",
-          "E": "Açınımlar\nAra Kesitler",
-          "D": "Temrin kağıdına kapalı yüzey ve şekillerin açınımlarını çizer.\nParalel doğru açınımları öğrencilerin yapması sağlanır.\nBir noktada kesişen doğru (merkezi) açınımlarını öğrencilerin yapması sağlanır.\nÜçgenleme yöntemi ile açınımları öğrencilerin yapması sağlanır.\nTemrin kağıdına birbiri ile kesişen parçaların ara kesitlerini çizer.\nCisimlerin arakesitleri öğrencilerin yapması sağlanır.\nParalel düzlemler yöntemi öğrencilerin yapması sağlanır.\nMerkezi düzlemler yöntemi öğrencilerin yapması sağlanır.\nKüreler yöntemi öğrencilerin yapması sağlanır.\nEksenleri ile birlikte dik kesişen konilerin arakesitini çizme öğrencilerin yapması sağlanır."
-        },
-        {
-          "theme": "Detay ve Komple Resimler",
-          "hours": "24",
-          "E": "Detay resimleri çizmek\nKomple resimleri (montaj) çizmek",
-          "D": "Temrin kağıdına makine parçalarının detay resimlerini çizer.\nTeknik resim kurallarına göre çizim yaptırılır.\nResim yaprağı üzerindeki görünüşlerde belirtilmeyen veya belirtilmesi uygun görülmeyen çeşitli bilgiler yazı alanında açıklanır.\nResim yaprağı üzerindeki görünüşlerde belirtilmeyen veya belirtilmesi uygun görülmeyen çeşitli bilgilerin yazı alanında açıklanması sağlanır.\nTolerans ve yüzey işleme işaretleri anlatılır.\nÇizimler ve çizimler üzerindeki düzenlemeler önce çizilerek gösterilir sonra öğrencilerin yapması sağlanır.\nÖğrencinin çizdiği her örnek bir port folyo dosyasına kaydedilir ve bir örneğini öğretmen alır.\nTemrin kağıdına makine parçalarının montaj (komple) resimlerini çizer.\nYazı alanında çizgi kalınlıklarını doğru çizer.\nMontaj numaraları aşağıdan başlanıp yukarıya doğru yazılır.\nNumaralandırma montaj sırası dikkate alınarak yazılır.\nBir parça birden fazla kullanılıyorsa bir kez numalandırılması sağlanır.\nMontaj resimleri mümkün olduğu kadar en az görünüşle ifade edilmesi sağlanır.\nKarmaşık kısımları anlatmak için detay veya özel bakış açılarıyla çizilen özel görünüşlerde çizilebilir.\nMontaj çizimlerinde kesik çizgi kullanmaktan kaçınır.\nMontaj resimlerine mümkün olduğu kadar ölçü verilmemesi sağlanır.\nHer öğrenciye komple resim çizimleri yapması sağlanır.\nÖğrencinin çizdiği her örnek bir port folyo dosyasına kaydedilir ve bir örneğini öğretmen alır"
-        }
-      ],
-      "hash": "580b251a1f5d8bc9199c06913b9fe0b85eafc4efe3a73cd96e7e8ca8662a9858",
-      "formDate": "10.07.2025",
-      "grade": "11",
-      "schoolType": "MTAL",
-      "year": "2026-2027",
-      "revision": 1
-    },
-    {
-      "name": "Fotoğraf ve Sunu_DBF 11",
-      "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf11/makine.rar",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/makine.rar",
       "units": [
         {
           "theme": "Fotoğraf Makinesi Ayarları ve Çekimi",
@@ -311,15 +314,15 @@
       ],
       "hash": "d05f59828d448f91398cef2b7e9328d5a7f41955d842d0af3a3a16739960e37b",
       "formDate": "10.07.2025",
-      "grade": "11",
+      "grade": "10",
       "schoolType": "MTAL",
       "year": "2026-2027",
       "revision": 1
     },
     {
-      "name": "TASARIM ATÖLYESİ_DBF 11",
+      "name": "TASARIM ATÖLYESİ_DBF 10",
       "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf11/makine.rar",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/makine.rar",
       "units": [
         {
           "theme": "Tasarı İlkeleri",
@@ -378,15 +381,15 @@
       ],
       "hash": "7d51e8e44e1169044608e2f65db9b7817c631d623ec7977405f85a2dcacf8c5e",
       "formDate": "10.07.2025",
-      "grade": "11",
+      "grade": "10",
       "schoolType": "MTAL",
       "year": "2026-2027",
       "revision": 1
     },
     {
-      "name": "Tasarım Tarihi ve Ergonomi_DBF 11",
+      "name": "Tasarım Tarihi ve Ergonomi_DBF 10",
       "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf11/makine.rar",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/makine.rar",
       "units": [
         {
           "theme": "Tasarım Tarihi",
@@ -403,15 +406,15 @@
       ],
       "hash": "5311b3cbf6fe823e50c559170f21baa02f5308b144bcda50d905a3fdef926807",
       "formDate": "10.07.2025",
-      "grade": "11",
+      "grade": "10",
       "schoolType": "MTAL",
       "year": "2026-2027",
       "revision": 1
     },
     {
-      "name": "Makine_Elemanları_ve_Mekanizmalar_DBF 11",
+      "name": "Makine_Elemanları_ve_Mekanizmalar_DBF 10",
       "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf11/makine.rar",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/makine.rar",
       "units": [
         {
           "theme": "Sökülebilen Birleştirmeler",
@@ -464,15 +467,15 @@
       ],
       "hash": "0518135cac1ed7e6029d5e9a416a036342796e9b52d354bea45e680311aa16f6",
       "formDate": "10.07.2025",
-      "grade": "11",
+      "grade": "10",
       "schoolType": "MTAL",
       "year": "2026-2027",
       "revision": 1
     },
     {
-      "name": "Tasarı_Geometri_DBF 11",
+      "name": "Tasarı_Geometri_DBF 10",
       "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf11/makine.rar",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/makine.rar",
       "units": [
         {
           "theme": "İz Düşümler",
@@ -501,15 +504,15 @@
       ],
       "hash": "e60e70c49892842a5b3745c7f869d1a45eede10876ca46d3daa30a132ce74dbd",
       "formDate": "10.07.2025",
-      "grade": "11",
+      "grade": "10",
       "schoolType": "MTAL",
       "year": "2026-2027",
       "revision": 1
     },
     {
-      "name": "Model Meslek Resmi_DBF 11",
+      "name": "Model Meslek Resmi_DBF 10",
       "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf11/makine.rar",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/makine.rar",
       "units": [
         {
           "theme": "İki Boyutlu Çizim",
@@ -544,15 +547,15 @@
       ],
       "hash": "addf67e5b49c6bcc63e2510226d798ceb86a818bf08642f991f3d50301221560",
       "formDate": "10.07.2025",
-      "grade": "11",
+      "grade": "10",
       "schoolType": "MTAL",
       "year": "2026-2027",
       "revision": 1
     },
     {
-      "name": "Model Meslek Teknolojisi _DBF 11",
+      "name": "Model Meslek Teknolojisi _DBF 10",
       "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf11/makine.rar",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/makine.rar",
       "units": [
         {
           "theme": "Modelciliğin Tanımı ve Önemi",
@@ -593,15 +596,15 @@
       ],
       "hash": "d7ea03fe6f11e6675633d49b5137980e34998e38e6acd30881d5e10d40fe61fa",
       "formDate": "10.07.2025",
-      "grade": "11",
+      "grade": "10",
       "schoolType": "MTAL",
       "year": "2026-2027",
       "revision": 1
     },
     {
-      "name": "TEMEL MODELLEME  DBF 11",
+      "name": "TEMEL MODELLEME  DBF 10",
       "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf11/makine.rar",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/makine.rar",
       "units": [
         {
           "theme": "Birleştirmeler",
@@ -642,15 +645,15 @@
       ],
       "hash": "47cb9617d2eb58a57641c14ff2641b0d5caafd0eeb010fad19538158679abc02",
       "formDate": "10.07.2025",
-      "grade": "11",
+      "grade": "10",
       "schoolType": "MTAL",
       "year": "2026-2027",
       "revision": 1
     },
     {
-      "name": "Kalıp_Merslek_Resmi_DBF 11",
+      "name": "Kalıp_Merslek_Resmi_DBF 10",
       "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf11/makine.rar",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/makine.rar",
       "units": [
         {
           "theme": "Delme kesme kalıpları",
@@ -697,15 +700,15 @@
       ],
       "hash": "9403502bbbee477e46e17057d9d963d7b8ff11f9dea0d2c21a77d49d05fa6a19",
       "formDate": "10.07.2025",
-      "grade": "11",
+      "grade": "10",
       "schoolType": "MTAL",
       "year": "2026-2027",
       "revision": 1
     },
     {
-      "name": "Sac_Metal_Kalıpları_DBF 11",
+      "name": "Sac_Metal_Kalıpları_DBF 10",
       "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf11/makine.rar",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/makine.rar",
       "units": [
         {
           "theme": "1. Kılavuz plakalı delme kesme kalıpları imalatı",
@@ -764,15 +767,15 @@
       ],
       "hash": "5b36abb68066660d30afa370807d82024e15ddacf7c92750a01b9558067c6772",
       "formDate": "10.07.2025",
-      "grade": "11",
+      "grade": "10",
       "schoolType": "MTAL",
       "year": "2026-2027",
       "revision": 1
     },
     {
-      "name": "Bakım Onarım Meslek Resmi_DBF 11",
+      "name": "Bakım Onarım Meslek Resmi_DBF 10",
       "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf11/makine.rar",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/makine.rar",
       "units": [
         {
           "theme": "Vida, cıvata ve somun resmi Çizimi",
@@ -807,70 +810,15 @@
       ],
       "hash": "90f5763d9ff853ff746e39aa5379bfb29c0999081c7f6553951c33da2e0580ab",
       "formDate": "10.07.2025",
-      "grade": "11",
+      "grade": "10",
       "schoolType": "MTAL",
       "year": "2026-2027",
       "revision": 1
     },
     {
-      "name": "İmalat Yöntemleri_DBF 11",
+      "name": "Malzeme_Bilgisi_DBF 10",
       "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf11/makine.rar",
-      "units": [
-        {
-          "theme": "Torna tezgâhlarında delik delme ve büyültme",
-          "hours": "32",
-          "E": "Tornada delik delmek ve büyültme\nÖlçme ve kontrol yapma",
-          "D": "Tornada iş sağlığı ve güvenliği tedbirlerini alarak torna tezgâhında delik delme ve büyütme işlemleri yapar.\nTorna tezgâhında delik büyütme işlemini delik kalemi kullanılması sağlanır\nÖğrencilere temrin parçasına delik büyütme işlemlerin yapılması sağlanır.\nTorna tezgâhında ölçme ve kontrol yapma\nTorna tezgahında kullanılan ölçme ve kontrol aletlerin hakkında araştırma yapması istenir.\nKumpas çeşitleri ve kullanılmasındaki hassas noktalar açıklanır, torna tezgâhında kumpas kullandırılarak uygulama yapmasına fırsat verilir.\nMikrometreler ve kullanılma alanları ile ilgili açıklama yapılarak torna tezgâhında ürettikleri parçaların ölçülmesinde mikrometre kullandırılarak uygulama yapmasına fırsat verilir.\nKomparatörler ve kullanılma alanları ile ilgili açıklama yapılarak torna tezgahında ürettikleri parçaların kontrolünde komparatör kullandırılarak uygulama yapmasına fırsat verilir."
-        },
-        {
-          "theme": "Torna Tezgâhında vida açma",
-          "hours": "46",
-          "E": "Üçgen vida açma\nKare vida açma\nTrapez vida açma",
-          "D": "Tornada iş sağlığı ve güvenliği tedbirlerini alarak üçgen vida ve somunu açma işlemleri yapar.\nÜçgen vida torna tezgâhında açılması sağlanır.\nYapılan vida ve somun iki parça beraber çalıştırılmalı\nTorna tezgâhında kare vida açar.\nKare vida açılması sağlanır.\nİmalat resmine uygun trapez vida açma işlemlerini yapar.\nİşlem sırasına uygun trapez vida açması sağlanır."
-        },
-        {
-          "theme": "Frezede delik delme ve kama kanalı açma",
-          "hours": "24",
-          "E": "Freze tezgâhında delik delmek ve büyütme\nFreze tezgâhında kama kanalı açma\nFreze tezgâhlarının bakım işlemleri",
-          "D": "Freze tezgâhında delik delme ve delik büyütme işlemleri yapar.\nFreze tezgâhında delik delme ve büyültme işlemleri iş güvenliği tedbirlerini alarak uygulama yapmasına fırsat verilir.\nFreze tezgâhında imalatı yapılacak olan iş parçasının üzerine kama kanalı açma işlemlerini yapar.\nKama kanalının kullanım amacını açıklar.\nKama kanalı açmada kullanılan kesicileri sınıflandırır.\nKama kanalı açmada işlem sırasını açıklar."
-        },
-        {
-          "theme": "Frezede dişli açma",
-          "hours": "24",
-          "E": "Düz Dişli Açma\nKremayer Dişli Açma",
-          "D": "Freze tezgâhında işlem sırasına dikkat ederek hesaplarına göre düz dişliyi açar.\nDüz dişli hesabının yapılması sağlanır\nDüz dişli temrinin yapılması sağlanır.\nAçılan düz dişlinin kontrolünü yapar.\nFreze tezgâhında yapılan hesaba göre kremayer dişli açar.\nKremayer dişli hesabının yapılması sağlanır\nKremayer dişli temrinin yapılması sağlanır.\nAçılan kremayer dişlinin kontrolünü yapar."
-        },
-        {
-          "theme": "Temel Taşlama işlemleri",
-          "hours": "34",
-          "E": "Zımpara Taşlarını Dengelemek ve Tezgâha Bağlama\nDüzlem yüzey Taşlama\nSilindirik Taşlama",
-          "D": "Zımpara Taşlarını Dengeleyerek Tezgâha Bağlar\nTaş dengeleme sehbasını kullanma ve balans ayarı yaptırılarak uygulama yaptırılmasına fırsat verilir.\nDüzlem yüzey taşlama işlemleri yapar.\nYüzey pürüzlülüğü ve yüzey işleme işaretleri hakkında hakkında bilgi toplaması istenir\nSilindirik Taşlama işlemleri yapar.\nDelik ve Mil geçme sistemleri hakkında bilgi toplaması istenir."
-        },
-        {
-          "theme": "Elektrik Arkı İle Dikiş Çekme",
-          "hours": "26",
-          "E": "Kaynak makinesi bağlantısı\nElektrik ark kaynağı ile ark yapımı\nYatayda düz dikiş çekme",
-          "D": "Kaynak makinesini güç kaynağına bağlar.\nElektrik ark kaynağının tarihçesi ve kullanılan kaynak yöntemlerini hakkında bilgi edinmesi istenir.\nElektrik ark kaynağında kullanılan temel ve yardımcı elemanlar açıklanır\nElektrik ark kaynak makinelerinin özellikleri belirtilir.\nElektrik ark kaynağı ile ark yapar.\nElektrik ark kaynağında kaynak arkı oluşturma için temel ve yardımcı elemanlar hazırlanır.\nElektrik ark kaynağında ark oluşturulacak parça yüzeyini temizlemesi istenir.\nElektrot çapına uygun amper ayarı seçiminin önemi açıklanır.\nYatayda düz dikiş çeker.\nElektrik ark kaynağı ile yatayda düz dikiş çekme öncesi markalama yapmanın önemi açıklanır.\nElektrik ark kaynağı ile ile yatayda düz dikiş kaynağında başlangıç ve bitiş noktalarında dikkat edilecek hususlar belirtilir."
-        },
-        {
-          "theme": "Oksi Gaz İle Dikiş Çekme",
-          "hours": "30",
-          "E": "Oksijen ve asetilen tüplerini açıp kapatma ve manometre (Regülâtör) ayarı\nAlev oluşturma ve alev ayarı\nYatayda telsiz dikiş çekme\nYatayda telli dikiş çekme",
-          "D": "Oksijen ve asetilen tüplerini açıp kapatır ve manometre (Regülâtör) ayarı yapar.\nOksijen ve asetilen tüplerini kurallara göre taşıması açıklanır\nManometrenin oksijen ve asetilen tüpüne takılmasında dikkat edilecek hususlar hatırlatılır.\nTüplerin içindeki basıncın okunması ve çalışma basıncının ayarı açıklanır.\nGaz kaçağı kontrolü yaptırılır.\nOksijen ve asetilen tüplerini kurallara göre kapatılması sağlanır.\nAlev oluşturarak alev ayarı yapar.\nTüplerin çalışma basınç ayarı yaptırılır.\nÜflecin gaz kaçak kontrolünü yapartırılır.\nÜfleç ile normal alev oluşturması sağlanarak uygulama yapmasına imkan sağlanır.\nYatayda telsiz dikiş çeker.\nYatayda telsiz dikiş çekme için gerekli olan temel ve yardımcı elemanları hazırlattırılır\nYatayda telsiz dikiş çekilecek gereci markalaması sağlanır\nYatayda telsiz dikiş çekilecek gerecin ön temizliğini yapması sağlanır.\nYatayda telsiz dikiş çekme için basınç ve normal alev ayarını yapması sağlanır.\nYatayda sağdan sola/soldan sağa telsiz düz kaynak dikişi çekmesi sağlanarak uygulama yapmasına imkân verilir.\nYatayda telli dikiş çeker.\nYatayda telli dikiş çekme için gerekli olan temel ve yardımcı elemanları hazırlaması sağlanır.\nYatayda telli dikiş çekilecek gereci markalaması sağlanır.\nYatayda telli dikiş çekilecek gerecin ön temizliğini yapması gerçekleştirilir.\nYatayda telli dikiş çekme için basınç ve normal alev ayarını yapması sağlanır.\nYatayda sağdan sola/soldan sağa telli düz kaynak dikişi çekmesi sağlanarak uygulama yapmasına fırsat verilir."
-        }
-      ],
-      "hash": "03a451139a5b061d1e9b1125a2a9bf24da0b8461fadd5d2c74ec71e959fd495b",
-      "formDate": "10.07.2025",
-      "grade": "11",
-      "schoolType": "MTAL",
-      "year": "2026-2027",
-      "revision": 1
-    },
-    {
-      "name": "Malzeme_Bilgisi_DBF 11",
-      "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf11/makine.rar",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/makine.rar",
       "units": [
         {
           "theme": "Malzeme Bilimi",
@@ -923,15 +871,70 @@
       ],
       "hash": "0a5db68ab70453bba5fd23d1a5511fead1d7cf1d9246602279f3682cc22ade3e",
       "formDate": "10.07.2025",
-      "grade": "11",
+      "grade": "10",
       "schoolType": "MTAL",
       "year": "2026-2027",
       "revision": 1
     },
     {
-      "name": "Bilgisayar Destekli Tıbbi Cihaz Çizimi_DBF 11",
+      "name": "İmalat Yöntemleri_DBF 10",
       "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf11/makine.rar",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/makine.rar",
+      "units": [
+        {
+          "theme": "Torna tezgâhlarında delik delme ve büyültme",
+          "hours": "32",
+          "E": "Tornada delik delmek ve büyültme\nÖlçme ve kontrol yapma",
+          "D": "Tornada iş sağlığı ve güvenliği tedbirlerini alarak torna tezgâhında delik delme ve büyütme işlemleri yapar.\nTorna tezgâhında delik büyütme işlemini delik kalemi kullanılması sağlanır\nÖğrencilere temrin parçasına delik büyütme işlemlerin yapılması sağlanır.\nTorna tezgâhında ölçme ve kontrol yapma\nTorna tezgahında kullanılan ölçme ve kontrol aletlerin hakkında araştırma yapması istenir.\nKumpas çeşitleri ve kullanılmasındaki hassas noktalar açıklanır, torna tezgâhında kumpas kullandırılarak uygulama yapmasına fırsat verilir.\nMikrometreler ve kullanılma alanları ile ilgili açıklama yapılarak torna tezgâhında ürettikleri parçaların ölçülmesinde mikrometre kullandırılarak uygulama yapmasına fırsat verilir.\nKomparatörler ve kullanılma alanları ile ilgili açıklama yapılarak torna tezgahında ürettikleri parçaların kontrolünde komparatör kullandırılarak uygulama yapmasına fırsat verilir."
+        },
+        {
+          "theme": "Torna Tezgâhında vida açma",
+          "hours": "46",
+          "E": "Üçgen vida açma\nKare vida açma\nTrapez vida açma",
+          "D": "Tornada iş sağlığı ve güvenliği tedbirlerini alarak üçgen vida ve somunu açma işlemleri yapar.\nÜçgen vida torna tezgâhında açılması sağlanır.\nYapılan vida ve somun iki parça beraber çalıştırılmalı\nTorna tezgâhında kare vida açar.\nKare vida açılması sağlanır.\nİmalat resmine uygun trapez vida açma işlemlerini yapar.\nİşlem sırasına uygun trapez vida açması sağlanır."
+        },
+        {
+          "theme": "Frezede delik delme ve kama kanalı açma",
+          "hours": "24",
+          "E": "Freze tezgâhında delik delmek ve büyütme\nFreze tezgâhında kama kanalı açma\nFreze tezgâhlarının bakım işlemleri",
+          "D": "Freze tezgâhında delik delme ve delik büyütme işlemleri yapar.\nFreze tezgâhında delik delme ve büyültme işlemleri iş güvenliği tedbirlerini alarak uygulama yapmasına fırsat verilir.\nFreze tezgâhında imalatı yapılacak olan iş parçasının üzerine kama kanalı açma işlemlerini yapar.\nKama kanalının kullanım amacını açıklar.\nKama kanalı açmada kullanılan kesicileri sınıflandırır.\nKama kanalı açmada işlem sırasını açıklar."
+        },
+        {
+          "theme": "Frezede dişli açma",
+          "hours": "24",
+          "E": "Düz Dişli Açma\nKremayer Dişli Açma",
+          "D": "Freze tezgâhında işlem sırasına dikkat ederek hesaplarına göre düz dişliyi açar.\nDüz dişli hesabının yapılması sağlanır\nDüz dişli temrinin yapılması sağlanır.\nAçılan düz dişlinin kontrolünü yapar.\nFreze tezgâhında yapılan hesaba göre kremayer dişli açar.\nKremayer dişli hesabının yapılması sağlanır\nKremayer dişli temrinin yapılması sağlanır.\nAçılan kremayer dişlinin kontrolünü yapar."
+        },
+        {
+          "theme": "Temel Taşlama işlemleri",
+          "hours": "34",
+          "E": "Zımpara Taşlarını Dengelemek ve Tezgâha Bağlama\nDüzlem yüzey Taşlama\nSilindirik Taşlama",
+          "D": "Zımpara Taşlarını Dengeleyerek Tezgâha Bağlar\nTaş dengeleme sehbasını kullanma ve balans ayarı yaptırılarak uygulama yaptırılmasına fırsat verilir.\nDüzlem yüzey taşlama işlemleri yapar.\nYüzey pürüzlülüğü ve yüzey işleme işaretleri hakkında hakkında bilgi toplaması istenir\nSilindirik Taşlama işlemleri yapar.\nDelik ve Mil geçme sistemleri hakkında bilgi toplaması istenir."
+        },
+        {
+          "theme": "Elektrik Arkı İle Dikiş Çekme",
+          "hours": "26",
+          "E": "Kaynak makinesi bağlantısı\nElektrik ark kaynağı ile ark yapımı\nYatayda düz dikiş çekme",
+          "D": "Kaynak makinesini güç kaynağına bağlar.\nElektrik ark kaynağının tarihçesi ve kullanılan kaynak yöntemlerini hakkında bilgi edinmesi istenir.\nElektrik ark kaynağında kullanılan temel ve yardımcı elemanlar açıklanır\nElektrik ark kaynak makinelerinin özellikleri belirtilir.\nElektrik ark kaynağı ile ark yapar.\nElektrik ark kaynağında kaynak arkı oluşturma için temel ve yardımcı elemanlar hazırlanır.\nElektrik ark kaynağında ark oluşturulacak parça yüzeyini temizlemesi istenir.\nElektrot çapına uygun amper ayarı seçiminin önemi açıklanır.\nYatayda düz dikiş çeker.\nElektrik ark kaynağı ile yatayda düz dikiş çekme öncesi markalama yapmanın önemi açıklanır.\nElektrik ark kaynağı ile ile yatayda düz dikiş kaynağında başlangıç ve bitiş noktalarında dikkat edilecek hususlar belirtilir."
+        },
+        {
+          "theme": "Oksi Gaz İle Dikiş Çekme",
+          "hours": "30",
+          "E": "Oksijen ve asetilen tüplerini açıp kapatma ve manometre (Regülâtör) ayarı\nAlev oluşturma ve alev ayarı\nYatayda telsiz dikiş çekme\nYatayda telli dikiş çekme",
+          "D": "Oksijen ve asetilen tüplerini açıp kapatır ve manometre (Regülâtör) ayarı yapar.\nOksijen ve asetilen tüplerini kurallara göre taşıması açıklanır\nManometrenin oksijen ve asetilen tüpüne takılmasında dikkat edilecek hususlar hatırlatılır.\nTüplerin içindeki basıncın okunması ve çalışma basıncının ayarı açıklanır.\nGaz kaçağı kontrolü yaptırılır.\nOksijen ve asetilen tüplerini kurallara göre kapatılması sağlanır.\nAlev oluşturarak alev ayarı yapar.\nTüplerin çalışma basınç ayarı yaptırılır.\nÜflecin gaz kaçak kontrolünü yapartırılır.\nÜfleç ile normal alev oluşturması sağlanarak uygulama yapmasına imkan sağlanır.\nYatayda telsiz dikiş çeker.\nYatayda telsiz dikiş çekme için gerekli olan temel ve yardımcı elemanları hazırlattırılır\nYatayda telsiz dikiş çekilecek gereci markalaması sağlanır\nYatayda telsiz dikiş çekilecek gerecin ön temizliğini yapması sağlanır.\nYatayda telsiz dikiş çekme için basınç ve normal alev ayarını yapması sağlanır.\nYatayda sağdan sola/soldan sağa telsiz düz kaynak dikişi çekmesi sağlanarak uygulama yapmasına imkân verilir.\nYatayda telli dikiş çeker.\nYatayda telli dikiş çekme için gerekli olan temel ve yardımcı elemanları hazırlaması sağlanır.\nYatayda telli dikiş çekilecek gereci markalaması sağlanır.\nYatayda telli dikiş çekilecek gerecin ön temizliğini yapması gerçekleştirilir.\nYatayda telli dikiş çekme için basınç ve normal alev ayarını yapması sağlanır.\nYatayda sağdan sola/soldan sağa telli düz kaynak dikişi çekmesi sağlanarak uygulama yapmasına fırsat verilir."
+        }
+      ],
+      "hash": "03a451139a5b061d1e9b1125a2a9bf24da0b8461fadd5d2c74ec71e959fd495b",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "Bilgisayar Destekli Tıbbi Cihaz Çizimi_DBF 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/makine.rar",
       "units": [
         {
           "theme": "İki Boyutlu Tıbbi Cihaz Çizimi",
@@ -954,15 +957,15 @@
       ],
       "hash": "af257841f501962acbf904e33ce323fd27a595ef7e25e10b983fc79cac0366c6",
       "formDate": "10.07.2025",
-      "grade": "11",
+      "grade": "10",
       "schoolType": "MTAL",
       "year": "2026-2027",
       "revision": 1
     },
     {
-      "name": "KALIP İMALATI UYGULAMALARI DBF 11",
+      "name": "KALIP İMALATI UYGULAMALARI DBF 10",
       "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf11/makine.rar",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/makine.rar",
       "units": [
         {
           "theme": "Temel Kalıp Çeşitleri",
@@ -985,15 +988,15 @@
       ],
       "hash": "31e6be4fd6b3d5562954a1cdebfe973523461c6c5a285ffae92d5ddbda0f07ee",
       "formDate": "10.07.2025",
-      "grade": "11",
+      "grade": "10",
       "schoolType": "MTAL",
       "year": "2026-2027",
       "revision": 1
     },
     {
-      "name": "Tıbbi Cihaz Üretim Terminolojisi_DBF 11",
+      "name": "Tıbbi Cihaz Üretim Terminolojisi_DBF 10",
       "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf11/makine.rar",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/makine.rar",
       "units": [
         {
           "theme": "Vücudun Temel Yapısı",
@@ -1022,15 +1025,15 @@
       ],
       "hash": "2deb9041fadb4fbfa74c16e06485ca4e0b12e1d82d0b31c806583ace16cc9cbd",
       "formDate": "10.07.2025",
-      "grade": "11",
+      "grade": "10",
       "schoolType": "MTAL",
       "year": "2026-2027",
       "revision": 1
     },
     {
-      "name": "Tıbbi Cihaz Üretiminde Metal İşlemleri_DBF 11",
+      "name": "Tıbbi Cihaz Üretiminde Metal İşlemleri_DBF 10",
       "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf11/makine.rar",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/makine.rar",
       "units": [
         {
           "theme": "Birleştirme İşlemleri",
@@ -1071,15 +1074,15 @@
       ],
       "hash": "10c46b562a476aa401b444db593448f334b04aca296eaad51e223d4f64fe7752",
       "formDate": "10.07.2025",
-      "grade": "11",
+      "grade": "10",
       "schoolType": "MTAL",
       "year": "2026-2027",
       "revision": 1
     },
     {
-      "name": "Bilgisayar Destekli Çizim DBF 11",
+      "name": "Bilgisayar Destekli Çizim DBF 10",
       "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf11/makine.rar",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/makine.rar",
       "units": [
         {
           "theme": "İki Boyutlu Çizim",
@@ -1102,15 +1105,15 @@
       ],
       "hash": "51e07cdf6b6ed8c1a545bb18ab57621fd0fde93b36d70f2c8e29cd40a443c8b4",
       "formDate": "10.07.2025",
-      "grade": "11",
+      "grade": "10",
       "schoolType": "MTAL",
       "year": "2026-2027",
       "revision": 1
     },
     {
-      "name": "Mikromekanikte_Talaşlı_İmalat_DBF 11",
+      "name": "Mikromekanikte_Talaşlı_İmalat_DBF 10",
       "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf11/makine.rar",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/makine.rar",
       "units": [
         {
           "theme": "Mikro Ölçme ve Kontrol",
@@ -1151,15 +1154,15 @@
       ],
       "hash": "3536521ec296ee1a6de6991c9646743b7855cd319d73ba4df9e5f0d57656436e",
       "formDate": "10.07.2025",
-      "grade": "11",
+      "grade": "10",
       "schoolType": "MTAL",
       "year": "2026-2027",
       "revision": 1
     },
     {
-      "name": "Temel Mikromekanik_DBF 11",
+      "name": "Temel Mikromekanik_DBF 10",
       "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf11/makine.rar",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/makine.rar",
       "units": [
         {
           "theme": "Ölçme, Kontrol ve Hesaplama",
@@ -1176,15 +1179,15 @@
       ],
       "hash": "894044e60fee581cf2f4c9ab310573ee680e18ac8213756d840fc5315a5a2396",
       "formDate": "10.07.2025",
-      "grade": "11",
+      "grade": "10",
       "schoolType": "MTAL",
       "year": "2026-2027",
       "revision": 1
     },
     {
-      "name": "Bilgisayarlı_Tezgahlarda_İmalat_(CNC)_DBF 11",
+      "name": "Bilgisayarlı_Tezgahlarda_İmalat_(CNC)_DBF 10",
       "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf11/makine.rar",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/makine.rar",
       "units": [
         {
           "theme": "CNC Tezgâhlarını Kullanma",
@@ -1213,15 +1216,15 @@
       ],
       "hash": "78639abf8a91543a7e1d1039888c16353d181a8b026f58d50d2737b481fd3287",
       "formDate": "10.07.2025",
-      "grade": "11",
+      "grade": "10",
       "schoolType": "MTAL",
       "year": "2026-2027",
       "revision": 1
     },
     {
-      "name": "Savunma_Sistemlerinde_Meslek_Resmi_DBF 11",
+      "name": "Savunma_Sistemlerinde_Meslek_Resmi_DBF 10",
       "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf11/makine.rar",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/makine.rar",
       "units": [
         {
           "theme": "İki Boyutlu Çizimler",
@@ -1268,15 +1271,15 @@
       ],
       "hash": "483b2ce5ad2f2343da9f5c1d1671b03d1c8337f9d091edc430a0b48e1879966e",
       "formDate": "10.07.2025",
-      "grade": "11",
+      "grade": "10",
       "schoolType": "MTAL",
       "year": "2026-2027",
       "revision": 1
     },
     {
-      "name": "Teknik_Resim_DBF 11",
+      "name": "Teknik_Resim_DBF 10",
       "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf11/makine.rar",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/makine.rar",
       "units": [
         {
           "theme": "Geometrik Çizimler",
@@ -1305,15 +1308,15 @@
       ],
       "hash": "b3a3c909b5f783b69aad2cca2f9d73b617f6f84ed535129d43cd5deab342f6c7",
       "formDate": "10.07.2025",
-      "grade": "11",
+      "grade": "10",
       "schoolType": "MTAL",
       "year": "2026-2027",
       "revision": 1
     },
     {
-      "name": "Temel_İmalat_İşlemleri-DBF 11",
+      "name": "Temel_İmalat_İşlemleri-DBF 10",
       "model": "classic",
-      "source": "https://meslek.meb.gov.tr/upload/dbf11/makine.rar",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/makine.rar",
       "units": [
         {
           "theme": "El İşlemleri",
@@ -1348,7 +1351,7 @@
       ],
       "hash": "cf16f124c702c8b263dd2f64e1c1679351a51905f7b17ad6d6618dcf96c7aae2",
       "formDate": "10.07.2025",
-      "grade": "11",
+      "grade": "10",
       "schoolType": "MTAL",
       "year": "2026-2027",
       "revision": 1
