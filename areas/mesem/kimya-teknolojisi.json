@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 4,
+  "version": 5,
   "area": "Kimya Teknolojisi",
   "courses": [
     {
@@ -98,7 +98,7 @@
           "hours": "96",
           "E": "1.1. Bağlayıcılar ve Reçineler – 1.1.1. Boyar Maddelerin Tarihi\n1.1. Bağlayıcılar ve Reçineler – 1.1.2. Boya Nedir?\n1.1. Bağlayıcılar ve Reçineler – 1.1.3. Boya Çeşitleri\n1.1. Bağlayıcılar ve Reçineler – 1.1.5. Bağlayıcılar (Reçineler)\n1.1. Bağlayıcılar ve Reçineler – 1.1.6. Boyada Katı Madde Miktarı Tayini (Solid Tayini)\n1.2. Pigment ve Boyar Maddeler – 1.2.1. Pigmentler\n1.2. Pigment ve Boyar Maddeler – 1.2.2. Pigmentlerin Yağ Absorbsiyonu Tayini\n1.3. Solventler (çözücüler) – 1.3.1. Solventler\n1.3. Solventler (çözücüler) – 1.3.2. Solvent Çeşitleri\n1.3. Solventler (çözücüler) – 1.3.3. Solventlerde Kırılma İndisi Tayini\n1.4. Katkı Maddeleri – 1.4.1. Boya Katkı Maddeleri\n1.5. Dolgu Maddeleri – 1.5.1. Dolgular",
           "D": "Bağlayıcıların görevini açıklar\nBağlayıcıları sınıflandırır.\nPolyester reçineleri açıklar.\nKuruyan yağları açıklar.\nAlkid reçinelerini açıklar.\nSelülozik reçineleri açıklar.\nÜretan reçineleri açıklar.\nVinil reçineleri açıklar.\nAkrilik reçineleri açıklar.\nAmino reçineleri açıklar.\nEpoksi reçineleri ve sertleştiricileri açıklar.\nDiğer organik kaplama reçinelerini açıklar.",
-          "weights": "1,1,2,2,8,2,6,1,1,6,4,4"
+          "weights": "10,10,20,40,40,20,60,10,10,60,40,30"
         },
         {
           "theme": "Boya Yardımcı Hammaddeleri",
@@ -111,14 +111,14 @@
           "hours": "24",
           "E": "2.1. Boya Ham Maddeleri Kalite Kontrolü – 2.1.1. Ham Maddelerin Kalite Kontrolü\n2.1. Boya Ham Maddeleri Kalite Kontrolü – 2.1.2. Numune Alma Usulleri\n2.1. Boya Ham Maddeleri Kalite Kontrolü – 2.1.3. Boya Ham Maddelerinin Girdi Kalite Kontrolü\n2.1. Boya Ham Maddeleri Kalite Kontrolü – 2.1.4. Pigmentlerde Renk Kontrolü / 2.1.5. Sıvı Ham Maddelerin Viskozite (Akışmazlık) Testi\n2.1. Boya Ham Maddeleri Kalite Kontrolü – 2.1.6. Yoğunluk Testi\n2.1. Boya Ham Maddeleri Kalite Kontrolü – 2.1.7. Akış Süresinin Ölçümü\n2.2. Boya Üretim Ekipmanları – 2.2.1. Boya Üretiminde Kullanılan Ekipmanlar\n2.2. Boya Üretim Ekipmanları – 2.2.2. Boya Üretim ve Dolum Sürecine Etki Eden Parametreler / 2.2.3. Dispersiyon İşlemi\n2.2. Boya Üretim Ekipmanları – 2.2.4. Üretim Basamakları\n2.2. Boya Üretim Ekipmanları – 2.2.5. Üretim Sonrası Boya Kalite Kontrol Testleri\n2.2. Boya Üretim Ekipmanları – 2.2.6. Performans Testleri\n2.2. Boya Üretim Ekipmanları – 2.2.7. Kimyasal Maddelere Karşı Direnç Testleri / 2.3. Boya Alt İlave (tamamlama) Prosesi – 2.3.1. Boya Alt İlave (Let Down) Prosesi",
           "D": "Dispersiyon kavramını açıklar.\nPigment ve dolguların dispersiyonunu açıklar.\nYüksek devirli karıştırıcıların özelliklerini açıklar.\nBoncuklu, kumlu ve toplu değirmenlerin özelliklerini açıklar.\nÜç silindirlerin özelliklerini açıklar.\nPigment ezme araçlarının özelliklerini açıklar.\nEzme inceliği testinin işlem basamaklarını açıklar.\nTeste hazırlık yapar.\nYeterli miktardaki numuneyi, grindometre üzerindeki kanalın derin yerine dökmeye özen göstererek damlatır.\nEzme taşını dik bir şekilde kaydırır.\nKısa sürede ezilme derecesini grindometreden okur.\nRaporunu hazırlar.",
-          "weights": "2,2,1,1,1,5,4,2,2,11,1,1"
+          "weights": "3,3,3,17,17,17,40,20,20,110,10,70"
         },
         {
           "theme": "Renk Eşleme İşlemi",
           "hours": "44",
           "E": "3.1. Boyada Renk – 3.1.1. Renk Algısı\n3.1. Boyada Renk – 3.1.2. Işık Kavramı / 3.1.3. Işık ve Pigment\n3.1. Boyada Renk – 3.1.4. Renk Karışımları / 3.1.5. Tamamlayıcı Renkler\n3.1. Boyada Renk – 3.1.6. Munsell (Münsel) Renk Sistemi / 3.1.7. Doğal Renk Sistemi [Natural Color System (Ncs)]\n3.1. Boyada Renk – 3.1.8. RAL Renk Sistemi / 3.1.9. Pantone Renk Sistemi\n3.1. Laboratuvar Çalışması – 3.1.10. Renk Ölçümleri / 3.1.11. Renk Ölçüm Cihazında Ölçümü Etkileyen Faktörler\n3.1. Boyada Renk Ayarı – 3.2.1. Boya Renginin Ayarlanması / 3.2.2. Fabrikada Renkli Boya Üretimi\n3.1. Boyada Renk Ayarı – 3.2.3. Perakende Satış Noktalarında Boya Renklendirme / 3.2.4. Renk Ayarında Kullanılan Ekipmanlar\n4.1. Süzme ve Dolum İşlemleri – 4.1.1. Süzme İşlemi / 4.1.2. Dolum İşlemi\n4.1. Laboratuvar Çalışması – 4.1.3. Boya Sektöründe Kullanılan Ambalaj Çeşitleri / 4.1.4. Paketleme Makineleri\n4.2. Depolama – 4.2.1. Depolama Güvenliği / 4.2.2. Boya Ham Maddeleri Gruplarına İlişkin Depolama Kuralları\n4.2. Depolama – 4.2.3. Boya Sanayisinde Kullanılan Depo Türleri / 4.2.4. Depo Uygulamalarında Barkod Sistemi",
           "D": "Renk eşleme işlemini açıklar.\nRengin oluşuma mekanizmasını açıklar.\nTayf(spektrum) renklerinin özelliklerini açıklar.\nSoğurmaya(absorbsiyon) bağlı tamamlayıcı renklerin özelliklerini açıklar.\nGirişim renklerinin özelliklerini açıklar.\nRenk kavramını tanımlar.\nMunsel renk sistemini açıklar.\nDoğal renk sistemini açıklar.\nGözle renk ölçümü işlemini açıklar.\nAletsel renk ölçümü yöntemlerini açıklar.\nRenk üzerinde ışığın etkisini açıklar.\nDoğal tayf yansıtma ve emme olayını açıklar.",
-          "weights": "2,2,2,2,3,9,1,9,7,3,4,4"
+          "weights": "10,10,10,10,30,90,10,90,70,30,40,50"
         },
         {
           "theme": "Süzme ve Ambalajlama",
@@ -143,14 +143,14 @@
           "hours": "24",
           "E": "5.1. Yaş Boya – 5.1.1. Yaş Boya Üretimi\n5.1. Yaş Boya – 5.1.2. Yaş Boya Formülasyonları\n5.1. Yaş Boya – 5.1.3. Boya Üretiminde Tehlike Yönetimi\n5.1. Yaş Boya – 5.1.4. Boya Üretiminde Atık Yönetimi\n5.2. Su Bazlı Boya Üretimi – 5.2.1. Su Bazlı Boyalar\n5.2. Su Bazlı Boya Üretimi – 5.2.2. Su Bazlı Astar Boyalar\n5.2. Su Bazlı Boya Üretimi – 5.2.3. Su Bazlı Boya Çeşitleri\n5.3. Solvent Bazlı Boya Üretimi – 5.4.2. Toz Boya Çeşitleri\n5.3. Solvent Bazlı Boya Üretimi – 5.4.3. Toz Boya Uygulama Yöntemleri\n5.3. Solvent Bazlı Boya Üretimi – 5.4.4. Toz Boya Üretim Aşaması",
           "D": "Su bazlı boyayı açıklar.\nSu bazlı boya çeşitlerini sınıflandırır.\nBoya üretim ekipmanlarını sıralar.\nSu bazlı boyada kullanılan hammaddeleri sıralar.\nSu bazlı boyada kullanılan hammaddelerin kullanım amaçlarını açıklar.\nBoya üretim ekipmanlarının ara bağlantı elemanlarını kontrol eder.\nBoya üretim ekipmanlarını üretime hazırlar.\nSolvent bazlı boyada kullanılan hammaddeleri fiziksel olarak kontrol eder.\nReçetede bulunan hammaddeleri hazırlar.\nSu bazlı boya üretim aşamalarını sıralar.",
-          "weights": "2,2,1,3,3,1,14,1,1,1"
+          "weights": "20,20,10,30,5,5,140,10,10,10"
         },
         {
           "theme": "Solvent Bazlı Boya Üretimi",
           "hours": "24",
           "E": "3.1. BOYADA RENK 96 5.3.2. Solvent Bazlı Boya Üretimi – 3.1.1. Renk Algısı 97 5.2. Laboratuvar Çalışması\n3.1. BOYADA RENK 96 5.3.2. Solvent Bazlı Boya Üretimi – 3.1.2. Işık Kavramı 97 Derecelendirme Ölçeği\n3.1. BOYADA RENK 96 5.3.2. Solvent Bazlı Boya Üretimi – 3.1.3. Işık ve Pigment 98 5.4. TOZ BOYA ÜRETİMİ\n3.1. BOYADA RENK 96 5.3.2. Solvent Bazlı Boya Üretimi – 3.1.4. Renk Karışımları 99 5.4.1. Toz Boyalar / 3.1.10. Renk Ölçümleri 104 6. GENEL SANAYİ BOYASI, SELÜLOZİK BOYASI VE OTOMOTİV BOYASI ÜRETİMİ\n3.1. BOYADA RENK 96 5.3.2. Solvent Bazlı Boya Üretimi – 3.1.11. Renk Ölçüm Cihazında Ölçümü Etkileyen Faktörler 107 6.1. SANAYİ BOYASI ÜRETİMİ\n3.3. Laboratuvar Çalışması 110 6.1.3. Bobin Boyaları – 6.1.4. Deniz ve Konteyner Boyaları\n3.3. Laboratuvar Çalışması 110 6.1.3. Bobin Boyaları – 6.1.5. İnşaat Boyaları\n6.1. Laboratuvar Çalışması – 6.1.7. Plastik Boyaları / 6.1.8. Uçak Boyaları\n6.2. Selülozik Boya Üretimi – 6.2.1. Selülozik Boyalar\n6.2. Selülozik Boya Üretimi – 6.2.2. Selülozik Tiner ile Sentetik Tiner Arasındaki Farklar\n4.1. SÜZME VE DOLUM İŞLEMLERİ 122 6.2. Laboratuvar Çalışması – 4.1.1. Süzme İşlemi 123 Derecelendirme Ölçeği\n4.1. SÜZME VE DOLUM İŞLEMLERİ 122 6.2. Laboratuvar Çalışması – 4.1.2. Dolum İşlemi 123 6.3. OTOMOTİV BOYASI ÜRETİMİ / 4.2. Laboratuvar Çalışması 128 6.3.3. Oto Boya Üretimi – 4.1.3. Boya Sektöründe Kullanılan Ambalaj Çeşitleri 130 Derecelendirme Ölçeği",
           "D": "Solvent bazlı boyayı açıklar.\nSolvent bazlı boya çeşitlerini sınıflandırır.\nBoya üretim ekipmanlarını sıralar.\nSolvent bazlı boyada kullanılan hammaddeleri sıralar.\nSolvent bazlı boyada kullanılan hammaddelerin kullanım amaçlarını açıklar.\nBoya üretim ekipmanlarının ara bağlantı elemanlarını kontrol eder.\nBoya üretim ekipmanlarını üretime hazırlar.\nSolvent bazlı boyada kullanılan hammaddeleri fiziksel olarak kontrol eder.\nReçetede bulunan hammaddeleri hazırlar.\nSolvent bazlı boya üretim aşamalarını sıralar.\nEzme inceliği testini açıklar.\nRenk pasta çeşitlerini açıklar.",
-          "weights": "2,2,1,9,2,1,5,3,3,5,2,2"
+          "weights": "20,20,10,90,20,10,50,30,25,25,20,10"
         },
         {
           "theme": "Astar Üretimi",

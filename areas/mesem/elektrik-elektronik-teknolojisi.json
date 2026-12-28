@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 4,
+  "version": 5,
   "area": "Elektrik-Elektronik Teknolojisi",
   "courses": [
     {
@@ -126,91 +126,91 @@
           "hours": "16",
           "E": "1.1. Asenkron Motorların Yapısı ve Etiketleri\n1.2. Asenkron Motor Klemens Bağlantıları\n1.1. Uygulama ASENKRON MOTOR KATALOĞU\n1.2. Uygulama ASENKRON MOTORUN ETİKETİ\n1.3. Uygulama ASENKRON MOTOR SEÇİMİ\n1.3. Kontaktör Seçimi ve Bağlantıları\n1.4. Aşırı Akım Rölesi Bağlantıları\n1.5. Zaman Rölesi Bağlantıları\n1.6. Koruma Röleleri Bağlantıları\n1.7. Paket (pako) Şalterlerin Bağlantıları\n1.4. Uygulama KUMANDA VE GÜÇ DEVRESİ ELEMANLARININ SEÇİMİ\n1.5. Uygulama KUMANDA DEVRE ELEMANLARININ MONTAJI",
           "D": "Asenkron motorun tanımı açıklar.\nAsenkron motorun kullanım alanlarını açıklar.\nAsenkron motorların yapısını açıklar.\nAsenkron motorların çeşitlerini açıklar.\nAsenkron motorların çalışma prensibini açıklar.\nAsenkron motorların teknik özelliklerini sıralar.\nAsenkron motorların etiket bilgilerini açıklar.\nAsenkron motorların bağlantı şekillerini açıklar.\nAsenkron motor kataloglarının kullanımını açıklar.\nAsenkron motor kataloglarını kullanır.\nAsenkron motor seçimini yapar.\nKumanda elemanlarının çeşitlerini açıklar.",
-          "weights": "5,2,2,2,2,4,1,1,6,5,2,2"
+          "weights": "50,20,20,20,20,40,10,10,60,50,20,20"
         },
         {
           "theme": "Asenkron Motor Kumanda Teknikleri",
           "hours": "24",
           "E": "2.1. Kumanda Devre Elemanları\n2.1. Uygulama BUTONLARIN SERİ VE PARALEL BAĞLANTISI\n2.2. Kumanda ve Güç Devre Sembolleri Çizimi\n2.2. Uygulama KUMANDA DEVRE ELEMANLARININ SEMBOLLERİ\n2.3. Kumanda ve Güç Devreleri Çizimi\n2.4. Kumanda ve Güç Devreleri\n2.3. Uygulama KESİK ÇALIŞMA DEVRESİ\n2.4. Uygulama SÜREKLİ ÇALIŞMA DEVRESİ\n2.5. Uygulama İKİ KUMANDA MERKEZLİ SÜREKLİ ÇALIŞMA DEVRESİ\n2.6. Uygulama ELEKTRİKSEL KİLİTLEMELİ DEVİR YÖNÜ DEĞİŞTİRME DEVRESİ\n2.7. Uygulama BUTONSAL KİLİTLEMELİ DEVİR YÖNÜ DEĞİŞTİRME DEVRESİ\n2.8. Uygulama SINIR ANAHTARI İLE DEVİR YÖNÜ DEĞİŞTİRME DEVRESİ / 2.9. Uygulama ZAMAN AYARLI ÇALIŞMA DEVRESİ",
           "D": "Güç ve kumanda devresini açıklar.\nGüç ve kumanda devrelerinde kullanılacak sembolleri açıklar.\nKumanda devrelerinin çizimini açıklar.\nGüç devrelerinin çizimini açıklar.\nDeğişik kumanda şekilleri için kumanda ve güç devresi çizimlerini açıklar.\nÇizim araç gereçlerini kullanır.\nGüç ve kumanda devresi elemanlarının sembollerini seçer.\nGüç ve kumanda devre şemalarını çizer.\nKumanda devresi kurulumunda dikkat edilecek hususları sıralar.\nGüç devresi kurulumunda dikkat edilecek hususları açıklar.\nAsenkron motorun bir yönde sürekli çalıştırılması uygulama aşamalarını açıklar.\nAsenkron motorun birden çok merkezden çalıştırılması uygulama aşamalarını açıklar.",
-          "weights": "4,2,3,2,1,1,3,3,3,3,3,3"
+          "weights": "40,20,30,20,10,10,30,30,30,30,30,60"
         },
         {
           "theme": "Asenkron Motorlara Yol Verme",
           "hours": "44",
           "E": "3.1. Asenkron Motorların Kalkınması ve Etkileri\n3.2. Asenkron Motorlara Yol Verme Yöntemleri\n3.3. Ac Motor Sürücüleri ile Devir Ayarı\n3.4. Çift Devirli Asenkron (dahlender) Motorlara Yol Verme Yöntemleri\n3.1. Uygulama DİREKT YOL VERME\n3.2. Uygulama DAHLENDER MOTORLARA YOL VERME\n3.3. Uygulama YILDIZ ÜÇGEN YOL VERME\n3.4. Uygulama DİRENÇLE YOL VERME\n3.5. Uygulama OTO TRAFOSUYLA YOL VERME\n3.6. Uygulama SÜRÜCÜYLE MOTORLARA YOL VERME\n3.7. Uygulama SOFT STARTER İLE YOL VERME",
           "D": "Asenkron motorların devir sayısını değiştirme yöntemlerini açıklar.\nÇift devirli asenkron motorun tanımını açıklar.\nÇift devirli asenkron motorun kullanım alanlarını açıklar.\nÇift devirli asenkron motorun çalışma prensibini açıklar.\nÇift devirli asenkron motorun bağlantı şekillerini açıklar.\nÇift devirli asenkron motorun çalıştırılması uygulama aşamalarını açıklar.\nÇift devirli asenkron motor kumanda elemanlarını seçer.\nÇift devirli asenkron motorun kumanda ve güç devresini kurar.\nFrekans ile asenkron motorun devir sayısı değişimini açıklar.\nİnvertör tanımını açıklar.\nİnvertör yapısını açıklar.",
-          "weights": "1,4,4,3,3,3,3,3,3,3,3"
+          "weights": "10,40,40,30,30,30,30,30,30,30,30"
         },
         {
           "theme": "Kollektörsüz Motorun Elektrik ve Mekanik Bakımı",
           "hours": "15",
           "E": "5.1. Kolektörsüz Motorun Elektriki Arızaları\n5.1. Uygulama KOLEKTÖRSÜZ MOTORUN ELEKTRİK ARIZALARI\n5.2. Arızalı Kondansatörlerin Değiştirilmesi\n5.2. Uygulama ARIZALI KONDANSATÖRLERİN DEĞİŞTİRİLMESİ\n5.3. Arızalı Merkezkaç Anahtar Grubunun Değiştirilmesi\n5.3. Uygulama ARIZALI MERKEZKAÇ ANAHTAR GRUBUNUN DEĞİŞTİRİLMESİ\n5.4. Rotor Kontrolü\n5.4. Uygulama ROTOR KONTROLÜ\n5.5. Motor Tipi Tespiti\n5.5. Uygulama MOTOR TİPİ",
           "D": "Bir fazlı asenkron motorların çeşitlerini sıralar.\nBir fazlı yardımcı sargılı asenkron motorların çalışmasını açıklar.\nBir fazlı yardımcı sargılı asenkron motorların çeşitlerini sıralar.\nBir fazlı asenkron motorlarda çıkabilecek arızaları sıralar.\nBir fazlı asenkron motor arızalarının çözüm tekniklerini açıklar.\nArızalı sargının arızasını giderir.\nBir fazlı motorlarda kullanılan kondansatörlerin yapısını açıklar.\nBir fazlı kondansatörlü yardımcı sargılı asenkron motorun çalışmasını açıklar.\nBir fazlı kondansatörlü asenkron motor çeşitlerini sıralar.\nKondansatörle çalışırken dikkat edilmesi gerekenler hususları sıralar.",
-          "weights": "5,2,2,2,2,2,2,2,1,1"
+          "weights": "50,20,20,20,20,20,20,20,10,20"
         },
         {
           "theme": "Kollektörsüz Motor Montajı",
           "hours": "15",
           "E": "6.1. Bobin Bağlantıları\n6.1. Uygulama BOBİN BAĞLANTILARI\n6.2. Motor İzolasyonu\n6.2. Uygulama MOTOR İZOLASYONU\n6.3. Motor Testi\n6.3. Uygulama MOTOR TESTİ\n6.4. Motor Montajı\n6.4. Uygulama MOTOR MONTAJ\n6.5. Motorun Son Kontrolleri\n6.5. Uygulama MOTORUN SON KONTROLLERİ\n6.6. Motor Karteksi Hazırlama\n6.6. Uygulama MOTOR KARTEKSİ HAZIRLAMA",
           "D": "Sarım şemasına göre bobin grup bağlantı uçlarının tespitini açıklar.\nUçların bağlantı ve yalıtım tekniğini açıklar.\nSarım şemasından bobin giriş çıkış uçlarının tespitini açıklar.\nMotor klemens kutusu montajını açıklar.\nBobin giriş çıkış uçlarının makaronlanarak klemense bağlantılarını açıklar.\nBobin grup bağlantılarını yapar.\nBobin giriş çıkış uçlarının klemens bağlantılarını yapar.\nTreti açıklar.\nTretleme işlemini açıklar.\nİzolasyonun önemini açıklar.\nİzolasyon verniğini açıklar.\nİzolasyon verniği özelliklerini açıklar.",
-          "weights": "2,2,5,2,1,2,1,2,2,2,4,4"
+          "weights": "20,20,50,20,10,20,10,20,20,20,40,30"
         },
         {
           "theme": "El Tipi Sarım",
           "hours": "25",
           "E": "7.1. El Tipi Stator Sargı Sökümü\n7.1. Uygulama EL TİPİ STATOR SARGISINI SÖKÜLMESİ\n7.2. El Tipi Stator Sarımı\n7.2. Uygulama EL TİPİ SARIM ŞEMASININ ÇİZİMİ\n7.3. Uygulama STATORUN EL TİPİ SARIM TEKNİĞİNE UYGUN OLARAK SARILMASI",
           "D": "Sargısı sökülecek statorun sargılarındaki verniği yumuşatma yöntemlerini sıralar.\nSipir sayısı belirlenirken dikkat edilecek hususları sıralar.\nSargı ölçüsü almanın önemini açıklar.\nEl tipi sarımda kullanılacak bobinin spir sayısını tespit eder.\nEl tipi sarım hesabı formüllerini açıklar.",
-          "weights": "2,2,10,4,4"
+          "weights": "20,20,100,40,20"
         },
         {
           "theme": "Yarım Kalıp Sarım",
           "hours": "25",
           "E": "8.1. Yarım Kalıp Stator Sargı Sökümü\n8.1. Uygulama YARIM KALIP SARILMIŞ STATOR SARGISININ SÖKÜLMESİ\n8.2. Yarım Kalıp Stator Sarımı\n8.2. Uygulama YARIM KALIP SARIM ŞEMASININ ÇİZİMİ\n8.3. Uygulama STATORUN YARIM KALIP SARIM TEKNİĞİNE UYGUN OLARAK SARILMASI",
           "D": "Toplu ve dağıtılmış yarım kalıp sarımların özelliklerini açıklar.\nİletken çapını tespit ederken dikkat edilecek hususları sıralar.\nYarım kalıp bir statorun yanan sargılarını söküp temizliğini yaparak sarıma hazır hale getirir.\nYarım kalıp sarım hesabı formüllerini açıklar.\nİki kutuplu yarım kalıp sarımın özelliklerini sıralar.",
-          "weights": "2,2,6,4,4"
+          "weights": "20,20,60,40,20"
         },
         {
           "theme": "Tam Kalıp Sarım",
           "hours": "25",
           "E": "9.1. Tam Kalıp Stator Sargı Sökümü\n9.1. Uygulama TAM KALIP SARILMIŞ STATOR SARGISININ SÖKÜLMESİ\n9.2. Tam Kalıp Stator Sarımı\n9.2. Uygulama TAM KALIP SARIM ŞEMASININ ÇİZİMİ\n9.3. Uygulama STATORUN TAM KALIP SARIM TEKNİĞİNE UYGUN OLARAK SARILMASI",
           "D": "Tam kalıp sarımın statora yerleşme özellikleri sıralar.\nTam kalıp sarımı sökerken dikkat edeceği hususları sıralar.\nTam kalıp sarımda kullanılacak bobinin tel çapını tespit eder.\nTam kalıp sarım şeması çizim tekniği açıklar.\nDört ve daha fazla kutuplu tam kalıp sarımın özelliklerini sıralar.",
-          "weights": "1,2,13,4,4"
+          "weights": "10,20,130,40,20"
         },
         {
           "theme": "Özel Sarımlar",
           "hours": "56",
           "E": "10.1. Kısa Adımlı Stator Sarımı\n10.2. Kademeli Yarım Kalıp Stator Sarımı\n10.3. Dahlender Sarımı\n10.1. Uygulama KISA ADIMLI STATOR SARIMI\n10.2. Uygulama KADEMELİ YARIM KALIP SARIM\n10.3. Uygulama DAHLENDER SARIM",
           "D": "Kısa adımlı sarım hesabı formüllerini açıklar.\nKısa adımlı sarım için stator adım ölçüsüne göre bobin kalıplarının ayarlanmasını açıklar.\nKısa adımlı sarım için bobinleri şemaya göre statora yerleştirilmesini açıklar.\nKısa adımlı sarım hesaplarını yapar.\nKısa adımlı sarım bobin guruplarını sarar.\nKısa adımlı sarılan motoru çalıştırır.",
-          "weights": "4,3,4,3,3,3"
+          "weights": "40,30,40,30,30,30"
         },
         {
           "theme": "Bir Fazlı Motor Sarımı",
           "hours": "57",
           "E": "11.1. Bir Fazlı Yardımcı Sargılı Motor Sarımı\n11.2. Gölge Kutuplu Motor Sarımı\n11.3. Relüktans Motor Sarımı\n11.1. Uygulama BİR FAZLI YARDIMCI SARGILI MOTOR SARIMI\n11.2. Uygulama GÖLGE KUTUPLU MOTOR SARIMI\n11.3. Uygulama RELÜKTANS MOTOR SARIMI",
           "D": "Bir fazlı yardımcı sargılı motor sarım hesabı formüllerini açıklar.\nBir fazlı yardımcı sargılı motor sarımı için stator adım ölçüsüne göre bobin kalıplarının ayarlanmasını açıklar.\nBir fazlı yardımcı sargılı motor sarımı için bobinleri şemaya göre statora yerleştirilmesini açıklar.\nBir fazlı yardımcı sargılı motor sarım hesaplarını yapar.\nBir fazlı yardımcı sargılı motor bobin guruplarını sarar.\nBir fazlı yardımcı sargılı sarılan motoru çalıştırır.",
-          "weights": "4,1,1,2,2,2"
+          "weights": "40,10,10,20,20,20"
         },
         {
           "theme": "Alternatör Sarımı",
           "hours": "22",
           "E": "12.1. Alternatör Stator Sarımı Öncesi Hazırlıklar\n12.2. Alternatör Stator Sarımı\n12.1. Uygulama ALTERNATÖR SARIMI",
           "D": "Alternatörün çalışmasını açıklar.\nAlternatörün sargılarının kontrolünü yapar.\nAlternatör sarım şeması çizim tekniklerini açıklar.",
-          "weights": "2,4,4"
+          "weights": "20,40,20"
         },
         {
           "theme": "Step-Servo Motorlar",
           "hours": "18",
           "E": "13.1. Step Motor Sürücü Bağlantıları\n13.1. Uygulama STEP MOTOR İLE SÜRÜCÜ BAĞLANTILARININ YAPILMASI\n13.2. Servo Motor Sürücü Bağlantıları\n13.2. Uygulama SERVO MOTOR İLE SÜRÜCÜ BAĞLANTILARININ YAPILMASI",
           "D": "Step motor sürüm tekniklerini açıklar.\nStep motor yarım adım sürücü bağlantı yöntemlerini sıralar.\nStep motor tam adım sürücü bağlantılarını yapar.\nServo motor bağlantı uçlarını sıralar.",
-          "weights": "9,2,5,5"
+          "weights": "90,20,50,20"
         },
         {
           "theme": "Servo Motorun Mekanik Bakımı",
           "hours": "18",
           "E": "14.1. Servo Motorun Sökülmesi\n14.1. Uygulama SERVO MOTORUN SÖKÜLMESİ\n14.2. Servo Motorun Bakım ve Onarımı\n14.2. Uygulama ARIZALI RULMANIN DEĞİŞİMİ\n14.3. Uygulama SERVO MOTORUN BAKIMI",
           "D": "Servo motorun parçalarını sıralar.\nServo motor parçalarının söküm sırasını açıklar.\nServo motor bağlantı elemanlarını işlem sırasına göre söker.\nServo motor arızalarını açıklar.\nServo motorun bakımını yapar.",
-          "weights": "3,2,2,2,2"
+          "weights": "30,20,20,20,30"
         }
       ],
       "hash": "f15b07dc6927b2ab5feb383f32c9df534224af3ba465a74b3ad7712a5e7811a7",
@@ -643,7 +643,7 @@
           "hours": "14",
           "E": "1.1. Yapımcı – 1.1.1. Yaratıcılık\n1.1. Yapımcı – 1.1.2. Liderlik\n1.1. Yapımcı – 1.1.3. İdarecilik ve İşletmecilik\n1.2. Yapım Elemanları – 1.2.1. Yazar\n1.2. Yapım Elemanları – 1.2.2. Yönetmen\n1.3. Televizyon İletişimi – 1.3.1. Amaç / 1.3.2. Kaynak\n1.3. Televizyon İletişimi – 1.3.3. Mesaj\n1.3. Televizyon İletişimi – 1.3.4. Kanal\n1.3. Televizyon İletişimi – 1.3.7. Geri Besleme\n1.4. Program Yapım Aşamaları – 1.4.1. Yapım Öncesi Planlama\n1.4. Program Yapım Aşamaları – 1.4.2. Teknik ve Mekânsal Hazırlık\n1.4. Program Yapım Aşamaları – 1.4.3. Yapım Aşaması / 1.4.4. Yapım Sonrası Çalışmalar",
           "D": "Televizyon yayın prensiplerini açıklar.\nKablolu televizyonu açıklar.\nKapalı devre televizyon sistemini açıklar.\nTelevizyon görüntü elemanlarını açıklar.\nTarama ve senkronizasyonu açıklar.\nÜç renk kamera sistemlerini açıklar.\nTeleteks sistemini açıklar.\nTV'nin blok yapısını açıklar.\nTelevizyon alıcısı katlarını çizer.\nTelevizyon alıcı katlarının fiziksel kontrolünü yapar.\nTelevizyon alıcı katlarının elektriksel kontrolünü yapar.\nHarici bağlantı noktalarını sayar.",
-          "weights": "2,2,3,1,4,4,1,1,2,4,2,2"
+          "weights": "10,10,10,10,40,5,5,10,20,40,20,30"
         },
         {
           "theme": "Besleme Katı",
@@ -1090,70 +1090,70 @@
           "hours": "36",
           "E": "1.1. Doğru Akım (dc) Motor Bağlantıları – 1.1.1. DC Motorun Çalışma Prensibi\n1.1. Doğru Akım (dc) Motor Bağlantıları – 1.1.2. DC Motorun Yapısı\n1.1. Doğru Akım (dc) Motor Bağlantıları – 1.1.3. DC Motorlara Yol Verme Elemanları\n1.1. Doğru Akım (dc) Motor Bağlantıları – 1.1.4. DC Motor Çeşitleri ve Bağlantıları",
           "D": "Doğru akım motor çeşitlerini sıralar.\nBağlantı yaparken kullanılan araç gereçleri listeler.\nKullanılacak araç gereçleri hazırlar.\nDoğru akım motorlarında devir yönü değişimini açıklar.",
-          "weights": "1,2,1,1"
+          "weights": "10,20,10,20"
         },
         {
           "theme": "Elektrik Makinelerinde Mekanik Arıza Tespiti",
           "hours": "6",
           "E": "2.1. Dc Motorlarda Mekanik Arıza Tespiti – 2.1.1. DC Motor Parçalarının Görevleri\n2.1. Dc Motorlarda Mekanik Arıza Tespiti – 2.1.2. DC Motorun Mekanik Kısımlarında Oluşabilecek Arızalar\n2.1. Dc Motorlarda Mekanik Arıza Tespiti – 2.1.3. DC Motorun Mekanik Arızaları ve Çözüm Yöntemleri\n2.2. Rulmanların Kontrolü – 2.2.1. Rulmanın Yapısı ve İşlevi\n2.2. Rulmanların Kontrolü – 2.2.2. Rulman Arızaları ve Belirtileri",
           "D": "Doğru akım motor parçalarının görevlerini açıklar.\nDC Motorun mekanik kısımlarında oluşabilecek arızaları listeler.\nDC Motorun mekanik kısımlarında meydana gelecek arızaların çözüm yöntemlerini açıklar.\nRulmanın işlevini açıklar.\nArızalı bir rulmanın belirtilerini açıklar.",
-          "weights": "4,4,1,1,1"
+          "weights": "40,40,10,10,10"
         },
         {
           "theme": "Mekanik Kısımların Bakımı",
           "hours": "7",
           "E": "3.1. Dc Motorların Temizliği – 3.1.1. DC Motorlarda Temizlik ve Önemi\n3.1. Dc Motorların Temizliği – 3.1.2. DC Motorların Temizliğinde Kullanılan Araç Gereçler\n3.1. Dc Motorların Temizliği – 3.1.3. DC Motor Temizleme Aşamaları\n3.2. Dc Motor Klemens Terminal Blokunu Değiştirme – 3.2.1. DC Motor Klemens Bağlantı Şekilleri\n3.2. Dc Motor Klemens Terminal Blokunu Değiştirme – 3.2.2. DC Motor Klemens Terminal Blokunun Sökülmesi\n3.2. Dc Motor Klemens Terminal Blokunu Değiştirme – 3.2.3. DC Motor Klemens Terminal Blokunun Değişimi",
           "D": "DC motor temizliğinin önemini açıklar.\nDC motor temizleme aşamalarını sıralar.\nDC motor üzerindeki yağ, toz temizliği yapar.\nDC Motor klemens söküm tekniğini sıralar.\nDC motor klemens bağlantı uçlarını söker.\nDC motor klemens bağlantısını yapar.",
-          "weights": "1,1,3,1,1,1"
+          "weights": "10,10,30,10,10,10"
         },
         {
           "theme": "Elektrik Makinelerinde Mekanik Parça Onarımı",
           "hours": "7",
           "E": "4.1. Arızalı Motor Kapağı Değiştirme – 4.1.1. DC Motorların Sökülmesinde Kullanılan Araç ve Gereçler\n4.1. Arızalı Motor Kapağı Değiştirme – 4.1.2. DC Motorun Söküm Aşamaları\n4.2. Rulman Değiştirme – 4.2.1. Rulman Çeşitleri\n4.2. Rulman Değiştirme – 4.2.2. Rulman Kodlama Sistemi ve Rulman Ölçüleri\n4.2. Rulman Değiştirme – 4.2.3. Rulman Sökme ve Takma İşlemi",
           "D": "Motorlarının sökülmesinde kullanılacak gereçleri sıralar.\nArızalı motorun kapaklarını söker.\nRulman ölçülerini açıklar.\nÖlçülerine uygun rulmanı tespit eder.\nBalans ve önemini açıklar.",
-          "weights": "1,2,2,3,3"
+          "weights": "10,20,20,30,10"
         },
         {
           "theme": "Kolektörlü Motor Elektriki Arıza Tespiti",
           "hours": "13",
           "E": "5.1. Kolektör Fırça Değişimi – 5.1.1. Motor Fırçasının Yapısı ve Çeşitleri\n5.1. Kolektör Fırça Değişimi – 5.1.2. Fırça Ekipmanları ve Görevleri\n5.1. Kolektör Fırça Değişimi – 5.1.3. Fırçaların Değiştirilmesi ve Dikkat Edilecek Hususlar / 5.2. Kolektör Bakım ve Onarımı – 5.2.1. Kolektörün Yapısı ve Kolektör Dilimleri Arasındaki Yalıtımın Önemi\n5.2. Kolektör Bakım ve Onarımı – 5.2.2. Kolektörlü Motorun Bakım Aşamaları ve Arıza Tespit Yöntemleri\n5.2. Kolektör Bakım ve Onarımı – 5.2.3. Arızalı Kolektörün Sökülerek Değiştirilmesi\n5.2. Kolektör Bakım ve Onarımı – 5.2.4. Kolektör Lehimleme Yöntemleri / 5.3. Endüktör Bakım ve Onarımı – 5.3.1. Endüktörde Arıza Kontrolü ve Arıza Giderme Yöntemleri\n5.3. Endüktör Bakım ve Onarımı – 5.3.2. Endüktör Sargılarında Kısa Devre ve Kopukluk Arızasının Tespiti\n5.3. Endüktör Bakım ve Onarımı – 5.3.3. Endüktör Sargılarında Kısa Devre ve Kopukluk Arızasının Onarımı\n5.3. Endüktör Bakım ve Onarımı – 5.3.4. Endüktörde Gövdeye Kaçak Arızasının Tespiti ve Arızanın Onarımı / 5.4. Endüvi Bakım ve Onarımı – 5.4.1. Growler Cihazının Kullanımı\n5.4. Endüvi Bakım ve Onarımı – 5.4.2. Endüvi Sargılarında Kopukluk Arızasının Tespiti ve Onarımı\n5.4. Endüvi Bakım ve Onarımı – 5.4.3. Endüvi Sargılarında Kısa Devre Arızasının Tespiti ve Onarımı\n5.4. Endüvi Bakım ve Onarımı – 5.4.4. Endüvide Gövdeye Kaçak Arızasının Tespiti ve Onarımı / 5.4.5. Endüvide Yalıtımın Önemi ve Endüvi Arızalarını Giderme Yöntemleri",
           "D": "Fırçayı açıklar.\nFırça çeşitlerini sıralar.\nFırça ekipmanlarının görevlerini sıralar.\nFırça sökümünde dikkat edilecek hususları sıralar.\nFırça montajında dikkat edilecek hususları sıralar.\nFırçayı söker.\nYeni fırçayı takar.\nKolektörü açıklar.\nKolektör dilimleri arası yalıtımın önemini açıklar.\nKolektörlü motor bakım aşamalarını sıralar.\nKolektörlü motorların arızalarını tespit yöntemlerini açıklar.\nÇektirme kullanımını açıklar.",
-          "weights": "2,1,2,2,1,2,2,1,2,1,1,1"
+          "weights": "5,5,20,20,10,20,5,5,20,10,5,5"
         },
         {
           "theme": "Endüktör Onarımı",
           "hours": "24",
           "E": "6.1. Arızalı Endüktörün Sökülmesi – 6.1.1. Endüktörün Sökülmesi ve Dikkat Edilecek Hususlar\n6.2. Endüktör Sargısı Sarımı – 6.2.1. Endüktör Onarımı İçin Karteks Hazırlama\n6.2. Endüktör Sargısı Sarımı – 6.2.2. Endüktör Sargısı Sarımında Kullanılan Malzemeler\n6.2. Endüktör Sargısı Sarımı – 6.2.3. Endüktör Sargısının Sarılması\n6.2. Endüktör Sargısı Sarımı – 6.2.4. Endüktör Sargılarının Manyetizmaya Uygun Yerleştirilmesi",
           "D": "Endüktör sökme işleminde dikkat edilecek hususları açıklar.\nEndüktör sargılarını sökmeden önce hangi değerleri kartekse kaydedeceğini sıralar.\nEndüktör karteksi oluşturur.\nEndüktör sarım yöntemlerini açıklar.\nSarım malzemelerini hazırlar.",
-          "weights": "5,4,2,2,2"
+          "weights": "50,40,20,20,10"
         },
         {
           "theme": "Endüvi Sarımı",
           "hours": "49",
           "E": "7.1. Endüvi Sargısının Sökümü – 7.1.1. Endüvi Sökülmeden Önce Kaydedilecek Değerlerin Belirlenmesi\n7.1. Endüvi Sargısının Sökümü – 7.1.2. Endüvi Sargılarının Sökülmesi ve Sipir Sayısının Tespiti\n7.1. Endüvi Sargısının Sökümü – 7.1.3. İletken Çapının Ölçülmesi ve Sökülen Endüvinin Temizlenmesi\n7.2. Endüviyi Sarıma Hazırlama – 7.2.1. Endüvinin Yalıtılması\n7.2. Endüviyi Sarıma Hazırlama – 7.2.2. Endüvi Sarım Malzemelerinin Hazırlanması\n7.3. Basit Paralel Endüvi Sarımı – 7.3.1. Basit Paralel Endüvi Sarımında Kullanılan Değerler ve Formüller\n7.3. Basit Paralel Endüvi Sarımı – 7.3.2. Basit Paralel Endüvi Sarım Hesabı\n7.3. Basit Paralel Endüvi Sarımı – 7.3.3. Basit Paralel Endüvi Sarım Şeması\n7.3. Basit Paralel Endüvi Sarımı – 7.3.4. Basit Paralel Endüvi Sarımının Yapılması\n7.4. Çoklu Paralel Endüvi Sarımı – 7.4.1. Çoklu Paralel Endüvi Sarımında Kullanılan Değerler ve Formüller\n7.4. Çoklu Paralel Endüvi Sarımı – 7.4.2. Çoklu Paralel Endüvi Sarım Hesabı\n7.4. Çoklu Paralel Endüvi Sarımı – 7.4.3. Çoklu Paralel Endüvi Sarım Şeması / 7.4.4. Çoklu Paralel Endüvi Sarımının Yapılması",
           "D": "Endüvi sargılarını sökmeden önce hangi değerleri kartekse kaydedeceğini sıralar.\nEndüvi sökme işlemlerini açıklar.\nSökülen endüvinin temizlenme işlemini açıklar.\nEndüvi karteksi hazırlar.\nEndüvi sargılarını söker.\nEndüviyi temizler.\nEndüvide yalıtımını açıklar.\nPresbantın kullanılma amacını açıklar.\nPresbantın çeşitlerini sıralar.\nPresbant kesme ve yerleştirme işlemlerini açıklar.\nPresbant hazırlama yöntemini açıklar.\nMakaronu açıklar.",
-          "weights": "4,1,3,1,5,1,1,11,4,1,1,1"
+          "weights": "40,10,30,10,50,10,10,110,40,10,5,5"
         },
         {
           "theme": "Kolektörlü Bir Fazlı Motor Sarımı",
           "hours": "21",
           "E": "8.1. Kolektörlü Bir Fazlı Motor Endüvi Sargılarının Sökümü – 8.1.1. Üniversal Motor\n8.1. Kolektörlü Bir Fazlı Motor Endüvi Sargılarının Sökümü – 8.1.2. Üniversal Motorun Arızalı Endüktör ve Endüvi Sargılarının Sökülmesi\n8.2. Kolektörlü Bir Fazlı Motor Endüvisinin Sarıma Hazırlanması – 8.2.1. Üniversal Motor Endüktör ve Endüvisinin Yalıtılması\n8.3. Kolektörlü Bir Fazlı Motor Endüvi Bobinlerinin Sarımı – 8.3.1. Üniversal Motorun Endüvi Sarım Şeması\n8.3. Kolektörlü Bir Fazlı Motor Endüvi Bobinlerinin Sarımı – 8.3.2. Üniversal Motor Endüvi Sarımının Yapılması\n8.3. Kolektörlü Bir Fazlı Motor Endüvi Bobinlerinin Sarımı – 8.3.3. Üniversal Motor Endüktör Sarımının Yapılması",
           "D": "Kolektörlü bir fazlı motorları açıklar.\nMotor karteksi hazırlanmasını açıklar.\nSökümü yapılan motorun sarım öncesi temizleme işlemini açıklar.\nKolektörlü bir fazlı motor sargılarını söker.\nKolektörlü bir fazlı motor endüvi yalıtımını açıklar.\nKolektörlü bir fazlı motor kavela hazırlama yöntemini açıklar.",
-          "weights": "3,2,3,2,2,2"
+          "weights": "30,20,30,20,20,10"
         },
         {
           "theme": "Endüvi İzolasyonu",
           "hours": "9",
           "E": "9.1. Endüvi Sarımı Sonrası Kontrolleri – 9.1.1. Kontrol İşlemlerinde Kullanılacak Cihaz ve Ölçü Aletleri\n9.1. Endüvi Sarımı Sonrası Kontrolleri – 9.1.2. Gövdeye Kaçak Kontrolü\n9.1. Endüvi Sarımı Sonrası Kontrolleri – 9.1.3. Kopukluk Kontrolü\n9.1. Endüvi Sarımı Sonrası Kontrolleri – 9.1.4. Kısa Devre Kontrolü\n9.1. Endüvi Sarımı Sonrası Kontrolleri – 9.1.5. Ters Bobin Bağlantı Kontrolü\n9.3. Endüvi Bobinlerinin Verniklenmesi – 9.3.1. Verniklemeye Başlamadan Önce Yapılması Gerekenler\n9.3. Endüvi Bobinlerinin Verniklenmesi – 9.3.2. Vernikleme ve Kurutma İşlemi\n9.3. Endüvi Bobinlerinin Verniklenmesi – 9.3.3. Vernikleme Sonrası İşlemler",
           "D": "Endüvi sarım sonrası kontrol yöntemlerini sıralar.\nGrovler cihazı ile endüvi sarım hatalarının tespitini açıklar.\nGrovler cihazı ile endüvi kontrolü yapar.\nÖlçü aleti ile endüvi gövdeye kaçak ve kısa devre son kontrollerini yapar.\nBandaj malzemelerini açıklar.\nEndüvi bandajlama yöntemlerini açıklar.\nEndüvi sargı bandajını yapar.\nİzolasyon verniği özelliklerini açıklar.",
-          "weights": "2,1,2,2,6,1,1,1"
+          "weights": "20,10,20,30,30,10,5,5"
         },
         {
           "theme": "Kolektörlü Motor Montajı",
           "hours": "8",
           "E": "10.1. Kolektörlü Motorların Montajı – 10.1.1. Montaj Sırasında Kullanılacak Araç Gereçler\n10.1. Kolektörlü Motorların Montajı – 10.1.2. Kolektörlü Motorların Montajı Sırasında Dikkat Edilecek Hususlar\n10.1. Kolektörlü Motorların Montajı – 10.1.3. Kolektörlü Motor Montaj Teknikleri\n10.2. Motorların Nihai Testleri – 10.2.1. Kolektörlü Motor Etiket Bilgileri\n10.2. Motorların Nihai Testleri – 10.2.2. Enerji Altında Çalışmada İş Sağlığı ve Güvenliği Kuralları\n10.2. Motorların Nihai Testleri – 10.2.3. Kolektörlü Motorların Çalıştırılması Esnasında Yapılacak Ölçümler",
           "D": "Kolektörlü motorların montajı sırasında dikkat edilecek hususları sıralar.\nKolektörlü motor montajını malzemelerini hazırlar.\nKolektörlü motor etiket bilgilerini açıklar.\nKolektörlü motorun çalıştırılması aşamasında yapılacak ölçümleri sıralar.\nÖlçüm sonuçları ile Motor etiket değerlerini karşılaştırma işlemini açıklar.\nDevir ölçümünü yapar.",
-          "weights": "2,3,3,3,1,1"
+          "weights": "15,15,30,5,5,10"
         }
       ],
       "hash": "fe550151b0a0f734e28cc50385298fee42481e83a8936e2fd50a173ea7c8a3a7",
@@ -2054,7 +2054,7 @@
           "hours": "36",
           "E": "2.1. Üç Boyutlu Yazıcıların Yazılımları – 2.1.1. Üç Boyutlu Yazıcı Yazılımının Kurulumu\n2.1. Üç Boyutlu Yazıcıların Yazılımları – 2.1.2. Üç Boyutlu Yazıcı Yazılımı Kullanımı – 2.1.2.1. Üç Boyutlu Yazıcı Yazılımı Arayüz Ekranı\n2.1. Üç Boyutlu Yazıcıların Yazılımları – 2.1.2. Üç Boyutlu Yazıcı Yazılımı Kullanımı – 2.1.2.2. Üç Boyutlu Yazıcı Yazılımı Menüleri\n2.1. Üç Boyutlu Yazıcıların Yazılımları – 2.1.2. Üç Boyutlu Yazıcı Yazılımı Kullanımı – 2.1.2.3. Üç Boyutlu Yazıcı Yazılımı Yazıcı Ayarları\n2.1. Üç Boyutlu Yazıcıların Yazılımları – 2.1.2. Üç Boyutlu Yazıcı Yazılımı Kullanımı – 2.1.2.4. Üç Boyutlu Yazıcı Yazılımı Baskı Ayarları\n2.1. Üç Boyutlu Yazıcıların Yazılımları – 2.1.2. Üç Boyutlu Yazıcı Yazılımı Kullanımı – 2.1.2.5. Üç Boyutlu Yazıcı Yazılımını Güncelleştirme\n2.2. Üç Boyutlu Model Üretme Teknikleri – 2.2.1. Çevrimiçi Çizim Programıyla Üç Boyutlu Model Tasarımı – 2.2.1.1. Çevrimiçi Çizim Programı Kullanıcı Arayüzü\n2.2. Üç Boyutlu Model Üretme Teknikleri – 2.2.1. Çevrimiçi Çizim Programıyla Üç Boyutlu Model Tasarımı – 2.2.1.2. Çevrimiçi Çizim Programı Tasarım Arayüzü\n2.2. Üç Boyutlu Model Üretme Teknikleri – 2.2.1. Çevrimiçi Çizim Programıyla Üç Boyutlu Model Tasarımı – 2.2.1.3. Çevrimiçi Çizim Programında Temel Şekiller",
           "D": "Mürekkep püskürtmeli yazıcının bölümlerini açıklar.\nMürekkep püskürtmeli yazıcının özelliklerini sıralar.\nMürekkep püskürtmeli yazıcının çalışma prensibini açıklar.\nMürekkep püskürtmeli yazıcının ağ bağlantılarını açıklar.\nMürekkep püskürtmeli yazıcının çalışma yeri koşullarını sıralar.\nMürekkep püskürtmeli yazıcının çalışma yeri koşulları hakkında kullanıcıyı bilgilendirir.\nMürekkep püskürtmeli yazıcının yazılımını kurar.\nMürekkep püskürtmeli yazıcının bilgisayar bağlantılarını yapar.\nMürekkep püskürtmeli yazıcının ağ bağlantılarını yapar.",
-          "weights": "3,1,1,2,6,2,1,1,1"
+          "weights": "30,10,10,20,60,20,10,10,20"
         },
         {
           "theme": "Nokta Vuruşlu Yazıcı",
@@ -2067,7 +2067,7 @@
           "hours": "36",
           "E": "3.1. Prototip Kartezyen Üç Boyutlu Yazıcılar – 3.1.1. Prototip Üç Boyutlu Kartezyen Yazıcı Malzemeleri\n3.1. Prototip Kartezyen Üç Boyutlu Yazıcılar – 3.1.2. Prototip Kartezyen Üç Boyutlu Yazıcı Yapımı – 3.1.2.1. Prototip Kartezyen Üç Boyutlu Yazıcı Yapım Aşamaları",
           "D": "Çok fonksiyonlu yazıcının bölümlerini açıklar.\nÇok fonksiyonlu yazıcının çalışma yeri koşulları hakkında kullanıcıyı bilgilendirir.",
-          "weights": "6,6"
+          "weights": "60,130"
         }
       ],
       "hash": "dc939367fbb027a0cdcf37d9db04b72711c6a2aea0da9bfd68377d0ca716a803",

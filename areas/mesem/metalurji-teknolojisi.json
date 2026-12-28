@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 4,
+  "version": 5,
   "area": "Metalürji Teknolojisi",
   "courses": [
     {
@@ -359,21 +359,21 @@
           "hours": "24",
           "E": "1.2.1. Kablo Soyma Aletleri Kullanımı\n1.2.2. Kablo Özellikleri\n1.3. İletkenleri Bükme – 1.3.1. Kablo Çeşitleri ve Özellikleri\n2.1. Tekli Düz Ek Yapma – 2.1.1. İletkenleri Birbirine Ekleme Yöntemi\n2.1. Tekli Düz Ek Yapma – 2.1.2. Tekli Düz Ek\n2.2. Çiftli Düz Ek Yapma – 2.2.1. Çiftli Düz Ek\n2.2. Çiftli Düz Ek Yapma – 2.2.2. “T” Ek",
           "D": "Elektriği ve elektrikte kullanılan birimleri tanımlar.\nİletkenlerin özelliklerini açıklar.\nKesilecek farklı kalınlıktaki iletken kabloları ve el takımlarını hazırlar.\nYalıtkanların görevlerini sıralar.\nYalıtkan gereçleri sıralar.\nİletkenlerin üzerindeki yalıtkanların soyulmasında dikkat edilecek hususları açıklar.\nSoyulacak iletkenleri farklı takımlarla istenilen ölçüde soyar.",
-          "weights": "2,1,5,5,1,1,1"
+          "weights": "5,5,50,5,5,10,40"
         },
         {
           "theme": "İletkenlerin Bağlanması",
           "hours": "24",
           "E": "2.3. Klemens ile Bağlantı Yapma – 2.3.1. Klemens\n2.3. Klemens ile Bağlantı Yapma – 2.3.2. Klemens Bağlantısı\n2.3. Klemens ile Bağlantı Yapma – 2.3.3. Farklı Tip Klemensler\n2.4. İletkenlerin Terminale Bağlantısını Yapma – 2.4.2. Terminale Bağlantı İçin Kablo Uçlarının Hazırlanması\n2.4. İletkenlerin Terminale Bağlantısını Yapma – 2.4.2. Terminale Bağlantı Yapma Yöntemleri\n2.5. Topraklı Fiş ve Prize Kablo Bağlantısı Yapmak – 2.5.1. Topraklama\n2.5. Topraklı Fiş ve Prize Kablo Bağlantısı Yapmak – 2.5.2. Topraklama Çeşitleri",
           "D": "İletkenlerin birbiri ile ek yapılmasında kullanılan aletleri sıralar.\nİletkenleri birbirine ekleme metotlarını sıralar.\nÇok telli iletkenlerle tekli düz ek yapımını açıklar.\nTekli düz ek yapılacak iletkenleri keser.\nTekli düz ek yapılacak iletkenleri soyar.\nÇok telli iletkenlere tekli düz ek yapar.\nTekli düz ek yerlerine yalıtım yapar.",
-          "weights": "2,1,3,1,5,5,5"
+          "weights": "5,5,30,10,50,10,10"
         },
         {
           "theme": "Elektrik Devreleri",
           "hours": "24",
           "E": "2.5.4. Toprak Hattı Kontrolü\n2.5.5. Sıfırlama\n2.5.6. Topraklı Fiş ve Priz Bağlantıları\n3.1. Basit Elektrik Devresi Kurma ve Çalıştırma – 3.1.1. Elektrik Devresi\n3.1. Basit Elektrik Devresi Kurma ve Çalıştırma – 3.1.2. Elektrik Akım Çeşitleri\n3.2. Basit Faz (enerji) Kontrol Yapma – 3.2.1. Enerji Kontrol ve Ölçü aletleri\n3.3. Basit Müdahale ile Motor Devir Yönünü Değiştirmek – 3.3.1. Elektrik Motorları",
           "D": "Elektrik devre elemanlarını sıralar.\nElektrik devresi çeşitlerini açıklar.\nAçık devre uygulaması yapar.\nKısa devre uygulaması yapar.\nDevre bağlantılarını söker.\nAkım, gerilim, direnç birimlerini açıklar.\nEnerji kontrol yöntemlerini açıklar.",
-          "weights": "2,1,7,2,3,9,9"
+          "weights": "20,10,70,20,30,90,10"
         }
       ],
       "hash": "628984c3ae8d50586ab23d2ad126d73eaaa337b51c548885723a012ce4f8d135",
