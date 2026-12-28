@@ -323,6 +323,26 @@ class GenerateAreaCatalogsTest(unittest.TestCase):
         # 2 items share page 39 -> 5 each; 1 item spans pages 40..46 -> 60.
         self.assertEqual(weights, [5, 5, 60])
 
+    def test_classic_rows_repairs_truncated_theme_from_detail(self) -> None:
+        rows = [
+            ["DERSİN KAZANIM TABLOSU", "Muhasebe Hakkında Genel Bilgiler", "2", "21", "10"],
+            ["", "Muhasebe Sürecinin", "3", "42", "20"],
+            ["TOPLAM", "", "5", "63", "100"],
+            [
+                "1. Muhasebe Hakkında Genel Bilgiler",
+                "1. Muhasebe kavramı\n2. Temel tablolar",
+                "1. Muhasebe kavramını açıklar.\n2. Temel tabloları düzenler.",
+            ],
+            [
+                "2. Muhasebe Süreci",
+                "1. Açılış bilançosu\n2. Defterlere kayıt\n3. Aylık mizan",
+                "1. Açılış bilançosu düzenler.\n2. Defterlere kayıt yapar.\n3. Aylık mizan düzenler.",
+            ],
+        ]
+        _, units, _ = gen._parse_classic_rows(rows, "GENEL MUHASEBE 10")
+        self.assertEqual(units[0]["theme"], "Muhasebe Hakkında Genel Bilgiler")
+        self.assertEqual(units[1]["theme"], "Muhasebe Süreci")
+
     def test_shard_and_rebuild_index_only(self) -> None:
         all_areas = sorted(gen.load_area_courses().keys())
         shards = [gen.apply_shard(all_areas, f"{i}/4") for i in range(4)]

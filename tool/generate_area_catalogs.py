@@ -1049,8 +1049,28 @@ def _parse_classic_rows(
         and re.match(r"^(?:1[.)\-]|•)", r[-2])
         and re.match(r"^(?:1[.)\-]|•)", r[-1])
     ]
+    dangling_theme_re = re.compile(
+        r"\b(ve|ile|veya|için|göre|olan|sürecinin|işlemlerinin|sisteminin|"
+        r"kavramının|yönetiminin|tekniklerinin|uygulamalarının|programının|"
+        r"alanının|hizmetlerinin|ürünlerinin)\s*$",
+        re.IGNORECASE,
+    )
     all_unit_bullets: list[list[list[str]]] = []
     for unit, r in zip(units, detail):
+        if len(r) >= 3:
+            detail_head = re.sub(r"\s+", " ", r[0]).strip()
+            dm = re.match(r"^\d+\s*\.\s*(.+)$", detail_head)
+            if dm:
+                detail_theme = dm.group(1).strip()
+                summary_theme = unit["theme"].strip()
+                if detail_theme and (
+                    dangling_theme_re.search(summary_theme)
+                    or (
+                        len(detail_theme) > len(summary_theme)
+                        and detail_theme.lower().startswith(summary_theme.lower())
+                    )
+                ):
+                    unit["theme"] = detail_theme
         topics = _split_numbered_items(r[-2])
         raw_outcomes = _split_numbered_items(r[-1])
         outcomes: list[str] = []
