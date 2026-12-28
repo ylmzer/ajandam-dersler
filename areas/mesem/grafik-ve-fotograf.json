@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 1,
+  "version": 3,
   "area": "Grafik ve Fotoğraf",
   "courses": [
     {
@@ -44,21 +44,21 @@
         {
           "theme": "Basit Geometrik Formlar",
           "hours": "36",
-          "E": "Serbest Çizgi Çalışmaları – Çizgi\nSerbest Çizgi Çalışmaları – Çizgi Kalınlıkları ve Yönleri\nYuvarlak Formların Çizimi – Daire ve Elips Çizimi\nYuvarlak Formların Çizimi – Küre Çizimi\nYuvarlak Formların Çizimi – Silindir Çizimi\nHacimlendirme\nTonlama ve Hacimlendirmeyle İlgili Temel Kavramlar\nHacimlendirme Yapılırken Dikkat Edilecek Noktalar",
+          "E": "2.1. Serbest Çizgi Çalışmaları – 2.1.1. Çizgi\n2.1. Serbest Çizgi Çalışmaları – 2.1.2. Çizgi Kalınlıkları ve Yönleri\n2.3. Yuvarlak Formların Çizimi – 2.3.1. Daire ve Elips Çizimi\n2.3. Yuvarlak Formların Çizimi – 2.3.2. Küre Çizimi\n2.3. Yuvarlak Formların Çizimi – 2.3.3. Silindir Çizimi\n2.4. Geometrik Formları Hacimlendirme – 2.4.1. Hacimlendirme\n2.4. Geometrik Formları Hacimlendirme – 2.4.2. Tonlama ve Hacimlendirmeyle İlgili Temel Kavramlar\n2.4. Geometrik Formları Hacimlendirme – 2.4.3. Hacimlendirme Yapılırken Dikkat Edilecek Noktalar",
           "D": "Deseni tanımlar.\nGörsel eleman olarak çizginin desendeki yeri ve önemini açıklar.\nFarklı çizim malzemelerini tekniğine uygun kullanarak çizgi çeşitlerini serbest elle çalışır.\nPerspektif çizim kurallarını açıklar.\nKöşeli formları iki kaçış noktasına göre serbest elle çizer.\nYuvarlak geometrik formları sıralar.\nKüreyi perspektif kurallarına uygun serbest elle çizer.\nSilindiri perspektif kurallarına uygun serbest elle çizer.",
           "weights": "6,6,2,1,2,2,1,1"
         },
         {
           "theme": "Cansız Modelden Çizimler",
           "hours": "60",
-          "E": "Kompozisyon\nTemel Geometrik Şekillerle Kompozisyon Çözümleme Yöntemleri\nCansız Modelin Ana Yapısal Hatları ve Denge Ögeleri Üzerinden Geometrik Analiz\nKompozisyonun Detaylı Çizimi – Kompozisyonda Işık-Gölge\nKompozisyonun Detaylı Çizimi – Kompozisyonda Yüzey Dokusu\nKompozisyonun Detaylı Çizimi – Kompozisyonda Oran-Orantı\nKompozisyonun Detaylandırılması",
+          "E": "3.1. Desen İlke ve Ögelerine Uygun Olarak Kompozisyon Oluşturma – 3.1.1. Kompozisyon\n3.2. Kompozisyonun Geometrik Analizi – 3.2.1. Temel Geometrik Şekillerle Kompozisyon Çözümleme Yöntemleri\n3.2. Kompozisyonun Geometrik Analizi – 3.2.2. Cansız Modelin Ana Yapısal Hatları ve Denge Ögeleri Üzerinden Geometrik Analiz\n3.3. Kompozisyonun Detaylı Çizimi – 3.3.1. Kompozisyonda Işık-Gölge\n3.3. Kompozisyonun Detaylı Çizimi – 3.3.2. Kompozisyonda Yüzey Dokusu\n3.3. Kompozisyonun Detaylı Çizimi – 3.3.3. Kompozisyonda Oran-Orantı\n3.3. Kompozisyonun Detaylı Çizimi – 3.3.4. Kompozisyonun Detaylandırılması",
           "D": "Cansız model çizimleri ile ilgili kavramları açıklar.\nGörsel sanatlarda desenin yeri ve önemini açıklar.\nKompozisyon türlerini açıklar.\nKompozisyon kurallarını açıklar.\nKompozisyonda model hazırlarken dikkat edilecek noktaları sıralar.\nÇizimi yapılacak formları kompozisyon kurallarına göre yerleştirir.\nModelin genel formunu tanımlar.",
           "weights": "5,2,3,1,1,1,1"
         },
         {
           "theme": "Tors Çizimi",
           "hours": "48",
-          "E": "Torsun Ölçülü Taslak Çizimi – Tors\nTorsun Ölçülü Taslak Çizimi – Tors Çiziminde Ölçü\nTorsun Geometrik Yapısı\nTors Çizerken Dikkat Edilmesi Gereken Noktalar\nFarklı Bakış Açılarından Tors Çizimi",
+          "E": "4.1. Torsun Ölçülü Taslak Çizimi – 4.1.1. Tors\n4.1. Torsun Ölçülü Taslak Çizimi – 4.1.2. Tors Çiziminde Ölçü\n4.2. Torsun Geometrik Formlarla Eskiz Çizimi – 4.2.1. Torsun Geometrik Yapısı\n4.2. Torsun Geometrik Formlarla Eskiz Çizimi – 4.2.2. Tors Çizerken Dikkat Edilmesi Gereken Noktalar\n4.2. Torsun Geometrik Formlarla Eskiz Çizimi – 4.2.3. Farklı Bakış Açılarından Tors Çizimi",
           "D": "Torsu tanımlar.\nHeykeli tanımlar.\nTors çizerken dikkat edilecek noktaları açıklar.\nTorsu kompozisyon kurallarına göre kâğıda yerleştirir.\nTorsu hacimlendirmede dikkat edilecek noktaları açıklar.",
           "weights": "1,6,2,1,1"
         }
@@ -98,13 +98,13 @@
         {
           "theme": "Fotoğraf Makinesinde Temel Ayarlar",
           "hours": "24",
-          "E": "Fotoğraf Makinesi Menü Ayarları\nDiyafram\nEnstantane\nISO\nWhıte Balance",
+          "E": "2.1. Fotoğraf Makinesi Menü Ayarları\n2.2. Diyafram\n2.3. Enstantane\n2.4. ISO\n2.5. Whıte Balance",
           "D": "Beyaz dengesini örneklerle açıklar.\nRenk ısısı değerlerini ayırt eder.\nRenk ısısına göre beyaz dengesini ayarlar.\nDiyafram değerleri arasındaki farkları sıralar.\nDiyafram aralıklarındaki ışık miktarını örneklerle açıklar."
         },
         {
           "theme": "Temel Işık ve Kompozisyon",
           "hours": "21",
-          "E": "IŞIK\nKadraj",
+          "E": "3.1. IŞIK\n3.2. Kadraj",
           "D": "Işığın oluşumunu açıklar.\nIşık kaynağını belirler."
         },
         {
@@ -551,7 +551,7 @@
         {
           "theme": "Video Çekimi Yapma",
           "hours": "54",
-          "E": "Zoom Hareketi / Mezopan (Netlik Kaydırması)\nPan / Tilt\nDenge, Ritim ve Süreklilik / Dolly\nSlider / Steadicam\nGimbal / Jimmy Jib\nKablolu Çekim Sistemi / Dron\nHareketli Taşıtlar / Su Altı Ekipmanı\nKamera Konumlandırma – Aks Çizgisi Kuralı / İlgi Merkezi\nKamera Konumlandırma – Çerçeveleme ve Arka Plan İlişkisi / Kadrajda Boşluk Türleri\nKamera Yüksekliğine Göre Çekim Açıları\nMobil Uygulama Video Çekim Menüleri / Çözünürlük ve Kare Hızı\nPlatforma Göre Kadraj Seçimi",
+          "E": "4.1. Kameranın Merceğiyle Yaptığı Hareketler – 4.1.1. Zoom Hareketi / 4.1.2. Mezopan (Netlik Kaydırması)\n4.2. Kameranın Gövdesiyle Yaptığı Hareketler – 4.2.1. Pan / 4.2.2. Tilt\n4.2.3. Denge, Ritim ve Süreklilik / 4.3.1. Dolly\n4.3. Kameranın Yardımcı Ekipmanlarla Yaptığı Hareketler – 4.3.2. Slider / 4.3.3. Steadicam\n4.3. Kameranın Yardımcı Ekipmanlarla Yaptığı Hareketler – 4.3.4. Gimbal / 4.3.5. Jimmy Jib\n4.3. Kameranın Yardımcı Ekipmanlarla Yaptığı Hareketler – 4.3.6. Kablolu Çekim Sistemi / 4.3.7. Dron\n4.3. Kameranın Yardımcı Ekipmanlarla Yaptığı Hareketler – 4.3.8. Hareketli Taşıtlar / 4.3.9. Su Altı Ekipmanı\n4.4. Kamera Konumlandırma – 4.4.1. Aks Çizgisi Kuralı / 4.4.2. İlgi Merkezi\n4.4. Kamera Konumlandırma – 4.4.3. Çerçeveleme ve Arka Plan İlişkisi / 4.4.4. Kadrajda Boşluk Türleri\n4.6. Kamera Çekim Açıları – 4.6.1. Kamera Yüksekliğine Göre Çekim Açıları / 4.6.2. Kameranın Bakış Yönüne Göre Çekim Açıları\n4.7. Mobil Video Çekimi – 4.7.1. Mobil Uygulama Video Çekim Menüleri / 4.7.2. Çözünürlük ve Kare Hızı\n4.7. Mobil Video Çekimi – 4.7.3. Platforma Göre Kadraj Seçimi / 4.7.4. Mobil Video Çekiminde Ses, Sabitleme ve Kayıt Kontrolü",
           "D": "Video çekimlerinde kullanılan çekim planları tanımlar.\nVideo çekimlerinde kullanılan çekim planları tanımlar.\nSeçilen çekim planının konuya uygun olmasının önemini açıklar.\nÇekim planını kompozisyon kuralları çerçevesinde belirler.\nÇekim planlarını ortamdaki ışık koşullarına göre ayarlar.\nÇekim planlarına uygun objektifleri seçer.\nVideo kameranın yüksekliğini ölçeğe uygun olacak şekilde ayarlar.\nVideo kameranın yüksekliğini ölçeğe uygun olacak şekilde ayarlar.\nVideo kameranın görüntü kayıt özelliklerini tanımlar.\nUygun çekim tekniğini seçmenin önemini açıklar.\nVideo kamera ile kayıt yapar.\nVideo kameranın çekim süresini hesaplar.",
           "weights": "5,1,4,1,1,2,3,2,9,5,4,4"
         },

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 1,
+  "version": 3,
   "area": "İnşaat Teknolojisi",
   "courses": [
     {
@@ -145,21 +145,21 @@
         {
           "theme": "Geometrik Şekil ve Cisim Hesapları",
           "hours": "36",
-          "E": "Geometrik Şekiller\nGeometrik Şekil Çeşitleri\nGeometrik Şekillerin Çevre Hesapları\nGeometrik Şekillerin Alan Hesabı\nDüzgün Olmayan Geometrik Şekiller\nGeometrik Olmayan Şekillerin Çevre Hesapları\nGeometrik Olmayan Şekillerin Alan Hesapları\nCisimlerin Boyut Hesapları – Hacim Hesapları\nCisimlerin Boyut Hesapları – Hacim Hesabı Uygulamaları\nBirleşik Geometrik Cisimlerin Hacim Hesapları",
+          "E": "2.1. Düzgün Geometrik Şekillerin Boyut Hesapları – 2.1.1. Geometrik Şekiller\n2.1. Düzgün Geometrik Şekillerin Boyut Hesapları – 2.1.2. Geometrik Şekil Çeşitleri\n2.1. Düzgün Geometrik Şekillerin Boyut Hesapları – 2.1.3. Geometrik Şekillerin Çevre Hesapları\n2.1. Düzgün Geometrik Şekillerin Boyut Hesapları – 2.1.4. Geometrik Şekillerin Alan Hesabı\n2.2. Düzgün Olmayan Geometrik Şekillerin Boyut Hesapları – 2.2.1. Düzgün Olmayan Geometrik Şekiller\n2.2. Düzgün Olmayan Geometrik Şekillerin Boyut Hesapları – 2.2.2. Geometrik Olmayan Şekillerin Çevre Hesapları\n2.2. Düzgün Olmayan Geometrik Şekillerin Boyut Hesapları – 2.2.3. Geometrik Olmayan Şekillerin Alan Hesapları\n2.3. Cisimlerin Boyut Hesapları – 2.3.1. Hacim Hesapları\n2.3. Cisimlerin Boyut Hesapları – 2.3.2. Hacim Hesabı Uygulamaları\n2.3. Cisimlerin Boyut Hesapları – 2.3.3. Birleşik Geometrik Cisimlerin Hacim Hesapları",
           "D": "Basit geometrik şekilleri listeler.\nAlan ve çevre kavramlarını açıklar.\nBasit geometrik şekillerin çevre ve alan bağıntılarını açıklar.\nBirleşik geometrik şekillerin çevre ve alan bağıntılarını açıklar.\nBasit geometrik şekillerin çevre ve alan hesaplarını yapar.\nDüzgün olmayan geometrik şekilleri açıklar.\nDüzgün olmayan geometrik şekillerin çevre ve alan bağıntılarını açıklar.\nDüzgün olmayan geometrik şekillerin çevre hesaplarını yapar.\nDüzgün olmayan geometrik şekillerin alan hesaplarını yapar.\nHacim kavramını açıklar.",
           "weights": "2,2,4,7,7,2,3,3,2,2"
         },
         {
           "theme": "Ölçek ve Ölçü Birimi Hesapları",
           "hours": "12",
-          "E": "Ölçü Birimleri ve Kullanıldığı Yerler\nÖlçü Birimi Dönüşüm Hesapları\nÖlçek Çeşitleri",
+          "E": "1.1. Ölçü Birimi ve Dönüşüm Hesapları – 1.1.1. Ölçü Birimleri ve Kullanıldığı Yerler\n1.1. Ölçü Birimi ve Dönüşüm Hesapları – 1.1.2. Ölçü Birimi Dönüşüm Hesapları\n1.2. Ölçek Hesapları – 1.2.1. Ölçek Çeşitleri",
           "D": "Ölçü birimleri ve çeşitlerini açıklar.\nAlan ölçü birimleri ve dönüşüm hesaplarını yapar.\nÖlçek kavramını açıklar.",
           "weights": "3,17,17"
         },
         {
           "theme": "Yapılarda Alan ve Hacim Hesapları",
           "hours": "24",
-          "E": "Temeller\nKolonlar\nKirişler\nDöşemeler\nDuvarlar\nYapı Elemanlarında Hacim Hesaplamaları Yapmanın Önemi\nYapı Elemanlarında Hacim Hesabı Yapmak İçin İşlem Basamakları\nTemellerde Hacim Hesapları\nKolonlarda Hacim Hesaplamaları\nKirişlerde Hacim Hesapları\nDöşemelerde Hacim Hesapları",
+          "E": "3.1. Yapı Elemanları Kesit ve Yüzey Alan Hesapları – 3.1.1. Temeller\n3.1. Yapı Elemanları Kesit ve Yüzey Alan Hesapları – 3.1.2. Kolonlar\n3.1. Yapı Elemanları Kesit ve Yüzey Alan Hesapları – 3.1.3. Kirişler\n3.1. Yapı Elemanları Kesit ve Yüzey Alan Hesapları – 3.1.4. Döşemeler\n3.1. Yapı Elemanları Kesit ve Yüzey Alan Hesapları – 3.1.5. Duvarlar\n3.2. Yapı Elemanları Hacim Hesapları – 3.2.1. Yapı Elemanlarında Hacim Hesaplamaları Yapmanın Önemi\n3.2. Yapı Elemanları Hacim Hesapları – 3.2.2. Yapı Elemanlarında Hacim Hesabı Yapmak İçin İşlem Basamakları\n3.2. Yapı Elemanları Hacim Hesapları – 3.2.3. Temellerde Hacim Hesapları\n3.2. Yapı Elemanları Hacim Hesapları – 3.2.4. Kolonlarda Hacim Hesaplamaları\n3.2. Yapı Elemanları Hacim Hesapları – 3.2.5. Kirişlerde Hacim Hesapları\n3.2. Yapı Elemanları Hacim Hesapları – 3.2.6. Döşemelerde Hacim Hesapları",
           "D": "Yapıyı oluşturan taşıyıcı elemanları listeler.\nKolon ve kirişlerde alan hesabını açıklar.\nTemel ve duvarlarda alan hesabını açıklar.\nDöşemelerde alan hesabını açıklar.\nKolon ve kirişlerde alan hesabı yapar.\nTemel ve duvarlarda alan hesabı yapar.\nDöşemelerde alan hesabı yapar.\nKolon ve kirişlerde hacim hesabını açıklar.\nTemel ve duvarlarda hacim hesabını açıklar.\nDöşemelerde hacim hesabını açıklar.\nKolon ve kirişlerde hacim hesabı yapar.",
           "weights": "14,5,9,9,8,8,1,7,3,3,3"
         }
@@ -1798,14 +1798,14 @@
         {
           "theme": "Zemini Sıkıştırma",
           "hours": "12",
-          "E": "Toprak İşleri Bakımından Zeminler\nGranülometri Bakımından Zeminler\nYapı Zeminleri\nSıkıştırılacak Zeminin Hazırlanması\nZemin Sıkıştırmada Kullanılacak Makineler\nKompaktörle Çalışırken Dikkat Edilmesi Gereken Durumlar\nİş Sağlığı ve Güvenliğine Uygun Zemin Sıkıştırma Kompaktörleri Hazırlama\nZemini Sıkıştırma\nZemin Sıkıştırma İşlemlerinin Yapılışı",
+          "E": "1.1. Zemin Sıkıştırma Makinelerini Hazırlama – 1.1.1. Toprak İşleri Bakımından Zeminler\n1.1. Zemin Sıkıştırma Makinelerini Hazırlama – 1.1.2. Granülometri Bakımından Zeminler\n1.1. Zemin Sıkıştırma Makinelerini Hazırlama – 1.1.3. Yapı Zeminleri\n1.1. Zemin Sıkıştırma Makinelerini Hazırlama – 1.1.4. Sıkıştırılacak Zeminin Hazırlanması\n1.1. Zemin Sıkıştırma Makinelerini Hazırlama – 1.1.5. Zemin Sıkıştırmada Kullanılacak Makineler\n1.1. Zemin Sıkıştırma Makinelerini Hazırlama – 1.1.6. Kompaktörle Çalışırken Dikkat Edilmesi Gereken Durumlar\n1.1. Zemin Sıkıştırma Makinelerini Hazırlama – 1.1.7. İş Sağlığı ve Güvenliğine Uygun Zemin Sıkıştırma Kompaktörleri Hazırlama\n1.2. Zemin Sıkıştırma İşlemleri – 1.2.1. Zemini Sıkıştırma\n1.2. Zemin Sıkıştırma İşlemleri – 1.2.2. Zemin Sıkıştırma İşlemlerinin Yapılışı",
           "D": "Zemin tanımı yaparak çeşitlerini sıralar.\nZemin yapısını izah eder.\nZemin sıkıştırma yöntemlerini açıklar.\nZemin sıkıştırma makineleri kullanım kurallarını izah eder.\nSıkıştırma makinelerinin bakım ve kontrolünü takip eder.\nPlakalı vibratör (Kompaktör) bakım ve kontrolünü takip eder.\nZeminlerin fiziksel özelliklerini açıklar.\nZeminlerin mekanik özelliklerini izah eder\nZemin sıkıştırma makine seçiminde dikkat edilecek hususları sıralar.",
           "weights": "2,1,1,1,2,2,1,1,1"
         },
         {
           "theme": "Saha Emniyet Tedbirleri",
           "hours": "12",
-          "E": "Bakım ve Onarım Ekipmanları\nTrafik İşaret Levhaları\nİş Sağlığı ve Güvenliği ile Emniyet İşaret Levhaları Hazırlama\nTrafik Uyarı İşaretleri ve Levhalarını Yerleştirme\nKısa Süreli Çalışmalarda Emniyet Tedbirleri\nUzun Süreli Çalışmalarda Emniyet Tedbirleri",
+          "E": "2.1. Emniyet İşaret Levhalarını Hazırlama – 2.1.1. Bakım ve Onarım Ekipmanları\n2.1. Emniyet İşaret Levhalarını Hazırlama – 2.1.2. Trafik İşaret Levhaları\n2.1. Emniyet İşaret Levhalarını Hazırlama – 2.1.3. İş Sağlığı ve Güvenliği ile Emniyet İşaret Levhaları Hazırlama\n2.2. Çalışma Sahası İçerisinde Önlemler Alma – 2.2.1. Trafik Uyarı İşaretleri ve Levhalarını Yerleştirme\n2.3. Kısa ve Uzun Süreli Çalışmalarda Emniyet Tedbirleri – 2.3.1. Kısa Süreli Çalışmalarda Emniyet Tedbirleri\n2.3. Kısa ve Uzun Süreli Çalışmalarda Emniyet Tedbirleri – 2.3.2. Uzun Süreli Çalışmalarda Emniyet Tedbirleri",
           "D": "İşaret ve levhaların önemini açıklar.\nTrafik el işaretlerinin kullanım kurallarını izah eder.\nEmniyet işaret ve levhalarının yerleştirilmesini yapar.\nÇalışma sahasında alınması gereken standart işaret levhaların montajı izah eder.\nBir konsola asılacak işaret levhalarının montajı açıklar.\nKoni ve bariyerler ile çalışma sahasının çevresini belirler.",
           "weights": "1,3,3,7,1,1"
         },
@@ -1818,28 +1818,28 @@
         {
           "theme": "Parke Taşı ve Bordür Kaplama Hesapları",
           "hours": "12",
-          "E": "Kaplama Yapılacak Yerin Durumu\nYol Sınıfları\nYol Temel Tabakası\nYol ve Kaldırımda Kot (Yükseklik) Hesapları\nBasit ve Elektronik Ölçme Araçları\nKısa Mesafede Kot (Yükseklik) Hesabı\nTrigonometrik Kot (Yükseklik) Hesabı\nBasit Geometrik Yüzeylerde Hesaplar\nDüzgün Olmayan Ancak Geometrik Şekillere Bölünebilen Yüzeylerin Çevre ve Alan Hesapları\nÖrnek Hesaplamalar\nBirleşik Yüzeylerde Hesaplar\nTotal Station ve GPS Aletleri İle Alan Hesabı",
+          "E": "3.1. Yol ve Kaldırımda Kot ve Eğim Hesapları – 3.1.1. Kaplama Yapılacak Yerin Durumu\n3.1. Yol ve Kaldırımda Kot ve Eğim Hesapları – 3.1.2. Yol Sınıfları\n3.1. Yol ve Kaldırımda Kot ve Eğim Hesapları – 3.1.3. Yol Temel Tabakası\n3.1. Yol ve Kaldırımda Kot ve Eğim Hesapları – 3.1.4. Yol ve Kaldırımda Kot (Yükseklik) Hesapları\n3.1. Yol ve Kaldırımda Kot ve Eğim Hesapları – 3.1.5. Basit ve Elektronik Ölçme Araçları\n3.1. Yol ve Kaldırımda Kot ve Eğim Hesapları – 3.1.6. Kısa Mesafede Kot (Yükseklik) Hesabı / 3.1.7. Uzun Mesafede Kot (Yükseklik) Hesabı\n3.1. Yol ve Kaldırımda Kot ve Eğim Hesapları – 3.1.8. Trigonometrik Kot (Yükseklik) Hesabı\n3.2. Yol ve Kaldırım Çalışmalarında Alan Hesapları – 3.2.1. Basit Geometrik Yüzeylerde Hesaplar\n3.2. Yol ve Kaldırım Çalışmalarında Alan Hesapları – 3.2.2. Düzgün Olmayan Ancak Geometrik Şekillere Bölünebilen Yüzeylerin Çevre ve Alan Hesapları\n3.2. Yol ve Kaldırım Çalışmalarında Alan Hesapları – 3.2.3. Örnek Hesaplamalar\n3.2. Yol ve Kaldırım Çalışmalarında Alan Hesapları – 3.2.4. Birleşik Yüzeylerde Hesaplar\n3.2. Yol ve Kaldırım Çalışmalarında Alan Hesapları – 3.2.5. Total Station ve GPS Aletleri İle Alan Hesabı",
           "D": "Yol ve kaldırımlarla ilgili yönetmelik ve şartnameleri izah eder.\nBasit ve elektronik ölçme araçlarını listeler.\nYükseklik ve kot alma işlemlerini örneklerle açıklar.\nAralarında engel bulunan mesafelerde kot ve doğrultu hesaplarını izah eder\nKısa ve uzun mesafelerde eğim hesaplarını izah eder.\nİki nokta arasındaki kot ( yükseklik ) hesabını yapar.\nİki nokta arasındaki bir mesafenin ve kotu ( yüksekliği ) bilinen noktanın diğer mesafesinin hesabını yapar.\nAralarındaki uzaklıkları fazla olan iki nokta arsındaki kotu hesaplar.\nİki nokta arasındaki eğim hesabını yapar.\nAralarında engel bulunan mesafelerde kot ve doğrultu hesaplarını yapar.\nBasit geometrik şekillerin alan hesaplarını izah eder.\nBirleşik geometrik şekillerin alan hesaplarını izah eder.",
           "weights": "2,1,1,1,4,4,8,4,4,2,1,1"
         },
         {
           "theme": "Kaldırım ve Parklarda Kaplama",
           "hours": "16",
-          "E": "Parklarda Kaplama Uygulaması Hazırlığının Yapılması\nParklarda Kaplama Uygulaması Hazırlığında İş Sağlığı ve Güvenliği Önlemleri\nParklardaki Yaya Kaldırımında Parke Taşı Kaplama\nParklardaki Yaya Kaldırımında Bordür Taşı Kaplama\nYaya Kaldırımında Bordür Taşı Kaplamada İş Sağlığı ve Güvenliği Önlemleri\nEngelli Rampası Kaplamasında İş Sağlığı ve Güvenliği Önlemleri",
+          "E": "5.1. Parklarda Kaplama Uygulama Hazırlığı – 5.1.1. Parklarda Kaplama Uygulaması Hazırlığının Yapılması\n5.1. Parklarda Kaplama Uygulama Hazırlığı – 5.1.2. Parklarda Kaplama Uygulaması Hazırlığında İş Sağlığı ve Güvenliği Önlemleri\n5.2. Parklardaki Yaya Kaldırımında Parke Taşı ve Bordür Kaplaması Yapma – 5.2.1. Parklardaki Yaya Kaldırımında Parke Taşı Kaplama\n5.2. Parklardaki Yaya Kaldırımında Parke Taşı ve Bordür Kaplaması Yapma – 5.2.2. Parklardaki Yaya Kaldırımında Bordür Taşı Kaplama\n5.2. Parklardaki Yaya Kaldırımında Parke Taşı ve Bordür Kaplaması Yapma – 5.2.3. Yaya Kaldırımında Bordür Taşı Kaplamada İş Sağlığı ve Güvenliği Önlemleri\n5.3. Yaya Kaldırımında Engelli Rampası ve Kaplaması Yapılması – 5.3.1. Engelli Rampası Kaplamasında İş Sağlığı ve Güvenliği Önlemleri",
           "D": "Bordür taşı ve parke taşı istifleme şekillerini açıklar.\nUygulama için gerekli araç ve gereci listeler.\nEmniyet tedbirleri dâhilinde çalışma sahasını belirler.\nKırımlardan çıkan molozların belirlenen uygun yerlere istiflenmesini sağlar.\nUygulama için gerekli kırım ve sökümleri yapar.\nUygulama alanında uygun deseni belirler.",
           "weights": "1,1,1,1,4,4"
         },
         {
           "theme": "Yeşil Alan ve Bina Dışı Kaplama",
           "hours": "16",
-          "E": "Alanın Hazırlanması\nZeminin Tespiti ve Düzeltilmesi\nDrenaj Sistemi Kurulumu\nAlt Tabaka Hazırlığı\nParke Taşlarının Yerleştirilmesi\nKenar Taşlarının Yerleştirilmesi\nDoldurma Malzemesinin Uygulanması\nSıkıştırma ve Düzeltme\nSon Dokunuşlar\nYeşil Alanlara Parke Taşı Kaplama Yapımında İş Sağlığı ve Güvenliği Önlemleri\nOtoparklarda Parke Taşı Kaplaması Şartnamesi ve Uygulama Şekilleri\nFabrikalarda Parke Taşı Kaplaması Şartnamesi ve Uygulama Şekilleri",
+          "E": "8.1. Yeşil Alana Parke Taşı Kaplaması Yapma – 8.1.1. Alanın Hazırlanması\n8.1. Yeşil Alana Parke Taşı Kaplaması Yapma – 8.1.2. Zeminin Tespiti ve Düzeltilmesi\n8.1. Yeşil Alana Parke Taşı Kaplaması Yapma – 8.1.3. Drenaj Sistemi Kurulumu\n8.1. Yeşil Alana Parke Taşı Kaplaması Yapma – 8.1.4. Alt Tabaka Hazırlığı\n8.1. Yeşil Alana Parke Taşı Kaplaması Yapma – 8.1.5. Parke Taşlarının Yerleştirilmesi\n8.1. Yeşil Alana Parke Taşı Kaplaması Yapma – 8.1.6. Kenar Taşlarının Yerleştirilmesi\n8.1. Yeşil Alana Parke Taşı Kaplaması Yapma – 8.1.7. Doldurma Malzemesinin Uygulanması\n8.1. Yeşil Alana Parke Taşı Kaplaması Yapma – 8.1.8. Sıkıştırma ve Düzeltme\n8.1. Yeşil Alana Parke Taşı Kaplaması Yapma – 8.1.9. Son Dokunuşlar\n8.1. Yeşil Alana Parke Taşı Kaplaması Yapma – 8.1.10. Yeşil Alanlara Parke Taşı Kaplama Yapımında İş Sağlığı ve Güvenliği Önlemleri\n8.2. Otopark ve Fabrikalarda Parke Taşı Kaplaması Yapma – 8.2.1. Otoparklarda Parke Taşı Kaplaması Şartnamesi ve Uygulama Şekilleri\n8.2. Otopark ve Fabrikalarda Parke Taşı Kaplaması Yapma – 8.2.2. Fabrikalarda Parke Taşı Kaplaması Şartnamesi ve Uygulama Şekilleri",
           "D": "Çim taşlarının çeşitlerini sıralar.\nÇim taşının özelliklerini açıklar.\nYeşil alanlarda çim taşı döşeme kurallarını izah eder.\nStabilize malzemeyi serme ve sıkıştırma yapar.\nKum tabakasını serme ve sıkıştırma yapar.\nÇim taşı veya Parke taşlarını döşer ve sıkıştırır.\nBordürleri ip çekerek yerleştirir ( plana göre)\nBordürleri döşer\nOluk taşlarını döşer\nDerzleri doldurmak için ince kum döker.\nÇalışma sahasını temizler\nİşin son kontrolünü yapar.",
           "weights": "2,2,2,2,2,2,2,2,1,3,2,2"
         },
         {
           "theme": "Hava Meydanları ve Yollarda Kaplama",
           "hours": "16",
-          "E": "Yol Kaplama Malzemeleri ve Teknikleri\nProjeye Uygun Yol Kaplama Malzemelerinin Özellikleri ve İklim Şartlarına Uygunluğu\nYol Kaplama Malzemeleri Hazırlığında İş Sağlığı ve Güvenliği Önlemleri\nParke Taşı Türleri\nParke Taşı Kaplama Şekilleri\nParke Taşı Kaplamasında İş Sağlığı ve Güvenliği Önlemleri",
+          "E": "6.1. Projeye Uygun Yol Kaplama Malzeme Hazırlığı – 6.1.1. Yol Kaplama Malzemeleri ve Teknikleri\n6.1. Projeye Uygun Yol Kaplama Malzeme Hazırlığı – 6.1.2. Projeye Uygun Yol Kaplama Malzemelerinin Özellikleri ve İklim Şartlarına Uygunluğu\n6.1. Projeye Uygun Yol Kaplama Malzeme Hazırlığı – 6.1.3. Yol Kaplama Malzemeleri Hazırlığında İş Sağlığı ve Güvenliği Önlemleri\n6.2. Yollarda Parke Taşı Kaplaması – 6.2.1. Parke Taşı Türleri\n6.2. Yollarda Parke Taşı Kaplaması – 6.2.2. Parke Taşı Kaplama Şekilleri\n6.2. Yollarda Parke Taşı Kaplaması – 6.2.3. Parke Taşı Kaplamasında İş Sağlığı ve Güvenliği Önlemleri",
           "D": "Hava meydanlarında parke taşı ve bordür kaplamanın önemini açıklar.\nStabilize malzemeyi serme ve sıkıştırma yapar.\nÇelik hasır donatılı C20 tesviye betonu döker.\nParke taşlarını kotunda döşer ve sıkıştırır.\nBordürleri ve oluk taşlarını döşer.\nÇalışma sahasını temizler.",
           "weights": "3,1,1,1,2,2"
         }
@@ -2569,7 +2569,7 @@
         {
           "theme": "Kuvvet ve Bileşke",
           "hours": "18",
-          "E": "Bileşke Kuvvet Hesapları Uygulaması\nKuvvetleri Bileşenlere Ayırma Hesapları Uygulaması\nKuvvetleri Bileşenlere Ayırma ve Bileşke Kuvvet Hesapları",
+          "E": "1.2. Bileşke Kuvvet Hesapları Uygulaması\n1.4. Kuvvetleri Bileşenlere Ayırma Hesapları Uygulaması\n1.5. Kuvvetleri Bileşenlere Ayırma ve Bileşke Kuvvet Hesapları",
           "D": "Hesap makinesi tuşlarının fonksiyonlarını açıklar\nKesişen iki ve ikiden fazla kuvvetin bileşkesini grafikle tayin eder.\nKesişen kuvvetlerde bileşke kuvvet hesabı yapar."
         },
         {
@@ -3229,35 +3229,35 @@
         {
           "theme": "Bina Perspektifi Çizme",
           "hours": "24",
-          "E": "Üç Boyutlu Düzlemde Eğik Doğruların Perspektifinin Bulunması\nEğik Çatıların Perspektifinin Bulunması\nDairesel Cisimlerin Perspektifinin Bulunması\nÖrnek Bir Mimari Projenin İki Kaçma Noktalı Dış Perspektifinin Bulunması\nÖrnek Bir Mimari Projenin Tek Kaçma Noktalı İç Perspektifinin Bulunması",
+          "E": "1.2. Bilgisayarla İki Kaçmalı Bina Dış Perspektif Çizimi – 1.2.1. Üç Boyutlu Düzlemde Eğik Doğruların Perspektifinin Bulunması\n1.2. Bilgisayarla İki Kaçmalı Bina Dış Perspektif Çizimi – 1.2.2. Eğik Çatıların Perspektifinin Bulunması\n1.2. Bilgisayarla İki Kaçmalı Bina Dış Perspektif Çizimi – 1.2.3. Dairesel Cisimlerin Perspektifinin Bulunması\n1.2. Bilgisayarla İki Kaçmalı Bina Dış Perspektif Çizimi – 1.2.4. Örnek Bir Mimari Projenin İki Kaçma Noktalı Dış Perspektifinin Bulunması\n1.3. Bilgisayarla Tek Kaçmalı İç Mekân Perspektif Çizimi – 1.3.1. Örnek Bir Mimari Projenin Tek Kaçma Noktalı İç Perspektifinin Bulunması",
           "D": "Perspektifi açıklar.\nPerspektif için çizim ortamını hazırlar.\nPerspektif çizimi için araç gereçleri hazırlar.\nPerspektif çiziminde işlem sırasını açıklar.\nİz düşüm çeşitlerini sıralar.",
           "weights": "1,2,3,18,18"
         },
         {
           "theme": "Maket İskeleti Oluşturma",
           "hours": "24",
-          "E": "Maket Destek İskeletinde Kullanılan Parçaların Hazırlanması\nMaket Yapımında Kullanılan Yapıştırıcılar\nMaket Destek Parçaları ve Elemanlarının Montajının Yapım Aşamaları",
+          "E": "3.1. Maket Destek İskeleti – 3.1.1. Maket Destek İskeletinde Kullanılan Parçaların Hazırlanması\n3.3. Maket Destek Parçalarının ve Elemanlarının Montajı – 3.3.1. Maket Yapımında Kullanılan Yapıştırıcılar\n3.3. Maket Destek Parçalarının ve Elemanlarının Montajı – 3.3.2. Maket Destek Parçaları ve Elemanlarının Montajının Yapım Aşamaları",
           "D": "Maket kartonu çeşitlerini sıralar.\nMaket kartonuna çizim yapma kurallarını sıralar.\nMaket kartonuna iskelet çizimi yapar",
           "weights": "12,1,1"
         },
         {
           "theme": "Maket Parçalarını Birleştirme",
           "hours": "24",
-          "E": "Mimari Maket Nedir?\nMimari Maket Yapım Aşamaları\nMimari Maket Çeşitleri\nMimari Proje Çizimlerinin İncelenmesi\nBilgisayarda (Duvar, Pencere, Cam) Maket Kesim Parçalarını Hazırlama\nBilgisayarda Maket Kesim Parçalarını Kesim Paftasına Yerleştirme\nCNC Lazer Nedir?\nCNC Lazer Kesim Makinesi\nCNC Lazer Kesim Makinesinin Kullanımı\nCNC Lazer Kesim Makinesine Uygun Maket Malzemelerinin Seçimi",
+          "E": "2.1. Bilgisayarda Maketi Yapılacak Projenin Görünüş Çizimi – 2.1.1. Mimari Maket Nedir?\n2.1. Bilgisayarda Maketi Yapılacak Projenin Görünüş Çizimi – 2.1.2. Mimari Maket Yapım Aşamaları\n2.1. Bilgisayarda Maketi Yapılacak Projenin Görünüş Çizimi – 2.1.3. Mimari Maket Çeşitleri\n2.1. Bilgisayarda Maketi Yapılacak Projenin Görünüş Çizimi – 2.1.4. Mimari Proje Çizimlerinin İncelenmesi\n2.2. Bilgisayarda Maket Kesim Parçalarını Hazırlama – 2.2.1. Bilgisayarda (Duvar, Pencere, Cam) Maket Kesim Parçalarını Hazırlama\n2.2. Bilgisayarda Maket Kesim Parçalarını Hazırlama – 2.2.2. Bilgisayarda Maket Kesim Parçalarını Kesim Paftasına Yerleştirme\n2.3. Lazer Kesim Makinesiyle/el ile Maket Parçalarının Kesimi – 2.3.1. CNC Lazer Nedir?\n2.3. Lazer Kesim Makinesiyle/el ile Maket Parçalarının Kesimi – 2.3.2. CNC Lazer Kesim Makinesi\n2.3. Lazer Kesim Makinesiyle/el ile Maket Parçalarının Kesimi – 2.3.3. CNC Lazer Kesim Makinesinin Kullanımı\n2.3. Lazer Kesim Makinesiyle/el ile Maket Parçalarının Kesimi – 2.3.4. CNC Lazer Kesim Makinesine Uygun Maket Malzemelerinin Seçimi",
           "D": "Maket provasını açıklar.\nMaket provasının önemini sıralar.\nMarkalama işlemini açıklar.\nMaket prova yapma yöntemlerini belirler.\nMaket provası yapılmasını açıklar.\nİskelet provası yapar.\nMaket montaj tanımını açıklar.\nMaket montaj çeşitlerini sıralar.\nMaket montaj yapma kurallarını açıklar.\nMaket montaj yapma çeşitlerini açıklar.",
           "weights": "1,1,3,13,4,4,1,1,6,6"
         },
         {
           "theme": "Maket Cephe Kaplaması",
           "hours": "20",
-          "E": "Maket Kaplama Malzemesi – Mimari Projeye Uygun Cephe Kaplama Malzemelerin Seçimi\nMimari Maketlerde Cephelerin Boyanması\nMimari Maket Boyamasında Kullanılan Ekipmanlar\nKaplama Malzemelerini Cephelere Yapıştırma",
+          "E": "4.1. Maket Kaplama Malzemesi – 4.1.1. Mimari Projeye Uygun Cephe Kaplama Malzemelerin Seçimi\n4.1. Maket Kaplama Malzemesi – 4.1.2. Mimari Maketlerde Cephelerin Boyanması\n4.1. Maket Kaplama Malzemesi – 4.1.3. Mimari Maket Boyamasında Kullanılan Ekipmanlar\n4.2. Maket Cephe Kaplamasını Yapma – 4.2.1. Kaplama Malzemelerini Cephelere Yapıştırma",
           "D": "Cephe kaplama malzemelerini tanımlar.\nCephe kaplama malzemelerinin hazırlama kurallarını sıralar.\nÇevre düzenleme kaplama malzemelerini hazırlar.\nCephe kaplaması yapma yöntemlerini açıklar.",
           "weights": "6,1,7,7"
         },
         {
           "theme": "Maket Çevre Düzenlemesi",
           "hours": "16",
-          "E": "Maket Tabanı Yapımında Malzeme Seçimi ve Oluşturulması\nMaket Tabanına Maketin Yapıştırılması\nMaket Çevre Düzenleme Elemanları\nMaket Çevre Düzenleme Elemanlarının Yerlerinin Tespit Edilmesi\nBazı Çevre Düzenleme Elemanlarının İmalatı ve Yapıştırılması",
+          "E": "5.1. Maket Tabanına Maket Montajı – 5.1.1. Maket Tabanı Yapımında Malzeme Seçimi ve Oluşturulması\n5.1. Maket Tabanına Maket Montajı – 5.1.2. Maket Tabanına Maketin Yapıştırılması\n5.2. Vaziyet Planına Göre Maket Çevre Düzenleme Elemanlarının Yerlerini – 5.2.1. Maket Çevre Düzenleme Elemanları\n5.2. Vaziyet Planına Göre Maket Çevre Düzenleme Elemanlarının Yerlerini – 5.2.2. Maket Çevre Düzenleme Elemanlarının Yerlerinin Tespit Edilmesi\n5.3. Maket Çevre Düzenleme Elemanları Montajı – 5.3.1. Bazı Çevre Düzenleme Elemanlarının İmalatı ve Yapıştırılması",
           "D": "Maket altlığını tanımlar.\nMontaj yapma araçlarını sıralar.\nMaketin zemine montajında iş sırasını açıklar.\nMaketi zemine monte eder.\nÇevre düzenleme elemanlarının çeşitlerini sıralar.",
           "weights": "7,5,4,4,4"
         }

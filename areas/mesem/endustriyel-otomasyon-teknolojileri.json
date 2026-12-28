@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 1,
+  "version": 3,
   "area": "Endüstriyel Otomasyon Teknolojileri",
   "courses": [
     {
@@ -167,7 +167,7 @@
         {
           "theme": "Mikrodenetleyiciyi Programlama",
           "hours": "36",
-          "E": "Mikro İşlemci / Programlama Yazılımının Kurulumu\nDDRx Kaydedicisi / Bitwise Operatörler\nMikrodenetleyiciyle Buton Kontrolü / Matris LED Display\nKarakter LCD / Step Motorlar\nSPI Haberleşmesi / ADC’nin İç Yapısı\nDAC / Z/S0 Çalışma Modları\nÖn Ölçekleyici (Prescaler) Kullanımı\nZ/S0 Modülünde Z/S Kesmelerinin Etkinleştirilmesi\nZ/S1 PWM Çalışma Modları / Z/S1 Modülü Z/S Kaydedicileri\nZ/S1 Çıkış Karşılaştırma Kaydedicileri\nZ/S2 Modülü / Z/S2 Modülünde Çıkış Karşılaştırma Kaydedicileri\nZ/S2 Modülünde Z/S Kesmelerinin Etkinleştirilmesi",
+          "E": "2.1. Mikrodenetleyici ve Programlama – 2.1.1. Mikro İşlemci / 2.1.5. Programlama Yazılımının Kurulumu\n2.2. Mikrodenetleyiciyle Giriş - Çıkış Kontrolü – 2.2.1. DDRx Kaydedicisi / 2.2.5. Bitwise Operatörler\n2.2.6. Mikrodenetleyiciyle Buton Kontrolü / 3.2.2. Matris LED Display\n3.2.3. Karakter LCD / 3.4.2. Step Motorlar\n3.5.1. SPI Haberleşmesi / 4.1.3. ADC’nin İç Yapısı\n4.1. Mikrodenetleyici Adc ve Dac Çevrim Kontrolü – 4.1.5. DAC / 4.1.9. Z/S0 Çalışma Modları\n4.1. Mikrodenetleyici Adc ve Dac Çevrim Kontrolü – 4.1.10. Ön Ölçekleyici (Prescaler) Kullanımı / 4.1.14. Z/S0 Modülü Çıkış Karşılaştırma Kaydedicileri\n4.1. Mikrodenetleyici Adc ve Dac Çevrim Kontrolü – 4.1.15. Z/S0 Modülünde Z/S Kesmelerinin Etkinleştirilmesi / 4.1.19. Z/S1 Giriş Yakalama Birimi\n4.1. Mikrodenetleyici Adc ve Dac Çevrim Kontrolü – 4.1.20. Z/S1 PWM Çalışma Modları / 4.1.24. Z/S1 Modülü Z/S Kaydedicileri\n4.1. Mikrodenetleyici Adc ve Dac Çevrim Kontrolü – 4.1.25. Z/S1 Çıkış Karşılaştırma Kaydedicileri / 4.1.29. Z/S1 Modülü Çalıştırma Adımları\n4.1. Mikrodenetleyici Adc ve Dac Çevrim Kontrolü – 4.1.30. Z/S2 Modülü / 4.1.34. Z/S2 Modülünde Çıkış Karşılaştırma Kaydedicileri\n4.1.35. Z/S2 Modülünde Z/S Kesmelerinin Etkinleştirilmesi / 4.2.2. Haricî Sıcaklık Algılayıcısı",
           "D": "Mikrodenetleyici çeşitlerini sıralar.\nMikrodenetleyicinin donanım özelliklerini açıklar.\nMikrodenetleyici programlama dillerini sıralar.\nMikrodenetleyici programlama dillerini özelliklerini açıklar.\nMikrodenetleyiciyi seçer.\nMikrodenetleyici programlama dilini seçer.\nMikrodenetleyicinin giriş çıkış özelliklerini açıklar.\nMikrodenetleyici programlama dilinin giriş - çıkış fonksiyon özelliklerini açıklar.\nMikrodenetleyicinin giriş - çıkışlarını işe uygun olarak ayarlar.\nMikrodenetleyici programlama dili ile temel program yazar.\nMikrodenetleyici için program yükleme cihazlarını sıralar.\nYükleme programının özelliklerini açıklar.",
           "weights": "30,19,30,30,30,12,4,11,7,10,5,5"
         },
@@ -238,7 +238,7 @@
         {
           "theme": "Açık Çevrim Kontrolü",
           "hours": "20",
-          "E": "Açık Çevrim Kontrolü ve Otomatik Kontrol Türleri\nAçık Çevrim Yöntemleri ve Blok Şeması",
+          "E": "1.1. Açık Çevrim Kontrolü ve Otomatik Kontrol Türleri\n1.2. Açık Çevrim Yöntemleri ve Blok Şeması",
           "D": "Açık çevrim kontrolü kavramını açıklar.\nAçık çevrim yöntemlerini açıklar.",
           "weights": "3,3"
         },

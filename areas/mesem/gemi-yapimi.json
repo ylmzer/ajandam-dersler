@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 1,
+  "version": 3,
   "area": "Gemi Yapımı",
   "courses": [
     {
@@ -23,14 +23,14 @@
         {
           "theme": "İki Boyutlu Çizim Uygulamaları",
           "hours": "28",
-          "E": "Çizim Ekranının Tanıtılması\nYatay ve Dikey Çizgiler Çizme\nİki Boyutlu Açılı Çizim Eksenleri",
+          "E": "1.1. İki Boyutlu Yatay ve Dikey Çizim Komutları – 1.1.1. Çizim Ekranının Tanıtılması\n1.1. İki Boyutlu Yatay ve Dikey Çizim Komutları – 1.1.2. Yatay ve Dikey Çizgiler Çizme\n1.2. İki Boyutlu Açılı Çizim Komutları – 1.2.1. İki Boyutlu Açılı Çizim Eksenleri",
           "D": "İki boyutlu çizim ekran ayarlarını sıralar.\nİki boyutlu çizim ekran ayarlarını yapar.\nGeometrik şekilleri sıralar.",
           "weights": "1,10,10"
         },
         {
           "theme": "İki Boyutlu Çizim Düzenleme",
           "hours": "30",
-          "E": "Üç Boyutlu Çizim Ekranı\nÜç Boyutlu Çizim Için Kullanılan Menüler\nÜç Boyutlu Çizim Ekranını Kaydetme\nKatı Model Oluşturmak Için Kullanılan Araç Çubukları\nGörünüş Çıkarma Menüleri",
+          "E": "3.1. Üç Boyutlu Çizim Menüleri – 3.1.1. Üç Boyutlu Çizim Ekranı\n3.1. Üç Boyutlu Çizim Menüleri – 3.1.2. Üç Boyutlu Çizim Için Kullanılan Menüler\n3.1. Üç Boyutlu Çizim Menüleri – 3.1.3. Üç Boyutlu Çizim Ekranını Kaydetme\n3.2. Katı Model Oluşturma – 3.2.1. Katı Model Oluşturmak Için Kullanılan Araç Çubukları\n3.3. Katı Modelden Görünüş Çıkarma – 3.3.1. Görünüş Çıkarma Menüleri",
           "D": "Görüntü kontrol komutlarını açıklar.\nEkran büyütme-küçültme komutlarını uygular.\nKopyalama ve çoğaltma komutlarını kullanır.\nDöndürme ve aynalama komutlarını kullanır.\nÖlçülendirme komutlarını sıralar.",
           "weights": "1,3,7,12,12"
         },
@@ -43,14 +43,14 @@
         {
           "theme": "Ofset Oluşturma",
           "hours": "24",
-          "E": "Ofset Tablosu Oluşturmak – Endaze ve Endaze Teorisi\nOfset Tablosu Oluşturmak – Geminin Ana Elemanları\nOfset Tablosu Oluşturmak – Geminin Ana Boyutları\nŞiyer Eğrisi Çizmek",
+          "E": "4.1. Ofset Tablosu Oluşturmak – 4.1.1. Endaze ve Endaze Teorisi\n4.1. Ofset Tablosu Oluşturmak – 4.1.2. Geminin Ana Elemanları\n4.1. Ofset Tablosu Oluşturmak – 4.1.3. Geminin Ana Boyutları\n4.2. Şiyer Eğrisi (sheer Lıne) – 4.2.3. Şiyer Eğrisi Çizmek",
           "D": "Ofset tablosu açıklar.\nGemi tonajlarını listeler.\nŞiyer eğrisini açıklar.\nŞiyer çizimi için gerekli hesaplamaları sıralar.",
           "weights": "1,1,14,14"
         },
         {
           "theme": "Bilgisayarda Endaze Çizimi",
           "hours": "32",
-          "E": "Ofset Tablosuna Uygun En Kesitleri (Posta Eğrileri) Çizmek\nOfset Tablosuna Uygun Batok Eğrileri Çizmek\nOfset Tablosuna Uygun Su Hattı Eğrileri Çizmek\nOfset Tablosuna Uygun Diyagonal Eğrisi Çizmek",
+          "E": "5.1. En Kesitlerin (postaların) Çizimi – 5.1.1. Ofset Tablosuna Uygun En Kesitleri (Posta Eğrileri) Çizmek\n5.2. Batok Eğrisi – 5.2.1. Ofset Tablosuna Uygun Batok Eğrileri Çizmek\n5.3. Su Hatları – 5.3.1. Ofset Tablosuna Uygun Su Hattı Eğrileri Çizmek\n5.4. Diyagonal Eğrisi – 5.4.1. Ofset Tablosuna Uygun Diyagonal Eğrisi Çizmek",
           "D": "Posta kesitini (en kesitleri) açıklar.\nBatok eğrilerini açıklar.\nBatok eğrilerini çizer.\nSu hattı eğrileri çizer.",
           "weights": "8,12,7,7"
         }

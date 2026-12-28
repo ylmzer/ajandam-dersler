@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 1,
+  "version": 3,
   "area": "Denizcilik",
   "courses": [
     {
@@ -72,7 +72,7 @@
         {
           "theme": "Personel Emniyeti ve Sosyal Sorumluluk",
           "hours": "18",
-          "E": "Acil Durum\nEmniyetli Çalışma",
+          "E": "1.1. Acil Durum\n1.2. Emniyetli Çalışma",
           "D": "Genel güvenlik tedbirlerini açıklar.\nÇalışma ekibini oluşturur ve görev dağılımı yapar.",
           "weights": "4,4"
         },
@@ -85,14 +85,14 @@
         {
           "theme": "Denizde Kişisel Canlı Kalma Teknikleri",
           "hours": "18",
-          "E": "Denize Atlama\nSuda Hareket Tarzı\nSu İçinden Can Salına Çıkış",
+          "E": "2.1. Denize Atlama\n2.2. Suda Hareket Tarzı\n2.3. Su İçinden Can Salına Çıkış",
           "D": "Kişisel can kurtarma araçlarını listeler.\nYüzdürücü giysinin (immersion suit) özelliklerini açıklar.\nKişisel can kurtarma araçlarının kontrol kartlarını doldurur.",
           "weights": "2,2,2"
         },
         {
           "theme": "Can Kurtarma Araçlarını Kullanma",
           "hours": "18",
-          "E": "Kişisel Can Kurtarma Donanımı\nCan Kurtarma Vasıtaları\nPayroteknik Malzemeler\nDiğer Can Kurtarma Teçhizatı",
+          "E": "1.1. Kişisel Can Kurtarma Donanımı\n1.2. Can Kurtarma Vasıtaları\n1.3. Payroteknik Malzemeler\n1.4. Diğer Can Kurtarma Teçhizatı",
           "D": "Can salları ve can kurtarma filikalarının özelliklerini açıklar.\nCan salları ve can kurtarma filikalarının gemiye alınma yöntemlerini tanımlar.\nBakım ve tutum yöntemlerini açıklar.\nCan salları ve can kurtarma donanımı bakım tutumunu yapar kontrol listelerini doldurur.",
           "weights": "2,2,2,2"
         }
