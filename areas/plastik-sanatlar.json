@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 3,
+  "version": 4,
   "area": "Plastik Sanatlar",
   "courses": [
     {
@@ -331,9 +331,9 @@
         {
           "theme": "Ürün Tarama",
           "hours": "14",
-          "E": "2.1. Ürün Taraması – 2.1.1. 3D Tarama Parametreleri (Değişkenleri)\n2.1. Ürün Taraması – 2.1.2. Matlaştırma Boyaları ve Spreyleri\n2.1. Ürün Taraması – 2.1.3. Işık ve Mesafe Ölçümleri\n2.2. Verileri Birleştirme – 2.2.1. Verileri Birleştirme Aşamaları\n2.2. Verileri Birleştirme – 2.2.2. Verileri Birleştirme Yöntemleri",
-          "D": "Ürün taramasını başlatır.\nTarama parametreleri açıklanır.\nTarama parametrelerini kullanarak ürünün taranması sağlanır.\nVerileri birleştirme açıklanır.\nDecimate yöntemi açıklanır.",
-          "weights": "1,1,4,1,1"
+          "E": "2.1. Ürün Taraması – 2.1.1. 3D Tarama Parametreleri (Değişkenleri)\n2.1. Ürün Taraması – 2.1.2. Matlaştırma Boyaları ve Spreyleri\n2.1. Ürün Taraması – 2.1.3. Işık ve Mesafe Ölçümleri\n2.2. Verileri Birleştirme – 2.2.1. Verileri Birleştirme Aşamaları\n2.2. Verileri Birleştirme – 2.2.2. Verileri Birleştirme Yöntemleri – 2.2.2.1. Delikleri Doldurma (Fill Holes) Yöntemi\n2.2. Verileri Birleştirme – 2.2.2. Verileri Birleştirme Yöntemleri – 2.2.2.2. Düzleme (Smooth) Yöntemi\n2.2. Verileri Birleştirme – 2.2.2. Verileri Birleştirme Yöntemleri – 2.2.2.3. Detay Azaltma (Decimate) Yöntemi\n2.2. Verileri Birleştirme – 2.2.2. Verileri Birleştirme Yöntemleri – 2.2.2.4. Hizalama (Aligment) Yöntemi",
+          "D": "Ürün taramasını başlatır.\nÜrün taraması açıklanır.\nMatlaştırma boyaları ve spreyleri açıklanır.\nIşık ve mesafe ölçümleri açıklanır.\nPaket programlardaki menüleri kullanarak verileri birleştirir.\nFill holes yöntemi açıklanır.\nSmooth yöntemi açıklanır.\nAlligment yöntemi açıklanır.",
+          "weights": "1,1,4,1,1,1,1,1"
         },
         {
           "theme": "Tarama Cihazı ile Yüzey Oluşturma",
@@ -373,8 +373,8 @@
         {
           "theme": "Tiffany Vitray",
           "hours": "72",
-          "E": "1.1. Vitray – 1.1.1. Vitrayın Tarihçesi\n1.1. Vitray – 1.1.2. Vitrayın Teknik Özellikleri\n1.1. Vitray – 1.1.3. Vitray Tekniğinde Tasarımın Önemi\n1.1. Vitray – 1.1.4. Vitray Çeşitleri\n1.2. Tıffany Vitray Hazırlığı – 1.2.1. Tiffany Vitrayın Tarihçesi\n1.2. Tıffany Vitray Hazırlığı – 1.2.2. Tiffany Vitrayın Teknik Özellikleri\n1.2. Tıffany Vitray Hazırlığı – 1.2.3. Tiffany Vitrayda Kullanılan Araç Gereç\n1.3. Tıffany Vitray Uygulama Aşamaları – 1.3.1. Tiffany Vitray Tekniğinde Desen Çizme\n1.3. Tıffany Vitray Uygulama Aşamaları – 1.3.2. Tiffany Vitray Tekniğinde Karton\n1.3. Tıffany Vitray Uygulama Aşamaları – 1.3.3. Tiffany Vitray Tekniğinde Cam Kesimi Yapma\n1.3. Tıffany Vitray Uygulama Aşamaları – 1.3.4. Kesilen Camlara Rodaj ve\n1.3. Tıffany Vitray Uygulama Aşamaları – 1.3.5. Tiffany Vitray Parçalarının / 1.3.6. Tiffany Vitray Montajını Yapma",
-          "D": "Vitrayın tarihçesi, teknik özellikleri ve çeşitlerini açıklar.\nVitrayın tarihçesi, teknik özellikleri ve çeşitlerini açıklar.\nTiffany vitray tekniğinde desen çizer.\nTiffany vitray tekniğinde desen çizer.\nTiffany vitray tekniğinde karton kalıp hazırlar.\nTiffany vitray tekniğinde karton kalıp hazırlar.\nTiffany vitray tekniğinde cam kesimi yapar.\nKesilen camlara rodaj ve bakır kaplama yapar.\nKesilen camlara rodaj ve bakır kaplama yapar.\nVitray parçalarının birleştirmesini yapar.\nVitray parçalarının birleştirmesini yapar.\nVitray montajını yapar."
+          "E": "1.1. Vitray – 1.1.1. Vitrayın Tarihçesi\n1.1. Vitray – 1.1.2. Vitrayın Teknik Özellikleri – 1.1.2.1. Vitrayda Işık ve Rengin Önemi\n1.1. Vitray – 1.1.2. Vitrayın Teknik Özellikleri – 1.1.2.2. Vitrayın Kullanım Alanları\n1.1. Vitray – 1.1.2. Vitrayın Teknik Özellikleri – 1.1.2.3. Vitray Deseni İçin\n1.1. Vitray – 1.1.2. Vitrayın Teknik Özellikleri – 1.1.2.4. Vitray Yapımında Kullanılan\n1.1. Vitray – 1.1.3. Vitray Tekniğinde Tasarımın Önemi\n1.1. Vitray – 1.1.4. Vitray Çeşitleri\n1.2. Tıffany Vitray Hazırlığı – 1.2.1. Tiffany Vitrayın Tarihçesi\n1.2. Tıffany Vitray Hazırlığı – 1.2.2. Tiffany Vitrayın Teknik Özellikleri\n1.2. Tıffany Vitray Hazırlığı – 1.2.3. Tiffany Vitrayda Kullanılan Araç Gereç\n1.3. Tıffany Vitray Uygulama Aşamaları – 1.3.1. Tiffany Vitray Tekniğinde Desen Çizme\n1.3. Tıffany Vitray Uygulama Aşamaları – 1.3.2. Tiffany Vitray Tekniğinde Karton\n1.3. Tıffany Vitray Uygulama Aşamaları – 1.3.3. Tiffany Vitray Tekniğinde Cam Kesimi Yapma\n1.3. Tıffany Vitray Uygulama Aşamaları – 1.3.4. Kesilen Camlara Rodaj ve\n1.3. Tıffany Vitray Uygulama Aşamaları – 1.3.5. Tiffany Vitray Parçalarının\n1.3. Tıffany Vitray Uygulama Aşamaları – 1.3.6. Tiffany Vitray Montajını Yapma",
+          "D": "Vitrayın tarihçesi, teknik özellikleri ve çeşitlerini açıklar.\nVitrayın tarihçesi, teknik özellikleri ve çeşitlerini açıklar.\nVitrayın tarihçesi, teknik özellikleri ve çeşitlerini açıklar.\nTiffany vitray tekniğinde desen çizer.\nTiffany vitray tekniğinde desen çizer.\nTiffany vitray tekniğinde karton kalıp hazırlar.\nTiffany vitray tekniğinde karton kalıp hazırlar.\nTiffany vitray tekniğinde cam kesimi yapar.\nTiffany vitray tekniğinde cam kesimi yapar.\nTiffany vitray tekniğinde cam kesimi yapar.\nKesilen camlara rodaj ve bakır kaplama yapar.\nKesilen camlara rodaj ve bakır kaplama yapar.\nVitray parçalarının birleştirmesini yapar.\nVitray parçalarının birleştirmesini yapar.\nVitray montajını yapar.\nVitray montajını yapar."
         },
         {
           "theme": "Kurşunlu Vitray",
