@@ -1154,6 +1154,10 @@ def parse_toc_structure(toc_text: str) -> list[dict]:
                 pending_unit_num = ln.rstrip(".")
             continue
         if TOC_IGNORE_RE.search(ln) and not re.match(r"^\d+\s*\.\s*\d+", ln):
+            if units and re.search(r"ÖLÇME|OLCME", ln.upper()):
+                _, end_pg = _clean_toc_title(ln)
+                if isinstance(end_pg, int):
+                    units[-1]["end_page"] = end_pg
             pending_unit_num = None
             continue
         # Handle split unit number line ("2." followed by "PAZARLAMA KARMASI YAKLAŞIMLARI").
@@ -1230,7 +1234,11 @@ def extract_book_toc_structure(pdf_path: Path) -> list[dict]:
     return parse_toc_structure("\n".join(toc_chunks))
 
 
-def _collapse_toc_items(items: list[dict], max_items: int) -> tuple[list[str], list[int]]:
+def _collapse_toc_items(
+    items: list[dict],
+    max_items: int,
+    unit_end_page: int | None = None,
+) -> tuple[list[str], list[int]]:
     """Select clean level-2/level-3/level-4 sub-headings with TOC numbers (no page numbers) and optional weights."""
     d2 = [it for it in items if it["depth"] == 2]
     d3 = [it for it in items if it["depth"] == 3]
@@ -1336,11 +1344,23 @@ def _collapse_toc_items(items: list[dict], max_items: int) -> tuple[list[str], l
     pages = [pg for _, pg in deduped]
     weights: list[int] = []
     if len(labels) >= 2 and all(isinstance(pg, int) for pg in pages):
-        for i, pg in enumerate(pages):
-            if i + 1 < len(pages) and pages[i + 1] > pg:
-                weights.append(max(1, min(30, pages[i + 1] - pg)))
+        i = 0
+        while i < len(pages):
+            pg = pages[i]
+            j = i + 1
+            while j < len(pages) and pages[j] <= pg:
+                j += 1
+            if j < len(pages):
+                next_pg = pages[j]
+            elif isinstance(unit_end_page, int) and unit_end_page > pg:
+                next_pg = unit_end_page
             else:
-                weights.append(weights[-1] if weights else 2)
+                next_pg = pg + 1
+            span = max(1, next_pg - pg)
+            count = j - i
+            per_item = max(2, min(200, round(10.0 * span / count)))
+            weights.extend([per_item] * count)
+            i = j
     return labels, weights
 
 
@@ -1379,7 +1399,16 @@ def enrich_course_with_book_toc(course: dict, toc_units: list[dict], max_subtopi
         has_d4 = any(it.get("depth") == 4 for it in toc_units[best_i]["items"])
         effective_max = max(max_subtopics, 24) if has_d4 else max_subtopics
         cap = max(1, min(hours, effective_max))
-        labels, weights = _collapse_toc_items(toc_units[best_i]["items"], cap)
+        unit_end_page = toc_units[best_i].get("end_page")
+        if not isinstance(unit_end_page, int) and best_i + 1 < len(toc_units):
+            nxt_pg = toc_units[best_i + 1].get("page")
+            if isinstance(nxt_pg, int):
+                unit_end_page = nxt_pg
+        labels, weights = _collapse_toc_items(
+            toc_units[best_i]["items"],
+            cap,
+            unit_end_page=unit_end_page,
+        )
         existing_topics = [t.strip() for t in unit.get("E", "").split("\n") if t.strip()]
         if len(labels) >= max(2, len(existing_topics)):
             outcomes = [o.strip() for o in unit.get("D", "").split("\n") if o.strip()]

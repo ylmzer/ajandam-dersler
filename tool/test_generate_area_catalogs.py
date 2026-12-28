@@ -303,6 +303,26 @@ class GenerateAreaCatalogsTest(unittest.TestCase):
         self.assertIn("2.1.6.2. Stok Kartı Açma", e_text)
         self.assertNotIn("41", e_text)
 
+    def test_toc_fractional_page_weights(self) -> None:
+        toc_text = """
+        İÇİNDEKİLER
+        2. STOK TAKİBİ VE CARİ İŞLEMLER ................................ 35
+        2.1. Stok Kavramı ............................................... 39
+        2.2. Stok Kartı Kullanım Amacı .................................. 39
+        2.3. Stok Hareketleri ........................................... 40
+        2. ÖLÇME VE DEĞERLENDİRME ....................................... 46
+        """
+        toc_units = gen.parse_toc_structure(toc_text)
+        self.assertEqual(toc_units[0].get("end_page"), 46)
+        labels, weights = gen._collapse_toc_items(
+            toc_units[0]["items"],
+            6,
+            unit_end_page=toc_units[0].get("end_page"),
+        )
+        self.assertEqual(len(labels), 3)
+        # 2 items share page 39 -> 5 each; 1 item spans pages 40..46 -> 60.
+        self.assertEqual(weights, [5, 5, 60])
+
     def test_shard_and_rebuild_index_only(self) -> None:
         all_areas = sorted(gen.load_area_courses().keys())
         shards = [gen.apply_shard(all_areas, f"{i}/4") for i in range(4)]
