@@ -1231,32 +1231,39 @@ def extract_book_toc_structure(pdf_path: Path) -> list[dict]:
 
 
 def _collapse_toc_items(items: list[dict], max_items: int) -> tuple[list[str], list[int]]:
-    """Select clean level-2/level-3 sub-headings (no page numbers) and optional page-span weights."""
-    # Prefer depth 3 when available and meaningful; fall back to depth 2.
+    """Select clean level-2/level-3 sub-headings with TOC numbers (no page numbers) and optional weights."""
     d2 = [it for it in items if it["depth"] == 2]
     d3 = [it for it in items if it["depth"] == 3]
-    # Build (label, page, parent_d2_title) candidates.
     candidates: list[tuple[str, int | None]] = []
     if len(d3) >= 2:
-        current_d2 = ""
+        current_d2_code = ""
+        current_d2_title = ""
         for it in items:
             if it["depth"] == 2:
-                current_d2 = it["title"]
+                current_d2_code = str(it.get("code", "")).strip()
+                current_d2_title = str(it.get("title", "")).strip()
             elif it["depth"] == 3:
                 # Skip duplicate/all-caps activity summaries like "STOK KARTI OLUŞTURMA ... UYGULAMASI"
                 if it["title"].upper().endswith("UYGULAMASI") and it["code"].endswith(".1"):
-                    # Keep only if we don't already have this section's real topics
                     if any(it["code"].rsplit(".", 1)[0] in c[0] for c in candidates):
                         continue
-                prefix_ok = current_d2 and len(current_d2) <= 28
-                label = (
-                    f"{current_d2} – {it['title']}"
-                    if prefix_ok and normalize_match_key(current_d2.split()[0]) not in normalize_match_key(it["title"])
-                    else it["title"]
+                child_code = str(it.get("code", "")).strip()
+                child_label = f"{child_code}. {it['title']}" if child_code else it["title"]
+                d2_head = (
+                    f"{current_d2_code}. {current_d2_title}"
+                    if current_d2_code and current_d2_title
+                    else current_d2_title
                 )
-                candidates.append((label[:118].strip(), it.get("page")))
+                label = f"{d2_head} – {child_label}" if d2_head else child_label
+                candidates.append((label[:165].strip(), it.get("page")))
     elif len(d2) >= 1:
-        candidates = [(it["title"][:118].strip(), it.get("page")) for it in d2]
+        candidates = [
+            (
+                (f"{it['code']}. {it['title']}" if it.get("code") else it["title"])[:165].strip(),
+                it.get("page"),
+            )
+            for it in d2
+        ]
 
     # Deduplicate while keeping order.
     deduped: list[tuple[str, int | None]] = []
@@ -1285,10 +1292,20 @@ def _collapse_toc_items(items: list[dict], max_items: int) -> tuple[list[str], l
             else:
                 a = chunk[0][0].split(" – ")[-1]
                 b = chunk[-1][0].split(" – ")[-1]
-                prefix = chunk[0][0].split(" – ")[0] if " – " in chunk[0][0] and " – " in chunk[-1][0] and chunk[0][0].split(" – ")[0] == chunk[-1][0].split(" – ")[0] else ""
-                body = f"{a} / {b}" if len(a) + len(b) <= 68 else a
-                lbl = f"{prefix} – {body}" if prefix else body
-            grouped.append((lbl[:118].strip(), chunk[0][1]))
+                prefix = (
+                    chunk[0][0].split(" – ")[0]
+                    if " – " in chunk[0][0]
+                    and " – " in chunk[-1][0]
+                    and chunk[0][0].split(" – ")[0] == chunk[-1][0].split(" – ")[0]
+                    else ""
+                )
+                candidate_body = f"{a} / {b}"
+                full_with_prefix = f"{prefix} – {candidate_body}" if prefix else candidate_body
+                if len(full_with_prefix) <= 160:
+                    lbl = full_with_prefix
+                else:
+                    lbl = f"{prefix} – {a}" if prefix else a
+            grouped.append((lbl[:165].strip(), chunk[0][1]))
         deduped = grouped
 
     labels = [lbl for lbl, _ in deduped]
