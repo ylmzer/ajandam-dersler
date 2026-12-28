@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 2,
+  "version": 3,
   "area": "Bilişim Teknolojileri",
   "courses": [
     {
@@ -157,7 +157,7 @@
           "theme": "Veri Yönetimi ve Kalıcı Program Yapıları",
           "hours": "24",
           "D": "Gelişmiş veri yapılarını ve dosya sistemlerini kullanarak verileri organize edebilme\nGelişmiş veri yapılarını ve dosya sistemlerini kullanarak verileri organize edebilme\nGelişmiş veri yapılarını ve dosya sistemlerini kullanarak verileri organize edebilme\nGelişmiş veri yapılarını ve dosya sistemlerini kullanarak verileri organize edebilme\nGelişmiş veri yapılarını ve dosya sistemlerini kullanarak verileri organize edebilme\nGelişmiş veri yapılarını ve dosya sistemlerini kullanarak verileri organize edebilme",
-          "E": "Dosya Yolu (Path) Yönetimi: Mutlak ve Göreceli Yollar\nwith open() Bağlam Yöneticisi\nDosyadan Veri Okuma Yöntemleri\nVeri Formatları ve Denetim – Kod Editörü ile Yerel Sürüm Kontrolü (Git) ve GitHub Entegrasyonu\nVeri Bütünlüğü ve Sürüm Kontrolü: .gitignore Yapılandırması\nYapay Zekâ ve Veri Formatı Denetimi",
+          "E": "5.2.2. Dosya Yolu (Path) Yönetimi: Mutlak ve Göreceli Yollar\n5.2.3. with open() Bağlam Yöneticisi\n5.2.4. Dosyadan Veri Okuma Yöntemleri\n5.3. Veri Formatları ve Denetim – 5.3.2. Kod Editörü ile Yerel Sürüm Kontrolü (Git) ve GitHub Entegrasyonu\n5.3. Veri Formatları ve Denetim – 5.3.3. Veri Bütünlüğü ve Sürüm Kontrolü: .gitignore Yapılandırması\n5.3. Veri Formatları ve Denetim – 5.3.4. Yapay Zekâ ve Veri Formatı Denetimi",
           "steps": "Kullanıcı tercihlerini (tema, dil, ad) tutan iç içe geçmiş bir Profil Sözlüğü (dict) kurgulamak. Profil verilerini program kapandığında kaybolmaması için JSON dosyasına yazma ve okumak. YZ yardımıyla karmaşık veri setlerini JSON formatına dönüştürme ve .gitignore yapılandırmak.",
           "values": "D3.2, D16.3",
           "literacy": "OB7, OB2",
@@ -191,77 +191,77 @@
         {
           "theme": "Ağlara Giriş",
           "hours": "10",
-          "E": "Ağ İletişimi\nAğ Çeşitleri",
+          "E": "1.1. Ağ Sistemi Tasarımı – 1.1.1. Ağ İletişimi\n1.1. Ağ Sistemi Tasarımı – 1.1.2. Ağ Çeşitleri",
           "D": "Ağlara Giriş\nAğlara Giriş",
           "weights": "2,2"
         },
         {
           "theme": "Yerel Ağ Sistemleri",
           "hours": "20",
-          "E": "Bakır Kablo Kullanılarak Ağ Kablosu Hazırlama\nAğ Kablosu Hazırlama – Kablo Test Cihazının Kullanılması\nLAN Ağında Kullanılan Ağ Cihazları\nLAN Cihazlarının Ağdaki Görevleri\nDağıtıcılar (Hub)\nAğ Kablosu Hazırlama – Anahtarlar (Switch)\nAğ Kablosu Hazırlama – Yönlendiriciler (Router)\nAğ Kablosu Hazırlama – Kablosuz Erişim Noktaları (Access Point)\nAğ Kablosu Hazırlama – Modem\nAğ Çeşidine Göre Ağ Cihazı Seçme",
+          "E": "2.1. Ağ Kablosu Hazırlama – 2.1.1. Bakır Kablo Kullanılarak Ağ Kablosu Hazırlama\n2.1. Ağ Kablosu Hazırlama – 2.1.2. Kablo Test Cihazının Kullanılması\n2.1. Ağ Kablosu Hazırlama – 2.2.1. LAN Ağında Kullanılan Ağ Cihazları\n2.1. Ağ Kablosu Hazırlama – 2.2.2. LAN Cihazlarının Ağdaki Görevleri\n2.1. Ağ Kablosu Hazırlama – 2.2.3. Dağıtıcılar (Hub)\n2.1. Ağ Kablosu Hazırlama – 2.2.4. Anahtarlar (Switch)\n2.1. Ağ Kablosu Hazırlama – 2.2.5. Yönlendiriciler (Router)\n2.1. Ağ Kablosu Hazırlama – 2.2.6. Kablosuz Erişim Noktaları (Access Point)\n2.1. Ağ Kablosu Hazırlama – 2.2.7. Modem\n2.1. Ağ Kablosu Hazırlama – 2.2.8. Ağ Çeşidine Göre Ağ Cihazı Seçme",
           "D": "Yerel Ağ Sistemleri\nYerel Ağ Sistemleri\nYerel Ağ Sistemleri\nYerel Ağ Sistemleri\nYerel Ağ Sistemleri\nYerel Ağ Sistemleri\nYerel Ağ Sistemleri\nYerel Ağ Sistemleri\nYerel Ağ Sistemleri\nYerel Ağ Sistemleri",
           "weights": "4,2,2,2,1,2,1,1,1,1"
         },
         {
           "theme": "Ağ Hizmetleri",
           "hours": "20",
-          "E": "İstemci / Sunucu İlişkisi\nTCP Protokolü\nUDP Protokolü\nTaşıma Katmanında Kullanılan Port Numaraları\nKomut İstemci Kullanarak Port İzleme\nİletim Denetimi Protokolü / Internet Protokolü (TCP/IP) Modeli\nDoğru Ağ Protokolünü Seçme ve Kullanma",
+          "E": "3.1. Ağ Hizmetlerinde İletim (taşıma) Katmanı ve Port Kullanımı – 3.1.1. İstemci / Sunucu İlişkisi\n3.1. Ağ Hizmetlerinde İletim (taşıma) Katmanı ve Port Kullanımı – 3.1.2. TCP Protokolü\n3.1. Ağ Hizmetlerinde İletim (taşıma) Katmanı ve Port Kullanımı – 3.1.3. UDP Protokolü\n3.1. Ağ Hizmetlerinde İletim (taşıma) Katmanı ve Port Kullanımı – 3.1.4. Taşıma Katmanında Kullanılan Port Numaraları\n3.1. Ağ Hizmetlerinde İletim (taşıma) Katmanı ve Port Kullanımı – 3.1.6. Komut İstemci Kullanarak Port İzleme\n3.1. Ağ Hizmetlerinde İletim (taşıma) Katmanı ve Port Kullanımı – 3.3.2. İletim Denetimi Protokolü / Internet Protokolü (TCP/IP) Modeli\n3.1. Ağ Hizmetlerinde İletim (taşıma) Katmanı ve Port Kullanımı – 3.3.3. Doğru Ağ Protokolünü Seçme ve Kullanma",
           "D": "Ağ Hizmetleri\nAğ Hizmetleri\nAğ Hizmetleri\nAğ Hizmetleri\nAğ Hizmetleri\nAğ Hizmetleri\nAğ Hizmetleri",
           "weights": "2,1,1,1,15,1,1"
         },
         {
           "theme": "Ağ Adresleme",
           "hours": "30",
-          "E": "IPv4 Adres Yapısı\nAlt Ağ Maskesi\nIP Adresi Atama Türleri\nDHCP ile IP Adresi Atama\nAtanmış IP Bilgilerini Öğrenme\nIP Adresi Atama Türü Seçme\nCihazlara Elle IP Adresi Atama",
+          "E": "4.1. Kullanıcı Sayısına Göre Tcp/ıp Adres Sınıfları – 4.1.1. IPv4 Adres Yapısı\n4.1. Kullanıcı Sayısına Göre Tcp/ıp Adres Sınıfları – 4.1.4. Alt Ağ Maskesi\n4.2. Ağ Cihazlarına Tcp/ıp Adresi Girişi – 4.2.1. IP Adresi Atama Türleri\n4.2. Ağ Cihazlarına Tcp/ıp Adresi Girişi – 4.2.2. DHCP ile IP Adresi Atama\n4.2. Ağ Cihazlarına Tcp/ıp Adresi Girişi – 4.2.3. Atanmış IP Bilgilerini Öğrenme\n4.2. Ağ Cihazlarına Tcp/ıp Adresi Girişi – 4.2.4. IP Adresi Atama Türü Seçme\n4.2. Ağ Cihazlarına Tcp/ıp Adresi Girişi – 4.2.5. Cihazlara Elle IP Adresi Atama",
           "D": "Ağ Adresleme\nAğ Adresleme\nAğ Adresleme\nAğ Adresleme\nAğ Adresleme\nAğ Adresleme\nAğ Adresleme",
           "weights": "9,1,1,2,1,1,1"
         },
         {
           "theme": "Alt Ağlar",
           "hours": "50",
-          "E": "Alt Ağ\nAlt Ağ Oluşturma\nAlt Ağ Maskesi Hesaplama\nDeğişken Uzunluklu Alt Ağ Maskesi [VLSM (Variable Lenght Subnet Mask)]",
+          "E": "5.1. Alt Ağ Maskesi Hesaplama İşlemleri – 5.1.1. Alt Ağ\n5.1. Alt Ağ Maskesi Hesaplama İşlemleri – 5.1.2. Alt Ağ Oluşturma\n5.1. Alt Ağ Maskesi Hesaplama İşlemleri – 5.1.3. Alt Ağ Maskesi Hesaplama\n5.1. Alt Ağ Maskesi Hesaplama İşlemleri – 5.1.4. Değişken Uzunluklu Alt Ağ Maskesi [VLSM (Variable Lenght Subnet Mask)]",
           "D": "Alt Ağlar\nAlt Ağlar\nAlt Ağlar\nAlt Ağlar",
           "weights": "1,2,2,2"
         },
         {
           "theme": "Anahtarlar",
           "hours": "40",
-          "E": "Anahtarlar\nAnahtarların Kablo Bağlantıları\nEthernet Çerçeve Yapısı\nAnahtarların Kullanım Yerleri\nAnahtar İşletim Sistemi\nAnahtar Arayüz Yapılandırma\nSwitch Virtual Interface (SVI) Yapılandırması\nTelnet, SSH ve Console Yapılandırma\nPort Hızı ve Duplexmodu Yapılandırma\nDHCP Yapılandırma\nYapılandırmayı Kaydetme ve Geri Yükleme",
+          "E": "6.1. Anahtarların Fiziksel Kurulumu – 6.1.1. Anahtarlar\n6.1. Anahtarların Fiziksel Kurulumu – 6.1.2. Anahtarların Kablo Bağlantıları\n6.1. Anahtarların Fiziksel Kurulumu – 6.1.3. Ethernet Çerçeve Yapısı\n6.1. Anahtarların Fiziksel Kurulumu – 6.1.5. Anahtarların Kullanım Yerleri\n6.2. Komut Arayüzü Kullanarak Temel Anahtar Yapılandırması – 6.2.1. Anahtar İşletim Sistemi\n6.2. Komut Arayüzü Kullanarak Temel Anahtar Yapılandırması – 6.2.2. Anahtar Arayüz Yapılandırma\n6.2. Komut Arayüzü Kullanarak Temel Anahtar Yapılandırması – 6.2.3. Switch Virtual Interface (SVI) Yapılandırması\n6.2. Komut Arayüzü Kullanarak Temel Anahtar Yapılandırması – 6.2.4. Telnet, SSH ve Console Yapılandırma\n6.2. Komut Arayüzü Kullanarak Temel Anahtar Yapılandırması – 6.2.5. Port Hızı ve Duplexmodu Yapılandırma\n6.2. Komut Arayüzü Kullanarak Temel Anahtar Yapılandırması – 6.2.6. DHCP Yapılandırma\n6.2. Komut Arayüzü Kullanarak Temel Anahtar Yapılandırması – 6.2.7. Yapılandırmayı Kaydetme ve Geri Yükleme",
           "D": "Anahtarlar\nAnahtarlar\nAnahtarlar\nAnahtarlar\nAnahtarlar\nAnahtarlar\nAnahtarlar\nAnahtarlar\nAnahtarlar\nAnahtarlar\nAnahtarlar",
           "weights": "1,1,4,4,5,7,7,5,1,2,2"
         },
         {
           "theme": "Sanal Yerel Alan Ağları (VLAN)",
           "hours": "50",
-          "E": "VLAN (Virtual Local Area Network – Sanal Yerel Alan Ağı)\nVLAN Avantajları\nVLAN Türleri\nAnahtarlama Cihazı Arayüz (PORT) VLAN Durumları\nVlan Oluşturma – Anahtar Cihazlarda Arayüz Dinamik Durum Güncellemesi\nYönetim VLAN’ları ve VLAN Arayüzleri\nVTP [VLAN Trunking Protocol (Sanal Yerel Ağ Aktarım Protokolü)]\nVLAN Veri Tabanını Silme\nVlan’lar Arası Yönlendirme – Yönlendirme\nVlan’lar Arası Yönlendirme – Yönlendirici Cihazda Farklı Fiziksel Arayüzler ile VLAN Yönlendirme\nTrunk ile VLAN’lar Arası Yönlendirme",
+          "E": "7.1. Vlan Oluşturma – 7.1.1. VLAN (Virtual Local Area Network – Sanal Yerel Alan Ağı)\n7.1. Vlan Oluşturma – 7.1.2. VLAN Avantajları\n7.1. Vlan Oluşturma – 7.1.3. VLAN Türleri\n7.1. Vlan Oluşturma – 7.1.4. Anahtarlama Cihazı Arayüz (PORT) VLAN Durumları\n7.1. Vlan Oluşturma – 7.1.8. Anahtar Cihazlarda Arayüz Dinamik Durum Güncellemesi\n7.1. Vlan Oluşturma – 7.1.9. Yönetim VLAN’ları ve VLAN Arayüzleri\n7.1. Vlan Oluşturma – 7.1.10. VTP [VLAN Trunking Protocol (Sanal Yerel Ağ Aktarım Protokolü)]\n7.1. Vlan Oluşturma – 7.1.11. VLAN Veri Tabanını Silme\n7.2. Vlan’lar Arası Yönlendirme – 7.2.1. Yönlendirme\n7.2. Vlan’lar Arası Yönlendirme – 7.2.2. Yönlendirici Cihazda Farklı Fiziksel Arayüzler ile VLAN Yönlendirme\n7.2. Vlan’lar Arası Yönlendirme – 7.2.3. Trunk ile VLAN’lar Arası Yönlendirme",
           "D": "Sanal Yerel Alan Ağları (VLAN)\nSanal Yerel Alan Ağları (VLAN)\nSanal Yerel Alan Ağları (VLAN)\nSanal Yerel Alan Ağları (VLAN)\nSanal Yerel Alan Ağları (VLAN)\nSanal Yerel Alan Ağları (VLAN)\nSanal Yerel Alan Ağları (VLAN)\nSanal Yerel Alan Ağları (VLAN)\nSanal Yerel Alan Ağları (VLAN)\nSanal Yerel Alan Ağları (VLAN)\nSanal Yerel Alan Ağları (VLAN)",
           "weights": "2,1,4,9,1,2,1,1,1,3,3"
         },
         {
           "theme": "LAN Yedekliliği",
           "hours": "40",
-          "E": "Yedekleme Gereksinimleri\nYedekleme Tasarımları\nYedekleme Zafiyetleri\nFarklı VLAN’lar İçin Temel Köprü Anahtarı Belirleme\nSTP Sürecinde Arayüz Durumları\nSTP Çalışan Topolojilerde Anahtar Arayüz Rolleri\nAnahtarlar Arası Çoklu Bağlantı STP Hesaplaması\nSTP Türleri\nSTP Güvenliği\nPort Kümeleme – Kümelenmiş Yeni Mantıksal Arayüzler Oluşturmak\nPort Kümeleme – Kümeleme Yöntemleri",
+          "E": "8.1. Yedeklilik Tasarımlarının Yapılması – 8.1.1. Yedekleme Gereksinimleri\n8.1. Yedeklilik Tasarımlarının Yapılması – 8.1.2. Yedekleme Tasarımları\n8.1. Yedeklilik Tasarımlarının Yapılması – 8.1.3. Yedekleme Zafiyetleri\n8.2. Stp-spannıngtree Protocol (kapsama Ağacı Protokolü) – 8.2.3. Farklı VLAN’lar İçin Temel Köprü Anahtarı Belirleme\n8.2. Stp-spannıngtree Protocol (kapsama Ağacı Protokolü) – 8.2.4. STP Sürecinde Arayüz Durumları\n8.2. Stp-spannıngtree Protocol (kapsama Ağacı Protokolü) – 8.2.5. STP Çalışan Topolojilerde Anahtar Arayüz Rolleri\n8.2. Stp-spannıngtree Protocol (kapsama Ağacı Protokolü) – 8.2.6. Anahtarlar Arası Çoklu Bağlantı STP Hesaplaması\n8.2. Stp-spannıngtree Protocol (kapsama Ağacı Protokolü) – 8.2.7. STP Türleri\n8.2. Stp-spannıngtree Protocol (kapsama Ağacı Protokolü) – 8.2.8. STP Güvenliği\n8.3. Port Kümeleme – 8.3.1. Kümelenmiş Yeni Mantıksal Arayüzler Oluşturmak\n8.3. Port Kümeleme – 8.3.2. Kümeleme Yöntemleri",
           "D": "LAN Yedekliliği\nLAN Yedekliliği\nLAN Yedekliliği\nLAN Yedekliliği\nLAN Yedekliliği\nLAN Yedekliliği\nLAN Yedekliliği\nLAN Yedekliliği\nLAN Yedekliliği\nLAN Yedekliliği\nLAN Yedekliliği",
           "weights": "2,1,16,1,4,2,1,1,3,3,3"
         },
         {
           "theme": "Üçüncü Katman Anahtarlar",
           "hours": "40",
-          "E": "Üçüncü Katman Anahtarlama ve Yönlendirici Cihazı Farkları\nÜçüncü Katman Anahtarlama Cihazlarının Kullanım Amaçları\nÜçüncü Katman Anahtarların – Statik Rota ile Yönlendirme\nÜçüncü Katman Anahtarların – Dinamik Rota ile Yönlendirme",
+          "E": "9.1. Üçüncü Katman Anahtarların – 9.1.2. Üçüncü Katman Anahtarlama ve Yönlendirici Cihazı Farkları\n9.1. Üçüncü Katman Anahtarların – 9.1.3. Üçüncü Katman Anahtarlama Cihazlarının Kullanım Amaçları\n9.1. Üçüncü Katman Anahtarların – 9.2.1. Statik Rota ile Yönlendirme\n9.1. Üçüncü Katman Anahtarların – 9.2.2. Dinamik Rota ile Yönlendirme",
           "D": "Üçüncü Katman Anahtarlar\nÜçüncü Katman Anahtarlar\nÜçüncü Katman Anahtarlar\nÜçüncü Katman Anahtarlar",
           "weights": "1,7,2,2"
         },
         {
           "theme": "Anahtar Güvenliği",
           "hours": "30",
-          "E": "Anahtar Güvenliği Port Yapılandırması Parametreleri\nAnahtar Güvenliği Yapılandırması İhlalleri\nDHCP Araya Girme (DHCP Snooping)\nDinamik ARP (Address Resolution Protocol) Denetlemesi\nVLAN Atlama (VLAN Hoppıng)\nDebug IP ICMP Events\nDebug SW-VLAN Packet",
+          "E": "10.1. Anahtar Port Güvenliği Yapılandırması (swıtchport Securıty) – 10.1.1. Anahtar Güvenliği Port Yapılandırması Parametreleri\n10.1. Anahtar Port Güvenliği Yapılandırması (swıtchport Securıty) – 10.1.2. Anahtar Güvenliği Yapılandırması İhlalleri\n10.1. Anahtar Port Güvenliği Yapılandırması (swıtchport Securıty) – 10.1.3. DHCP Araya Girme (DHCP Snooping)\n10.1. Anahtar Port Güvenliği Yapılandırması (swıtchport Securıty) – 10.1.4. Dinamik ARP (Address Resolution Protocol) Denetlemesi\n10.1. Anahtar Port Güvenliği Yapılandırması (swıtchport Securıty) – 10.1.6. VLAN Atlama (VLAN Hoppıng)\n10.1. Anahtar Port Güvenliği Yapılandırması (swıtchport Securıty) – 10.2.2. Debug IP ICMP Events\n10.1. Anahtar Port Güvenliği Yapılandırması (swıtchport Securıty) – 10.2.3. Debug SW-VLAN Packet",
           "D": "Anahtar Güvenliği\nAnahtar Güvenliği\nAnahtar Güvenliği\nAnahtar Güvenliği\nAnahtar Güvenliği\nAnahtar Güvenliği\nAnahtar Güvenliği",
           "weights": "1,4,2,4,4,4,4"
         },
         {
           "theme": "Geniş Alan Ağ Sistemleri",
           "hours": "30",
-          "E": "ADSL Modem\nYönlendiriciler",
+          "E": "11.1. Geniş Alan Ağ Teknolojileri (wan) – 11.2.1. ADSL Modem\n11.1. Geniş Alan Ağ Teknolojileri (wan) – 11.2.2. Yönlendiriciler",
           "D": "Geniş Alan Ağ Sistemleri\nGeniş Alan Ağ Sistemleri",
           "weights": "1,1"
         }
@@ -357,6 +357,307 @@
       "year": "2026-2027",
       "revision": 1,
       "book": "/upload/dersmateryali/pdf/NESNE TABANLI PROGRAMLAMA 10 (Bilişim Teknolojileri).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "AĞ SİSTEMLERİ VE YÖNLENDİRME 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/bilisim.rar",
+      "units": [
+        {
+          "theme": "Ağ Simülasyonu",
+          "hours": "16",
+          "E": "1.1. Simülasyon Programı – 1.1.1. Simülasyon Programının Kurulumu\n1.1. Simülasyon Programı – 1.1.2. Kullanıcı Arayüzü\n1.1. Simülasyon Programı – 1.1.3. Simülasyon Ortamına Cihaz Yerleşimi\n1.1. Simülasyon Programı – 1.1.4. Cihaz Konfigürasyonu\n1.1. Simülasyon Programı – 1.1.5. Simülasyon Modu\n1.1. Simülasyon Programı – 1.1.6. Packet Tracer Dosya Türleri",
+          "D": "Simülasyon programının temel özelliklerini açıklar.\nSimülasyon ortamına ağ cihazları yerleştirilir.\nCihazların bağlantıları yaptırılır.\nLAN cihazları yapılandırılır.\nBağlantı testi yaptırılır.\nWAN cihazlarının bağlantıları yaptırılır.",
+          "weights": "2,1,1,2,1,1"
+        },
+        {
+          "theme": "Kablosuz Ağlar",
+          "hours": "40",
+          "E": "2.1. Kablosuz Ağ Standartları ve Bileşenleri – 2.1.1. Kablosuz Ağ Teknolojileri\n2.1. Kablosuz Ağ Standartları ve Bileşenleri – 2.1.2. Kablosuz Ağ Standartları\n2.1. Kablosuz Ağ Standartları ve Bileşenleri – 2.1.3. Kablosuz Ağ Bileşenleri\n2.1. Kablosuz Ağ Standartları ve Bileşenleri – 2.1.4. Kablosuz Ağa Bağlantı\n2.1. Kablosuz Ağ Standartları ve Bileşenleri – 2.1.5. Kablosuz Ağ Kanal Seçimi\n2.3. Kablosuz Ağ Yapılandırması – 2.3.1. Kablosuz Ağ\n2.3. Kablosuz Ağ Yapılandırması – 2.3.2. Kablosuz Ağ Çeşitleri\n2.3. Kablosuz Ağ Yapılandırması – 2.3.3. Kablosuz Ağ Yapıları\n2.3. Kablosuz Ağ Yapılandırması – 2.3.4. WLAN Avantaj ve Dezavantajları\n2.3. Kablosuz Ağ Yapılandırması – 2.3.6. Kablosuz Ağ Tehditleri\n2.3. Kablosuz Ağ Yapılandırması – 2.3.7. Kablosuz Ağ Güvenliği\n2.3. Kablosuz Ağ Yapılandırması – 2.3.8. Kablosuz Ağ Testi / 2.3.9. Kablosuz Ağ Simülasyonu",
+          "D": "Ağdaki cihaz uyumluluğuna göre ağ standardını seçer.\nKablosuz ağ teknolojileri açıklanır.\nKablosuz ağ standartları listelenir.\nKablosuz ağ standartlarının özellikleri açıklanır.\nKablosuz ağ bileşenlerinin özellikleri açıklanır.\nCihazın kablosuz ağa nasıl bağlandığı açıklanır.\nDoğru çalışan kişisel alan ağ yapılandırmasını yapar.\nKişisel alan ağları listelenir.\nKişisel alan ağları açıklanır.\nDoğru çalışan kablosuz LAN yapılandırmasını yapar.\nKablosuz ağ cihazlarının yapılandırılması işlemi açıklanır.\nKablosuz ağı kullanacak cihazlar yapılandırılır.",
+          "weights": "3,2,1,4,4,1,1,2,4,1,3,3"
+        },
+        {
+          "theme": "Yönlendiriciler",
+          "hours": "64",
+          "E": "3.1. Yönlendiricilerin Yapısı ve Bağlantıları – 3.1.1. Yönlendirici Bileşenleri\n3.1. Yönlendiricilerin Yapısı ve Bağlantıları – 3.1.2. Yönlendirici Arayüz Bağlantıları\n3.2. Komut Arayüzü Kullanarak Kullanıcı Girişi – 3.2.1. Yardım Komutları\n3.3. Temel Yönlendirici Tanımlamaları – 3.3.1. Yönlendirici Cihaza İsim Verme\n3.3. Temel Yönlendirici Tanımlamaları – 3.3.2. Yönlendirici Şifreleme\n3.3. Temel Yönlendirici Tanımlamaları – 3.3.3. Seri Arayüz Yapılandırma / 3.3.4. Ethernet Arayüz Yapılandırma\n3.3. Temel Yönlendirici Tanımlamaları – 3.3.5. Yapılandırma Değişikliklerini Kaydetme\n3.4. Arayüz Yapılandırma – 3.4.1. Arayüz Tanımlama\n3.4. Arayüz Yapılandırma – 3.4.2. Arayüz Bağlantı Mesajları\n3.4. Arayüz Yapılandırma – 3.4.3. Yönlendirici Açılış Mesajları\n3.4. Arayüz Yapılandırma – 3.4.4. Yönlendirici Host Tablosu\n3.4. Arayüz Yapılandırma – 3.4.5. Kullanıcı Seviyeleri Oluşturma / 3.4.6. Yapılandırma Dosyalarını Uzak Sunucuya Yedekleme",
+          "D": "Ağ üzerinde uygun yere yönlendiricinin fiziksel kurulumunu yapar.\nYönlendiricinin ethernet, seri ve konsol bağlantıları yaptırılır.\nTerminal programı kullanılarak yönlendiriciye uzaktan bağlantı yaptırılır.\nYönlendirici komut arayüzünü kullanarak kullanıcı girişini yapar.\nTerminal programı kullanılarak yönlendiriciye bağlanılır.\nKullanıcı modları arasında geçiş yaptırılır.\nYönlendirici komutlarını kullanarak temel yönlendirici tanımlamalarını yapar.\nYönlendirici modları arasında geçiş yaptırılır.\nYönlendirici adını değiştirme anlatılır.\nYönlendirici açılış şifresini oluşturma anlatılır.\nSeri arayüzleri yapılandırma anlatılır.\nEthernet arayüzleri yapılandırma anlatılır.",
+          "weights": "1,8,1,1,3,2,1,2,1,1,3,3"
+        },
+        {
+          "theme": "Yönlendirme Temelleri ve Statik Yönlendirme",
+          "hours": "40",
+          "E": "4.1. Yönlendirme İşlemleri – 4.1.1. Yönlendirme Tabloları\n4.1. Yönlendirme İşlemleri – 4.1.2. Yönlendirme Komutları\n4.2. Yol Tanımlama Protokolleri – 4.2.1. Doğrudan Bağlı Rotalar\n4.2. Yol Tanımlama Protokolleri – 4.2.2. Statik Rotalar\n4.2. Yol Tanımlama Protokolleri – 4.2.3. Dinamik Olarak Güncellenmiş Rotalar\n4.2. Yol Tanımlama Protokolleri – 4.2.4. Varsayılan Rotalar\n4.3. Statik Yönlendirme İşlemleri – 4.3.1. Statik Yönlendirme Uygulaması\n4.3. Statik Yönlendirme İşlemleri – 4.3.2. Varsayılan Yönlendirme Uygulaması\n4.3. Statik Yönlendirme İşlemleri – 4.3.3. NAT (Ağ Adresi Dönüştürme) Protokolü\n4.3. Statik Yönlendirme İşlemleri – 4.3.4. Dinamik NAT Uygulaması\n4.3. Statik Yönlendirme İşlemleri – 4.3.5. Statik NAT Uygulaması",
+          "D": "Yönergelere göre yönlendirme protokollerini kullanır.\nYönergelere göre yönlendirme protokollerini kullanır.\nYönlendirme tabloları açıklanır.\nYönlendirme komutları açıklanır.\nYönlendirme komutları açıklanır.\nVerilen talimatlara göre yol tanımlama protokollerini kullanır.\nStatik yönlendirme işlemi yaptırılır.\nAğ adreslemesine göre statik yönlendirme yapar.\nAğ adreslemesine göre statik yönlendirme yapar.\n“iproute” komutu kullanılarak statik yönlendirme yapılması açıklanır.\nNAT yönlendirme işlemi yaptırılır.",
+          "weights": "1,1,1,1,1,30,30,3,8,3,3"
+        },
+        {
+          "theme": "Dinamik Yönlendirme İşlemleri",
+          "hours": "96",
+          "E": "5.1. Dinamik Yönlendirme – 5.1.1. Dinamik Yönlendirme Parametreleri\n5.1. Dinamik Yönlendirme – 5.1.2. Dinamik Yönlendirme Tablolarının Oluşumu / 5.1.3. Dinamik Yönlendirme Protokolü Grupları\n5.2. Yönlendirme Bilgisi Protokolü (rıp) – 5.2.1. RIP Özellikleri / 5.2.2. RIP Yapılandırması\n5.2. Yönlendirme Bilgisi Protokolü (rıp) – 5.2.3. RIP ve RIPv2’nin Farklılıkları / 5.2.4. Yönlendirici Arayüzlerinde RIP Paketlerinin Gönderiminin\n5.3. Ospf Yönlendirme Protokolü – 5.3.1. OSPF Özellikleri / 5.3.2. OSPF Aşamaları\n5.3. Ospf Yönlendirme Protokolü – 5.3.3. OSPF Yönlendirici Çeşitleri / 5.3.4. OSPF Yapılandırması\n5.3. Ospf Yönlendirme Protokolü – 5.3.5. OSPF Rota Maliyet Hesaplama / 5.3.6. Yayın Ağlarında OSPF\n5.3. Ospf Yönlendirme Protokolü – 5.3.7. OSPF ile Kimlik Doğrulama / 5.3.8. Farklı OSPF Alanları ve Varsayılan Rota Dağıtımı\n5.4. Eıgrp Yönlendirme Protokolü – 5.4.1. EIGRP Özellikleri / 5.4.2. EIGRP Paket Türleri\n5.4.3. EIGRP Yapılandırması / 5.5.1. BGP Özellikleri\n5.5. Sınır Ağ Geçidi Protokolü (bgp) – 5.5.2. BGP Mesajları / 5.5.3. BGP Komşuluk Türleri\n5.5. Sınır Ağ Geçidi Protokolü (bgp) – 5.5.4. BGP Komşuluğu Aşamaları / 5.5.5. BGP Yapılandırması",
+          "D": "İletişim kurallarına göre dinamik yönlendirme yapar.\nDinamik yönlendirmelerin amacı ve neler yapılabileceği açıklanır.\nDinamik yönlendirme hesaplamalarında kullanılabilecek parametreler açıklanır.\nDinamik yönlendirme tablolarının nasıl oluştuğu kavratılır.\nİletişim kurallarına, işleyiş ve davranışlarına göre farklı dinamik yönlendirme protokolleri tanıtılır.\nİç Ağ Geçidi (IGP) ve Dış Ağ Geçidi (EGP) yönlendirme protokolleri açıklanır.\nİstenen yönergelere uygun RIP yönlendirmesini yapılandırır.\nRIP yönlendirme protokolü ve özellikleri açıklanır.\nRIP yönlendirmesinin yapılandırılması uygulatılır.\nRIP ve RIPv2 farklılıkları açıklanır.\nYönlendirici arayüzlerinde RIP paketlerinin gönderiminin engellenmesi uygulatılır.\nİstenen yönergelere uygun OSPF yönlendirmesini yapılandırır.",
+          "weights": "1,3,7,11,11,8,17,8,1,12,1,1"
+        },
+        {
+          "theme": "WAN Konsepti",
+          "hours": "16",
+          "E": "6.1. Poınt-to-poınt Bağlantılar – 6.1.1. Kapsülleme (Encapsulation)\n6.1. Poınt-to-poınt Bağlantılar – 6.1.2. Bağlantı Kontrol Protokolü (Link Control Protocol-LCP)\n6.1. Poınt-to-poınt Bağlantılar – 6.1.3. Ağ Kontrol Protokolü (Network Control Protocol-NCP)\n6.1. Poınt-to-poınt Bağlantılar – 6.1.4. PPP Yapılandırma\n6.1. Poınt-to-poınt Bağlantılar – 6.1.5. PPP Kimlik Doğrulama Protokolleri\n6.2. Erişim Kontrol Listeleri (acl) – 6.2.1. Standart Erişim Kontrol Listeleri (Standard Access List)\n6.2. Erişim Kontrol Listeleri (acl) – 6.2.2. Genişletilmiş Erişim Kontrol Listeleri (Extended Access\n6.2. Erişim Kontrol Listeleri (acl) – 6.2.3. İsimli Erişim Kontrol Listeleri (Named Access List)\n6.3. Ağ Güvenliği ve Ağ İzleme – 6.3.1. Ağ İzleme Yazılımı\n6.3. Ağ Güvenliği ve Ağ İzleme – 6.3.2. Servis Kalitesi (QoS)\n6.3. Ağ Güvenliği ve Ağ İzleme – 6.3.3. Ağ Sorunları",
+          "D": "Point-to-Point bağlantılarını yapılandırır.\nPoint-to-Point bağlantılarını yapılandırır.\nŞube bağlantılarını gösterip uygulatır.\nErişim kontrol listelerini (ACL) yapılandırır.\nErişim kontrol listelerini (ACL) yapılandırır.\nACL çeşitlerini uygulatır.\nAğ güvenliği ve ağ izlemesi yapar.\nAğ izleme yazılımı kullandırılır.\nAğ izleme yazılımı kullandırılır.\nServis kalitesi (QoS) açıklanır.\nAğ sorunları giderilir."
+        },
+        {
+          "theme": "Güvenlik Duvarı Teknolojileri",
+          "hours": "16",
+          "E": "7.1. Güvenlik Duvarı\n7.2. Ids Yapılandırma\n7.3. Ips Yapılandırma",
+          "D": "IDS cihazlarını açıklar.\nIDS cihazları açıklanır.\nIPS cihazları açıklanır.",
+          "weights": "1,1,1"
+        }
+      ],
+      "hash": "4c1eca51f18a7f0c8db2fba0db8a5af358b7d7ee6d055862486fe467c0cc3fdc",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/AĞ SİSTEMLERİ VE YÖNLENDİRME 11 (Bilişim Teknolojileri).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "GRAFİK VE CANLANDIRMA 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/bilisim.rar",
+      "units": [
+        {
+          "theme": "Görüntü İşleme",
+          "hours": "32",
+          "E": "1.1.1. Program Kurulumu / 1.2.2. Araçlar\n1.2. Temel Komutlar – 1.2.3. Seçim Araçları (Selection Tools) / 1.2.6. Çizim ve Boyama Araçları (Drawing and Painting Tools)\n1.2.7. Rötuş Araçları / 1.5.1. Katman Oluşturmak, Silmek, Çoğaltmak\n1.5. Katmanlar (layers) – 1.5.2. Katmanların Sırasını Değiştirmek / 1.5.5. Katmanları Birleştirmek\n1.5.6. Katman Grupları / 1.6.1. Neural Filters\n1.6. Filtreler (fılters) – 1.6.2. Filter Gallery / 1.6.5. Lens Correction\n1.6. Filtreler (fılters) – 1.6.6. Liqufy / 1.6.9. Blur\n1.6. Filtreler (fılters) – 1.6.10. Blur Gallery / 1.6.14. Render\n1.6. Filtreler (fılters) – 1.6.15. Sharpen / 1.6.18. Other\n1.7. Biçimli Yazılar Tasarlamak – 1.7.1. Yazı Araçları Özellikleri / 1.7.5. Metni Şekle Dönüştürmek\n1.7. Biçimli Yazılar Tasarlamak – 1.7.6. Metni Maskelemek / 1.7.9. Metne Filtre Uygulamak\n1.9.1. Web Arayüzü İçin Yeni Belge Oluşturmak / 1.10.1. Web Sayfası Olarak Kaydetmek",
+          "D": "Görüntü işleme programlarının kurulumunu yapar.\nProgram kurulumu yaptırılır.\nProgram arayüzü açıklanır.\nTemel komutları gruplandırır.\nTemel komutlar listelenir.\nProgram araçları açıklanır.\nYazı araçları gösterilir.\nRötuş araçları gösterilir.\nBoyama araçları gösterilir.\nBoyut ve çözünürlük ayarlarını yapar.\nTemel terimler anlatılır.\nBoyutlandırmada dikkat edilecek hususları anlatılır.",
+          "weights": "8,5,11,4,10,2,1,2,5,9,8,8"
+        },
+        {
+          "theme": "Görsel Efekt Yazılımında Temel Düzenlemeler",
+          "hours": "20",
+          "E": "2.2. Çalışma Sahnesi Ayarları – 2.2.1. Görsel Efekt Programında Açılış Ayarları\n2.2. Çalışma Sahnesi Ayarları – 2.2.2. Çalışma Alanı\n2.2. Çalışma Sahnesi Ayarları – 2.2.3. Paneller\n2.2. Çalışma Sahnesi Ayarları – 2.2.4. Çalışma Alanını Kişiselleştirmek\n2.2. Çalışma Sahnesi Ayarları – 2.2.5. Klavye Kısayolları\n2.3. Materyal Eklemek – 2.3.1. Dosya Aktarmak (Import)\n2.3. Materyal Eklemek – 2.3.2. Paneldeki Dosyaları Düzenlemek\n2.3. Materyal Eklemek – 2.3.3. Kompozisyon Oluşturmak\n2.3. Materyal Eklemek – 2.3.4. Araç Çubuğu (Toolbar)\n2.5. Çıktı (render) – 2.5.1. Görsel Efekt Programıyla Render İşlemi\n2.5. Çıktı (render) – 2.5.2. Media Encoder Programıyla Render İşlemi",
+          "D": "Gerekli programların kurulumunu yapar.\nProgram kurulumu yaptırılır.\nGörsel efekt yazılımında açılış ayarlarını yapar.\nÇalışma alanı ve paneller üzerinde kişiselleştirme ayarları yaptırılır.\nGörsel efekt yazılımına materyal ekler.\nMateryal ekleme seçeneklerini gösterilir.\nGörsel efekt yazılımına fotoğraf, video,ses dosyalarını (import) ekleme gerçekleştirilir.\nProject bölümünde dosyalama ve düzenin önemi vurgulanır(her tür dosya kendi katmanında yer almalıdır.)\nShape (şekil) eklendiğinde iç dolgu ve çizgi renklerinin/kalınlığının ayarlanması gösterilir.\nDönüştürme işlemlerini (transform) uygular.\nMateryallerin dönüştürme (transform) özellikleri gösterilir.",
+          "weights": "2,1,3,1,2,2,1,3,14,2,2"
+        },
+        {
+          "theme": "Hareketli Görüntüler",
+          "hours": "44",
+          "E": "3.2. Kompozisyon Ayarları – 3.2.1. Kompozisyona Nesne Eklemek / 3.2.2. Kompozisyona Şekil Eklemek\n3.2. Kompozisyon Ayarları – 3.2.3. Kompozisyona Dışarıdan Dosya Eklemek / 3.2.4. Kompozisyonda Nesneyi Doğru Konumlandırmak\n3.2. Kompozisyon Ayarları – 3.2.5. Kompozisyonda Nesnelerin Görünüm Sırası / 3.2.7. Kompozisyonun Ön İzlemesi\n3.2. Kompozisyon Ayarları – 3.2.8. Kompozisyona Anahtar Kare Eklemek / 3.2.9. Kompozisyondan Anahtar Kareleri Silmek\n3.2.10. Kompozisyonda Anahtar Kareleri Taşımak / 3.3.1. Kompozisyona Layer Menüsünden Katman Eklemek\n3.3. Katmanlar – 3.3.2. Layer Menüsünden Katman Özelliklerini Değiştirmek / 3.3.3. Katman Stilleri (Layer Styles)\n3.3.4. Pre-composition Oluşturmak / 3.4.1. Zaman Cetvelinin İşlevleri\n3.5. Yazı Oluşturma – 3.5.1. Kompozisyona Yazı Katmanı Eklemek / 3.5.3. Text Açılır Menüsü\n3.5. Yazı Oluşturma – 3.5.4. Transform Açılır Menüsü / 3.5.5. Yazı Katmanının Composition Ekranında Hizalanması\n3.6. Şekil Oluşturmak – 3.6.1. Temel Şekil Araçlarıyla Şekil Oluşturmak / 3.6.3. Çizilen Şeklin Köşelerini Eğimli Yüzeyler Hâline Dönüştürmek\n3.6. Şekil Oluşturmak – 3.6.4. Çizilen Şekle Yeni Köşeler Eklemek ve Köşeleri Silmek / 3.6.5. Şekil Katmanına Eklenebilen Düzenleyiciler\n3.6.6. Kukla Aracı (Puppet Pin Tool) / 3.7.2. Null Object Özelliğiyle Katmanları Birbirine Bağlamak",
+          "D": "Materyallerin kompozisyon zaman çizelgesi panelinde dönüştürme işlemlerini yapar.\nZaman çizelgesine nesne ekleme (shape,resim video,ses), sıraya dizme,kompozisyona uygun konumlandırma,dönüştürme işlemleri yapması sağlanır.\nAnahtar karelerle dönüştürme ve hareketin hız ve zaman ayarlarını yapar.\nAnahtar karelerin eklenmesi, timeline üzerinde taşıma silme kopyalama yapıştırma işlemlerinin özellikleri açıklanır.\nGrafik editörü kullanarak hareketin hız ve zaman ayarlarını yapma sağlanır.\nBirden fazla materyali kullanarak katman düzenlemesi yapabilir.\nMateryallerin katman(layer)panelini kullanarak ayarlama sağlanır.\nKatmanların renk karışımlarını belirleyerek farklı görüntüler oluşturabilir.\nMateryallerin etiketlerini(label) kompozisyon süresine göre uzatır, kısaltır.\nEtiketlerin(label)süresini katman paneline göre uzatıp kısaltma açıklanır.\nKompozisyona uygun hazırlanan yazıları dönüştürme işlemleriyle uygular.\nYazı karakter ve biçimsel özelliklerinin kullanılma sağlanır.",
+          "weights": "2,3,4,3,7,12,8,2,15,5,16,16"
+        },
+        {
+          "theme": "Maskeleme Teknikleri",
+          "hours": "28",
+          "E": "4.1. Maskeleme (mask) – 4.1.1. Shape Nesnesi Kullanarak Maskelemek\n4.1. Maskeleme (mask) – 4.1.2. Pen Aracını Kullanarak Maskelemek\n4.1. Maskeleme (mask) – 4.1.3. Track Matte Yöntemiyle Maskelemek",
+          "D": "Farklı katmanlarda oluşturulan maskeleme alanları birleştirerek görüntüler oluşturur.\nMaskenin path özellikleri kullanılarak maskeyi animasyonlarda kullanma açıklanır.\nRenk ayrıştırmayla yapılmış görüntülerle yeni görüntüler oluşturma sağlanır.",
+          "weights": "9,5,5"
+        },
+        {
+          "theme": "Görüntü Efekti Oluşturma",
+          "hours": "20",
+          "E": "5.1. Efektler – 5.1.1. Efektlerin Nesnelere Eklenmesi\n5.1. Efektler – 5.1.2. Effect Control Paneli\n5.1. Efektler – 5.1.3. Adjusment Layer ve Efekt Kontrolü\n5.1. Efektler – 5.1.4. Plugin Eklemek",
+          "D": "Belirlenen efektlerin oluşturulan alana göre sıralama ve ayarlarını yapar.\nEfektlerde komut satırları kullanma açıklanır.\nKamera çeşitleri ve kameranın lens özelliklerinin ayarlanması açıklanır.\nÇalışmaya uygun ışık tipini belirleyerek hareketlendirir.",
+          "weights": "1,1,2,2"
+        }
+      ],
+      "hash": "d4a70d7b9d57ba3f0a97764dbc8366d4c08bd625fe42a873e1c4f99c17c46b0c",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/GRAFİK VE CANLANDIRMA 11 (Bilişim Teknolojileri).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "MOBİL UYGULAMALAR 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/bilisim.rar",
+      "units": [
+        {
+          "theme": "Mobil Uygulamaya Giriş",
+          "hours": "10",
+          "E": "İşletim sistemine uygun uygulama geliştirme\nUygulama geliştirme ortamını kullanarak proje oluşturma",
+          "D": "İşletim sistemine uygun uygulama geliştirme ortamını kurar.\nJava geliştirme paketinin kurulumunu yaptırır.\nUygulama geliştirme ortamının kurulumunu yaptırır.\nSanal makineyi yapılandırmasını gösterir.\nUygulama geliştirirken farklı tasarım yapılarını kullanır.\nUygulamada kullanılacak farklı aktivity ekranlarına ulaştırır.\nGeliştirilen uygulama için en uygun aktivity ekranını seçtirir.\nUygulama geliştirme ortamını kullanarak proje oluşturur.\nYeni bir proje oluşturma adımlarını gösterir.\nKütüphane ekleme komutlarını kullanarak harici kütüphaneleri ekletir."
+        },
+        {
+          "theme": "Temel Komutlar",
+          "hours": "20",
+          "E": "3.2. Değişkenler – 3.2.1. Değişken Yapısı\n3.2. Değişkenler – 3.2.2. Değişken Tanımlama ve Atama\n3.3. Veri Tipleri – 3.3.1. İlkel (Temel) Veri Tipleri\n3.3. Veri Tipleri – 3.3.2. Referans Veri Tipleri\n3.6. Operatörler – 3.6.1. Aritmetik Operatörler\n3.6. Operatörler – 3.6.2. Atama Operatörleri\n3.6. Operatörler – 3.6.3. Karşılaştırma Operatörleri\n3.6. Operatörler – 3.6.4. Mantıksal Operatörler\n3.7. Hata Ayıklama – 3.7.1. Logcat\n3.7. Hata Ayıklama – 3.7.2. Durak Noktası\n3.7. Hata Ayıklama – 3.7.3. Değişken İzleme (Watch)",
+          "D": "Veri tipi isimlendirme kurallarına ve ihtiyaca uygun veri tipleri ve sabitleri kullanır.\nİhtiyaca uygun yapıda veri tipi tanımını gösterir.\nİhtiyaca uygun yapıda sabit tanımını gösterir.\nVeri tipine uygun veri atama işleminin yaptırır.\nKlavyeden veri tipine değer atama işlemini uygulatır.\nKod bloklarına açıklama satırları ekletir.\nİşlem önceliğini dikkate alarak operatörleri kullanır.\nTekli operatörleri kullanarak aritmetiksel işlemleri yaptırır.\nİkili aritmetiksel operatörleri kullanarak aritmetiksel işlemleri yaptırır.\nAritmetiksel operatörleri kullanarak aritmetiksel işlemleri yaptırır.\nMantıksal operatörleri kullanarak koşul ifadeleri oluşturulmasını sağlar.",
+          "weights": "2,2,10,5,2,2,1,3,3,1,1"
+        },
+        {
+          "theme": "Kontrol İfadeleri",
+          "hours": "20",
+          "E": "Algoritmaya uygun karar kontrol yapıları\nAlgoritmaya uygun döngü kontrolleri",
+          "D": "Algoritmaya uygun karar kontrol yapılarını kullanır.\nAlgoritmaya uygun karar kontrol yapısını yaptırır.\nMantıksal operatörleri kullanarak birden fazla şartı karar kontrol yapısı içinde yaptırır.\nAlgoritmaya uygun döngü kontrollerini kullanır.\nAlgoritmaya uygun döngü komutunu seçtirir.\nİç içe döngüleri uygulatır.\nBelirli şarta göre döngünün sonlandırılması veya devam edilmesi işlemini yaptırır."
+        },
+        {
+          "theme": "Gelişmiş Komutlar",
+          "hours": "40",
+          "E": "5.1. Metot – 5.1.1. Metot Yapısı\n5.1. Metot – 5.1.2. Değer Döndürmeyen Metotlar\n5.1. Metot – 5.1.3. Değer Döndüren Metotlar\n5.1. Metot – 5.1.4. Parametre Alan Metotlar / 5.1.5. Metotlarda Aşırı Yükleme\n5.2. Sınıf ve Nesne Kavramları – 5.2.1. Sınıf (Class)\n5.2. Sınıf ve Nesne Kavramları – 5.2.2. Nesne (Object) Oluşturma\n5.2. Sınıf ve Nesne Kavramları – 5.2.3. Sınıf Yapısı\n5.2. Sınıf ve Nesne Kavramları – 5.2.4. Erişim Belirleyiciler (Erişim Düzeyleri) / 5.2.5. Kurucu veya Yapıcı Metotlar (Constructors)\n5.3. Kapsülleme (encapsulatıon) – 5.3.1. Kapsülleme Yapısı\n5.3. Kapsülleme (encapsulatıon) – 5.3.2. Getter ve Setter Metotları\n5.5. Çokbiçimlilik (polymorphısm) – 5.5.1. Çokbiçimlilik Yapısı\n5.6. Diziler – 5.6.1. Diziye Değer Atama / 5.6.2. ArrayList",
+          "D": "Algoritma yapısına ve kod okunabilirliğine uygun sınıflar ile çalışır.\nİstenen özelliklere göre sınıf tanımlama işleminin yaptırır.\nBelirtilen sınıftan yeni bir nesne oluşturulmasını sağlatır.\nSınıflarda kapsülleme, kalıtım, çok biçimlilik işlemlerini yaptırır.\nTekrarlanan kodları engellemek için metotlar ile çalışır.\nTekrarlayan kodlar için metot yapısı oluşturulmasını sağlar.\nOluşturulan metotları proje içinde kullandırır.\nParametreleri doğru girerek hazır metotları kullanır.\nYapılacak işe uygun metinsel metotları kullandırır.\nYapılacak işe uygun tarih metotlarını kullandırır.\nİhtiyaca uygun dizileri tanımlar ve kullanır.\nYapılacak işe uygun dizileri tanımlattırır.",
+          "weights": "2,3,1,10,10,1,4,7,1,12,5,5"
+        },
+        {
+          "theme": "Uygulama Tasarımı",
+          "hours": "25",
+          "E": "6.1. Proje Yapılandırma Ayarları – 6.1.1. AndroidManifest.xml Dosya Yapısı\n6.1. Proje Yapılandırma Ayarları – 6.1.2. MainActivity\n6.1. Proje Yapılandırma Ayarları – 6.1.3. res\n6.1. Proje Yapılandırma Ayarları – 6.1.4. Gradle Scripts\n6.3. Actıvıty Yapısı – 6.3.1. Activity Yaşam Döngüleri (Activity Life Cycle)\n6.3. Actıvıty Yapısı – 6.3.2. Çoklu Aktiviteler\n6.6. Mobil Uygulamada İzinler ve İzin Yapısı – 6.6.1. İzin Tanımlamaları Yapısı\n6.6. Mobil Uygulamada İzinler ve İzin Yapısı – 6.6.2. İzin Onayları Almak",
+          "D": "Yapılandırma bilgilerinin doğruluğuna dikkat ederek proje oluşturur.\nUygulama projesi hazırlatır.\nÖnceden oluşturulmuş projeyi geliştirme ortamına ekletir.\nProjenin sanal makine üzerinde çalışmasını sağlatır.\nGörsel elemanlarını kullanarak projeye uygun arayüz tasarımını yaptırır.\nLayout elemanlarını kullanarak projeye uygun arayüz tasarımını yaptırır.\nArayüz elemanlarının yapacağı iş ile ilgili kodlarını yazdırır.\nÇoklu Aktiviteler kullanarak uygulama tasarımını yaptırır.",
+          "weights": "2,2,5,13,5,30,1,1"
+        },
+        {
+          "theme": "Gelişmiş Uygulama Tasarlama",
+          "hours": "50",
+          "E": "8.1. Yayın Algılayıcılarla Çalışmak – 8.1.1. BroadcastReceiver Sınıfı Oluşturmak\n8.1.2. Kodla Yayın Algılayıcıları Tetiklemek / 8.2.1. SMS Okumak\n8.2. Sms ve İleti Göndermek – 8.2.2. İleti Göndermek\n8.3.1. Bildirimlerden Veri Almak / 8.4.1. Paylaş Butonuyla Diğer Uygulamalardan Veri Almak\n8.4. Başka Uygulamalarla Etkileşim Kurmak – 8.4.2. BroadcastReceiver Kullanarak Uygulamaların\n8.5. Servislerle Çalışmak – 8.5.1. Arka Plan Servislerle Çalışmak / 8.5.2. Ön Plan Servislerle Çalışmak\n8.5. Servislerle Çalışmak – 8.5.3. Sticky Servislerle Çalışmak / 8.5.4. Bound Servislerle Çalışmak\n8.5. Servislerle Çalışmak – 8.5.5. IntentServislerle Çalışmak\n8.6. Workmanagerle Çalışmak – 8.6.1. Kısıtlamaları Tanımlamak / 8.6.2. Görevi Gecikmeli Başlatmak\n8.6. Workmanagerle Çalışmak – 8.6.3. Zincirleme Çalışmak\n8.6. Workmanagerle Çalışmak – 8.6.4. Görevleri İzlemek / 8.6.5. Görevlere Dışarıdan Veri Göndermek\n8.7. Sensörlerle Çalışmak – 8.7.1. Tüm Sensörlere Erişmek / 8.7.2. Sensör Olaylarıyla Çalışmak",
+          "D": "Farklı uygulamalar ile etkileşime geçen uygulama tasarlar.\nYeni bir activity başlatma işlemini gerçekleştirtir\nIntent'leri kullanarak uygulamalar ile etkileşim kurdurur.\nServisleri kullanarak arka plan uygulamaları oluşturtur.\nYayın alıcılarını kullanarak sistemden gelen bildirimleri işletir.\nİçerik sağlayıcıları kullanarak farklı veri kaynaklarını kullandırır.\nUygulamada kullanılacak sensörlerin varlığını kontrol eder ve doğru şekilde kullanır.\nSensörleri kullanarak uygulama geliştirme işlemini yaptırır.\nSensörleri yazılım ile uyumlu olarak çalışmasını gösterir.\nUygulamadan elde edilen verileri veritabanına kaydeder.\nUygulama için uygun veritabanı oluşturma işlemini yaptırır.\nOluşturulan veritabanına uygulamadan veri aktarma işlemini yaptırır."
+        },
+        {
+          "theme": "Uygulama Paylaşımı",
+          "hours": "15",
+          "E": "1.1. Temel Bileşenler – 1.1.1. Java Software Development Kit (JDK) Kurulumu\n1.1. Temel Bileşenler – 1.1.2. Android Studio ve Software Development Kit (SDK)\n1.3. Tasarım Yapıları (actıvıty Templates) – 1.3.1. Activity\n1.3. Tasarım Yapıları (actıvıty Templates) – 1.3.2. Activity Çeşitleri\n1.3. Tasarım Yapıları (actıvıty Templates) – 1.3.3. Activity Yaşam Döngüsü\n1.3. Tasarım Yapıları (actıvıty Templates) – 1.3.4. Activity Yaşam Döngüsü Metotları\n1.4. Proje Oluşturma – 1.4.1. Projenin Emülatörde Çalıştırılması\n1.4. Proje Oluşturma – 1.4.2. Android Studio Tasarım Ekranı\n1.4. Proje Oluşturma – 1.4.3. Ön İzleme Görünümünü Değiştirmek",
+          "D": "Sensörleri kullanarak uygulama geliştirme işlemini yapar.\nSensörleri kullanarak uygulama geliştirme işlemini yapar.\nUygulama güvenliği prosedürlerini uygulatır.\nUygulama için manifesto dosyasını oluşturulmasını gösterir.\nUygulamayı paketleyerek dağıtım için hazırlatır.\nSensörleri yazılım ile uyumlu olarak çalıştırır.\nMarket üzerinde geliştirici hesabı tanımlatır.\nUygulamayı markete yükletir.\nMarket üzerindeki uygulamayı güncelleştirmeyi gösterir.",
+          "weights": "3,13,13,1,1,3,1,1,1"
+        }
+      ],
+      "hash": "0b0699fea47f8c8d4524146fec935cf33c021f7d15fccd0cc2306029f8950129",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/MOBİL UYGULAMALAR 11 (Bilişim Teknolojileri).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "SİBER GÜVENLİK TEMELLERİ 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/bilisim.rar",
+      "units": [
+        {
+          "theme": "Siber Güvenliğe Giriş",
+          "hours": "4",
+          "E": "Hacker ve Hacking Kavramları\nEtik ve Güvenlik\nAğ Güvenliği Temelleri\nSiber Güvenlik Elemanının özellikleri",
+          "D": "Hacker (Bilgisayar Korsanı) kimliğini ve hacking işlemini açıklar.\nHacker özellikleri açıklanır.\nSiyah Şapkalı, Beyaz şapkalı ve Gri Şapkalı Hacker özellikleri açıklanır.\nArka kapı ve kötü amaçlı yazılım özellikleri açıklanır.\nBilişimde etik kavramını ve siber güvenlik kavramını açılar.\nBilgi güvenliği uzmanlarının ahlaki sorumlulukları açıklanır.\nBilgi Gizliliği ve Etik kavramları açıklanır.\nİnternet gizliliği ve önemi açıklanır.\nBilgi güvenliği uygulamasıyla ilgili yasal problemler ve telif hakları açıklanır.\nAğ güvenliğinin önemini dikkate alarak ağ saldırılarını algılama ve önleme kavramlarını tanımlar.\nAğ güvenliğinin önemi tanımlanır.\nAğ güvenlik planın oluşturulması gereken adımları tanımlanır.\nAğ saldırılarını algılama ve önleme teknikleri tanımlanır.\nAğ trafiğinin kontrol altına alınması teknikleri tanımlanır."
+        }
+      ],
+      "hash": "0e9abd0a3561874219bf689f25f7c22682f50b2808d21e97521c25e077e48e1f",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/SİBER GÜVENLİK TEMELLERİ 11 (Bilişim Teknolojileri).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "SUNUCU İŞLETİM SİSTEMİ 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/bilisim.rar",
+      "units": [
+        {
+          "theme": "Sunucu İşletim Sistemleri Kurulumu",
+          "hours": "20",
+          "E": "Sunucu işletim sistemi seçimi\nSunucu işletim sistemin kurulumu",
+          "D": "Sunucu işletim sistemi gereksinimlerine göre sunucu işletim sistemini seçer.\nSunucu işletim sistemi kavramlarını ve gereksinimlere göre sistem seçimini yapar.\nYönergelere göre sunucu işletim sistemini kurarak yapılandırır.\nSunucu işletim sistemini kurdurur.\nİşletim sisteminin temel ayarlarını yapılandırır.\nYedekleme işlemini yaptırır.\nDisk yapılandırmasını gerçekleşmesini sağlar."
+        },
+        {
+          "theme": "Sanallaştırma",
+          "hours": "16",
+          "E": "Sanal sunucu yönetimi\nSanallaştırma rolü Hyper-V kurulumu\nSanallaştırma uygulamalarının gerçekleştirilmesi",
+          "D": "Yönergelere göre sunucuyu yönetir.\nYönergelere göre sanallaştırma uygulamalarının kurulumunu yapar.\nHyper-V rolü kurulumunu yaptırır.\nYönergelere göre sanallaştırma uygulamalarının yapılandırmasını gerçekleştirir.\nHyper-V ile ağ ayarları (sanal anahtar) yapılandırmasını yapar.\nHyper-V ile sanal makine eylemlerini düzenler.\nHyper-V ile sanal makine ayarlarını gerçekleştirir.\nHyper-V ile sanal sunucu işletim sistemi kurulumunu gerçekleştirir.\nHyper-V ile kurulan sanal sunucuların yapılandırılıması ve taşınması işlemlerini gerçekleştirir."
+        },
+        {
+          "theme": "Sunucu Ağ Mimarisi",
+          "hours": "24",
+          "E": "Ağ ve paylaşım merkezinin kullanılması\nYerel güvenlik duvarı yazılımını ve güvenlik ayarları\nDHCP'nin yönetilmesi\nDNS'in yönetilmesi",
+          "D": "Paylaşım ve güvenlik izinlerini yapılandırır.\nDosya ve klasör güvenliğini alır.\nDosya ve klasör paylaşımını yapabilir.\nPaylaşım izinlerini düzenletir.\nPaylaştırılmış klasörlere erişim yapar.\nYazıcıların paylaşımlarını yaptırır.\nYerel güvenlik duvarı yazılımını ve güvenlik ayarlarını yapılandırır.\nStandart güvenlik duvarı ayarlarını yapabilir.\nGelişmiş güvenlik duvarı ayarlarını yapabilir.\nYönergelere göre IP dağıtımı için DHCP'i yapılandırır.\nAğ ortamında protokol olarak DHCP aşamalarını kavrar.\nDHCP rolünün kurulumunu yapabilir.\nDHCP IP kapsam aralığı yapılandırmasını gerçekleştirir.\nİstemci bilgisayarlarda DHCP sunucusundan IP almak için otomatik ayar seçimi yapabilir."
+        },
+        {
+          "theme": "Sunucu Dizin Hizmeti (Active Directory) Yapısı",
+          "hours": "20",
+          "E": "Active Directory Kurulumu\nActive Directory Yönetimi\nGrup Politikalarının Düzenlenmesi",
+          "D": "Yönergelere göre dizin hizmetini (Active Directory) kurar.\nActive Directory kavramlarını tanır.\nSunucu işletim sistemi üzerinde Active Directory kurulumunu yapar.\nİstemci bilgisayarları Active Directory etki alanına üye yapabilir\nSistem gereksinimlerine göre Active Directory'i yönetir.\nActive Directory kullanıcı ve grup hesapları oluşturur.\nActive Directory yapısal birimlerini oluşturabilir.\nYönergede tanımlı olan ilkelere göre grup politikalarını düzenler.\nGrup ilkesi nesnesi işlemlerini yaptırır.\nNesne ayarları raporu hazırlatır.\nSonuç kümelerini yapılandırır."
+        },
+        {
+          "theme": "Sunucu Rolleri",
+          "hours": "24",
+          "E": "Web Sunucuları\nYazdırma Sunucusu Yönetimi",
+          "D": "Kullanıcı izinlerine göre web sunucuyu yapılandırır.\nWeb sunucusu (IIS) rolü kurulumunu yapabilir.\nYönergelere göre web sunucusunu yapılandırabilir.\nVarsayılan web sitesi ayarlarını gerçekleştirebilir.\nWeb sunucusuna yayımlanmak üzere yeni site ekletir.\nGüvenli web yayınları gerçekleştirebilir.\nDosyalara erişim için göz atma siteleri oluşturabilir.\nYazdırma sunucusunu yapılandırır.\nYazdırma sunucusu rolü kurulumunu yapabilir.\nİstemci bilgisayardan paylaştırılmış yazıcılara erişebilir.\nActive Directory kullanıcılarına paylaştırılmış yazıcıları dağıtabilir.\nİnternet üzerinden web yazıcılarını ekletip, kullanabilir."
+        },
+        {
+          "theme": "Sunucu Hizmetleri",
+          "hours": "24",
+          "E": "Dosya Hizmetleri Yönetimi\nUzak Masaüstü Hizmetleri Yönetimi\nDağırım Hizmetleri Yönetimi",
+          "D": "Kullanıcı ihtiyaçlarına göre dosya hizmetlerini yönetir.\nDosya ve depolama hizmetleri rolü kurulumunu yapar.\nDosya sunucusu kaynak yönetimini gerçekleştirir.\nDosya sunucusu kaynak, kota yönetimi, dosya filtreleme ve raporlama işlemlerini yaptırır.\nDağıtılmış dosya sistemi kurulumunu yaptırır.\nAğ dosya sistemi için ad alanları ve çoğaltma işlemlerini yapabilir.\nKullanıcı gereksinimlerine göre uzak masaüstü hizmetini yapılandırır.\nUzak sunucu bilgisayarda masaüstü bağlantı izinlerini gerçekleştirir.\nİstemci bilgisayardan uzak bilgisayara bağlantılar yapabilir.\nUzak masaüstü hizmeti kurulumunu gerçekleştirir.\nUzak masaüstü rol hizmetlerini yapabilir.\nKullanılan sistemin ihtiyaçlarına göre dağıtım hizmetlerini yapılandırır.\nDağıtım hizmetleri rolü kurulumunu yapabilir.\nYükleme yansıması oluşumunu sağlar."
+        },
+        {
+          "theme": "Sunucu Performansını İzleme",
+          "hours": "16",
+          "E": "Sunucu kaynaklarının verimli kullanılması ve sunucu performans yönetiminin izlenmesi\nİşletim sisteminin güncelleştirilmesi",
+          "D": "Sunucu kaynaklarının verimli kullanılması için sunucu performans yönetimini izler.\nSunucu görev yöneticisini kullanabilir.\nSunucu performans, kaynak ve olay yönetimini izletir.\nİşletim sistemi güncelleştirmelerini yapar.\nİşletim sistemi güncelleştirme işlemlerini yaptırır."
+        }
+      ],
+      "hash": "6f0723b0d7215317392e88532bc7af3d3b9d5c16ca47f73c15f340b3b6a40f07",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "WEB TABANLI UYGULAMA GELİŞTİRME 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/bilisim.rar",
+      "units": [
+        {
+          "theme": "Temel Kavramlar",
+          "hours": "8",
+          "E": "Web Sayfası Yayınlamada Temel Kavramlar\nWeb Yazılımcısı rolleri\nİşaretleme Dili(HTML)\nBasamaklı Stil Şablonu (CSS)\nWhat You See İs What You Get (WYSIWYG) Editör",
+          "D": "Web Sayfası yayınlama ile ilgili temel kavramları açıklar.\nWeb sayfası kavramı açıklanır.\nWeb sitesi kavramı açıklanır.\nAlan adı(domain) kavramı açıklanır.\nAlan adı uzantıları açıklanır.\nAlan adı alma işlemi açıklanır.\nHosting(web sitesi barındırma)kavramı açıklanır.\nWeb yazılımcısı rollerini açıklar.\nFront-end yazılımcı rolü açıklanır.\nBack-end yazılımcı rolü açıklanır.\nFull-stack yazılımcı rolü açıklanır.\nİşaretleme Dili(HTML) kodlarının kullanılabileceği editörlere örnek verir.\nHTML kavramı açıklanır.\nHTML kodlarının kullanılabileceği editörler açıklanır."
+        },
+        {
+          "theme": "Web Tasarım İlkeleri",
+          "hours": "8",
+          "E": "İçerik\nTasarım\nBiçimsellik\nİşlevsellik ve Kullanılabilirlik\nGüncellik\nUygunluk ve Güvenilirlik\nUyumluluk",
+          "D": "Tasarım açısından içeriğin önemini açıklar.\nTasarım açısından içeriğin önemi açıklanır.\nİçerikte kullanılacak resim ve metinlerin belirlenmesi açıklanır.\nTasarımda yerleşim planını uygun bir şekilde olmasını sağlar.\nYerleşim planının uygunluğunun sağlanması gerektiği açıklanır.\nSitede kullanılacak logo ve menü gibi site bileşenlerinin nasıl kullanılacağı açıklanır.\nRenk düzeni, okunabilirlik, içerik - tasarım ilişkisini kurar.\nSitenin renk ve tipografi düzeninin nasıl olacağı açıklanır.\nİçerik-tasarım ilişkisinin kurdurulması ile ilgili detaylar anlatılır.\nUyumlu renk düzeni yaptırılır.\nOkunaklı yazı seçimi yaptırılır.\nWeb sitesinin kullanıcı dostu olmasını ve erişim kolaylığını sağlar.\nWeb sitesinin nasıl kullanıcı dostu olacağı açıklanır.\nWeb sitesine erişimin nasıl kolay olacağı açıklanır."
+        },
+        {
+          "theme": "HTML5",
+          "hours": "48",
+          "E": "HTML5 belge yapısı\nBaşlık elemanları\nParagraflar ve metin biçimlendirme\nYerleşim elemanları\nResim, video ve ses (medya) elemanları\nBağlantı elemanları\nForm elemanları",
+          "D": "HTML5 belge yapısını kullanarak basit bir web sayfası hazırlar.\nHTML kavramı açıklanır.\nEtiket (Tag) kavramı açıklanır.\nHTML5 kavramı açıklanır.\nHTML5 belge yapısı açıklanır.\nHTML sayfasında bulunması gereken standart etiketler açıklanır.\nDOCTYPE kavramı açıklanır\nTemel meta etiketleri açıklanır.\nHTML’de açıklama satırı kullanmanın gerekliliği açıklanır.\nHTMl5’deki yeni özellikler açıklanır.\nHTML5 belge yapısı kullanılarak basit bir web sayfası hazırlatılır.\nH1-H6 elemanlarını web sayfasında uygun bir şekilde kullanır.\nem kavramı açıklanır.\nH1-H6 elemanlarının özellikleri açıklanır."
+        },
+        {
+          "theme": "Basamaklı Stil Şablonu (CSS)",
+          "hours": "40",
+          "E": "CSS Ekleme Yönemleri\nKutu Modeli Özellikleri ve Çalışma Prensipleri\nRenk kullanımı ve Tipografi\nDuyarlılık (Responsivity)",
+          "D": "Stil uygulanacak olan elemanların seçimini yapar.\nStil uygulanacak elemanların seçiminin nasıl yapılacağı açıklanır.\nKutu modeli özelliklerini açıklar.\nKutu modeli özellikleri ve çalışma prensipleri açıklanır.\nGörünüm ve pozisyon ayarlarının nasıl yapıldığı açıklanır.\nGörünüm ve pozisyon ayarları yaptırılır.\nRGB (Red, Green, Blue / Kırmızı, Yeşil, Mavi) değerleri ile renk tanımı yapar.\nWeb sayfasında kullanılacak renk tanımlamasını yaptırır.\nTipografi özellikleri açıklanır.\nTipografi kullanımı açıklanır.\nDuyarlılık (Responsivity) kavramının önemini açıklar.\nDuyarlılık kavramı açıklanır.\nFarklı ortamlar için medya sorguları (media query) oluşturulur.\nPopüler frameworkler listelenir.(Bootstrap, UI Kit, Materialize, vd.)"
+        },
+        {
+          "theme": "Etkileşim (Javascript)",
+          "hours": "40",
+          "E": "Javascript kod yapısı ve Değişkenler\nOlaylar ve Fonksiyonlar\nKontrol yapıları\nDiziler\nDöngüler, Zamanlayıcılar, ve Popüler Javascript Kütüphanaleri",
+          "D": "Değişkenler ve veri tiplerini kullanarak etkileşimli sayfalar geliştirir.\nJavascript kod yazım kurallarını açıklar.\nJavascript eleman seçicilerini sıralar.\nDeğişken ve veri tipleri açıklanır\nOperatörlerin kullanımı ve kullanım yerleri açıklanır\nFonksiyon türlerini kullanarak etkileşimli sayfa geliştirir.\nOlayların kullanımını açıklar\nOlay çeşitlerini sıralar.\nFonksiyon kullanımı açıklanır.\nKontrol yapılarını kullanarak etkileşimli sayfa geliştirir.\nKoşullu ifadelerin kullanımı açıklanır.\nDizileri kullanarak etkileşimli sayfa geliştirir.\nDizilerin kullanımı açıklanır.\n."
+        },
+        {
+          "theme": "Arka Uç Yazılım Geliştirme",
+          "hours": "144",
+          "E": ".Net Core teknolojisi\nMVC tasarım deseni\nStandart klasör ve sayfalar\nAra katman (Middleware)\nYönlendirme (Routing)\nForm İşlemleri\nEtiket yardımcıları (Tag Helpers)\nDoğrulama İşlemleri\nPaket yöneticisi (Nuget)\nEntity framework core ile veri tabanı işlemleri\nWeb servisleri\nYayınlama (Publish) İşlemleri",
+          "D": ".Net Core özelliklerini açıklar.\n.Net Core teknolojisi ile ilgili özellikler açıklanır.\nDiğer teknolojilerden farkları açıklanır.\nMVC tasarım desenini kullanarak web uygulamaları geliştirir\nModel katmanı kullanımı açıklanır.\nView katmanı kullanımı açıklanır.\nController katmanı kullanımı açıklanır.\nRazor sayfaları özellikleri açıklanır.\nMVC ve Razor sayfaları aralarındaki ilişki açıklanır.\nStandart klasör ve sayfaları kullanarak web uygulamaları geliştirir.\nStandart klasör ve sayfaların kullanımıyla ilgili özellikler açıklanır.\nKonfigürasyon yöntemlerinin özellikleri açıklanır.\nAra katman (Middleware) yapısını kullanır.\nAra katman yapısının kullanımı açıklanır."
+        }
+      ],
+      "hash": "e51464d4556ab8e13d7b96e23869afce529d3c897464bc17455c20726f384bdc",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/WEB TABANLI UYGULAMA GELİŞTİRME 11 (Bilişim Teknolojileri).pdf",
       "bookDate": "14.09.2026"
     },
     {
@@ -502,6 +803,656 @@
       "hash": "9d51f7122f59fa36c270a8e970eddefffc861fef8e2564ea25161026529ab27a",
       "formDate": "10.07.2025",
       "grade": "9",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "AÇIK KAYNAK İŞLETİM SİSTEMİ 11-12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/bilisim.rar",
+      "units": [
+        {
+          "theme": "AçıkKaynakKodlu",
+          "hours": "24",
+          "E": "Açık Kaynak kodlu İşletim Sistemi\nAçık Kaynak Kodlu İşletim sistemi Kurulumu\nAçık Kaynak Kodlu İşletim sisteminde Ağ ayarları\nMasaüstü İşlemleri\nAçık Kaynak Kodlu İşletim sisteminde dosya ve dizin İşlemleri",
+          "D": "Açık kaynak kodlu işletim sisteminin temel kavramlarını açıklar.\nAçık kaynak kodlu işletim sistemi açıklanır.\nAçık kaynak işletim sistemi ile kapalı kodlu işletim sistemi arasındaki farklar açıklanır.\nAçık kaynak kodlu işletim sisteminin kurulumunu yapar.\nSanallaştırma yazılımı açıklanır.\nSanallaştırma yazılımı kurulumu yaptırılır.\nAçık kaynak kodlu işletim sistemi kurulumu yaptırılır.\nAçık kaynak kodlu işletim sistemi sürücü yüklemeleri açıklanır.\nAçık kaynak kodlu işletim sisteminin de ağ ayarlarını yapar.\nAçık Kaynak İşletim sisteminde kablolu ve kablosuz ağ konfigürasyonu açıklanır.\nİşletim sistemi temel masaüstü işlemlerini yapar.\nAçık Kaynak İşletim sisteminde kullanılan temel masaüstü simgeleri açıklanır.\nDosya yapısını ve dizin hiyerarşisini kullanır.\nAçık kaynak İşletim sistemindeki dosya ve dizin yapıları açıklanır."
+        },
+        {
+          "theme": "İşletim Sistemi Temel Araçları ve Uygulamaları",
+          "hours": "20",
+          "E": "İşletim Sistemi Temel Araçları ve Uygulamaları",
+          "D": "İşletim Sistemi Temel Araçları ve Uygulamaları"
+        },
+        {
+          "theme": "Açık Kaynak İşletim Sistemi Yönetimi",
+          "hours": "4",
+          "E": "Açık Kaynak İşletim Sistemi Yönetimi",
+          "D": "Açık Kaynak İşletim Sistemi Yönetimi"
+        },
+        {
+          "theme": "Açık Kaynak Kodlu İşletim Sisteminde Temel Komut Satırı İşlemleri",
+          "hours": "24",
+          "E": "Açık Kaynak Kodlu İşletim Sisteminde Temel Komut Satırı İşlemleri",
+          "D": "Açık Kaynak Kodlu İşletim Sisteminde Temel Komut Satırı İşlemleri"
+        }
+      ],
+      "hash": "88cbabedab6421c5229c0cbdae67abc894df2b629498787f8e44bc863dac7e93",
+      "formDate": "10.07.2025",
+      "grade": "11-12",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "AĞ PROJESİ 11-12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/bilisim.rar",
+      "units": [
+        {
+          "theme": "Proje Hazırlık",
+          "hours": "4",
+          "E": "Projeyi hazırlık aşamaları\nProje Uygulama Süreci\nProje sonuç raporu",
+          "D": "Proje hazırlık aşamalarını gerçekleştirir.\nProje hazırlık aşamaları açıklar.\nProje uygulama süreci adımlarını gerçekleştirir.\nProje uygulama süreci adımları açıklar.\nProje sonuç raporunu hazırlama aşamalarını gerçekleştirir.\nProje raporu yazım aşamaları gösterilir."
+        },
+        {
+          "theme": "Ağ Sistemleri Projesi Hazırlama",
+          "hours": "24",
+          "E": "Planlama\nKurulum\nTest ve Bakım\nRapor",
+          "D": "Planlama adımlarını gerçekleştirir.\nProje planlamasını yaptırır.\nKurulum adımlarını yapar.\nFiziksel topolojiyi yaptırır.\nMantıksal topolojiyi yaptırır.\nTest ve bakım adımlarını gerçekleştirir.\nTest ve bakım adımlarını yaptırır.\nProje raporunu yazar.\nProjenin raporu yazdırılır."
+        },
+        {
+          "theme": "Ağ Cihazları Yapılandırma Projesi",
+          "hours": "24",
+          "E": "Planlama\nYapılandırma\nTest ve Bakım\nRapor",
+          "D": "Planlama adımlarını gerçekleştirir.\nProje planlamasını yaptırır.\nYapılandırma adımlarını yapar.\nIP ve DHCP server havuzları oluşturulması sağlanır.\nVLAN oluşturma işlemi yaptırılır.\nErişim kontrol listelerinin oluşturulur.\nStatik ve dinamik yönlendirme yaptırılır.\nKablosuz LAN bağlantısı yaptırılır.\nAğ cihazları güvenliği işlemleri yaptırılır.\nTest ve bakım adımlarını gerçekleştirir.\nTest ve bakım adımlarını yaptırır.\nProje raporunu yazar.\nProjenin raporu yazdırılır."
+        },
+        {
+          "theme": "Sunucu Projesi Hazırlama",
+          "hours": "20",
+          "E": "Planlama\nKurulum\nTest ve Bakım\nRapor",
+          "D": "Planlama adımlarını gerçekleştirir.\nProje planlamasını yaptırır.\nKurulum adımlarını yapar.\nActive Directory kurulumunu yaptırır.\nRolleri tanımlatır.\nDNS/DHCP kurulumunu yaptırır.\nGroup policy kurulumunu yaptırır.\nTest ve bakım adımlarını gerçekleştirir.\nTest ve bakım adımlarını yaptırır.\nProje raporunu yazar.\nProjenin raporu yazdırılır."
+        }
+      ],
+      "hash": "c6176a5045ef9eb219aefd96ea139d41d84274bbc1b7777a796a8e8fd226488c",
+      "formDate": "10.07.2025",
+      "grade": "11-12",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "BLOK ZİNCİR 11-12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/bilisim.rar",
+      "units": [
+        {
+          "theme": "Blok Zincir Teknolojisi",
+          "hours": "7",
+          "E": "Blok Zincir Teknolojisi Kavramları\nBlok Zincir ve Blok Zincir Kavramları\nBlok Zincir Teknolojisinin Uygulama Alanları ve Kullanım Senaryoları\nKriptografi\nHash Fonksiyonu Örnekleri\nDağıtık Defter Teknolojisi Kavram ve Çeşitleri\nMadencilik Kavramı ve Blok Zincirde Kullanımı",
+          "D": "Blok zincir teknolojisi kavramlarını açıklar.\nBlok ve kayıt kavramlarını açıklanır.\nBlok zincir ve blok zincir kavramlarını açıklar.\nBlok zincir ve blok zincir kavramları açıklanır.\nBlok zincir teknolojisinin uygulama alanlarını ve kullanım senaryolarını inceler.\nBlok zincir ve kullanım senaryoları ile ilgili sunum yaptırılır.\nKriptografiyi açıklar.\nKriptografi tanımı açıklanır.\nBlock zincir yapısındaki kullanımı açıklanır.\nHash fonksiyon örneklerini açıklar.\nHash fonksiyon örnekleri incelenir.\nDağıtık defter teknolojisini açıklar.\nHerkese açık izinsiz blok zincirleri ve uygulama alanları açıklanır.\nÖzel izinli blok zincirleri ve uygulama alanları açıklanır."
+        },
+        {
+          "theme": "Finansal Teknolojiler ve Kripto Ekonomi",
+          "hours": "6",
+          "E": "Paranın Tarihçesi\nPara Politikası\nPara Çeşitleri\nBlok zincir 1.0 ve Bitcoin\nBlok zincir 2.0\nEthereum",
+          "D": "Paranın tarihçesini açıklar.\nParanın tarihçesi açıklanır.\nPara politikaları ve etkilerini araştırır.\nPara politikasının amaçlarını açıklanır.\nKripto para, dijital para, sanal para farklarını açıklar.\nKripto para, dijital para, sanal parayı anlatan sunum yaptırılır.\nBlok zincir 1.0 ve bitcoin çalışma prensibini açıklar.\nBlok zincir 1.0 açıklanır.\nBitcoin çalışma prensibini açıklanır.\nBlok zincir 2.0 ve Ethereum ortamını kullanır.\nBlok zincir 2.0 açıklanır.\nFinansal teknolojilerde kullanılan blok zincir uygulamalarını kullanır.\nEthereum ortamını tanımaları sağlanır."
+        },
+        {
+          "theme": "Mutabakat Protokolleri",
+          "hours": "7",
+          "E": "Bizans Hata Toleransı\nİş Kanıtı\nHisse Kanıtı\nOtorite Kanıtı\nGeciktirilmiş İspatı\nHibrit Mutabakat Algoritmaları\nYeni Nesil Mutabakat Mekanizmaları",
+          "D": "Bizans hata toleransını açıklar.\nBizans Hata Toleransı açıklanır.\nİş Kanıtı (Proof of Work) mutabakat mekanizmasını açıklar.\nİş Kanıtı açıklanır.\nİş Kanıtı örnek uygulama ile açıklanır.\nHisse kanıtı (Proof of Stake) mutabakat mekanizmasını açıklar.\nHisse Kanıtı protokolü açıklanır.\nOtorite kanıtı (Proof of Authority) mutabakat mekanizmasını açıklar.\nOtorite Kanıtı protokolü açıklanır.\nGeciktirilmiş ispatı (Delayed Proof of Work) mutabakat mekanizmasını açıklar.\nGeciktirilmiş İspat protokolü açıklanır.\nHibrid mutabakat algoritmalarını açıklar.\nHibrid mutabakat algoritmaları açıklanır.\nYeni nesil mutabakat mekanizmalarını açıklar."
+        },
+        {
+          "theme": "Blok Zincir 1.0 ve Bitcoin Mimarisi",
+          "hours": "6",
+          "E": "Bitcoin Protokolü\nBitcoin Madenciliği\nBitcoin Madenciliğinde zorluk Seviyeleri\nBitcoin Saldırıları\nLightning Ağı",
+          "D": "Bitcoin protokolünü ve ödüllendirme politikasını açıklar.\nBitcoin protokolünün blok madenciliği ödüllendirme politikası açıklanır.\nOyun teorisi ve stratejik yönelimler açısından bitcoin madenciliğini açıklar.\nOyun teorisinin bileşenleri açıklanır.\nBitcoin madenciliği açıklanır.\nBitcoin madenciliğinde zorluk seviyesini açıklar.\nBitcoin madenciliğinde zorluk seviyeleri açıklanır.\nBitcoin Saldırılar\n%51 saldırıları açıklanır.\nSybil saldırılarını açıklanır.\nLightning ağı’nı açıklar.\nLightning ağı açıklanır."
+        },
+        {
+          "theme": "Blok zincir 2.0 ve Ethereum Mimarisi",
+          "hours": "5",
+          "E": "Ethereum Protokolü\nEthereum Oyun Teorisi ve Ethereum Madenciliği\nMerkeziyetsiz Uygulamalar\nEthereum Sanal Makinası\nÇatallama",
+          "D": "Ethereum ve ödüllendirme politikasını açıklar.\nEthereum çalışma mantığı açıklanır.\nOyun teorisi ve stratejik yönelimler açısından ethereum madenciliğini açıklar.\nMerkeziyetsiz uygulamaları (Dapps) açıklar.\nMerkeziyetsiz uygulamalar (Dapp) açıklanır.\nMerkeziyetsiz uygulamalar ile merkezi uygulamaların farkı açıklanır.\nEthereum sanal makinesi ve birimini ( Gas) açıklar.\nEthereum Gas açıklanır ve kullanımı sağlanır.\nÇatallama işlemlerini (Hard Fork ve SoftFork) açıklar.\nÇatallama işlemlerinin gerekliliği açıklanır."
+        },
+        {
+          "theme": "Blok zincir Yazılım Geliştirme",
+          "hours": "2",
+          "E": "Blok zincir Oluşturma\nKripto Para Oluşturma",
+          "D": "Blok zincir oluşturur.\nKendine özel kripto para oluşturur.\nKripto para oluşturma aşamaları açıklanır.\nKendine özel kripto para oluşturulması sağlanır."
+        },
+        {
+          "theme": "Akıllı Kontratlar",
+          "hours": "6",
+          "E": "Akıllı Kontrat Oluşturma\nSolidity Kullanma\nTest Mimarisi\nRemix ve Mocha\nInfura Kurulumu\nDeploy",
+          "D": "Ethereum ağları ile etkileşimli akıllı kontrat oluşturur.\nEthereum ağları ile etkileşimli akıllı kontrat oluşturulması sağlanır.\nSolidity kullanır.\nSolidity kullanımı sağlanır.\nTest mimarisini açıklar.\nTest Mimarisi Açıklanır.\nRemix ve Mocha ile testler yapar.\nInfura kurar.\nInfura kurulumu açıklanır.\nEtherscan’de deploy’u gözlemler.\nDeploy açıklanır."
+        },
+        {
+          "theme": "İleri Düzey Akıllı Kontratlar",
+          "hours": "5",
+          "E": "İleri Düzey Akıllı Kontrat Oluşturma\nRemix ile Hata Ayıklama\nEthereum proje Dizaynı\nİleri Düzey Akıllı Kontrat Projesi Oluşturma\nİleri Düzey Akıllı Kontratları Test Etme",
+          "D": "Temel Solidity yapılarını kullanır.\nTemel Solidity yapıları anlatılır ve kullanımı sağlanır.\nRemix ile hata ayıklar.\nEthereum proje dizayn eder.\nEthereum projesi oluşturma işlemi yaptırılır.\nEthereum projesinde kontrat yazar.\nEthereum projesinde kontrat yazdırılma işlemi yaptırılır.\nEthereum projesinde test yapar.\nEthereum projesinde test işlemi yaptırılır."
+        },
+        {
+          "theme": "Merkeziyetsiz Organizasyonlar ve Politik Ekonomi",
+          "hours": "3",
+          "E": "DAO\nMerkeziyetsiz Uygulamalar\nBlok Zincir Hukuku",
+          "D": "The DAO açıklar.\nDAO açıklanır.\nMerkeziyetsiz uygulamaların (Dapps) geleceğini açıklar.\nMerkeziyetsiz uygulamaların (Dapps) geleceği açıklanır.\nBlok zincir hukukunu açıklar.\nBlok zincir hukuku açıklanır."
+        },
+        {
+          "theme": "Blok zincir Girişimciliği",
+          "hours": "6",
+          "E": "Blok zincir Web 3.0 Araçları\nBlok Zincir Proje İhtiyaç Analizi\nProje Yazım Kuralları\nICO, IEO, ITO Kavramları\nKimlik Yönetimi\nBlok Zincir ve İş Dünyasının Dönüşümü",
+          "D": "Blok zincir Web 3.0 araçlarını kullanır.\nBlok zincir ve Web 3.0 araçları açıklanır.\nBlok zincir projesi için ihtiyaç analizini açıklar.\nBlok Zincir Proje İhtiyaç Analizi açıklanır.\nProjesini açıklayan izahatname (Whitepaper) yazar ve proje sunumu yapar.\nProjesini açıklayan izahat name (Whitepaper) yazdırır.\nICO, IEO, ITO açıklar.\nICO, IEO, ITO açıklanır.\nBlok zincir ile kimlik yönetimini açıklar.\nBlok zincir ile kimlik yönetimi açıklanır.\n. Blok zincir ve iş dünyasının dönüşümünü açıklar.\nBlok Zincir ve İş Dünyasının Dönüşümü açıklanır."
+        },
+        {
+          "theme": "Proje Örnekleri ve Dünyadan Girişimler",
+          "hours": "7",
+          "E": "Tedarik Zinciri\nSağlık Alanında Blok Zinciri\nEnerji Sektöründe Blok Zinciri\nEmlak Piyasasında Blok Zinciri\nSigortacılık Alanında Blok Zinciri\nTelif Hakları\nKamu Yönetiminde Blok Zinciri",
+          "D": "Tedarik zincirlerini açıklar.\nTedarik zincirleri açıklanır.\nTedarik zinciri proje örnekleri açıklanır..\nSağlık projelerini açıklar.\nSağlık alanında blok zinciri kullanımı açıklanır.\nSağlık alanındaki blok zinciri çalışmaları açıklanır.\nEnerji sektörü projelerini açıklar.\nEnerji sektörü projeleri açıklanır.\nEmlak piyasası projelerini açıklar.\nEmlak piyasasında blok zinciri kullanımı açıklanır.\nEmlak piyasası projeleri açıklanır.\nSigortacılık projelerini açıklar.\nSigortacılık projeleri açıklanır.\nTelif hakları projelerini açıklar."
+        },
+        {
+          "theme": "Yeni Nesil Blok zincir Platformları",
+          "hours": "2",
+          "E": "Hyperledger Platformu\nNeo Platformu",
+          "D": "Hyperledger platformunu kullanır.\nHyperledger kavramı açıklanır.\nNeo platformunu kullanır.\nNeo kavramı açıklanır."
+        }
+      ],
+      "hash": "b65fa9e307657fb4506069c8c2f1ca673f1c337f1e8c886cbfa40dd37328e978",
+      "formDate": "10.07.2025",
+      "grade": "11-12",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "DİJİTAL TASARIM 11-12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/bilisim.rar",
+      "units": [
+        {
+          "theme": "Dijital Tasarım",
+          "hours": "24",
+          "E": "Tasarım Araçları\nÇalışma Düzlemi İşlemleri\nŞekillerle Çalışma\nİçe Aktarma İşlemi\nDışa Aktarma İşlemi",
+          "D": "Tasarıma yardımcı araçları kullanır.\nProfil hesabı düzenlemeleri açıklanır.\nÇizim programı ortamını tanıtır.\nYeni bir proje oluşturma adımlarını açıklanır.\nÇalışma düzlemine şekil ekler.\nÇalışma ortamına nesne ekletir.\nÇalışma düzleminin kontrol edilmesini sağlar.\nŞekilleri gruplandırarak yeni şekiller oluşturur.\nGruplama ve grup çözme ile ilgili işlemleri yaptırır.\nBir şekilden başka bir şekli çıkararak yeni şekil oluşturur.\nİçe aktarmayı kullanarak özgün şekiller oluşturur.\nVar olan bir çalışmayı içe aktarmayı açıklanır.\nTasarımını başka uygulamalar ya da 3d yazıcı için dışa aktarır.\nYapılan çalışmayı üç boyutlu yazıcı için dışa aktarılmasını açıklanır."
+        },
+        {
+          "theme": "Hazır Web Sayfası",
+          "hours": "18",
+          "E": "İçerik Yönetimi Yazılımı\nYönetim Paneli\nİçerik ve Kategori İşlemleri\nMenü ve Sayfa İşlemleri",
+          "D": "İçerik yönetimi yazılımını ve eklentisini kurar.\nİçerik yönetimi yazılımının kurulumu açıklanır.\nYönetim panelinde web sitesi ile ilgili ayarları yapar.\nİçerik yönetimi yazılımı yönetim paneli açıklanır.\nİçerik yönetimi yazılımı yönetim panelinde istenilen özelliklere göre ayarları yaptırır.\nİçerik ve kategori işlemlerini yapar.\nİçerik yönetimi yazılımında içerik işlemlerini yaptırır.\nİçerik yönetimi yazılımında kategori işlemlerini yaptırır.\nMenü ve sayfa işlemlerini yapar.\nİçerik yönetimi yazılımında menüler açıklanır.\nİçerik yönetimi yazılımında sayfa işlemleri açıklanır.\nİçerikyönetimiyazılımındadiğer araçlar açılanır."
+        },
+        {
+          "theme": "Animasyon Hazırlama",
+          "hours": "30",
+          "E": "Animasyon Hazırlama Programı\nÇalışma Düzlemi\nNesneler\nÖzellikler\nDüzenleme\nMaterial Editörü",
+          "D": "Çalışma ekranını kendine uyarlar.\nAnimasyon hazırlama programı arayüzü açıklanır.\nStandart şekilleri çalışma düzlemine ekler.\nÇalışma düzlemi açıklanır.\nÇalışma düzlemine şekiller ekletilir."
+        }
+      ],
+      "hash": "6015348300278742e65df853017f5f8d8aff32004171c0b3c72f40a2015ed47a",
+      "formDate": "10.07.2025",
+      "grade": "11-12",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "ELEKTRONİK UYGULAMALARI 11-12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/bilisim.rar",
+      "units": [
+        {
+          "theme": "Analog Devre Elemanları",
+          "hours": "12",
+          "E": "Devreye göre direnç seçimi işlemleri\nDevreye göre kondansatör seçimi işlemleri\nDevreye göre bobin seçimi işlemleri\nDevreye göre diyot seçimi işlemleri\nDevreye göre\ntransistör seçimi işlemleri\nDevreye göre transformatör\nseçimi işlemleri",
+          "D": "Devreye göre direnç seçimi yapar.\nDirenç renklerine göre direnç değerini okumayı gösterir.\nKullanılacak devre gücüne göre direnç gücünü seçimini gösterir.\nDevreye göre kondansatör seçimi yapar.\nDevrede kullanılacak gerilime göre kondansatör seçimini gösterir.\nKullanılacak devre gücüne göre kondansatör seçimini gösterir.\nDevreye göre bobin seçimi yapar.\nDevrede kullanılacak akıma göre bobin seçimini gösterir.\nKullanılacak devre akımına göre bobin seçimini gösterir.\nDevreye göre diyot seçimi yapar.\nDevrede kullanılacak gerilime göre diyotun seçimini gösterir.\nKullanılacak devreye göre diyot seçimini gösterir.\nDevreye göre transistör seçimi yapar.\nDevrede kullanılacak gerilime göre transistör seçimini gösterir."
+        },
+        {
+          "theme": "Temel Devre Uygulamaları",
+          "hours": "12",
+          "E": "Temel Devre Uygulamaları",
+          "D": "Temel Devre Uygulamaları"
+        },
+        {
+          "theme": "Doğru Akım Devreleri",
+          "hours": "12",
+          "E": "Doğru Akım Devreleri",
+          "D": "Doğru Akım Devreleri"
+        },
+        {
+          "theme": "Lehimleme",
+          "hours": "12",
+          "E": "Lehimleme",
+          "D": "Lehimleme"
+        }
+      ],
+      "hash": "ef731f14560e7137cfd68d41e5d92a12e8f0e51b0c030b0b6989f2a60945e1bf",
+      "formDate": "10.07.2025",
+      "grade": "11-12",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "MESLEKİ YABANCI DİL(BİLİŞİM TEKNOLOJİLERİ) 11-12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/bilisim.rar",
+      "units": [
+        {
+          "theme": "Yabancı Dilde Donanım Kavramları",
+          "hours": "24",
+          "E": "Donanım elemanlarını yabancı dille ifade etme\nBilgisayar ekipmanlarını yabancı dille ifade etme",
+          "D": "Donanım elemanlarını yabancı dilde ifade eder.\nYabancı dilde bilgisayar donanım elemanları terimlerini ve elemanla ilgili alt terimleri kavrar.\nYabancı dilde yazılmış olan bilgisayar donanım elemanlarını doğru bir şekilde telaffuz eder\nYabancı dilde yazılmış olan donanımla ilgili makaleyi Türkçe’ye tercüme eder.\nTeknik makalelerde kullanılan gramer yapısını kavrar.\nDonanım kavramlarını yabancı dilde kendi cümleleri ile ifade eder.\nBilgisayar ekipmanlarını yabancı dille ifade eder\nBilgisayar ekipman terimlerini ve ekipmanla ilgili alt terimleri yabancı dilde kavrar.\nYabancı dilde yazılmış olan bilgisayar ekipmanlarını ve alt terimleri doğru bir şekilde telaffuz eder\nYabancı dilde yazılmış olan bilgisayar ekipmanları ile ilgili makaleyi Türkçe’ye tercüme eder.\nBilgisayar ekipmanlarını yabancı dilde kendi cümleleri ile ifade eder"
+        },
+        {
+          "theme": "Yabancı Dilde Yazılım ve Ağ Kavramları",
+          "hours": "32",
+          "E": "Ağ kavramlarını yabancı dille ifade etme\nYazılım kavramlarını yabancı dille ifade etme\nWeb, grafik ve animasyon kavramlarını yabancı dille ifade etme\nTemel programlama kavramlarını yabancı dille ifade etme",
+          "D": "Ağ kavramlarını yabancı dille ifade eder..\nAğ terimlerini yabancı dilde kavrar.\nAğ çeşitlerini yabancı dilde kavrar.\nAğ cihazlarını yabancı dilde kavrar.\nAğ bağlantı türlerini yabancı dilde kavrar.\nYazılım ile ilgili kavramları yabancı dilde ifade eder.\nYazılım terimlerini yabancı dilde kavrar.\nYazılım çeşitlerini yabancı dilde kavrar\nYazılım ve donanım arasındaki farkları yabancı dilde ifade edebilir.\nWeb, grafik ve animasyon ile ilgili kavramları yabancı dilde ifade eder.\nWeb tasarım tabanlı çalışmalarda kullanılan temel literatür kavramlarını yabancı dilde kavrar.\nWeb tasarım tabanlı çalışmalarda kullanılan temel literatür kavramlarının görevlerini yabancı dilde açıklar\nWeb sitelerinde kullanılan uzantıları yabancı dilde kavrar.\nGrafik ve animasyon ile ilgili temel terimleri kavrar."
+        },
+        {
+          "theme": "Yabancı Dilde Özgeçmiş ve İş Başvurusu Hazırlama",
+          "hours": "16",
+          "E": "Yabancı Dilde Özgeçmiş ve İş Başvurusu Hazırlama",
+          "D": "Yabancı Dilde Özgeçmiş ve İş Başvurusu Hazırlama"
+        }
+      ],
+      "hash": "2c8c88afa35f01420790fa0c67db98ab47c7d6ad20ec1f4c5b8c16c0ece2cf56",
+      "formDate": "10.07.2025",
+      "grade": "11-12",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/MESLEKİ YABANCI DİL 10 (Denizcilik).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "MİKRODENETLEYİCİ 11-12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/bilisim.rar",
+      "units": [
+        {
+          "theme": "Sayısal İşlemler",
+          "hours": "27",
+          "E": "Sayı sistemleri ile sayısal işlemler\nTemel lojik kapılarla mantıksal işlemler\nTemel lojik entegrelerle devreler",
+          "D": "Sayı sistemleri ile sayısal işlemler yapar.\nSayı sistemleri ile kendi arasında işlemler yaptırır.\nSayı sistemleri ile dönüştürmeler yaptırır.\nTemel lojik kapılarla mantıksal işlemler yapar.\nTemel lojik işlemler için seçim yaptırır.\nTemel lojik kapılarla işlemler yaptırır.\nTemel lojik entegrelerle devreler kurar.\nAmaca uygun temel lojik entegreleri seçtirir.\nAmaca uygun temel lojik devreleri kurdurur."
+        },
+        {
+          "theme": "Mikrodenetleyiciyi Programlama",
+          "hours": "27",
+          "E": "Mikrodenetleyiciyi ve programı\nMikrodenetleyici ile giriş - çıkış kontrolü\nMikrodenetleyiciye programı yükleyerek test etme",
+          "D": "Mikrodenetleyiciyi ve programını tanıtır.\nMikro denetleyiciyi seçimini yaptırır.\nMikro denetleyici programlama dilini seçtirir.\nMikrodenetleyici ile giriş - çıkış kontrolü yapar.\nMikro denetleyicinin giriş - çıkışlarını işe uygun olarak ayarlatır.\nMikro denetleyici programlama dili ile temel program yazdırır.\nMikrodenetleyiciye programı yükleyerek test eder.\nİşe uygun program yükleme cihazını seçtirir.\nYükleme programının ayarlarını yatırır.\nMikro denetleyiciye programı yükleyerek test ettirir.\nMikro denetleyicide bulunan programı okutur.\nMikro denetleyicide bulunan programı sildirir."
+        },
+        {
+          "theme": "Mikrodenetleyici ile Çevre Birimlerini Bağlama",
+          "hours": "27",
+          "E": "Mikro denetleyici ile tuş takımından veri okuma\nMikro denetleyici ile display kontrolü\nMikro denetleyici ile röle kontrol uygulamaları\nMikro denetleyici ile motor kontrol uygulamaları\nMikro denetleyici ile haberleşme uygulamaları",
+          "D": "Mikrodenetleyici ile tuş takımından veri okur.\nİşe uygun tuş takımını seçtirir.\nSeçilen tuş takımına göre programını yazdırır.\nYazılan programı tuş takımıyla test ettirir.\nMikrodenetleyici ile display kontrolü yapar.\nİşe uygun display seçtirir.\nSeçilen display için program yazdırır.\nYazılan programı display ile test ettirir.\nMikrodenetleyici ile röle kontrol uygulamaları yapar.\nİşe uygun röleyi seçtirir.\nİşe uygun röle kontrol programını yazdırır.\nRöleyi alıcı ile test ettirir.\nMikrodenetleyici ile motor kontrol uygulamaları yapar.\nİşe uygun motoru seçtirir."
+        },
+        {
+          "theme": "Mikrodenetleyici ile Analog İşlemler",
+          "hours": "27",
+          "E": "Mikrodenetleyici ADC, DAC çevrim kontrolü\nMikrodenetleyici ile sıcaklık kontrolü",
+          "D": "Mikrodenetleyici ADC, DAC çevrim kontrolü yapar.\nADC işlemini gerçekleştiren programı yazdırır.\nDAC işlemini gerçekleştiren programı yazdırır.\nMikrodenetleyici ile sıcaklık kontrolü yapar.\nİşe uygun sıcaklık algılayıcı seçtirir.\nSeçilen sıcaklık algılayıcısına göre program yazdırır.\nYazılan programı test ettirir."
+        }
+      ],
+      "hash": "592f3ff8b6a7afe5c04117f3f4168b3dd5738ae265ffb50ee35ce9fffe091aa5",
+      "formDate": "10.07.2025",
+      "grade": "11-12",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "NESNELERİN İNTERNETİ 11-12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/bilisim.rar",
+      "units": [
+        {
+          "theme": "Nesneler ve Bağlantılar",
+          "hours": "8",
+          "E": "Nesnelerin İnterneti (IoT)\nIoT Bileşenleri\nİletişim Modelleri\nVeri Gizliliği",
+          "D": "Nesnelerin internetini (IoT) açıklar.\nKendi aralarında bir ağ oluşturan ve haberleşebilen cihazlar açıklanır.\nNesnelerin interneti bileşenlerini sayar.\nNesnelerin interneti için kullanılabilecek cihazlar açıklanır.\nNesnelerin internetinde iletişim modellerini açıklar.\nNesnelerin interneti iletişim modellerinin neler olduğu gösterilir.\nNesnelerin internetinde veri gizliliğinin önemini açıklar.\nİletişim halinde olan cihazların bilgi transferi sırasında uygulanabilecek veri gizliliği açıklanır."
+        },
+        {
+          "theme": "Devre Elemanları, Mikrodenetleyiciler ve Sensörler",
+          "hours": "20",
+          "E": "Devre Elemanları\nBreadboard Kullanımı\nMikrodenetleyiciler\nSensörler",
+          "D": "Devre elemanlarının görevlerini açıklar.\nUygulamalarda kullanılacak devre elemanları gösterilerek çalışma sistemi açıklanır.\nBreadboard kullanarak basit bir devre uygulaması yapar.\nBreadboard yapısı ve bağlantıları görselde açıklanır.\nBreadboard üzerindeki + ve – bağlantılarının da kullanılacağı özgün basit bir uygulama devresi yaptırılır.\nMikrodenetleyicilerin görevini açıklar.\nMikrodenetleyicilerin çalışma mantığı ve görevleri açıklanır.\nSensörlerin kullanım amacını açıklar.\nSensörlerin kullanım amaçları sensör çeşitleri gösterilerek açıklanır.\nGünlük yaşamda kullanılan sensörlerden örnekler verilir."
+        },
+        {
+          "theme": "Nesnelerin İnternetinde Programlama",
+          "hours": "32",
+          "E": "Blok Temelli Programlama\nPython ile Programlama\nVeri İşleme Süreçleri\nAPI’ ler\nKod Güvenliği\nRaspberry Pi Kullanımı\nSimülasyon Aracı",
+          "D": "Blok temelli programlama araçlarıyla uygulamalar yapar.\nProblem çözümünde blok temelli programlama araçlarıyla uygulamalar yaptırılır.\nPython dili ile nesnelerin interneti için program yazar.\nPython dili ile amaca uygun programlar yazdırılır.\nNesnelerde veri işleme süreçlerini açıklar.\nIoT cihazlarında veri işleme süreçleri açıklanır.\nYazılım API’ lerinin görevini açıklar.\nYazılım API’ lerinin görevleri açıklanır.\nREST API ve kullanım yeri açıklanır.\nKod güvenliğinin önemini açıklar.\nKod güvenliğinin önemi açıklanır.\nRaspberry Pi donanımının donanımı üzerinde yazılım dilini kullanır.\nRaspberry Pi donanımının özellikleri açıklanır."
+        },
+        {
+          "theme": "Bilgisayar Ağları, Sis ve Bulut Bilişim",
+          "hours": "36",
+          "E": "Bilgisayar Ağları, Sis ve Bulut Bilişim",
+          "D": "Bilgisayar Ağları, Sis ve Bulut Bilişim"
+        },
+        {
+          "theme": "Nesnelerin İnternetinde Güvenlik",
+          "hours": "8",
+          "E": "Nesnelerin İnternetinde Güvenlik",
+          "D": "Nesnelerin İnternetinde Güvenlik"
+        },
+        {
+          "theme": "IoT Uygulamaları",
+          "hours": "24",
+          "E": "IoT Uygulamaları",
+          "D": "IoT Uygulamaları"
+        },
+        {
+          "theme": "IoT Çözümleri Geliştirme",
+          "hours": "16",
+          "E": "IoT Çözümleri Geliştirme",
+          "D": "IoT Çözümleri Geliştirme"
+        }
+      ],
+      "hash": "7ddfff8e187c07ec10887787c46e35549d321e054e078c8d8b8edc306d1b0486",
+      "formDate": "10.07.2025",
+      "grade": "11-12",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "OYUN PROGRAMLAMA 11-12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/bilisim.rar",
+      "units": [
+        {
+          "theme": "Oyun Programlama Temelleri",
+          "hours": "21",
+          "E": "Oyun geliştirme uygulaması temel ara yüzünün tanıtılması\nOyun Uygulamasında Temel Kodlama\nKullanıcı Etkileşim İşlemleri",
+          "D": "Oyun uygulamasında temel kodlama yapar.\nProgram kurulumunu yaptırır.\nKod düzenleyici kurulumu yaptırır.\nKod içinde böcek ayıklamayı yaptırır.\nKullanıcı etkileşim işlemlerini yapar.\nProgramda yer alan sahne, oyun önizleme, hiyerarşi,Project, nesne özelliklerinin barındığı inspector bölümlerini tanır.\nSahneye temel objeler ekler.\nEklenen objelere materyal atayabilir.\nSahneye zemini oluşturacak nesne/terrain ekleyip düzenleyebilir.\nPrograma ait kütüphaneden oyun dosyaları aktarır.\nKod/Script dosyalarının nesnelere nasıl bağladığını bilir.\nDeğişkenler ile ilgili uygulama yaptırır.\nYerel ve global değişkenin oyun önizlemesinde sağladığı kolaylığı bilir.\nEğer (if) komutu ile ilgili uygulama yaptırır."
+        },
+        {
+          "theme": "Karakter ve Çevre Düzenleme",
+          "hours": "33",
+          "E": "Senaryo Oluşturma\nResim Düzenleme\nÜç Boyutlu Modelleme\nOyun Programına Aktarma",
+          "D": "Senaryo Oluşturma adımlarını yapar.\nHali hazırda oynan oyun türleri hakkında araştırmalar yaparak kendi oyun senaryosu için bir plan taslağı hazırlar.\nMüzik, resim, video referansları araştırarak taslak yaptırır.\nResim Düzenleme işlemlerini yapar.\nResim türleri dönüşümleriniyaptırır.\nSprite (hareketli resimler) tasarlamayı yaptırır.\nSaydam arka plan ve benzeri nesne yapımlarını uygulatır.\nDoku hazırlama uygulamalarını bilir.(Photoshop, Substance Distance)\nDoku kaplama ve boyama temellerini uygulamalı yaptırır.\nÜç Boyutlu Modelleme adımlarını uygular.\nÜç boyutlu modelleme uygulamalarını tanır. (Auto Desk 3D max, Autodesk Maya, Blender,Zbrush,Sculptris, ADOBE Fuse, vb.)\nÜç boyutlu hazır karakter ve animasyon desteği sunan programları bilir(Adobe mixamo vb).\nKatı modellemede düşük çokgenler ile nesne yaptırır.\nAraç, doğa, insan gibi nesnelerin modellemesini ve renklendirilmesini yaptırır."
+        },
+        {
+          "theme": "Oyunda Animasyon",
+          "hours": "21",
+          "E": "Oyunda Animasyon\nSimülasyon\nKarakter ve Çevre Oluşturma\nSes Ekleme",
+          "D": "Oyunda Animasyon işlemlerini yapar.\nOyun içine tanıtım veya hikâye ile ilgili sinematik (cinematics)eklemeyi yaptırır.\nTekrarlı olan animasyonları (tween) eklemeyi yaptırır.\nKodlama ile animasyonu kontrol etmeyi yaptırır.\nKarakterin hareketlendirilmesini ve etkileşime girmesini yaptırır.\nÇevredeki nesnelerin (kapı, düğme, sandık gibi)hareketlendirilmesi, hasar görmesi, kırılma etkisini yaptırır.\nSimülasyon işlemlerini yapar.\nÇeşitli etkileri içeren uygulama yaptırır.\nKarakter ve Çevre Oluşturma işlemlerini yapar.\nGüneş, ışık türleri ve etkileri gösterir.\nBirden fazla kamera kullanmayıgösterir.\nKullanıcı ara yüzüne kuşbakışı harita eklemeyi gösterir.\nGerçek zamanlı yansımalar (ReflectionProbes) eklemeyi yaptırır.\nBitki (ağaç, çimen gibi), hayvan ve diğer doğa nesnelerinin eklenmesini yaptırır."
+        },
+        {
+          "theme": "Oyun Oluşturma ve Yayınlama",
+          "hours": "33",
+          "E": "Yapay Zekâ ve Çok Oyuncu Desteği\nTest Etme ve İyileştirme\nDerleme ve Yayımlama",
+          "D": "Yapay Zekâ ve Çok Oyuncu Desteği işlemlerini yapar.\nOyuncu dışındaki karakterlerin (NPC – nonplayercharacter) yapay zekâ (navigation, pathfinding) ile etkileşimlerini gösterir.\nYerel ağda birlikte oyun oynamayı yaptırır.\nİnternet üzerinden oynanabilen oyun yapımını yaptırır.\nAlışveriş ve nesne yapma (crafting) sistemlerinin yapımını gösterir.\nTest Etme veİyileştirme işlemlerini yapar.\nOyun oynanışını test etmeyi gösterir.\nOyun içi reklam ve analiz desteğini gösterir.\nOyun içi ve çevrimiçi olarak yardım eklemeyi gösterir.\nOyunun bellek, grafik ve oynanış olarak iyileştirilmesi ile ilgili düzenlemeleri gösterir.\nDerleme ve Yayımlama işlemlerini yapar.\nDerlenebilen platform türlerini (Windows, Linux, WebGL, Android, iOS)gösterir.\nArtırılmış, Sanal ve Karma Gerçeklik(VR, AR, XR) türlerini gösterir.\nUygulama marketlerine uygulamayı eklemeyi gösterir."
+        }
+      ],
+      "hash": "f9e920256811851dce6345931589367a18a94f6370270524cb8e283724404f6c",
+      "formDate": "10.07.2025",
+      "grade": "11-12",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "PROGRAMLAMA 11-12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/bilisim.rar",
+      "units": [
+        {
+          "theme": "Blok Tabanlı Programlama",
+          "hours": "24",
+          "E": "Blok Tabanlı Programlama Ortamı\nTemel Algoritmalar\nHata Ayıklama\nProgramı Geliştirme\nKarar Yapıları\nProje Oluşturma",
+          "D": "Blok tabanlı programlama aracında sunulan bir programın işlevlerini açıklar.\nBlok tabanlı programlama yazılımının kurulumu açıklanır.\nBlok tabanlı programlama yazılımı internet sitesine çevrimiçi kayıt yaptırır.\nBlok tabanlı programlama yazılımı arayüzünü tanıtır.\nBlok tabanlı programlama yazılım ortamında basit bir uygulama yaptırır.\nBlok tabanlı programlama aracında uygun teknikleri kullanarak temel algoritmalar planlar.\nAlgoritma kavramı açıklanır.\nFarklı algoritma örnekleri üzerinden çözümün nasıl gerçekleştirileceği açıklanır.\nBlok tabanlı programlama aracında sunulan bir programın hatalarını ayıklar.\nProblem çözmede program hataları ve hata giderme açıklanır.\nBlok tabanlı programlama aracında hazırlanmış bir programda hata ayıklama işlemi yaptırılır.\nBlok tabanlı programlama aracında sunulan bir programı verilen ölçütlere göre geliştirerek düzenler.\nBlok tabanlı programlama yazılımı kullanılarak hazırlanan bir programın verilen ölçütlere göre geliştirilmesini yaptırır.\nBir algoritmayı uyarlamak için en uygun karar yapılarını seçer."
+        },
+        {
+          "theme": "Nesnelerin İnterneti",
+          "hours": "18",
+          "E": "Devre Elemanları\nBlok Temelli Programlama Araçları\nNesnelerin İnternetinde Programlama\nMikrodenetleyici Kart Yapısı ve Arayüzü\nSimülasyon Aracı",
+          "D": "Devre elemanlarının görevlerini açıklar.\nDevre elemanlarının görevleri açıklanır.\nBasit bir devre uygulaması yaptırılır.\nBlok temelli programlama araçlarıyla uygulamalar yapar.\nBlok temelli programlama araçlarıyla uygulamalar yaptırır.\nProgramlama dili ile nesnelerin interneti için program yazar.\nNesnelerin interneti için program yazdırır.\nVeri işleme süreçleri açıklanır.\nMikrodenetleyici kart donanımı üzerinde yazılım dilini kullanır.\nMikrodenetleyici kartın fiziksel yapısı açıklanır.\nMikrodenetleyici kart yazılımının kurulumu açıklanır.\nProgram arayüzü ile kart arasındaki bağlantı açıklanır.\nSimülasyon aracı (Packet Tracer) kullanarak bir sistem tasarlar.\nSimülasyon aracı kullanarak bir otomasyon sisteminin tasarımı açıklanır."
+        },
+        {
+          "theme": "Oyun Programlama",
+          "hours": "30",
+          "E": "1.3. Net Framework – 1.3.1. C# ve .NET Framework İlişkisi\n1.3. Net Framework – 1.3.2. NET Framework Çalışma Mantığı\n1.4. Kod Editörü Arayüz Ekranı – 1.4.1. Form Ekranı\n1.4. Kod Editörü Arayüz Ekranı – 1.4.2. Araç Kutusu (Toolbox)\n1.5. İSİM UZAYLARI (Namespace) – 1.6.1. Temel Veri Türleri\n1.5. İSİM UZAYLARI (Namespace) – 1.6.2. Değişken Tanımlama\n1.5. İSİM UZAYLARI (Namespace) – 1.6.3. Değişkene Değer Atama\n1.5. İSİM UZAYLARI (Namespace) – 1.6.4. Değişken İsimlendirme Kuralları\n1.5. İSİM UZAYLARI (Namespace) – 1.6.5. Değişken Veri Türü Dönüştürme (Convert) İşlemleri",
+          "D": "Temel kodlama ve kullanıcı etkileşim işlemlerini yapar.\nOyun uygulamasında temel kodlama yaptırır.\nKarakter ve çevre düzenlemelerini yapar.\nSenaryo oluşturma adımlarını yaptırır.\nÜç boyutlu modelleme adımlarını uygulatır.\nOyun programına aktarma adımlarını uygulatır.\nAnimasyon işlemlerini yaptırır.\nSimülasyon işlemlerini yaptırır.\nOluşturulan oyunu testinden sonra yayınlar.",
+          "weights": "1,1,1,11,1,1,1,1,1"
+        }
+      ],
+      "hash": "234dc8ae3c3628519acb994b8eef51f09a78bb77bd254ebdfb3bb1917ccc54c4",
+      "formDate": "10.07.2025",
+      "grade": "11-12",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/NESNE TABANLI PROGRAMLAMA 10 (Bilişim Teknolojileri).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "SOSYAL MEDYA 11-12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/bilisim.rar",
+      "units": [
+        {
+          "theme": "E-Ticaret",
+          "hours": "18",
+          "E": "E-Ticaret\nE-Ticaret Türleri\nE-Ticarette Pazarlama\nAlt Yapı ve Güvenlik\nE-Ticarette Hukuki Düzenlemeler",
+          "D": "E-ticarete ilişkin temel kavramları açıklar.\nE-ticarete ilişkin temel kavramlar açıklanır.\nAvantaj ve Dezavantajları açıklanır.\nE-ticaret türlerini açıklar.\nE-ticaret türleri açıklanır.\nE-ticaret çalışma şekil ve örnekleri açıklanır.\nE-ticarette pazarlama aşamalarını sıralar.\nE-ticaretle yapılacak işin planlaması açıklanır.\nPazarlama için kullanılacak araçlar açıklanır.\nElektronik pazarlama yöntemleri açıklanır.\nE-ticaret için gereken teknik alt yapı ve güvenlik unsurlarını açıklar.\nE-ticaret için kullanılacak teknik internet alt yapısı, yazılımı, hazır yazılım paketleri açıklanır.\nGüvenlik sistemleri açıklanır.\nGüvenli ödeme yöntemleri açıklanır."
+        },
+        {
+          "theme": "Sosyal Medya",
+          "hours": "30",
+          "E": "Etik ve Bilişim Etiği\nBilgi Güvenliği ve Hukuki Kurallar\nSiber Zorbalıktan Korunma Yöntemleri\nDijital Marka Yönetimi ve Dijital Dönüşüm\nSosyal Medya Araçları\nSosyal Medya İçerik Planı\nSosyal Medya Analiz ve Raporlama\nKriz İletişimi",
+          "D": "Sosyal medyayı kullanırken temel hak ve özgürlükler kapsamında etik kurallara uygun paylaşım yapar.\nEtik kavramı açıklanır.\nEtik ilkeler açıklanır.\nBilişim etiği ile ilgili bilgi verilir.\nBilişimde temel hak ve özgürlükler kavramları ile ilgili bilgi verilir.\nSosyal medya etiği kavramları ile ilgili bilgi verilir.\nİnternet etiği kavramları ile ilgili bilgi verilir.\nKimlik gizlemeden hukuki kuralların sorumluluklarını göze alarak sosyal medya kullanır.\nBilgi ve bilgi güvenliği kavramları ile ilgili bilgi verilir.\nSosyal medya kullanırken siber şiddete karşı kendini korur.\nSiber Zorbalık kapsamı açıklanır.\nGüvenlik yazılımları açıklanır.\nSiber zorbalıktan korunma yöntemleri açıklanır.\nDijital marka yönetimini ve dijital dönüşüm gerekliliğini açıklar."
+        },
+        {
+          "theme": "Veri Analizi ve Grafikler",
+          "hours": "24",
+          "E": "Veri ve Bilgi\nVeri Türleri\nVeri Toplama\nVeri Hazırlama\nGrafiklerle Çeşitleri\nGrafik Oluşturma",
+          "D": "Veri ve bilgi kavramını açıklar.\nVeri kavramı açıklanır.\nBilgi kavramı açıklanır.\nVeri türlerini ve çevresindeki veri kaynaklarını açıklar.\nVeri türleri açıklanır.\nVeri kaynakları (birincil/ikincil) açıklanır.\nVeri toplama araçlarıyla veriyi toplar ve veri kümesi oluşturur.\nVeri toplama yöntemleri açıklanır.\nVeri kümesi oluşturma açıklanır.\nTablolar halinde veri hazırlar.\nElde edilen verilerin bir tabloya aktarılarak açıklanmasını sağlar.\nGrafik çeşitlerini tanır ve amaca uygun grafik seçimi yapar.\nGrafik çeşitlerini açıklar.\nAmaca uygun grafik seçimini yaptırır."
+        }
+      ],
+      "hash": "25f9e664bb164b03883d26b0f15e6cd477e344e20c3f148e2d9614358fe921a3",
+      "formDate": "10.07.2025",
+      "grade": "11-12",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "WEB PROGRAMCILIĞI 11-12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/bilisim.rar",
+      "units": [
+        {
+          "theme": "Etkileşim ve Veri Yönetimi (PHP)",
+          "hours": "9",
+          "E": "PHP Dili ve Özellikleri\nPHP Kurulumu\nDeğişken ve Sabitler",
+          "D": "PHP’ nin özelliklerini ve diğer programlama dillerinden farklarını açıklar.\nPHP programlama dilinin yapısını, tarihi ve yetkinliği anlatılır.\nPHP’ nin, neden en çok tercih edilen sunucu taraflı programlama dilleri arasında olduğu açıklanır.\nPHP ile yapılabilecekler ve PHP geliştiricisi olmanın avantajları anlatılır.\nPHP dilini özet şekilde anlatacak bir poster çalışması yapmaları sağlanır.\nPHP ve gerekli bileşenleri bilgisayarına kurar.\nGeliştirme ortamının hazırlanması sağlanır ve kurulumu yaptırılır.\nApache, PHP ve MySQL kurulumu yaptırılır.\nYerel sunucu ayarları yaptırılır.\nPHP ile farklı türde değişken tanımlar.\nPrimatif veri tipleri ve primatif olmayan veri tipleri anlatılır.\nBoolean, integer, float, string, null, array, object veri tipleri anlatılır ve PHP’ de örnek uygulamalar\nyaptırılır."
+        },
+        {
+          "theme": "Karar ve Döngü Yapıları",
+          "hours": "15",
+          "E": "Karar Kontrol Deyimleri\nDüzenli İfadeler\nDöngü Deyimler\nVeriler üzerinde döngü Kontrolleri\nMantıksal Operatörler",
+          "D": "Mantıksal operatörleri kullanır.\nAnd (Ve), Or (Veya) Xor ve Not (Değil) operatörleri anlatılır ve uygulama içinde doğru olarak kullanmaları sağlanır.\nKarar kontrol deyimlerini kullanır.\nIf – Else kontrol deyimi anlatılır ve uygulama yaptırılır.\nİç-içe If kontrol deyimi anlatılır ve uygulama yaptırılır.\nif-elseif-else alternatif söz dizimi anlatılır ve uygulama yaptırılır.\nÜçlü operatör kullanımı anlatılır ve uygulama yaptırılır.\nSwitch-Case kontrol deyimi anlatılır ve uygulama yaptırılır.\nSwitch-Case alternatif söz dizimi anlatılır ve uygulama yaptırılır.\nDöngü deyimlerini kullanır.\nWhile döngüsü anlatılır ve uygulama yaptırılır.\nDo-While döngüsü anlatılır ve uygulama yaptırılır.\nFor döngüsü anlatılır ve uygulama yaptırılır.\nFor-Each döngüsü anlatılır ve uygulama yaptırılır."
+        },
+        {
+          "theme": "Dizi Yapıları",
+          "hours": "6",
+          "E": "Dizi Yapıları",
+          "D": "Dizi Yapıları"
+        },
+        {
+          "theme": "Fonksiyonlar",
+          "hours": "15",
+          "E": "Fonksiyonlar",
+          "D": "Fonksiyonlar"
+        },
+        {
+          "theme": "Form İşlemleri",
+          "hours": "11",
+          "E": "Form İşlemleri",
+          "D": "Form İşlemleri"
+        },
+        {
+          "theme": "Hata Yakalama İşlemleri",
+          "hours": "9",
+          "E": "Hata Yakalama İşlemleri",
+          "D": "Hata Yakalama İşlemleri"
+        },
+        {
+          "theme": "Dosya İşlemleri",
+          "hours": "11",
+          "E": "Dosya İşlemleri",
+          "D": "Dosya İşlemleri"
+        },
+        {
+          "theme": "Oturum Yönetimi",
+          "hours": "9",
+          "E": "Oturum Yönetimi",
+          "D": "Oturum Yönetimi"
+        },
+        {
+          "theme": "MySQL Veri Tabanı Kullanımı",
+          "hours": "23",
+          "E": "MySQL Veri Tabanı Kullanımı",
+          "D": "MySQL Veri Tabanı Kullanımı"
+        }
+      ],
+      "hash": "e7d2d1be699a41ce7261cf7840f7769d3ab0b0c2cd1911fe0f078d816047218f",
+      "formDate": "10.07.2025",
+      "grade": "11-12",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "WEB TABANLI İÇERİK YÖNETİMİ 11-12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/bilisim.rar",
+      "units": [
+        {
+          "theme": "Hosting Yönetimi",
+          "hours": "9",
+          "E": "Hosting\nDomain\nHosting yönetim paneli\nWeb tabanlı içerik yazılımı kurulumu",
+          "D": "Hosting ve domain satın alma işlemini yapar.\nHosting kavramı açıklanır.\nHosting satın alma işlemi açıklanır.\nDomain(alan adı) kavramı açıklanır.\nDomain kayıt (alan adı tescili) işlemi yaptırılır.\nHosting yönetim panelini kullanır.\nHosting yönetim paneli ayarları gösterilir.\nHosting yönetim paneli ayarlarını yaptırır.\nHosting’e web tabanlı içerik yönetimi yazılımını eklentisini kurar.\nWeb tabanlı içerik yazılımının kurulum adımlarını gösterir.\nWeb tabanı içerik yazılımının kurulumunu yaptırır."
+        },
+        {
+          "theme": "Yönetim Paneli",
+          "hours": "12",
+          "E": "Yönetim Paneline Giriş\nKullanıcı ayarları\nWeb sitesi ayarları\nWeb sitesini görüntüleme",
+          "D": "Yönetim paneline giriş işlemlerini başarı ile gerçekleştirir.\nYönetim paneline giriş adımları gösterilir.\nYönetim paneline giriş adımlarını uygulatır.\nKullanıcı ekleme ve yetkilendirme işlemlerini yapar.\nYönetim panelinde kullanıcı işlemlerini yaptırır.\nYönetim panelinde kullanıcı yetkilendirmesi yaptırır.\nYönetim panelinde web sitesi ile ilgili ayarları yapar.\nWeb sitesine banner ekletir.\nWeb sitesine logo ekletir.\nWeb sitesine slogan ekletir.\nWeb sitesi reklam alanlarını ekletir.\nWeb sitesini görüntüler.\nWeb sitesinin görüntülenmesini sağlar."
+        },
+        {
+          "theme": "İçerik ve Kategori İşlemleri",
+          "hours": "15",
+          "E": "İçerik İşlemleri\nKategori İşlemeleri",
+          "D": "İçerik işlemlerini yapar.\nİçerik eklemeyi yaptırır.\nİçerik güncellemeyi yaptırır.\nİçerik silmeyi yaptırır.\nKategori işlemlerini yapar.\nKategori eklemeyi yaptırır.\nKategori güncellemeyi yaptırır.\nKategori silmeyi yaptırır."
+        },
+        {
+          "theme": "Menü ve sayfa işlemleri",
+          "hours": "15",
+          "E": "Menü işlemleri\nSayfa işlemleri",
+          "D": "Menü işlemlerini yapar.\nMenü eklemeyi yaptırır.\nMenü güncellemeyi yaptırır.\nMenü silmeyi yaptırır.\nSayfa işlemlerini yapar.\nSayfa eklemeyi yaptırır.\nSayfa güncellemeyi yaptırır.\nSayfa silmeyi yaptırır."
+        },
+        {
+          "theme": "Tema İşlemleri",
+          "hours": "12",
+          "E": "Tema yükleme\nTemada değişiklik yapma",
+          "D": "Web sitesine uygun temayı yükler.\nWeb sitesine uygun temayı tema sitelerinde buldurur.\nWeb sitesine uygun temayı yükletir.\nTemalar arasında değişiklik yaptırır.\nTemada web sitesine uygun kod değişikliği yapar.\nTema kod arayüzünü gösterir.\nTema kod arayüzünde değişiklik yaptırır."
+        },
+        {
+          "theme": "Eklentiler",
+          "hours": "12",
+          "E": "Eklenti Kurma\nEklentide değişiklik yapma",
+          "D": "Web sitesine uygun eklentiyi yükler.\nWeb sitesine uygun eklentiyi eklenti sitelerinde buldurur.\nWeb sitesine uygun eklentiyi yükletir.\nEklentiler arasında değişiklik yaptırır.\nEklentide web sitesine uygun kod değişikliği yapar.\nEklenti kod arayüzünü gösterir.\nEklenti kod arayüzünde değişiklik yaptırır."
+        },
+        {
+          "theme": "Yorum İşlemleri",
+          "hours": "12",
+          "E": "Yorum ayarları\nYorum eklentileri\nOrtam (Medya) ayarları",
+          "D": "Yorum ayarlarını yapar.\nWeb tabanı içerik yazılımının yorum sisteminin kullanımı açıklanır.\nWeb tabanı içerik yazılımında yorum ayarları yaptırılır.\nYorumlar ile ilgili eklentileri yönetir.\nYorum eklentileri açıklanır.\nYorum eklentilerinin avantaj ve dezavantajları açıklanır.\nOrtam ayarlarını yapar.\nOrtam kütüphanesi ayarlarını yaptırır."
+        },
+        {
+          "theme": "Güvenlik İşlemleri",
+          "hours": "21",
+          "E": "Yazılımsal güvenlik önlemleri\nEklentiler ile güvenlik önlemleri\nVeri tabanı güvenlik önlemleri\nSaldırıları engelleme\nSpam yorumları engelleme\nCaptcha kullanımı",
+          "D": "Yazılımsal güvenlik önlemlerini açıklar ve kullanır.\nYazılımsal güvenlik önlemleri açıklanır.\nYazılımsal güvenliği sağlamak için kullanılan yöntemlerin kullanılması sağlanır.\nEklentiler ile güvenlik önlemlerini kullanır.\nEklentileri kullanarak ve eklentisiz olarak güvenlik önlemlerini artırma açıklanır.\nVeri tabanı güvenlik önlemlerini kullanır.\nWeb tabanlı içerik yazılımının varsayılan veritabanı ekini değiştirerek SQL saldırılarını önleme açıklanır.\nSaldırıları engeller.\nDDos saldırılarını engelleme açıklanır.\nIP adreslerini engelleme açıklanır.\nGüvenlik açıklarına karşı alınması gereken önlemler açıklanır.\nSpam yorumları engeller.\nSpam yorum engelleme yöntemleri açıklanır.\nCaptcha kullanır."
+        }
+      ],
+      "hash": "ba6a0e66aebc0ae5c890266e785daaad40a823fe7f186d8f4aa1d978620e3fb2",
+      "formDate": "10.07.2025",
+      "grade": "11-12",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "YAPAY ZEKÂ VE MAKİNE ÖĞRENMESİ 11-12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/bilisim.rar",
+      "units": [
+        {
+          "theme": "Yapay Zekâya Giriş",
+          "hours": "12",
+          "E": "Yapay Zekâ Kavramları\nVeri Seti Kavramları",
+          "D": "Yapay zekâ kavramlarını açıklar.\nYapay zekâ tanımı açıklanır.\nYapayzekânınhangiproblemlerde kullanılacağı açıklanır.\nYapay zekâ ile insan zekâsı arasındaki farklar anlatılır.\nYapay zekâ örneği yaptırılır.\nYapay zekânın tarihsel gelişimi anlatılır.\nYapay zekâ etiği tanımlanır.\nRobot etiği açıklanır.\nOlası yapay zekâ problemleri açıklanır.\nPaket program kullanarak veri seti analiz örneği yaptırılır.\nVeri seti kavramlarını açıklar.\nVeri seti özellikleri açıklanır.\nVeri seti deposunun ne amaçla kullanıldığı açıklanır.\nMakine öğrenmesi için gerekli olan veri kavramı ve veri seti oluşturmanın önemi üzerinde durulur."
+        },
+        {
+          "theme": "Makine Öğrenmesi",
+          "hours": "48",
+          "E": "Makine Öğrenmesi Kavramı Ve Temelleri\nMakine Öğrenmesi Kütüphaneleri\nMakine Öğrenmesi için Kullanılan Algoritmalar\nRegresyon Analizi ve Yöntemleri\nGözetimli Öğrenme Algoritmaları",
+          "D": "Makine öğrenmesi kavramını ve temellerini tanımlar.\nMakine öğrenmesi, tahmin, kestirim ve sınıflandırma kavramları açıklanır.\nMakine öğrenmesi türleri (denetimli, denetimsiz, yarı denetimli ve pekiştirmeli öğrenme) açıklanır.\nMakine öğrenmesi için kullanılacak yazılımlar ve bunların kurulumu açıklanır.\nMakine öğrenmesi için kullanılacak programlama diline ait temel uygulamalar yapılır.\nSistem başarısı ölçme yöntemleri açıklanır.\nAşırı öğrenme ve zayıf öğrenme kavramı ve önemi açıklanır.\nMakine öğrenmesi uygulamaları için gerekli kütüphaneleri tanır.\nMakine öğrenmesi için geliştirilmiş kütüphaneler açıklanır.\nMakine öğrenmesi için geliştirilmiş kütüphaneleri kurulumu ve ekleme işlemleri yaptırılır.\nVeri hazırlama kavramı açıklanır.\nSınıflandırma veya tahmin için veri kümesi hazırlama işlemi yaptırılır.\nMakine öğrenmesi kütüphanelerine ilişkin temel işlemler açıklanır.\nVeri yükleme ve ön işleme aşamaları uygulamalı olarak yaptırılır."
+        },
+        {
+          "theme": "Yapay Sinir Ağları",
+          "hours": "48",
+          "E": "Yapay Sinir Ağları",
+          "D": "Yapay Sinir Ağları"
+        }
+      ],
+      "hash": "6acdf45b81446e448d03a1f2bc905970574331af14b8aa6ce19a42118eaa6174",
+      "formDate": "10.07.2025",
+      "grade": "11-12",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "YAZILIM PROJESİ 11-12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/bilisim.rar",
+      "units": [
+        {
+          "theme": "Proje Hazırlık",
+          "hours": "8",
+          "E": "Proje hazırlık aşamaları\nProje Uygulama Süreci\nProje sonuç raporu",
+          "D": "Proje hazırlık aşamalarını gerçekleştirir.\nProje hazırlık aşamaları örneklerle gösterilir.\nProje uygulama süreci adımlarını gerçekleştirir.\nProje uygulama süreci adımları gösterilir.\nProje sonuç raporunu hazırlama aşamalarını gerçekleştirir.\nProje raporu yazım aşamaları gösterilir.\nProje sunumu yapılması aşamaları gösterilir."
+        },
+        {
+          "theme": "Nesne Tabanlı Programlama Projesi Hazırlama",
+          "hours": "40",
+          "E": "Planlama\nTasarım\nKodlama\nTest ve Bakım\nRapor",
+          "D": "Planlama adımlarını gerçekleştirir.\nPlanlama aşamasında gerçekleştirilecek işlemler listelenir.\nYazılım risk yönetimindeki temel adımlar açıklanır.\nPlanlama aşamasını kurallara uygun olarak uygulanması gösterilir.\nTasarım adımlarını gerçekleştirir.\nGereksinim analiz aşamalarını gösterilir.\nSistem modellemesini yaptırılır.\nVarlık ilişkisi şemalarını oluşturulması sağlanır.\nVeri akış diyagramları hazırlattırılır.\nTasarlanması gereken ortak alt sistemleri oluşturur.\nGözden geçirme süreci açıklanır.\nKodlama adımlarını yapar.\nVeritabanı yönetim sistemleri gösterilir.\nEtkin kod yazım stili için kullanılan yöntemler açıklanır."
+        },
+        {
+          "theme": "Mobil Uygulama Projesi Hazırlama",
+          "hours": "48",
+          "E": "Planlama\nTasarım\nKodlama\nTest ve Bakım\nRapor",
+          "D": "Planlama adımlarını gerçekleştirir.\nPlanlama aşamasında gerçekleştirilecek işlemler listelenir.\nYazılım risk yönetimindeki temel adımlar açıklanır.\nPlanlama aşamasının kurallara uygun olarak uygulanması gösterilir.\nTasarım adımlarını gerçekleştirir.\nGereksinim analiz aşamalarını gösterilir.\nSistem modellemesi yaptırılır.\nVarlık ilişkisi şemalarının oluşturulması sağlanır.\nVeri akış diyagramları hazırlattırılır.\nTasarlanması gereken ortak alt sistemleri oluşturur.\nGözden geçirme süreci açıklanır.\nKodlama adımlarını yapar.\nVeritabanı yönetim sistemleri gösterilir.\nEtkin kod yazım stili için kullanılan yöntemler açıklanır."
+        },
+        {
+          "theme": "Web Tabanlı Uygulama Projesi Hazırlama",
+          "hours": "48",
+          "E": "Planlama\nTasarım\nKodlama\nTest ve Bakım\nRapor",
+          "D": "Planlama adımlarını gerçekleştirir.\nPlanlama aşamasında gerçekleştirilecek işlemleri listelenir.\nYazılım risk yönetimindeki temel adımları açıklanır.\nPlanlama aşamasını kurallara uygun olarak uygulanması gösterilir.\nTasarım adımlarını gerçekleştirir.\nGereksinim analiz aşamaları gösterilir.\nSistem modellemesi yaptırılır.\nVarlık ilişkisi şemalarının oluşturulması sağlanır.\nVeri akış diyagramlarını hazırlattırır.\nTasarlanması gereken ortak alt sistemleri oluşturur.\nGözden geçirme süreci açıklanır.\nKodlama adımlarını yapar.\nVeritabanı yönetim sistemleri gösterilir.\nEtkin kod yazım stili için kullanılan yöntemler açıklanır."
+        }
+      ],
+      "hash": "4e6b159dec6bc9368eb534814c8c269f425d2894a1143543189c09710bf9c150",
+      "formDate": "10.07.2025",
+      "grade": "11-12",
       "schoolType": "MTAL",
       "year": "2026-2027",
       "revision": 1

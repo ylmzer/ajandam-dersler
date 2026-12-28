@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 2,
+  "version": 3,
   "area": "Yapay Zekâ",
   "courses": [
     {
@@ -12,62 +12,62 @@
           "theme": "İş Sağlığı ve Güvenliği",
           "hours": "15",
           "D": "İş sağlığı ve güvenliği ile ilgili gerekli tedbirleri alabilme\nİş sağlığı ve güvenliği ile ilgili gerekli tedbirleri alabilme\nİş sağlığı ve güvenliği ile ilgili gerekli tedbirleri alabilme\nİş sağlığı ve güvenliği ile ilgili gerekli tedbirleri alabilme\nİş sağlığı ve güvenliği ile ilgili gerekli tedbirleri alabilme\nİş sağlığı ve güvenliği ile ilgili gerekli tedbirleri alabilme\nİş sağlığı ve güvenliği ile ilgili gerekli tedbirleri alabilme\nİş sağlığı ve güvenliği ile ilgili gerekli tedbirleri alabilme\nİş sağlığı ve güvenliği ile ilgili gerekli tedbirleri alabilme\nİş sağlığı ve güvenliği ile ilgili gerekli tedbirleri alabilme",
-          "E": "İş Sağlığı ve Güvenliğine İlişkin Kavramlar\nÇalışanlar Açısından İş Kazalarından Doğabilecek Hukuki Sonuçlar\nİş Ortamına İlişkin İş Sağlığı ve Güvenliği Tedbirleri\nİş Yerinde Oluşabilecek İş Kazalarına Karşı Gerekli Kişisel Tedbirler\nMeslek Hastalıkları ve Bu Hastalıklardan Korunma\nİŞ SAĞLIĞI VE GÜVENLİĞİNE İLİŞKİN • ergonomi • tehlikeli davranış\nÇalışanlar Açısından İş Kazalarından\nİş Ortamına İlişkin İş Sağlığı ve\nİŞ YERİNDE OLUŞABİLECEK İŞ KAZALARINA • ramak kala olay\nMeslek Hastalıkları ve Bu"
+          "E": "1.1. İş Sağlığı ve Güvenliğine İlişkin Kavramlar\n1.2. Çalışanlar Açısından İş Kazalarından Doğabilecek Hukuki Sonuçlar\n1.3. İş Ortamına İlişkin İş Sağlığı ve Güvenliği Tedbirleri\n1.4. İş Yerinde Oluşabilecek İş Kazalarına Karşı Gerekli Kişisel Tedbirler\n1.5. Meslek Hastalıkları ve Bu Hastalıklardan Korunma\n1.1. İŞ SAĞLIĞI VE GÜVENLİĞİNE İLİŞKİN • ergonomi • tehlikeli davranış\n1.2. Çalışanlar Açısından İş Kazalarından\n1.3. İş Ortamına İlişkin İş Sağlığı ve\n1.4. İŞ YERİNDE OLUŞABİLECEK İŞ KAZALARINA • ramak kala olay\n1.5. Meslek Hastalıkları ve Bu"
         },
         {
           "theme": "Dijital Portfolyo",
           "hours": "15",
           "D": "Dijital portfolyo oluşturabilme\nDijital portfolyo oluşturabilme",
-          "E": "Dijital Portfolyo Platformu Çeşitleri\nDijital Portfolyo Platformları",
+          "E": "2.1. Dijital Portfolyo Platformu Çeşitleri\n2.2. Dijital Portfolyo Platformları",
           "weights": "3,3"
         },
         {
           "theme": "Programlamaya Giriş",
           "hours": "25",
           "D": "Programlama dillerinin temel yapısını kullanabilme\nProgramlama dillerinin temel yapısını kullanabilme\nProgramlama dillerinin temel yapısını kullanabilme\nProgramlama dillerinin temel yapısını kullanabilme\nProgramlama dillerinin temel yapısını kullanabilme",
-          "E": "Bilgisayar Programlama Dillerinin Temel Yapısı\nVeri Tipleri\nOperatörlerle Matematiksel ve Mantıksal İşlemler\nKoşullu İfadeler ve Karar Yapıları\nDöngü Yapılarıyla Tekrarlı İşlemler",
+          "E": "3.1. Bilgisayar Programlama Dillerinin Temel Yapısı\n3.2. Veri Tipleri\n3.3. Operatörlerle Matematiksel ve Mantıksal İşlemler\n3.4. Koşullu İfadeler ve Karar Yapıları\n3.5. Döngü Yapılarıyla Tekrarlı İşlemler",
           "weights": "9,7,6,7,7"
         },
         {
           "theme": "Veri Koleksiyonları",
           "hours": "15",
           "D": "Veri koleksiyonları nı kullanabilme\nVeri koleksiyonları nı kullanabilme\nVeri koleksiyonları nı kullanabilme",
-          "E": "Liste Veri Yapıları\nDemet Veri Yapısı\nKüme Veri Yapıları",
+          "E": "4.1. Liste Veri Yapıları\n4.2. Demet Veri Yapısı\n4.3. Küme Veri Yapıları",
           "weights": "16,7,7"
         },
         {
           "theme": "Fonksiyonlar ve Modüler Programlama",
           "hours": "20",
           "D": "Fonksiyon uygulamaları yapabilme\nFonksiyon uygulamaları yapabilme",
-          "E": "Fonksiyonlar\nModüler Programlama",
+          "E": "5.1. Fonksiyonlar\n5.2. Modüler Programlama",
           "weights": "30,30"
         },
         {
           "theme": "Hata Yakalama İşlemleri",
           "hours": "15",
           "D": "Hata yakalama işlemleri yapabilme\nHata yakalama işlemleri yapabilme",
-          "E": "İstisna İşlemleri\nHata Ayıklama Blokları",
+          "E": "6.1. İstisna İşlemleri\n6.2. Hata Ayıklama Blokları",
           "weights": "20,20"
         },
         {
           "theme": "Nesne Yönelimli Programlama (OOP)",
           "hours": "30",
           "D": "Nesne yönelimli programlama yapabilme\nNesne yönelimli programlama yapabilme\nNesne yönelimli programlama yapabilme\nNesne yönelimli programlama yapabilme",
-          "E": "Nesne ve Sınıflar\nMiras Alma İşlemleri\nÇok Biçimli Fonksiyonlar\nSoyut Sınıflar",
+          "E": "7.1. Nesne ve Sınıflar\n7.2. Miras Alma İşlemleri\n7.3. Çok Biçimli Fonksiyonlar\n7.4. Soyut Sınıflar",
           "weights": "8,5,2,2"
         },
         {
           "theme": "Arama ve Sıralama Algoritmaları",
           "hours": "25",
           "D": "Arama ve sıralama algoritmaların ı uygulayabilm e\nArama ve sıralama algoritmaların ı uygulayabilm e",
-          "E": "Arama Algoritmaları\nSıralama Algoritmaları",
+          "E": "8.1. Arama Algoritmaları\n8.2. Sıralama Algoritmaları",
           "weights": "5,5"
         },
         {
           "theme": "Temel Veri Yapıları",
           "hours": "20",
           "D": "Temel veri yapılarını kullanabilme\nTemel veri yapılarını kullanabilme",
-          "E": "Veri Yapıları\nDosya Yapıları",
+          "E": "9.1. Veri Yapıları\n9.2. Dosya Yapıları",
           "weights": "19,19"
         }
       ],

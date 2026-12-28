@@ -1,8 +1,169 @@
 {
   "schema": 1,
-  "version": 2,
+  "version": 3,
   "area": "Grafik ve Fotoğraf",
   "courses": [
+    {
+      "name": "PERSPEKTİF 9",
+      "model": "maarif",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9/grafik.rar",
+      "units": [
+        {
+          "theme": "Geometrik Çizimler",
+          "hours": "18",
+          "D": "Geometrik şekil çizebilme",
+          "E": "Doğru Çizimleri Temel Geometrik Şekil Çizimleri",
+          "steps": "Teknik çizim kurallarına uygun doğru çizimleri yapmak Teknik çizim kurallarına uygun temel geometrik formların çizimini yapmak",
+          "skills": "SDB3.1, SDB3.2",
+          "values": "D3.1, D3.2, D12.1, D16.1, D16.3, D18.2, D18.3",
+          "literacy": "OB4"
+        },
+        {
+          "theme": "Çizgi Perspektifi",
+          "hours": "18",
+          "D": "Çizgi perspektifine uygun çizim yapabilme",
+          "E": "Tek Kaçış Noktalı Perspektif İki Kaçış Noktalı Perspektif Üç Kaçış Noktalı Perspektif",
+          "steps": "Tek kaçış noktalı perspektif kurallarına uygun geometrik form çizimleri yapmak Tek kaçış noktalı perspektif kurallarına uygun nesne çizimi yapmak İki kaçış noktalı perspektif kurallarına uygun geometrik form çizimleri yapmak İki kaçış noktalı perspektif kurallarına uygun nesne çizimi yapmak",
+          "skills": "SDB3.3",
+          "values": "D12.3",
+          "literacy": "OB9"
+        },
+        {
+          "theme": "Mekân Çizimleri",
+          "hours": "36",
+          "D": "Perspektife uygun mekân çizimi yapabilme",
+          "E": "Tek Kaçış Noktalı Perspektifle Alan Bölünmesi İki Kaçış Noktalı Perspektifle Alan Bölünmesi Üç Kaçış Noktalı Perspektifle Alan Bölünmesi İç Mekân Çizimi Dış Mekân Çizimi"
+        }
+      ],
+      "hash": "cff74bbfcded5ea6006a0cac9c635c4a39e8cea94ebc2ee1b1282a3bcd70b090",
+      "formDate": "07.09.2026",
+      "grade": "9",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/PERSPEKTİF 9 (GRAFİK VE FTOĞORAF ALANI).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "TEMEL FOTOĞRAF 9",
+      "model": "maarif",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9/grafik.rar",
+      "units": [
+        {
+          "theme": "Fotoğraf Makinesi ve Ekipmanı",
+          "hours": "21",
+          "D": "Fotoğraf makinesi ve ekipmanını çekime hazır hâle getirebilme\nFotoğraf makinesi ve ekipmanını çekime hazır hâle getirebilme\nFotoğraf makinesi ve ekipmanını çekime hazır hâle getirebilme",
+          "E": "1.1. Fotoğraf Makinesi\n1.2. Objektif\n1.3. Deneme Çekimleri",
+          "steps": "Fotoğraf makinesi yardımcı ekipmanıyla deneme çekimleri yapmak",
+          "skills": "SDB3.1",
+          "values": "D3.2, D16.3",
+          "literacy": "OB2"
+        },
+        {
+          "theme": "Fotoğraf Makinesinde Temel Ayarlar",
+          "hours": "33",
+          "D": "Fotoğraf makinesinde temel ayarları yapabilme\nFotoğraf makinesinde temel ayarları yapabilme\nFotoğraf makinesinde temel ayarları yapabilme\nFotoğraf makinesinde temel ayarları yapabilme\nFotoğraf makinesinde temel ayarları yapabilme",
+          "E": "2.1. Fotoğraf Makinesi Menü Ayarları\n2.2. Diyafram\n2.3. Enstantane\n2.4. ISO\n2.5. Whıte Balance",
+          "steps": "Diyafram öncelikli çekim yapmak Enstantane öncelikli çekim yapmak Işık koşuluna uygun ISO değerini belirleyerek çekim yapmak Renk ısısına göre white balance ayarı yaparak fotoğraf çekmek",
+          "skills": "SDB3.2, SDB3.3",
+          "values": "D3.1, D16.1",
+          "literacy": "OB1"
+        },
+        {
+          "theme": "Temel Işık ve Kompozisyon",
+          "hours": "27",
+          "D": "Işığa ve kompozisyona göre uygun kadraj oluşturabilme\nIşığa ve kompozisyona göre uygun kadraj oluşturabilme",
+          "E": "3.1. IŞIK\n3.2. Kadraj",
+          "steps": "Aydınlatma yönlerini kullanarak fotoğraf çekimi yapmak Temel kompozisyon kurallarına uygun kadraj oluşturmak",
+          "values": "D7.1",
+          "literacy": "OB4, OB9"
+        },
+        {
+          "theme": "Temel Fotoğraf Çekimi",
+          "hours": "27",
+          "D": "Temel fotoğraf çekimi yapabilme\nTemel fotoğraf çekimi yapabilme\nTemel fotoğraf çekimi yapabilme",
+          "E": "4.1. Fotoğraf Çekimi\n4.2. Fotoğrafın Basılması\n4.3. Mobil Fotoğraf",
+          "steps": "Çekim ortamını hazırlayarak çekim yapmak Çekilen fotoğrafların basımını yapmak Mobil fotoğraf çekimi yapmak",
+          "values": "D3.3, D7.2, D12.3"
+        }
+      ],
+      "hash": "678dba96ba9c9a61c746adb3a78e0424e19b06712f4e381653a03f8ecfb4a4a8",
+      "formDate": "07.09.2026",
+      "grade": "9",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/TEMEL FOTOĞRAF 9 (GRAFİK VE FOTOĞRAF).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "TEMEL TASARIM 9",
+      "model": "maarif",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9/grafik.rar",
+      "units": [
+        {
+          "theme": "Nokta-Çizgi",
+          "hours": "25",
+          "D": "Nokta-çizgiyle yüzey düzenlemeleri yapabilme",
+          "E": "Nokta-Çizgiyle Yüzey Düzenleme Paspartu",
+          "steps": "Nokta-çizginin bir arada kullanıldığı özgün yüzey düzenlemeleri yapmak",
+          "values": "D16.1, D16.3, D18.2, D18.3",
+          "literacy": "OB4.2, OB9.1"
+        },
+        {
+          "theme": "Tasarı İlkeleri",
+          "hours": "30",
+          "D": "Tasarı ilkeleriyle yüzey düzenleme yapabilme",
+          "E": "Biçim Oluşturma Yüzey Düzenleme Form Oluşturma",
+          "steps": "Oluşturulan biçimlerle tasarı ilkelerine uygun iki boyutlu yüzey düzenlemeleri yapmak Geometrik şekillerle tasarı ilkelerine uygun üç boyutlu formlar oluşturarak kaide üzerinde düzenleme yapmak",
+          "skills": "SDB3.3",
+          "values": "D7.1, D12.3"
+        },
+        {
+          "theme": "Açık ve Koyu",
+          "hours": "15",
+          "D": "Açık ve koyuyla yüzey düzenleme yapabilme",
+          "E": "Açık ve Koyuyla Hacimlendirme Açık ve Koyuyla Yüzey Düzenlemesi",
+          "steps": "Oluşturulan özgün formları açık ve koyu ile hacimlendirerek yüzey düzenlemek",
+          "skills": "SDB1.2",
+          "values": "D7.2",
+          "literacy": "OB4.2"
+        },
+        {
+          "theme": "Renk",
+          "hours": "30",
+          "D": "Renkli yüzey düzenleme yapabilme",
+          "E": "Renk Bilgisi Renk Kontrastları",
+          "steps": "Renk kontrastları kullanarak soyut düzenlemelerler yapmak",
+          "values": "D16.1, D16.3"
+        },
+        {
+          "theme": "Doku ve Strüktür",
+          "hours": "30",
+          "D": "Doku ve strüktürle yüzey düzenleme yapabilme",
+          "E": "Doku Doku Yorumlama Strüktür",
+          "steps": "Yüzey üzerine doku yorumları yapmak ve renklendirmek Yüzey üzerine strüktür çalışması yapmak",
+          "skills": "SDB3.3",
+          "values": "D7.2"
+        },
+        {
+          "theme": "Grafiksel Yorumlar",
+          "hours": "50",
+          "D": "Grafiksel yorumlar yapabilme",
+          "E": "Stilizasyon Deformasyon Transformasyon",
+          "steps": "Nesneyi yapısal özelliğine uygun stilize ederek yüzey düzenlemek Nesneyi karakteristik özelliğine uygun deforme ederek yüzey düzenlemek Nesneyi yapısal ve karakteristik özelliklerinden hareketle transformasyon yöntemi ile yeni bir ürüne dönüştürmek",
+          "values": "D3.1, D3.2"
+        }
+      ],
+      "hash": "72aa1f221b27e454b71baa9d9a24628009c5f2c14f929fb8888edf924025b721",
+      "formDate": "07.09.2026",
+      "grade": "9",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/TEMEL TASARIM 9 (GRAFİK VE FOTOĞRAF).pdf",
+      "bookDate": "14.09.2026"
+    },
     {
       "name": "10_BİLGİSAYAR. GRAFİK TASARIM_DBF 10",
       "model": "classic",

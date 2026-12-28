@@ -1,8 +1,147 @@
 {
   "schema": 1,
-  "version": 2,
+  "version": 3,
   "area": "El Sanatları Teknolojisi",
   "courses": [
+    {
+      "name": "TEMEL TEKNİKLER 9",
+      "model": "maarif",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9/elsanat.rar",
+      "units": [
+        {
+          "theme": "Ürün Modeli Tasarlama ve Desen Çizimi",
+          "hours": "40",
+          "D": "Ürüne uygun model tasarlayıp desen çizebilme",
+          "E": "Ürüne Uygun Model Tasarımı Tasarlanan Modele Uygun Desen Çizimi Çizilen Deseni Renklendirme",
+          "steps": "İhtiyaca uygun ürün modeli tasarlamak Tasarlanan modele uygun desen çizerek renklendirmek",
+          "values": "D3.3",
+          "literacy": "OB4"
+        },
+        {
+          "theme": "Ev Dekorasyon Ürünleri Kataloğu",
+          "hours": "20",
+          "D": "Ev dekorasyon ürünleri kataloğu hazırlayabilme\nEv dekorasyon ürünleri kataloğu hazırlayabilme\nEv dekorasyon ürünleri kataloğu hazırlayabilme\nEv dekorasyon ürünleri kataloğu hazırlayabilme\nEv dekorasyon ürünleri kataloğu hazırlayabilme\nEv dekorasyon ürünleri kataloğu hazırlayabilme\nEv dekorasyon ürünleri kataloğu hazırlayabilme\nEv dekorasyon ürünleri kataloğu hazırlayabilme\nEv dekorasyon ürünleri kataloğu hazırlayabilme\nEv dekorasyon ürünleri kataloğu hazırlayabilme\nEv dekorasyon ürünleri kataloğu hazırlayabilme\nEv dekorasyon ürünleri kataloğu hazırlayabilme",
+          "E": "2.1. Ev Dekorasyon Ürünleri \b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b52 – 2.1.1. Dekorasyon İlkeleri\n2.1. Ev Dekorasyon Ürünleri \b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b52 – 2.1.3. Dekorasyonda Renk\n2.1. Ev Dekorasyon Ürünleri \b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b52 – 2.1.5. Dekorasyonda Ev Aksesuarları\n2.2. Ev Dekorasyon Ürünleri Kataloğu Hazırlama\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b68 – 2.2.1. Katalog Tasarım İlkeleri\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\n2.2. Ev Dekorasyon Ürünleri Kataloğu Hazırlama\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b68 – 2.2.3. Kataloğun Müşteriyle İletişimdeki ve Ürün Pazarlamadaki Önemi\n3.1. Dikiş Makinesini Uygulamaya Hazırlama\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b82 – 3.1.1. Dikiş Makinesi ve Çeşitleri\n3.1. Dikiş Makinesini Uygulamaya Hazırlama\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b82 – 3.1.3. İğne Seçme ve İğne Takma\n3.1. Dikiş Makinesini Uygulamaya Hazırlama\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b82 – 3.1.5. Dikiş Gerginliği ve Adım Boyu Ayarı\n3.2. Overlok Makinesini Uygulamaya Hazırlama \b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b92 – 3.2.1. Overlok Dikişi Çeşitleri\n3.2. Overlok Makinesini Uygulamaya Hazırlama \b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b92 – 3.2.3. Adım Boyu Ayarı\n3.3. El ve Makinede Temel Dikiş Teknikleri \b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b96 – 3.3.1. Elde Temel Dikiş Teknikleri\n3.4. Makinelerin Bakımı ve Basit Arızalar \b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b106 – 3.4.1. Günlük-Haftalık Bakım",
+          "steps": "Ev dekorasyonu ürünlerini tanıtan el kataloğu hazırlamak. Ev dekorasyonu ürünlerini tanıtan dijital katalog hazırlamak.",
+          "skills": "SDB1.2",
+          "values": "D3.3",
+          "literacy": "OB1"
+        },
+        {
+          "theme": "El ve Makinede Temel Dikiş Teknikleri",
+          "hours": "40",
+          "D": "El ve makinede temel dikiş tekniklerini yapabilme\nEl ve makinede temel dikiş tekniklerini yapabilme\nEl ve makinede temel dikiş tekniklerini yapabilme\nEl ve makinede temel dikiş tekniklerini yapabilme\nEl ve makinede temel dikiş tekniklerini yapabilme\nEl ve makinede temel dikiş tekniklerini yapabilme\nEl ve makinede temel dikiş tekniklerini yapabilme\nEl ve makinede temel dikiş tekniklerini yapabilme\nEl ve makinede temel dikiş tekniklerini yapabilme\nEl ve makinede temel dikiş tekniklerini yapabilme",
+          "E": "5.1. Basit Nakış İğne Tekniklerine Uygun Ürün Tasarımı \b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b144 – 5.1.1. Basit Nakış İğne Teknikleri ve Kullanım Alanları\n5.1. Basit Nakış İğne Tekniklerine Uygun Ürün Tasarımı \b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b144 – 5.1.2. Basit Nakış İğnelerine Göre Malzeme Seçimi\n5.1. Basit Nakış İğne Tekniklerine Uygun Ürün Tasarımı \b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b144 – 5.1.3. Ürün ve Ölçü Belirleme\n5.1. Basit Nakış İğne Tekniklerine Uygun Ürün Tasarımı \b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b144 – 5.1.4. Desen Çizimi\n5.2. Basit Nakış İğne Teknikleri \b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b151 – 5.2.1. Düz İğne Teknikleri\n5.2. Basit Nakış İğne Teknikleri \b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b151 – 5.2.2. İlmekli İğne Teknikleri\n5.2. Basit Nakış İğne Teknikleri \b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b151 – 5.2.3. Zincir İğne Teknikleri\n5.3. Ürünü Kullanıma Hazırlama \b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b162 – 5.3.1. Kenar Temizleme\n5.3. Ürünü Kullanıma Hazırlama \b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b162 – 5.3.2. Ütüleme ve Leke Çıkarma\n5.3. Ürünü Kullanıma Hazırlama \b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b162 – 5.3.3. Kalite Kontrolü",
+          "steps": "Dikiş makinesini uygulamaya hazırlamak Overlok makinesini uygulamaya hazırlamak El ve makinede temel dikiş tekniklerini uygulamak Makinelerin bakımı ve basit arızalarını gidermek",
+          "values": "D6.1, D12.3",
+          "literacy": "OB4",
+          "weights": "1,1,1,4,3,2,6,1,1,1"
+        },
+        {
+          "theme": "Nakışta İşlemeye Hazırlık",
+          "hours": "20",
+          "D": "Nakışta işlemeye hazırlık yapabilme\nNakışta işlemeye hazırlık yapabilme\nNakışta işlemeye hazırlık yapabilme\nNakışta işlemeye hazırlık yapabilme\nNakışta işlemeye hazırlık yapabilme\nNakışta işlemeye hazırlık yapabilme\nNakışta işlemeye hazırlık yapabilme\nNakışta işlemeye hazırlık yapabilme\nNakışta işlemeye hazırlık yapabilme\nNakışta işlemeye hazırlık yapabilme",
+          "E": "4.1. Nakışta Kumaşı İşlemeye Hazırlama \b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b114 – 4.1.1. Nakışın Tarihî ve Kültürel Önemi ile Ekonomiye K\n4.1. Nakışta Kumaşı İşlemeye Hazırlama \b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b114 – 4.1.2. Nakış Yapımında Kullanılan Temel Araç Gereç\n4.1. Nakışta Kumaşı İşlemeye Hazırlama \b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b114 – 4.1.3. Nakış Yapımında Kullanılan Kumaşlar\n4.1. Nakışta Kumaşı İşlemeye Hazırlama \b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b114 – 4.1.4. İplikler\n4.1. Nakışta Kumaşı İşlemeye Hazırlama \b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b114 – 4.1.5. Kumaşı İşlemeye Hazırlama Uygulamaları\n4.2. Deseni Kumaşa Geçirme Teknikleri \b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b129 – 4.2.1. Desen Geçirmede Kullanılan Araç Gereç\n4.2. Deseni Kumaşa Geçirme Teknikleri \b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b129 – 4.2.2. Desen Geçirme Teknikleri\n4.2. Deseni Kumaşa Geçirme Teknikleri \b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b129 – 4.2.3. Kumaşa ve İşleme Tekniğe Uygun Yöntem Seçimi\n4.3. Kumaşı Germe Teknikleri \b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b135 – 4.3.1. Germe Araçları\n4.3. Kumaşı Germe Teknikleri \b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b135 – 4.3.2. Kasnakla Kumaşı Germe Uygulaması",
+          "steps": "Nakışta kumaşı işlemeye hazırlamak Deseni kumaşa geçirme tekniklerini uygulamak Kumaşı germe tekniklerini uygulamak",
+          "skills": "SDB1.2",
+          "values": "D18.2",
+          "literacy": "OB1",
+          "weights": "1,6,2,3,3,1,3,2,2,2"
+        },
+        {
+          "theme": "Basit Nakış Temel İğne Teknikleri",
+          "hours": "40",
+          "D": "Basit nakış temel iğnetekniklerini yapabilme",
+          "E": "Basit Nakış İğne Tekniklerine Uygun Ürün Tasarımı Basit Nakış İğne Teknikleri Ürünü Kullanıma Hazırlama",
+          "steps": "Basit nakış iğneleri tekniğine uygun ürün tasarlamak Kullanılacak araç gereci işlemeye hazırlamak Basit nakış iğne tekniklerini uygulamak Basit nakış iğne teknikleriyle işlenmiş ürünü kullanıma hazırlamak",
+          "values": "D12.3, D17.2",
+          "literacy": "OB4"
+        },
+        {
+          "theme": "Kasnaksız Makine Nakışları",
+          "hours": "20",
+          "D": "Kasnaksız makine nakışları yapabilme\nKasnaksız makine nakışları yapabilme\nKasnaksız makine nakışları yapabilme\nKasnaksız makine nakışları yapabilme\nKasnaksız makine nakışları yapabilme\nKasnaksız makine nakışları yapabilme",
+          "E": "6.1. Kasnaksız Makine Nakışlarına Hazırlık \b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b170 – 6.1.1. Kasnaksız Makine Nakışlarının Kullanım Alanları\n6.1. Kasnaksız Makine Nakışlarına Hazırlık \b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b170 – 6.1.2. Kullanılan Araç Gereç\n6.1. Kasnaksız Makine Nakışlarına Hazırlık \b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b170 – 6.1.3. Kasnaksız Makine Nakışlarında Süsleme Teknikleri ve\n6.1. Kasnaksız Makine Nakışlarına Hazırlık \b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b170 – 6.1.4. Zikzak Makinesini Kullanıma Hazırlama\n6.2. Makinede Kasnaksız Nakış Teknikleri \b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b184 – 6.2.1. Kasnaksız Nakış Uygulamaları\n6.2. Makinede Kasnaksız Nakış Teknikleri \b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b184 – 6.2.2. Kenar Temizleme Uygulamaları",
+          "steps": "Kullanılacak araç gereci işlemeye hazırlamak Kasnaksız makine nakışı tekniklerini kullanarak dantel ve hazır gereci kumaşa monte etmek Kasnaksız makine nakışı ile süsleme tekniklerini uygulamak Kasnaksız makine nakışı ile kenar temizleme tekniklerini uygulamak",
+          "skills": "SDB3.2",
+          "values": "D7.3",
+          "literacy": "OB1, OB4",
+          "weights": "1,1,4,7,7,7"
+        },
+        {
+          "theme": "Bilgisayarlı Makinede Basit Ev Tekstili Ürünü",
+          "hours": "20",
+          "D": "Bilgisayarlı makinede basit ev tekstili ürünü yapabilme\nBilgisayarlı makinede basit ev tekstili ürünü yapabilme\nBilgisayarlı makinede basit ev tekstili ürünü yapabilme\nBilgisayarlı makinede basit ev tekstili ürünü yapabilme\nBilgisayarlı makinede basit ev tekstili ürünü yapabilme\nBilgisayarlı makinede basit ev tekstili ürünü yapabilme\nBilgisayarlı makinede basit ev tekstili ürünü yapabilme\nBilgisayarlı makinede basit ev tekstili ürünü yapabilme",
+          "E": "7.1. Bilgisayarlı Makinede Basit Ev Tekstili Ürünü İşlemeye Hazırlık \b\b\b\b202 – 7.1.1. Bilgisayarlı Nakış Makinesi\n7.1. Bilgisayarlı Makinede Basit Ev Tekstili Ürünü İşlemeye Hazırlık \b\b\b\b202 – 7.1.2. Bilgisayarlı Nakış Makinesinin Bölümleri\n7.1. Bilgisayarlı Makinede Basit Ev Tekstili Ürünü İşlemeye Hazırlık \b\b\b\b202 – 7.1.3. Ürün Modeli Tasarımı\n7.2. Bilgisayarlı Makinede Hazır Desenle Basit Ev Tekstili Ürünü İşleme \b\b\b212 – 7.2.1. Bilgisayarlı Nakış Makinesini Kullanıma Hazırlama\n7.2. Bilgisayarlı Makinede Hazır Desenle Basit Ev Tekstili Ürünü İşleme \b\b\b212 – 7.2.2. Desen Seçimi ve İşleme Süreci\n7.2. Bilgisayarlı Makinede Hazır Desenle Basit Ev Tekstili Ürünü İşleme \b\b\b212 – 7.2.3. Bilgisayarlı Nakış Makinesini Kullanıma Hazırlarken Dikkat Edilecek Hususlar\n7.2. Bilgisayarlı Makinede Hazır Desenle Basit Ev Tekstili Ürünü İşleme \b\b\b212 – 7.2.4. Bilgisayarlı Makinede Nakış İşleme Süreci\n7.2. Bilgisayarlı Makinede Hazır Desenle Basit Ev Tekstili Ürünü İşleme \b\b\b212 – 7.2.5. Ürünü Kullanıma Hazır Hâle Getirme",
+          "steps": "Bilgisayarlı makinede basit ev tekstili ürününü işlemek için hazırlık yapmak Bilgisayarlı makinede hazır desenle basit ev tekstili ürünü işlemek",
+          "skills": "SDB3.2, SDB2.2",
+          "values": "D3.3",
+          "literacy": "OB1",
+          "weights": "3,3,4,4,4,4,8,8"
+        },
+        {
+          "theme": "Örgü Oyuncak",
+          "hours": "30",
+          "D": "Örgü oyuncak yapabilme\nÖrgü oyuncak yapabilme\nÖrgü oyuncak yapabilme\nÖrgü oyuncak yapabilme\nÖrgü oyuncak yapabilme\nÖrgü oyuncak yapabilme\nÖrgü oyuncak yapabilme\nÖrgü oyuncak yapabilme\nÖrgü oyuncak yapabilme\nÖrgü oyuncak yapabilme\nÖrgü oyuncak yapabilme\nÖrgü oyuncak yapabilme",
+          "E": "8.1. Örgü Oyuncak Tasarımı \b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b242 – 8.1.1. Oyuncak Modelleri\n8.1. Örgü Oyuncak Tasarımı \b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b242 – 8.1.2. Örgü Oyuncak Yapımında Kullanılan\n8.1. Örgü Oyuncak Tasarımı \b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b242 – 8.1.3. Üretim ve Kullanıma Göre Oyuncak\n8.1. Örgü Oyuncak Tasarımı \b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b242 – 8.1.4. Model Tasarımı ve Şema\n8.2. Örgü Oyuncakta Gövde Yapımı \b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b252 – 8.2.1. Örgü Teknikleri\n8.2. Örgü Oyuncakta Gövde Yapımı \b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b252 – 8.2.2. Örgü Tekniklerini Şemaya Göre Uygulama\n8.2. Örgü Oyuncakta Gövde Yapımı \b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b252 – 8.2.3. Gövde Parçalarında Oran\n8.2. Örgü Oyuncakta Gövde Yapımı \b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b252 – 8.2.4. Gövde Parçalarını Birleştirme ve Doldurma\n8.3. Örgü Oyuncakta Süsleme \b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b270 – 8.3.1. Örgü Oyuncakta Yüz Şekillendirme\n8.3. Örgü Oyuncakta Süsleme \b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b270 – 8.3.2. Örgü Oyuncakta Giysi ve Aksesuar Hazı\n8.3. Örgü Oyuncakta Süsleme \b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b270 – 8.3.3. Oyuncağı Kullanıma Hazırlama\n8.3. Örgü Oyuncakta Süsleme \b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b270 – 8.3.4. Oyuncakta Temizlik ve Bakım",
+          "steps": "Örgü oyuncak tasarlamak Örgü oyuncağın gövdesini yapmak Örgü oyuncağı süslemek",
+          "skills": "SDB1.3",
+          "values": "D7.3, D12.3",
+          "literacy": "OB4",
+          "weights": "2,3,1,5,6,1,2,10,1,1,1,1"
+        },
+        {
+          "theme": "Dekoratif Ahşap Boyama",
+          "hours": "30",
+          "D": "Dekoratif ahşap boyama yapabilme\nDekoratif ahşap boyama yapabilme\nDekoratif ahşap boyama yapabilme\nDekoratif ahşap boyama yapabilme\nDekoratif ahşap boyama yapabilme\nDekoratif ahşap boyama yapabilme\nDekoratif ahşap boyama yapabilme\nDekoratif ahşap boyama yapabilme\nDekoratif ahşap boyama yapabilme\nDekoratif ahşap boyama yapabilme\nDekoratif ahşap boyama yapabilme\nDekoratif ahşap boyama yapabilme",
+          "E": "9.1. Dekoratif Ahşap Boyamada Model Tasarımı \b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b282 – 9.1.1. Ahşap Boyamada Kullanım Alanları\n9.1. Dekoratif Ahşap Boyamada Model Tasarımı \b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b282 – 9.1.2. Ahşap Boyamada Kullanılan Araç Gereç\n9.1.4. Tekniğe Uygun Model Tasarımı / 9.2.1. Zemin Boyamayı Uygulama\n9.2. Ahşap Boyama Teknikleri \b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b293 – 9.2.2. Dekopaj Tekniğini Uygulama\n9.2. Ahşap Boyama Teknikleri \b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b293 – 9.2.4. Eskitme Tekniğini Uygulama\n9.2. Ahşap Boyama Teknikleri \b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b293 – 9.2.6. Fırça Darbesi Tekniğini Uygulama\n9.2. Ahşap Boyama Teknikleri \b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b293 – 9.2.8. Çatlatma Tekniğini Uygulama\n9.2. Ahşap Boyama Teknikleri \b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b293 – 9.2.9. Vernik Uygulama\n10.1. Hazır Keçe ile Ev Aksesuarı Tasarımı \b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b312 – 10.1.1. Keçenin Özellikleri ve Kullanım Alanları\n10.1. Hazır Keçe ile Ev Aksesuarı Tasarımı \b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b312 – 10.1.3. Keçe Ürün Yapımında Ölçülendirme\n10.2. Tasarıma Uygun Hazır Keçe ile Ev Aksesuarı Yapımı \b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b321 – 10.2.1. Kalıp Hazırlama ve Kesim / 10.2.2. Birleştirme Teknikleri\n10.3. Ürünü Kullanıma Hazırlama \b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b328 – 10.3.1. Süsleme Teknikleri",
+          "steps": "Dekoratif ahşap boyamada model tasarımı yapmak Ahşap ürüne boyama tekniklerini uygulamak",
+          "skills": "SDB1.3",
+          "values": "D7.3",
+          "literacy": "OB1",
+          "weights": "1,5,5,2,2,2,1,11,3,6,7,7"
+        },
+        {
+          "theme": "Hazır Keçe ile Ev Aksesuarı",
+          "hours": "20",
+          "D": "Hazır keçe ile ev aksesuarı yapabilme",
+          "E": "Hazır Keçe ile Ev Aksesuarı Tasarımı Tasarıma Uygun Hazır Keçe ile Ev Aksesuarı Yapımı Ürünü Kullanıma Hazırlama",
+          "steps": "Hazır keçe ile ev aksesuarı tasarlamak Hazır keçe ile ev aksesuarı yapmak Ürünü kullanıma hazır hâle getirmek",
+          "skills": "SDB3.3",
+          "values": "D7.3",
+          "literacy": "OB4"
+        },
+        {
+          "theme": "Kilim Dokuma Tekniği ile Aksesuar Yapımı",
+          "hours": "40",
+          "D": "Kilim dokuma tekniği ile aksesuar yapabilme\nKilim dokuma tekniği ile aksesuar yapabilme\nKilim dokuma tekniği ile aksesuar yapabilme\nKilim dokuma tekniği ile aksesuar yapabilme\nKilim dokuma tekniği ile aksesuar yapabilme\nKilim dokuma tekniği ile aksesuar yapabilme\nKilim dokuma tekniği ile aksesuar yapabilme",
+          "E": "11.1.1. Kilim Dokuma Tekniği\n11.1.2. Kilim Dokumada Kullanılan Araç Gereç\n11.1.3. Aksesuar Yapımında ve Süslemede Kullanılan Araç Gereç\n11.1.4. Kilim Dokuma Tekniği ile Aksesuar Tasarımı\n11.1.5. Tezgâh Hazırlığı\n11.2.1. Kilim Dokuma Tekniği İşlem Basamakları\n11.2.2. Ürünü Tezgâhtan Çıkarma ve Süsleme",
+          "steps": "Kilim dokuma tekniğine hazırlık yapmak Tasarıma uygun dokuma yapmak",
+          "skills": "SDB3.2",
+          "values": "D18.2",
+          "literacy": "OB1, OB4",
+          "weights": "1,1,2,3,4,3,3"
+        },
+        {
+          "theme": "Atık malzeme ile Aksesuar Yapımı",
+          "hours": "20",
+          "D": "Atık malzeme ile aksesuar yapabilme\nAtık malzeme ile aksesuar yapabilme\nAtık malzeme ile aksesuar yapabilme\nAtık malzeme ile aksesuar yapabilme\nAtık malzeme ile aksesuar yapabilme\nAtık malzeme ile aksesuar yapabilme\nAtık malzeme ile aksesuar yapabilme\nAtık malzeme ile aksesuar yapabilme\nAtık malzeme ile aksesuar yapabilme",
+          "E": "12.1. Atık Malzeme ile Aksesuar Tasarımı \b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b360 – 12.1.1. Atık Malzemeyle Yapılan Aksesuarların Kullanım\n12.1. Atık Malzeme ile Aksesuar Tasarımı \b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b360 – 12.1.2. El Sanatlarında Kullanılan Atık Malzeme\n12.1. Atık Malzeme ile Aksesuar Tasarımı \b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b360 – 12.1.3. İleri ve Geri Dönüşüm Kavramlarında Malzeme\n12.1. Atık Malzeme ile Aksesuar Tasarımı \b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b360 – 12.1.4. Malzeme Özelliklerinin Tasarıma Etkisi\n12.1. Atık Malzeme ile Aksesuar Tasarımı \b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b360 – 12.1.5. İleri Dönüşüm ile Aksesuar Tasarımı\n12.2. Tasarıma Uygun Atık Malzeme ile Aksesuar Yapımı \b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b369 – 12.2.1. Tasarıma ve Kullanılan Malzemeye Uygun Hazırlık\n12.2. Tasarıma Uygun Atık Malzeme ile Aksesuar Yapımı \b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b369 – 12.2.2. Şekillendirme\n12.2. Tasarıma Uygun Atık Malzeme ile Aksesuar Yapımı \b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b369 – 12.2.3. Ürünü Kullanıma Hazırlama\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\n12.2. Tasarıma Uygun Atık Malzeme ile Aksesuar Yapımı \b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b369 – 12.2.4. Ürün Yapımında Dikkat Edilmesi Gereken Hususlar",
+          "steps": "Atık malzeme ile tasarım yapmak Tasarıma uygun ürün yapmak",
+          "skills": "SDB1.3",
+          "values": "D17.3",
+          "literacy": "OB4"
+        }
+      ],
+      "hash": "4e747c2b5e66580a9ead9cbd3079e4b4a881234a4f094f6b6f92e97f3b8e892f",
+      "formDate": "07.09.2026",
+      "grade": "9",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/TEMEL TEKNİKLER 9 (EL SANATLARI TEKNOLOJİSİ).pdf",
+      "bookDate": "14.09.2026"
+    },
     {
       "name": "DESEN TASARIM 10",
       "model": "classic",
@@ -11,39 +150,39 @@
         {
           "theme": "Tasarı ilkeleri",
           "hours": "8",
-          "E": "Kompozisyonun Önemi ��������������������������������������������18\nKompozisyonla Ilgili Kavramlar ��������������������������������������20\nKompozisyon Ögeleri ���������������������������������������������20\nTasarı Ilkeleri ����������������������������������������������������21\nYeni Şekil ya da Form/Biçim Oluşturma �������������������������������24\nGeometrik Formlarla Tasarı Ilkelerine Uygun Iki Boyutlu Yüzey Düzenleme ���25\nSanat Eğitiminde Üç Boyutlu Formlar ���������������������������������29\nGeometrik Formlarla Tasarı Ilkelerine Uygun Üç Boyutlu Yüzey Düzenleme ���30",
+          "E": "1.1. Form ve Kompozısyon ��������������������������������������������18 – 1.1.1. Kompozisyonun Önemi ��������������������������������������������18\n1.1. Form ve Kompozısyon ��������������������������������������������18 – 1.1.2. Kompozisyonla Ilgili Kavramlar ��������������������������������������20\n1.1. Form ve Kompozısyon ��������������������������������������������18 – 1.1.3. Kompozisyon Ögeleri ���������������������������������������������20\n1.1. Form ve Kompozısyon ��������������������������������������������18 – 1.1.4. Tasarı Ilkeleri ����������������������������������������������������21\n1.1. Form ve Kompozısyon ��������������������������������������������18 – 1.1.5. Yeni Şekil ya da Form/Biçim Oluşturma �������������������������������24\n1.1. Form ve Kompozısyon ��������������������������������������������18 – 1.1.6. Geometrik Formlarla Tasarı Ilkelerine Uygun Iki Boyutlu Yüzey Düzenleme ���25\n1.2. Üç Boyutlu Formlar ����������������������������������������������29 – 1.2.1. Sanat Eğitiminde Üç Boyutlu Formlar ���������������������������������29\n1.2. Üç Boyutlu Formlar ����������������������������������������������29 – 1.2.2. Geometrik Formlarla Tasarı Ilkelerine Uygun Üç Boyutlu Yüzey Düzenleme ���30",
           "D": "Oluşturduğu geometrik formlarla tasarı ilkelerine uygun iki boyutlu yüzey düzenlemeleri yapar.\nOluşturduğu geometrik formlarla tasarı ilkelerine uygun iki boyutlu yüzey düzenlemeleri yapar.\nOluşturduğu geometrik formlarla tasarı ilkelerine uygun iki boyutlu yüzey düzenlemeleri yapar.\nOluşturduğu geometrik formlarla tasarı ilkelerine uygun iki boyutlu yüzey düzenlemeleri yapar.\nOluşturduğu üç boyutlu geometrik formlarla tasarı ilkelerine uygun yüzey düzenlemeleri yapar.\nOluşturduğu üç boyutlu geometrik formlarla tasarı ilkelerine uygun yüzey düzenlemeleri yapar.\nOluşturduğu üç boyutlu geometrik formlarla tasarı ilkelerine uygun yüzey düzenlemeleri yapar.\nOluşturduğu üç boyutlu geometrik formlarla tasarı ilkelerine uygun yüzey düzenlemeleri yapar."
         },
         {
           "theme": "Nokta ve Çizgi",
           "hours": "8",
-          "E": "Temel Kavramlar �������������������������������������������������38\nNoktanın Plastik Sanatlardaki Önemi ���������������������������������39\nÇizgi �����������������������������������������������������������44\nÇizginin Plastik Sanatlardaki Önemi ����������������������������������44\nÇizginin Psikolojik ve Karakteristik Etkileri �����������������������������46\nNokta ve Çizgi ile Yüzey Düzenleme ����������������������������������50\nNokta ve Çizgi Birlikte Kullanıldığında Dikkat Edilmesi Gereken Noktalar �����51\nNeden Paspartu Yapılır? �������������������������������������������54",
+          "E": "2.1. Temel Tasarım Elemanı Olarak Nokta �����������������������������38 – 2.1.1. Temel Kavramlar �������������������������������������������������38\n2.1. Temel Tasarım Elemanı Olarak Nokta �����������������������������38 – 2.1.2. Noktanın Plastik Sanatlardaki Önemi ���������������������������������39\n2.2. Temel Tasarım Elamanı Olarak Çızgı ������������������������������44 – 2.2.1. Çizgi �����������������������������������������������������������44\n2.2. Temel Tasarım Elamanı Olarak Çızgı ������������������������������44 – 2.2.2. Çizginin Plastik Sanatlardaki Önemi ����������������������������������44\n2.2. Temel Tasarım Elamanı Olarak Çızgı ������������������������������44 – 2.2.4. Çizginin Psikolojik ve Karakteristik Etkileri �����������������������������46\n2.3. Nokta ve Çızgı ����������������������������������������������������50 – 2.3.1. Nokta ve Çizgi ile Yüzey Düzenleme ����������������������������������50\n2.3.2. Nokta ve Çizgi Birlikte Kullanıldığında Dikkat Edilmesi Gereken Noktalar �����51\n2.4. Paspartu ���������������������������������������������������������54 – 2.4.2. Neden Paspartu Yapılır? �������������������������������������������54",
           "D": "Nokta ile yüzey düzenlemeleri yapar.\nNokta ile yüzey düzenlemeleri yapar.\nÇizgi ile yüzey düzenlemeleri yapar.\nÇizgi ile yüzey düzenlemeleri yapar.\nNokta ve çizgiyi birlikte kullanarak yüzey düzenlemeleri yapar.\nNokta ve çizgiyi birlikte kullanarak yüzey düzenlemeleri yapar.\nÇalışmaya uygun malzeme ve renk seçimini yaparak paspartulama yapar.\nÇalışmaya uygun malzeme ve renk seçimini yaparak paspartulama yapar."
         },
         {
           "theme": "Açık-koyu",
           "hours": "8",
-          "E": "Işık-Gölge ������������������������������������������������������\nAçık-Koyu ������������������������������������������������������\nTon �����������������������������������������������������������\nValör ����������������������������������������������������������\nTon Çubuğu �����������������������������������������������������\nYüzey Düzenleme Yaparken Dikkat Edilmesi Gereken Noktalar �������������\nHacimlendirme ��������������������������������������������������\nHacimlendirilen Özgün Geometrik Formlarla Yüzey Düzenleme �����������",
+          "E": "3.1. Açık-koyu Ile Ilgılı Kavramlar ������������������������������������� – 3.1.1. Işık-Gölge ������������������������������������������������������\n3.1. Açık-koyu Ile Ilgılı Kavramlar ������������������������������������� – 3.1.2. Açık-Koyu ������������������������������������������������������\n3.1. Açık-koyu Ile Ilgılı Kavramlar ������������������������������������� – 3.1.3. Ton �����������������������������������������������������������\n3.1. Açık-koyu Ile Ilgılı Kavramlar ������������������������������������� – 3.1.4. Valör ����������������������������������������������������������\n3.1. Açık-koyu Ile Ilgılı Kavramlar ������������������������������������� – 3.1.5. Ton Çubuğu �����������������������������������������������������\n3.2. Açık-koyu Ile Yüzey Düzenleme ������������������������������������ – 3.2.1. Yüzey Düzenleme Yaparken Dikkat Edilmesi Gereken Noktalar �������������\n3.2. Açık-koyu Ile Yüzey Düzenleme ������������������������������������ – 3.2.2. Hacimlendirme ��������������������������������������������������\n3.2. Açık-koyu Ile Yüzey Düzenleme ������������������������������������ – 3.2.3. Hacimlendirilen Özgün Geometrik Formlarla Yüzey Düzenleme �����������",
           "D": "Işığa dikkat ederek açık-koyu ile geometrik formları hacimlendirir.\nIşığa dikkat ederek açık-koyu ile geometrik formları hacimlendirir.\nIşığa dikkat ederek açık-koyu ile geometrik formları hacimlendirir.\nIşığa dikkat ederek açık-koyu ile geometrik formları hacimlendirir.\nAçık-koyu ile hacim verilen geometrik formlardan yüzey düzenlemesi yapar.\nAçık-koyu ile hacim verilen geometrik formlardan yüzey düzenlemesi yapar.\nAçık-koyu ile hacim verilen geometrik formlardan yüzey düzenlemesi yapar.\nAçık-koyu ile hacim verilen geometrik formlardan yüzey düzenlemesi yapar.",
           "weights": "1,1,1,1,3,1,1,1"
         },
         {
           "theme": "Renk",
           "hours": "14",
-          "E": "Renk Oluşumu ����������������������������������������������������74\nArmoni (Uyum) ���������������������������������������������������75\nSkala �����������������������������������������������������������76\nKromatik ��������������������������������������������������������76\nIşık ������������������������������������������������������������76\nMarj ������������������������������������������������������������77\nRenk Perspektifi ��������������������������������������������������77\nRenk Grupları ���������������������������������������������������77\nGuaj Boya Tekniği ve Özellikleri �������������������������������������78\nKontrast (Karşıt) ��������������������������������������������������83\nRenklerin Psikolojik Etkileri ����������������������������������������85\nFotoğraf Kullanarak Renk Analizi Yapma ����������������������������88",
+          "E": "4.1. Renk Bılgısı ��������������������������������������������������������74 – 4.1.1. Renk Oluşumu ����������������������������������������������������74\n4.1. Renk Bılgısı ��������������������������������������������������������74 – 4.1.2. Armoni (Uyum) ���������������������������������������������������75\n4.1. Renk Bılgısı ��������������������������������������������������������74 – 4.1.3. Skala �����������������������������������������������������������76\n4.1. Renk Bılgısı ��������������������������������������������������������74 – 4.1.5. Kromatik ��������������������������������������������������������76\n4.1. Renk Bılgısı ��������������������������������������������������������74 – 4.1.6. Işık ������������������������������������������������������������76\n4.1. Renk Bılgısı ��������������������������������������������������������74 – 4.1.7. Marj ������������������������������������������������������������77\n4.1. Renk Bılgısı ��������������������������������������������������������74 – 4.1.9. Renk Perspektifi ��������������������������������������������������77\n4.1. Renk Bılgısı ��������������������������������������������������������74 – 4.1.10. Renk Grupları ���������������������������������������������������77\n4.1. Renk Bılgısı ��������������������������������������������������������74 – 4.1.11. Guaj Boya Tekniği ve Özellikleri �������������������������������������78\n4.2. Renk Kontrastları �������������������������������������������������83 – 4.2.1. Kontrast (Karşıt) ��������������������������������������������������83\n4.2. Renk Kontrastları �������������������������������������������������83 – 4.2.2. Renklerin Psikolojik Etkileri ����������������������������������������85\n4.3.1. Fotoğraf Kullanarak Renk Analizi Yapma ����������������������������88 / 4.6.6. uygulamada seçimini yap",
           "D": "Doğru renk tonlarını doğru yerlerde kullanarak renk çemberi yapar.\nDoğru renk tonlarını doğru yerlerde kullanarak renk çemberi yapar.\nDoğru renk tonlarını doğru yerlerde kullanarak renk çemberi yapar.\nRenk kontrastlıkları ile ilgili yüzey düzenlemeleri yapar.\nRenk kontrastlıkları ile ilgili yüzey düzenlemeleri yapar.\nRenk kontrastlıkları ile ilgili yüzey düzenlemeleri yapar.\nRenk analizi yapar\nRenk analizi yapar\nRenk analizi yapar\nKolaj tekniği ile yüzey düzenler.\nKolaj tekniği ile yüzey düzenler.\nKolaj tekniği ile yüzey düzenler."
         },
         {
           "theme": "Doku",
           "hours": "18",
-          "E": "Doku ile Ilgili Temel Kavramlar ���������������������������������������\nDoku Çeşitleri ����������������������������������������������������\nDokunun Genel Özellikleri �����������������������������������������\nDokunun Görsel Fonksiyonları ��������������������������������������\nDokunun Psikolojik Etkileri �����������������������������������������\nKara Kalemle Doku Etüt Etmede ve Hacimlendirmede Dikkat Edilecek Hususlar ��\nGuaj Boya Tekniği ��������������������������������������������\nRenkli Etüt Çalışmasında Dikkat Edilecek Noktalar ������������������\nÖzgün Doku Yorumları ����������������������������������������\nÖzgün Doku Yorumu Yaparken Dikkat Edilmesi Gereken Hususlar ������\nDokulu Objelerden Özgün Yüzey Düzenlemeleri Yapabilmek Için Dikkat �\nÖzgün Yüzey Düzenlemelerini Renklendirme �����������������������",
+          "E": "5.1. Doku Bılgısı ������������������������������������������������������� – 5.1.1. Doku ile Ilgili Temel Kavramlar ���������������������������������������\n5.1. Doku Bılgısı ������������������������������������������������������� – 5.1.2. Doku Çeşitleri ����������������������������������������������������\n5.1. Doku Bılgısı ������������������������������������������������������� – 5.1.3. Dokunun Genel Özellikleri �����������������������������������������\n5.1. Doku Bılgısı ������������������������������������������������������� – 5.1.4. Dokunun Görsel Fonksiyonları ��������������������������������������\n5.1. Doku Bılgısı ������������������������������������������������������� – 5.1.5. Dokunun Psikolojik Etkileri �����������������������������������������\n5.1. Doku Bılgısı ������������������������������������������������������� – 5.1.6. Kara Kalemle Doku Etüt Etmede ve Hacimlendirmede Dikkat Edilecek Hususlar ��\n5.2. Renklı Doku Çalışmaları �������������������������������������� – 5.2.1. Guaj Boya Tekniği ��������������������������������������������\n5.2. Renklı Doku Çalışmaları �������������������������������������� – 5.2.2. Renkli Etüt Çalışmasında Dikkat Edilecek Noktalar ������������������\n5.3. Dokulu Objelerden Özgün Yüzey Düzenlemelerı ��������������� – 5.3.1. Özgün Doku Yorumları ����������������������������������������\n5.3. Dokulu Objelerden Özgün Yüzey Düzenlemelerı ��������������� – 5.3.2. Özgün Doku Yorumu Yaparken Dikkat Edilmesi Gereken Hususlar ������\n5.3. Dokulu Objelerden Özgün Yüzey Düzenlemelerı ��������������� – 5.3.3. Dokulu Objelerden Özgün Yüzey Düzenlemeleri Yapabilmek Için Dikkat �\n5.4. Renklı Doku Yorumları ��������������������������������������� – 5.4.1. Özgün Yüzey Düzenlemelerini Renklendirme �����������������������",
           "D": "Kara kalem tekniği ile objeleri doku yapısını dikkate alarak etüt eder.\nKara kalem tekniği ile objeleri doku yapısını dikkate alarak etüt eder.\nKara kalem tekniği ile objeleri doku yapısını dikkate alarak etüt eder.\nGuaş boya tekniği ile objeleri doku yapısını dikkate alarak etüt eder.\nGuaş boya tekniği ile objeleri doku yapısını dikkate alarak etüt eder.\nGuaş boya tekniği ile objeleri doku yapısını dikkate alarak etüt eder.\nDokulu objelerden yola çıkarak kara kalem tekniği ile yüzey üzerinde özgün doku yorumları yapar.\nDokulu objelerden yola çıkarak kara kalem tekniği ile yüzey üzerinde özgün doku yorumları yapar.\nDokulu objelerden yola çıkarak kara kalem tekniği ile yüzey üzerinde özgün doku yorumları yapar.\nÖzgün doku yorumlarını renklendirir.\nÖzgün doku yorumlarını renklendirir.\nÖzgün doku yorumlarını renklendirir.",
           "weights": "2,6,6,6,1,4,4,4,4,1,4,4"
         },
         {
           "theme": "Desen",
           "hours": "16",
-          "E": "Desenin Tanımı �����������������������������������������������124\nDesen Çizimi ile Ilgili Kavramlar ����������������������������������125\nDesen Çiziminde Kullanılan Araç Gereçler ��������������������������126\nDesen Çeşitleri �����������������������������������������������126\nDesenin Anlatım Biçimleri ��������������������������������������128\nDesen Çiziminde Tasarım Tekniği ��������������������������������129\nDesen Çiziminde Dikkat Edilmesi Gereken Noktalar �����������������130\nKara Kalem Tekniği ��������������������������������������������131\nKara kalem Tekniğinde Dikkat Edilmesi Gereken Unsurlar ��������������131\nSulu Boya Tekniği ���������������������������������������������164\nGuaj Boya Tekniği ����������������������������������������������165\nKuru Kalem Tekniği ���������������������������������������������165",
+          "E": "6.1. Objenın Eskız Çızımı ��������������������������������������������124 – 6.1.1. Desenin Tanımı �����������������������������������������������124\n6.1. Objenın Eskız Çızımı ��������������������������������������������124 – 6.1.2. Desen Çizimi ile Ilgili Kavramlar ����������������������������������125\n6.1. Objenın Eskız Çızımı ��������������������������������������������124 – 6.1.3. Desen Çiziminde Kullanılan Araç Gereçler ��������������������������126\n6.1. Objenın Eskız Çızımı ��������������������������������������������124 – 6.1.4. Desen Çeşitleri �����������������������������������������������126\n6.1. Objenın Eskız Çızımı ��������������������������������������������124 – 6.1.9. Desenin Anlatım Biçimleri ��������������������������������������128\n6.1. Objenın Eskız Çızımı ��������������������������������������������124 – 6.1.11. Desen Çiziminde Tasarım Tekniği ��������������������������������129\n6.1. Objenın Eskız Çızımı ��������������������������������������������124 – 6.1.12. Desen Çiziminde Dikkat Edilmesi Gereken Noktalar �����������������130\n6.2. Çızım Üzerınde Gölgelendırme ���������������������������������131 – 6.2.1. Kara Kalem Tekniği ��������������������������������������������131\n6.2. Çızım Üzerınde Gölgelendırme ���������������������������������131 – 6.2.2. Kara kalem Tekniğinde Dikkat Edilmesi Gereken Unsurlar ��������������131\n6.5. Renklendırme ��������������������������������������������������164 – 6.1.5. Sulu Boya Tekniği ���������������������������������������������164\n6.5. Renklendırme ��������������������������������������������������164 – 6.1.6. Guaj Boya Tekniği ����������������������������������������������165\n6.5. Renklendırme ��������������������������������������������������164 – 6.1.7. Kuru Kalem Tekniği ���������������������������������������������165",
           "D": "Ürüne uygun desen çizimini yapar\nÜrüne uygun desen çizimini yapar\nÜrüne uygun desen çizimini yapar\nÇizim üzerinde gölgelendirme yapar.\nÇizim üzerinde gölgelendirme yapar.\nYapacağı ürüne kalıp hazırlar\nYapacağı ürüne kalıp hazırlar\nYapacağı ürüne kalıp hazırlar\nOluşturduğu kompozisyona uygun kalıbın çizimini yapar.\nOluşturduğu kompozisyona uygun kalıbın çizimini yapar.\nÇizimini renklendirir.\nÇizimini renklendirir."
         }
       ],
@@ -64,34 +203,34 @@
         {
           "theme": "Dikiş Tekniği ile Yapılan Süsleme",
           "hours": "40",
-          "E": "Nervür Yapma\nUygulama\nBiye Yapma\nPili, Pili Kaşe Yapma\nKapitone Yapma\nFırfır ve Farbela Yapma",
+          "E": "1.1. Nervür Yapma\n1.1. Uygulama\n1.2. Biye Yapma\n1.3. Pili, Pili Kaşe Yapma\n1.4. Kapitone Yapma\n1.5. Fırfır ve Farbela Yapma",
           "D": "1-Süslemenin tanımını yaparak, çeşitlerini sıralar. 2-Nervür yapmada kumaş miktarını hesaplar, işaretleme yaparak, diker.\n1-Süslemenin tanımını yaparak, çeşitlerini sıralar. 2-Nervür yapmada kumaş miktarını hesaplar, işaretleme yaparak, diker.\n1-Süslemenin tanımını yaparak, çeşitlerini sıralar. 2-Nervür yapmada kumaş miktarını hesaplar, işaretleme yaparak, diker.\nBiyelik kumaşı ölçülere uygun keserek diker. 4- Kumaşa pili genişliğini işaretleyerek teğellediği yerden diker. 5-Kapitone kumaşı ve kabartma malzemesini hazırlayarak kapitone yapar. 6-Fırfır veya farbela kumaşını hazırlayarak makinede büzgü dikişi ile fırfır yapar.\nBiyelik kumaşı ölçülere uygun keserek diker. 4- Kumaşa pili genişliğini işaretleyerek teğellediği yerden diker. 5-Kapitone kumaşı ve kabartma malzemesini hazırlayarak kapitone yapar. 6-Fırfır veya farbela kumaşını hazırlayarak makinede büzgü dikişi ile fırfır yapar.\nBiyelik kumaşı ölçülere uygun keserek diker. 4- Kumaşa pili genişliğini işaretleyerek teğellediği yerden diker. 5-Kapitone kumaşı ve kabartma malzemesini hazırlayarak kapitone yapar. 6-Fırfır veya farbela kumaşını hazırlayarak makinede büzgü dikişi ile fırfır yapar.",
           "weights": "3,4,6,6,5,5"
         },
         {
           "theme": "El ve Makine Nakışı Tekniği ile Yapılan Süsleme",
           "hours": "40",
-          "E": "Basit Nakış İğne Teknikleriyle Süsleme\nUygulama\nZincir (suzeni) İğnesi Tekniğiyle Süsleme\nÇin İğnesi Tekniğiyle Süsleme\nAplike Tekniğiyle Süsleme\nBilgisayarlı Makinede İşleme Tekniğiyle Süsleme\nUYGULAMA Konuyu pekiştirmek",
+          "E": "2.1. Basit Nakış İğne Teknikleriyle Süsleme\n2.1. Uygulama\n2.2. Zincir (suzeni) İğnesi Tekniğiyle Süsleme\n2.3. Çin İğnesi Tekniğiyle Süsleme\n2.4. Aplike Tekniğiyle Süsleme\n2.5. Bilgisayarlı Makinede İşleme Tekniğiyle Süsleme\n2.4. UYGULAMA Konuyu pekiştirmek",
           "D": "1- Basit nakış iğneleriyle süsleme yapar. 2- Zincir işi tekniği ile süsleme yapar. 3- Çin iğnesi tekniğiyle süsleme yapar. 4- Aplike tekniğiyle süsleme yapar. 5-Bilgisayarlı makinada istenilen desen ve renkleri programlayarak makinede işleme tekniğiyle süsleme yapar.\n1- Basit nakış iğneleriyle süsleme yapar. 2- Zincir işi tekniği ile süsleme yapar. 3- Çin iğnesi tekniğiyle süsleme yapar. 4- Aplike tekniğiyle süsleme yapar. 5-Bilgisayarlı makinada istenilen desen ve renkleri programlayarak makinede işleme tekniğiyle süsleme yapar.\n1- Basit nakış iğneleriyle süsleme yapar. 2- Zincir işi tekniği ile süsleme yapar. 3- Çin iğnesi tekniğiyle süsleme yapar. 4- Aplike tekniğiyle süsleme yapar. 5-Bilgisayarlı makinada istenilen desen ve renkleri programlayarak makinede işleme tekniğiyle süsleme yapar.\n1- Basit nakış iğneleriyle süsleme yapar. 2- Zincir işi tekniği ile süsleme yapar. 3- Çin iğnesi tekniğiyle süsleme yapar. 4- Aplike tekniğiyle süsleme yapar. 5-Bilgisayarlı makinada istenilen desen ve renkleri programlayarak makinede işleme tekniğiyle süsleme yapar.\n1- Basit nakış iğneleriyle süsleme yapar. 2- Zincir işi tekniği ile süsleme yapar. 3- Çin iğnesi tekniğiyle süsleme yapar. 4- Aplike tekniğiyle süsleme yapar. 5-Bilgisayarlı makinada istenilen desen ve renkleri programlayarak makinede işleme tekniğiyle süsleme yapar.\n1- Basit nakış iğneleriyle süsleme yapar. 2- Zincir işi tekniği ile süsleme yapar. 3- Çin iğnesi tekniğiyle süsleme yapar. 4- Aplike tekniğiyle süsleme yapar. 5-Bilgisayarlı makinada istenilen desen ve renkleri programlayarak makinede işleme tekniğiyle süsleme yapar.\n1- Basit nakış iğneleriyle süsleme yapar. 2- Zincir işi tekniği ile süsleme yapar. 3- Çin iğnesi tekniğiyle süsleme yapar. 4- Aplike tekniğiyle süsleme yapar. 5-Bilgisayarlı makinada istenilen desen ve renkleri programlayarak makinede işleme tekniğiyle süsleme yapar."
         },
         {
           "theme": "Hazır Gereçlerle Yapılan Süsleme",
           "hours": "20",
-          "E": "Kordonlar ile Süsleme Yapma\nUygulama\nDanteller ve Fistolar ile Süsleme Yapma\nSutaşı ve Hazır Harçlar ile Süsleme Yapma\nKurdele ve Şeritlerle Süsleme Yapma",
+          "E": "3.1. Kordonlar ile Süsleme Yapma\n3.1. Uygulama\n3.2. Danteller ve Fistolar ile Süsleme Yapma\n3.3. Sutaşı ve Hazır Harçlar ile Süsleme Yapma\n3.4. Kurdele ve Şeritlerle Süsleme Yapma",
           "D": "1-Kordonlar ile süsleme yapar. 2-Dantel ve fistolar ile süsleme yapar. 3- Sutaşı ve hazır harçlar ile süsleme yapar. 4- Kurdela ve şeritler ile süsleme yapar.\n1-Kordonlar ile süsleme yapar. 2-Dantel ve fistolar ile süsleme yapar. 3- Sutaşı ve hazır harçlar ile süsleme yapar. 4- Kurdela ve şeritler ile süsleme yapar.\n1-Kordonlar ile süsleme yapar. 2-Dantel ve fistolar ile süsleme yapar. 3- Sutaşı ve hazır harçlar ile süsleme yapar. 4- Kurdela ve şeritler ile süsleme yapar.\n1-Kordonlar ile süsleme yapar. 2-Dantel ve fistolar ile süsleme yapar. 3- Sutaşı ve hazır harçlar ile süsleme yapar. 4- Kurdela ve şeritler ile süsleme yapar.\n1-Kordonlar ile süsleme yapar. 2-Dantel ve fistolar ile süsleme yapar. 3- Sutaşı ve hazır harçlar ile süsleme yapar. 4- Kurdela ve şeritler ile süsleme yapar.",
           "weights": "3,9,7,3,3"
         },
         {
           "theme": "Büzgü teknikleriyle süsleme",
           "hours": "24",
-          "E": "Düz Büzgü\nUygulama\nKordon ve Lastik ile Büzgü\nŞematik Büzgüler",
+          "E": "4.1. Düz Büzgü\n4.1. Uygulama\n4.2. Kordon ve Lastik ile Büzgü\n4.3. Şematik Büzgüler",
           "D": "1-Büzgünün tanımını yaparak, çeşitlerini sıralar. 2-Düz büzgü ile süsleme yapar.\nMakine büzgü ayarına getirilerek makinede büzgü dikişi yaptırılır. 3- Kordon ve lastik ile büzgü yaparak süsler. 4- Şematik büzgü ile süsleme yapar.\nŞemaya uygun olarak kumaşın arka yüzüne istenilen büyüklükte kareler çizdirilir.\nŞemaya uygun büzgü tekniği uygulatılır.",
           "weights": "1,7,5,5"
         },
         {
           "theme": "Pul Boncuk İşi Yapma",
           "hours": "20",
-          "E": "Desen Çizerek Desene Göre Pul Boncuk ile Süsleme\nUygulama\nDesen Çizmeden Modele Göre Pul Boncuk ile Süsleme",
+          "E": "5.1. Desen Çizerek Desene Göre Pul Boncuk ile Süsleme\n5.1. Uygulama\n5.2. Desen Çizmeden Modele Göre Pul Boncuk ile Süsleme",
           "D": "1- Pul boncuk işinde kullanılan araç gereci tanıyarak, kullanım alanlarını sıralar. 2-Desen çizerek desene göre pul boncuk ile süsleme yapar.\nKumaşa geçirilen deseni özelliğine göre yalın, pul, boncuk, inci, çeşitli taşlarla işletilir. 3- Desen çizmeden modele göre pul boncuk ile süsleme yapar.\nİşlenecek yerleri küçük düğme şeklinde kayıtlarla saptatılarak, bu saptanan yere çeşitli taşlar, payetler, inci, boncuk tırtıl, kesme boncuk vs. dikilerek motifler meydana getirilir.",
           "weights": "5,19,19"
         }
@@ -106,7 +245,7 @@
       "bookDate": "14.09.2026"
     },
     {
-      "name": "AHŞAP BOYAMA 10",
+      "name": "AHŞAP BOYAMA 11",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf10/elsanat.rar",
       "units": [
@@ -137,27 +276,31 @@
       ],
       "hash": "82c802704b28f9fb38e87368e9852b44c2199a37eb7d7fbcd76f5cfef0e34aec",
       "formDate": "10.07.2025",
-      "grade": "10",
+      "grade": "11",
       "schoolType": "MTAL",
       "year": "2026-2027",
-      "revision": 1
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/AHŞAP BOYAMA ATÖLYESİ 11 (El Sanatları Teknolojisi).pdf",
+      "bookDate": "14.09.2026"
     },
     {
-      "name": "EV TEKSTİLİ ÜRETİMİ ATÖLYESİ 10",
+      "name": "EV TEKSTİLİ ÜRETİMİ ATÖLYESİ 11",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf10/elsanat.rar",
       "units": [
         {
           "theme": "Sehpa Örtüsü ve Koltuk Şalı",
           "hours": "56",
-          "E": "Sehpa örtüsü ve koltuk şalı tasarımı\nÜrün ölçülendirmesi\nSehpa örtüsü ve koltuk şalı kesimi\nSehpa örtüsü ve koltuk şalı süsleme\nSehpa örtüsü ve koltuk şalı dikme\nSehpa örtüsü ve koltuk şalını kullanıma hazır hâle getirme",
-          "D": "Sehpa örtüsü ve koltuk şalı tasarımı yapar.\nTasarım ilkelerine dikkat ederek yuvarlak, kare, dikdörtgen şekillerde model tasarımları yaptırılır.\nModel tasarlarken ihtiyaca, güncelliğe ve estetiğe dikkat edilir.\nÜrün ölçülendirmesi yapar.\nSehpa örtüsünün özellikleri ve çeşitleri sıralanır.\nStandart ölçülerinde kumaşı keser.\nStandart ölçüler listelenir.\nSehpa örtüsü ve koltuk şalını süsler.\nSehpa örtüsü ve koltuk şalını ölçülere uygun şekilde diker.\nSehpa örtüsü ve koltuk şalını kullanıma hazır hâle getirir.\nAlt ve üst iplik temizliği yaptırılır.\nLeke kontrolü ve uygun ütüleme yaptırılır.\nÜrün özelliğine uygun katlama ve paketleme işlemi yaptırılır.\nDers sonunda makinenin günlük bakım temizliği yapılmalıdır."
+          "E": "1.2. Ürün Ölçülendirmesi 24 R E N – 1.2.1. Sehpa Örtüsü Ölçülendirmesi\n1.2. Ürün Ölçülendirmesi 24 R E N – 1.2.2. Koltuk Şalı Ölçülendirmesi\n1.3. Sehpa Örtüsü ve Koltuk Şalı Kesimi – 1.3.1. Sehpa Örtüsü Kesimi\n1.3. Sehpa Örtüsü ve Koltuk Şalı Kesimi – 1.3.2. Koltuk Şalı Kesimi\n1.6. Sehpa Örtüsü ve Koltuk Şalını Kullanıma Hazır Hâle Getirme – 1.6.1. Ütüleme\n1.6. Sehpa Örtüsü ve Koltuk Şalını Kullanıma Hazır Hâle Getirme – 1.6.2. Kalite Kontrol\n1.6. Sehpa Örtüsü ve Koltuk Şalını Kullanıma Hazır Hâle Getirme – 1.6.3. Ürün Paketleme",
+          "D": "Sehpa örtüsü ve koltuk şalı tasarımı yapar.\nModel tasarlarken ihtiyaca, güncelliğe ve estetiğe dikkat edilir.\nSehpa örtüsünün özellikleri ve çeşitleri sıralanır.\nStandart ölçüler listelenir.\nSehpa örtüsü ve koltuk şalını ölçülere uygun şekilde diker.\nAlt ve üst iplik temizliği yaptırılır.\nÜrün özelliğine uygun katlama ve paketleme işlemi yaptırılır.",
+          "weights": "1,1,1,19,19,19,19"
         },
         {
           "theme": "Pike",
           "hours": "56",
-          "E": "Pike takımı modeli tasarlama\nPike kesimi\nPike süsleme\nPike dikimi\nPikeyi kullanıma hazırlama",
-          "D": "Kullanım yerine uygun olarak pike takımı modeli tasarlar.\nTasarım ilkelerine dikkat edilerek dekoratif, özel, çocuk pikesi model tasarımları yaptırılır.\nModel tasarlarken ihtiyaca, güncelliğe ve estetiğe dikkat ettirilir.\nPike takımını kullanacağı yere göre kumaş seçimini yapıp standart ölçülerinde kumaşı keser.\nStandart ölçüler listelenir.\nHesapladığı ölçülere uygun olarak kesim yaptırılır.\nPikeyi modele ve süsleme tekniğine uygun olarak süsler.\nPike diker.\nPike dikimi işlem sırasına uygun olarak yapılmalıdır.\nPikeyi kullanıma hazırlama aşamalarını uygular."
+          "E": "2.2. P 2. İ 2 K .1 E . P K i E k S e İ S M ta İ n . d a . r t . . Ö l . ç ü l . e r i . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .\n2.3. Pike Süsleme – 2.3.1. Dikiş Tekniği ile Süsleme\n2.3. Pike Süsleme – 2.3.2. İşleme Tekniği ile Süsleme\n2.3. Pike Süsleme – 2.3.3. Örgü Tekniği ile Süsleme\n2.3. Pike Süsleme – 2.3.4. Hazır Gereçlerle Süsleme\n2.3. Pike Süsleme – 2.3.5. Modernizasyon ile Süsleme\n2.4. Pike Dikimi – 2.4.1. Dikime Hazırlık",
+          "D": "Kullanım yerine uygun olarak pike takımı modeli tasarlar.\nTasarım ilkelerine dikkat edilerek dekoratif, özel, çocuk pikesi model tasarımları yaptırılır.\nModel tasarlarken ihtiyaca, güncelliğe ve estetiğe dikkat ettirilir.\nStandart ölçüler listelenir.\nHesapladığı ölçülere uygun olarak kesim yaptırılır.\nPike diker.\nPike dikimi işlem sırasına uygun olarak yapılmalıdır.",
+          "weights": "7,2,1,1,1,7,7"
         },
         {
           "theme": "Dekoratif Yastık ve Minder",
@@ -180,76 +323,84 @@
         {
           "theme": "Bilgisayarda Desen Hazırlama",
           "hours": "32",
-          "E": "El ile çizilen Brode desenini bilgisayara kaydetme\nDikiş parametre menüsünü desene uygulama\nSargı parametre menüsünü desene uygulama\nÇin iğnesi parametre menüsünü desene uygulama\nDekoratif dikiş parametre menüsünü desene uygulama\nOtomatik yazı yazma parametre menüsünü desene uygulama",
-          "D": "Elle çizilen Brode desenini tarayıcıdan geçirerek bilgisayara kaydeder.\nDesen çizme ilkeleri, tarayıcı kullanma, deseni kaydetme yöntemleri açıklatılır.\nEl ile çizilen Brode deseni taratılarak bilgisayara kaydedilir.\nSargı parametre menüsünün ayarları yaptırılarak Brode desenine uygulatılır.\nDikiş parametre menüsünün ayarlarını yaparak desene uygular.\nSargı parametre menüsünün ayarlarını yaparak desene uygular.\nÇin iğnesi menüsünün parametre ayarlarını yaparak desene uygular.\nDekoratif dikiş menüsünün parametre ayarlarını yaparak desene uygular.\nOtomatik yazı yazma menüsünün parametre ayarlarını yaparak desene uygular."
+          "E": "6.1. El ile Çizilen Brode Desenini Bilgisayara Kaydetme – 6.1.3. Tarayıcı ile Desen Kaydetme\n6.1. El ile Çizilen Brode Desenini Bilgisayara Kaydetme – 6.1.5. Desen Hazırlamada Bilgisayar Kullanımı\n6.1. El ile Çizilen Brode Desenini Bilgisayara Kaydetme – 6.1.6. Bilgisayarlı Nakış Makinelerinde Yazılım Programları\n6.1. El ile Çizilen Brode Desenini Bilgisayara Kaydetme – 6.1.8. Desen Çizim Programı Parametre Ayarları\n6.1. El ile Çizilen Brode Desenini Bilgisayara Kaydetme – 6.1.9. Brode Parametre Menüsünü Desene Uygulama\n6.2. Dikiş Parametre Menüsünü Desene Uygulama – 6.2.1. Dikiş Çeşitleri / 6.2.2. Dikiş Parametreleri\n6.3. Sargı Parametre Menüsünü Desene Uygulama – 6.3.1. Sargı Çeşitleri\n6.3. Sargı Parametre Menüsünü Desene Uygulama – 6.3.2. Sargı Parametreleri\n6.4. Çin İğnesi Parametre Menüsünü Desene Uygulama – 6.4.1. Çin İğnesi Çeşitleri / 6.4.2. Çin iğnesi Parametreleri\n6.5. Dekoratif Dikiş Parametre Menüsünü Desene Uygulama – 6.5.1. Dekoratif Dikiş Çeşitleri\n6.5. Dekoratif Dikiş Parametre Menüsünü Desene Uygulama – 6.5.2. Pul\n6.6. Otomatik Yazı Yazma Parametre Menüsünü Desene Uygulama – 6.6.1. Yazı Biçimlendirme / 6.6.2. Otomatik Yazı Yazma Parametre Ayarları",
+          "D": "Elle çizilen Brode desenini tarayıcıdan geçirerek bilgisayara kaydeder.\nElle çizilen Brode desenini tarayıcıdan geçirerek bilgisayara kaydeder.\nDesen çizme ilkeleri, tarayıcı kullanma, deseni kaydetme yöntemleri açıklatılır.\nEl ile çizilen Brode deseni taratılarak bilgisayara kaydedilir.\nSargı parametre menüsünün ayarları yaptırılarak Brode desenine uygulatılır.\nSargı parametre menüsünün ayarları yaptırılarak Brode desenine uygulatılır.\nDikiş parametre menüsünün ayarlarını yaparak desene uygular.\nSargı parametre menüsünün ayarlarını yaparak desene uygular.\nÇin iğnesi menüsünün parametre ayarlarını yaparak desene uygular.\nÇin iğnesi menüsünün parametre ayarlarını yaparak desene uygular.\nDekoratif dikiş menüsünün parametre ayarlarını yaparak desene uygular.\nOtomatik yazı yazma menüsünün parametre ayarlarını yaparak desene uygular.",
+          "weights": "2,1,9,4,6,5,1,5,7,7,6,6"
         },
         {
           "theme": "Desen Düzeltme",
           "hours": "16",
-          "E": "Bilgisayarlı nakış paket programında deseni düzeltme\nBilgisayarlı nakış paket programında deseni kaydetme",
-          "D": "Bilgisayarlı nakış paket programında düzenleme yapılacak alanı seçerek deseni düzeltir.\nBilgisayarlı nakış paket programında desen düzenleme açıklatılır.\nBilgisayarlı nakış paket programında düzeltilen deseni kütüphaneye veya depolama cihazına kaydeder."
+          "E": "7.1. Bilgisayarlı Nakış Paket Programında Deseni Düzeltme – 7.1.3. Blok Parametreleri\n7.1. Bilgisayarlı Nakış Paket Programında Deseni Düzeltme – 7.1.4. Desen Boyutunu Değiştirme\n7.1. Bilgisayarlı Nakış Paket Programında Deseni Düzeltme – 7.1.5. Yeniden Çizim Aracı\n7.1. Bilgisayarlı Nakış Paket Programında Deseni Düzeltme – 7.1.6. Sistem Parametreleri\n7.2. Bilgisayarlı Nakış Paket Programında Desen Kaydetme – 7.2.1. Dosya Menüsü Kayıt Seçeneği\n7.2. Bilgisayarlı Nakış Paket Programında Desen Kaydetme – 7.2.2. Değiştir Menüsü Gönder Seçenekleği\n7.2. Bilgisayarlı Nakış Paket Programında Desen Kaydetme – 7.2.3. Arşiv Hazırlama\n7.2. Bilgisayarlı Nakış Paket Programında Desen Kaydetme – 7.2.4. Desen Bilgi Kartı Oluşturma",
+          "D": "Bilgisayarlı nakış paket programında düzenleme yapılacak alanı seçerek deseni düzeltir.\nBilgisayarlı nakış paket programında düzenleme yapılacak alanı seçerek deseni düzeltir.\nBilgisayarlı nakış paket programında düzenleme yapılacak alanı seçerek deseni düzeltir.\nBilgisayarlı nakış paket programında desen düzenleme açıklatılır.\nBilgisayarlı nakış paket programında desen düzenleme açıklatılır.\nBilgisayarlı nakış paket programında desen düzenleme açıklatılır.\nBilgisayarlı nakış paket programında düzeltilen deseni kütüphaneye veya depolama cihazına kaydeder.\nBilgisayarlı nakış paket programında düzeltilen deseni kütüphaneye veya depolama cihazına kaydeder.",
+          "weights": "3,1,1,12,1,2,2,2"
         },
         {
           "theme": "Bilgisayarlı Makinede İşleme",
           "hours": "32",
-          "E": "Bilgisayarlı nakış makinesini işlemeye hazırlama\nBilgisayarlı nakış makinesinin ipliklerini takma\nÜrüne ve işleme tekniğine uygun şekilde telayı ve kumaşı makineye germe\nDeseni bilgisayarlı nakış makinesine yükleme\nBilgisayarlı nakış makinesinde işleme yapma\nBilgisayarlı nakış makinesinin kullanım kılavuzuna uygun şekilde bakımını yapma",
-          "D": "Bilgisayarlı nakış makinesinin özelliklerine uygun şekilde makinenin üst ve alt bölümünü işlemeye hazırlar.\nBilgisayarlı nakış makinesi çeşitleri listelenerek açıklanmalıdır.\nBilgisayarlı nakış makinesinin alt, üst, bölümleri ve aparatları açıklanmalıdır. Aparatları takıp çıkarma işlemleri tekrar edilmelidir.\nİşleyeceği ürüne uygun iplik çeşitlerini seçip iplikleri makineye takar.\nİşlemede kullanılacak olan malzeme araştırması yaptırılmalıdır.\nÜrüne ve işleme tekniğine uygun şekilde telayı ve kumaşı makineye gerer.\nTelanın ve germenin nakıştaki önemi açıklatılmalıdır.\nBilgisayarlı nakış makinesinin özelliklerine uygun şekilde deseni makineye yükler.\nDeseni makineye okutma ve kaydetme işlemlerinin önemi vurgulanmalıdır.\nDesenin başlama noktasını tespit edip makinede işleme yapar.\nİğne ayarı yapma açıklatılmalıdır.\nBilgisayarlı nakış makinesinin kullanım kılavuzuna uygun şekilde bakımını yapar.\nMakinenin üst bölümünde meydana gelen arızalar açıklatılmalıdır.\nMakinenin alt bölümünde meydana gelen arızalar açıklatılmalıdır."
+          "E": "8.1. Bilgisayarlı Nakış Makinesini İşlemeye Hazırlama 276 8 – 8.1.1. Bilgisayarlı Nakış Makinesinin Üst Bölümü 277 Ğ M\n8.2. Bilgisayarlı Nakış Makinesinin İpliklerini Takma – 8.2.1. Makine Nakışlarında Kullanılan İplik Çeşitleri\n8.2. Bilgisayarlı Nakış Makinesinin İpliklerini Takma – 8.2.2. Bilgisayarlı Nakış Makinelerinde Kullanılan İpliklerin Özellikleri\n8.2. Bilgisayarlı Nakış Makinesinin İpliklerini Takma – 8.2.3. Üst İplik Ayarı Yapma\n8.2. Bilgisayarlı Nakış Makinesinin İpliklerini Takma – 8.2.4. Makine Nakışında Kullanılan İğneler\n8.3. Ürüne ve İşleme Tekniğine Uygun Şekilde Telayı ve Kumaşı – 8.3.1. Tela\n8.3. Ürüne ve İşleme Tekniğine Uygun Şekilde Telayı ve Kumaşı – 8.3.2. Nakış Kaplamaları\n8.3. Ürüne ve İşleme Tekniğine Uygun Şekilde Telayı ve Kumaşı – 8.3.3. Kumaşı Makineye Germe\n8.6. Bilgisayarlı Nakış Makinesinin Kullanım Kılavuzuna Uygun – 8.6.1. Makinenin Yağlanması\n8.6. Bilgisayarlı Nakış Makinesinin Kullanım Kılavuzuna Uygun – 8.6.2. Bilgisayarlı Makinelerin Basit Arızları ve Çözüm Önerileri",
+          "D": "Bilgisayarlı nakış makinesinin özelliklerine uygun şekilde makinenin üst ve alt bölümünü işlemeye hazırlar.\nBilgisayarlı nakış makinesi çeşitleri listelenerek açıklanmalıdır.\nBilgisayarlı nakış makinesinin alt, üst, bölümleri ve aparatları açıklanmalıdır. Aparatları takıp çıkarma işlemleri tekrar edilmelidir.\nİşlemede kullanılacak olan malzeme araştırması yaptırılmalıdır.\nÜrüne ve işleme tekniğine uygun şekilde telayı ve kumaşı makineye gerer.\nBilgisayarlı nakış makinesinin özelliklerine uygun şekilde deseni makineye yükler.\nDeseni makineye okutma ve kaydetme işlemlerinin önemi vurgulanmalıdır.\nDesenin başlama noktasını tespit edip makinede işleme yapar.\nBilgisayarlı nakış makinesinin kullanım kılavuzuna uygun şekilde bakımını yapar.\nMakinenin üst bölümünde meydana gelen arızalar açıklatılmalıdır."
         },
         {
           "theme": "Bilgisayarlı Makinede Ev Tekstili Ürünü",
           "hours": "36",
-          "E": "Ev tekstili ürününün ölçülerine göre desen çizme\nDeseni renklendirme\nEv tekstili ürünü desenini işlemeye hazırlık yapma\nDeseni makinede işleme\nEv tekstili ürününü dikme\nEv tekstili ürününü kullanıma hazırlama",
-          "D": "Ev tekstili ürününün ölçülerine göre desen tasarlar.\nYapılacak işe uygun ev tekstili deseni hazırlanmasının önemi açıklanmalıdır.\nDeseni renklendirir.\nTasarladığın deseni bilgisayar programında hazırlatarak renklendirmesi yaptırılır.\nEv tekstili ürünü desenini işlemeye hazırlık yapar.\nTasarlanan modele uygun malzeme seçimi yaptırılır.\nModele uygun ölçülendirme ve kesim işlemi yaptırılır.\nKumaşı makineye germe işlemi yaptırılır.\nDeseni makinede işler.\nEv tekstili ürününü diker.\nEv tekstili ürününü kullanıma hazırlar.\nEv tekstilinde kullanılan kumaş ve ipliği seçip makinede deseni işler.\nMakinenin ayarı kumaş özelliğine uygun hazırlanır.\nEv tekstilinde standartlara uygun olarak işlediği ürünü kullanıma hazırlar.\nAlt ve üst iplik temizliği yaptırılır.\nLeke kontrolü ve uygun ütüleme yaptırılır.\nÜrün özelliğine uygun katlama ve paketleme işlemi yaptırılır.\nDers sonunda makinenin günlük bakım temizliği yapılmalıdır."
+          "E": "9.1. Ev Tekstili Ürününün Ölçülerine Göre Desen Çizme – 9.1.1. Üründe Form ve Desen 312 Ğ M\n9.1. Ev Tekstili Ürününün Ölçülerine Göre Desen Çizme – 9.1.2. Üründe Kompozisyon 317 R E N\n9.1. Ev Tekstili Ürününün Ölçülerine Göre Desen Çizme – 9.1.3. Üründe Ölçülendirme\n9.1. Ev Tekstili Ürününün Ölçülerine Göre Desen Çizme – 9.1.4. Kenar Temizleme Tekniği\n9.3. Ev Tekstili Ürünü Desenini İşlemeye Hazırlık Yapma – 9.3.1. Malzeme Seçimi\n9.3. Ev Tekstili Ürünü Desenini İşlemeye Hazırlık Yapma – 9.3.2. Ölçülendirme ve Kesme\n9.3. Ev Tekstili Ürünü Desenini İşlemeye Hazırlık Yapma – 9.3.3. Kumaşı Makineye Germe",
+          "D": "Ev tekstili ürününün ölçülerine göre desen tasarlar.\nDeseni renklendirir.\nTasarlanan modele uygun malzeme seçimi yaptırılır.\nKumaşı makineye germe işlemi yaptırılır.\nEv tekstili ürününü kullanıma hazırlar.\nMakinenin ayarı kumaş özelliğine uygun hazırlanır.\nLeke kontrolü ve uygun ütüleme yaptırılır."
         }
       ],
       "hash": "497cc65ab4b9494da838fa16f9ab4adafc3aa6b95c16d8330b93bddb5d49a96b",
       "formDate": "10.07.2025",
-      "grade": "10",
+      "grade": "11",
       "schoolType": "MTAL",
       "year": "2026-2027",
       "revision": 1,
-      "book": "/upload/dersmateryali/pdf/EV TEKSTİLİ ÜRETİMİ ATÖLYESİ 10 (El Sanatları Teknolojisi).pdf",
+      "book": "/upload/dersmateryali/pdf/EV TEKSTİLİ ÜRETİMİ ATÖLYESİ 11 (El Sanatları Teknolojisi).pdf",
       "bookDate": "14.09.2026"
     },
     {
-      "name": "GELENEKSEL EL SANATLARI 10",
+      "name": "GELENEKSEL EL SANATLARI 11",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf10/elsanat.rar",
       "units": [
         {
           "theme": "Geleneksel Türk Giysi Aksesuarları",
           "hours": "24",
-          "E": "Geleneksel kıyafetler – Geleneksel kadın ve erkek giyimi açıklatılır\nGeleneksel kıyafetler – Özel gün ve gecelerde yapılan kutlamalar ve bu törenlerde giyilen\nBaşa ve ayağa giyilen geleneksel Türk aksesuarları açıklatılır\nGeleneksel Türk Giysi ve Aksesuarları konulu sergi veya defile hazırlatılır\nTakılar – Geleneksel takılar açıklatılır\nTakılar – Geleneksel takılar ile ilgili sunum hazırlatılır\nGiysi üzerine takılan geleneksel aksesuarlar açıklatılır\nGiysi üzerine takılan geleneksel aksesuarlar ile ilgili sunum hazırlatılır",
-          "D": "Geleneksel kıyafetleri açıklar.\nGeleneksel kıyafetleri açıklar.\nBaşa ve ayağa giyilen geleneksel aksesuarları açıklar.\nBaşa ve ayağa giyilen geleneksel aksesuarları açıklar.\nTakıları açıklar.\nTakıları açıklar.\nGiysi üzerine takılan geleneksel aksesuarları açıklar.\nGiysi üzerine takılan geleneksel aksesuarları açıklar."
+          "E": "1.1. Geleneksel Kıyafetler – 1.1.1. Geleneksel Türk Kıyafetlerinin Tarihî Gelişim Süreci\n1.1. Geleneksel Kıyafetler – 1.1.2. Osmanlı Döneminde Giyim\n1.1. Geleneksel Kıyafetler – 1.1.3. Osmanlı Döneminde Sokak Giyimi\n1.1. Geleneksel Kıyafetler – 1.1.4. Kıyafetlerin Hazırlanması\n1.1. Geleneksel Kıyafetler – 1.1.5. Kıyafeti Oluşturan Eşyalar\n1.1. Geleneksel Kıyafetler – 1.1.6. Geleneksel Kadın Giysileri\n1.1. Geleneksel Kıyafetler – 1.1.7. Geleneksel Erkek Giysileri\n1.1. Geleneksel Kıyafetler – 1.1.8. Süsler\n1.2. Başa ve Ayağa Giyilen Aksesuarlar – 1.2.1. Başa Giyilen Aksesuarlar\n1.2. Başa ve Ayağa Giyilen Aksesuarlar – 1.2.2. Ayağa Giyilen Aksesuarlar\n1.3. Takılar – 1.3.1. Takının Tarihsel Gelişimi\n1.3. Takılar – 1.3.2. Geleneksel Türk Takılarının Tarihi Gelişimi / 1.3.3. Geleneksel Takı Çeşitleri",
+          "D": "Geleneksel kıyafetleri açıklar.\nGeleneksel kıyafetleri açıklar.\nGeleneksel kıyafetleri açıklar.\nBaşa ve ayağa giyilen geleneksel aksesuarları açıklar.\nBaşa ve ayağa giyilen geleneksel aksesuarları açıklar.\nBaşa ve ayağa giyilen geleneksel aksesuarları açıklar.\nTakıları açıklar.\nTakıları açıklar.\nTakıları açıklar.\nGiysi üzerine takılan geleneksel aksesuarları açıklar.\nGiysi üzerine takılan geleneksel aksesuarları açıklar.\nGiysi üzerine takılan geleneksel aksesuarları açıklar.",
+          "weights": "1,3,1,1,2,2,2,1,3,1,3,3"
         },
         {
           "theme": "Geleneksel Türk İşleme Sanatları",
           "hours": "18",
-          "E": "İşleme sanatı ve çeşitleri açıklatılır\nMedeniyetlere göre işlemenin tarihçesi açıklatılır\nAnadolu Selçuklular ve Beylikler dönemindeki işleme sanatının gelişimi – Geleneksel giyim kuşam ve süslenmeye dair un\nOsmanlı dönemi işleme sanatının gelişimi açıklatılır\nCumhuriyet dönemi işleme sanatının gelişimi açıklatılır",
-          "D": "Türklerde geçmişten Osmanlı dönemine kadar işleme sanatının gelişimini açıklar.\nTürklerde geçmişten Osmanlı dönemine kadar işleme sanatının gelişimini açıklar.\nTürklerde geçmişten Osmanlı dönemine kadar işleme sanatının gelişimini açıklar.\nOsmanlı dönemi ve Cumhuriyet Dönemi’nde yapılan işleme sanatını açıklar.\nOsmanlı dönemi ve Cumhuriyet Dönemi’nde yapılan işleme sanatını açıklar."
+          "E": "2.1. Geçmişten Osmanlı Dönemi'ne Kadar İşleme Sanatının Gelişimi – 2.1.1. Üretildiği ve Kullanıldığı Yere Göre İşlemeler\n2.1. Geçmişten Osmanlı Dönemi'ne Kadar İşleme Sanatının Gelişimi – 2.1.2. İşlemelerde Motifler ve Renkler\n2.1. Geçmişten Osmanlı Dönemi'ne Kadar İşleme Sanatının Gelişimi – 2.1.3. İşlemelerde Kullanılan İğne Teknikleri\n2.1. Geçmişten Osmanlı Dönemi'ne Kadar İşleme Sanatının Gelişimi – 2.1.4. Medeniyetlere Göre İşlemenin Tarihçesi\n2.1. Geçmişten Osmanlı Dönemi'ne Kadar İşleme Sanatının Gelişimi – 2.1.5. Anadolu Öncesi Türk İşlemelerinin Tarihçesi\n2.1. Geçmişten Osmanlı Dönemi'ne Kadar İşleme Sanatının Gelişimi – 2.1.6. İşlemenin Anadolu'ya Geçişi\n2.2. Osmanlı Dönemi ve Cumhuriyet Dönemi İşleme Sanatının Gelişimi – 2.2.1. Osmanlı İmparatorluğu Dönemi İşleme Sanatı\n2.2. Osmanlı Dönemi ve Cumhuriyet Dönemi İşleme Sanatının Gelişimi – 2.2.2. Yüzyıllara Göre Osmanlı İşlemelerinin Özellikleri\n2.2. Osmanlı Dönemi ve Cumhuriyet Dönemi İşleme Sanatının Gelişimi – 2.2.3. Cumhuriyet Dönemi İşleme Sanatı",
+          "D": "Türklerde geçmişten Osmanlı dönemine kadar işleme sanatının gelişimini açıklar.\nTürklerde geçmişten Osmanlı dönemine kadar işleme sanatının gelişimini açıklar.\nTürklerde geçmişten Osmanlı dönemine kadar işleme sanatının gelişimini açıklar.\nTürklerde geçmişten Osmanlı dönemine kadar işleme sanatının gelişimini açıklar.\nTürklerde geçmişten Osmanlı dönemine kadar işleme sanatının gelişimini açıklar.\nTürklerde geçmişten Osmanlı dönemine kadar işleme sanatının gelişimini açıklar.\nOsmanlı dönemi ve Cumhuriyet Dönemi’nde yapılan işleme sanatını açıklar.\nOsmanlı dönemi ve Cumhuriyet Dönemi’nde yapılan işleme sanatını açıklar.\nOsmanlı dönemi ve Cumhuriyet Dönemi’nde yapılan işleme sanatını açıklar.",
+          "weights": "8,7,7,3,2,4,1,6,6"
         },
         {
           "theme": "Geleneksel Türk Süsleme Sanatları",
           "hours": "18",
-          "E": "Anadolu’da Türk el sanatları – Geleneksel Türk el sanatları açıklatılır\nAnadolu’da Türk el sanatları – Artık materyallerle el sanatı ürün tasarlatılarak yaptırılır\nGeleneksel Türk süsleme sanatları açıklatılır\nGeleneksel süsleme sanatlarından ebru tekniği yapımı konulu etkinlik",
-          "D": "Anadolu’da yapılan Türk el sanatlarını açıklar.\nAnadolu’da yapılan Türk el sanatlarını açıklar.\nAnadolu’da yapılan Türk süsleme sanatlarını açıklar.\nAnadolu’da yapılan Türk süsleme sanatlarını açıklar."
+          "E": "3.1. Anadolu'da Türk El Sanatları – 3.1.1. Örgü İşleri\n3.1. Anadolu'da Türk El Sanatları – 3.1.2. Maden Sanatı\n3.1. Anadolu'da Türk El Sanatları – 3.1.3. Bıçakçılık\n3.1. Anadolu'da Türk El Sanatları – 3.1.4. Ham Maddesi Ağaç Olan İşler\n3.1. Anadolu'da Türk El Sanatları – 3.1.5. Seramik Sanatı\n3.1. Anadolu'da Türk El Sanatları – 3.1.6. Ham Maddesi Taş Olan El Sanatları\n3.1. Anadolu'da Türk El Sanatları – 3.1.7. Deri İşlemeciliği\n3.1. Anadolu'da Türk El Sanatları – 3.1.8. Oyuncak Bebek\n3.2. Anadolu'da Yapılan Türk Süsleme Sanatları – 3.2.1. Türk Süsleme Sanatının Çeşitleri",
+          "D": "Anadolu’da yapılan Türk el sanatlarını açıklar.\nAnadolu’da yapılan Türk el sanatlarını açıklar.\nAnadolu’da yapılan Türk el sanatlarını açıklar.\nAnadolu’da yapılan Türk el sanatlarını açıklar.\nAnadolu’da yapılan Türk el sanatlarını açıklar.\nAnadolu’da yapılan Türk süsleme sanatlarını açıklar.\nAnadolu’da yapılan Türk süsleme sanatlarını açıklar.\nAnadolu’da yapılan Türk süsleme sanatlarını açıklar.\nAnadolu’da yapılan Türk süsleme sanatlarını açıklar.",
+          "weights": "5,3,3,4,2,2,1,5,5"
         },
         {
           "theme": "Geleneksel Türk Dokuma Sanatları",
           "hours": "12",
-          "E": "Türklerde dokuma ve çeşitleri – Dokuma işlemi ve el dokuması açıklatılır\nEl dokuması çeşitleri açıklatılır – Geleneksel Türk dokuma sanatı ürünlerinden örnekleri incelemek için müze\nAnadolu öncesi Türklerde halının tarihçesi açıklatılır – Anadolu’daki Türklerin İslamiyet’i kabul etmesi sonrası döne\nTürklerde dokumanın tarihini anlatan sunum hazırlatılır – Eskiyi yansıtan geleneksel ile bugünün modasını yansıtan mo",
-          "D": "Türklerde dokuma ve çeşitlerini açıklar.\nTürklerde dokuma ve çeşitlerini açıklar.\nTürklerde dokumanın tarihini açıklar\nTürklerde dokumanın tarihini açıklar"
+          "E": "4.1. Türklerde Dokuma ve Çeşitleri – 4.1.1. Dokuma Yapma\n4.1. Türklerde Dokuma ve Çeşitleri – 4.1.2. Dokuma Çeşitleri\n4.2. Türk Dokumanın Tarihi – 4.2.1. Anadolu Öncesi Türklerde Kilimin Tarihçesi\n4.2. Türk Dokumanın Tarihi – 4.2.2. Anadolu Öncesi Türklerde Halının Tarihçesi\n4.2. Türk Dokumanın Tarihi – 4.2.3. Anadolu'daki Türklerde İslamiyet Sonrası Halının Tarihçesi\n4.2. Türk Dokumanın Tarihi – 4.2.4. Selçuklu Dönemi\n4.2. Türk Dokumanın Tarihi – 4.2.5. Osmanlı Dönemi\n4.2. Türk Dokumanın Tarihi – 4.2.6. Anadolu'da Kilim\n4.2. Türk Dokumanın Tarihi – 4.2.7. Yörelere Göre Kilim Özellikleri\n4.2. Türk Dokumanın Tarihi – 4.2.8. Günümüzde Kilim",
+          "D": "Türklerde dokuma ve çeşitlerini açıklar.\nTürklerde dokuma ve çeşitlerini açıklar.\nTürklerde dokuma ve çeşitlerini açıklar.\nTürklerde dokuma ve çeşitlerini açıklar.\nTürklerde dokuma ve çeşitlerini açıklar.\nTürklerde dokumanın tarihini açıklar\nTürklerde dokumanın tarihini açıklar\nTürklerde dokumanın tarihini açıklar\nTürklerde dokumanın tarihini açıklar\nTürklerde dokumanın tarihini açıklar",
+          "weights": "1,18,18,2,2,2,6,2,2,2"
         }
       ],
       "hash": "8321e38834c787ee7bf2bc7e038ca3da508cd3c4639aaf5d4c7d9ee8e2670bd2",
       "formDate": "10.07.2025",
-      "grade": "10",
+      "grade": "11",
       "schoolType": "MTAL",
       "year": "2026-2027",
-      "revision": 1
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/GELENEKSEL EL SANATLARI 11 (El Sanatları Teknolojisi).pdf",
+      "bookDate": "14.09.2026"
     },
     {
-      "name": "Prototip Ürünler ve Organizasyon Atölyesi 10",
+      "name": "Prototip Ürünler ve Organizasyon Atölyesi 11",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf10/elsanat.rar",
       "units": [
@@ -268,25 +419,28 @@
         {
           "theme": "Hediyelik eşya ambalajı",
           "hours": "24",
-          "E": "Ürün ile Uyumlu Malzemelerle Sağlam Kumaş Ambalajı Yapımı\nKullanım Yerine Uygun Olarak Çeşitli Araç Gereçlerle Kâğıt ve Mukavva Ambalaj Yapımı\nKullanım Yerine Uygun Olarak Çeşitli Araç Gereçlerle Asetat Ambalaj Yapımı\nKullanım Yerine Uygun Olarak Çeşitli Araç Gereçlerle Paket Süsleri Yapımı",
-          "D": "Ürün ile uyumlu malzemelerle sağlam kumaş ambalajı yapar.\nAmbalaj çeşitleri ve teknikleri araştırılır.\nKumaş ambalaj örnekleri ile ilgili görsellerden faydalanılır.\nTekniğe uygun ambalaj malzeme si ile kumaş ambalaj yaptırılır.\nKullanım yerine uygun olarak çeşitli araç gereçlerle kâğıt ve mukavva ambalajlar yapar.\nKâğıt ve mukavva ambalajlar ile ilgili görsellerden faydalanılır.\nTekniğe uygun ambalaj malzeme si ile ürün yaptırılır.\n3.Kullanım yerine uygun olarak çeşitli araç gereçlerle asetat ambalajlar yapar.\nAsetat ambalajlar ile ilgili görsellerden faydalanılır\nTekniğe uygun ambalaj malzeme si ile ürün yaptırılır.\nKullanım yerine uygun olarak çeşitli araç gereçlerle paket süsleri yapar.\nTekniğe uygun paket süsleri yaptırılır."
+          "E": "3.1. Ambalajın Tanımı ve Önemi _____________________________________________ – 3.1.1. Ambalaj Çeşitleri ve Teknikleri ������������������������������������������\n3.2. Ürün ile Uyumlu Malzemelerle Sağlam Kumaş Ambalajı Yapımı________ – 3.2.2. Tekniğe Uygun Kumaş Ambalaj Malzemeleri �������������������������������\n3.2. Ürün ile Uyumlu Malzemelerle Sağlam Kumaş Ambalajı Yapımı________ – 3.2.3. Modele Uygun Kalıp Çıkarma ve Kalıbı Kumaşa Uygulama ���������������������\n3.3. Kullanım Yerine Uygun Olarak Çeşitli Araç Gereçlerle Kâğıt ve Mukavva Ambalaj Yapımı ____151 – 3.3.2. Tekniğe Uygun Kâğıt ve Mukavva Ambalaj Malzemeleri �������\n3.3. Kullanım Yerine Uygun Olarak Çeşitli Araç Gereçlerle Kâğıt ve Mukavva Ambalaj Yapımı ____151 – 3.3.3. Modele Uygun Kalıp Çıkarma ve Kalıbı Modele Uygulama �����\n3.4. Kullanım Yerine Uygun Olarak Çeşitli Araç Gereçlerle Asetat Ambalaj Yapımı _________ – 3.4.2. Tekniğe Uygun Asetat Ambalaj Malzemeleri �������������������������\n3.4. Kullanım Yerine Uygun Olarak Çeşitli Araç Gereçlerle Asetat Ambalaj Yapımı _________ – 3.4.3. Modele Uygun Kalıp Çıkarma ve Kalıbı Asetata Uygulama ������������\n3.5. Kullanım Yerine Uygun Olarak Çeşitli Araç Gereçlerle Paket Süsleri Yapımı __________ – 3.5.2. Tekniğe Uygun Paket Süsü Malzemeleri �����������������������������\n3.5. Kullanım Yerine Uygun Olarak Çeşitli Araç Gereçlerle Paket Süsleri Yapımı __________ – 3.5.3. Modele Uygun Paket Süsleme Materyalleri Hazırlama ����������������",
+          "D": "Ürün ile uyumlu malzemelerle sağlam kumaş ambalajı yapar.\nAmbalaj çeşitleri ve teknikleri araştırılır.\nKumaş ambalaj örnekleri ile ilgili görsellerden faydalanılır.\nKullanım yerine uygun olarak çeşitli araç gereçlerle kâğıt ve mukavva ambalajlar yapar.\nKâğıt ve mukavva ambalajlar ile ilgili görsellerden faydalanılır.\nTekniğe uygun ambalaj malzeme si ile ürün yaptırılır.\nAsetat ambalajlar ile ilgili görsellerden faydalanılır\nTekniğe uygun ambalaj malzeme si ile ürün yaptırılır.\nKullanım yerine uygun olarak çeşitli araç gereçlerle paket süsleri yapar.",
+          "weights": "3,4,4,4,1,2,3,3,3"
         },
         {
           "theme": "Özel Organizasyonlar",
           "hours": "40",
-          "E": "Özel Gün Organizasyonları\nDüğün Organizasyonu\nParti Düzenleme\nDoğum Günü Organizasyonu\nMezuniyet Organizasyonu\nBebek Doğum Partisi",
-          "D": "Özel gün organizasyon çeşitliliğine göre uygun olarak mekân seçer.\nÖzel gün ile ilgili kavramlar ve organizasyon süreci anlatılır.\nÖzel gün çeşitlerini örnekler üzerinden sıralanır.\nÖzel günde planlanan işlerin listelenmesi sağlanır.\nÖzel gün mekanları ve mekanlar da aranacak özellikleri panoda görsellerle sergilenmesi sağlanır.\nÖzel gün organizasyon, katılımcı sayısını, katılımcılara duyuru yapma etkinliklerini planlanması sağlanır.\nÖzel gün etkinliklerini ve ekipmanlarının planlanması sağlanır.\nÖzel gün donatılarını, teknik ekipmanlarını(ses, ışık, görüntü"
+          "E": "4.1. Özel Gün Organizasyonları _____________________________________________218 – 4.1.1. Özel Günle İlgili Kavramlar ve Organizasyon Süreci �������������������������\n4.1. Özel Gün Organizasyonları _____________________________________________218 – 4.1.5. Özel Günlerde Katılımcı Sayısı ve Duyuru Yapma Etkinlikleri ����������������\n4.1.10. Özel Gün Planlaması ve Sunumu �����������������������������������������226\n4.2. Düğün Organizasyonu _____________________________________________________230 – 4.2.5. Düğün Etkinlikleri ve Ekipmanları ����������������������������������������\n4.2.9. Konsepte Uygun Taslak Düğün Planı ve Sunumu ������������������������������\n4.3. Parti Düzenleme ___________________________________________________________246 – 4.3.5. Parti Organizasyonunda Katılımcı Sayısı ve Duyuru Yapma Etkinlikleri ���\n4.3.10. Parti Planı ve Sunumu Hazırlama ���������������������������������������\n4.4. Doğum Günü Organizasyonu _______________________________________________254 – 4.4.4. Doğum Günü Mekânları ve Mekânlarda Aranan Özellikler ����������������������\n4.4.9. Doğum Günü Çeşitlerine Uygun Süsleme Malzemeleri ��������������������������\n4.5. Mezuniyet Organizasyonu _________________________________________________262 – 4.5.5. Mezuniyet Organizasyonunda Katılımcı Sayısı ve Duyuru Yapma Etkinlikleri �\n4.5.9. Mezuniyet Organizasyonuna Uygun Süsleme Malzemeleri ����������������������\n4.6. Bebek Doğum Partisi _______________________________________________________270 – 4.6.4. Bebek Doğum Odası Çeşitleri ��������������������������������������������",
+          "D": "Özel gün organizasyon çeşitliliğine göre uygun olarak mekân seçer.\nÖzel gün organizasyon çeşitliliğine göre uygun olarak mekân seçer.\nÖzel gün ile ilgili kavramlar ve organizasyon süreci anlatılır.\nÖzel gün çeşitlerini örnekler üzerinden sıralanır.\nÖzel gün çeşitlerini örnekler üzerinden sıralanır.\nÖzel günde planlanan işlerin listelenmesi sağlanır.\nÖzel gün mekanları ve mekanlar da aranacak özellikleri panoda görsellerle sergilenmesi sağlanır.\nÖzel gün mekanları ve mekanlar da aranacak özellikleri panoda görsellerle sergilenmesi sağlanır.\nÖzel gün organizasyon, katılımcı sayısını, katılımcılara duyuru yapma etkinliklerini planlanması sağlanır.\nÖzel gün etkinliklerini ve ekipmanlarının planlanması sağlanır.\nÖzel gün etkinliklerini ve ekipmanlarının planlanması sağlanır.\nÖzel gün donatılarını, teknik ekipmanlarını(ses, ışık, görüntü"
         }
       ],
       "hash": "6abae59a99be401ccc956f0ac3ff5f2de1fe0a7860b554aedf07db27d8b8ac96",
       "formDate": "10.07.2025",
-      "grade": "10",
+      "grade": "11",
       "schoolType": "MTAL",
       "year": "2026-2027",
-      "revision": 1
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/PROTOTİP ÜRÜNLER VE ORGANİZASYON ATÖLYESİ 11 (El Sanatları Teknolojisi).pdf",
+      "bookDate": "14.09.2026"
     },
     {
-      "name": "ÖRGÜ ATÖLYESİ 10",
+      "name": "ÖRGÜ ATÖLYESİ 11",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf10/elsanat.rar",
       "units": [
@@ -329,13 +483,15 @@
       ],
       "hash": "4bf04b7c0f30e5ffec0d846feced40f301ab5943528421f39641b0fa71fd7e8e",
       "formDate": "10.07.2025",
-      "grade": "10",
+      "grade": "11",
       "schoolType": "MTAL",
       "year": "2026-2027",
-      "revision": 1
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/ÖRGÜ ATÖLYESİ 11 (El Sanatları Teknolojisi).pdf",
+      "bookDate": "14.09.2026"
     },
     {
-      "name": "TEMEL TEKNİKLER ATÖLYESİ 10",
+      "name": "TEMEL TEKNİKLER ATÖLYESİ 9",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf10/elsanat.rar",
       "units": [
@@ -426,13 +582,13 @@
       ],
       "hash": "4dcc7bcf7330e7edef2da1be8885aaabd1d212875623bf6872db9e9696472745",
       "formDate": "10.07.2025",
-      "grade": "10",
+      "grade": "9",
       "schoolType": "MTAL",
       "year": "2026-2027",
       "revision": 1
     },
     {
-      "name": "ANTEP İŞİ 10",
+      "name": "ANTEP İŞİ 12",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf10/elsanat.rar",
       "units": [
@@ -463,13 +619,15 @@
       ],
       "hash": "af9a86e674d411c7d16bfc89c538efb838fd57491771e6202effdcfb2d902d22",
       "formDate": "10.07.2025",
-      "grade": "10",
+      "grade": "12",
       "schoolType": "MTAL",
       "year": "2026-2027",
-      "revision": 1
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/ANTEP İŞİ 11-12 (EL SANATLARI TEKNOLOJİSİ).pdf",
+      "bookDate": "14.09.2026"
     },
     {
-      "name": "BİLGİSAYARDA HALI TASARIMI 10",
+      "name": "BİLGİSAYARDA HALI TASARIMI 12",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf10/elsanat.rar",
       "units": [
@@ -494,13 +652,13 @@
       ],
       "hash": "79decaea3cfef025b0bb7604c746908a1b3261cced885dfb25d5101149cb8013",
       "formDate": "10.07.2025",
-      "grade": "10",
+      "grade": "12",
       "schoolType": "MTAL",
       "year": "2026-2027",
       "revision": 1
     },
     {
-      "name": "DEKORATİF EV AKSESUARLARI ATÖLYESİ 10",
+      "name": "DEKORATİF EV AKSESUARLARI ATÖLYESİ 12",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf10/elsanat.rar",
       "units": [
@@ -537,13 +695,13 @@
       ],
       "hash": "c2208444b1831b00408f6184b56c3afbe7eb99f09f97155beea2f70badc0ea29",
       "formDate": "10.07.2025",
-      "grade": "10",
+      "grade": "12",
       "schoolType": "MTAL",
       "year": "2026-2027",
       "revision": 1
     },
     {
-      "name": "DEKORATİF ÜRÜNLERDE BAKIM ONARIM 10",
+      "name": "DEKORATİF ÜRÜNLERDE BAKIM ONARIM 12",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf10/elsanat.rar",
       "units": [
@@ -562,13 +720,13 @@
       ],
       "hash": "7046cf8432b8b6c776433d647ab7ddcc5d9a2b5302602d642dc128da3caedbb3",
       "formDate": "10.07.2025",
-      "grade": "10",
+      "grade": "12",
       "schoolType": "MTAL",
       "year": "2026-2027",
       "revision": 1
     },
     {
-      "name": "EL DOKUMA 10",
+      "name": "EL DOKUMA 12",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf10/elsanat.rar",
       "units": [
@@ -605,86 +763,100 @@
       ],
       "hash": "33b495e449e5ece3bde5d8c05871c8c087ce38d12f177b8bdf4b3cea6ed884e5",
       "formDate": "10.07.2025",
-      "grade": "10",
+      "grade": "12",
       "schoolType": "MTAL",
       "year": "2026-2027",
-      "revision": 1
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/EL DOKUMA 11-12 (El Sanatları Teknolojisi).pdf",
+      "bookDate": "14.09.2026"
     },
     {
-      "name": "EL NAKIŞLARI 10",
+      "name": "EL NAKIŞLARI 12",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf10/elsanat.rar",
       "units": [
         {
           "theme": "Elde Suzeni",
           "hours": "21",
-          "E": "Elde Suzeni tekniği desen çizimi.\nElde suzeni tekniği – Suzenide kullanılacak araç gereçler hazırlatılır\nElde suzeni tekniği – İğne ile yapılan süzeni, tığ ile yapılan süzeni uygulatılır\nElde suzeni işinde kullanılan yardımcı iğne teknikleri",
-          "D": "Suzeni tekniğine uygun desen çizer.\nElde suzeni tekniğini uygular.\nElde suzeni tekniğini uygular.\nElde suzeni işinde kullanılan yardımcı iğne tekniklerini uygular."
+          "E": "2.1. Elde Suzenı Teknığınde Desen Çızımı – 2.1.1. Suzeni Tekniğinin Uygulandığı Yerler\n2.1. Elde Suzenı Teknığınde Desen Çızımı – 2.1.2. Suzenide Desen ve Renk Özelliği\n2.1. Elde Suzenı Teknığınde Desen Çızımı – 2.1.3. Desen Tasarımı ve Faydalanılan Kaynaklar\n2.1. Elde Suzenı Teknığınde Desen Çızımı – 2.1.4. Suzeni Deseninde Kompozisyon Özellikleri\n2.1. Elde Suzenı Teknığınde Desen Çızımı – 2.1.5. Deseni Kumaşa Geçirme ve Germe\n2.2. Elde Suzenı Teknığı – 2.2.1. Kullanılan Kumaşlar\n2.2. Elde Suzenı Teknığı – 2.2.2. Suzeni Işlemesinde Kullanılan Araç Gereç\n2.2. Elde Suzenı Teknığı – 2.2.3. Suzeni Tekniklerini Uygulama\n2.2. Elde Suzenı Teknığı – 2.2.4. Tığ Ile Yapılan Zincir Işi Tekniği\n2.2. Elde Suzenı Teknığı – 2.2.5. Iğne Ile Yapılan Zincir Işi Tekniği\n2.3. Elde Suzenı Teknığınde Kullanılan Yardımcı Iğne Teknıklerı – 2.3.1. Kenar Temizleme Teknikleri\n2.3. Elde Suzenı Teknığınde Kullanılan Yardımcı Iğne Teknıklerı – 2.3.2. Kalite Kontrol",
+          "D": "Suzeni tekniğine uygun desen çizer.\nSuzeni tekniğine uygun desen çizer.\nSuzeni tekniğine uygun desen çizer.\nElde suzeni tekniğini uygular.\nElde suzeni tekniğini uygular.\nElde suzeni tekniğini uygular.\nElde suzeni tekniğini uygular.\nElde suzeni tekniğini uygular.\nElde suzeni tekniğini uygular.\nElde suzeni işinde kullanılan yardımcı iğne tekniklerini uygular.\nElde suzeni işinde kullanılan yardımcı iğne tekniklerini uygular.\nElde suzeni işinde kullanılan yardımcı iğne tekniklerini uygular.",
+          "weights": "2,2,1,1,6,1,1,1,4,4,3,3"
         },
         {
           "theme": "Elde Çin İğnesi",
           "hours": "21",
-          "E": "Elde Çin iğnesinde desen çizimi\nElde Çin iğnesi teknikleri – Çin iğnesinde kullanılacak araç gereçler hazırlatılır\nElde Çin iğnesi teknikleri – Düz Çin, gölgeli Çin iğnesi, fantezi Çin iğnesi teknikleri uygulatılır\nElde Çin iğnesinde kullanılan yardımcı iğne teknikleri",
-          "D": "Elde Çin iğnesinde desen çizer.\nElde Çin iğnesi tekniklerini uygular.\nElde Çin iğnesi tekniklerini uygular.\nElde Çin iğnesinde kullanılan yardımcı iğne tekniklerini uygular."
+          "E": "1.1. Elde Çın Iğnesı Teknığınde Desen Çızımı – 1.1.1. Çin Iğnesinin Uygulandığı Yerler\n1.1. Elde Çın Iğnesı Teknığınde Desen Çızımı – 1.1.2. Çin Iğnesinde Desen ve Renk Özelliği\n1.1. Elde Çın Iğnesı Teknığınde Desen Çızımı – 1.1.3. Desen Tasarımı ve Faydalanılan Kaynaklar\n1.1. Elde Çın Iğnesı Teknığınde Desen Çızımı – 1.1.4. Çin Iğnesi Deseninde Kompozisyon Özellikleri\n1.1. Elde Çın Iğnesı Teknığınde Desen Çızımı – 1.1.5. Deseni Kumaşa Geçirme ve Germe\n1.2. Elde Çın Iğnesı Teknıklerı – 1.2.1. Kullanılan Kumaşlar\n1.2. Elde Çın Iğnesı Teknıklerı – 1.2.2. Çin Iğnesinin Işlenmesinde Kullanılan Araç Gereç\n1.2. Elde Çın Iğnesı Teknıklerı – 1.2.3. Çin Iğnesi Tekniklerini Uygulama\n1.3. Elde Çın Iğnesı Teknığınde Kullanılan Yardımcı Iğne Teknıklerı – 1.3.1. Kalite Kontrol",
+          "D": "Elde Çin iğnesinde desen çizer.\nElde Çin iğnesinde desen çizer.\nElde Çin iğnesinde desen çizer.\nElde Çin iğnesi tekniklerini uygular.\nElde Çin iğnesi tekniklerini uygular.\nElde Çin iğnesi tekniklerini uygular.\nElde Çin iğnesi tekniklerini uygular.\nElde Çin iğnesinde kullanılan yardımcı iğne tekniklerini uygular.\nElde Çin iğnesinde kullanılan yardımcı iğne tekniklerini uygular.",
+          "weights": "2,1,1,4,5,5,1,11,11"
         },
         {
           "theme": "Elde Aplike",
           "hours": "21",
-          "E": "Elde aplike işinde desen çizimi\nElde aplike iğne teknikleri\nElde aplike işinde kullanılan yardımcı iğne teknikleri",
-          "D": "Elde aplike işinde desen çizer.\nElde aplike iğne tekniklerini uygulama yapar."
+          "E": "4.1. Elde Aplıke Teknığınde Desen Çızımı – 4.1.1. Aplikenin Uygulandığı Yerler\n4.1. Elde Aplıke Teknığınde Desen Çızımı – 4.1.2. Aplikede Desen ve Renk Özelliği\n4.1. Elde Aplıke Teknığınde Desen Çızımı – 4.1.3. Desen Tasarımı ve Faydalanılan Kaynaklar\n4.1. Elde Aplıke Teknığınde Desen Çızımı – 4.1.4. Çizilen Deseni Kumaşa Geçirme ve Germe\n4.2. Elde Aplıke Iğne Teknıklerı – 4.2.1. Kullanılan Kumaşlar\n4.2. Elde Aplıke Iğne Teknıklerı – 4.2.2. Aplikenin Işlenmesinde Kullanılan Araç Gereç\n4.2. Elde Aplıke Iğne Teknıklerı – 4.2.3. Aplike Tekniklerini Uygulama\n4.2. Elde Aplıke Iğne Teknıklerı – 4.2.4. Aplike Tutturma Teknikleri\n4.3. Elde Aplıke Teknığınde Kullanılan Yardımcı Iğne Teknıklerı – 4.3.1. Kenar Temizleme Teknikleri\n4.3. Elde Aplıke Teknığınde Kullanılan Yardımcı Iğne Teknıklerı – 4.3.2. Kalite Kontrol",
+          "D": "Elde aplike işinde desen çizer.\nElde aplike işinde desen çizer.\nElde aplike işinde desen çizer.\nElde aplike işinde desen çizer.\nElde aplike işinde desen çizer.\nElde aplike iğne tekniklerini uygulama yapar.\nElde aplike iğne tekniklerini uygulama yapar.\nElde aplike iğne tekniklerini uygulama yapar.\nElde aplike iğne tekniklerini uygulama yapar.\nElde aplike iğne tekniklerini uygulama yapar.",
+          "weights": "2,1,2,6,1,1,2,17,5,5"
         },
         {
           "theme": "Elde Beyaz İş",
           "hours": "40",
-          "E": "Elde beyaz iş tekniği desen çizimi\nElde beyaz iş teknikleri\nElde beyaz iş tekniğinde kullanılan yardımcı iğne teknikleri",
-          "D": "Elde beyaz iş tekniğine uygun desen çizer.\nElde beyaz iş tekniklerini uygular.\nElde beyaz iş tekniğinde kullanılan yardımcı iğne tekniklerini uygular."
+          "E": "3.1. Elde Beyaz Iş Teknığınde Desen Çızımı – 3.1.1. Beyaz Işin Uygulandığı Yerler\n3.1. Elde Beyaz Iş Teknığınde Desen Çızımı – 3.1.2. Beyaz Işinde Desen ve Renk Özelliği\n3.1. Elde Beyaz Iş Teknığınde Desen Çızımı – 3.1.3. Desen Tasarımı ve Faydalanılan Kaynaklar\n3.1. Elde Beyaz Iş Teknığınde Desen Çızımı – 3.1.4. Beyaz Iş Deseninde Kompozisyon Özellikleri\n3.1. Elde Beyaz Iş Teknığınde Desen Çızımı – 3.1.5. Marka Desen Özelliği\n3.1. Elde Beyaz Iş Teknığınde Desen Çızımı – 3.1.6. Çizilen Deseni Kumaşa Geçirme ve Germe\n3.2. Elde Beyaz Iş Teknıklerı – 3.2.1. Kullanılan Kumaşlar\n3.2. Elde Beyaz Iş Teknıklerı – 3.2.2. Beyaz Işin Işlenmesinde Kullanılan Araç Gereç\n3.2. Elde Beyaz Iş Teknıklerı – 3.2.3. Beyaz Iş Tekniklerini Uygulama\n3.3. Elde Beyaz Iş Teknığınde Kullanılan Yardımcı Iğne Teknıklerı – 3.3.1. Kalite Kontrol",
+          "D": "Elde beyaz iş tekniğine uygun desen çizer.\nElde beyaz iş tekniğine uygun desen çizer.\nElde beyaz iş tekniğine uygun desen çizer.\nElde beyaz iş tekniğine uygun desen çizer.\nElde beyaz iş tekniklerini uygular.\nElde beyaz iş tekniklerini uygular.\nElde beyaz iş tekniklerini uygular.\nElde beyaz iş tekniğinde kullanılan yardımcı iğne tekniklerini uygular.\nElde beyaz iş tekniğinde kullanılan yardımcı iğne tekniklerini uygular.\nElde beyaz iş tekniğinde kullanılan yardımcı iğne tekniklerini uygular.",
+          "weights": "2,1,2,1,3,3,1,1,30,30"
         },
         {
           "theme": "Tel Kırma",
           "hours": "21",
-          "E": "Tel kırma tekniği desen çizimi\nTel kırma tekniği – Tel kırmada kullanılacak araç gereçler hazırlatılır\nTel kırma tekniği – Artı puan, çarpı puan teknikleri uygulatılır",
-          "D": "Tel kırma tekniğine uygun desen çizer.\nTel kırma tekniğini uygular.\nTel kırma tekniğini uygular."
+          "E": "5.1. Tel Kırma Teknığınde Desen Çızımı – 5.1.1. Tel Kırma Tekniğinin Uygulandığı Yerler\n5.1. Tel Kırma Teknığınde Desen Çızımı – 5.1.2. Tel Kırmada Desen ve Renk Özelliği\n5.1. Tel Kırma Teknığınde Desen Çızımı – 5.1.3. Desen Tasarımı ve Faydalanılan Kaynaklar\n5.1. Tel Kırma Teknığınde Desen Çızımı – 5.1.4. Çizilen Deseni Kumaşa Geçirme ve Germe\n5.2. Tel Kırma Teknığı – 5.2.1. Tel Kırmada Kullanılan Kumaşlar\n5.2. Tel Kırma Teknığı – 5.2.2. Tel Kırmada Kullanılan Araç Gereç\n5.2. Tel Kırma Teknığı – 5.2.3. Tel Kırma Tekniklerini Uygulama\n5.2. Tel Kırma Teknığı – 5.2.4. Kenar Temizleme Teknikleri\n5.2. Tel Kırma Teknığı – 5.2.5. Telle Yapılan Süsleme Teknikleri\n5.2. Tel Kırma Teknığı – 5.2.6. Kalite Kontrol",
+          "D": "Tel kırma tekniğine uygun desen çizer.\nTel kırma tekniğine uygun desen çizer.\nTel kırma tekniğine uygun desen çizer.\nTel kırma tekniğine uygun desen çizer.\nTel kırma tekniğini uygular.\nTel kırma tekniğini uygular.\nTel kırma tekniğini uygular.\nTel kırma tekniğini uygular.\nTel kırma tekniğini uygular.\nTel kırma tekniğini uygular.",
+          "weights": "2,1,2,4,4,1,1,8,2,2"
         },
         {
           "theme": "Hesap İşi",
           "hours": "40",
-          "E": "Hesap işinde desen çizimi\nHesap işi iğne tekniklerini – Hesap işinde kullanılacak araç gereçler hazırlatılır\nHesap işi iğne tekniklerini – Düz hesap iğnesi, verev hesap iğnesi, antika, kenar gözemesi, susma\nHesap işinde kullanılan yardımcı iğne tekniklerini",
-          "D": "Hesap işi iğne tekniklerine uygun desen çizer.\nHesap işi iğne tekniklerini uygular.\nHesap işi iğne tekniklerini uygular.\nHesap işinde kullanılan yardımcı iğne tekniklerini uygular."
+          "E": "6.1. Hesap Işı Teknığınde Desen Çızımı – 6.1.1. Hesap Işi Iğne Tekniklerinin Uygulandığı Yerler\n6.1. Hesap Işı Teknığınde Desen Çızımı – 6.1.2. Hesap Işinde Desen Özelliği\n6.1. Hesap Işı Teknığınde Desen Çızımı – 6.1.3. Desen Tasarımı ve Faydalanılan Kaynaklar\n6.1. Hesap Işı Teknığınde Desen Çızımı – 6.1.4. Çizilen Deseni Kumaşa Geçirme ve Germe\n6.2. Hesap Işı Iğne Teknıklerı – 6.2.1. Kullanılan Kumaşlar\n6.2. Hesap Işı Iğne Teknıklerı – 6.2.2. Hesap Işinin Işlenmesinde Kullanılan Araç Gereç\n6.2. Hesap Işı Iğne Teknıklerı – 6.2.3. Hesap Işi Tekniklerini Uygulama\n6.3. Hesap Işı Teknığınde Kullanılan Yardımcı Iğne Teknıklerı – 6.3.1. Kenar Temizleme Teknikleri\n6.3. Hesap Işı Teknığınde Kullanılan Yardımcı Iğne Teknıklerı – 6.3.2. Kalite Kontrol",
+          "D": "Hesap işi iğne tekniklerine uygun desen çizer.\nHesap işi iğne tekniklerine uygun desen çizer.\nHesap işi iğne tekniklerine uygun desen çizer.\nHesap işi iğne tekniklerini uygular.\nHesap işi iğne tekniklerini uygular.\nHesap işi iğne tekniklerini uygular.\nHesap işi iğne tekniklerini uygular.\nHesap işinde kullanılan yardımcı iğne tekniklerini uygular.\nHesap işinde kullanılan yardımcı iğne tekniklerini uygular.",
+          "weights": "2,2,4,4,4,1,9,7,7"
         },
         {
           "theme": "Elde Türk İşi",
           "hours": "23",
-          "E": "Elde Türk işinde desen çizimi\nElde Türk işi teknikleri\nElde Ajur\nElde Türk işinde kullanılan yardımcı iğne tekniklerini",
-          "D": "Elde Türk işi tekniklerine uygun desen çizer.\nElde Türk işi tekniklerini uygular\nElde ajur yapar.\nElde Türk işi tekniğinde kullanılan yardımcı iğne tekniklerini uygular."
+          "E": "7.1. Elde Türk Işı Teknığınde Desen Çızımı – 7.1.1. Türk Işi Iğne Tekniklerinin Uygulandığı Yerler\n7.1. Elde Türk Işı Teknığınde Desen Çızımı – 7.1.2. Türk Işinin Desen Özelliği\n7.1. Elde Türk Işı Teknığınde Desen Çızımı – 7.1.3. Desen Tasarımı ve Faydalanılan Kaynaklar\n7.1. Elde Türk Işı Teknığınde Desen Çızımı – 7.1.4. Türk Işi Deseninde Kompozisyon Özellikleri\n7.1. Elde Türk Işı Teknığınde Desen Çızımı – 7.1.5. Çizilen Deseni Kumaşa Geçirme ve Germe\n7.2. Elde Türk Işı Teknıklerı – 7.2.1. Kullanılan Kumaşlar\n7.2. Elde Türk Işı Teknıklerı – 7.2.2. Türk Işinin Işlenmesinde Kullanılan Araç Gereç\n7.2. Elde Türk Işı Teknıklerı – 7.2.3. Türk Işi Tekniklerini Uygulama\n7.4. Elde Türk Işı Teknığınde Kullanılan Yardımcı Iğne Teknıklerı – 7.4.1. Kenar Temizleme Teknikleri\n7.4. Elde Türk Işı Teknığınde Kullanılan Yardımcı Iğne Teknıklerı – 7.4.2. Kalite Kontrol",
+          "D": "Elde Türk işi tekniklerine uygun desen çizer.\nElde Türk işi tekniklerine uygun desen çizer.\nElde Türk işi tekniklerine uygun desen çizer.\nElde Türk işi tekniklerini uygular\nElde Türk işi tekniklerini uygular\nElde ajur yapar.\nElde ajur yapar.\nElde ajur yapar.\nElde Türk işi tekniğinde kullanılan yardımcı iğne tekniklerini uygular.\nElde Türk işi tekniğinde kullanılan yardımcı iğne tekniklerini uygular.",
+          "weights": "1,4,1,3,3,1,1,23,7,7"
         },
         {
           "theme": "Kurdele İşi",
           "hours": "21",
-          "E": "Kurdele işinde desen çizimi\nKurdele işi tekniklerini – Kurdele kullanılacak araç gereçler hazırlatılır\nKurdele işi tekniklerini – Elde hazırlanıp monte edilen, organze kumaşlarla yapılan, crazy\nKurdele işinde kullanılan yardımcı iğne teknikleri",
-          "D": "Kurdele işi tekniğine uygun desen çizer.\nKurdele işi tekniklerini uygular.\nKurdele işi tekniklerini uygular.\nKurdele işinde kullanılan yardımcı iğne tekniklerini uygular."
+          "E": "8.1. Kurdele Işı Teknığınde Desen Çızımı – 8.1.1. Kurdele Işi Tekniğinin Uygulandığı Yerler\n8.1. Kurdele Işı Teknığınde Desen Çızımı – 8.1.2. Kurdele Işi Desen ve Renk Özelliği\n8.1. Kurdele Işı Teknığınde Desen Çızımı – 8.1.3. Desen Tasarımı ve Faydalanılan Kaynaklar\n8.1. Kurdele Işı Teknığınde Desen Çızımı – 8.1.4. Kurdele Işi Deseninde Kompozisyon Özellikleri\n8.1. Kurdele Işı Teknığınde Desen Çızımı – 8.1.5. Deseni Kumaşa Geçirme ve Germe\n8.2. Kurdele Işı Teknıklerı – 8.2.1. Kullanılan Kumaşlar\n8.2. Kurdele Işı Teknıklerı – 8.2.2. Kurdele Işinde Kullanılan Araç Gereç\n8.2. Kurdele Işı Teknıklerı – 8.2.3. Kurdele Işi Uygulama\n8.3. Kurdele Işı Teknığınde Kullanılan Yardımcı Iğne Teknıklerı – 8.3.1. Kenar Temizleme Teknikleri\n8.3. Kurdele Işı Teknığınde Kullanılan Yardımcı Iğne Teknıklerı – 8.3.2. Kalite Kontrol",
+          "D": "Kurdele işi tekniğine uygun desen çizer.\nKurdele işi tekniğine uygun desen çizer.\nKurdele işi tekniğine uygun desen çizer.\nKurdele işi tekniklerini uygular.\nKurdele işi tekniklerini uygular.\nKurdele işi tekniklerini uygular.\nKurdele işi tekniklerini uygular.\nKurdele işi tekniklerini uygular.\nKurdele işinde kullanılan yardımcı iğne tekniklerini uygular.\nKurdele işinde kullanılan yardımcı iğne tekniklerini uygular.",
+          "weights": "2,2,1,1,5,5,1,21,4,4"
         },
         {
           "theme": "File İşi",
           "hours": "21",
-          "E": "File işinde desen çizimi\nFile örme – File işinde kullanılacak araç gereçler hazırlatılır\nFile örme – Kare, dikdörtgen, yuvarlak file örme teknikleri uygulatılır\nFile işi iğne teknikleri – Gergef ile germe tekniği uygulatılır\nFile işi iğne teknikleri – Röpriz iğne tekniği ve yardımcı iğne teknikleri uygulatılır",
-          "D": "File işi tekniğine uygun desen çizer.\nFile örer.\nFile örer.\nFile işi iğne tekniklerini uygular.\nFile işi iğne tekniklerini uygular."
+          "E": "9.1. Fıle Işı Teknığınde Desen Çızımı – 9.1.1. File Işinin Uygulandığı Yerler\n9.1. Fıle Işı Teknığınde Desen Çızımı – 9.1.2. File Işinde Desen ve Renk Özelliği\n9.1. Fıle Işı Teknığınde Desen Çızımı – 9.1.3. Desen Tasarımı ve Faydalanılan Kaynaklar / 9.1.4. File Işi Deseninin Kompozisyon Özellikleri\n9.1. Fıle Işı Teknığınde Desen Çızımı – 9.1.5. Deseni Kumaşa Geçirme ve Germe\n9.2. Fıle Örme – 9.2.1. File Yapımında ve Işlenmesinde Kullanılan Araç Gereç\n9.2. Fıle Örme – 9.2.2. File Örme Çeşitleri / 9.2.3. Navete Iplik Sarma\n9.2. Fıle Örme – 9.2.4. File Ilmeği Yapma\n9.2. Fıle Örme – 9.2.5. Yuvarlak File Örme\n9.3. Fıle Işı Iğne Teknıklerı – 9.3.1. File Işi Tekniğinde Fileyi Germe / 9.3.2. File Işi Tekniğinde Işleme Teknikleri\n9.3. Fıle Işı Iğne Teknıklerı – 9.3.3. Yardımcı Iğne Teknikleri\n9.3. Fıle Işı Iğne Teknıklerı – 9.3.4. Kenar Temizleme Teknikleri\n9.3. Fıle Işı Iğne Teknıklerı – 9.3.5. Kola Yapma / 9.3.6. Kalite Kontrol",
+          "D": "File işi tekniğine uygun desen çizer.\nFile işi tekniğine uygun desen çizer.\nFile işi tekniğine uygun desen çizer.\nFile örer.\nFile örer.\nFile örer.\nFile örer.\nFile örer.\nFile işi iğne tekniklerini uygular.\nFile işi iğne tekniklerini uygular.\nFile işi iğne tekniklerini uygular.\nFile işi iğne tekniklerini uygular.",
+          "weights": "2,2,2,3,1,1,1,11,3,1,1,1"
         },
         {
           "theme": "İngiliz Danteli",
           "hours": "23",
-          "E": "İngiliz danteli tekniği desen çizimi\nDantel anglez şeridi – İngiliz dantelinde kullanılacak araç gereçler hazırlatılır\nDantel anglez şeridi – İnce dantel anglez, yassı dantel anglez tekniği uygulatılır\nİngiliz danteli tekniği",
-          "D": "İngiliz danteli tekniğine desen çizer.\nDantel anglez şeridi örer.\nDantel anglez şeridi örer.\nİngiliz danteli tekniğini uygular."
+          "E": "10.1. Ingılız Dantelı Teknığınde Desen Çızımı – 10.1.1. Ingiliz Danteli Tekniğinin Uygulandığı Yerler\n10.1. Ingılız Dantelı Teknığınde Desen Çızımı – 10.1.2. Ingiliz Dantelinde Desen ve Renk Özelliği\n10.1. Ingılız Dantelı Teknığınde Desen Çızımı – 10.1.3. Desen Tasarımı ve Faydalanılan Kaynaklar\n10.1. Ingılız Dantelı Teknığınde Desen Çızımı – 10.1.4. Ingiliz Danteli Deseninde Kompozisyon Özellikleri\n10.1. Ingılız Dantelı Teknığınde Desen Çızımı – 10.1.5. Desen Geçirme ve Germe\n10.2. Ingılız Dantelı Şerıdı Örme – 10.2.1. Ingiliz Danteli Tekniğinde Kullanılan Araç Gereç\n10.3. Ingılız Dantelı Teknıklerı – 10.3.1. Ingiliz Danteliyle Işlenmiş Ürünü Kumaşa Geçirme\n10.3. Ingılız Dantelı Teknıklerı – 10.3.2. Yardımcı Iğne Teknikleri\n10.3. Ingılız Dantelı Teknıklerı – 10.3.3. Kenar Temizleme Teknikleri\n10.3. Ingılız Dantelı Teknıklerı – 10.3.4. Kalite Kontrol",
+          "D": "İngiliz danteli tekniğine desen çizer.\nİngiliz danteli tekniğine desen çizer.\nİngiliz danteli tekniğine desen çizer.\nDantel anglez şeridi örer.\nDantel anglez şeridi örer.\nDantel anglez şeridi örer.\nDantel anglez şeridi örer.\nDantel anglez şeridi örer.\nİngiliz danteli tekniğini uygular.\nİngiliz danteli tekniğini uygular.",
+          "weights": "2,2,2,3,4,13,13,1,7,7"
         }
       ],
       "hash": "1a8c64ba5b877704804bd05bf57fe653255b95bd99bc48cac3bc0e071cc47213",
       "formDate": "10.07.2025",
-      "grade": "10",
+      "grade": "12",
       "schoolType": "MTAL",
       "year": "2026-2027",
-      "revision": 1
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/EL NAKIŞLARI 11-12 (El Sanatları Teknolojisi).pdf",
+      "bookDate": "14.09.2026"
     },
     {
-      "name": "ESTETİK 10",
+      "name": "ESTETİK 12",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf10/elsanat.rar",
       "units": [
@@ -721,13 +893,13 @@
       ],
       "hash": "d0ae4065bc7ab00529fa3f8bbea82e261e56bdff34cc4e502e5c5a841b699ba2",
       "formDate": "10.07.2025",
-      "grade": "10",
+      "grade": "12",
       "schoolType": "MTAL",
       "year": "2026-2027",
       "revision": 1
     },
     {
-      "name": "KIRKYAMA ÜRETİMİ 10",
+      "name": "KIRKYAMA ÜRETİMİ 12",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf10/elsanat.rar",
       "units": [
@@ -776,13 +948,15 @@
       ],
       "hash": "e78923e75bb30ff92fa438751f159cc73466bbfe953cab6a6bfc0febec3044a3",
       "formDate": "10.07.2025",
-      "grade": "10",
+      "grade": "12",
       "schoolType": "MTAL",
       "year": "2026-2027",
-      "revision": 1
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/KIRKYAMA ÜRETİMİ 11-12 (El Sanatları Teknolojisi).pdf",
+      "bookDate": "14.09.2026"
     },
     {
-      "name": "MAKİNE NAKIŞLARI 10",
+      "name": "MAKİNE NAKIŞLARI 12",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf10/elsanat.rar",
       "units": [
@@ -843,13 +1017,15 @@
       ],
       "hash": "e0b32567c63cfa346b3af8525a0be118f2d0b9f7e265b6db3f11137257d14178",
       "formDate": "10.07.2025",
-      "grade": "10",
+      "grade": "12",
       "schoolType": "MTAL",
       "year": "2026-2027",
-      "revision": 1
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/MAKİNE NAKIŞLARI 11-12 (El Sanatları Teknolojisi).pdf",
+      "bookDate": "14.09.2026"
     },
     {
-      "name": "MARAŞ İŞİ 10",
+      "name": "MARAŞ İŞİ 12",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf10/elsanat.rar",
       "units": [
@@ -880,13 +1056,13 @@
       ],
       "hash": "0c5652d94a546c1bb19d21579837eef2adf6bd6a96184564e11d9df3b4908ba7",
       "formDate": "10.07.2025",
-      "grade": "10",
+      "grade": "12",
       "schoolType": "MTAL",
       "year": "2026-2027",
       "revision": 1
     },
     {
-      "name": "MOTİF ÇİZİM TEKNİKLERİ 10",
+      "name": "MOTİF ÇİZİM TEKNİKLERİ 12",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf10/elsanat.rar",
       "units": [
@@ -935,27 +1111,31 @@
       ],
       "hash": "54d74527216b2702317d5c1925bd3be8e6fbf428d38a43bb232eb24ff77815d7",
       "formDate": "10.07.2025",
-      "grade": "10",
+      "grade": "12",
       "schoolType": "MTAL",
       "year": "2026-2027",
-      "revision": 1
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/MOTİF ÇİZİM TEKNİKLERİ 11-12 (El Sanatları Teknolojisi).pdf",
+      "bookDate": "14.09.2026"
     },
     {
-      "name": "NAKIŞ TASARIMLARI 10",
+      "name": "NAKIŞ TASARIMLARI 12",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf10/elsanat.rar",
       "units": [
         {
           "theme": "Geometrik Çizim Yapmak",
           "hours": "32",
-          "E": "Yazı ve rakam yazma – Kullanılan araç gereçler hazırlatılır\nYazı ve rakam yazma – Yazı ve çizgi çeşitleri tanıtılır\nYazı ve rakam yazma – İstenilen niteliğe ulaşıncaya kadar tekrar yaptırılmalıdır\nGeometrik şekiller çizme",
-          "D": "Eğik ve dik standart yazı yazar.\nEğik ve dik standart yazı yazar.\nEğik ve dik standart yazı yazar.\nGeometrik şekiller çizer."
+          "E": "1.1. Yazı ve Rakam Yazma – 1.1.1. Teknik Resimde Kullanılan Araç Gereç\n1.1. Yazı ve Rakam Yazma – 1.1.2. Teknik Resimde Kullanılan Kâğıt Ölçüleri\n1.1. Yazı ve Rakam Yazma – 1.1.3. Yazı\n1.1. Yazı ve Rakam Yazma – 1.1.4. Çizgi\n1.2. Geometrik Şekiller Çizme – 1.2.1. Doğrularla İlgili Geometrik Çizimler\n1.2. Geometrik Şekiller Çizme – 1.2.2. Açılarla İlgili Geometrik Çizimler\n1.2. Geometrik Şekiller Çizme – 1.2.3. Çokgenlerin Çizimi\n1.2. Geometrik Şekiller Çizme – 1.2.4. Çember ve Teğet Doğrularla İlgili Çizimler\n1.2. Geometrik Şekiller Çizme – 1.2.5. Oval ve Elips Çizimi\n1.2. Geometrik Şekiller Çizme – 1.2.6. Helis ve Spiral Çizimler\n1.2. Geometrik Şekiller Çizme – 1.2.7. Geometrik Çizimler ile Nakış Motifi Tasarımı",
+          "D": "Eğik ve dik standart yazı yazar.\nEğik ve dik standart yazı yazar.\nEğik ve dik standart yazı yazar.\nEğik ve dik standart yazı yazar.\nEğik ve dik standart yazı yazar.\nEğik ve dik standart yazı yazar.\nEğik ve dik standart yazı yazar.\nEğik ve dik standart yazı yazar.\nEğik ve dik standart yazı yazar.\nGeometrik şekiller çizer.\nGeometrik şekiller çizer.",
+          "weights": "5,2,5,4,10,4,4,4,7,2,2"
         },
         {
           "theme": "Desen Panosu Yapmak",
           "hours": "48",
-          "E": "Cansız etütlerle ilgili terimler açıklatılır\nDesen çiziminde kullanılan araç gereçler hazırlatılır\nRenkli etüt çalışmaları yaptırılır\nEski işlemelerden desen çizme\nİşleme tekniklerine göre desen çizme\nÜrüne uygun desen çizme – Nakışlı ürün çeşitleri sıralatılır\nÜrüne uygun desen çizme – Kalıp hazırlamanın önemi üzerinde durulmalıdır",
-          "D": "Cansız model etütlerinden desen çizer.\nCansız model etütlerinden desen çizer.\nCansız model etütlerinden desen çizer.\nEski işlemelerden desen çizer.\nİşleme tekniklerine göre desen çizer.\nÜrüne uygun desen çizer.\nÜrüne uygun desen çizer."
+          "E": "2.1. Cansız Model Etütlerinden Desen Çizme – 2.1.1. Cansız Etütlerle İlgili Terimler\n2.1. Cansız Model Etütlerinden Desen Çizme – 2.1.2. Cansız Etüt Çiziminde Kullanılan Araç Gereç\n2.1. Cansız Model Etütlerinden Desen Çizme – 2.1.3. Cansız Etüt Çalışması\n2.1.4. Renkli Etüt Çalışmaları / 2.2.1. Desen Tasarımında Faydalanılan Kaynaklar\n2.2. Eski İşlemelerden Desen Çizme – 2.2.2. Desen Tasarım Yöntemleri\n2.2. Eski İşlemelerden Desen Çizme – 2.2.3. Desende Motif Tasarımı\n2.2. Eski İşlemelerden Desen Çizme – 2.2.4. Motif Kaynakları\n2.2.5. İşlemelerden Desen Çizme / 2.3.1. Desen Araştırması\n2.3. İşleme Tekniklerine Göre Desen Çizme – 2.3.2. İşleme Tekniklerine Göre Desen Özellikleri\n2.4. Ürüne Uygun Desen Çizme – 2.4.1. Kalıp Hazırlama\n2.4. Ürüne Uygun Desen Çizme – 2.4.2. Form Çeşitlerine Uygun Kompozisyon Hazırlama\n2.4. Ürüne Uygun Desen Çizme – 2.4.3. İşleme Tasarımında Kompozisyon Hazırlama / 2.4.4. Desende Renklendirme ve Gölgelendirme",
+          "D": "Cansız model etütlerinden desen çizer.\nCansız model etütlerinden desen çizer.\nCansız model etütlerinden desen çizer.\nCansız model etütlerinden desen çizer.\nCansız model etütlerinden desen çizer.\nCansız model etütlerinden desen çizer.\nEski işlemelerden desen çizer.\nİşleme tekniklerine göre desen çizer.\nİşleme tekniklerine göre desen çizer.\nÜrüne uygun desen çizer.\nÜrüne uygun desen çizer.\nÜrüne uygun desen çizer.",
+          "weights": "5,5,5,5,21,8,14,7,11,3,4,4"
         },
         {
           "theme": "Desen Tasarımları Yapmak",
@@ -966,13 +1146,15 @@
       ],
       "hash": "11143d683246ade0c012e461e18ee3b8387196488dd4da25be0d6296dd8b9104",
       "formDate": "10.07.2025",
-      "grade": "10",
+      "grade": "12",
       "schoolType": "MTAL",
       "year": "2026-2027",
-      "revision": 1
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/NAKIŞ TASARIMLARI 11-12 (El Sanatları Teknolojisi).pdf",
+      "bookDate": "14.09.2026"
     },
     {
-      "name": "OYUNCAK ÜRETİMİ 10",
+      "name": "OYUNCAK ÜRETİMİ 12",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf10/elsanat.rar",
       "units": [
@@ -1009,68 +1191,77 @@
       ],
       "hash": "34db1b2399e52e071dbc2ad00de4ebb8d64c93c038f98c7b1b98bc78e0b00366",
       "formDate": "10.07.2025",
-      "grade": "10",
+      "grade": "12",
       "schoolType": "MTAL",
       "year": "2026-2027",
       "revision": 1
     },
     {
-      "name": "SANAYİ NAKIŞLARI 10",
+      "name": "SANAYİ NAKIŞLARI 12",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf10/elsanat.rar",
       "units": [
         {
           "theme": "Arma İşleme",
           "hours": "21",
-          "E": "Arma deseni çizme\nSanayi makinesinde arma işleme. – Makinenin üst ve alt bölümü işlemeye hazırlatılır – Tela makineye gerdirilir\nSanayi makinesinde arma işleme. – Zeminleri (kumaşlar) makineye gerdirilir – Sargı tekniği desen üzerinde uygulatılır\nArma ürününü standartlarına uygun olarak kullanıma hazırlama.",
-          "D": "Çeşitli tekniklerle arma deseni tasarlar.\nSanayi makinesinde arma işler.\nSanayi makinesinde arma işler.\nArma ürününü standartlarına uygun olarak kullanıma hazırlar."
+          "E": "1.1. Arma Deseni Çizme – 1.1.1. Armanın Uygulandığı Yerler\n1.1. Arma Deseni Çizme – 1.1.2. Armada Desen ve Renk Özelliği\n1.1. Arma Deseni Çizme – 1.1.3. Desen Tasarımında Faydalanılan Kaynaklar\n1.1. Arma Deseni Çizme – 1.1.4. Arma Deseninde Kompozisyon Özellikleri\n1.1. Arma Deseni Çizme – 1.1.5. Arma Yapımında Kullanılan Kumaşlar\n1.1. Arma Deseni Çizme – 1.1.6. Armada Kullanılan İşleme Teknikleri\n1.1. Arma Deseni Çizme – 1.1.7. Desen Çizim Programında İşleme Tekniklerini Uygulama\n1.3. Arma Ürününü Kullanıma Hazırlama – 1.3.1. Kalite Kontrol\n1.3. Arma Ürününü Kullanıma Hazırlama – 1.3.2. Ürünü Kullanıma Hazır Hâle Getirme",
+          "D": "Çeşitli tekniklerle arma deseni tasarlar.\nÇeşitli tekniklerle arma deseni tasarlar.\nÇeşitli tekniklerle arma deseni tasarlar.\nSanayi makinesinde arma işler.\nSanayi makinesinde arma işler.\nSanayi makinesinde arma işler.\nSanayi makinesinde arma işler.\nArma ürününü standartlarına uygun olarak kullanıma hazırlar.\nArma ürününü standartlarına uygun olarak kullanıma hazırlar.",
+          "weights": "1,1,1,2,2,1,21,21,21"
         },
         {
           "theme": "Deri Üzerine Nakış",
           "hours": "28",
-          "E": "Deri üzerine yapılacak ürünün desenini çizme.\nMakinede deseni işleme.\nDeri üzerine işlediği ürünü kullanıma hazırlama.",
-          "D": "Deri üzerine yapılacak ürünün ölçülerine göre desen tasarlar.\nYapılacak ürüne uygun deriyi ve ipliği seçerek makinede deseni işler.\nDeri üzerine standartlara uygun olarak işlediği ürünü kullanıma hazırlar."
+          "E": "6.1. Deri ile Yapılacak Ürünün Desenini Çizme – 6.1.1. Deri Üzerine Nakış İşlemenin Uygulandığı Yerler\n6.1. Deri ile Yapılacak Ürünün Desenini Çizme – 6.1.2. Deri Üzerine Nakış İşlemede Desen ve Renk Özelliği\n6.1. Deri ile Yapılacak Ürünün Desenini Çizme – 6.1.3. Desen Tasarımında Faydalanılan Kaynaklar\n6.1. Deri ile Yapılacak Ürünün Desenini Çizme – 6.1.4. Deri Üzerine İşlenen Nakış Deseninde Kompozisyon Özellikleri\n6.1. Deri ile Yapılacak Ürünün Desenini Çizme – 6.1.5. Nakış işlemede Kullanılan Deriler\n6.1. Deri ile Yapılacak Ürünün Desenini Çizme – 6.1.6. Deri Üzerine Nakışta Kullanılan İğne Teknikleri\n6.1. Deri ile Yapılacak Ürünün Desenini Çizme – 6.1.7. Desen Çizim Programında İşleme Tekniklerini Uygulama\n6.3. Deri Üzerine İşlenen Ürünü Kullanıma Hazırlama – 6.3.1. Kalite Kontrol\n6.3. Deri Üzerine İşlenen Ürünü Kullanıma Hazırlama – 6.3.2. Ürünü Kullanıma Hazır Hâle Getirme",
+          "D": "Deri üzerine yapılacak ürünün ölçülerine göre desen tasarlar.\nDeri üzerine yapılacak ürünün ölçülerine göre desen tasarlar.\nDeri üzerine yapılacak ürünün ölçülerine göre desen tasarlar.\nYapılacak ürüne uygun deriyi ve ipliği seçerek makinede deseni işler.\nYapılacak ürüne uygun deriyi ve ipliği seçerek makinede deseni işler.\nYapılacak ürüne uygun deriyi ve ipliği seçerek makinede deseni işler.\nDeri üzerine standartlara uygun olarak işlediği ürünü kullanıma hazırlar.\nDeri üzerine standartlara uygun olarak işlediği ürünü kullanıma hazırlar.\nDeri üzerine standartlara uygun olarak işlediği ürünü kullanıma hazırlar.",
+          "weights": "2,1,1,3,3,1,14,14,14"
         },
         {
           "theme": "Nakışta Giyim Süsleme",
           "hours": "35",
-          "E": "Giyim süslemelerine uygun deseni çizme.\nSanayi makinesinde giyim süslemesinde kullanılan kumaş ve iplikler\nMakine işlemeye hazırlatılır\nBilgisayara yüklenen desen işletilir\nGiyim süslemelerinde işlediği ürünü kullanıma hazırlama.",
-          "D": "Giyim süslemelerinde yapılacak ürünün ölçülerine göre desen tasarlar.\nSanayi makinesinde giysiye uygun hazırlanan deseni işler.\nSanayi makinesinde giysiye uygun hazırlanan deseni işler.\nSanayi makinesinde giysiye uygun hazırlanan deseni işler.\nGiyim süslemelerinde standartlara uygun olarak işlediği ürünü kullanıma hazırlar."
+          "E": "7.1. Giyim Süslemelerine Uygun Desen Çizme – 7.1.1. Giyim Süsleme Çeşitleri\n7.1. Giyim Süslemelerine Uygun Desen Çizme – 7.1.2. Giyimde Tamamlayıcı Aksesuarları Süsleme\n7.1. Giyim Süslemelerine Uygun Desen Çizme – 7.1.3. Giyim Süslemede Desen ve Renk Özelliği\n7.1. Giyim Süslemelerine Uygun Desen Çizme – 7.1.4. Desen Tasarımında Faydalanılan Kaynaklar\n7.1. Giyim Süslemelerine Uygun Desen Çizme – 7.1.5. Giyim Süsleme Deseninde Kompozisyon Özellikleri\n7.1. Giyim Süslemelerine Uygun Desen Çizme – 7.1.6. Giyim Üretiminde Kullanılan Kumaşlar\n7.1. Giyim Süslemelerine Uygun Desen Çizme – 7.1.7. Giyim Süslemelerinde Kullanılan İşleme Teknikleri\n7.1. Giyim Süslemelerine Uygun Desen Çizme – 7.1.8. Desen Çizim Programında İşleme Tekniklerini Uygulama\n7.3. Sanayi Makinesinde İşlenen Giysi Kumaşını Kullanıma Hazırlama – 7.3.1. Kalite Kontrol\n7.3. Sanayi Makinesinde İşlenen Giysi Kumaşını Kullanıma Hazırlama – 7.3.2. Ürünü Kullanıma Hazır Hâle Getirme",
+          "D": "Giyim süslemelerinde yapılacak ürünün ölçülerine göre desen tasarlar.\nGiyim süslemelerinde yapılacak ürünün ölçülerine göre desen tasarlar.\nSanayi makinesinde giysiye uygun hazırlanan deseni işler.\nSanayi makinesinde giysiye uygun hazırlanan deseni işler.\nSanayi makinesinde giysiye uygun hazırlanan deseni işler.\nSanayi makinesinde giysiye uygun hazırlanan deseni işler.\nSanayi makinesinde giysiye uygun hazırlanan deseni işler.\nSanayi makinesinde giysiye uygun hazırlanan deseni işler.\nGiyim süslemelerinde standartlara uygun olarak işlediği ürünü kullanıma hazırlar.\nGiyim süslemelerinde standartlara uygun olarak işlediği ürünü kullanıma hazırlar.",
+          "weights": "1,1,1,1,3,2,2,11,11,11"
         },
         {
           "theme": "Sanayi Makinesinde Kanava",
           "hours": "42",
-          "E": "Kanava tekniğine uygun deseni çizme.\nSanayi makinesinde kanava.\nSanayi makinesinde kanava tekniğinde işlediği ürünü kullanıma hazırlama.",
-          "D": "Kanava tekniğinde yapılacak ürünün ölçülerine göre desen tasarlar.\nSanayi makinesinde kanava desenini işler."
+          "E": "2.1. Kanava Tekniğine Uygun Deseni Çizme – 2.1.1. Kanava Tekniğinin Uygulandığı Yerler\n2.1. Kanava Tekniğine Uygun Deseni Çizme – 2.1.2. Kanava Tekniğinde Desen ve Renk Özelliği\n2.1. Kanava Tekniğine Uygun Deseni Çizme – 2.1.3. Desen Tasarımında Faydalanılan Kaynaklar\n2.1. Kanava Tekniğine Uygun Deseni Çizme – 2.1.4. Kanava Tekniği Deseninde Kompozisyon Özellikleri\n2.1. Kanava Tekniğine Uygun Deseni Çizme – 2.1.5. Kanava Tekniğinde Kullanılan Kumaşlar\n2.1. Kanava Tekniğine Uygun Deseni Çizme – 2.1.6. Kanava İşinde Kullanılan İşleme Teknikleri\n2.1. Kanava Tekniğine Uygun Deseni Çizme – 2.1.7. Desen Çizim Programında İşleme Tekniklerini Uygulama\n2.3. Kanava Tekniği ile İşlenen Ürünü Kullanıma Hazırlama – 2.3.1. Kalite Kontrol\n2.3. Kanava Tekniği ile İşlenen Ürünü Kullanıma Hazırlama – 2.3.2. Ürünü Kullanıma Hazır Hâle Getirme",
+          "D": "Kanava tekniğinde yapılacak ürünün ölçülerine göre desen tasarlar.\nKanava tekniğinde yapılacak ürünün ölçülerine göre desen tasarlar.\nKanava tekniğinde yapılacak ürünün ölçülerine göre desen tasarlar.\nKanava tekniğinde yapılacak ürünün ölçülerine göre desen tasarlar.\nKanava tekniğinde yapılacak ürünün ölçülerine göre desen tasarlar.\nSanayi makinesinde kanava desenini işler.\nSanayi makinesinde kanava desenini işler.\nSanayi makinesinde kanava desenini işler.\nSanayi makinesinde kanava desenini işler.",
+          "weights": "2,1,1,3,3,1,13,13,13"
         },
         {
           "theme": "Sanayi Makinesinde Hesap İşi",
           "hours": "42",
-          "E": "Hesap işine uygun desen ve malzeme hazırlama.\nBilgisayarda hesap işi deseni hazırlama (punchlama).\nSanayi makinesinde hesap işi. – Sanayi makinesinde hesap işi tekniğinde kullanılan kumaş ve iplikler\nSanayi makinesinde hesap işi. – Makine işlemeye hazırlatılır\nSanayi makinesinde hesap işi. – Bilgisayara yüklenen hesap işi deseni işletilir\nSanayi makinesinde hesap işinde kullanılan yardımcı iğneler.\nSanayi makinesinde yapılan Hesap işini kullanıma hazırlama.",
-          "D": "Sanayi makinesinde hesap işi tekniğinde yapılacak ürünün ölçülerine göre desen tasarlar.\nHesap işi tekniğinde çizilmiş deseni bilgisayarda kullanılan desen çizme programında hazırlayarak makineye yükler.\nSanayi makinesinde Hesap işi desenini işler.\nSanayi makinesinde Hesap işi desenini işler.\nSanayi makinesinde Hesap işi desenini işler.\nSanayi makinesinde hesap işinde kullanılan yardımcı iğne tekniklerini desen üzerinde uygular.\nSanayi makinesinde hesap işi tekniğinde standartlara uygun olarak işlediği ürünü kullanıma hazırlar."
+          "E": "3.1. Hesap İşi Tekniğine Uygun Desen Çizme – 3.1.1. Hesap İşi Tekniğinin Uygulandığı Yerler\n3.1. Hesap İşi Tekniğine Uygun Desen Çizme – 3.1.2. Hesap İşi Tekniğinde Desen ve Renk Özelliği\n3.1. Hesap İşi Tekniğine Uygun Desen Çizme – 3.1.3. Desen Tasarımında Faydalanılan Kaynaklar\n3.1. Hesap İşi Tekniğine Uygun Desen Çizme – 3.1.4. Hesap İşi Tekniği Deseninde Kompozisyon Özellikleri\n3.1. Hesap İşi Tekniğine Uygun Desen Çizme – 3.1.5. Hesap İşi Tekniğinde Kullanılan Kumaşlar\n3.1. Hesap İşi Tekniğine Uygun Desen Çizme – 3.1.6. Hesap İşi Tekniğinde Kullanılan İşleme Teknikleri\n3.1. Hesap İşi Tekniğine Uygun Desen Çizme – 3.1.7. Desen Çizme Programında İşleme Tekniklerini Uygulama\n3.3. Hesap İşi Tekniği ile İşlenen Ürünü Kullanıma Hazırlama – 3.3.1. Kalite Kontrol\n3.3. Hesap İşi Tekniği ile İşlenen Ürünü Kullanıma Hazırlama – 3.3.2. Ürünü Kullanıma Hazır Hâle Getirme\n3.3. Hesap İşi Tekniği ile İşlenen Ürünü Kullanıma Hazırlama – 3.3.3. Hesap İşinde Kullanılan Yardımcı İğne Teknikleri",
+          "D": "Sanayi makinesinde hesap işi tekniğinde yapılacak ürünün ölçülerine göre desen tasarlar.\nSanayi makinesinde hesap işi tekniğinde yapılacak ürünün ölçülerine göre desen tasarlar.\nHesap işi tekniğinde çizilmiş deseni bilgisayarda kullanılan desen çizme programında hazırlayarak makineye yükler.\nSanayi makinesinde Hesap işi desenini işler.\nSanayi makinesinde Hesap işi desenini işler.\nSanayi makinesinde Hesap işi desenini işler.\nSanayi makinesinde Hesap işi desenini işler.\nSanayi makinesinde Hesap işi desenini işler.\nSanayi makinesinde hesap işinde kullanılan yardımcı iğne tekniklerini desen üzerinde uygular.\nSanayi makinesinde hesap işi tekniğinde standartlara uygun olarak işlediği ürünü kullanıma hazırlar.",
+          "weights": "1,2,2,4,4,4,20,20,1,1"
         },
         {
           "theme": "Sanayi Makinesinde Türk İşi",
           "hours": "42",
-          "E": "Türk işine uygun desen ve malzeme hazırlama.\nBilgisayarda Türk işi deseni hazırlama(punchlama).\nSanayi makinesinde Türk işi. – Sanayi makinesinde Türk işi tekniğinde kullanılan kumaş ve iplikler\nSanayi makinesinde Türk işi. – Makine işlemeye hazırlatılır\nSanayi makinesinde Türk işi. – Bilgisayara yüklenen Türk işi deseni işletilir\nSanayi makinesinde Türk işinde kullanılan yardımcı iğneler.\nSanayi makinesinde yapılan Türk işini kullanıma hazırlama.",
-          "D": "Sanayi makinesinde Türk işi tekniğinde yapılacak ürünün ölçülerine göre desen tasarlar.\nTürk işi tekniğinde çizilmiş deseni bilgisayarda kullanılan desen çizme programında hazırlayarak kaydeder.\nSanayi makinesinde Türk işi desenini işler.\nSanayi makinesinde Türk işi desenini işler.\nSanayi makinesinde Türk işi desenini işler.\nSanayi makinesinde Türk işinde kullanılan yardımcı iğne tekniklerini desen üzerinde uygular.\nSanayi makinesinde Türk işi tekniğinde standartlara uygun olarak işlediği ürünü kullanıma hazırlar. ."
+          "E": "4.1. Türk İşi Tekniğine Uygun Desen Çizme – 4.1.1. Türk İşi Tekniğinin Uygulandığı Yerler\n4.1. Türk İşi Tekniğine Uygun Desen Çizme – 4.1.2. Türk İşi Tekniğinde Desen ve Renk Özelliği\n4.1. Türk İşi Tekniğine Uygun Desen Çizme – 4.1.3. Desen Tasarımında Faydalanılan Kaynaklar\n4.1. Türk İşi Tekniğine Uygun Desen Çizme – 4.1.4. Türk İşi Tekniği Deseninde Kompozisyon Özellikleri\n4.1. Türk İşi Tekniğine Uygun Desen Çizme – 4.1.5. Türk İşi Tekniğinde Kullanılan Kumaşlar\n4.1. Türk İşi Tekniğine Uygun Desen Çizme – 4.1.6. Türk işi Tekniğinde Kullanılan İşleme Teknikleri\n4.1. Türk İşi Tekniğine Uygun Desen Çizme – 4.1.7. Desen Çizme Programında İşleme Tekniklerini Uygulama\n4.3. Türk İşi Tekniği ile İşlenen Ürünü Kullanıma Hazırlama – 4.3.1. Kalite Kontrol\n4.3. Türk İşi Tekniği ile İşlenen Ürünü Kullanıma Hazırlama – 4.3.2. Ürünü Kullanıma Hazır Hâle Getirme\n4.3. Türk İşi Tekniği ile İşlenen Ürünü Kullanıma Hazırlama – 4.3.3. Türk İşinde Kullanılan Yardımcı Süsleme Teknikleri",
+          "D": "Sanayi makinesinde Türk işi tekniğinde yapılacak ürünün ölçülerine göre desen tasarlar.\nSanayi makinesinde Türk işi tekniğinde yapılacak ürünün ölçülerine göre desen tasarlar.\nTürk işi tekniğinde çizilmiş deseni bilgisayarda kullanılan desen çizme programında hazırlayarak kaydeder.\nSanayi makinesinde Türk işi desenini işler.\nSanayi makinesinde Türk işi desenini işler.\nSanayi makinesinde Türk işi desenini işler.\nSanayi makinesinde Türk işi desenini işler.\nSanayi makinesinde Türk işi desenini işler.\nSanayi makinesinde Türk işinde kullanılan yardımcı iğne tekniklerini desen üzerinde uygular.\nSanayi makinesinde Türk işi tekniğinde standartlara uygun olarak işlediği ürünü kullanıma hazırlar. .",
+          "weights": "2,2,1,6,6,1,23,23,23,23"
         },
         {
           "theme": "Sanayi Makinesinde Maraş İşi",
           "hours": "42",
-          "E": "Maraş işine uygun desen ve malzeme hazırlama.\nBilgisayarda Maraş işi deseni hazırlama (punchlama).\nSanayi makinesinde Maraş işi.\nSanayi makinesinde Maraş işinde kullanılan yardımcı iğneler.\nSanayi makinesinde Maraş işi tekniğiyle işlenmiş ürünü kullanıma",
-          "D": "Sanayi makinesinde Maraş işi tekniğinde yapılacak ürünün ölçülerine göre desen tasarlar.\nSanayi makinesinde Maraş işi tekniğinde çizilmiş deseni bilgisayarda kullanılan desen çizme programında hazırlayıp kaydeder.\nSanayi makinesinde Maraş işi desenini işler.\nSanayi makinesinde Maraş işinde kullanılan yardımcı iğne tekniklerini desen üzerinde uygular."
+          "E": "5.1. Maraş İşi Tekniğine Uygun Desen Çizme – 5.1.1. Maraş İşi Tekniğinin Uygulandığı Yerler\n5.1. Maraş İşi Tekniğine Uygun Desen Çizme – 5.1.2. Maraş İşi Tekniğinde Desen ve Renk Özelliği\n5.1. Maraş İşi Tekniğine Uygun Desen Çizme – 5.1.3. Desen Tasarımında Faydalanılan Kaynaklar\n5.1. Maraş İşi Tekniğine Uygun Desen Çizme – 5.1.4. Maraş İşi Deseninde Kompozisyon Özellikleri\n5.1. Maraş İşi Tekniğine Uygun Desen Çizme – 5.1.5. Maraş İşi Tekniğinde Kullanılan Malzemeler\n5.1. Maraş İşi Tekniğine Uygun Desen Çizme – 5.1.6. Bilgisayarda Desen Programında Maraş İşi Deseni Hazırlama\n5.3. Maraş İşi Tekniği ile İşlenen Ürünü Kullanıma Hazırlama – 5.3.1. Kalite Kontrol\n5.3. Maraş İşi Tekniği ile İşlenen Ürünü Kullanıma Hazırlama – 5.3.2. Ürünü Kullanıma Hazır Hâle Getirme\n5.3. Maraş İşi Tekniği ile İşlenen Ürünü Kullanıma Hazırlama – 5.3.3. Maraş İşinde Yardımcı Süsleme Teknikleri",
+          "D": "Sanayi makinesinde Maraş işi tekniğinde yapılacak ürünün ölçülerine göre desen tasarlar.\nSanayi makinesinde Maraş işi tekniğinde yapılacak ürünün ölçülerine göre desen tasarlar.\nSanayi makinesinde Maraş işi tekniğinde yapılacak ürünün ölçülerine göre desen tasarlar.\nSanayi makinesinde Maraş işi tekniğinde çizilmiş deseni bilgisayarda kullanılan desen çizme programında hazırlayıp kaydeder.\nSanayi makinesinde Maraş işi tekniğinde çizilmiş deseni bilgisayarda kullanılan desen çizme programında hazırlayıp kaydeder.\nSanayi makinesinde Maraş işi desenini işler.\nSanayi makinesinde Maraş işi desenini işler.\nSanayi makinesinde Maraş işinde kullanılan yardımcı iğne tekniklerini desen üzerinde uygular.\nSanayi makinesinde Maraş işinde kullanılan yardımcı iğne tekniklerini desen üzerinde uygular.",
+          "weights": "1,2,2,3,2,24,24,24,24"
         }
       ],
       "hash": "cc599a55f2b295a5e1589327d7c29fff55ce4f3be4a93051fc6c23a006b63832",
       "formDate": "10.07.2025",
-      "grade": "10",
+      "grade": "12",
       "schoolType": "MTAL",
       "year": "2026-2027",
-      "revision": 1
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/SANAYİ NAKIŞLARI 11-12 (El Sanatları Teknolojisi).pdf",
+      "bookDate": "14.09.2026"
     },
     {
-      "name": "TAMAMLAYICI AKSESUARLAR 10",
+      "name": "TAMAMLAYICI AKSESUARLAR 12",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf10/elsanat.rar",
       "units": [
@@ -1101,27 +1292,28 @@
       ],
       "hash": "fa43e486e541e0bbb4cbbc9c4e42dfe54d7beb430e8b32546c3063b256b72c3f",
       "formDate": "10.07.2025",
-      "grade": "10",
+      "grade": "12",
       "schoolType": "MTAL",
       "year": "2026-2027",
       "revision": 1
     },
     {
-      "name": "YAPMA BEBEK TEKNİKLERİ 10",
+      "name": "YAPMA BEBEK TEKNİKLERİ 12",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf10/elsanat.rar",
       "units": [
         {
           "theme": "Tel Bebek",
           "hours": "20",
-          "E": "Seramik hamuru hazırlama – Seramik hamuru hazırlama\nSeramik hamuru hazırlama – Hamur bebek yapımında kullanılan araç ve gereçleri hazırlatır\nHamuru kulak memesi yumuşaklığında yoğurtulur – Hamuru naylon bir torbada buzdolabında bekletilir\nHamur bebek çalışma – Hamur bebek yapım aşamalarını – Hamur bebeğin vücudunu ve başını yaptırılır\nHamur bebek çalışma – Hamur bebeğin yüzünü ve saçını yaptırılır, Hamur bebeği giydirilir\nHamur bebek çalışma – Hamur bebek süslenir – Hamur bebeği boyayarak vernikleme işlemi yaptırılır",
-          "D": "Hamur bebek yapımı için uygun kıvamda seramik hamuru hazırlar.\nHamur bebek yapımı için uygun kıvamda seramik hamuru hazırlar.\nHamur bebek yapımı için uygun kıvamda seramik hamuru hazırlar.\nUygun kıvamdaki seramik hamuruyla bebeğin vücut parçalarını ve süslemesini yapar.\nUygun kıvamdaki seramik hamuruyla bebeğin vücut parçalarını ve süslemesini yapar.\nUygun kıvamdaki seramik hamuruyla bebeğin vücut parçalarını ve süslemesini yapar."
+          "E": "1.1.1. Tel Bebek Baş Hazırlama Teknikleri / 1.2.1. Tel Bebek İskelet Yapımı\n1.2. Tel Bebek Yapımı – 1.2.2. Tel Bebek Baş Yapımı / 1.2.5. Tel Bebek Saç Yapımı\n1.2.6. Tel Bebek Çorap ve Ayakkabı Yapımı / 1.3.3. Tel Bebek Giysi Modeli Yapımı ve Tel Bebeği Giydirme\n2.1.1. Seramik Hamuru Yapım Aşamaları / 2.2.2. Hamur Bebek Vücut ve Baş Yapımı\n2.2. Hamur Bebek Yapımı – 2.2.3. Hamur Bebeği Giydirme / 2.2.6. Hamur Bebeği Boyama ve Vernikleme\n3.1.1. Taş Bebek Model Seçimi / 3.2.1. Taş Bebek Yapımında Kullanılacak Taşları Hazırlama\n3.2.2. Taş Bebek Seramik Hamuru Yapımı / 3.3.3. Taş Bebeği Vernikleme\n4.1. Kitre Bebek Hazırlığı Yapma – 4.1.1. Kitre Bebek Yapımında İnsan Anatomisi / 4.1.4. Kitre Bebeğin İskeletini Hazırlama\n4.1.5. Kitre Bebek Beden Kalıbı Hazırlama / 4.2.1. Kitre Bebek Baş Yapımında Kullanılan Araç Gereç\n4.2.2. Kitre Bebek Baş Yapımı / 4.3.1. Kitre Bebeğin Omuz ve Göğüs Yapımında Kullanılan Araç Gereç\n4.3.2. Kitre Bebek Omuz ve Göğüs Yapımı / 4.5.1. Kitre Bebek Astar ve Ten Boyası Hazırlama\n4.5.2. Kitre Bebek Modeline Uygun Makyaj Yapımı / 4.6.3. Kitre Bebek Modeline Uygun Saç Hazırlama",
+          "D": "Hamur bebek yapımı için uygun kıvamda seramik hamuru hazırlar.\nHamur bebek yapımı için uygun kıvamda seramik hamuru hazırlar.\nHamur bebek yapımı için uygun kıvamda seramik hamuru hazırlar.\nHamur bebek yapımı için uygun kıvamda seramik hamuru hazırlar.\nHamur bebek yapımı için uygun kıvamda seramik hamuru hazırlar.\nHamur bebek yapımı için uygun kıvamda seramik hamuru hazırlar.\nUygun kıvamdaki seramik hamuruyla bebeğin vücut parçalarını ve süslemesini yapar.\nUygun kıvamdaki seramik hamuruyla bebeğin vücut parçalarını ve süslemesini yapar.\nUygun kıvamdaki seramik hamuruyla bebeğin vücut parçalarını ve süslemesini yapar.\nUygun kıvamdaki seramik hamuruyla bebeğin vücut parçalarını ve süslemesini yapar.\nUygun kıvamdaki seramik hamuruyla bebeğin vücut parçalarını ve süslemesini yapar.\nUygun kıvamdaki seramik hamuruyla bebeğin vücut parçalarını ve süslemesini yapar.",
+          "weights": "7,6,24,4,18,8,25,7,11,9,14,14"
         },
         {
           "theme": "Hamur Bebek",
           "hours": "20",
-          "E": "Taş bebek hazırlığı yapma\nTaş bebek çalışma\nTaş bebekleri boyama",
-          "D": "Bebek başı için seramik hamuru ve modele uygun boyuttaki taşlarla taş bebek taslağı hazırlar.\nBirbirleriyle orantılı ve uyumlu taşlarla taş bebeğin vücut parçalarını hazırlar."
+          "E": "5.2. Kitre Bebek Giysi Kalıbını Kumaşa Uygulama – 5.2.1. Kitre Bebek Giysisinin Modeline ve Yöresine Uygun Kumaş Seçimi\n5.3. Kitre Bebek Giysisi Dikme – 5.3.1. Kitre Bebek Giysisini Elde Dikme İşlemi / 5.3.2. Kitre Bebek Giysisini Makinede Dikme İşlemi\n5.5. Kitre Bebek Süslemeleri Yapma – 5.5.1. Makine Nakışlarıyla Süsleme Yapımı / 5.5.3. Boyama Yöntemleriyle Süsleme Yapımı\n6.1. Dolgu Oyuncak Bebek Kalıbı Hazırlama – 6.1.1. Çocuğun Yaşına ve Cinsiyetine Göre Dolgu Oyuncak\n6.1.3. Seçilen Modele Uygun Dolgu Oyuncak Bebek Kalıbı Çıkarma / 6.2.1. Dolgu Oyuncak Bebeğin Yapım Aşamaları\n6.2. Dolgu Oyuncak Bebek Yapımı – 6.2.2. Dolgu Malzemeleri / 6.2.4. Dolgu Oyuncak Bebeği Doldurma\n6.2.5. Dolgu Oyuncak Bebeği Süsleme / 7.1.1. Soğanlı Bebek Yapım Aşamaları\n7.1.2. Soğanlı Bebek Yapımında Kullanılan Araç Gereç / 7.2.1. Damal Bebek Giysisi\n7.2. Damal Bebek – 7.2.2. Damal Bebek Yapım Aşamaları / 7.2.4. Damal Bebek Giysi Kalıbı Hazırlama\n7.2. Damal Bebek – 7.2.5. Yöresel Özelliklere Uygun Damal Bebek Giysisi Dikme / 7.2.6. Damal Bebek Tor Yapımı\n7.2. Damal Bebek – 7.2.7. Damal Bebek Başlığını Yöresel Özelliklere Uygun Yapma / 7.2.8. Damal Bebeği Sıralamaya Uygun Giydirme\n7.3. Fadime Bebek – 7.3.1. Fadime Bebek Giysisinde Kullanılan Araç Gereç / 7.3.3. Fadime Bebek Yapım Aşamaları",
+          "D": "Bebek başı için seramik hamuru ve modele uygun boyuttaki taşlarla taş bebek taslağı hazırlar.\nBebek başı için seramik hamuru ve modele uygun boyuttaki taşlarla taş bebek taslağı hazırlar.\nBebek başı için seramik hamuru ve modele uygun boyuttaki taşlarla taş bebek taslağı hazırlar.\nBebek başı için seramik hamuru ve modele uygun boyuttaki taşlarla taş bebek taslağı hazırlar.\nBebek başı için seramik hamuru ve modele uygun boyuttaki taşlarla taş bebek taslağı hazırlar.\nBebek başı için seramik hamuru ve modele uygun boyuttaki taşlarla taş bebek taslağı hazırlar.\nBirbirleriyle orantılı ve uyumlu taşlarla taş bebeğin vücut parçalarını hazırlar.\nBirbirleriyle orantılı ve uyumlu taşlarla taş bebeğin vücut parçalarını hazırlar.\nBirbirleriyle orantılı ve uyumlu taşlarla taş bebeğin vücut parçalarını hazırlar.\nBirbirleriyle orantılı ve uyumlu taşlarla taş bebeğin vücut parçalarını hazırlar.\nBirbirleriyle orantılı ve uyumlu taşlarla taş bebeğin vücut parçalarını hazırlar.\nBirbirleriyle orantılı ve uyumlu taşlarla taş bebeğin vücut parçalarını hazırlar."
         },
         {
           "theme": "Taş Bebek",
@@ -1156,13 +1348,15 @@
       ],
       "hash": "0c6053d0c62e54493b978ed04ef5b3136f67067dda4ecda270218cc81a91acc2",
       "formDate": "10.07.2025",
-      "grade": "10",
+      "grade": "12",
       "schoolType": "MTAL",
       "year": "2026-2027",
-      "revision": 1
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/YAPMA BEBEK TEKNİKLERİ 11-12 (El Sanatları Teknolojisi).pdf",
+      "bookDate": "14.09.2026"
     },
     {
-      "name": "YAPMA ÇİÇEK TEKNİKLERİ 10",
+      "name": "YAPMA ÇİÇEK TEKNİKLERİ 12",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf10/elsanat.rar",
       "units": [
@@ -1217,13 +1411,13 @@
       ],
       "hash": "61501da40a81541d0dafb937928a0dfbe468f39441a5449bb6779e33f531431b",
       "formDate": "10.07.2025",
-      "grade": "10",
+      "grade": "12",
       "schoolType": "MTAL",
       "year": "2026-2027",
       "revision": 1
     },
     {
-      "name": "YORGAN ÜRETİMİ ATÖLYESİ 10",
+      "name": "YORGAN ÜRETİMİ ATÖLYESİ 12",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf10/elsanat.rar",
       "units": [
@@ -1254,13 +1448,13 @@
       ],
       "hash": "2d9f07cca2be46784ee9cbdb9b12e00de1305d2fde038d3054ed3f2100d41011",
       "formDate": "10.07.2025",
-      "grade": "10",
+      "grade": "12",
       "schoolType": "MTAL",
       "year": "2026-2027",
       "revision": 1
     },
     {
-      "name": "YÖRESEL EL SANATLARI 10",
+      "name": "YÖRESEL EL SANATLARI 12",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf10/elsanat.rar",
       "units": [
@@ -1297,35 +1491,39 @@
       ],
       "hash": "41514cd5d4d7a47ce7fdf016989d416c80007785956d938654579665d41c711d",
       "formDate": "10.07.2025",
-      "grade": "10",
+      "grade": "12",
       "schoolType": "MTAL",
       "year": "2026-2027",
       "revision": 1
     },
     {
-      "name": "ÇARPANA DOKUMA 10",
+      "name": "ÇARPANA DOKUMA 12",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf10/elsanat.rar",
       "units": [
         {
           "theme": "Çarpana dokuma da desen",
           "hours": "21",
-          "E": "Çarpana desen kartları hazırlama\nÇarpana dokuma kartlarına, desene uygun iplerin geçirilmesi\nÇarpana dokuması ile dekoratif ürün oluşturma\nÇarpana dokuma ile giyim aksesuarları hazırlama",
-          "D": "Ürünün boyutları ve kullanılacağı yere göre çarpana desen kartı hazırlar.\nAtkı ve çözgü iplerini çarpana kartlarına geçirerek dokuma yapar.\nÇarpana dokuma ile dekoratif ürünler hazırlar.\nÇarpana dokuma ile giyim aksesuarları hazırlar."
+          "E": "1.1. Çarpana Dokuma Tekniğine Uygun Desen Çizimi ve Renklendirme – 1.1.1. Çarpana Dokumanın Kullanım Alanları\n1.1. Çarpana Dokuma Tekniğine Uygun Desen Çizimi ve Renklendirme – 1.1.2. Çarpana Dokumada Kullanılan Araç Gereç\n1.1. Çarpana Dokuma Tekniğine Uygun Desen Çizimi ve Renklendirme – 1.1.3. Desen Hazırlama\n1.1. Çarpana Dokuma Tekniğine Uygun Desen Çizimi ve Renklendirme – 1.1.4. Dokumalarda Kullanılan Motiflerin Anlamları\n1.1. Çarpana Dokuma Tekniğine Uygun Desen Çizimi ve Renklendirme – 1.1.5. Çarpana Dokuma Tekniğinde Desen Çeşitleri\n1.1. Çarpana Dokuma Tekniğine Uygun Desen Çizimi ve Renklendirme – 1.1.6. Renk Dağılım Tablosunun Hazırlanması\n1.1. Çarpana Dokuma Tekniğine Uygun Desen Çizimi ve Renklendirme – 1.1.7. Kareli Kâğıda Desen Hazırlama ve Renklendirme\n1.2. Çarpana Kartlarını Desene Uygun Hazırlama – 1.2.1. Çarpana Desen Kartları Hazırlama",
+          "D": "Ürünün boyutları ve kullanılacağı yere göre çarpana desen kartı hazırlar.\nÜrünün boyutları ve kullanılacağı yere göre çarpana desen kartı hazırlar.\nAtkı ve çözgü iplerini çarpana kartlarına geçirerek dokuma yapar.\nAtkı ve çözgü iplerini çarpana kartlarına geçirerek dokuma yapar.\nÇarpana dokuma ile dekoratif ürünler hazırlar.\nÇarpana dokuma ile dekoratif ürünler hazırlar.\nÇarpana dokuma ile giyim aksesuarları hazırlar.\nÇarpana dokuma ile giyim aksesuarları hazırlar.",
+          "weights": "9,1,1,2,2,1,3,3"
         },
         {
           "theme": "Çarpana dokuma",
           "hours": "87",
-          "E": "Çarpana dokuma",
-          "D": "Çarpana dokuma"
+          "E": "2.1. Çarpana Desen Kartları Hazırlama – 2.1.1. Çözgü İpliklerinin Çarpana Dokuma Kartlarına Geçiriliş (Sıralama) Sistemleri\n2.1. Çarpana Desen Kartları Hazırlama – 2.1.2. Çözgü İplerini Düğümleme\n2.2. Çarpana Dokuma Kartlarına, Desene Uygun İplerin Geçirilmesi – 2.2.1. Çarpana Dokumada Kullanılan İplik Çeşitleri\n2.2. Çarpana Dokuma Kartlarına, Desene Uygun İplerin Geçirilmesi – 2.2.2. İplik Boyu Hazırlama\n2.2. Çarpana Dokuma Kartlarına, Desene Uygun İplerin Geçirilmesi – 2.2.3. Atkı İpi Hazırlama Teknikleri\n2.2. Çarpana Dokuma Kartlarına, Desene Uygun İplerin Geçirilmesi – 2.2.4. Çarpana Dokuma Tekniği\n2.2. Çarpana Dokuma Kartlarına, Desene Uygun İplerin Geçirilmesi – 2.2.5. Dokuma Bitim İşlemleri\n2.3. Çarpana Dokuma ile Dekoratif Ürün Oluşturma – 2.3.1. Çarpana Dokumayı Dekoratif Ürünle Birleştirme\n2.4. Çarpana Dokuma ile Giyim Aksesuarları Hazırlama – 2.4.1. Çarpana Dokumayı Giyim Aksesuarıyla Birleştirme",
+          "D": "Çarpana dokuma\nÇarpana dokuma\nÇarpana dokuma\nÇarpana dokuma\nÇarpana dokuma\nÇarpana dokuma\nÇarpana dokuma\nÇarpana dokuma\nÇarpana dokuma",
+          "weights": "6,1,1,1,1,6,8,13,13"
         }
       ],
       "hash": "b50abe5131ad79147df35149a414f7cec11328a3c51f71ee9778843550ce0eb9",
       "formDate": "10.07.2025",
-      "grade": "10",
+      "grade": "12",
       "schoolType": "MTAL",
       "year": "2026-2027",
-      "revision": 1
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/ÇARPANA DOKUMA 11-12 (El Sanatları Teknolojisi).pdf",
+      "bookDate": "14.09.2026"
     }
   ]
 }

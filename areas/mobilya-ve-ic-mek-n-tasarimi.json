@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 2,
+  "version": 3,
   "area": "Mobilya ve İç Mekân Tasarımı",
   "courses": [
     {
@@ -22,7 +22,7 @@
           "theme": "İki Boyutta Çizim",
           "hours": "36",
           "D": "İki boyutta çizim yapabilme\nİki boyutta çizim yapabilme\nİki boyutta çizim yapabilme\nİki boyutta çizim yapabilme\nİki boyutta çizim yapabilme\nİki boyutta çizim yapabilme\nİki boyutta çizim yapabilme\nİki boyutta çizim yapabilme\nİki boyutta çizim yapabilme\nİki boyutta çizim yapabilme",
-          "E": "İki Boyutlu Çizimde Katman – Katman Oluşturma ve Düzenleme\nİki Boyutlu Çizimde Katman – Nesne Özelliklerini Düzenleme\nÇizim Kütüphanesi\nBlok Oluşturma ve Düzenlenme\nÜç Görünüş Çizimi\nText (Yazı) Komutları\nDimension (Ölçü) Komutları\nİzometrik Perspektif Çizimi\nAhşap Birleştirme Çizim Uygulamaları\nÇıktı Alma ve Kontrol İşlemleri",
+          "E": "2.1. İki Boyutlu Çizimde Katman – 2.1.1. Katman Oluşturma ve Düzenleme\n2.1. İki Boyutlu Çizimde Katman – 2.1.2. Nesne Özelliklerini Düzenleme\n2.2. Çizim Kütüphanesini Kullanarak Blok Oluşturma – 2.2.1. Çizim Kütüphanesi\n2.2. Çizim Kütüphanesini Kullanarak Blok Oluşturma – 2.2.2. Blok Oluşturma ve Düzenlenme\n2.3. Ahşap Birleştirme Çeşitlerinin Görünüş Çizimleri – 2.3.1. Üç Görünüş Çizimi\n2.3. Ahşap Birleştirme Çeşitlerinin Görünüş Çizimleri – 2.3.2. Text (Yazı) Komutları\n2.3. Ahşap Birleştirme Çeşitlerinin Görünüş Çizimleri – 2.3.3. Dimension (Ölçü) Komutları\n2.3. Ahşap Birleştirme Çeşitlerinin Görünüş Çizimleri – 2.3.4. İzometrik Perspektif Çizimi\n2.3. Ahşap Birleştirme Çeşitlerinin Görünüş Çizimleri – 2.3.5. Ahşap Birleştirme Çizim Uygulamaları\n2.3. Ahşap Birleştirme Çeşitlerinin Görünüş Çizimleri – 2.3.6. Çıktı Alma ve Kontrol İşlemleri",
           "steps": "İki boyutlu çizimde katmanları kullanmak Çizim kütüphanesini kullanarak blok oluşturmak Görünüş ve çizimlere yazı eklemek Görünüş ve çizimleri ölçülendirmek İzometrik perspektif çizimi yapmak En ve boy birleştirme için görünüş ve izometrik perspektif çizimi yapmak Çerçeve köşe birleştirmeleri için görünüş ve izometrik perspektif çizimi yapmak Ayak-kayıt birleştirmeleri için görünüş ve izometrik perspektif çizimi yapmak Dişli birleştirme için görünüş ve izometrik perspektif çizimi yapmak Çıktı alma ayarlarını yapmak Çizimlerin çıktısını almak",
           "skills": "SDB1.2",
           "values": "D3.4, D16.3",
@@ -48,7 +48,7 @@
           "theme": "Teknik Resim Temel Kavramları",
           "hours": "8",
           "D": "Teknik resmin temel kavramlarını açıklayabilme\nTeknik resmin temel kavramlarını açıklayabilme\nTeknik resmin temel kavramlarını açıklayabilme\nTeknik resmin temel kavramlarını açıklayabilme\nTeknik resmin temel kavramlarını açıklayabilme",
-          "E": "Teknik Resmin Sektörel Önemi\nTeknik Resme Özgü Kalemler, Silgiler ve Özellikleri\nTeknik Resme Özgü Cetveller ve Özellikleri\nTeknik Resme Özgü Pergeller, Şablonlar ve Özellikleri\nTeknik Resme Özgü Resim Kâğıtlarının Temel Özellikleri",
+          "E": "1.1. Teknik Resim ve Önemi – 1.1.1. Teknik Resmin Sektörel Önemi\n1.2. Teknik Resimde Kullanılan Kalemler ve Silgiler – 1.2.1. Teknik Resme Özgü Kalemler, Silgiler ve Özellikleri\n1.3. Teknik Resimde Kullanılan Cetveller – 1.3.1. Teknik Resme Özgü Cetveller ve Özellikleri\n1.5. Teknik Resimde Kullanılan Pergel ve Şablonlar – 1.5.1. Teknik Resme Özgü Pergeller, Şablonlar ve Özellikleri\n1.6. Teknik Resimde Kullanılan Resim Kâğıtları – 1.6.1. Teknik Resme Özgü Resim Kâğıtlarının Temel Özellikleri",
           "steps": "Teknik resmin tarihsel gelişimine yönelik pano hazırlamak. Teknik resimde var olan standartların listesini yapmak. Teknik resimde kullanılan kalemler, silgiler ve bunların kullanıldığı yerlerin listesini / tablosunu yapmak. Teknik resimde kullanılan cetvel ve gönyelerin listesini yapmak. Teknik resimde kullanılan pergel ve şablon listelerini yapmak. Kâğıt çeşitlerinin dosyalama uygulamalarını yapmak.",
           "skills": "SDB3.1, SDB3.3",
           "values": "D3.2, D17.2",
@@ -59,7 +59,7 @@
           "theme": "Geometrik Çizimler",
           "hours": "10",
           "D": "Geometrik çizimler Yapabilme\nGeometrik çizimler Yapabilme",
-          "E": "Serbest Elle ve Çizim Takımlarıyla Çizgi Çalışmaları\nTeknik Resim Kurallarına Uygun Geometrik Şekiller Çizme",
+          "E": "2.2. Çizgi Çalışmaları – 2.2.1. Serbest Elle ve Çizim Takımlarıyla Çizgi Çalışmaları\n2.3. Geometrik Şekiller – 2.3.1. Teknik Resim Kurallarına Uygun Geometrik Şekiller Çizme",
           "steps": "Eğik ve dik standart yazı ile alfabe uygulaması yapmak. Eğik ve dik standart yazı ile çeşitli metin uygulamaları yapmak . Serbest elle çizgi çizme uygulaması yapmak. Teknik resim çizim araçları ile çeşitli çizgiler çizmek. Paralel ve dik doğruların çizimini yapmak. Doğru parçalarının bölünmesine ilişkin uygulamalar yapmak. Daire içine çokgen çizmek. Teğet çizim uygulamaları yapmak.",
           "skills": "SDB3.3",
           "values": "D3.1",
@@ -70,7 +70,7 @@
           "theme": "Görünüş Çıkarma ve Kesit Görünüşler",
           "hours": "30",
           "D": "Görünüş çıkarma ve kesit işlemini yapabilme\nGörünüş çıkarma ve kesit işlemini yapabilme\nGörünüş çıkarma ve kesit işlemini yapabilme\nGörünüş çıkarma ve kesit işlemini yapabilme\nGörünüş çıkarma ve kesit işlemini yapabilme\nGörünüş çıkarma ve kesit işlemini yapabilme\nGörünüş çıkarma ve kesit işlemini yapabilme",
-          "E": "Görünüş Çıkarma – İzdüşümler\nGörünüş Çıkarma – Temel İzdüşüm Düzlemleri\nGörünüş Çıkarma – Cisimlerin İzdüşümleri\nGörünüşler\nKesit Düzlemi\nKesit Alma Kuralları\nKesit Alındığı Hâlde Taranmayan Parçalar",
+          "E": "3.1. Görünüş Çıkarma – 3.1.1. İzdüşümler\n3.1. Görünüş Çıkarma – 3.1.2. Temel İzdüşüm Düzlemleri\n3.1. Görünüş Çıkarma – 3.1.3. Cisimlerin İzdüşümleri\n3.1. Görünüş Çıkarma – 3.1.5. Görünüşler\n3.2. Kesit Görünüşler – 3.2.1. Kesit Düzlemi\n3.2. Kesit Görünüşler – 3.2.2. Kesit Alma Kuralları\n3.2. Kesit Görünüşler – 3.2.3. Kesit Alındığı Hâlde Taranmayan Parçalar",
           "steps": "Noktanın izdüşümünü çizmek. Doğrunun izdüşümünü çizmek. Düzlemlerin izdüşümünü çizmek. Cisimlerin izdüşümünü çizmek. Serbest el Teknik resim çizim araçları kullanarak üç görünüş çizmek. Teknik resim çizim araçları kullanarak tek görünüşün yeterli olduğu çizim uygulaması yapmak. Teknik resim çizim araçları kullanarak iki veya daha fazla görünüş çizmek. Yardımcı, detay ve özel görünüş uygulamaları yapmak. Serbest el ve çizim takımlarıyla parçanın özelliğine uygun türde kesit alma uygulamaları yapmak.",
           "skills": "SDB3.3",
           "values": "D3.1",
@@ -81,7 +81,7 @@
           "theme": "Ölçülendirme, Yüzey İşlemleri ve Tolerans",
           "hours": "14",
           "D": "Ölçülendirme, Yüzey ve Tolerans İşlemlerini Yapabilme\nÖlçülendirme, Yüzey ve Tolerans İşlemlerini Yapabilme\nÖlçülendirme, Yüzey ve Tolerans İşlemlerini Yapabilme\nÖlçülendirme, Yüzey ve Tolerans İşlemlerini Yapabilme\nÖlçülendirme, Yüzey ve Tolerans İşlemlerini Yapabilme\nÖlçülendirme, Yüzey ve Tolerans İşlemlerini Yapabilme\nÖlçülendirme, Yüzey ve Tolerans İşlemlerini Yapabilme\nÖlçülendirme, Yüzey ve Tolerans İşlemlerini Yapabilme\nÖlçülendirme, Yüzey ve Tolerans İşlemlerini Yapabilme\nÖlçülendirme, Yüzey ve Tolerans İşlemlerini Yapabilme\nÖlçülendirme, Yüzey ve Tolerans İşlemlerini Yapabilme\nÖlçülendirme, Yüzey ve Tolerans İşlemlerini Yapabilme",
-          "E": "Teknik Resim Kurallarına Uygun Ölçülendirme\nYüzey İşleme Sembollerinin Yapısı ve Çeşitleri\nBoyut Toleransları\nToleranslar – İSO Alıştırmaları\nŞekil ve Konum Toleransları\nİmalatta Kroki Çiziminin Önemi\nKroki Çiziminde İşlem Sırası\nPerspektif Çeşitleri\nParalel Perspektif\nMerkezî Perspektif\nİmalat Resminde Bulunması Gereken Özellikler\nTeknik Resim Kurallarına Uygun Ölçülendirme 217 adını gösterir",
+          "E": "4.1. Ölçülendirme – 4.1.1. Teknik Resim Kurallarına Uygun Ölçülendirme\n4.2. Yüzey İşlemleri – 4.2.1. Yüzey İşleme Sembollerinin Yapısı ve Çeşitleri\n4.3. Toleranslar – 4.3.1. Boyut Toleransları\n4.3. Toleranslar – 4.3.2. İSO Alıştırmaları\n4.3. Toleranslar – 4.3.3. Şekil ve Konum Toleransları\n5.1. Kroki Çizimi – 5.1.1. İmalatta Kroki Çiziminin Önemi\n5.1. Kroki Çizimi – 5.1.2. Kroki Çiziminde İşlem Sırası\n5.2. Perspektif Çizimi – 5.2.1. Perspektif Çeşitleri\n5.2. Perspektif Çizimi – 5.2.2. Paralel Perspektif\n5.2. Perspektif Çizimi – 5.2.3. Merkezî Perspektif\n5.3. İmalat Resmi Çizimi – 5.3.1. İmalat Resminde Bulunması Gereken Özellikler\n4.1. ÖLÇÜLENDİRME 217 Öğrenme biriminin – 4.1.1. Teknik Resim Kurallarına Uygun Ölçülendirme 217 adını gösterir",
           "steps": "Teknik resim kurallarına göre çizilen iş parçasının ölçülendirme uygulamalarını yapmak. Teknik resim kurallarına göre çizilen iş parçası resmi üzerine uygun yüzey işleme işaretleri çizmek.",
           "skills": "SDB3.3",
           "values": "D12.1",
@@ -116,7 +116,7 @@
           "theme": "Ağaç Hazırlığı",
           "hours": "36",
           "D": "Ağaç hazırlığı yapabilme\nAğaç hazırlığı yapabilme\nAğaç hazırlığı yapabilme\nAğaç hazırlığı yapabilme\nAğaç hazırlığı yapabilme\nAğaç hazırlığı yapabilme\nAğaç hazırlığı yapabilme\nAğaç hazırlığı yapabilme\nAğaç hazırlığı yapabilme\nAğaç hazırlığı yapabilme\nAğaç hazırlığı yapabilme\nAğaç hazırlığı yapabilme",
-          "E": "Ağacın Yapısı – Ağaç Malzemenin Kimyasal Özellikleri\nAğacın Büyümesi\nAğacın İç Yapısı / Ağaç Malzemenin Fiziksel Özellikleri\nAğacın Yapısı – Ağaçta Görülen Kusurlar\nAğaçta Görülen Hastalıklar / Yerli Ağaçlar\nYabancı (İthal) Ağaçlar\nAğaç ile Nem İlişkisi\nAğaç Malzemede Nem Miktarının Ölçülmesi / Ağaçta Kesim Şekilleri\nAğacın Kurutulması\nAğaç Malzemenin Çalışması / İstifleme Elemanları\nİstif Çeşitleri\nİstiflemede Dikkat Edilecek Hususlar / Depolama Koşulları",
+          "E": "1.1. Ağacın Yapısı – 1.1.1. Ağaç Malzemenin Kimyasal Özellikleri\n1.1. Ağacın Yapısı – 1.1.2. Ağacın Büyümesi\n1.1. Ağacın Yapısı – 1.1.3. Ağacın İç Yapısı / 1.1.4. Ağaç Malzemenin Fiziksel Özellikleri\n1.1. Ağacın Yapısı – 1.1.5. Ağaçta Görülen Kusurlar\n1.1.6. Ağaçta Görülen Hastalıklar / 1.2.1. Yerli Ağaçlar\n1.2. Ağaç Çeşitleri – 1.2.2. Yabancı (İthal) Ağaçlar\n1.3. Ağaç Malzemeyi Kurutma – 1.3.1. Ağaç ile Nem İlişkisi\n1.3. Ağaç Malzemeyi Kurutma – 1.3.2. Ağaç Malzemede Nem Miktarının Ölçülmesi / 1.3.3. Ağaçta Kesim Şekilleri\n1.3. Ağaç Malzemeyi Kurutma – 1.3.4. Ağacın Kurutulması\n1.3.5. Ağaç Malzemenin Çalışması / 1.4.1. İstifleme Elemanları\n1.4. Ağaç Malzemeyi İstifleme ve Depolama – 1.4.2. İstif Çeşitleri\n1.4. Ağaç Malzemeyi İstifleme ve Depolama – 1.4.3. İstiflemede Dikkat Edilecek Hususlar / 1.4.4. Depolama Koşulları",
           "steps": "Ağaç örneklerini inceleyerek fiziksel yapısı, lif yönü, doku ve kusurlarını ayırt etmek Farklı ağaç türlerini tanıyarak yerli ve yabancı türlerini sınıflandırmak Nem ölçümü yapmak İstifleme ve depolama planını dijital sunum hazırlamak",
           "values": "D16.3, D3.4",
           "literacy": "OB1, OB4",
@@ -126,7 +126,7 @@
           "theme": "Ahşap Birleştirmeler",
           "hours": "90",
           "D": "Ahşap birleştirme yapabilme\nAhşap birleştirme yapabilme\nAhşap birleştirme yapabilme\nAhşap birleştirme yapabilme\nAhşap birleştirme yapabilme\nAhşap birleştirme yapabilme\nAhşap birleştirme yapabilme\nAhşap birleştirme yapabilme\nAhşap birleştirme yapabilme\nAhşap birleştirme yapabilme\nAhşap birleştirme yapabilme\nAhşap birleştirme yapabilme",
-          "E": "Rendeleme Aletleri\nKesici Kalemler\nKesici Kalem ve Rende Tığını Bileme\nVurma ve Bağlama Aletleri / Sıkma Aletleri\nÖlçme, Kontrol ve Markalama Aletleri\nEğe ve Törpüler\nTestereler\nİş Tezgâhı Çeşitleri / İş Tezgâhlarının Kullanımı\nİş Tezgâhlarının Bakımı ve Korunması\nAhşap Temrinler – Rendeleme\nAhşap Temrinler – El Testeresiyle Kesme\nAhşap Temrinler – En Birleştirmeler / Boy Birleştirmeler",
+          "E": "2.1. Ağaç İşlerinde Kullanılan El Aletleri ve Takımları – 2.1.1. Rendeleme Aletleri\n2.1. Ağaç İşlerinde Kullanılan El Aletleri ve Takımları – 2.1.2. Kesici Kalemler\n2.1. Ağaç İşlerinde Kullanılan El Aletleri ve Takımları – 2.1.3. Kesici Kalem ve Rende Tığını Bileme\n2.1. Ağaç İşlerinde Kullanılan El Aletleri ve Takımları – 2.1.4. Vurma ve Bağlama Aletleri / 2.1.5. Sıkma Aletleri\n2.1. Ağaç İşlerinde Kullanılan El Aletleri ve Takımları – 2.1.6. Ölçme, Kontrol ve Markalama Aletleri\n2.1. Ağaç İşlerinde Kullanılan El Aletleri ve Takımları – 2.1.7. Eğe ve Törpüler\n2.1. Ağaç İşlerinde Kullanılan El Aletleri ve Takımları – 2.1.8. Testereler\n2.2. Mobilya Sektöründe Kullanılan İş Tezgâhları – 2.2.1. İş Tezgâhı Çeşitleri / 2.2.2. İş Tezgâhlarının Kullanımı\n2.2. Mobilya Sektöründe Kullanılan İş Tezgâhları – 2.2.3. İş Tezgâhlarının Bakımı ve Korunması\n2.3. Ahşap Temrinler – 2.3.1. Rendeleme\n2.3. Ahşap Temrinler – 2.3.2. El Testeresiyle Kesme\n2.3. Ahşap Temrinler – 2.3.3. En Birleştirmeler / 2.3.4. Boy Birleştirmeler",
           "steps": "Ağaç işlerinde kullanılan el aletleri ve takımlarını iş parçası üzerinde kullanmak El aletlerinde kaba ve ince bileme yapmak Farklı ölçü aletleriyle ölçüm yapmak İş parçasını markalamak Ahşap malzemede istenilen ölçüde yüz, cumba ve makta rendelemesi yapmak Ahşap malzemede istenen ölçüde en, boy ve kalınlık yönünde kesim yapmak En birleştirme temrin uygulaması yapmak Boy birleştirme temrin uygulaması yapmak Birleştirme çeşidine göre yapılan temrin parçasının ölçme ve kontrol aletleriyle kontrolünü yapmak",
           "skills": "SDB2.1, SDB2.2",
           "values": "D17.2",
@@ -136,7 +136,7 @@
           "theme": "Ahşap Uygulamalar",
           "hours": "90",
           "D": "Ahşap uygulamalar yapabilme\nAhşap uygulamalar yapabilme",
-          "E": "Ahşap Çerçeve Köşe Birleştirme Şekilleri\nAhşap Kutu Birleştirme Şekilleri",
+          "E": "3.1. Ahşap Çerçeve Köşe Birleştirme – 3.1.1. Ahşap Çerçeve Köşe Birleştirme Şekilleri\n3.2. Ahşap Kutu Köşe Birleştirme – 3.2.1. Ahşap Kutu Birleştirme Şekilleri",
           "steps": "Ahşap çerçeve köşe birleştirmeleri yapmak Ahşap kutu köşe birleştirmeleri yapmak",
           "skills": "SDB2.1",
           "values": "D17.2, D18.2",
@@ -152,6 +152,1333 @@
       "revision": 1,
       "book": "/upload/dersmateryali/pdf/TEMEL AHŞAP UYGULAMALARI 9 (MOBİLYA VE İÇ MEKAN TASARIMI).pdf",
       "bookDate": "14.09.2026"
+    },
+    {
+      "name": "BİLGİSAYARLI TEMEL MOBİLYA ÇİZİMİ 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/mobilya.rar",
+      "units": [
+        {
+          "theme": "İÇ MEKANDA TASARIM VE ERGONOMİ",
+          "hours": "20",
+          "E": "İç Mekân Tasarım ile İlgili Çizimler\nİç Mekânda Ergonomi Kuralları ile Çizimler",
+          "D": "Teknik resim ve CAD tekniğine uygun iç mekanda ergonomi kuralları ile ilgili çizimler yapar.\nTemel tasarım elemanları kuralları açıklanır\nTemel tasarımı etkileyen faktörleri açıklanır\nİç mekan tasarımı ile ilgili çizimler yaptırılır.\nTeknik resim ve CAD tekniğine uygun iç mekan tasarımı ile ilgili çizimler yapar.\nMobilya tasarımında altın oran açıklanır\nYapı elemanlarına göre mobilya tasarlatılır\nİç mekanda ergonomik mobilya tasarım uygulamaları yaptırılır"
+        },
+        {
+          "theme": "BİLGİSAYARDA AKSESUAR MOBİLYA ÇİZİMİ",
+          "hours": "60",
+          "E": "2.1. Resim Çerçevesi Çizimi – 2.1.1. Katmanların Oluşturulması ve Şablon Olarak Kaydedilmesi\n2.1. Resim Çerçevesi Çizimi – 2.1.3. Net Resmin Ölçülendirilmesi\n2.1. Resim Çerçevesi Çizimi – 2.1.4. Desen ve Gölgelendirme Yapılması\n2.1. Resim Çerçevesi Çizimi – 2.1.5. Net Resim Üzerinde Kesit Yerlerinin İşaretlenmesi\n2.1. Resim Çerçevesi Çizimi – 2.1.6. Net Resim Üzerinden Kesit Yerlerinin Çizimi\n2.1. Resim Çerçevesi Çizimi – 2.1.7. Ölçekli Detay Resminin Çizimi\n2.1. Resim Çerçevesi Çizimi – 2.1.8. CAD Programında Yapılan Çizimlerin Farklı Formatlara\n2.1. Resim Çerçevesi Çizimi – 2.1.9. CAD Programında Yapılan Çizimlerden Çıktı Alınması\n2.2. İlan Dolabı Çizimi – 2.2.1. Cad Programında Kütüphane Oluşturma ve Kütüphane\n2.2. İlan Dolabı Çizimi – 2.2.2. Net Resim Çizimi",
+          "D": "Temel teknik resim ve CAD çizim kurallarına uygun bilgisayarda resim çerçevesi çizimi yapar.\nResim çerçevesinin net resminin çizdirilir\nResim çerçevesinin ölçülendirilmesini yaptırılır\nResim çerçevesinin net resmi üzerinden kesit yerlerinin işaretlenmesi yaptırılır\nResim çerçevesinin ölçekli detay resmi çizdirilir\nİlan dolabının net resminin çizimi yaptırılır\nİlan dolabının ölçülendirilmesi yaptırılır\nİlan dolabının desen ve gölgelendirme çalışması yaptırılır\nİlan dolabının ölçekli detay resmi çizdirilir\nTemel teknik resim ve CAD çizim kurallarına uygun bilgisayarda ecza dolabı çizimi yapar."
+        },
+        {
+          "theme": "BİLGİSAYARDA TEK MOBİLYA ÇİZİMİ",
+          "hours": "64",
+          "E": "3.1. Etajer Çizimi – 3.1.1. Net Resim Çizimi\n3.1. Etajer Çizimi – 3.1.2. Net Resmin Ölçülendirilmesi\n3.1. Etajer Çizimi – 3.1.3. Desen ve Gölgelendirme Yapılması\n3.1. Etajer Çizimi – 3.1.4. Net Resim Üzerinde Kesit Yerlerinin İşaretlenmesi\n3.1. Etajer Çizimi – 3.1.5. Net Resim Üzerinden Kesit Yerlerinin Çizimi\n3.1. Etajer Çizimi – 3.1.6. Ölçekli Detay Resminin Çizimi",
+          "D": "Temel teknik resim ve CAD çizim kurallarına uygun bilgisayarda etajer çizimi yapar\nEtajerin ölçülendirilmesi yaptırılır\nEtajerin net resmi üzerinden kesit yerlerinin işaretlenmesi yaptırılır\nTemel teknik resim ve CAD çizim kurallarına uygun bilgisayarda komodin çizimi yapar\nKomodinin ölçülendirilmesi yaptırılır\nKomodinin net resmi üzerinden kesit yerlerinin işaretlenmesi yaptırılır",
+          "weights": "1,1,1,1,1,1"
+        }
+      ],
+      "hash": "beb13f551c96c336f8e007f0df234a3157b1ccea9ce371c71a13a7b7792760dc",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/BİLGİSAYARLI TEMEL MOBİLYA ÇİZİMİ 10 (Mobilya ve İç Mekan Tas).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "MAKİNE BİLGİSİ 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/mobilya.rar",
+      "units": [
+        {
+          "theme": "Temel İşlem Makineleri",
+          "hours": "16",
+          "E": "1.1. Şerit Testere Makinesi – 1.1.1. Şerit Testere Makinesinin Çalışma Prensibi\n1.1. Şerit Testere Makinesi – 1.1.2. Şerit Testere Makinesinde Alınması Gereken Çalışma ve İş Güvenliği Tedbirleri\n1.1. Şerit Testere Makinesi – 1.1.4. Şerit Testere Makinesinde Muhtemel Hatalar ve Sebepleri / 1.1.5. Şerit Testere Makinesinin Bakımı\n1.2. Planya Makinesi – 1.2.1. Planya Makinesinin Çalışma Prensibi / 1.2.2. Planya Makinesinde Yüzey Rendeleme\n1.2. Planya Makinesi – 1.2.3. Planya Makinesinde Cumba Rendeleme / 1.2.4. Planya Makinesinde Alınması Gereken Çalışma ve İş Güvenliği Tedbirleri\n1.2. Planya Makinesi – 1.2.5. Planya Makinesinin Bıçaklarının Sökülüp Takılması / 1.2.6. Planya Makinesinin Bakımı\n1.3. Kalınlık Makinesi – 1.3.1. Kalınlık Makinesinin Çalışma Prensibi\n1.3. Kalınlık Makinesi – 1.3.2. Kalınlık Makinesinde Parça Kalınlığı Çıkarmak / 1.3.3. Kalınlık Makinesinde Alınması Gereken Çalışma ve İş Güvenliği Tedbirleri\n1.3. Kalınlık Makinesi – 1.3.4. Kalınlık Makinesinin Bıçaklarının Sökülüp Takılması / 1.3.5. Kalınlık Makinesinde Muhtemel Hatalar ve Sebepleri\n1.3.6. Kalınlık Makinesinin Bakımı / 1.4.1. Daire Testere Makinesinin Çalışma Prensibi\n1.4. Daire Testere Makinesi – 1.4.2. Daire Testere Makinesinde Kesim Uygulamaları\n1.4. Daire Testere Makinesi – 1.4.4. Daire Testere Makinesinin Bıçaklarının Sökülüp Takılması / 1.4.5. Daire Testere Makinesinin Bakımı",
+          "D": "İş sağlığı ve güvenliği kurallarına uygun olarak Planya makinesini açıklar\nMakineler teorik olarak sınıfta işlendikten sonra makine başında uygulamalı olarak gösterilmelidir.\nKişisel koruyucu Donanımlar açıklanır.\nAhşap atölyesinde alınacak iş sağlığı ve güvenliği kuralları açıklanır.\nAhşap atölyesinde makine, araç-gereç ve çalışma tezgâhları ile ilgili iş sağlığı ve güvenliği tedbirleri hatırlatılır\nMakinenin tanımı ve genel yapısı açıklanır\nPlanya bıçaklarının sökülüp takılması açıklanır ve uygulatılır\nMakinenin bakımını açıklanır.\nİş sağlığı ve güvenliği kurallarına uygun olarak Kalınlık makinesini açıklar\nMakinenin tanımı ve genel yapısı açıklanır\nMakinede çalışma güvenliği açıklanır ve makine başında uygulamalı gösterilir\nBıçaklarının sökülüp takılması açıklanır ve uygulamalı gösterilir",
+          "weights": "5,4,2,5,2,2,3,1,2,7,3,3"
+        },
+        {
+          "theme": "Şekillendirme Makineleri",
+          "hours": "16",
+          "E": "Freze makineleri\nDelik makineleri\nTorna makineleri",
+          "D": "İş sağlığı ve güvenliği kurallarına uygun olarak yatay Freze makinesini açıklar\nYatay Freze Makinesinin tanımını ve genel yapısı açıklanır\nYatay Freze Makinesinde çalışma güvenliği açıklanır\nYatay freze makinesinin bıçaklarının sökülüp takılması açıklanır ve uygulamalı gösterilir\nYatay freze makinesinde kullanılan kalıp ve işlemleri açıklanır\nDikey Freze Makinesinin tanımı ve genel yapısı açıklanır\nDikey freze makinesinde çalışma güvenliği açıklanır\nDikey freze makinesinin bıçaklarının sökülüp takılması açıklanır ve uygulamalı gösterilir\nDikey freze makinesinde kullanılan kalıp ve işlemleri açıklanır\nMakinelerin bakımları açıklanır\nİş sağlığı ve güvenliği kurallarına uygun olarak Delik makinelerini açıklar\nYatay Delik Makinesinin tanımı ve genel yapısı açıklanır\nYatay Delik Makinesinde çalışma güvenliği açıklanır\nYatay Delik makinesine matkap takma açıklanır ve uygulatılır"
+        },
+        {
+          "theme": "El Makineleri",
+          "hours": "16",
+          "E": "2.1. Freze Makineleri – 2.1.1. Yatay Freze Makinesi\n2.1. Freze Makineleri – 2.1.2. Dikey (Şaküli) Freze Makinesi\n2.2. Delik Makineleri – 2.2.1. Delik Makinesinin Çalışma Prensibi\n2.2. Delik Makineleri – 2.2.2. Yatay Delik Makinesi\n2.2. Delik Makineleri – 2.2.3. Dikey Delik Makinesi\n2.3. Torna Makineleri – 2.3.2. Torna Makinesinde Alınması Gereken Çalışma ve İş Güvenliği Tedbirleri\n2.3. Torna Makineleri – 2.3.3. Torna Makinesine İş Parçasının Bağlanması\n2.3. Torna Makineleri – 2.3.4. Torna Makinesinde Kullanılan Ölçme Aletleri\n2.3. Torna Makineleri – 2.3.5. Torna Makinesinde Kullanılan Kesiciler (Torna Kalemleri)\n2.3. Torna Makineleri – 2.3.6. Torna Makinesinde Torna Yapma\n2.3. Torna Makineleri – 2.3.7. Torna Makinesi Çeşitleri\n2.3. Torna Makineleri – 2.3.8. Torna Makinesinin Bakımı",
+          "D": "İş sağlığı ve güvenliği kurallarına uygun olarak El freze makinesini açıklar\nMakinenin tanımı ve genel yapısı açıklanır\nMakinede çalışma güvenliği açıklanır\nMakinenin bakımı açıklanır.\nİş sağlığı ve güvenliği kurallarına uygun olarak El planya makinesini açıklar\nMakinenin tanımı ve genel yapısı açıklanır\nMakinenin bakımı açıklanır.\nİş sağlığı ve güvenliği kurallarına uygun olarak El dekupaj makinesini açıklar\nMakinenin tanımı ve genel yapısı açıklanır\nMakinede çalışma güvenliği açıklanır\nMakinenin bakımı açıklanır.\nİş sağlığı ve güvenliği kurallarına uygun olarak El daire testere makinesini açıklar",
+          "weights": "7,5,5,6,12,1,1,1,1,1,1,1"
+        },
+        {
+          "theme": "Zımparalama Makineleri",
+          "hours": "12",
+          "E": "Bant zımpara makineleri\nKalibre zımpara makinesi",
+          "D": "İş sağlığı ve güvenliği kurallarına uygun olarak Bant zımpara makinelerini açıklar\nZımparalamanın önemi açıklanır\nZımpara çeşitleri açıklanır\nZımparanın özellikleri ve kullanım yerleri açıklanır\nMakinenin tanımı ve genel yapısı açıklanır\nMakinede çalışma güvenliği açıklanır\nZımparalama yöntemleri açıklanır\nZımpara bandının sökülüp takılmasını açıklar.\nMakinenin bakımı açıklanır\nİş sağlığı ve güvenliği kurallarına uygun olarak Kalibre zımpara makinesini açıklar\nMakinenin tanımı ve genel yapısı açıklanır\nMakinede çalışma güvenliği açıklanır\nZımparalama yöntemleri açıklanır\nZımpara bandının sökülüp takılması açıklanır"
+        },
+        {
+          "theme": "Kenar Bantlama Makineleri",
+          "hours": "12",
+          "E": "Presleme makineleri\nKenar bantlama makineleri",
+          "D": "İş sağlığı ve güvenliği kurallarına uygun olarak ahşap Presleme makinelerini açıklar\nMakinenin tanımı ve genel yapısı açıklanır\nMakinede çalışma güvenliği açıklanır\nPreslemede kullanılan tutkallar açıklanır\nPres makinelerinin çeşitleri açıklanır\nMakinenin bakımı açıklanır\nİş sağlığı ve güvenliği kurallarına uygun olarak Kenar bantlama makinelerini açıklar\nKenar bantlama makinesinin tanımı ve genel yapısı açıklanır\nEğri kenar bantlama makinesinin tanımı ve genel yapısı açıklanır\nMakinelerin çalışma güvenliği açıklanır\nKenar bantlama makinelerinde kullanılan tutkallar açıklanır\nMakinelerin bakımı açıklanır"
+        }
+      ],
+      "hash": "f717cdfd9224f1de7fdd734fab516928e6184c02257c5ac607877618941cb026",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/MAKİNE BİLGİSİ 10 (Mobilya ve İç Mekan Tas).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "MASİF MOBİLYA ÜRETİMİ 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/mobilya.rar",
+      "units": [
+        {
+          "theme": "Makinelerde Kaba Kesim Yapma",
+          "hours": "70",
+          "E": "1.1. Üretim Atölyesinde İş Sağlığı ve İş Güvenliği – 1.1.1. Makine Atölyesinde Kişisel Koruyucu Donanımların Kullanımına Yönelik Talimatlar\n1.1. Üretim Atölyesinde İş Sağlığı ve İş Güvenliği – 1.1.2. Makinelerde Çalışma Güvenliği Kuralları\n1.2. Kesim ve Malzeme Listesi Hazırlama – 1.2.1. Ürünün Projelendirilmesi\n1.2. Kesim ve Malzeme Listesi Hazırlama – 1.2.2. Kesim Listesi Hazırlama\n1.2. Kesim ve Malzeme Listesi Hazırlama – 1.2.3. Malzeme Listesi Hazırlama\n1.2. Kesim ve Malzeme Listesi Hazırlama – 1.2.4. Üretim Planı",
+          "D": "Üretim atölyesinde iş sağlığı ve güvenliği yönergesi doğrultusunda tedbirleri alır.\nÜretim atölyesinde iş sağlığı ve güvenliği yönergesi doğrultusunda kaba kesim yapma kurallarını dikkate alarak uygulatır.\nİş resmine uygun malzeme listesi hazırlar\nŞerit testere makinesinde boy ve elyaf yönünde kesme kuralları açıklanır.\nPlanya makinesinde rendeleme kuralları açıklar\nİş resmine uygun daire testere makinesinde ebatlama yapar.",
+          "weights": "2,1,1,1,1,1"
+        },
+        {
+          "theme": "Makinelerde Şekillendirme Yapma",
+          "hours": "85",
+          "E": "2.1. İş Parçasını Markalama – 2.1.1. Markalamada Yöntem ve Teknikler\n2.1. İş Parçasını Markalama – 2.1.2. İş Alışkanlığı ve Güvenliği\n2.2. Torna Makinesinde Şekillendirme – 2.2.1. Torna Makinesinde Yöntem ve Teknikler\n2.3. Makinelerde Delik Açma – 2.3.1. Delik Makinesinde Delik Açma Yöntem ve Teknikleri\n2.4. Makinelerde Yüzey ve Kenar Şekillendirme – 2.4.1. Freze Makinesinde Kullanılan Yöntem ve Teknikler\n2.5. Makinelerde Zımparalama – 2.5.1. Zımpara Makinesinde Kullanılan Yöntem ve Teknikler",
+          "D": "İş resmine uygun parçaların markalamasını yapar\nİş resmine uygun torna makinesinde şekillendirme yapar\nTorna makinesinin ayarları açıklanır ve ayar yaptırılır\nAhşap delme işlemi ve şekilleri açıklanır.\nDelme işlemi için iş resmine uygun markalama yaptırılır\nÖlçme aletleri ile kontrol yaptırılır",
+          "weights": "2,2,4,3,2,2"
+        },
+        {
+          "theme": "Ahşap Yüzeyleri Süsleme",
+          "hours": "48",
+          "E": "4.1. Yüzeye Motif Oluşturma – 4.1.1. Çizilen Motifi Aktarma\n4.1. Yüzeye Motif Oluşturma – 4.1.2. İş Alışkanlığı ve Güvenliği\n4.2. Kaplama ile Kakma (marketri) Yapımı – 4.2.1. Filato Yapımı\n4.2. Kaplama ile Kakma (marketri) Yapımı – 4.2.2. Kumlama (Gölgelendirme)\n4.4. Oyma Yapımı – 4.4.1. Yüzey Oymacılığı\n4.4. Oyma Yapımı – 4.4.2. Tabi Şekil Oymacılığı\n4.4. Oyma Yapımı – 4.4.3. Dekupe Oymacılığı",
+          "D": "İş resmine uygun yüzeye motif oluşturur\nMotife uygun marketri yapar\nKesilen kaplamalar motife uygun birleştirtilir\nMotife uygun birleştirilen kaplamalar yüzeye preslenerek yapıştırtılır\nMotife uygun kakma yapar\nUygun el aletlerini seçimi açıklanır\nYerleştirilecek malzeme kesimi yerleştirmesi yaptırtılır",
+          "weights": "1,3,1,14,1,1,1"
+        },
+        {
+          "theme": "Montaj Ve Perdah",
+          "hours": "21",
+          "E": "3.1. Birleştirme Yapma – 3.1.1. Tutkal Çeşitleri ve Kullanım Alanları\n3.1. Birleştirme Yapma – 3.1.2. Sıkma ve Yapıştırma Aletleri\n3.1. Birleştirme Yapma – 3.1.3. Tutkallama Yaparken Dikkat Edilmesi Gereken Hususlar\n3.1. Birleştirme Yapma – 3.1.4. Birleştirme (Montaj) Yapma Yöntem ve Teknikleri\n3.1. Birleştirme Yapma – 3.1.5. İş Alışkanlığı ve Güvenliği\n3.2. Perdah Yapma – 3.2.1. Sistireleme ve Zımparalama\n3.2. Perdah Yapma – 3.2.2. Kabartma ve Son Kat Zımparalama",
+          "D": "İş resmine uygun iş parçalarının birleştirmesini yapar\nGerekli parçalara tutkal sürtürtülür\nİş parçalarını işkence yardımıyla birbirine bağlatılır\nİşin perdahını yapar\nİşe uygun zımparayla zımparalama yaptırılır\nSistireleme yaptırılır\nSon kat zımparalaması yaptırılır",
+          "weights": "2,2,1,4,1,1,1"
+        },
+        {
+          "theme": "Ahşap Yüzeylere Üst Yüzey İşlemleri Uygulama",
+          "hours": "28",
+          "E": "5.1.1. Vernik Uygulama Araçları\n5.1.2. Dolgu Vernikleri ve Genel Özellikleri\n5.1.3. İş Alışkanlığı ve Güvenliği\n5.2. Son Kat Verniği Uygulama – 5.2.1. Son Kat Vernikleri ve Genel Özellikleri\n5.2. Son Kat Verniği Uygulama – 5.2.2. Ahşap Yüzeylerde Yapılan Dekoratif İşlemler ve Uygulamalar",
+          "D": "İşe uygun dolgu verniği uygular\nİşe uygun dolgu verniği uygulatılır\nUygun zımparayla zımparalama yaptırılır\nİşe uygun son kat verniği uygular\nKuruma süresini uygulama yöntemleri açıklanır",
+          "weights": "1,2,1,2,2"
+        }
+      ],
+      "hash": "d4d47a9774041dbd6f993bec506166ea1ceaaf5c2df2fa71e74185af88388112",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/MASİF MOBİLYA ÜRETİMİ 10 (Mobilya ve İç Mekan Tas).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "BİLGİSAYARLI MOBİLYA TASARIMI 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/mobilya.rar",
+      "units": [
+        {
+          "theme": "Bilgisayarda Aksesuar Mobilya Çizimi",
+          "hours": "116",
+          "E": "Elbise askılığı çizimi\nAsma dolap çizimi\nŞifonyer çizimi\nKeson çizimi\nKonsol çizimi\nKitaplık çizimi\nZigon sehpa çizimi",
+          "D": "Temel teknik resim ve CAD çizim kurallarına uygun bilgisayarda elbise askılığı (duvar panosu) çizimi yapar.\nNet resim çizim kuralları açıklanır\nÖlçülendirme kuralları açıklanır\nRenklendirme ve desen taraması yapma açıklanır\nKesit yerleri belirleme ile ilgili kurallar açıklanır\nDetay resmi çizme kuralları açıklanır\nİki boyutlu çizim yapılacak bütün tek mobilyalar için aynı sıralama ve kuralların geçerli olduğu hatırlatılır\nTemel teknik resim ve CAD çizim kurallarına uygun bilgisayarda asma dolap çizimi yapar.\nTemel teknik resim ve CAD çizim kurallarına uygun bilgisayarda şifonyer çizimi yapar.\nTemel teknik resim ve CAD çizim kurallarına uygun bilgisayarda keson çizimi yapar.\nTemel teknik resim ve CAD çizim kurallarına uygun bilgisayarda konsol çizimi yapar.\nTemel teknik resim ve CAD çizim kurallarına uygun bilgisayarda kitaplık çizimi yapar.\nTemel teknik resim ve CAD çizim kurallarına uygun bilgisayarda zigon sehpa çizimi yapar."
+        },
+        {
+          "theme": "Bilgisayarda Üç Boyutlu Mobilya Çizimine Hazırlık",
+          "hours": "48",
+          "E": "2.1. Üç Boyutlu Çizime Hazırlık – 2.1.1. Bilgisayarda CAD Programının Kurulumu\n2.1. Üç Boyutlu Çizime Hazırlık – 2.1.2. Üç Boyutlu Çalışma Arayüzünün Hazırlanması\n2.1. Üç Boyutlu Çizime Hazırlık – 2.1.3. Üç Boyutlu Çizimde Kullanılacak Araç Çubuklarını Aktif Hâle Getirme\n2.1. Üç Boyutlu Çizime Hazırlık – 2.1.4. Çalışma Ortamını Kaydetme\n2.1. Üç Boyutlu Çizime Hazırlık – 2.1.5. Üç Boyutlu Çizimde Yeni Dosya Açma ve Yapılan Çizimi Kaydetme\n2.2. Üç Boyutlu Çizim Komutları – 2.2.1. Üç Boyutlu Çizim Temel Bilgileri\n2.2. Üç Boyutlu Çizim Komutları – 2.2.2. Üç Boyutlu Nesne Modelleme\n2.2. Üç Boyutlu Çizim Komutları – 2.2.3. İki Boyuttan Üç Boyuta Geçiş Komutları\n2.2. Üç Boyutlu Çizim Komutları – 2.2.4. Üç Boyutlu Modellemede Kullanılan Araç Çubukları",
+          "D": "Teknik resim ve CAD çizim tekniğine uygun mobilya ve iç mekânda üç boyutlu çizime hazırlık yapar.\nYasal program kullanım ilkelerine uygun CAD programını bilgisayara kurma açıklanır\nÜç boyutlu bilgisayar programını çalıştırılması ve başlatılması açıklanır\nİşleme uygun program menülerini kullanımı açıklanır\nYeni dosya açma ve kayıt etme açıklanır\nTeknik resim ve CAD çizim tekniğine uygun üç boyutlu çizim komutlarını kullanır.\nTekniğine uygun üç boyutlu temel çizimler çizdirilir\nYapılan üç boyutlu çizimler üzerinde ekleme ve çıkarmalar yaptırılır\nÜç boyutlu çizilen yüzeylerde düzenlemeler yaptırlır",
+          "weights": "2,1,1,1,2,4,3,4,4"
+        },
+        {
+          "theme": "Bilgisayarda Üç Boyutlu Tek Mobilya Çizimi",
+          "hours": "124",
+          "E": "3.1. Üç Boyutlu Elbise Askılığı Çizimi\n3.1. Uygulama\n3.2. Üç Boyutlu Asma Dolap Çizimi\n3.3. Üç Boyutlu Şifonyer Çizimi\n3.4. Üç Boyutlu Keson Çizimi\n3.5. Üç Boyutlu Konsol Çizimi\n3.6. Üç Boyutlu Kitaplık Çizimi\n3.7. Üç Boyutlu Zigon Sehpa Çizimi",
+          "D": "Teknik resim ve CAD çizim tekniğine uygun üç boyutlu elbise askılığı (duvar panosu) çizer.\nÜç boyutlu elbise askılığı çizdirilir\nÖlçülendirme kuralları açıklanır\nKesit yerleri belirleme ile ilgili kurallar açıklanır\nMontaj resmi çizme kuralları açıklanır\nüç boyutlu çizim yapılacak bütün tek mobilyalar için aynı sıralama ve kuralların geçerli olduğu hatırlatılır\nÜç boyutlu asma dolap çizdirilir\nÜç boyutlu şifonyer çizdirilir",
+          "weights": "8,2,10,10,11,16,12,12"
+        }
+      ],
+      "hash": "2e0e95540114c8289854e1b69ae759176acdf0391695f5d8569a9f6f497494b5",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/BİLGİSAYARLI MOBİLYA TASARIMI 10 (Mobilya ve İç Mekan Tas).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "MEKAN YARDIMCI GEREÇLERİ 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/mobilya.rar",
+      "units": [
+        {
+          "theme": "Ahşap Malzemeler",
+          "hours": "48",
+          "E": "Doğal Malzemeler\nYapay Malzemeler",
+          "D": "Mobilya sektöründe kullanılan doğal malzemeleri sınıflandırarak açıklar.\nKaplamalar açıklanır.\nKontraplaklar açılanır.\nMasif paneller açıklanır.\nMobilya sektöründe kullanılan yapay malzemeleri sınıflandırarak açıklar.\nYonga Levhalar açıklanır\nKaplanmış yonga levhalar açıklanır\nLif Levhalar açıklanır\nKaplanmış lif levhalar açıklanır\nKompakt levhalar açıklanır\nVerzalit levhalar açıklanır\nKompozit malzemeler açıklanır"
+        },
+        {
+          "theme": "Tamamlayıcı Malzemeler",
+          "hours": "60",
+          "E": "Metal Malzemeler\nCam Malzemeler\nAydınlatma Malzemeleri\nTekstil Ürünleri",
+          "D": "Metal yapı malzemelerinin çeşitlerini açıklar.\nYassı türü metal ürünleri açıklanır\nÇubuk ve kutu metal ürünleri açıklanır\nDöküm yoluyla elde edilen ürünleri açıklanır\nCam malzemeleri sınıflandırarak açıklar.\nKullanım yerlerine göre cam plakaları açıklanır.\nVitray malzemeleri açıklanır.\nVitray malzemelerin kullanım yerleri açıklanır.\nAynalar açıklanır.\nAydınlatma malzemelerini sınıflandırarak açıklar\nDekoratif iç mekan aydınlatma armatürler çeşitlerini ve montaj özellikleri açıklanır\nMekana ve dekorasyon malzeme çeşidine göre aydınlatma armatür seçim prensipleri açıklanır\nİç mekan ve dekoratif aydınlatma armatürleri montaj ve yerleşim prensipleri açıklanır\nArmatür bağlantı ve montajlarında kullanılan kablolama ve bağlantı tipleri açıklanır"
+        }
+      ],
+      "hash": "a399684200ac633f3da682a6689c41326eac9ecb2546f6da7c4cd0f93b3166ab",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "TEMEL TASARIM VE SÜSLEME 10",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/mobilya.rar",
+      "units": [
+        {
+          "theme": "Tasarım İlkeleri",
+          "hours": "10",
+          "E": "Geometrik formlarla yüzey düzenlemeleri\nNokta çalışmaları\nÇizgi çalışmaları\nNokta - çizgi çalışmaları\nAltın oran",
+          "D": "Tasarım ilkelerine uygun geometrik formlarla iki boyutlu ve üç boyutlu yüzey düzenlemeleri yapar.\nTasarı ilkeleri açıklanır\nNokta ile yüzey düzenlemeleri yapar.\nÇalışılacak alanı istenilen ölçüde çizdirilir\nNoktayı bazı yerlerde sık, bazı yerlerde seyrek kullanarak farklı yüzey etkileri oluşturma açıklanır\nDoğal objeleri farklı büyüklüklerde noktalar kullanarak ifade eder.\nNokta ile serbest yüzey düzenlemeleri yaptırılır\nÇizgi ile yüzey düzenlemeleri yapar.\nÇalışılacak alanı istenilen ölçüde çizdirilir\nÇizgiyi farklı kalınlıklarda, bazı yerlerde sık, bazı yerlerde seyrek kullanarak farklı yüzey etkileri oluşturma açıklanır\nDoğal objeleri farklı kalınlıklarda çizgiler kullanarak ifade eder.\nÇizgi ile serbest yüzey düzenlemeleri yaptırılır\nNokta - çizgi ile yüzey düzenlemeleri yapar.\nNokta çizgiyi birlikte kullanarak yüzey düzenlemeleri yaptırılır"
+        },
+        {
+          "theme": "Basit Geometri Formlarını Çizmek",
+          "hours": "10",
+          "E": "Serbest çizgi çalışmaları\nKöşeli formların çizimi\nYuvarlak formların çizimi",
+          "D": "Serbest elle rahat çizgi alıştırmaları yapar.\nPerspektif kurallarına uygun üç boyutlu serbest geometrik çizimleri yaptırılır\nPerspektif ve desen teknikleri kurallarına uygun köşeli formların çizimini yapar.\nOluşturduğu üç boyutlu geometrik formlarla tasarı ilkelerine uygun köşeli form çizimleri yaptırılır\nPerspektif ve desen teknikleri kurallarına uygun yuvarlak formların çizimi yapar.\nOluşturduğu üç boyutlu geometrik formlarla tasarı ilkelerine uygun yuvarlak form çizimleri yaptırılır"
+        },
+        {
+          "theme": "Objeleri Çalışmak",
+          "hours": "10",
+          "E": "Işık ve gölge ile objeleri hacimlendirme\nÖzgün doku yorumları yapma\nHacimli objelerden yüzey düzenlemesi yapma",
+          "D": "Işığa dikkat ederek kara kalem tekniğiyle objeleri hacimlendirir.\nDoğal objenin genel hatlarını kurşun kalemle ölçü-oran kurallarına göre çizimi açıklanır\nÇizdiği objeyi ışık yönünü dikkate alarak karakalem tekniği ile hacimlendirmesi açıklanır\nDokulu objelerden yola çıkarak kara kalem tekniği ile yüzey üzerinde özgün doku yorumları yapar.\nÇizdiği objeyi ı doku yapısını dikkate alarak karakalem tekniği ile hacimlendirme tekniği açıklanır\nDokulu objelerden kara kalem tekniği ile özgün doku yorumları yaptırılır\nHacimli obje üzerine uygun strüktür çalışması yapar.\nÜç boyutlu formlar oluşturma açıklanır\nÜç boyutlu formları belirlenen yüzey üzerinde tasarı ilkelerine uygun düzenleme yapması açıklanır"
+        },
+        {
+          "theme": "İç Mekanda Ergonomi",
+          "hours": "24",
+          "E": "4.1.3. Mobilya Tasarımında Antropometrik Ölçülerin Önemi\n4.2.2. Mobilya Düzenlemeleri\n4.2. Mekanlârın ve Mobilyaların Ölçü Normları – 4.2.4. Yapı Elemanlarına Göre Mobilya Tasarlama",
+          "D": "İç mekanda ergonomi kurallarını açıklar.\nİç mekanda ergonomi kurallarına uyarak mobilya tasarım çizimleri yapar\nTemel tasarım elemanlarını kurallara uygun kullanarak çizim yaptırılır",
+          "weights": "23,10,10"
+        },
+        {
+          "theme": "Mobilya Stilleri",
+          "hours": "18",
+          "E": "5.1. Klasik Mobilya Stilleri – 5.1.2. Tarihsel Süreçlere Göre Klasik Mobilya Stilleri\n5.1. Klasik Mobilya Stilleri – 5.1.3. Klasik Mobilya Stilleri ve Teknikleri",
+          "D": "Klasik mobilya stillerini açıklar\nModern mobilya stillerini açıklar",
+          "weights": "30,30"
+        }
+      ],
+      "hash": "84da8df8dd069dc7d1440bc5f0c214040badb6b466c85b7674e89d6fd0df72ed",
+      "formDate": "10.07.2025",
+      "grade": "10",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/TEMEL TASARIM VE SÜSLEME 10 (Mobilya ve İç Mekan Tas).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "AHŞAP OYUNCAK YAPIMI 11-12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/mobilya.rar",
+      "units": [
+        {
+          "theme": "ÜRÜN GELİŞTİRME SÜRECİ",
+          "hours": "100",
+          "E": "Ürün Pazar araştırması\nİki boyutlu çizim\nÜç boyutlu çizim\nAhşap oyuncak üretimi için standart koşullar",
+          "D": "Çocuk gelişimini destekleyici oyuncak tasarımına ön hazırlık yapar.\n0-36 ay arası çocuk gelişimine uygun ahşap oyuncak araştırması yaptırılır.\n36-72 ay arası çocuk gelişimine uygun ahşap oyuncak araştırması yaptırılır.\nOkul çağı çocuk gelişimine uygun ahşap oyuncak araştırması yaptırılır.\nÖzel gereksinimi olan bireylere uygun ahşap oyuncak araştırması yaptırılır.\nTemel teknik resim ve CAD çizim kurallarına uygun bilgisayarda iki boyutlu ahşap oyuncak çizimini yapar.\nTemel teknik resim ve CAD çizim kurallarına uygun bilgisayarda 3 boyutlu ahşap oyuncak çizimini yapar.\n4- Ahşap oyuncak üretimi için standart koşulları bilir.\nOyuncaklar hakkında kanun ve yönetmelikler açıklanır.\nOyuncak standartları açıklanır."
+        },
+        {
+          "theme": "ÜRÜN İMALAT SÜRECİ",
+          "hours": "80",
+          "E": "Ahşap yap-boz oyuncaklar\nAhşap model oyuncaklar\nAkıl oyunları\nAmbalaj tasarımı",
+          "D": "Ahşap yap boz oyuncak üretimini yapar.\nİş resmine uygun yap boz oyuncak imalat hazırlığı yapar\nBilgisayar kontrollü makineleri kullanarak üretimini yapar\nİş güvenliği sağlığı kuralları hatırlatılır.\nAhşap model oyuncak üretimini yapar.\nİş resmine uygun ahşap model oyuncak imalat hazırlığı yapar\nBilgisayar kontrollü makineleri kullanarak üretimini yapar\nAkıl oyunları üretimini yapar\nİş resmine uygun ahşap akıl oyununun imalat hazırlığını yapar\nBilgisayar kontrollü makineleri kullanarak üretimini yapar\nAmbalaj tasarımı yapar"
+        }
+      ],
+      "hash": "849ef9cab72b373e55ac92aa03dd7823de704cade36a69502d967ef0111f100a",
+      "formDate": "10.07.2025",
+      "grade": "11-12",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "AHŞAP RESTORASYONU 11-12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/mobilya.rar",
+      "units": [
+        {
+          "theme": "Ahşap Oyma",
+          "hours": "36",
+          "E": "Ahşap oyma araç-gereçlerini hazırlama\nAhşap oyma motifleri çizimi\nAhşap oyma teknikleri çalışması",
+          "D": "İş güvenliği kurallarına uyarak Ahşap oyma araç-gereçlerini hazırlar.\nOyma aletlerinin çalışma kuralları listelenir.\nAhşap oyma motifleri çizer.\nGeometrik motif çizimi ile başlanmalı.\nAhşap oyma teknikleri çalışması yapar."
+        },
+        {
+          "theme": "Ahşap Eskitme",
+          "hours": "24",
+          "E": "Ahşabı eskitmeye hazırlama\nEskitme yapma",
+          "D": "Ahşabı eskitme çalışmasına uygun hale getirir.\nBudak yakma kuralları listelenir.\nEmprenye yöntemleri sıralanır.\nKuralına uygun ahşaba eskitme yapar.\nEskitme için kullanılacak boyalar listelenir."
+        },
+        {
+          "theme": "Ahşap Sütun Ve Duvarlar",
+          "hours": "24",
+          "E": "Ahşap sütun yapma\nAhşap duvar yapma",
+          "D": "Ahşap sütunu doğru, eksiksiz ve kuralına uygun şekilde yapar.\nAhşap sütunu oluşturan elemanlar listelenir.\nAhşap duvarı doğru, eksiksiz ve kuralına uygun şekilde yapar.\nAhşap duvar birleştirme elemanları listelenir."
+        },
+        {
+          "theme": "Ahşap Tavan Ve Döşemeler",
+          "hours": "24",
+          "E": "Ahşap tavan restorasyonu\nAhşap döşeme restorasyonu",
+          "D": "Ahşap tavan restorasyon çalışmasını kabul edilebilir ölçütlerde sonuçlandırır.\nTavan kaplama elemanları listelenir.\nAhşap döşeme restorasyon çalışmasını kabul edilebilir ölçütlerde sonuçlandırır.\nTaban kaplama elemanlarını listeler."
+        },
+        {
+          "theme": "Dekupe Oyma İşlemleri",
+          "hours": "36",
+          "E": "El ile dekupa oyma\nMakine ile Dekupe oyma\nAhşap duvara dolgu ve kaplama yapma",
+          "D": "El ile dekupe oyma çalışmasını teknik kurallar çerçevesinde yapar.\nKesim kuralları açıklanır.\nMakine ile dekupe oyma çalışmasını teknik kurallar çerçevesinde yapar.\nMakinelerin kullanma talimatları izah edilir."
+        }
+      ],
+      "hash": "7955402e98e4dcb63940f1a82a42675133f54e82bd39416399e91141474bef4b",
+      "formDate": "10.07.2025",
+      "grade": "11-12",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "BİLGİSAYARLI DIŞ MEKAN DOĞRAMA RESMİ 11-12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/mobilya.rar",
+      "units": [
+        {
+          "theme": "Bilgisayarda Bahçe Mobilyası Çizimi",
+          "hours": "32",
+          "E": "Bahçe mobilyası cephe görünüşlerinin çizimi\nBahçe mobilyası 3 boyutlu çizimi",
+          "D": "Temel teknik resim ve CAD çizim kurallarına uygun bilgisayarda bahçe mobilyası cephe görünüşlerinin çizimini yapar.\nNet resim çizim kuralları açıklanır\nÖlçülendirme kuralları açıklanır\nRenklendirme ve desen taraması yapma açıklanır\nKesit yerleri belirleme ile ilgili kurallar açıklanır\nDetay resmi çizme kuralları açıklanır\nİki ve üç boyutlu çizim yapılacak bütün cephe mobilyaları için aynı sıralama ve kuralların geçerli olduğu hatırlatılır\nTemel teknik resim ve CAD çizim kurallarına uygun üç boyutlu bahçe mobilyası çizimini yapar."
+        },
+        {
+          "theme": "Bilgisayarda Ahşap Merdiven Çizimi",
+          "hours": "32",
+          "E": "Ahşap merdiven cephe görünüşlerinin çizimi\nAhşap merdiven 3 boyutlu çizimi",
+          "D": "Temel teknik resim ve CAD çizim kurallarına uygun bilgisayarda ahşap merdiven cephe görünüşlerinin çizimini yapar.\nTemel teknik resim ve CAD çizim kurallarına uygun üç boyutlu ahşap merdiven çizimini yapar."
+        },
+        {
+          "theme": "Bilgisayarda Mekan Doğraması Çizimi",
+          "hours": "48",
+          "E": "Bilgisayarla cam mekan cephe görünüşlerinin çizimi\nBilgisayarla kameriye (çardak) çizimi\nMekan doğraması 3 boyutlu çizimi",
+          "D": "Temel teknik resim ve CAD çizim kurallarına uygun bilgisayarda cam mekan cephe görünüşlerinin çizimini yapar.\nTemel teknik resim ve CAD çizim kurallarına uygun bilgisayarda kameriye(çardak) cephe görünüşlerinin çizimini yapar.\n3- Temel teknik resim ve CAD çizim kurallarına uygun üç boyutlu mekan doğraması çizimini yapar."
+        },
+        {
+          "theme": "Bilgisayarda Ahşap Çatı-Teras Ve Sundurma Çizimi",
+          "hours": "32",
+          "E": "Ahşap, çatı-teras ve sundurma cephe görünüşlerinin çizimi\nAhşap, çatı-teras ve sundurma 3 boyutlu çizimi",
+          "D": "Temel teknik resim ve CAD çizim kurallarına uygun bilgisayarda Ahşap, çatı-teras ve sundurma cephe görünüşlerinin çizimini yapar.\nTemel teknik resim ve CAD çizim kurallarına uygun üç boyutlu Ahşap, çatı-teras ve sundurma çizimini yapar."
+        }
+      ],
+      "hash": "df17ae486077e79cf72385c6275a28461429ef4b972830a75835dbcec7f7ef92",
+      "formDate": "10.07.2025",
+      "grade": "11-12",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "BİLGİSAYARLI MOBİLYA SÜSLEME RESMİ 11-12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/mobilya.rar",
+      "units": [
+        {
+          "theme": "Geometrik Motif Çizimi",
+          "hours": "12",
+          "E": "Ahşap yüzeyler için basit geometrik motifler çizmek\nAhşap yüzeyler için yıldız motifleri çizmek",
+          "D": "Ahşap yüzeyler için teknik resim tekniğine uygun basit geometrik motifler çizer.\nCAD ortamında doğrular yardımı ile basit geometrik çizim özelliklerini açıklanır\nCAD ortamında basit geometrik şekilleri kullanarak motifler çizdirilir\nAhşap yüzeyler için teknik resim tekniğine uygun yıldız motifleri çizer.\nCAD ortamında tek merkezli kompozisyonların çizim aşamalarını sırallanır\nCAD ortamında tek ve çift merkezli kompozisyonları temel mobilya formuna uygun çizdirilir"
+        },
+        {
+          "theme": "Bitkisel Motifler",
+          "hours": "18",
+          "E": "Ahşap yüzeyler için çiçek motifleri çizmek\nAhşap yüzeyler için yaprak motifleri çizmek\nAhşap yüzeyler için ağaç ve meyve motifleri çizmek",
+          "D": "Ahşap yüzeyler için teknik resim tekniğine uygun çiçek motifleri çizer.\nCAD ortamında çiçek çizim aşamaları açıklanır\nCAD ortamında temel mobilya formuna uygun çiçek çizdirilir\nAhşap yüzeyler için teknik resim tekniğine uygun yaprak motifleri çizer.\nCAD ortamında tek yaprak çizim aşamalarını açıklanır\nCAD ortamında genel forma uygun yaprak çizimleri yaptırılır\nAhşap yüzeyler için teknik resim tekniğine uygun ağaç ve meyve motifleri çizer.\nCAD ortamında stilize ağaç ve meyve motifi çizim aşamaları açıklanır\nCAD ortamında genel forma uygun ağaç ve meyve motifleri çizdirilir"
+        },
+        {
+          "theme": "Rumi Motifleri",
+          "hours": "12",
+          "E": "Ahşap Yüzeyler için rumi motif şekilleri çizmek\nAhşap yüzeyler için rumi kompozisyon çizmek",
+          "D": "Ahşap yüzeyler için teknik resim tekniğine uygun Rumi motif şekilleri çizer.\nRumi motif çeşitlerini açıklanır\nCAD ortamında genel forma uygun Rumi motif şekillerini çizdirilir\nAhşap yüzeyler için teknik resim tekniğine uygun Rumi kompozisyonlar çizer.\nCAD ortamında Kompozisyon yüzeylerinin çizimi açıklanır\nCAD ortamında genel forma uygun tek ve çok eksenli kompozisyon çizimini çizdirilir"
+        },
+        {
+          "theme": "İnsan Ve Hayvan Motifleri",
+          "hours": "12",
+          "E": "Ahşap yüzeyler için insan figürleri çizmek\nAhşap yüzeyler için stilize hayvan motifleri çizmek",
+          "D": "Ahşap yüzeyler için teknik resim tekniğine uygun insan figürleri çizer.\nİnsan figürleri çeşitlerini açıklanır\nCAD ortamında genel forma uygun insan figürleri çizdirilir\nAhşap yüzeyler için teknik resim tekniğine uygun stilize hayvan motifleri çizer.\nStilize hayvan motifleri çizim çeşitlerini açıklanır\nCAD ortamında genel kompozisyona hayvanları motifleri çizimini çizdirilir"
+        },
+        {
+          "theme": "Kenar Ve Kitabe Motifleri",
+          "hours": "18",
+          "E": "Ahşap yüzeyler için bordür çizmek\nAhşap yüzeyler için münhani motifleri çizmek",
+          "D": "Ahşap yüzeyler için teknik resim tekniğine uygun bordür çizer.\nBordür motif çeşitlerini açıklanır.\nAhşap yüzeyler için teknik resim tekniğine uygun münhani motifler çizer.\nMünhani motif çeşitlerini açıklanır\nAhşap yüzeyler için teknik resim tekniğine uygun yazı motifleri çizer.\nCAD ortamında Yazı motifleri çizim çeşitlerini açıklanır\nMotifler çizdirilir"
+        }
+      ],
+      "hash": "ab2233ef6a4f83ac3350bdf028295355a62e7e06a3d9ff154a55b4b4d07a3101",
+      "formDate": "10.07.2025",
+      "grade": "11-12",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "BİLGİSAYARLI İSKELET ÇİZİMİ 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/mobilya.rar",
+      "units": [
+        {
+          "theme": "Döşemeli Ahşap Sandalye Çizimi",
+          "hours": "32",
+          "E": "Döşemeli Ahşap Sandalye net resmi çizimi\nDöşemeli Ahşap Sandalye montaj resmi çizimi",
+          "D": "CAD çizim kurallarına uygun bilgisayarda döşemeli ahşap sandalye net resmini çizer.\nDöşemeli ahşap sandalye ölçülendirilmesi yaptırılır.\nBoyama ve desenlendirme yaptırılır.\nKesit ve detay yerleri belirlenir.\nKesit ve detaylar çizdirilir.\nCAD çizim kurallarına uygun bilgisayarda sandalye montaj resmini çizer\nHer bir parça üç boyutlu çizilir.\nParçaların zıvana delik gibi işlemleri çizilir.\nÇizilen parçalar bir araya getirilir.\nKopyası alınan çizim parçalarına uygun ölçüde ayrılarak numaralandırılır."
+        },
+        {
+          "theme": "Açık İskeletli Koltuk Çizimi",
+          "hours": "40",
+          "E": "Açık iskeletli koltuk net resim çizimi\nAçık iskeletli koltuk montaj resmi çizimi",
+          "D": "CAD çizim kurallarına uygun bilgisayarda açık iskeletli koltuk net resmini çizer.\nDöşemeli Açık iskeletli koltuk ölçülendirilmesi yaptırılır.\nBoyama ve desenlendirme yaptırılır.\nKesit ve detay yerleri belirlenir.\nKesit ve detaylar çizdirilir.\nCAD çizim kurallarına uygun bilgisayarda açık iskeletli koltuk montaj resmini çizer.\nHer bir parça üç boyutlu çizilir.\nParçaların zıvana delik gibi işlemleri çizilir.\nÇizilen parçalar bir araya getirilir.\nKopyası alınan çizim parçalarına uygun ölçüde ayrılarak numaralandırılır."
+        }
+      ],
+      "hash": "f8c620f6ecff1cbde5aa04581cee28847992213227533d3aab9bcf7c38321990",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "BİLGİSAYARLI İÇ MEKAN DOĞRAMA RESMİ 12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/mobilya.rar",
+      "units": [
+        {
+          "theme": "Bilgisayarda Ahşap Kapı Çizimi",
+          "hours": "40",
+          "E": "Bilgisayarda Ahşap Kapı Net Resmi Çizimi\nBilgisayarda Ahşap Kapı Kesiti Çizimi\nBilgisayarda Ahşap Kapı Detayı Çizimi",
+          "D": "Temel teknik resim ve CAD çizim kurallarına uygun Bilgisayarda Ahşap Kapı Net Resmini Çizer.\nİç kapı net resmi çizdirilir.\nDış kapı net resmi çizdirilir.\nÖlçülendirme kuralları anlatılır.\nDesen ve gölgelendirme çalışması yaptırılır.\nKesit yerleri belirleme kuralları anlatılır.\nTemel teknik resim ve CAD çizim kurallarına uygun Bilgisayarda Ahşap Kapı Kesitini Çizer.\nİç kapı kesit resmi çizdirilir.\nDış kapı kesit resmi çizdirilir.\nKesit resim üzerinden detay yerleri gösterilir.\nTemel teknik resim ve CAD çizim kurallarına uygun Bilgisayarda Ahşap Kapı Detayını Çizer.\nİç kapı detay resmi çizdirilir.\nDış kapı detay resmi çizdirilir.\nTarama kuralları açıklanır."
+        },
+        {
+          "theme": "Bilgisayarda Ahşap Pencere Çizimi",
+          "hours": "28",
+          "E": "Bilgisayarda Ahşap Pencere Net Resmi Çizimi\nBilgisayarda Ahşap pencere Kesiti Çizimi\nBilgisayarda Ahşap Pencere Detayı Çizimi",
+          "D": "Temel teknik resim ve CAD çizim kurallarına uygun Bilgisayarda Ahşap Pencere Net Resmini Çizer.\nKanatlı pencere net resmi çizdirilir.\nVasistaslı pencere net resmi çizdirilir.\nGiyotin pencere net resmi çizdirilir.\nPanjurlu pencere net resmi çizdirilir.\nÖlçülendirme kuralları anlatılır.\nDesen ve gölgelendirme çalışması yaptırılır.\nKesit yerleri belirleme kuralları anlatılır.\nTemel teknik resim ve CAD çizim kurallarına uygun Bilgisayarda Ahşap pencere Kesitini Çizer.\nKanatlı pencere kesit resmi çizdirilir.\nVasistaslı pencere kesit resmi çizdirilir.\nGiyotin pencere kesit resmi çizdirilir.\nPanjurlu pencere kesit resmi çizdirilir.\nKesit resim üzerinden detay yerleri belirleme kuralları anlatılır."
+        },
+        {
+          "theme": "Bilgisayarda Ara Bölme Çizimi",
+          "hours": "44",
+          "E": "Bilgisayarda Ara Bölme Net Resmi Çizimi\nBilgisayarda Ara Bölme Kesiti Çizimi\nBilgisayarda Ara Bölme Detayı Çizimi",
+          "D": "Temel teknik resim ve CAD çizim kurallarına uygun Bilgisayarda Ara Bölme Net Resmini Çizer.\nAra bölme net resmi çizdirilir.\nÖlçülendirme kuralları anlatılır.\nDesen ve gölgelendirme çalışması yaptırılır.\nKesit yerleri belirleme kuralları anlatılır.\nTemel teknik resim ve CAD çizim kurallarına uygun Bilgisayarda Ara Bölme Kesitini Çizer\nAra bölme kesit resmi çizdirilir.\nKesit resim üzerinden detay yerleri belirleme kuralları anlatılır.\nTemel teknik resim ve CAD çizim kurallarına uygun Bilgisayarda Ara Bölme Detayını Çizer.\nAra bölme detay resmi çizdirilir.\nTarama kuralları açıklanır."
+        },
+        {
+          "theme": "Bilgisayarda Tefriş Elemanları Çizimi",
+          "hours": "32",
+          "E": "Bilgisayarda Mağaza Vitrini Çizimi\nBilgisayarda Stant Çizimi",
+          "D": "Temel teknik resim ve CAD çizim kurallarına uygun Bilgisayarda Mağaza Vitrinini Çizer.\nMağaza vitrinleri net resmi çizdirilir.\nÖlçülendirme kuralları anlatılır.\nDesen ve gölgelendirme çalışması yaptırılır.\nKesit yerleri belirleme kuralları anlatılır.\nKesit resmi çizdirilir.\nKesit resim üzerinden detay yerleri belirleme kuralları anlatılır.\nDetay resmi çizdirilir.\nTarama kuralları açıklanır.\nTemel teknik resim ve CAD çizim kurallarına uygun Bilgisayarda Stant Çizimini Yapar.\nStand net resmi çizdirilir.\nÖlçülendirme kuralları anlatılır.\nDesen ve gölgelendirme çalışması yaptırılır.\nKesit yerleri belirleme kuralları anlatılır."
+        }
+      ],
+      "hash": "c6d67c36dd6b8efcdaf8720be9005b676411b3111495198dc1cf1cdc52b6f17a",
+      "formDate": "10.07.2025",
+      "grade": "12",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "BİLGİSAYARLI İŞYERİ MEKAN TASARIMI 11-12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/mobilya.rar",
+      "units": [
+        {
+          "theme": "Büro Tasarımı",
+          "hours": "36",
+          "E": "Büro yerleşim planı ve cephe görünüşleri çizimi\nÜç boyutlu büro mobilyaları çizimi",
+          "D": "Temel teknik resim ve CAD çizim kurallarına uygun büro yerleşim planını ve cephe görünüşlerinin çizimini yapar.\nNet resim çizim kuralları açıklanır.\nCephe Ölçülendirme kuralları açıklanır.\nRenklendirme ve desen taraması yapma açıklanır\nKesit yerleri belirleme ile ilgili kurallar açıklanır\nDetay resmi çizme kuralları açıklanır\n3 boyutlu Cephe görünüşü çizilecek tüm mobilyalar için aynı sıralama ve kuralların geçerli olduğu hatırlatılır.\nTemel teknik resim ve CAD çizim kurallarına uygun 3 boyutlu büro mobilyalarının çizimini yapar."
+        },
+        {
+          "theme": "Mağaza Tasarımı",
+          "hours": "36",
+          "E": "Mağaza yerleşim planı ve cephe görünüşleri çizimi\nÜç boyutlu mağaza mobilyaları çizimi",
+          "D": "Temel teknik resim ve CAD çizim kurallarına uygun mağaza yerleşim planını ve cephe görünüşlerinin çizimini yapar.\nTemel teknik resim ve CAD çizim kurallarına uygun 3 boyutlu mağaza mobilyalarının çizimini yapar."
+        },
+        {
+          "theme": "Eczane Tasarımı",
+          "hours": "36",
+          "E": "Eczane yerleşim planı ve cephe görünüşleri çizimi\nÜç boyutlu eczane mobilyaları çizimi",
+          "D": "1-Temel teknik resim ve CAD çizim kurallarına uygun eczane yerleşim planını ve cephe görünüşlerinin çizimini yapar.\n2-Temel teknik resim ve CAD çizim kurallarına uygun 3 boyutlu eczane mobilyalarının çizimini yapar."
+        },
+        {
+          "theme": "Kuaför Tasarımı",
+          "hours": "36",
+          "E": "Kuaför yerleşim planı ve cephe görünüşleri çizimi\nÜç boyutlu kuaför mobilyaları çizimi",
+          "D": "1-Temel teknik resim ve CAD çizim kurallarına uygun kuaför yerleşim planını ve cephe görünüşlerinin çizimini yapar.\n2-Temel teknik resim ve CAD çizim kurallarına uygun 3 boyutlu kuaför mobilyalarının çizimini yapar."
+        }
+      ],
+      "hash": "173aca43cabbf019e9a494cd1bad369d34b4f9cc506a12531a496adcdbba4486",
+      "formDate": "10.07.2025",
+      "grade": "11-12",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "DÖŞEME UYGULAMALARI 12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/mobilya.rar",
+      "units": [
+        {
+          "theme": "Aplet Döşeme",
+          "hours": "24",
+          "E": "Düz aplet döşeme\nDairesel aplet döşeme",
+          "D": "Aplet döşeme yapar.\nİşe uygun kumaş seçimi yaptırılır\nDesen ve dokuma yönü tespit ettirilir\nKumaş teloraya dört köşesinden sabitlettirilir\nKumaş gerilerek çaktırılır\nAlt bezi çaktırılır\nDairesel aplet döşeme yapar\nİşe uygun kumaş seçimi yaptırılır\nDesen ve dokuma yönü tespit ettirilir\nKumaş teloraya dört köşesinden sabitlettirilir\nKumaş gerilerek çaktırılır\nAlt bezi çaktırılır\nFitilli döşemede alt bezi fitille birlikte çaktırılır"
+        },
+        {
+          "theme": "Kolonlu Döşeme",
+          "hours": "32",
+          "E": "Ön hazırlığı yapılmış kolonlu teloraya yüz kumaş çakımı\nKolonlu teloraya alt bezi çakımı",
+          "D": "Ön hazırlığı yapılmış kolonlu teloraya yüz kumaş çakımı yapar.\nİşe uygun kumaş seçimi yaptırılır\nDesen ve dokuma yönü tespit ettirilir\nKumaş teloraya dört köşesinden sabitlettirilir.\nKumaş gerilerek çaktırılır.\nKolonlu teloraya alt bezi çakımı yapar\nAlt bezi gerdirilerek çaktırılır"
+        },
+        {
+          "theme": "Zigzag Yaylı Döşeme",
+          "hours": "32",
+          "E": "Zigzag yaylı döşemeye yüz kumaşı çakımı\nZigzag yaylı döşemeye alt bezi çakımı",
+          "D": "Zigzag yaylı döşemeye yüz kumaş çakımı yapar\nİşe uygun kumaş seçimi yaptırılır\nDesen ve dokuma yönü tespit ettirilir\nKumaş teloraya dört köşesinden sabitlettirilir\nKumaş gerilerek çaktırılır\nZigzag yaylı döşemeye uygun alt bezi çakımı yapar.\nAlt bezi gerdirilerek çaktırılır"
+        },
+        {
+          "theme": "Kapitone Döşeme",
+          "hours": "56",
+          "E": "Süngerin delinmesi\nYüz kumaş kesimi\nYüz kumaşın markalanması\nYüz kumaşın iple çakılması\nDüğmelerin bağlanması\nArka kumaşın fitille çakılması",
+          "D": "Süngeri deler.\nDelik yerlerinin markalaması yaptırılır\nDelik aparatıyla delikler deldirilir\nYüz kumaş kesimi yapar.\nYüz kumaşı hesaplamaları yapılarak kestirilir\nYüz kumaşını markalar.\nYüz kumaşı markalaması yaptırılır\nYüz kumaşın iple çakılmasını yapar.\nMarkalama yerlerine ip bağlattırılır\nBağlanılan ipler süngerdeki deliklerden geçirilerek arka yüzeyden fona çakımı yaptırılır\nKumaş katlanarak kapitone pileleri elle düzenlettirilir\nDüğmeleri bağlar\nUygun düğme seçimi yaptırılır\nDüğmeye uygun özellikte ve ölçüde ip bağlatılır"
+        }
+      ],
+      "hash": "3bdebecc4a968facab8dceb65de569a703a1b1959c5abe3cb5a1c046b75c5fb0",
+      "formDate": "10.07.2025",
+      "grade": "12",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "DÖŞEMEDE KESİM VE DİKİŞ 12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/mobilya.rar",
+      "units": [
+        {
+          "theme": "Dikiş Uygulamaları",
+          "hours": "57",
+          "E": "Düz dikiş\nZigzaglı dikiş\nDairesel dikiş\nSpor dikiş\nFitil dikiş",
+          "D": "Düz dikiş uygulaması yapar\nKumaşın rengine ve cinsine uygun makineye iplik taktırılır\nMasura ayarları yaptırılır\nMakine ayarı yaptırılır\nDüz dikiş uygulaması yaptırılır\nZigzaglı dikiş yapar.\nKumaşın rengine ve cinsine uygun makineye iplik taktırılır\nMasura ayarları yaptırılır\nMakine ayarı yaptırılır\nZigzaglı dikiş uygulaması yaptırılır\nDairesel dikiş yapar.\nKumaşın rengine ve cinsine uygun makineye iplik taktırılır\nMasura ayarları yaptırılır\nMakine ayarı yaptırılır"
+        },
+        {
+          "theme": "Fermuar Uygulamaları",
+          "hours": "24",
+          "E": "Düz fermuarlı dikiş\nGizli fermuarlı dikiş",
+          "D": "Düz fermuarlı dikiş yapar.\nKumaşın rengine ve cinsine uygun makineye iplik taktırılır\nMasura ayarları yaptırılır\nMakine ayarı yaptırılır\nFermuara uygun anahtar taktırılır\nDüz fermuar dikişi yaptırılır\nGizli fermuarlı dikiş yapar.\nKumaşın rengine ve cinsine uygun makineye iplik taktırılır\nMasura ayarları yaptırılır\nMakine ayarı yaptırılır\nFermuara uygun anahtar taktırılır\nGizli fermuar dikişi yaptırılır"
+        },
+        {
+          "theme": "Yüzey Desen Ve Dikişleri",
+          "hours": "27",
+          "E": "Yüzeye motif işlemleri\nÇima dikişi",
+          "D": "Yüzeye motif işlemeleri yapar.\nKumaşın rengine ve cinsine uygun makineye iplik taktırılır\nMasura ayarları yaptırılır\nMakine ayarı yaptırılır\nKumaş yüzeyine motife uygun markalama yaptırılır\nMarkalama çizgileri üzerinden dikiş yaptırılır\nÇima dikişi yapar.\nKumaşın rengine ve cinsine uygun makineye iplik taktırılır\nMasura ayarları yaptırılır\nMakine ayarı yaptırılır\nKumaş yüzeyine markalama yaptırılır\nMarkalama çizgileri üzerinden çima dikişi yaptırılır"
+        }
+      ],
+      "hash": "09d6387ea797d97f636ca7dae340116b63f447c6c402635577e036bec0cf81cf",
+      "formDate": "10.07.2025",
+      "grade": "12",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "KEŞİF VE MALİYET 11-12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/mobilya.rar",
+      "units": [
+        {
+          "theme": "İç Mekanda Keşif",
+          "hours": "27",
+          "E": "1.1. Mimari Mekânda Ölçü Alma – 1.1.1. Ölçü Aletleri\n1.1. Mimari Mekânda Ölçü Alma – 1.1.2. Ölçü Alma Kuralları\n1.2. Donatı Elemanlarının Keşfi – 1.2.1. Mobilya Elemanları\n1.2. Donatı Elemanlarının Keşfi – 1.2.2. Donatı Keşif Hazırlama Aşamaları\n1.2. Donatı Elemanlarının Keşfi – 1.2.3. Keşif Cetveli\n1.4. İş Resminin Çizilmesi – 1.4.1. Elektrik ve Sıhhi Tesisat Elemanlarının Krokide Gösterilmesi\n1.4. İş Resminin Çizilmesi – 1.4.2. Mobilya Elemanlarının Krokide Gösterilmesi",
+          "D": "Ölçü aletlerini kullanarak mekân ölçüsünü eksiksiz alır.\nÖlçü alma kuralları açıklanır.\nMobilya elemanları sınıflandırılır.\nDonatı keşif hazırlama aşamaları açıklanır.\nHazırlanan ince yapı keşfini kurallara uygun kesif cetveline doldurur.\nSıva, boya, tavan kaplama, yer döşemesi, duvar kaplaması, doğrama, cam yüzeyler, merdiven, alçı- kartonpiyerin keşif hazırlama aşamaları açıklanır.\nSıhhi ve elektrik tesisat yerleri belirtilir.",
+          "weights": "1,3,2,2,8,1,1"
+        },
+        {
+          "theme": "İç Mekanda Metraj",
+          "hours": "63",
+          "E": "2.1. Uzunluk, Hacim, Alan Ölçü Birimleri ve Kullanıldığı – 2.1.1. Uzunluk Hesaplamaları\n2.1. Uzunluk, Hacim, Alan Ölçü Birimleri ve Kullanıldığı – 2.1.2. Alan Hesaplamaları\n2.1. Uzunluk, Hacim, Alan Ölçü Birimleri ve Kullanıldığı – 2.1.3. Hacim Hesaplamaları\n2.1. Uzunluk, Hacim, Alan Ölçü Birimleri ve Kullanıldığı – 2.1.4. Uzunluk, Hacim ve Alan Ölçülerinin Hesaplanması",
+          "D": "Metraj hazırlama için uzunluk, hacim ve alan ölçü birimlerini doğru hesaplar.\nBirimlerin birbirine çevrilmesi ile ilgili örnek uygulamalar yaptırılır.\nMalzemeye uygun fire oranları açıklanır.\nKullanacağı malzeme standartlarını açıklar.",
+          "weights": "2,2,2,2"
+        },
+        {
+          "theme": "İş Anlaşması",
+          "hours": "18",
+          "E": "3.1. Fiyat Teklifi Hazırlama – 3.1.1. Teklif Birim Fiyatlı İşlerde Teklif Mektubu\n3.1. Fiyat Teklifi Hazırlama – 3.1.2. Anahtar Teslimi Götürü Bedel Teklif Mektubu\n3.2. Teknik Şartname Hazırlama – 3.2.1. Sözleşme\n3.2. Teknik Şartname Hazırlama – 3.2.2. Şartname\n3.3. İş Programı Hazırlama – 3.3.1. Çubuk Programlama Yöntemi (GANTT Şeması)",
+          "D": "İş resmine uygun fiyat teklifi hazırlar.\nFiyat teklifi hazırlama çeşitleri ve kuralları açıklanır.\nSözleşme ve içeriği açıklanır.\nŞartname ve çeşitleri açıklanır.\nYapılacak işe uygun iş programı hazırlar.",
+          "weights": "1,7,1,5,5"
+        }
+      ],
+      "hash": "7b8257a30ba2e49ea0d14505b00a4072b7027e84141c1c4a7eeb7fd230565e8a",
+      "formDate": "10.07.2025",
+      "grade": "11-12",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/KEŞİF VE MALİYET 11-12 (Mobilya ve İç Mekan Tas).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "MESLEKİ YABANCI DİL 11-12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/mobilya.rar",
+      "units": [
+        {
+          "theme": "Mobilya Ve İç mekan Tasarımı İle İlgili Temel Kavramlar",
+          "hours": "20",
+          "E": "Ağaç çeşitleri ve kullanılan el aletleri\nMekanı oluşturan tasarım ürünleri",
+          "D": "Mobilya sektöründe kullanılan ağaç çeşitlerini yabancı dilde kullanır.\nMekanı oluşturan tasarım ürünlerini yabancı dilde kullanır."
+        },
+        {
+          "theme": "Mobilya Üretim Teknolojisi İle İlgili Temel Kavramlar",
+          "hours": "24",
+          "E": "Panel mobilya üretimi ile ilgili temel kavramlar\nMasif mobilya üretimi ile ilgili temel kavramlar",
+          "D": "Panel mobilya üretimi ile ilgili temel kavramları yabancı dilde kullanır.\nMasif mobilya üretimi ile ilgili temel kavramları yabancı dilde kullanır."
+        },
+        {
+          "theme": "Mobilya Siparişi",
+          "hours": "28",
+          "E": "Sipariş ve planlama\nFirma içi ve dışı yazışmalar",
+          "D": "Sipariş ve planlama ile ilgili kavramları yabancı dilde kullanır ve yazar.\nFirma içi ve dışı yazışmalarla ilgili temel düzeyde cümleler kurar."
+        }
+      ],
+      "hash": "d92420e3c12adb67219a11fcd0d0ee7deca9b2f97004e166367282956da7a0f2",
+      "formDate": "10.07.2025",
+      "grade": "11-12",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/MESLEKİ YABANCI DİL 11-12 (Mobilya ve İç Mekan Tas).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "MOBİLYA KONTROL VE PAZARLAMA 11-12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/mobilya.rar",
+      "units": [
+        {
+          "theme": "Verimlilik Ve İş Etüdü",
+          "hours": "16",
+          "E": "İşletmede verimlilik ve iş etüdü uygulamaları yapma\nMetod etüdünün uygulamasını yapma.",
+          "D": "Mobilya üretiminin planlamasını ve iş etüdü uygulamalarını yapar.\nVerimliliği arttırma çalışmaları açıklanır\nİş etüdü uygulamaları açıklanır\nMobilya üretiminin planlamasını ve metod ölçümlerini yapar.\nMetod etüdü uygulaması açıklanır\nZaman etüdleriyle iş seçimi açıklanır\nEtüd sonuçlarını standart zamana uyarlaması açıklanır\nMakine işleri için zaman standartlarını belirlemesi açıklanır"
+        },
+        {
+          "theme": "Kalite Kontrol",
+          "hours": "30",
+          "E": "Kalite Kontrol Yapma\nMuayene Yapma\nKalite Güvencesini ve ISO 9000 Kalite Güvencesi Sistemi Yapma\nKalite Sistem Kurma Süreci\nBelgelendirme Süreci",
+          "D": "Kalite kontrol uygulamalarını yapar.\nÜretim için gerekli planlamaları ve hazırlıklar açıklanır\nMuayene uygulamalarını yapar.\nMalzeme muayenesi açıklanır\nMalzemelerden örnekleme yapma açıklanır\nÖrnekleme planları açıklanır\nKalite Sistem Güvencesi oluşturur.\nKalite sistem güvencesi açıklanır\nKalite sistem kurma süreci oluşturur.\nKalite sistem kurma sürecini açıklanır\nBelgelendirme aşamalarını oluşturur.\nBelgelendirme aşamaları açıklanır"
+        },
+        {
+          "theme": "Satış Ve Pazarlama",
+          "hours": "26",
+          "E": "Müşteri Memnuniyeti\nMüşteri ile İletişim\nÜrün hazırlama\nSatış Teknikleri",
+          "D": "Müşteri memnuniyeti için gerekli çalışmaları yapar.\nPörtfeydeki müşterileri ile farklı iletişim yöntemleri ile irtibat sağlama açıklanır\nMüşterilerin itirazlarını karşılama teknikleri açıklanır\nMüşteri ile iyi bir iletişim için gerekli konuşma (diksiyon) önemi açıklanır\nMüşteri ile iletişimi sağlar.\nMüşteri dinleme ve anlama için etkin konuşma açıklanır\nBeden dili ile iletişim açıklanır\nAnket düzenleme ve değerlendirme yapımı açıklanır\nÜrün hazırlama çalışması yapar.\nÜretilen ürünün niteliğini gruplandırır, sunumunu yapma işlemleri açıklanır\nSarf malzemelerini çeşitlendirme açıklanır\nÜrün hazırlığı yapma açıklanır\nSatış bölgesi araştırması ve anketi yapma açıklanır\nSatış yeri istiflemesi, temizlik ve paketlemesi açıklanır"
+        }
+      ],
+      "hash": "acb6c88556446b066684e71caf44f3e3390c026a4de2d12bbb23575f2423c5fa",
+      "formDate": "10.07.2025",
+      "grade": "11-12",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "MOBİLYA MONTAJ İŞLEMLERİ 11-12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/mobilya.rar",
+      "units": [
+        {
+          "theme": "Montaj Kitapçığı Hazırlama",
+          "hours": "63",
+          "E": "1.1. Kitaplık Mobilyasının Katı Modelleme Çizimi – 1.1.1. Kitaplık Ürün ve Parça Kodlarını Oluşturma\n1.1. Kitaplık Mobilyasının Katı Modelleme Çizimi – 1.1.2. Kitaplığın Katı Modelinin Renklendirilmesi / 1.1.3. Kitaplık Katı Modelinin Patlatılmış Çizimi\n1.1. Kitaplık Mobilyasının Katı Modelleme Çizimi – 1.1.4. Kitaplık Aksesuarlarını Belirleme / 1.1.5. Kitaplığın Çizim ve Montaj Talimatları\n1.2. Çalışma Masası Mobilyasının Katı Modelleme Çizimi – 1.2.1. Çalışma Masası Ürün ve Parça Kodlarını Oluşturma\n1.2. Çalışma Masası Mobilyasının Katı Modelleme Çizimi – 1.2.2. Çalışma Masası Katı Modelinin Renklendirilmesi\n1.2. Çalışma Masası Mobilyasının Katı Modelleme Çizimi – 1.2.4. Çalışma Masası Aksesuarlarını Belirleme / 1.2.5. Çalışma Masasının Çizim ve Montaj Talimatları\n1.3. Tv Ünitesi Mobilyasının Katı Modelleme Çizimi – 1.3.1. TV Ünitesinin Ürün ve Parça Kodlarını Oluşturma\n1.3. Tv Ünitesi Mobilyasının Katı Modelleme Çizimi – 1.3.2. TV Ünitesi Katı Modelinin Renklendirilmesi / 1.3.3. TV Ünitesi Katı Modellemenin Patlatılmış Çizimi\n1.3. Tv Ünitesi Mobilyasının Katı Modelleme Çizimi – 1.3.4. TV Ünitesi Aksesuarlarını Belirleme / 1.3.5. TV Ünitesinin Çizim ve Montaj Talimatları\n1.4. Yemek Masası Mobilyasının Katı Modelleme Çizimi – 1.4.1. Yemek Masası Ürün ve Parça Kodlarını Oluşturma\n1.4. Yemek Masası Mobilyasının Katı Modelleme Çizimi – 1.4.2. Yemek Masası Katı Modelinin Renklendirilmesi\n1.4. Yemek Masası Mobilyasının Katı Modelleme Çizimi – 1.4.4. Yemek Masası Aksesuarlarını Belirleme / 1.4.5. Yemek Masasının Çizim ve Montaj Talimatları",
+          "D": "Teknik resim ve CAD çizim tekniğine uygun kitaplığın katı modelini çizer.\nÜrün kodu ve parça kodlarını oluşturur.\nKatı modelleme çizimi yapar.\nKatı modeli patlatılmış çizimini yapar.\nAksesuarlarını belirtir.\nMontaj sırasına göre işlem basamaklarının çizim ve montaj talimatlarını yapar.\nÜrün kodu ve parça kodlarını oluşturur.\nKatı modelleme çizimi yapar.\nKatı modeli patlatılmış çizimini yapar.\nAksesuarlarını belirtir.\nMontaj sırasına göre işlem basamaklarının çizim ve montaj talimatlarını yapar.\nTeknik resim ve CAD çizim tekniğine uygun TV ünitesinin katı modelini çizer.",
+          "weights": "2,3,15,1,2,11,1,3,12,12,3,3"
+        },
+        {
+          "theme": "Mobilya Montaj İşlemleri",
+          "hours": "45",
+          "E": "2.1. Kurulum Montaj Şemasını Okuma – 2.1.1. Teknik Resim ve CAD Çizim Montaj Talimatlarını Okuma\n2.1. Kurulum Montaj Şemasını Okuma – 2.1.2. İşlem Sırasına Göre Parçaları Ayırma\n2.2. Montaj Aksesur ve Aletlerini Hazırlama – 2.2.1. Mobilya İçin Gerekli Aksesuarları Hazırlama\n2.2. Montaj Aksesur ve Aletlerini Hazırlama – 2.2.2. Bağlantı Elemanlarını Uygun El Aletleriyle Monte Etme\n2.3. Mobilya Kurulumu Yapma – 2.3.1. Montaj İşlem Sırasına Göre Parçaları Birleştirme\n2.3. Mobilya Kurulumu Yapma – 2.3.2. Hareketli Mobilya Parçalarının Birleştirilmesi 103 Öğrenme\n2.3. Mobilya Kurulumu Yapma – 2.3.3. Su Terazisiyle Mobilya Ayarlarını Yapma 104 gösterir",
+          "D": "Teknik resim ve CAD çizim tekniğine uygun çizilmiş montaj talimatını okur.\nKitapçığın işlem sırasına göre parçaları ayırır.\nKurulumu yapılacak mobilya için gerekli aksesuar ve aletleri hazırlığını yapar.\nBağlantı elemanlarını uygun el takımları ile kullanılacağı yere monte eder.\nMontaj talimatnamesine göre mobilyanın kurulumunu yapar.\nMontaj işlem sırasına göre uygun el takımlarıyla mobilya parçalarının birleştirmesini yapar.\nHareketli mobilya parçalarının ayarlarını yapar."
+        }
+      ],
+      "hash": "613d540f2711c965b0f7b1c08c3f4613ceeddcb78e6bb50f61f45262a40b5ef7",
+      "formDate": "10.07.2025",
+      "grade": "11-12",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/MOBİLYA MONTAJ İŞLEMLERİ 11-12 (MOBİLYA VE İÇ MEKAN TASARIMI).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "MOBİLYA UYGULAMALARI 11-12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/mobilya.rar",
+      "units": [
+        {
+          "theme": "Panel İşler",
+          "hours": "70",
+          "E": "1.1. Ecza Dolabı Yapımı – 1.1.1. Ecza Dolabı İş Resminin Çizilmesi\n1.1. Ecza Dolabı Yapımı – 1.1.2. Kesim ve Malzeme Listesinin Hazırlanması\n1.1. Ecza Dolabı Yapımı – 1.1.3. Ecza Dolabı Parçalarının Hazırlanması / 1.1.4. Ecza Dolabı Montaj (Birleştirme) Konstrüksiyonlarını Hazırlama\n1.1. Ecza Dolabı Yapımı – 1.1.5. Gövde Montajını Yapma\n1.1. Ecza Dolabı Yapımı – 1.1.6. Sürme Cam Kapak Hazırlama ve Cam Kapak Montajı Yapma / 1.1.7. Üst Yüzey İşlemleri Yapma\n1.1. Ecza Dolabı Yapımı – 1.1.8. Arkalık Hazırlama ve Gövdeye Takma\n1.1. Ecza Dolabı Yapımı – 1.1.9. Ecza Dolabı Kullanım Yeri Seçimi ve Montajı Hakkında Dikkat Edilmesi Gereken Hususlar\n1.2. Komodin Yapımı – 1.2.1. Komodin İş Resmi Çizme / 1.2.2. Komodin Kesim ve Malzeme Listesi Hazırlama\n1.2. Komodin Yapımı – 1.2.3. Komodin İş Parçalarını Hazırlama\n1.2. Komodin Yapımı – 1.2.4. Komodin Montaj Konstrüksiyonlarını Hazırlama / 1.2.5. Gövde Montajı Yapma ve Aksesuar Takma\n1.2. Komodin Yapımı – 1.2.6. Arkalık Yapma\n1.2. Komodin Yapımı – 1.2.7. Çekmece Kutusu Yapma / 1.2.8. Kapak Montajı Yapma",
+          "D": "İş sağlığı ve güvenliği kurallarına uyarak düzgün, ölçüsünde, kurallara uygun şekilde Ecza dolabı yapar.\nİş sağlığı ve güvenliği kurallarına uyarak düzgün, ölçüsünde, kurallara uygun şekilde Ecza dolabı yapar.\nİş resmine uygun kesim ve malzeme listesi hazırlanır.\nDolap toplama konstrüksiyon kuralları açıklanır.\nGövde bağlantısında kavela veya yabancı çıta birleştirme kullanılır.\nGövde bağlantısında kavela veya yabancı çıta birleştirme kullanılır.\nArkalık konstrüksiyonu lambalı olmalıdır.\nİş sağlığı ve güvenliği kurallarına uyarak düzgün, ölçüsünde, kurallara uygun şekilde komodin yapar.\nİş resmini tasarlarken Çekmece ve kapaklı olmasına dikkat edilir.\nİş resmini tasarlarken Çekmece ve kapaklı olmasına dikkat edilir.\nGövde bağlantısında Minifix ve T bağlantı elemanları kullanılmalıdır.\nArkalık konstrüksiyonu kinişli olmalıdır.",
+          "weights": "1,1,7,2,3,1,7,3,4,8,2,2"
+        },
+        {
+          "theme": "Masif İşler",
+          "hours": "74",
+          "E": "2.1. Sehpa Yapımı – 2.1.1. Zigon Sehpa Resminin Çizilmesi\n2.1. Sehpa Yapımı – 2.1.2. Kesim ve Malzeme Listesinin Hazırlanması\n2.1. Sehpa Yapımı – 2.1.3. Sehpa Parçalarının Kesilmesi\n2.1. Sehpa Yapımı – 2.1.4. Zigon Sehpa Ayağı Hazırlamak / 2.1.5. Marketri Uygulaması Yapılması\n2.1. Sehpa Yapımı – 2.1.6. Üst Yüzey İşlemlerinin Yapılması\n2.1. Sehpa Yapımı – 2.1.7. Gövde Montajının Yapılması\n2.2. Ekmek Dolabı Yapımı – 2.2.1. Ekmek Dolabı İş Resminin Çizilmesi\n2.2. Ekmek Dolabı Yapımı – 2.2.3. Ekmek Dolabı Parçalarının Hazırlanması / 2.2.4. Birleşim Elemanlarının Hazırlanması\n2.2. Ekmek Dolabı Yapımı – 2.2.5. Gövde Yapımı\n2.2. Ekmek Dolabı Yapımı – 2.2.6. Kapak Yapılması\n2.2. Ekmek Dolabı Yapımı – 2.2.7. Çekmece Yapımı\n2.2. Ekmek Dolabı Yapımı – 2.2.8. Masif Ahşabı Koruma / 2.2.9. Ekmek Dolabı Montajı Yapılması",
+          "D": "İş sağlığı ve güvenliği kurallarına uyarak düzgün, ölçüsünde, kurallara uygun şekilde sehpa yapar.\nİş sağlığı ve güvenliği kurallarına uyarak düzgün, ölçüsünde, kurallara uygun şekilde sehpa yapar.\nSehpa çizimi tasarlanırken zigon olmasına dikkat edilmelidir.\nSehpa çizimi tasarlanırken zigon olmasına dikkat edilmelidir.\nSehpa konstrüksiyonunda Zıvanalı ayak kayıt birleştirme kullanılmalıdır.\nSehpa konstrüksiyonunda Zıvanalı ayak kayıt birleştirme kullanılmalıdır.\nSehpa tablasının yapımında marketri çalışması uygulanmalıdır.\nSehpa tablasının yapımında marketri çalışması uygulanmalıdır.\nİş sağlığı ve güvenliği kurallarına uyarak düzgün, ölçüsünde, kurallara uygun şekilde ekmek dolabı yapar.\nİş sağlığı ve güvenliği kurallarına uyarak düzgün, ölçüsünde, kurallara uygun şekilde ekmek dolabı yapar.\nEkmek dolabı tasarlanırken kapak konstrüksiyonu Stor olarak düşünülmelidir.\nEkmek dolabı tasarlanırken kapak konstrüksiyonu Stor olarak düşünülmelidir.",
+          "weights": "3,3,2,21,3,7,3,2,2,3,3,3"
+        }
+      ],
+      "hash": "f4df51f977e81abab63a7ecc5447adf1a5fb6a3c31a339d1b2608325c3ad6c2a",
+      "formDate": "10.07.2025",
+      "grade": "11-12",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/MOBİLYA UYGULAMALARI 11-12 (Mobilya ve İç Mekan Tas).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "BİLGİSAYAR KONTROLLÜ MAKİNELERDE ÜRETİM (CNC) 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/mobilya.rar",
+      "units": [
+        {
+          "theme": "MOBİLYA ÜRETİMİNDE CAD/CAM PROGRAM KULLANMA",
+          "hours": "48",
+          "E": "1.1. Cam Programı ile Çizim Yapma – 1.1.1. CAM Programının Kurulması / 1.1.2. CAM Programını Çalıştırma\n1.1. Cam Programı ile Çizim Yapma – 1.1.3. CAM Program Arayüzü / 1.1.5. Radyal Menü\n1.2. Çizim Sayfası ve Ekran Kontrol Ayarları – 1.2.1. CAM Programı Özelleştirme / 1.2.2. CAM Programı Çizim Sayfası\n1.2. Çizim Sayfası ve Ekran Kontrol Ayarları – 1.2.3. CAM Programı Yakalama Komutları / 1.2.5. CAM Programı Düzenleme Komutları\n1.2. Çizim Sayfası ve Ekran Kontrol Ayarları – 1.2.6. CAM Programı Özellik Tanımlama / 1.2.7. CAM Programı Görünüm Komutları\n1.3. Cam Pogramı Üç Boyutlu Çizim – 1.3.1. 3D Sekmesi / 1.3.3. 3D ve Yüzeyler Paneli\n1.4. Cam Programına Dışarıdan Çizim Aktarma ve Çizim Verme – 1.4.1. CAD Dosyası Al / 1.4.2. CAD Dosyası Ver\n1.5. Cam Programına Takım Yolu Oluşturma ve Simülasyon Yapma – 1.5.1. Takım Seç / 1.5.3. Takım Yönü\n1.5. Cam Programına Takım Yolu Oluşturma ve Simülasyon Yapma – 1.5.4. Kaba veya Bitiş / 1.5.5. Cam Programında Simülasyon Yapma\n1.5. Cam Programına Takım Yolu Oluşturma ve Simülasyon Yapma – 1.5.6. Boşaltma / 1.5.8. Delik / Makine Oyukları\n1.5. Cam Programına Takım Yolu Oluşturma ve Simülasyon Yapma – 1.5.9. Çoklu Delme / 1.5.10. Manuel Takım Yolu\n1.5. Cam Programına Takım Yolu Oluşturma ve Simülasyon Yapma – 1.5.11. Spline ve Polyline Boyunca İşle / 1.5.13. Cam Programında NC Dosyası İşlemleri",
+          "D": "Bilgisayar karşısında ergonomik oturuş kurallarına uyarak CAM programı ile çizim yapar.\nYasal program kullanma ilkelerine uygun CAM programının kurulumunu açıklanır\nİşlem yapılacak işe uygun program menülerini kullanımı açıklanır\nYeni dosya açar ve kayıt yaptırılır\nBilgisayar karşısında ergonomik kullanım özelliklerine uyarak çizim sayfası ve ekran kontrol ayarlarını yapar.\nAraç çubuklarının yerlerini isteğe ve ihtiyaca göre değiştirme açıklanır\nEkran kontrol komutlarını açıklanır\nÇizim sınırlarını belirlenmesi yaptırılır\nÇizim ayarları diyalog kutusunu kullanarak gerekli belirlemeleri ve ayarları yaptırılır\nDosyalama ilkelerine uygun yaptığı işlemler kayıt ettirilir\nErgonomik kullanıma dikkat ederek bilgi-sayarda iki boyutlu ve üç boyutlu çizim yapar.\nÇizimi yapılacak iş resmine uygun iki boyutlu çizim ekranını düzenleme açıklanır",
+          "weights": "3,3,6,27,13,9,2,4,6,13,5,5"
+        },
+        {
+          "theme": "CNC MAKİNELERİNDE EBATLAMA",
+          "hours": "18",
+          "E": "2.1. Cnc Ebatlama Makinesinin Kısımları – 2.1.1. CNC Ebatlama Makinesine Veri Girişi ve Optimizasyon Yapma\n2.2. Cnc Tezgâhında Ebatlama İşlemi Yapma – 2.2.1. CNC Ebatlama Makinesinin Açılması ve Eksenlerini Sıfırlama\n2.2. Cnc Tezgâhında Ebatlama İşlemi Yapma – 2.2.2. CNC Ebatlama Makinesi İle Otomatik ve Manuel Kesim\n2.2. Cnc Tezgâhında Ebatlama İşlemi Yapma – 2.2.3. CNC Ebatlama Makinesinde Çalışma Güvenliği\n2.2. Cnc Tezgâhında Ebatlama İşlemi Yapma – 2.2.4. CNC Ebatlama Makinesinin Bakımı",
+          "D": "İş sağlığı ve güvenliği kurallarına uyarak CNC tezgahında ebatlama kontrol panelini kullanır.\nCNC ebatlama makinesine kesicileri taktırılır\nİş sağlığı ve güvenliği kurallarına uyarak CNC tezgahında ebatlama işlemi yapar.\nCNC ebatlama makinelerinde kesilecek tablaları iş güvenliği önlemlerini alarak makinesini yükletilir\nCNC ebatlama makinelerinde kesim yaptırılır.",
+          "weights": "4,1,1,1,1"
+        },
+        {
+          "theme": "CNC MAKİNELERİNDE KENAR VE YÜZEY FREZELEME",
+          "hours": "18",
+          "E": "3.1.1. Makinenin Kısımları\n3.1.2. Makineye Program Yükleme ve Makineyi Çalıştırma\n3.1.3. CAM Programı Yardımıyla “G” Kodları Hazırlama ve Uygulama\n3.1.4. Takım Yolu Hazırlama ve Uygulama Komutları\n3.2. Cnc İşlem Merkezi (vakum Fincanlı Cnc Makineler) – 3.2.2. Makineyi Çalıştırma ve İşlem Yapma\n3.2. Cnc İşlem Merkezi (vakum Fincanlı Cnc Makineler) – 3.2.3. Takım Değiştirme\n3.2. Cnc İşlem Merkezi (vakum Fincanlı Cnc Makineler) – 3.2.4. Makinelerde Çalışma Kuralları ve İş Güvenliği",
+          "D": "İş sağlığı ve güvenliği kurallarına uyarak CNC tezgahının kenar ve yüzey frezeleme işlemi için kontrol panelini kullanır.\nCNC frezeleme makinesine çalışmaya hazırlattırılır\nİş güvenliği önlemlerini alarak CNC frezeleme makinesine kesicileri taktırılır.\nİş sağlığı ve güvenliği kurallarına uyarak CNC tezgahında frezeleme işlemi yapar.\nCNC frezeleme makinelerinde işlenecek parçaları hazırlatılır\nCNC frezeleme makinelerinde işlenecek parçaları makineye sabitleştirilir\nCNC frezeleme makinelerinde frezeleme işlemi yaptırılır",
+          "weights": "5,3,7,30,3,3,3"
+        },
+        {
+          "theme": "CNC MAKİNELERİNDE DELME İŞLEMLERİ",
+          "hours": "15",
+          "E": "4.1. Makinenin Genel Yapısı – 4.1.1. Gövde\n4.1. Makinenin Genel Yapısı – 4.1.2. Tabla / 4.1.3. İşlem Merkezi (Çoklu Delik Ünitesi ve CNC Freze)\n4.1. Makinenin Genel Yapısı – 4.1.4. Parça Tutucular / 4.1.5. Parça Dayama ve Sıkıştırma Sistemleri\n4.1. Makinenin Genel Yapısı – 4.1.6. Motorlar / 4.1.7. Magazin\n4.1. Makinenin Genel Yapısı – 4.1.8. Pnömatik Pedallar (Baskı Merdaneleri) / 4.1.9. Kontrol Ünitesi\n4.2. Makinede Uygulama İşlemleri – 4.2.1. İşletim Sistemi / 4.2.2. Makineyi Çalıştırma\n4.2.3. Makineye Program Yüklenmesi ve Programı Çalıştırma / 4.3.1. Cam Program Menülerinin Tanıtılması\n4.3.2. Program Uygulamaları / 4.4.1. Çember Çizimi\n4.4. Çizim Menüsü Komut Uygulamaları – 4.4.2. Dörtgen Çizimi / 4.4.3. Çizgi Çizme\n4.4. Çizim Menüsü Komut Uygulamaları – 4.4.4. Blok Çizgi Çizme / 4.4.5. Yay Çizimi\n4.4. Çizim Menüsü Komut Uygulamaları – 4.4.6. Köşe Yuvarlama / 4.4.7. Çizimlerin CNC İşlemlere Dönüştürülmesi\n4.4. Çizim Menüsü Komut Uygulamaları – 4.4.8. Çizimlerin Boyanması / 4.4.9. Silme Komutları",
+          "D": "İş sağlığı ve güvenliği kurallarına uyarak CNC tezgahının delme işlemi için kontrol panelini kullanır.\nİş sağlığı ve güvenliği kurallarına uyarak CNC tezgahının delme işlemi için kontrol panelini kullanır.\nCNC delme makinesini çalışması açıklanır\nİş güvenliği önlemlerini alarak CNC delme makinesine kesicileri taktırılır\nCNC delme makinesine veri giriş yaptırılır\nİş sağlığı ve güvenliği kurallarına uyarak CNC tezgahında delme işlemi yapar.\nCNC delme makinelerinde delinecek iş parçaları hazırlatılır\nCNC delme makinelerinde delinecek iş parçaları hazırlatılır\nİş güvenliği önlemlerini alarak CNC delme makinelerinde delinecek iş parçalarını makineye yükletilir\nCNC delme makinelerinde delinecek iş parçalarının makineye sabitleştirilir\nCNC delme makinelerinde delme işlemi yaptırılır\nCNC delme makinelerinin periyodik bakımları açıklanır",
+          "weights": "1,2,1,1,1,1,3,10,1,1,1,1"
+        },
+        {
+          "theme": "CNC MAKİNELERİNDE TORNALAMA İŞLEMLERİ",
+          "hours": "15",
+          "E": "5.1. Cnc Torna Makinesinin Genel Yapısı – 5.1.1. Şasi (Gövde)\n5.1. Cnc Torna Makinesinin Genel Yapısı – 5.1.2. Fener-Fener Mili-Mahmuz Punta\n5.1. Cnc Torna Makinesinin Genel Yapısı – 5.1.3. Gezer Punta Kaidesi ve Konik Mil / 5.1.4. Parça Tutma Tırnakları (Merkezleme)\n5.1. Cnc Torna Makinesinin Genel Yapısı – 5.1.5. Kesici Takım Ünitesi (İşlem Ünitesi)\n5.1. Cnc Torna Makinesinin Genel Yapısı – 5.1.6. Magazin / 5.1.7. Kontrol Ünitesi\n5.1. Cnc Torna Makinesinin Genel Yapısı – 5.1.8. Hareket Motorları\n5.3. Cnc Torna Makinesini Çalıştırma – 5.3.1. Ana Güç Şalterinin Açılması, Programın Açılması\n5.3. Cnc Torna Makinesini Çalıştırma – 5.3.2. Makineye Program Yüklenmesi ve Çalıştırma / 5.3.3. Makineye Parça Bağlanması ve Çalıştırma\n5.4. Cnc Torna Cam Programı – 5.4.1. Ekran Sekmeleri\n5.4. Cnc Torna Cam Programı – 5.4.2. Çizim ve Düzenleme Menüsü Komutları / 5.4.3. İşlem Menüsü Komutları\n5.5. Makine Kesicilerinin Değiştirilmesi – 5.5.1. Top Bıçağı Değiştirme\n5.5. Makine Kesicilerinin Değiştirilmesi – 5.5.2. Torna Bıçağı Değiştirme / 5.5.3. Freze Bıçağı Değiştirme",
+          "D": "İş sağlığı ve güvenliği kurallarına uyarak tekniğine uygun şekilde tornalama işlemleri için CNC tezgahının kontrol panelini kullanır.\nİş sağlığı ve güvenliği kurallarına uyarak tekniğine uygun şekilde tornalama işlemleri için CNC tezgahının kontrol panelini kullanır.\nCNC tornalama makinesini çalışması açıklanır\nİş güvenliği önlemlerini alarak CNC tornalama makinesine kesicileri taktırılır\nCNC tornalama makinesine veri giriş yaptırılır\nCNC tornalama makinesine veri giriş yaptırılır\nİş sağlığı ve güvenliği kurallarına uyarak CNC tezgahında tornalama işlemi yapar.\nCNC tornalama makinelerinde torna yapılacak iş parçaları hazırlatılır\nİş güvenliği önlemlerini alarak CNC tornalama makinelerinde delinecek iş parçalarını makineye bağlatılır\nİş güvenliği önlemlerini alarak CNC tornalama makinelerinde delinecek iş parçalarını makineye bağlatılır\nCNC tornalama makinelerinde tornalama işlemi yaptırılır\nCNC tornalama makinelerinin periyodik bakımları açıklanır",
+          "weights": "2,1,1,2,2,1,1,3,1,18,1,1"
+        },
+        {
+          "theme": "LAZER MAKİNELERİNDE AHŞAP SÜSLEME YAPMA",
+          "hours": "30",
+          "E": "6.1. Lazer Makineleri Ahşap Kesme – 6.1.1. CNC Lazer Makineleri\n6.1. Lazer Makineleri Ahşap Kesme – 6.1.2. Co2 (Karbondioksit) Lazer Makineleri\n6.1. Lazer Makineleri Ahşap Kesme – 6.1.3. CNC Lazer Yazılımı\n6.1. Lazer Makineleri Ahşap Kesme – 6.1.4. CNC Lazer Makinelerinde Kesme İşlemi\n6.4. Lazer Makineleri Ahşap Yakma – 6.4.1. Lazer Makinelerinde Çalışma Güvenliği\n6.4. Lazer Makineleri Ahşap Yakma – 6.4.2. Lazer Makinelerinin Bakımı",
+          "D": "İş sağlığı ve güvenliği kurallarına uyarak tekniğine uygun şekilde lazer makinelerinde ahşap kesme işlemi yapar.\nİş güvenliği önlemlerini alarak lazer makinesinde kesme işlemi için kullanılan gaz karışım ayarları yaptırılır\nLazer makinesinde kesme işlemi yaptırılır\nLazer makinesinde oyma işlemi için iş resmi hazırlatılır\nLazer makinesinde oyma işlemi yaptırılır\nİş sağlığı ve güvenliği kurallarına uyarak tekniğine uygun şekilde Lazer makinelerinde ahşap kakma işlemi yapar.",
+          "weights": "1,5,1,13,13,13"
+        }
+      ],
+      "hash": "4d849c37563d477a367fac97e106833081511add4492c54e1958319b16e73aa1",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/BİLGİSAYAR KONTROLLÜ MAKİNELERDE ÜRETİM (CNC) 11 (Mobilya ve İç Mekan Tas).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "BİLGİSAYARLI İÇ MEKAN RESMİ 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/mobilya.rar",
+      "units": [
+        {
+          "theme": "BİLGİSAYARDA İÇ MEKAN MOBİLYALARI ÇİZİMİ",
+          "hours": "42",
+          "E": "Antre mobilyası\nGenç odası mobilyası\nYatak odası mobilyası\nBanyo mobilyası\nMutfak mobilyası",
+          "D": "Temel teknik resim ve CAD çizim kurallarına göre bilgisayar ortamında antre mobilyası resminin çizimini yapar.\nAntrenin net resminin çizimi yaptırılır\nAntrenin net resminin ölçülendirmesi yaptırılır\nAntre resmine desen ve gölge çalışması yaptırılır\nAntrenin net resmi üzerinde kesit yerlerinin işaretlemesi yaptırılır\nAntrenin Ölçekli detay resimlerinin çizimi yaptırılır\nTemel teknik resim ve CAD çizim kurallarına göre bilgisayar ortamında genç odası mobilyası resminin çizimini yapar.\nGenç ve çocuk odası mobilyalarının net resminin çizimi yaptırılır\nGenç ve çocuk odası mobilyalarının net resminin ölçülendirmesi yaptırılır\nGenç ve çocuk odası mobilyalarının resmine desen ve gölge çalışması yaptırılır\nGenç ve çocuk odası mobilyalarının net resmi üzerinde kesit yerlerinin işaretlemesi yaptırılır\nGenç ve çocuk odası mobilyalarının ölçekli detay resimlerinin çizimi yaptırılır\nTemel teknik resim ve CAD çizim kurallarına göre bilgisayar ortamında yatak odası mobilyası resminin çizimini yapar.\nYatak odası mobilyalarının net resminin çizimi yaptırılır"
+        },
+        {
+          "theme": "BİLGİSAYARDA MEKAN DÜZENLEMELERİ",
+          "hours": "16",
+          "E": "Duvar kaplamaları\nTavan kaplamaları\nZemin kaplamaları\nRadyatör gizlemeleri",
+          "D": "Teknik resim ve CAD çizim kurallarına göre bilgisayar ortamında duvar kaplamalarının çizimini yapar.\nDuvar kaplamalarının cephe resminin çizimi yaptırılır\nDuvar kaplamalarının cephe resminin ölçülendirmesi yaptırılır\nDuvar kaplamalarının cephe resimlerine desen ve gölge çalışması yaptırılır\nDuvar kaplamalarının cephe resimleri üzerinde gerekli kesit yerlerinin işaretlenmesi yaptırılır\nDuvar kaplamalarının alt konstrüksiyon detay resimlerinin çizimi yaptırılır\nDuvar kaplamalarının ölçekli detay resimlerinin çizimi yaptırılır\nTeknik resim ve CAD çizim kurallarına göre bilgisayar ortamında tavan kaplamalarının çizim yapar.\nTavan kaplamalarının cephe resminin çizimi yaptırılır\nTavan kaplamalarının resminin ölçülendirmesi yaptırılır\nTavan kaplamalarının resmine desen ve gölge çalışması yaptırılır\nTavan kaplamalarının resmi üzerinde gerekli kesit yerlerinin işaretlenmesi yaptırılır\nTavan kaplamalarının alt konstrüksiyon detay resimlerinin çizimi yaptırılır\nTavan kaplamalarının ölçekli detay resimlerinin çizimi yaptırılır"
+        },
+        {
+          "theme": "İÇ MEKAN DOĞRAMA",
+          "hours": "50",
+          "E": "Ahşap kapı çizimi\nAhşap pencere çizimi\nAhşap ara bölme çizimi\nAhşap vitrin çizimi",
+          "D": "Teknik resim ve CAD çizim kurallarına göre bilgisayar ortamında ahşap kapı çizimi yapar.\nDolu kapı net resminin çizimi yaptırılır\nDolu kapı net resminin ölçülendirilmesi yaptırılır\nDolu kapı net resminin desen ve gölgelendirilmesi yaptırılır\nDolu kapı net resmi üzerinden kesit yerlerinin işaretlenmesi yaptırılır\nDolu kapı detay resminin çizimi yaptırılır\nTeknik resim ve CAD çizim kurallarına göre bilgisayar ortamında ahşap pencere çizimi yapar.\nKanatlı pencere net resminin çizimi yapar.\nKanatlı pencere net resminin ölçülendirilmesi yaptırılır\nKanatlı pencere net resminin desen ve gölgelendirilmesi yaptırılır\nKanatlı pencere net resmi üzerinden kesit yerlerinin işaretlenmesi yaptırılır\nKanatlı pencere detay resminin çizimi yaptırılır\nTeknik resim ve CAD çizim kurallarına göre bilgisayar ortamında ahşap ara bölme çizimi yapar.\nAra bölme net resminin çizimi yaptırılır"
+        }
+      ],
+      "hash": "ac8eb6a1be4b0d3c048d3d36636bf27d00eb65066c72fe72af7e883d36aa5a97",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/BİLGİSAYARLI İÇ MEKAN RESMİ 11 (Mobilya ve İç Mekan Tas).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "PANEL MOBİLYA ÜRETİMİ 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/mobilya.rar",
+      "units": [
+        {
+          "theme": "Mobilya Üretimi Planlama",
+          "hours": "24",
+          "E": "1.1. Ahşap Atölyesinde İş Sağlığı ve Güvenliği – 1.1.1. Ahşap Atölyesinde Kişisel Koruyucu Donanımlar\n1.1. Ahşap Atölyesinde İş Sağlığı ve Güvenliği – 1.1.2. Ahşap Atölyesinde Alınacak İş Sağlığı ve Güvenliği Tedbirleri\n1.1. Ahşap Atölyesinde İş Sağlığı ve Güvenliği – 1.1.3. Makinelerde Çalışma Güvenliği\n1.2. Mobilya Üretimini Planlamada Ölçü Alma – 1.2.1. Mimari Planı Okuma\n1.2. Mobilya Üretimini Planlamada Ölçü Alma – 1.2.2. Mekân Ölçüsü Alma\n1.2. Mobilya Üretimini Planlamada Ölçü Alma – 1.2.3. Taslak Çizim Yapma\n1.3. Panel Mobilya Üretimini Planlamada Malzeme ve Kesim Listesi Hazırlama – 1.3.1. Malzeme Seçimi Yapma\n1.3. Panel Mobilya Üretimini Planlamada Malzeme ve Kesim Listesi Hazırlama – 1.3.2. Kesim ve Malzeme Listesi Hazırlama\n1.3. Panel Mobilya Üretimini Planlamada Malzeme ve Kesim Listesi Hazırlama – 1.3.3. İş Parçası Desen Yönleri İle İşlem Görecek Kenarları Belirleme",
+          "D": "Ahşap atölyesinde iş sağlığı ve güvenliği yönergesi doğrultusunda tedbirleri alır.\nKişisel koruyucu Donanımlar hatırlatılır\nAhşap atölyesinde makine, araç-gereç ve çalışma tezgâhları ile ilgili iş sağlığı ve güvenliği tedbirleri hatırlatılır\nİş resmine uygun mobilya üretimini planlamada ölçü alır\nTaslak çizimi yaptırılır\nMimari planı doğru okuma açıklanır\nİş resmine ve işe uygun malzemeyi seçme açıklanır\nParça kesim listesini hazırlatılır\nİşlem görecek kenarları seçme açıklanır",
+          "weights": "3,3,1,8,4,3,3,9,9"
+        },
+        {
+          "theme": "Tablaları Hazırlama",
+          "hours": "128",
+          "E": "2.2. Kenar ve Yüzey İşlemleri Yapma – 2.2.1. Kenar Bantlama\n2.2. Kenar ve Yüzey İşlemleri Yapma – 2.2.2. Markalama Yapma\n2.2. Kenar ve Yüzey İşlemleri Yapma – 2.2.3. Delik Delme\n2.2. Kenar ve Yüzey İşlemleri Yapma – 2.2.4. Kiniş ve Lamba Açma\n2.3. Arkalık, Taç, Baza ve Ayak Yapma – 2.3.1. Arkalık Yapma\n2.3. Arkalık, Taç, Baza ve Ayak Yapma – 2.3.2. Taç Yapma\n2.3. Arkalık, Taç, Baza ve Ayak Yapma – 2.3.3. Baza ve Ayak Yapma",
+          "D": "İş resmine uygun parçaların kesimini yapar\nİş resmine uygun iş parçalarının gerekli ölçülerde kesimi yaptırılır\nİş resmine uygun kenar yüzey işlemleri yapar\nDelme işlemi için iş resmine uygun markalama yaptırılır\nMarkalamaya ve iş resmine göre yatay ve dikey delik makinesinde delme işlemi yaptırılır\nİş resmine uygun Taç, Arkalık, Baza ve Ayak yapar\nİş resmine uygun kapağı yapar",
+          "weights": "2,5,15,2,2,1,1"
+        },
+        {
+          "theme": "Mobilya Montajı Yapma",
+          "hours": "56",
+          "E": "3.1. Bağlantı Gereçlerinin Montajını Yapma – 3.1.1. Kavela İle Köşe Birleştirme\n3.1. Bağlantı Gereçlerinin Montajını Yapma – 3.1.2. Minifix İle Köşe Birleştirme\n3.1. Bağlantı Gereçlerinin Montajını Yapma – 3.1.3. Çektirme İle Köşe Birleştirme / 3.1.4. Vida İle Köşe Birleştirme\n3.1. Bağlantı Gereçlerinin Montajını Yapma – 3.1.5. Raf Pimi Takma\n3.1. Bağlantı Gereçlerinin Montajını Yapma – 3.1.6. Çekmece Rayı Takma\n3.2. Mobilya Elemanlarının Montajını Yapma – 3.2.1. Baza ve Ayak Montajı Yapma / 3.2.2. Arkalık Montajı Yapma\n3.2. Mobilya Elemanlarının Montajını Yapma – 3.2.3. Taç Şekillendirme ve Montajını Yapma\n3.2. Mobilya Elemanlarının Montajını Yapma – 3.2.4. Çekmece Parçaları Montajını Yapma\n3.2. Mobilya Elemanlarının Montajını Yapma – 3.2.5. Kapak Montajı Yapma / 3.2.6. Kulp Montajı Yapma\n3.3. Mobilyanın Sevkiyat Ambalajını Yapma – 3.3.1. Mobilya Ambalajının Faydaları\n3.3. Mobilyanın Sevkiyat Ambalajını Yapma – 3.3.2. Mobilya Ambalaj Malzemeleri\n3.3. Mobilyanın Sevkiyat Ambalajını Yapma – 3.3.3. Mobilya Ambalajının Özellikleri / 3.3.4. Mobilya Sevk Araçları",
+          "D": "İşin resmine uygun Bağlantı gereçlerini takar\nİşin resmine göre gerekli bağlantı gerecini taktırılır\nİş resmine uygun çekmece rayı takar\nGerekli kapak aksesuarların montajını yaptırılır\nİşin resmine uygun Mobilyanın montajını yapar\nİş resmine uygun taç malzemesi şekillendirtilir\nİş resmine uygun arkalık montajı yaptırılır\nİş resmine uygun baza montajı yaptırılır\nİş resmine uygun ayak montajı yaptırılır\nÇekmece parçalarını işin resmine göre montaj yaptırılır\nRayı takılan çekmeceyi işin resmine göre yerine taktırılır\nYerine takılan çekmecenin klapasını taktırılır",
+          "weights": "1,1,1,1,1,2,2,5,5,5,1,1"
+        },
+        {
+          "theme": "Duvar Kaplama Yapma",
+          "hours": "32",
+          "E": "Duvar kaplaması yapma\nDuvar kaplaması montajı yapma",
+          "D": "İşin resmine uygun duvar kaplaması yapar\nDuvar kaplaması yapılacak yüzeyin ölçüsünü alma açıklanır\nÖlçüsü alınan yüzeye göre istenilen özellikte malzeme hazırlama açıklanır\nİş resmine uygun ölçülerde duvar kaplamalarının kesimi yaptırılır\nİş resmine uygun konstrüksiyonda birleştirme yaptırılır\nDuvar kaplaması montajını yapar\nMontajı yapılacak duvar kaplamalarının duvar ızgaraları döşettirilir\nDuvar kaplamalarını tekniğine uygun olarak montaj yaptırılır"
+        },
+        {
+          "theme": "Zemin Döşemesi Yapma",
+          "hours": "48",
+          "E": "5.1. Parke Döşeme Yapma – 5.1.1. Parke Çeşitleri\n5.1. Parke Döşeme Yapma – 5.1.2. Parke Döşeme Şekilleri\n5.1. Parke Döşeme Yapma – 5.1.3. Parke Elemanlarını Hazırlama\n5.2. Tahta Döşeme (rabıta) Yapma – 5.2.1. Yüzey Ölçüsü Alma\n5.2. Tahta Döşeme (rabıta) Yapma – 5.2.2. Döşeme Tahtaları Hazırlama\n5.2. Tahta Döşeme (rabıta) Yapma – 5.2.3. Izgara (Kadron) Hazırlama\n5.2. Tahta Döşeme (rabıta) Yapma – 5.2.4. Süpürgelik Hazırlama\n5.3. Zemin Döşeme Montajı Yapma – 5.3.1. Parke Montajı Yapma\n5.3. Zemin Döşeme Montajı Yapma – 5.3.2. Tahta (Rabıta) Montajı Yapma\n5.3. Zemin Döşeme Montajı Yapma – 5.3.3. Süpürgelik Montajı Yapma\n5.3. Zemin Döşeme Montajı Yapma – 5.3.4. Perdah Yapma\n5.3. Zemin Döşeme Montajı Yapma – 5.3.5. Üst Yüzey İşlemleri (Vernikleme) Yapma",
+          "D": "İş resmine uygun parke yapar\nParke yapılacak yüzeyin ölçüsünü alma açıklanır\nÖlçüsü alınan yüzeye göre istenilen özellikte malzeme hazırlatılır\nİş resmine uygun ölçülerde parkeler kestirilir\nİş resmine uygun konstrüksiyonda birleştirme yaptırılır\nİş resmine uygun rabıta yapar\nRabıta yapılacak yüzeyin ölçüsünü alma açıklanır\nÖlçüsü alınan yüzeye göre istenilen özellikte malzeme hazırlatılır\nİş resmine uygun ölçülerde rabıtaları kestirilir\nİş resmine uygun konstrüksiyonda birleştirme yaptırılır\nİş resmine uygun zemin döşemesi yapar\nParkeleri tekniğine uygun olarak döşettirilir",
+          "weights": "4,3,5,1,4,4,1,8,8,2,2,2"
+        }
+      ],
+      "hash": "e2e3b2e6ec7da361f634afca500ee44abc8d80a39f92fe44de3291e806346dce",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/PANEL MOBİLYA ÜRETİMİ 11 (Mobilya ve İç Mekan Tas).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "TASARIM VE MALZEME BİLGİSİ 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/mobilya.rar",
+      "units": [
+        {
+          "theme": "Ahşap Malzemeler",
+          "hours": "16",
+          "E": "1.1. Doğal Ahşap Malzemeler – 1.1.1. Kaplamalar\n1.1. Doğal Ahşap Malzemeler – 1.1.2. Kontrplaklar\n1.1. Doğal Ahşap Malzemeler – 1.1.3. Masif Paneller\n1.2. Yapay Ahşap Malzemeler – 1.2.1. Yonga Levhalar (Sunta)\n1.2. Yapay Ahşap Malzemeler – 1.2.2. Lif Levhalar (MDF)\n1.2. Yapay Ahşap Malzemeler – 1.2.3. Kaplanmış Yonga Levhalar (Suntalam)\n1.2. Yapay Ahşap Malzemeler – 1.2.4. Kaplanmış Lif Levhalar (MDF Lam)\n1.3. Özel Üretim Yapay Ahşap Malzemeler – 1.3.1. Werzalit Levhalar\n1.3. Özel Üretim Yapay Ahşap Malzemeler – 1.3.2. Kompakt Levhalar\n1.3. Özel Üretim Yapay Ahşap Malzemeler – 1.3.3. Ahşap Kompozit Paneller",
+          "D": "Lif levhaları sıralar\nYonga levhaları açıklanır\nKaplanmış yonga levhaları açıklanır\nKaplanmış lif levhaları açıklanır\nAhşap malzemeleri açıklar\nKontraplakları açıklanır\nMasif panelleri açıklanır\nÖzel üretim malzemelerini açıklar.\nVerzalit levhaları açıklanır\nKompakt malzemeleri açıklanır",
+          "weights": "9,7,3,9,4,3,2,1,3,3"
+        },
+        {
+          "theme": "Tutkal Ve Yapıştırıcılar",
+          "hours": "8",
+          "E": "2.1. Plastik (pva) Tutkallar – 2.1.1. Plastik Tutkalların (PVA) Kullanıldığı Yerler\n2.2. Üre Formaldehit Tutkalı – 2.2.1. Üre Formaldehit Tutkalının Kullanıldığı Yerler\n2.3. Melamin Formaldehit Tutkalı – 2.3.1. Melamin Formaldehit Tutkalının Kullanıldığı Yerler\n2.4.1. Yüksek Sıcaklıkta Eriyen Tutkalların Kullanıldığı Yerler / 2.5.1. Epoksi Reçine Tutkalının Kullanıldığı Yerler\n2.6. Kontakt ve Şok Yapıştırıcılar – 2.6.1. Kontakt Yapıştırıcılar\n2.6. Kontakt ve Şok Yapıştırıcılar – 2.6.2. Şok (Hızlı) Yapıştırıcılar\n2.6. Kontakt ve Şok Yapıştırıcılar – 2.6.3. Kontak ve Şok Yapıştırıcıların Kullanıldığı Yerler\n2.7.1. Rezorsin Formaldehit Reçine Tutkalının Kullanıldığı Yerler / 2.8.1. Poliüretan Bazlı Tutkalların Kullanıldığı Yerler",
+          "D": "Plastik tutkalları açıklar\nPlastik tutkalların kullanıldığı yerleri açıklanır\nÜreformaldehit tutkalların kullanıldığı yerleri açıklanır\nMelamin tutkalların kullanıldığı yerleri açıklanır\nYüksek sıcaklıkta eriyen tutkalların kullanıldığı yerleri açıklanır\nEpoksit reçine tutkalları açıklar\nKontak ve şok yapıştırıcıları açıklar.\nRezorsin formaldehit reçine tutkalını açıklar.",
+          "weights": "6,2,4,2,1,2,3,3"
+        },
+        {
+          "theme": "Mobilya Tamamlayıcı Aksesuarları",
+          "hours": "28",
+          "E": "3.1. Mobilyalarda Kullanılan Bağlantı Elemanları – 3.1.1. Vidalar\n3.1. Mobilyalarda Kullanılan Bağlantı Elemanları – 3.1.2. Çiviler\n3.1. Mobilyalarda Kullanılan Bağlantı Elemanları – 3.1.3. Dübeller 102\n3.1. Mobilyalarda Kullanılan Bağlantı Elemanları – 3.1.4. Çektirme ve Modül Bağlantıları\n3.2. Mobilya Yapımını Tamamlayıcı Aksesuarlar – 3.2.1. Çekmece Rayları\n3.2. Mobilya Yapımını Tamamlayıcı Aksesuarlar – 3.2.2. Sürgü Kapak Sistemleri\n3.2. Mobilya Yapımını Tamamlayıcı Aksesuarlar – 3.2.3. Menteşeler\n3.2. Mobilya Yapımını Tamamlayıcı Aksesuarlar – 3.2.4. Makaslar\n3.2. Mobilya Yapımını Tamamlayıcı Aksesuarlar – 3.2.5. Kilitler\n3.2. Mobilya Yapımını Tamamlayıcı Aksesuarlar – 3.2.6. Kulp ve Saplar\n3.2. Mobilya Yapımını Tamamlayıcı Aksesuarlar – 3.2.7. Çıtçıtlar\n3.3. Baza-ayak Yapım Teknikleri – 3.3.1. Bazalar / 3.3.2. Ayaklar",
+          "D": "Mobilyalarda kullanılan bağlantı elemanlarını sınıflandırır\nVidalar açıklanır\nÇiviler açıklanır\nDübeller açıklanır\nÇektirme ve modül bağlantıları açıklanır\nBaza ayak takma tekniklerini sınıflandırır\nGövdeye ayak birleştirme şekilleri, açıklanır\nMobilya yapımını tamamlayacak aksesuarları açıklar\nRaylar ve sürgü kapak sistemleri açıklanır\nKilitler açıklar\nDüşme kapak makasları açıklanır\nMenteşeler açıklanır",
+          "weights": "4,4,30,8,14,6,11,3,5,5,2,2"
+        },
+        {
+          "theme": "Çekmece Konstrüksiyonları",
+          "hours": "10",
+          "E": "4.1. Konumuna Göre Çekmeceler – 4.1.1. Mobilya Yüzeyinden Görünen Çekmeceler\n4.1. Konumuna Göre Çekmeceler – 4.1.2. Mobilya Yüzeyinden Görünmeyen (Kapak Arkası) Çekmeceler\n4.2. Bağlantı Yerine ve Çalışma Biçimine Göre Çekmeceler – 4.2.1. Zemin Tablasına Bağlı Çalışan Çekmeceler\n4.2. Bağlantı Yerine ve Çalışma Biçimine Göre Çekmeceler – 4.2.2. Yan Tablaya Bağlı Çalışan Çekmeceler\n4.2. Bağlantı Yerine ve Çalışma Biçimine Göre Çekmeceler – 4.2.3. Üst Tablaya Bağlı Çalışan Çekmeceler\n4.3. Kullanılan Malzemeye Göre Çekmeceler – 4.3.1. Ahşap Çekmeceler\n4.3. Kullanılan Malzemeye Göre Çekmeceler – 4.3.2. Yapay Ahşap Çekmeceler\n4.3. Kullanılan Malzemeye Göre Çekmeceler – 4.3.3. Plastik Çekmeceler\n4.3. Kullanılan Malzemeye Göre Çekmeceler – 4.3.4. Metal Çekmeceler",
+          "D": "Çekmece köşe birleştirme şekillerini açıklar.\nDişli birleştirmeler açıklanır\nYabancı çıtalı birleştirme açıklanır\nMinifiks ve vidalı birleştirme açıklanır\nİçerlek çekmeceler açıklanır\nDışarlak çekmeceler açıklanır\nBindirme çekmeceler açıklanır\nYüz beraber çekmeceler açıklanır\nKullanış biçimlerine göre çekmeceleri açıklar",
+          "weights": "3,2,1,1,3,6,1,1,1"
+        },
+        {
+          "theme": "Kapak Konstrüksiyonları",
+          "hours": "10",
+          "E": "5.1. Açılış Şekillerine Göre Kapaklar – 5.1.1. Dönerek Açılan Kapaklar\n5.1. Açılış Şekillerine Göre Kapaklar – 5.1.2. Sürme (Raylı) Kapaklar\n5.1. Açılış Şekillerine Göre Kapaklar – 5.1.3. Stor Kapaklar\n5.2. Malzeme Çeşitleri ve Yapım Şekillerine Göre Kapaklar – 5.2.1. Tabla Kapaklar\n5.2. Malzeme Çeşitleri ve Yapım Şekillerine Göre Kapaklar – 5.2.2. Çerçeve Kapaklar\n5.2. Malzeme Çeşitleri ve Yapım Şekillerine Göre Kapaklar – 5.2.3. Cam kapaklar",
+          "D": "Açılış şekillerine göre kapak çeşitlerini açıklar.\nİçerlek kapakları açıklanır\nYüzbeyüz kapakları açıklanır\nDüşme kapakları açıklanır\nKatlanır kapakları açıklanır\nTamamı ahşap yada lif levhalardan yapılmış kapakları sınıflandırır",
+          "weights": "8,3,2,4,3,3"
+        }
+      ],
+      "hash": "f2e996d41dee955fdff180af05ced94f4b6e1a3dc9893a7f40f5bd3b999d7745",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/TASARIM VE MALZEME BİLGİSİ 11 (Mobilya ve İç Mekan Tas).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "MOBİLYA İSKELETİ VE DÖŞEMESİ 11-12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/mobilya.rar",
+      "units": [
+        {
+          "theme": "Mobilya Üretimi Planlama",
+          "hours": "28",
+          "E": "Ahşap atölyesinde iş sağlığı ve güvenliği yönergesi doğrultusunda tedbirleri alma\nMobilya Üretimini Planlamada Ölçü Alma\nMobilya Üretimini Planlamada Kesim ve Malzeme Listesi Hazırlama",
+          "D": "Ahşap atölyesinde iş sağlığı ve güvenliği yönergesi doğrultusunda tedbirleri alır.\nKişisel koruyucu Donanımlar hatırlatılır\nAhşap atölyesinde alınacak iş sağlığı ve güvenliği kuralları hatırlatılır\nAhşap atölyesinde makine, araç-gereç ve çalışma tezgâhları ile ilgili iş sağlığı ve güvenliği tedbirleri hatırlatılır\nİş resmine uygun mobilya üretimini planlamada ölçü alır\nÖlçü aletlerini kullanarak mekân ölçüsü aldırtılır\nTaslak çizimi yaptırılır\nMimari planı doğru okuma açıklanır\nİş resmine uygun mobilya üretimini planlamada kesim ve malzeme listesi hazırlar\nİş resmine ve işe uygun malzemeyi seçme açıklanır\nParça kesim listesini hazırlatılır\nİş parçalarının desen yönlerini belirleme açıklanır\nİşlem görecek kenarları seçme açıklanır\nÜretim için kesim listesi hazırlatılır"
+        },
+        {
+          "theme": "Ayak Yapma",
+          "hours": "35",
+          "E": "Şablon ve Kalıp Hazırlama\nKalıp Kullanarak Ayak Yapma\nGenel ve Özel İşlem Makinelerinde Ayak Yapma",
+          "D": "İş sağlığı ve güvenliği kurallarına ile tekniğine uygun olarak ayak şablonu ve işleme uygun kalıbı özenle hazırlar.\nŞablon ve kalıp yapımında kullanılacak malzemeleri, el takımlarını ve makineleri özenle hazırlatılır\nİşlemleri iş resmine uygun yaptırılır\nİşe uygun şablon yaptırılır\nİşe uygun kalıp yaptırılır\nKalıp kullanarak uygun iskelet ayağını iş sağlığı ve kurallarına uyarak yapar.\nAyak yapımında kullanılacak malzemeleri, el takımlarını ve makineleri yaptırılır\nİşlemleri iş resmine uygun yaptırılır\nAyak stilleri açıklanır\nStile uygun ayak ölçüleri açıklanır\nKalıpla düz ve klasik ayak yaptırılır\nGenel ve özel işlem makinelerinde iş sağlığı ve güvenliği kurallarına uyarak ayak yapar.\nAyak yapımında kullanılacak malzemeleri, el takımlarını ve makineleri hazırlatılır\nİşlemleri iş resmine uygun yaptırılır"
+        },
+        {
+          "theme": "Kayıt Yapma",
+          "hours": "14",
+          "E": "Genel ve Özel İşlem Makinelerinde Kayıt Yapma\nKayıtta Dekoratif İşlemler Yapma",
+          "D": "İskelet üretim tekniğine uygun genel ve özel işlem makinelerinde kayıt yapar.\nKayıt yapımında kullanılacak malzemeleri, el takımlarını ve makineleri özenle hazırlatılır\nİşlemleri iş resmine uygun yaptırılır\nİşe uygun kayıt şekli açıklanır\nUygun kayıt ve kayıt köşe bağlantısını itinalı yaptırılır\nGenel ve özel işlem makinelerinde kayıt yaptırılır\nİş sağlığı ve güvenliği kuralları ve iskelet üretim tekniğine göre kayıtta dekoratif işlemleri yapar.\nKayıt yapımında kullanılacak malzemeleri, el takımlarını ve makineleri özenle hazırlatılır\nİşlemleri iş resmine uygun yaptırılır\nKayıta kenar şekillendirme işlemini özenle yaptırılır\nKayıta yüzey şekillendirme işlemini dikkatlice yaptırılır"
+        },
+        {
+          "theme": "Kolçak Yapma",
+          "hours": "14",
+          "E": "Genel ve Özel İşlem Makinelerinde Kolçak Yapma\nKolçakta Dekoratif İşlemler Yapma",
+          "D": "İskelet üretim tekniğine uygun genel ve özel işlem makinelerinde iş sağlığı ve güvenliği kurallarına uyarak kolçak yapar.\nKolçak yapımında kullanılacak malzemeleri, el takımlarını ve makineleri özenle hazırlatılır\nİşlemleri iş resmine uygun yaptırılır\nKolçak stilleri açıklanır\nStile uygun kolçak ölçülerini açıklanır\nGenel ve özel işlem makinelerinde düz ve klasik kolçak yaptırılır\nİskelet üretim tekniğine göre kolçak üzerine dekoratif işlemleri iş sağlığı ve güvenliği kurallarına uyarak özenle yapar.\nKolçaklara dekoratif işlemler yapımında kullanılacak malzemeleri, el takımlarını ve makineleri özenle hazırlatılır\nİşlemleri iş resmine uygun yaptırılır\nKolçakta dekoratif kenar şekillendirme işlemini titizlikle yaptırılır\nKolçakta dekoratif yüzey şekillendirme işlemi özenle yaptırılır"
+        },
+        {
+          "theme": "Arkalık Yapma",
+          "hours": "14",
+          "E": "Genel ve Özel İşlem Makinelerinde Arkalık Yapma\nArkalıkta Dekoratif İşlemler Yapma",
+          "D": "İş resmine uygun genel ve özel işlem makinelerinde iskelet arkalığını iş sağlığı ve güvenliği kurallarına uyarak yapar.\nArkalık yapımında kullanılacak malzemeleri, el takımlarını ve makineleri özenle hazırlatılır\nİşlemleri iş resmine uygun yapar.\nArkalık stillerini açıklanır\nStile uygun arkalığın ölçülerini açıklanır\nGenel ve özel işlem makinelerinde düz ve klasik arkalık yaptırılır\nİskelet arkalığına dekoratif işlemleri titizlikle iş sağlığı ve güvenliği kurallarına uyarak yapar.\nArkalıkta dekoratif işlemler yapımında kullanılacak malzemeleri, el takımlarını ve makineleri özenle hazırlatılır\nİşlemleri iş resmine uygun yaptırılır\nArkalıkta dekoratif şekillendir-me işlemini titizlikle yaptırılır"
+        },
+        {
+          "theme": "Telora Yapma",
+          "hours": "14",
+          "E": "Çerçeve Telora Yapma\nDolu Telora Yapma",
+          "D": "İş sağlığı ve kurallarına uyarak uygun iş resmine göre çerçeve telora yapar.\nÇerceve telora yapımında kullanılacak malzemeleri, el takımlarını ve makineleri özenle hazırlatılır\nİşlemleri iş resmine uygun yapar.\nİskelete göre çerçeve telorayı dikkatlice yaptırılır\nÇerçeve teloranın montajını özenle yaptırılır\nÇerçeve teloranın iskelete montajını özenle yaptırılır\nİş sağlığı ve güvenliği kurallarına uyarak uygun iş resmine göre dolu telora yapar.\nDolu telora yapımında kullanılacak malzemeleri, el takımlarını ve makineleri özenle hazırlatılır\nİşlemleri iş resmine uygun yapar.\nİskelete göre dolu telorayı dikkatlice yaptırılır\nDolu teloranın montajını itinalı yaptırılır\nDolu teloranın iskelete montajını özenle yaptırılır"
+        },
+        {
+          "theme": "Mobilya İskeleti İçin Montaj Yapma",
+          "hours": "28",
+          "E": "İskeleti İkileme Yapma\nİskeleti Dörtleme Yapma",
+          "D": "İş sağlığı ve güvenliği kurallarına uyarak iş resmine göre iskelet ikilemesini yapar.\nİkileme de kullanılacak malzemeleri, el takımlarını ve makineleri özenle hazırlatılır\nİşlemleri iş resmine uygun yaptırılır\nAyak, yan kayıt ve kolçak ikilemesini dikkatlice yaptırılır\nMontaj sonrası gönye ve peş kontrolünü hassas yaptırılır\nMontaj sonrası tutkal temizliğini özenle yaptırılır\nİş sağlığı ve güvenliği kurallarına uyarak uygun iş resmine göre iskelet dörtlemesini yapar.\nDörtleme de kullanılacak malzemeleri, el takımlarını ve makineleri özenle hazırlatılır\nİşlemleri iş resmine uygun yaptırılır\nAyak çerçevesi, orta kayıt ve arkalık dörtlemesini dikkatlice yaptırılır\nMontaj sonrası gönye ve peş kontrolünü hassas yaptırılır\nMontaj sonrası tutkal temizliğini dikkatlice yaptırılır"
+        },
+        {
+          "theme": "Yaysız Döşeme Yapma",
+          "hours": "28",
+          "E": "Kontrplak Üzerine Yaysız Döşeme Yapma\nKolan Üzerine Yaysız Döşeme Yapma",
+          "D": "İş sağlığı ve güvenliği kurallarına uyarak döşeme tekniğine göre kontrplak üzerine yaysız döşeme yapar.\nKontrplak üzerine yaysız döşeme yapımında kullanılacak malzemeleri, el takımlarını ve makineleri özenle hazırlatılır\nİşlemleri iş resmine uygun yapar.\nİskelete uygun döşeme çeşidi açıklanır\nDöşeme yapımında kullanılan araç ve gereçler açıklanır.\nKontrplak üzerine seçtiği yaysız döşemeyi yaptırılır\nİş sağlığı ve güvenliği kurallarına uyarak döşeme tekniğine göre kolan üzerine yaysız döşeme yapar.\nKolan üzerine yaysız döşeme yapımında kullanılacak malzemeleri, el takımlarını ve makineleri özenle hazırlatılır\nİşlemleri iş resmine uygun yapar.\nİskelete uygun döşeme çeşidini açıklanır\nKolan üzerine dikkatlice yaysız döşeme yaptırılır"
+        },
+        {
+          "theme": "Yaylı Döşeme Yapma",
+          "hours": "28",
+          "E": "Zikzak Yaylı Döşeme Yapma\nZikzak Yaylı Döşeme Yapma",
+          "D": "İş sağlığı ve güvenliği kurallarına uyarak döşeme yapım tekniğine göre zikzak yaylı döşeme yapar.\nZikzak yaylı döşeme yapımında kullanılacak malzemeleri, el takımlarını ve makineleri özenle hazırlatılır\nİşlemleri iş resmine uygun yapar.\nZikzak yay çeşitleri açıklanır\nDöşeme yapımında kullanılan araç ve gereçleri açıklanır\nZikzak yaylı döşemeyi kurallara uygun yaptırılır\nİş sağlığı ve güvenliği kurallarına uyarak döşeme yapım tekniğine göre helezoni yaylı döşeme yapar.\nHelezoni yaylı döşeme yapımında kullanılacak malzemeleri, el takımlarını ve makineleri özenle hazırlatılır\nİşlemleri iş resmine uygun yaptırılır\nHelezoni yay çeşitleri açıklanır.\nDöşeme yapımında kullanılan araç ve gereçler açıklanır\nHelezoni yaylı döşemeyi kurallara uygun yaptırılır"
+        },
+        {
+          "theme": "Döşeme Kılıfı Yapma",
+          "hours": "21",
+          "E": "Kılıf Şablonu Hazırlama\nYüz Gerecini Kesme\nYüz Gerecini Dikme",
+          "D": "Döşeme yapım tekniğine göre kılıf şablonu hazırlar.\nKılıf şablonu yapımında kullanılacak malzemeleri, el takımlarını ve makineleri özenle hazırlatılır\nİşlemleri iş resmine uygun yaptırılır\nİşe uygun kılıf çeşitlerini açıklanır\nKılıf şablonu yapımında kullanılan araç ve gereçler açıklanır\nKılıf şablonunu titizlikle yaptırılır\nİş sağlığı ve güvenliği kurallarına uyarak döşeme yapım tekniğine göre yüz gerecini keser.\nYüzey gereci kesmekte kullanılacak malzemeleri, el takımlarını ve makineleri özenle hazırlatılır\nİşlemleri iş resmine uygun yaptırılır\nİşe uygun yüz gereci seçimi açıklanır.\nYüz gereci kesiminde kullanılan araç ve gereçler açıklanır\nYüz gereci kesimini dikkatlice yaptırılır\nİş sağlığı ve güvenliği kurallarına uyarak döşeme yapım tekniğine göre helezoni yaylı döşeme yapar.\nYüz gereci dikiminde kullanılacak malzemeleri, el takımlarını ve makineleri özenle hazırlatılır"
+        },
+        {
+          "theme": "Şilte Yapma",
+          "hours": "21",
+          "E": "Pamuklu Şilte Yapma\nKauçuklu Şilte Yapma\nKuş Tüyü Şilte Yapma",
+          "D": "İş sağlığı ve güvenliği kurallarına uyarak döşeme yapım tekniğine göre pamuklu şilte yapar.\nPamuklu şilte yapımında kullanılacak malzemeleri, el takımlarını ve makineleri özenle hazırlatılır\nİşlemleri iş resmine uygun yaptırılır\nİşe uygun pamuklu şilte çeşitleri açıklanır\nPamuklu şilte yapımında kullanılan araç ve gereçler açıklanır\nPamuklu şilte yapımında kullanılan malzemeleri açıklanır\nPamuklu şilteyi özenle yaptırılır\nİş sağlığı ve güvenliği kurallarına uyarak döşeme yapım tekniğine göre kauçuklu şilte yapar.\nKauçuklu şilte yapımında kullanılacak malzemeleri, el takımlarını ve makineleri özenle hazırlatılır\nİşlemleri iş resmine uygun yaptırılır\nİşe uygun kauçuklu şilte çeşitleir açıklanır\nKauçuklu şilte yapımında kullanılan araç ve gereçler açıklanır\nKauçuklu şilte yapımında kullanılan malzemeleri açıklanır\nKauçuklu şilteyi özenle yaptırılır"
+        },
+        {
+          "theme": "Ambalaj Ve Depolama",
+          "hours": "7",
+          "E": "Ambalaj Yapma\nDepolama Yapma",
+          "D": "Mobilya iskeleti ve döşemeciliğinde İş sağlığı ve güvenliği kuralları ile tekniğine uygun ambalaj yapar.\nAmbalaj yapımında kullanılacak malzemeleri, el takımlarını ve makineleri özenle hazırlatılır\nAmbalaj gereçleri açıklanır.\nAmbalajlamada kullanılan araç ve gereçler açıklanır\nAmbalajlamayı titizlikle yaptırılır\nMobilya iskeleti ve döşemeciliğinde iş sağlığı ve güvenliği kuralları ile tekniğine uygun depolama yapar.\nDepolama yapılırken kullanılacak malzemeleri, el takımlarını ve makineleri özenle hazırlatılır\nDepolama yerini kurallara uygun olarak hazırlatılır\nDepolama şeklini açıklanır\nStandartlara uygun depolama yaptırılır"
+        }
+      ],
+      "hash": "2d491395b9797b400e324c58eb1c1668d0289716f6d7322c34f3e1f985c457fc",
+      "formDate": "10.07.2025",
+      "grade": "11-12",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "BİLGİSAYARLI MEKAN TASARIMI 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/mobilya.rar",
+      "units": [
+        {
+          "theme": "İç Mekan Elemanlarının Çizimi",
+          "hours": "28",
+          "E": "Röleve çizmek.\nYapı elemanlarını çizmek.",
+          "D": "Temel teknik resim ve CAD çizim kurallarına uygun röleve çizimi yapar.\nMekan planı çizimi yaptırılır\nPlan üzerinden ölçekli yapı elemanını çizdirilir\nPlan üzerinden ölçekli yapı elemanlarının ölçülendirmesini yaptırılır\nPlanın desen ve renklendirilmesini tekniğine uygun olarak yaptırılır\nPlan üzerinden çizilecek cephelerin işaretlenmesi anlatılır\nTemel teknik resim ve CAD çizim kurallarına uygun iç mekanda cephe görünüşleri üzerinden yapı elemanları çizimini yapar.\nPlan üzerinden işaretlenmiş cephelerin çizimini CAD prog-ramında çizimi yaptırılır\nCephe üzerinde yapı elemanlarını teknik resim kurallarına uygun çizimi yaptırılır\nCephe üzerinden yapı elemanlarını ölçülendirmesi yaptırılır\nKurallarına uygun cephe desen ve renklendirilmesi yaptırılır"
+        },
+        {
+          "theme": "Grup Mobilya Çizimi",
+          "hours": "238",
+          "E": "Antre mobilyaları\nMutfak mobilyaları\nBanyo mobilyaları\nÇocuk odası mobilyaları\nGenç odası mobilyaları\nYatak odası mobilyaları\nSalon mobilyaları",
+          "D": "Antre yerleşim planını ve cephe görünüşlerini, net resim ve üç boyutlu antre mobilyalarını çizer.\nÖlçekli antre planının çizimi yaptırılır\nPlan üzerinden ölçekli yapı elemanlarının çizimi yaptırılır\nPlan üzerinden ölçekli yapı elemanlarının ölçülendirilmesi yaptırılır\nPlan üzerinden çizilecek cepheleri işaretlemesi yaptırılır\nTeknik resim kurallarına uygun antre cephe görünüşlerinin çizimi yaptırılır\nNet resim çizimi yaptırılır\nÖlçülendirme açıklanır\nDesen ve renklendirme yaptırılır\nKesit alma kuralları hatırlatılır\nKesit çizimi yaptırılır\nÖlçekli detay resminin çizimi yaptırılır\nMontaj resminin çizimi yaptırılır.\nÇizim yapılacak bütün grup mobilyalar için aynı sıralama ve kuralların geçerli olduğu hatırlatılır"
+        },
+        {
+          "theme": "Bilgisayarda Mekan Düzenlemesi",
+          "hours": "58",
+          "E": "Bilgisayarda mekan düzenleme çizimine hazırlık yapma.\nMekan düzenleme programında çizim ortamı hazırlama",
+          "D": "Teknik resim ve CAD çizim tekniğine uygun bilgisayarda paket mekan düzenleme programına hazırlık yapar.\nYasal program kullanma ilkelerine uyarak paket programı bilgisayara kurma kuralları açıklanır\nMekan düzenleme programını çalıştırma açıklanır\nProgram menülerini kullanımı açıklanır\nYeni dosya açma ve kaydetme yaptırılır\nTeknik resim ve CAD çizim tekniğine uygun bilgisayarda paket mekan düzenleme programında çizim ortamı hazırlığı yapar.\nPaket program menülerini kullanımı açıklanır.\nPaket program menülerini kullanarak yerleşim planı çizimi yaptırılır\nPaket program kütüphanesinden çizim yapılacak resme uygun hazır modülleri seçme ve plan çizimi yaptırılır\nPlan üzerinden perspektif için bakış noktası seçimini yaptırılır\nPlan üzerinden persptif için bakış noktası çizimi yaptırılır\nPlan üzerinden teknik resim kurallarına uygun perspektif oluşumu yaptırılır\nPerspektif renk ve desen çalışması yaptırılır\nPlan ve perspektifin çıktı almaları yaptırılır"
+        }
+      ],
+      "hash": "54dc2e96c56c7203996a3529aeaef02601fcae36603b6a88e1cb2729a3d68f32",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "ÜÇ BOYUTLU GÖRSEL SUNUM TEKNİKLERİ 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/mobilya.rar",
+      "units": [
+        {
+          "theme": "Bilgisayarda İki Boyutlu Çizim",
+          "hours": "18",
+          "E": "Program ara yüzünü kullanma\nTaslak çizim yapma\nTaslak çizim düzenleme.",
+          "D": "Temel teknik resim ve CAD çizim kurallarına uygun iki boyutlu çizim işlemlerini yapar.\nCAD programı açıklanır\nTaslak çizim sayfasını açıklanır\nÇizim sırasında kullanılacak araç çubukları açıklanır\nAraç çubuklarını düzenler.\nEkran görünüm ayarlarını ve renk ayarları yaptırılır\nÇizim için düzlem seçimi yaptırılır\nTemel teknik resim ve CAD çizim kurallarına uygun iki boyutlu çizim düzenleme işlemlerini yapar.\nTaslak araç çubuğu açıklanır\nAraç çubuğunu düzenleme açıklanır\nÇizim yapılacak düzlemi seçimi açıklanır\nÇizimin başlangıç noktasını seçimi açıklanır\nİki boyutlu çizim komutlarını kullanarak geometrik şekiller çizdirilir\nTemel teknik resim ve CAD çizim kurallarına uygun iki boyutlu taslak çizimler yapar."
+        },
+        {
+          "theme": "Katı Ve Yüzey Modelleme",
+          "hours": "60",
+          "E": "Katı modeller çizme\nKatı model düzenleme\nYüzey modelleme\nGörünüm ayarları\nCAD programları arasında veri dönüşümleri",
+          "D": "Temel teknik resim ve CAD çizim kurallarına uygun katı modelleme çizim işlemlerini yapar.\nİki boyutlu çizimlere kalınlık vererek katı model oluşturma açıklanır\nİki boyutlu profilleri döndürerek katı model oluşturma açıklanır\nYol kullanarak katı model oluşturma açıklanır\nYardımcı düzlem açma açıklanır\nDüzlemler ya da yüzeyler arasında katı model oluşturma açıklanır\nKatı model unsurları dairesel ya da doğrusal çoğaltma açıklanır\nKatı modellere et kalınlığı verir.\nYüzeylere geometrik şekilleri yansıtarak katı model oluşturma açıklanır\nKatı modellemeler ile ilgili çeşitli uygulamalar yaptırılır\nTemel teknik resim ve CAD çizim kurallarına uygun katı modelleme düzenleme işlemlerini yapar.\nKatı modelin unsurları üzerinde düzenlemeler yaptırılır\nKatı modeller üzerine katı unsur ekleme açıklanır\nKatı model unsurlarının taslak çizimleri üzerinde değişiklik yaptırılır"
+        },
+        {
+          "theme": "Katı Modellerin Montajı",
+          "hours": "18",
+          "E": "Montaj sayfasına parça ekleme\nMontajı yapılmış sistemlere hareket verme\nMontajı yapılmış sistemlerin animasyonunu yapma",
+          "D": "Temel teknik resim ve CAD çizim kurallarına uygun katı montaj sayfasına aksesuar ekleme işlemi yapar.\nMontaj sayfasını açma gösterilir\nMontaj ortamına parça ekleme açıklanır\nParçanın şekline uygun ilişki seçimi açıklanır\nMontaj parçaları arasına gelişmiş ilişkiler ekleme açıklanır\nAlt montajları montaj sayfasına ekleme açıklanır\nMontaj bileşenleri üzerine akıllı montaj elemanları ekleme açıklanır\nMontaj bileşenleri üzerine katı model unsuru ekleme açıklanır\nMontaja kayış-zincir ekleme açıklanır\nMontaj bileşenleri arasına kaynak ekleme açıklanır\nMontaj parçaları arasında patlatma görünümü oluşturma açıklanır\nTemel teknik resim ve CAD çizim kurallarına uygun katı montaj sayfasına hareket verir.\nMontajlara doğrusal motor hareketi verme açıklanır\nMontajlara dairesel motor hareketi verme açıklanır"
+        },
+        {
+          "theme": "Katı Modellerin Teknik Resmi",
+          "hours": "48",
+          "E": "Katı ve yüzey modellerden görünüşler elde etme\nKatı modellerden kesit görünüşler elde etme\nGörünüşlere detay bilgileri ekleme\nResim sayfasına antet ve parça listesi yapma\nResim sayfası eklenen resimlerin çıktısını alma",
+          "D": "Temel teknik resim ve CAD çizim kurallarına uygun çizilmiş katı modelin net resmini oluşturmayı yapar.\nBoş teknik resim sayfası açma gösterilir\nKâğıt ölçüsü ayarlarını yaptırılır\nKâğıt antedini düzenleme açıklanır\nİlk görünüşün seçimini yapma açıklanır\nDiğer görünüşleri ilk görünüşe göre yerleştirme açıklanır\nGörünüşler üzerinde kesit alınacak kısımları belirleme gösterilir\nGörünüşler üzerinde detaylandırılacak kısımları belirleme açıklanır\nTamamlayıcı görünüşler oluşturma açıklanır\nTemel teknik resim ve CAD çizim kurallarına uygun çizilmiş katı modelin kesit görünüşlerini oluşturmayı yapar.\nKatı modele uygulanacak kesit türünü belirleme açıklanır\nKatı modelden tam kesit görünüş elde etme açıklanır\nKatı modelden yarım kesit görünüş elde etme açıklanır\nKatı modelden detay kesit görünüş elde etme açıklanır"
+        }
+      ],
+      "hash": "cf855a7b90c199883f93ca38fe7f2a866057af1262c0ae81343f977c9da01026",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/ÜÇ BOYUTLU GÖRSEL SUNUM TEKNİKLERİ 11 (Mobilya ve İç Mekan Tas).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "PARK VE BAHÇE MOBİLYALARI 11-12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/mobilya.rar",
+      "units": [
+        {
+          "theme": "Ahşap Bank İmalatı",
+          "hours": "32",
+          "E": "Ahşap bank imalat hazırlığı\nAhşap bank yapımı",
+          "D": "İş resmine uygun ahşap bank imalat hazırlığı yapar\nİş güvenliği sağlığı kuralları hatırlatılır\nİş resmine ve işe uygun ağacı seçimi açıklanır\nİş resmine uygun kesim listesi hazırlatılır\nİş resmine uygun malzeme listesi hazırlatılır\nİş resmine uygun ahşap bank yapar\nİş parçalarının kaba kesimi yaptırılır\nParçaların ölçülendirilmesi yaptırılır\nÜst yüzey işlemleri hatırlatılır uygulaması yaptırılır\nAhşap bank montajı yaptırılır"
+        },
+        {
+          "theme": "Ahşap Saksı İmalatı",
+          "hours": "28",
+          "E": "Ahşap saksılık imalatı hazırlığı\nAhşap saksılık yapımı",
+          "D": "İş resmine uygun ahşap saksılık imalat hazırlığı yapar\nİş güvenliği sağlığı kuralları hatırlatılır\nİş resmine ve işe uygun ağacı seçimi açıklanır\nİş resmine uygun kesim listesi hazırlatılır\nİş resmine uygun malzeme listesi hazırlatılır\nİş resmine uygun ahşap saksı yapar\nİş parçalarının kaba kesimi yaptırılır\nParçaların ölçülendirilmesi yaptırılır\nÜst yüzey işlemleri hatırlatılır uygulaması yaptırılır\nAhşap saksılık montajı yaptırılır"
+        },
+        {
+          "theme": "Ahşap Bariyer İmalatı",
+          "hours": "28",
+          "E": "Ahşap bariyer malzeme hazırlığı\nAhşap bariyer yapımı",
+          "D": "İş resmine uygun ahşap bariyer imalat hazırlığı yapar\nİş güvenliği sağlığı kuralları hatırlatılır\nİş resmine ve işe uygun ağacı seçimi açıklanır\nİş resmine uygun kesim listesi hazırlatılır\nİş resmine uygun malzeme listesi hazırlatılır\nİş resmine uygun ahşap bariyer yapar\nİş parçalarının kaba kesimi yaptırılır\nParçaların ölçülendirilmesi yaptırılır\nÜst yüzey işlemleri hatırlatılır uygulaması yaptırılır\nAhşap bariyer montajı yaptırılır"
+        },
+        {
+          "theme": "Ahşap Piknik Masası İmalatı",
+          "hours": "32",
+          "E": "Ahşap piknik masası malzeme hazırlığı\nAhşap piknik masası yapımı",
+          "D": "İş resmine uygun ahşap piknik masası imalat hazırlığı yapar\nİş güvenliği sağlığı kuralları hatırlatılır\nİş resmine ve işe uygun ağacı seçimi açıklanır\nİş resmine uygun kesim listesi hazırlatılır\nİş resmine uygun malzeme listesi hazırlatılır\nİş resmine uygun ahşap piknik masası yapar\nİş parçalarının kaba kesimi yaptırılır\nParçaların ölçülendirilmesi yaptırılır\nÜst yüzey işlemleri hatırlatılır uygulaması yaptırılır\nAhşap piknik masası montajı yaptırılır"
+        },
+        {
+          "theme": "Şehir Mobilyaları Montajı",
+          "hours": "24",
+          "E": "Montaj yerinin hazırlığı\nŞehir mobilyalarının yerine montajı",
+          "D": "İş resmine uygun ahşap montaj yerinin hazırlığını yapar\nİş güvenliği sağlığı kuralları hatırlatılır\nİş resmine ve işe uygun montaj yeri açıklanır\nİş resmine uygun montaj yapar\nİş parçalarının yerine montajı yaptırılır"
+        }
+      ],
+      "hash": "1b33ad0c13b67fd102d9bbeb8b6f17888edf90d05a62123478466979b9d47222",
+      "formDate": "10.07.2025",
+      "grade": "11-12",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "ÜSTYÜZEY İŞLEMLERİ 11-12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/mobilya.rar",
+      "units": [
+        {
+          "theme": "Ahşap Yüzeyi Onarma",
+          "hours": "12",
+          "E": "1.1. Mobilya Endüstrisinde Üst Yüzey İşlemlerin Gelişimi – 1.1.1. Ağaç Eşyayı Korumak\n1.1. Mobilya Endüstrisinde Üst Yüzey İşlemlerin Gelişimi – 1.1.2. Ağaç Eşyayı Güzelleştirme\n1.3. Ağaç Malzemenin Üst Yüzey İşlemlerine Etkisi – 1.3.1. Odunun Kullanım Şekli\n1.4. Ağaç Malzemenin Üst Yüzey İşlemlerine Hazırlanması – 1.4.1. Kaplanmış Yüzeylerde Görülen Kusurlar\n1.4. Ağaç Malzemenin Üst Yüzey İşlemlerine Hazırlanması – 1.4.2. Tutkal Lekesi Temizlemede Dikkat Edilecek Hususlar\n1.4. Ağaç Malzemenin Üst Yüzey İşlemlerine Hazırlanması – 1.4.3. Reçine Temizlemede Dikkat Edilecek Hususlar\n1.5. Yüzeyleri Ahşap ile Onarma – 1.5.1. Ahşap Yüzeylerde Görülen Yüzey Bozuklukları\n1.5. Yüzeyleri Ahşap ile Onarma – 1.5.2. Yüzeyleri Ahşapla Onarmada Yapılan İşlemler",
+          "D": "İş sağlığı ve güvenliği kurallarına uyarak düzgün, kurallara uygun şekilde yüzeyi ahşapla onarma yapar.\nİş sağlığı ve güvenliği kurallarına uyarak düzgün, kurallara uygun şekilde yüzeyi ahşapla onarma yapar.\nOnarım yüzeyine uygun boşaltma ve alıştırma işlemleri açıklanır.\nOnarım yüzeyine uygun boşaltma ve alıştırma işlemleri açıklanır.\nİş sağlığı ve güvenliği kurallarına uyarak düzgün, kurallara uygun şekilde yüzeyi kaplama ile onarma yapar.\nİş sağlığı ve güvenliği kurallarına uyarak düzgün, kurallara uygun şekilde yüzeyi kaplama ile onarma yapar.\nNumune iş parçası üzerine kaplama alıştırması uygulatılır.\nNumune iş parçası üzerine kaplama alıştırması uygulatılır.",
+          "weights": "1,8,1,4,1,1,3,3"
+        },
+        {
+          "theme": "Ahşap Yüzeylere Boyama Yapma",
+          "hours": "12",
+          "E": "2.3. Zımparalama – 2.3.1. Zımpara Çeşitleri\n2.3. Zımparalama – 2.3.2. Zımpara Tezgâhı / 2.3.3. Zımparalama İşleminde Dikkat Edilmesi Gereken Hususlar\n2.3.4. Zımpara Kâğıt Türleri ve Zımpara Makineleri / 2.4.1. Kimyasal Boya Maddeleri\n2.4. Ahşap Boyalar – 2.4.2. Boyanın Kuruması\n2.4. Ahşap Boyalar – 2.4.3. Selülozik Sistemler / 2.4.4. Poliüretan Sistemler\n2.4. Ahşap Boyalar – 2.4.5. Akrilik Boyalar / 2.4.6. Ahşap Renklendirici ve Koruyucular\n2.4. Ahşap Boyalar – 2.4.7. UV (Ultraviyole) Kürlenmeli Sistemler\n2.4. Ahşap Boyalar – 2.4.8. Su Bazlı Sistemler / 2.4.9. İç Mekânda Kullanılan Ahşap Ürünlere Boya Yapma\n2.4.10. Şeffaf Boya ile Ahşabın Boyanması / 2.5.1. Lake Boya Uygulama Aşamaları\n2.5. Örtücü Boya (lake) Uygulaması – 2.5.2. Su Bazlı Boya İle Uygulama Yapma\n2.6. Boya Uygulama Gereçleri – 2.6.1. Boya Fırçaları / 2.6.2. Boya Ruloları\n2.6. Boya Uygulama Gereçleri – 2.6.3. Vernik Bezleri / 2.6.4. Püskürtme Tabancaları",
+          "D": "İş sağlığı ve güvenliği kurallarına uyarak düzgün, kurallara uygun şekilde ahşap yüzeylerde boyamaya hazırlık yapar.\nİş sağlığı ve güvenliği kurallarına uyarak düzgün, kurallara uygun şekilde ahşap yüzeylerde boyamaya hazırlık yapar.\nİş sağlığı ve güvenliği kurallarına uyarak düzgün, kurallara uygun şekilde ahşap yüzeylerde boyamaya hazırlık yapar.\nBoyamada kullanılan kimyasalların özellikleri açıklanır.\nBoyamada kullanılan kimyasalların özellikleri açıklanır.\nBoyamada kullanılan kimyasalların özellikleri açıklanır.\nİş sağlığı ve güvenliği kurallarına uyarak düzgün, kurallara uygun şekilde ahşap yüzeylerde boyama çalışması yapar.\nİş sağlığı ve güvenliği kurallarına uyarak düzgün, kurallara uygun şekilde ahşap yüzeylerde boyama çalışması yapar.\nİş sağlığı ve güvenliği kurallarına uyarak düzgün, kurallara uygun şekilde ahşap yüzeylerde boyama çalışması yapar.\nNumune iş parçası üzerine Astar ve son kat boyama işlemleri uygulatılır.\nNumune iş parçası üzerine Astar ve son kat boyama işlemleri uygulatılır.\nNumune iş parçası üzerine Astar ve son kat boyama işlemleri uygulatılır.",
+          "weights": "2,2,1,1,1,1,1,1,3,1,1,1"
+        },
+        {
+          "theme": "Ahşap Yüzeylerde Boyama Ve Vernikleme Hatalarını Giderme",
+          "hours": "6",
+          "E": "3.1. Hata Yapma Nedenleri / 3.2. Kabarcıklanma (kaynama)\n3.3. Zımpara İzleri / 3.4. Vernik-boya Akıntısı\n3.5. Portakal Yüzey / 3.6. Yüzey Matlaşması\n3.7. Silikonlaşma / 3.8. Kırışma-büzüşme-zemin Oynatma\n3.9. Boya ve Vernik Çatlakları / 3.10. Beyaz Lekeler (vernik Zımpara Tozu)\n3.11. Zımpara Zorluğu / 3.12. Kuru Püskürtme (toz Düşmesi)",
+          "D": "İş sağlığı ve güvenliği kurallarına uyarak düzgün, kurallara uygun şekilde ahşap yüzeylerde yapıştırıcı lekelerini çıkarır\nİş sağlığı ve güvenliği kurallarına uyarak düzgün, kurallara uygun şekilde ahşap yüzeylerde yapıştırıcı lekelerini çıkarır\nMobilya üretiminde kullanılan yapıştırıcıların yüzeyde bıraktığı lekeleri çıkartma yöntemleri açıklanır.\nİş sağlığı ve güvenliği kurallarına uyarak düzgün, kurallara uygun şekilde ahşap yüzeylerde kabarcık ve akıntı hatalarını giderir.\nİş sağlığı ve güvenliği kurallarına uyarak düzgün, kurallara uygun şekilde ahşap yüzeylerde kabarcık ve akıntı hatalarını giderir.\nNumune iş parçası üzerine yüzeylerde kabarcık ve akıntı hatalarını giderme yöntemlerini uygular.",
+          "weights": "1,1,1,1,2,2"
+        },
+        {
+          "theme": "Ahşap Yüzeyde Dekoratif İşlemler",
+          "hours": "18",
+          "E": "4.1. Yüzey Eskitme – 4.1.1. Yüzeyin Tel Fırçayla Aşındırılarak Eskitilmesi\n4.1. Yüzey Eskitme – 4.1.2. Yüzeyin Pürmüzle Eskitilmesi\n4.1. Yüzey Eskitme – 4.1.3. Yüzeyin Zımparayla Aşındırılması\n4.3. Örtücü Boyalarla Yapılan Dekoratif Boyama Yöntemleri (lakdekor) – 4.3.1. Ponpon Yüzey Boyama\n4.3. Örtücü Boyalarla Yapılan Dekoratif Boyama Yöntemleri (lakdekor) – 4.3.2. Fasarit Yüzey\n4.3. Örtücü Boyalarla Yapılan Dekoratif Boyama Yöntemleri (lakdekor) – 4.3.3. Mermer Boyama\n4.3. Örtücü Boyalarla Yapılan Dekoratif Boyama Yöntemleri (lakdekor) – 4.3.4. Kabartma Yüzey\n4.3. Örtücü Boyalarla Yapılan Dekoratif Boyama Yöntemleri (lakdekor) – 4.3.5. Budak Doku (Yapay Desen Oluşturma)\n4.3. Örtücü Boyalarla Yapılan Dekoratif Boyama Yöntemleri (lakdekor) – 4.3.6. Fon (Açma) Yüzey\n4.3. Örtücü Boyalarla Yapılan Dekoratif Boyama Yöntemleri (lakdekor) – 4.3.7. Pentür Yüzey\n4.3. Örtücü Boyalarla Yapılan Dekoratif Boyama Yöntemleri (lakdekor) – 4.3.8. Çatlak Boyama İşlemi",
+          "D": "İş sağlığı ve güvenliği kurallarına uyarak düzgün, kurallara uygun şekilde ahşap yüzeylerde dekoratif ipek ve yaldızlı baskı yapar.\nİş sağlığı ve güvenliği kurallarına uyarak düzgün, kurallara uygun şekilde ahşap yüzeylerde dekoratif ipek ve yaldızlı baskı yapar.\nAhşap yüzeylerde dekoratif ipek ve yaldızlı baskı yapma yöntemleri açıklanır.\nAhşap yüzeylerde dekoratif ipek ve yaldızlı baskı yapma yöntemleri açıklanır.\nİş sağlığı ve güvenliği kurallarına uyarak düzgün, kurallara uygun şekilde ahşap yüzeylerde yüzeyi yakarak dekoratif işlemler yapar.\nİş sağlığı ve güvenliği kurallarına uyarak düzgün, kurallara uygun şekilde ahşap yüzeylerde yüzeyi yakarak dekoratif işlemler yapar.\nAhşap yüzeylerde yüzeyi yakarak dekoratif işlemler yapma yöntemleri açıklanır.\nAhşap yüzeylerde yüzeyi yakarak dekoratif işlemler yapma yöntemleri açıklanır.\nİş sağlığı ve güvenliği kurallarına uyarak düzgün, kurallara uygun şekilde ahşap yüzeylerde kimyasallarla renk açar.\nİş sağlığı ve güvenliği kurallarına uyarak düzgün, kurallara uygun şekilde ahşap yüzeylerde kimyasallarla renk açar.\nNumune iş parçası üzerine amonyak ile dikkatlice renk açar.",
+          "weights": "2,1,2,1,1,2,1,4,4,1,1"
+        },
+        {
+          "theme": "Ahşap Yüzeylere Vernik Uygulama",
+          "hours": "16",
+          "E": "5.1. Selülozik Dolgu Verniği – 5.1.1. Selülozik Sistemlerin Tanımı\n5.1. Selülozik Dolgu Verniği – 5.1.2. Selülozik Dolgu Verniği Uygulama Araçlarının Kullanım Alanları\n5.1. Selülozik Dolgu Verniği – 5.1.3. Vernik Atölyesinin Özellikleri\n5.2. Selülozik Son Kat Vernik – 5.2.1. Selülozik Son Kat Parlak Mat Vernik Uygulama Araçlarının Kullanım Alanları\n5.4. Poliüretan Son Kat Verniği – 5.4.1. Poliüretan Son Kat Verniğin Kullanım Alanları\n5.5. Su Bazlı Dolgu Verniği – 5.5.1. Uygulama Araçlarının Kullanım Alanları\n5.12. Reçine Bazlı (epoksi) Sistem – 5.12.1. Uygulama Alanları ve Özellikleri\n5.12. Reçine Bazlı (epoksi) Sistem – 5.12.2. Uygulama Aşamaları",
+          "D": "İş sağlığı ve güvenliği kurallarına uyarak düzgün, kurallara uygun şekilde ahşap yüzeylere dolgu verniği uygular.\nSelülozik dolgu verniğinin özellikleri açıklanır.\nPoliüretan dolgu verniğinin özellikleri açıklanır\nAkrilik dolgu verniğinin özellikleri açıklanır\nİş sağlığı ve güvenliği kurallarına uyarak düzgün, kurallara uygun şekilde ahşap yüzeylere son kat verniği uygular.\nSelülozik son kat verniğin özellikleri açıklanır.\nPoliüretan son kat verniğin özellikleri açıklanır\nAkrilik son kat verniğin özellikleri açıklanır",
+          "weights": "1,1,3,1,1,5,5,5"
+        },
+        {
+          "theme": "Mobilya Seri Üretiminde Vernikleme",
+          "hours": "8",
+          "E": "6.2. Seri Üretimde Boya ve Vernikleme Makineleri – 6.2.1. Ham Parça Zımparalama Makinesi\n6.2. Seri Üretimde Boya ve Vernikleme Makineleri – 6.2.2. CNC Kontrollü Püskürtme Makineleri\n6.2. Seri Üretimde Boya ve Vernikleme Makineleri – 6.2.3. Dolgu Verniği Zımpara Makineleri\n6.2. Seri Üretimde Boya ve Vernikleme Makineleri – 6.2.4. Perde Dökme Makineleri\n6.2. Seri Üretimde Boya ve Vernikleme Makineleri – 6.2.5. Silindir Boya Sürme Makineleri\n6.2. Seri Üretimde Boya ve Vernikleme Makineleri – 6.2.6. Pasta Polish (Poliş) Makineleri",
+          "D": "İş sağlığı ve güvenliği kurallarına uyarak düzgün, kurallara uygun şekilde ahşap yüzeyleri CNC makinalarında vernikleme yapar.\nCNC tezgâhların çalışma sistemleri açıklanır.\nİş sağlığı ve güvenliği kurallarına uyarak düzgün, kurallara uygun şekilde ahşap yüzeyleri lak dökme makinasında vernikleme yapar.\nİş sağlığı ve güvenliği kurallarına uyarak düzgün, kurallara uygun şekilde ahşap yüzeyleri elektrostatikle vernikleme yapar.\nElektro statik vernik kabini ve özellikleri açıklanır.\nİş sağlığı ve güvenliği kurallarına uyarak düzgün, kurallara uygun şekilde ahşap yüzeyleri vernikleme kabininde vernikleme yapar.",
+          "weights": "1,1,1,1,1,1"
+        }
+      ],
+      "hash": "9fb1ce8dfbfec060747b2651e01cfa96e4b7706e9b1b22a29312c29343bd062e",
+      "formDate": "10.07.2025",
+      "grade": "11-12",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/ÜST YÜZEY İŞLEMLERİ 11-12 (Mobilya ve İç Mekan Tas).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "İSKELET VE ÖN HAZIRLAMA 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/mobilya.rar",
+      "units": [
+        {
+          "theme": "Puf İskeleti",
+          "hours": "45",
+          "E": "Puf iskelet malzeme seçimi ve kesimi\nKonstrüksiyon uygulaması\nMontaj yapma\nKolon ve yay çakma\nAstar bez çakma\nSünger yapıştırma\nElyaf sarılması",
+          "D": "Pufa uygun malzeme kesimini yapar\nMalzeme seçimi yaptırılır\nMalzemenin kaba kesimi (kayın veya çam kereste) yaptırılır\nKerestenin ebatlanması yaptırılır.\nPufa uygun konstrüksiyonun uygulamasını yapar.\nKonstrüksiyona uygun markalama yaptırılır.\nBelirlenen Konstrüksiyon çeşidine göre (açık zıvana, hampaylı zıvana, kavela) işlem yaptırılır.\nPufa uygun montaj işlemi yapar\nİkileme yaptırılır.\nDörtleme yaptırılır.\nPeş ve gönye kontrolü yaptırılır\nPufa uygun kolon veya yay çakımı yapar\nKolonların çerçeve ölçüsünde kesimi yaptırılır.\nBir kolon genişliği kadar boşluk bırakarak çakma işlemi yaptırılır."
+        },
+        {
+          "theme": "Sandalye İskeleti",
+          "hours": "48",
+          "E": "Malzeme seçimi ve kesimi\nKonstrüksiyon uygulaması\nMontaj yapma\nKolon ve yay çakma\nAstar bez çakma\nSünger yapıştırma\nElyaf sarılması",
+          "D": "Sandalyeye uygun malzeme kesimini yapar\nMalzeme seçimi yaptırılır.\nMalzemenin kaba kesimi (kayın veya çam kereste) yaptırılır.\nKerestenin ebatlanması yaptırılır.\nSandalyeye uygun konstrüksiyonun uygulamasını yapar.\nKonstrüksiyona uygun markalama yaptırılır.\nBelirlenen Konstrüksiyon çeşidine göre (açık zıvana, hampaylı zıvana, kavela) işlem yaptırılır.\nSandalyeye uygun montaj işlemi yapar\nİkileme yaptırılır.\nDörtleme yaptırılır.\nPeş ve gönye kontrolü yaptırılır.\nSandalyeye uygun kolon veya yay çakımı yapar\nKolonların çerçeve ölçüsünde kesimi yaptırılır.\nBir kolon genişliği kadar boşluk bırakarak çakma işlemi yaptırılır."
+        },
+        {
+          "theme": "Berjer İskeleti",
+          "hours": "81",
+          "E": "Malzeme seçimi ve kesimi\nKonstrüksiyon uygulaması\nMontaj yapma\nKolon ve yay çakma\nAstar bez çakma\nSünger yapıştırma\nElyaf sarılması",
+          "D": "Berjere uygun malzeme kesimini yapar.\nMalzeme seçimi yaptırılır.\nMalzemenin kaba kesimi (kayın veya çam kereste) yaptırılır.\nKerestenin ebatlanması yaptırılır.\nBerjere uygun konstrüksiyonu seçer ve uygulamasını yapar.\nKonstrüksiyona uygun markalama yaptırılır.\nBelirlenen Konstrüksiyon çeşidine göre (açık zıvana, hampaylı zıvana, kavela) işlem yaptırılır.\nBerjere uygun montaj işlemi yapar\nİkileme yaptırılır.\nDörtleme yaptırılır.\nPeş ve gönye kontrolü yaptırılır.\nBerjere uygun kolon veya yay çakımı yapar\nKolonların çerçeve ölçüsünde kesimi yaptırılır.\nBir kolon genişliği kadar boşluk bırakarak çakma işlemi yaptırılır."
+        },
+        {
+          "theme": "Kanepe İskeleti",
+          "hours": "88",
+          "E": "Malzeme seçimi ve kesimi\nKonstrüksiyon uygulaması\nMontaj yapma\nKolon ve yay çakma\nAstar bez çakma\nSünger yapıştırma\nElyaf sarılması",
+          "D": "Kanepeye uygun malzeme kesimini yapar.\nMalzeme seçimi yaptırılır.\nMalzemenin kaba kesimi (kayın veya çam kereste) yaptırılır.\nKerestenin ebatlanması yaptırılır.\nKanepeye uygun konstrüksiyonu seçer ve uygulamasını yapar.\nKonstrüksiyona uygun markalama yaptırılır.\nBelirlenen Konstrüksiyon çeşidine göre (açık zıvana, hampaylı zıvana, kavela) işlem yaptırılır.\nKanepeye uygun montaj işlemi yapar\nİkileme yaptırılır.\nDörtleme yaptırılır.\nPeş ve gönye kontrolü yaptırılır.\nKanepeye uygun kolon veya yay çakımı yapar\nKolonların çerçeve ölçüsünde kesimi yaptırılır.\nBir kolon genişliği kadar boşluk bırakarak çakma işlemi yaptırılır."
+        }
+      ],
+      "hash": "f84cfc22d4415bd8bcd687855ef0a6483d640b5a4edc41e23c9ad3a801d3cde9",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "İÇ MEKAN MAKETLERİ 11-12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/mobilya.rar",
+      "units": [
+        {
+          "theme": "Maket Proje Çizimi",
+          "hours": "21",
+          "E": "Maket yapımı araç ve gereçleri\nİç mekan perspektif ve görünüş çizimleri",
+          "D": "İşin yapımına uygun araç ve gereç hazırlığı yapar.\nPerspektif çizimi için araç gereçleri belirler\nİş resmine uygun iç mekan perspektif ve görünüş çizimlerini yapar.\nPerspektif çizim kurallarını listeler.\nİz düşüm çeşitlerini sıralar."
+        },
+        {
+          "theme": "Maket Parça Kesimi",
+          "hours": "30",
+          "E": "Maket kartonlarına görünüş çizimi\nÇizilmiş parçaları kesme\nParça provası",
+          "D": "İş resmine uygun maket kartonlarına görünüş çizimi yapar.\nCephe çizim kuralları hatırlatılır.\nİş resmine uygun çizilmiş parçaları kesmeyi yapar\nParçaların kesme kuralları açıklanır.\nİş resmine uygun parça provasını yapar\nProva yapma yöntemleri belirlenir."
+        },
+        {
+          "theme": "Maket Montajı",
+          "hours": "57",
+          "E": "Parçaların montajı\nKaplama malzemesi hazırlama\nYüzey kaplaması yapma\nMaket elemanlarının montajı\nAksesuarların montajı",
+          "D": "İş resmine uygun parçaların montajını yapar\nMaket montaj yapma kuralları açıklanır.\nİş resmine uygun kaplama malzemesi hazırlar.\nKaplama malzemeleri belirlenir.\nİş resmine uygun maket elemanlarının yüzey kaplamasını yapar.\nİş resmine uygun maket elemanlarının montajını yapar\nMontaj yapma kuralları belirlenir.\nİş resmine uygun aksesuarların montajını yapar"
+        }
+      ],
+      "hash": "2d022ba3b45fc4c2e085912f8e65ecddf9a95387b0a5251cef3a89b33d4174d3",
+      "formDate": "10.07.2025",
+      "grade": "11-12",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "İÇ VE DIŞ MEKAN DOĞRAMALARI 11-12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/mobilya.rar",
+      "units": [
+        {
+          "theme": "Ahşap Kapı Üretimi",
+          "hours": "56",
+          "E": "Ahşap Kapı Kasası Yapma\nAhşap Kapı Kanadı Yapma\nAhşap Kapı Montajı Yapma",
+          "D": "İş sağlığı ve güvenliği kurallarına uyarak doğrama üretim kurallarına uygun şekilde ahşap kapı kasası yapar.\nÜretim planlama basamakları hatırlatılır\nİş resmine uygun kapı kasası yaptırılır\nKapı kasası yapımında kullanılan gereçler açıklanır\nİş resmine uygun kapı kasası yaptırılır\nKapı kasasında kullanılan aksesuarlar ve yapım teknikleri açıklanır\nİş sağlığı ve güvenliği kurallarına uyarak doğrama üretim kurallarına uygun şekilde ahşap kapı kanadı yapar.\nKapı kanadı yapımında kullanılan gereçler açıklanır\nİş resmine uygun işlemler hatırlatılır\nİş resmine uygun kapı kanadı yaptırılır\nKapı kanadında kullanılan aksesuarları ve yapım teknikleri açıklanır\nİş sağlığı ve güvenliği kurallarına uyarak doğrama üretim kurallarına uygun şekilde ahşap kapı kasası montajı yapar.\nİş resmine uygun kapı montajı yaptırılır\nKapı montajında kullanılan aksesuarlar ve yapım teknikleri açıklanır"
+        },
+        {
+          "theme": "Ahşap Pencere Üretimi",
+          "hours": "63",
+          "E": "Ahşap Pencere Kasası Yapma\nAhşap Pencere Kanadı Yapma\nAhşap Pencere Panjuru Yapma\nAhşap Pencere Montajı Yapma",
+          "D": "İş sağlığı ve güvenliği kurallarına uyarak doğrama üretim tekniğine uygun şekilde ahşap pencere kasası yapar.\nPencere kasası yapımında kullanılan gereçler açıklanır\nİş resmine uygun pencere kasası yaptırılır\nPencere kasasında kullanılan aksesuarlar ve yapım teknikleri açıklanır\nİş sağlığı ve güvenliği kurallarına uyarak doğrama üretim tekniğine uygun şekilde ahşap pencere kanadı yapar.\nİş resmine uygun pencere kanadı yaptırılır\nPencere kasasında kullanılan aksesuarlar ve yapım teknikleri açıklanır\nİş sağlığı ve güvenliği kurallarına uyarak doğrama üretim tekniğine uygun şekilde ahşap pencere panjuru yapar.\nPencere panjuru yapımında uygun gereçler açıklanır\nİş resmine uygun pencere panjuru yaptırılır\nPencere panjurunda kullanılan aksesuarları tekniğine uygun taktırılır\nİş sağlığı ve güvenliği kurallarına uyarak doğrama üretim tekniğine uygun şekilde ahşap pencere montajı yapar.\nİş resmine uygun pencere montajını yaptırılır"
+        },
+        {
+          "theme": "Mekan Doğramaları ve Mobilya Tefrişi",
+          "hours": "84",
+          "E": "Mağaza Vitrini Yapma\nStand Yapma\nAra Bölme Yapma\nKameriye (Çardak) Yapma",
+          "D": "İş sağlığı ve kurallarına uyarak doğrama üretim tekniğine uygun şekilde mağaza vitrini yapar.\nMağaza vitrini satandartları amaçları açıklanır\nİş sağlığı ve güvenliği kurallarına uyarak doğrama üretim tekniğine uygun şekilde stant yapar.\nStant yapım amaç ve standartları açıklanır\nİş sağlığı ve güvenliği kurallarına uyarak doğrama üretim tekniğine uygun şekilde ara bölme yapar.\nAra Bölme standart ve ergonomisi açıklanır\nİş sağlığı ve güvenliği kuralları ile doğrama üretim tekniğine uygun kameriye (çardak) yapar.\nKameriye ergonomisi ve amaçları standartları açıklanır"
+        },
+        {
+          "theme": "Ahşap Merdiven Üretimi",
+          "hours": "49",
+          "E": "Ahşap Rıht Yapma\nAhşap Basamak Yapma\nAhşap Korkuluk Yapma\nAhşap Merdiven Montajı Yapma",
+          "D": "İş sağlığı ve güvenliği kuralları ile doğrama üretim tekniğine uygun şekilde ahşap rıht yapar.\nİş resmine uygun rıht yaptırılır\nİş sağlığı ve güvenliği kuralları ile doğrama üretim tekniğine uygun olarak ahşap basamak yapar.\nİş resmine uygun ahşap basamak yaptırılır\nİş sağlığı ve güvenliği kuralları ile doğrama üretim tekniğine uygun olarak ahşap korkuluk yapar.\nİş resmine uygun ahşap basamak yaptırılır\nİş sağlığı ve güvenliği kuralları ile doğrama üretim tekniğine uygun olarak merdiven montajı yapar.\nAhşap merdiven yapım aşamaları açıklanır"
+        }
+      ],
+      "hash": "907713622e74d7e869b350515c470e4f846aa9352c0c39af19347fa096264e42",
+      "formDate": "10.07.2025",
+      "grade": "11-12",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "BİRLEŞTİRME TEKNİKLERİ 9",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/mobilya.rar",
+      "units": [
+        {
+          "theme": "Ağaç Hazırlığı",
+          "hours": "15",
+          "E": "Ahşap atölyesinde iş sağlığı ve güvenliği yönergesi doğrultusunda tedbirleri alma\nAğacın fiziksel yapısı ve kusurları\nAğaç çeşitleri\nDoğal ve suni kurutma\nİstifleme ve depolama",
+          "D": "Ahşap atölyesinde iş sağlığı ve güvenliği yönergesi doğrultusunda tedbirleri alır.\nAhşap atölyesinde kullanılan el aletleri çalışma güvenliği açıklanır.\nAhşap atölyesinde çalışma tezgâhları ile ilgili çalışma güvenliği açıklanır.\nAğacın fiziksel yapısını ve ağaç kusurlarını ağaç örnekleri üzerinde görerek tespit eder.\nAğacın kısımları açıklanır\nAğacın fiziksel ve kimyasal yapısı açıklanır.\nAğacın kusur ve hastalıkları açıklanır\nAğaç örnekleri gösterilir\nAğaç çeşitlerini ağaç örnekleri içerisinden seçerek sınıflandırır.\nAğaç çeşitleri açıklanır\nYerli yabancı ağaçlar ifade edilir\nAğaç cinsleri ve özellikleri açıklanır.\nDoğal ve suni kurutmayı açıklar.\nKurutma için uygun ortam şartları açıklanır."
+        },
+        {
+          "theme": "Ahşapta Elde Rendeleme ve Kesme",
+          "hours": "45",
+          "E": "El alet ve takımları\nAhşap işleme tezgâhları\nAhşap araç ve gereç hazırlığı yapma\nEl takımları ile rendeleme yapma\nEl takımları ile Kesme yapma",
+          "D": "Ağaç işlerinde kullanılan el alet ve takımlarını sınıflandırarak ifade eder.\nAhşap rendelemede kullanılan rende çeşitleri ve özelliklerini açıklanır\nAğaç işlerinde kullanılan kesici kalemler ve kullanım alanları açıklanır\nAğaç işlerinde kullanılan vurma bağlama aletleri ve kullanım alanları açıklanır.\nAğaç işlerinde kullanılan ölçme markalama kontrol aletleri ve kullanım alanları açıklanır.\nAğaç işlerinde kullanılan eğe ve törpüler açıklanır.\nAğaç işlerinde kullanılan testere çeşitleri ve özellikleri açıklanır.\nMobilya sektöründe kullanılan iş tezgâhlarını açıklar.\nİş tezgâhında bulunması gereken özellikler açıklanır\nİşe uygun araç-gereç, malzeme hazırlığını yapar.\nAhşap malzeme özellikleri açıklanır.\nRende tığının kaba bilemesi açıklanır.\nYağ taşı ve temizliği açıklanır\nRende tığının ince bilemesi açıklanır"
+        },
+        {
+          "theme": "Ahşapta Elde Birleştirmeler",
+          "hours": "96",
+          "E": "El takımları ile en birleştirmeler yapma\nDelik makinelerde delme işlemi yapma\nEl takımları ile boy Birleştirmeler yapma\nEl takımları ile çerçeve köşe birleştirmeler yapma\nKutu köşe birleştirme yapma\nAyak kayıt birleştirme yapma",
+          "D": "El takımları ile istenilen ölçülerde en birleştirmeler yapar.\nAhşap en birleştirme şekilleri açıklanır.\nAhşap en birleştirme yapma kuralları açıklanır.\nEn birleştirme çeşidi ölçüsüne göre markalama yaptırılır.\nİş resmine göre en birleştirme yaptırılır.\nDelik makinelerinde istenilen ölçülerde delme işlemi yapar\nAhşap delme işlemi ve şekilleri açıklanır.\nAhşap delik delme işlemi kuralları açıklanır.\nDelme işlemi için iş resmine uygun markalama yaptırılır.\nAhşaba yapılan markalamaya ve iş resmine göre delme işlemi yaptırılır.\nKumpasla ölçme ve kontrol yaptırılır.\nEl takımları ile istenilen ölçülerde boy birleştirmeler yapar\nAhşap boy birleştirme şekilleri açıklanır.\nAhşap boy birleştirme yapma kuralları açıklanır."
+        },
+        {
+          "theme": "Makine Uygulamaları",
+          "hours": "60",
+          "E": "Planya makinesinde rendeleme yapma\nKalınlık makinesinde rendeleme yapma\nŞerit testere makinesinde kesme yapma\nDaire testere makinesinde kesme yapma\nElbise Askılığı yapma\nAhşap çerçeve yapma",
+          "D": "Planya makinesinde istenilen ölçülerde ahşap malzemeyi rendeler\nMakine atölyesinde alınacak iş sağlığı ve güvenliği kuralları hatırlatılır\nMakine atölyesinde planya makinesi ile ilgili iş sağlığı ve güvenliği tedbirleri açıklanır\nPlanya makinesinde çalışma güvenliği kuralları açıklanır\nPlanya makinesi çalışma düzeni ve tabla ayarları açıklanır\nPlanya makinesinde rendeleme kuralları açıklanır\nPlanya makinesinde yüz rendeleme yaptırılır\nPlanya makinesinde cumba rendeleme yaptırılır\nKalınlık makinesinde istenilen ölçülerde ahşap malzemeyi rendeler\nMakine atölyesinde alınacak iş sağlığı ve güvenliği kuralları hatırlatılır\nMakine atölyesinde kalınlık makinesi ile ilgili iş sağlığı ve güvenliği tedbirleri açıklanır\nKalınlık makinesinde çalışma güvenliği kuralları açıklanır\nKalınlık makinesi çalışma düzeni ve tabla ayarları açıklanır\nKalınlık makinesinde rendeleme kuralları açıklanır"
+        }
+      ],
+      "hash": "dcb05ac16c32c0fcf8191886ecb4b33d2039d0a359bdceeef7bab2d7c5e22c43",
+      "formDate": "10.07.2025",
+      "grade": "9",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "MOBİLYA TEKNİK RESMİ 9",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/mobilya.rar",
+      "units": [
+        {
+          "theme": "Geometrik Çizimler",
+          "hours": "24",
+          "E": "Eğik ve Dik Standart Yazı\nÇizgi Çalışmaları\nGeometrik Şekiller Çizme",
+          "D": "Teknik resim kurallarına ve TS EN ISO standartlarına uygun olarak eğik ve dik standart yazı yazar.\nTeknik resmin endüstrideki önemi üzerinde durulur.\nTeknik resim araç gereçleri ve çizim kâğıtları üzerinde durulur.\nStandart yazı ve norm yazı örnekleri verilir.\nNorm yazı temrinleri verilir.\nTeknik resim kurallarına uygun olarak serbest elle ve çizim takımlarıyla çizgi çalışmaları yapar.\nÇizgi çeşitleri ve çizgi kalınlıkları üzerinde durulur.\nÇizgi çeşitlerinin kullanım alanları ile ilgili örnekler verilir.\nÇizgi çalışması temrinleri verilir.\nTeknik resim kurallarına uygun olarak geometrik şekiller çizer.\nTeknik resimde açı, paralellik ve diklik kavramları üzerinde durulur.\nÇember ve teğet doğrular üzerinde durulur.\nTeğet çizim örnekleri verilir.\nÇokgen çizim yöntemleri üzerinde durulur."
+        },
+        {
+          "theme": "Görünüş Çıkarma",
+          "hours": "27",
+          "E": "Teknik Resim Görünüşleri\nKesit Görünüşler",
+          "D": "Teknik resim kurallarına uygun olarak serbest elle ve çizim takımlarıyla çeşitli iş parçalarına ait görünüşleri çizer.\nİzdüşüm ve görünüş çeşitleri üzerinde durulur.\nGörünüş sayısı, yardımcı, detay ve özel görünüş belirleme üzerinde durulur.\nDik izdüşüm örnekleri ve temrinleri verilir.\nTek görünüşün yeterli olduğu temrinler verilir.\nİki veya daha fazla görünüş isteyen temrinler verilir.\nYardımcı, detay ve özel görünüş temrinleri verilir.\nTeknik resim kurallarına uygun olarak serbest elle ve çizim takımlarıyla çeşitli iş parçalarına ait kesit görünüşleri çizer.\nKesit alma ve kesit görünüş almanın gerekliliği üzerinde durulur.\nKesit görünüş çeşitleri ve kesit görünüş almada uyulacak çizim kuralları üzerinde durulur.\nParçanın özelliğine uygun türde kesit alma örnekleri ve temrinleri verilir.\nKesit elemanlarını çizim kurallarına göre görünüşler üzerinde gösterme örnekleri verilir."
+        },
+        {
+          "theme": "Mobilya Birleştirmeleri Çizme",
+          "hours": "57",
+          "E": "Perspektif çizme\nÖlçekli çizim\nÖlçülendirme ve tarama\nMobilya KONSTRÜKSİYON ÇİZİMLERİ birleştirmeleri çizme BİRLEŞTİRME ÇİZİMLERİ",
+          "D": "Teknik resim kurallarına uygun olarak standart resim kâğıtlarına çeşitli iş parçalarının perspektif resimlerini çizer.\nPerspektif kavramı, perspektif çizmenin önemi üzerinde durulur.\nPerspektif resim türleri ve perspektif resim özellikleri üzerinde durulur.\nİzometrik, eğik ve merkezi perspektif üzerinde durulur.\nİmalatta kullanılan perspektif temrinleri verilir.\nTeknik resim çizim standartlarına uygun olarak ölçek seçimine dikkat ederek ölçekli çizim yapar.\nStandart Ölçek çeşitlerini açıklar.\nÖlçeklerin uygulama ilkelerini açıklar.\nÖlçekli çizimde dikkat edilecek hususları sıralar.\nTeknik resim standartlarına uygun olarak çizgi kalınlıklarına dikkat ederek ölçülendirme ve tarama yapar.\nÖlçülendirme işlemi, doğru ölçülendirmenin önemi üzerinde durulur.\nÖlçülendirme sistemleri, çeşitleri ve yöntemleri üzerinde durulur.\nTeknik resim çizim standartlarına uygun olarak çizgi kalınlıklarına ve uygun çizim araç gereçlerini kullanmaya dikkat ederek mobilya birleştirmeleri çizer.\nMobilyada en birleştirme çeşitlerini ve özelliklerini açıklar"
+        }
+      ],
+      "hash": "e179421e578847dfa0709264971894568473a8ffc8bf81c63668216f17ec2d73",
+      "formDate": "10.07.2025",
+      "grade": "9",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
     }
   ]
 }

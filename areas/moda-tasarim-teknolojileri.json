@@ -1,8 +1,117 @@
 {
   "schema": 1,
-  "version": 2,
+  "version": 3,
   "area": "Moda Tasarım Teknolojileri",
   "courses": [
+    {
+      "name": "MODADA TEKNİK VE ARTİSTİK ÇİZİMLER 9",
+      "model": "maarif",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9/moda.rar",
+      "units": [
+        {
+          "theme": "Temel ve Teknik Çizimler",
+          "hours": "18",
+          "D": "Temel ve teknik çizimleri yapabilme\nTemel ve teknik çizimleri yapabilme\nTemel ve teknik çizimleri yapabilme\nTemel ve teknik çizimleri yapabilme\nTemel ve teknik çizimleri yapabilme\nTemel ve teknik çizimleri yapabilme\nTemel ve teknik çizimleri yapabilme\nTemel ve teknik çizimleri yapabilme\nTemel ve teknik çizimleri yapabilme\nTemel ve teknik çizimleri yapabilme",
+          "E": "1.1. Temel Çizimler – 1.1.1. Çizginin Tanımı\n1.1. Temel Çizimler – 1.1.2. Çizgi Çeşitleri\n1.1. Temel Çizimler – 1.1.3. Temel Çizim Çalışmaları\n1.2. Teknik Çizimler – 1.2.1. Geometrik Şekiller\n1.2. Teknik Çizimler – 1.2.2. Teknik Çizimin Özellikleri\n1.2. Teknik Çizimler – 1.2.3. Teknik Çizimde Kullanılan Araç Gereç\n1.2. Teknik Çizimler – 1.2.4. Teknik Çizimde Kullanılan Geometrik Şekillerin Çizimi\n1.2. Teknik Çizimler – 1.2.5. Dikiş Görünümleri\n1.3. Serbest Çizgi Çalışmaları – 1.3.1. Serbest Çizgi Çalışmalarının Tasarımdaki Önemi\n1.3. Serbest Çizgi Çalışmaları – 1.3.2. Serbest Çizgi Kullanılarak Özgün Çizgi Çalışmaları",
+          "steps": "Giysi türleri ve giysi parçalarını sınıflandırmak Giysi parçalarının teknik çizimini yapmak",
+          "literacy": "OB4",
+          "weights": "1,3,2,2,2,6,8,4,1,1"
+        },
+        {
+          "theme": "Giysi Analizi ve Teknik Çizim",
+          "hours": "27",
+          "D": "Giysi analizi ve teknik çizimleri yapabilme\nGiysi analizi ve teknik çizimleri yapabilme\nGiysi analizi ve teknik çizimleri yapabilme\nGiysi analizi ve teknik çizimleri yapabilme\nGiysi analizi ve teknik çizimleri yapabilme",
+          "E": "2.1. Giysi Türleri ve Giysi Parçaları – 2.1.1. Giysi Türleri\n2.1. Giysi Türleri ve Giysi Parçaları – 2.1.2. Giysi Parçaları\n2.2. Giysi Parçalarının Teknik Çizimi – 2.2.1. Giyside Kullanılan Dikiş Detayları\n2.2. Giysi Parçalarının Teknik Çizimi – 2.2.2. Giysi Parçalarının Model Üzerinde Tespit Edilmesi\n2.2. Giysi Parçalarının Teknik Çizimi – 2.2.3. Giysi Parçalarının Teknik Çizimleri",
+          "steps": "Moda tasarımının temel kavramlarını yorumlamak Model geliştirme ögeleriyle çalışma yapmak Model geliştirme yöntemlerini uygulamak Silüet üzerine model geliştirme çalışmaları yapmak",
+          "skills": "SDB2.2",
+          "values": "D18.3",
+          "weights": "17,3,8,1,1"
+        },
+        {
+          "theme": "Teknik ve Artistik Model Çizimleri",
+          "hours": "33",
+          "D": "Model geliştirme ve tasarım süreci çalışmalarını yapabilme\nModel geliştirme ve tasarım süreci çalışmalarını yapabilme\nModel geliştirme ve tasarım süreci çalışmalarını yapabilme\nModel geliştirme ve tasarım süreci çalışmalarını yapabilme\nModel geliştirme ve tasarım süreci çalışmalarını yapabilme\nModel geliştirme ve tasarım süreci çalışmalarını yapabilme\nModel geliştirme ve tasarım süreci çalışmalarını yapabilme\nModel geliştirme ve tasarım süreci çalışmalarını yapabilme",
+          "E": "4.1. Giysi Detaylarının Teknik Çizimi – 4.1.1. Giysi Detaylarının Belirlenmesi\n4.1. Giysi Detaylarının Teknik Çizimi – 4.1.2. Serbest Teknik Çizim\n4.1. Giysi Detaylarının Teknik Çizimi – 4.1.3. Dijital Giysi Tasarım Sistemleriyle Ölçülü Teknik Çizim\n4.1. Giysi Detaylarının Teknik Çizimi – 4.1.4. Hazır Giysi Üzerinden Ölçülü Teknik Çizim\n4.2. Fotoğraftan Model Çizimi – 4.2.1. Fotoğraftan Giysi Detaylarının Belirlenmesi\n4.3. Artistik Model Çizimi – 4.3.1. Artistik Çizimdeki Giysi Detaylarının Belirlenmesi\n4.3. Artistik Model Çizimi – 4.3.2. Dijital Giysi Tasarım Sistemleriyle Model Çizimi\n4.3. Artistik Model Çizimi – 4.3.3. Artistik Çizim",
+          "steps": "Giysi detaylarının teknik çizimlerini yapmak Fotoğraftan model çizimleri yapmak Artistik model çizimleri yapmak",
+          "values": "D7.3",
+          "literacy": "OB2",
+          "weights": "6,7,1,8,5,1,1,1"
+        }
+      ],
+      "hash": "18bcee93376669ffb3b3668926fa264fc45c47cdec8f109a6fa1ea7d78c0e5b2",
+      "formDate": "07.09.2026",
+      "grade": "9",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/MODADA TEKNİK VE ARTİSTİK ÇİZİMLER 9 (MODA TASARIM TEKNOLOJİLERİ).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "TEMEL MODA TASARIM TEKNİKLERİ 9",
+      "model": "maarif",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9/moda.rar",
+      "units": [
+        {
+          "theme": "Tekstil Yüzeyleri ve Giysi Çeşitleri",
+          "hours": "21",
+          "D": "Tekstil yüzeylerini ve giysi çeşitlerini sınıflandırabilme\nTekstil yüzeylerini ve giysi çeşitlerini sınıflandırabilme\nTekstil yüzeylerini ve giysi çeşitlerini sınıflandırabilme\nTekstil yüzeylerini ve giysi çeşitlerini sınıflandırabilme\nTekstil yüzeylerini ve giysi çeşitlerini sınıflandırabilme\nTekstil yüzeylerini ve giysi çeşitlerini sınıflandırabilme\nTekstil yüzeylerini ve giysi çeşitlerini sınıflandırabilme\nTekstil yüzeylerini ve giysi çeşitlerini sınıflandırabilme",
+          "E": "1.1. Tekstil Yüzeyleri – 1.1.1. Tekstil Lifleri\n1.1. Tekstil Yüzeyleri – 1.1.2. İpliğin Özellikleri\n1.1. Tekstil Yüzeyleri – 1.1.3. İplik Çeşitleri\n1.1. Tekstil Yüzeyleri – 1.1.4. Tekstil Yüzeyleri ve Özellikleri\n1.2. Giysi Çeşitleri – 1.2.1. Giysi Çeşitlerinin Özellikleri\n1.2. Giysi Çeşitleri – 1.2.2. Giysi Seçimini Etkileyen Faktörler\n1.3. Geri Dönüştürülebilir Kumaş ve Materyaller – 1.3.1. Tekstil ve Giyim Sektöründe Geri Dönüşüm\n1.3. Geri Dönüştürülebilir Kumaş ve Materyaller – 1.3.2. Tekstil Sektöründeki Sürdürülebilir Kumaş ve Malzemelerin Özellikleri",
+          "steps": "Tekstil yüzeylerini sıralamak Giysi çeşitlerini sınıflandırmak Geri dönüştürülebilir kumaş ve materyalleri sıralamak.",
+          "literacy": "OB8",
+          "weights": "4,1,2,6,4,1,1,1"
+        },
+        {
+          "theme": "Temel Dikiş Teknikleri",
+          "hours": "49",
+          "D": "Temel dikiş tekniklerini yapabilme\nTemel dikiş tekniklerini yapabilme\nTemel dikiş tekniklerini yapabilme\nTemel dikiş tekniklerini yapabilme\nTemel dikiş tekniklerini yapabilme\nTemel dikiş tekniklerini yapabilme\nTemel dikiş tekniklerini yapabilme\nTemel dikiş tekniklerini yapabilme\nTemel dikiş tekniklerini yapabilme\nTemel dikiş tekniklerini yapabilme\nTemel dikiş tekniklerini yapabilme\nTemel dikiş tekniklerini yapabilme",
+          "E": "2.1. El Dikişi Teknik Çalışmaları – 2.1.1. Teyel Çeşitleri / 2.1.3. Kullanım Alanlarına Göre Baskı Çeşitleri\n2.1. El Dikişi Teknik Çalışmaları – 2.1.4. Baskı Çeşitlerini Uygulama / 2.1.6. İlik Çeşitlerini Uygulama\n2.1. El Dikişi Teknik Çalışmaları – 2.1.7. Düğme Çeşitleri / 2.1.9. Düğme Dikme Teknikleri\n2.2. Makinede Dikiş Teknik Çalışmaları – 2.2.1. Makinede Düz Dikiş / 2.2.4. Makineye İplik Takma İşlemleri\n2.2. Makinede Dikiş Teknik Çalışmaları – 2.2.5. Makinede Dikim Alıştırmaları / 2.2.7. Dikiş Makinesinin Temizliği ve Bakımı\n2.3. Overlok Dikiş Teknik Çalışmaları – 2.3.1. Overlok Makinesi Çeşitleri ve Kullanım Alanları / 2.3.3. Overlok Makinesi İğne Numaraları\n2.3. Overlok Dikiş Teknik Çalışmaları – 2.3.4. Overlok Makinesine İğne ve İplik Takma İşlemleri / 2.3.6. Overlok Makinesinde Dikiş Hataları ve Düzeltme Yolları\n2.4.1. Reçme Makinesi Kullanım Alanları / 2.5.1. Ütü Çeşitleri\n2.5. Ütüleme İşlemleri – 2.5.2. Ütülemede Kullanılan Araç Gereç / 2.5.4. Ütünün Temizliği ve Bakımı\n2.6. Leke Çıkarma İşlemleri – 2.6.1. Leke Türleri / 2.6.3. Kumaş Yüzeyinden Leke Çıkarma İşlemleri\n2.7. Temel Dikiş Teknik Çalışmaları – 2.7.1. Çıma ve Gaze Dikiş Çalışmaları / 2.7.3. Köşe Çalışması\n2.8. Giysi Süsleme Teknik Çalışmaları – 2.8.1. Giysi Süsleme İşlemleri / 2.8.4. Hazır Gereçle Yapılan Süsleme Teknik Çalışmaları",
+          "steps": "El dikişi teknik çalışmalarını yapmak Makinede dikiş teknik çalışmalarını yapmak Overlok dikiş teknik çalışmalarını yapmak Recme dikişi teknik çalışmalarını yapmak Ütüleme ve leke çıkarma teknik çalışmalarını yapmak Temel dikiş teknik çalışmalarını yapmak Giysi süsleme teknik çalışmalarını yapmak",
+          "values": "D17.3",
+          "weights": "4,5,5,6,6,2,6,8,6,4,7,7"
+        },
+        {
+          "theme": "Ölçü Alma ve Kalıp Hazırlama Teknikleri",
+          "hours": "14",
+          "D": "Ölçü alma ve kalıp hazırlama tekniklerini yapabilme\nÖlçü alma ve kalıp hazırlama tekniklerini yapabilme\nÖlçü alma ve kalıp hazırlama tekniklerini yapabilme\nÖlçü alma ve kalıp hazırlama tekniklerini yapabilme\nÖlçü alma ve kalıp hazırlama tekniklerini yapabilme\nÖlçü alma ve kalıp hazırlama tekniklerini yapabilme\nÖlçü alma ve kalıp hazırlama tekniklerini yapabilme\nÖlçü alma ve kalıp hazırlama tekniklerini yapabilme\nÖlçü alma ve kalıp hazırlama tekniklerini yapabilme\nÖlçü alma ve kalıp hazırlama tekniklerini yapabilme\nÖlçü alma ve kalıp hazırlama tekniklerini yapabilme\nÖlçü alma ve kalıp hazırlama tekniklerini yapabilme",
+          "E": "3.1. Ölçü Alma Teknikleri – 3.1.1. Vücut Ölçüleri ve Oranları\n3.1. Ölçü Alma Teknikleri – 3.1.2. Temel ve Yardımcı Ölçüler\n3.1. Ölçü Alma Teknikleri – 3.1.3. Ölçü Almada Kullanılan Araç Gereç\n3.1. Ölçü Alma Teknikleri – 3.1.4. Farklı Vücut Tipleri Üzerinden Ölçü Alma Teknikleri\n3.1. Ölçü Alma Teknikleri – 3.1.5. Vücut Üzerinden Ölçüm Yerlerine Göre Ölçü Alma İşlemleri\n3.2. Kalıp Hazırlama Teknikleri – 3.2.1. Biçki Sistemiyle Kalıp Hazırlama / 3.2.2. Model Paftalarından Kalıp Hazırlama\n3.2. Kalıp Hazırlama Teknikleri – 3.2.3. Hazır Giysi Üzerinden Kalıp Hazırlama\n3.2. Kalıp Hazırlama Teknikleri – 3.2.4. Drapaj Yöntemiyle Kalıp Hazırlama\n3.2. Kalıp Hazırlama Teknikleri – 3.2.5. Pratik Yöntemle Kalıp Hazırlama\n3.2. Kalıp Hazırlama Teknikleri – 3.2.6. Bilgisayar Destekli Kalıp Hazırlama\n3.3. Teknik Föy – 3.3.1. Teknik Föyün Özellikleri\n3.3. Teknik Föy – 3.3.2. Model Analizi / 3.3.3. Model Teknik Föy",
+          "steps": "Ölçü alma tekniklerini uygulamak Kalıp hazırlama tekniklerini sıralamak Teknik föy hazırlamak",
+          "skills": "SDB2.2",
+          "weights": "5,2,2,1,2,3,3,1,1,1,1,1"
+        },
+        {
+          "theme": "Temel Etek Üretimi",
+          "hours": "77",
+          "D": "Temel etek üretimi yapabilme\nTemel etek üretimi yapabilme\nTemel etek üretimi yapabilme\nTemel etek üretimi yapabilme\nTemel etek üretimi yapabilme\nTemel etek üretimi yapabilme\nTemel etek üretimi yapabilme\nTemel etek üretimi yapabilme\nTemel etek üretimi yapabilme\nTemel etek üretimi yapabilme\nTemel etek üretimi yapabilme\nTemel etek üretimi yapabilme",
+          "E": "4.1. Temel Etek Üretimi için Gerekli Ölçüler – 4.1.1. Standart Ölçü Tablosundan Gerekli Ölçülerin Alınması\n4.2. Temel Etek Kalıbı Çizimi – 4.2.1. Temel Etek Teknik Föyü Hazırlama / 4.2.3. Temel Etek Kalıbı Üzerinde Ölçüm Yerleri\n4.2. Temel Etek Kalıbı Çizimi – 4.2.4. Şablon ve Çeşitleri / 4.2.5. Temel Etek Şablon Kalıbı Çizimi\n4.2. Temel Etek Kalıbı Çizimi – 4.2.6. Temel Etek Astar Kalıbı Çizimi / 4.2.8. Temel Etek Kalıbı Serisi\n4.2.9. Temel Etek Ana ve Yardımcı Malzeme Metraj Hesabı / 4.3.1. Parçalı Etek\n4.3.2. Sekiz Parçalı Etek Kalıbı Çizimi / 4.5.1. Fermuar Çeşitleri ve Kullanım Yerleri\n4.5. Etekte Kullanılan Teknik Çalışmalar – 4.5.2. Etekte Kullanılan Fermuar Dikim Teknikleri / 4.5.3. Etekte Kullanılan Yırtmaçlar ve Giysideki Önemi\n4.5. Etekte Kullanılan Teknik Çalışmalar – 4.5.4. Bel Temizleme Teknikleri / 4.5.6. Etekte Kullanılan Bel Temizleme Teknikleri\n4.6. Temel Etek Kesimi – 4.6.1. Temel Etek Kalite Nitelikleri / 4.6.2. Etekte Asgari Çalışma Talimatı\n4.6.3. Temel Etek Kesim İşlemleri / 4.7.2. Temel Etek Dikim İşlemleri\n4.7. Temel Etek Dikimi – 4.7.3. Son Ütünün Giysi Üretimindeki Yeri ve Önemi / 4.7.4. Ütüyle Düzeltilebilecek Hatalar\n4.7. Temel Etek Dikimi – 4.7.5. Duruş Formu Kontrolünün Önemi ve Amacı / 4.7.7. Temel Etek Son Kontrolü",
+          "steps": "2-6 yaş etek için gerekli ölçüleri hazırlamak 2-6 yaş temel etek kalıbını çizmek 2-6 yaş model uygulamalı etek kalıbını çizmek 2-6 yaş model uygulamalı etek kesimini yapmak 2-6 yaş model uygulamalı etek dikimini yapmak",
+          "values": "D18.3",
+          "weights": "2,5,2,7,3,9,3,7,1,5,1,1"
+        },
+        {
+          "theme": "2-6 Yaş Etek Üretimi",
+          "hours": "42",
+          "D": "2-6 yaş etek üretimi yapabilme\n2-6 yaş etek üretimi yapabilme\n2-6 yaş etek üretimi yapabilme\n2-6 yaş etek üretimi yapabilme\n2-6 yaş etek üretimi yapabilme\n2-6 yaş etek üretimi yapabilme\n2-6 yaş etek üretimi yapabilme\n2-6 yaş etek üretimi yapabilme\n2-6 yaş etek üretimi yapabilme\n2-6 yaş etek üretimi yapabilme\n2-6 yaş etek üretimi yapabilme\n2-6 yaş etek üretimi yapabilme",
+          "E": "5.1. 2-6 Yaş Etek Üretimi için Gerekli Ölçüler – 5.1.1. Standart Ölçü Tablosundan Gerekli Ölçülerin Alınması\n5.1. 2-6 Yaş Etek Üretimi için Gerekli Ölçüler – 5.1.2. 2-6 Yaş Etek Üretimi İçin Beden Üzerinden Gerekli Ölçüleri Alma\n5.2. 2-6 Yaş Temel Etek Kalıbı Çizimi – 5.2.1. 2-6 Yaş Temel Etek Teknik Föyü Hazırlama\n5.2. 2-6 Yaş Temel Etek Kalıbı Çizimi – 5.2.2. 2-6 Yaş Temel Etek Kalıbı\n5.3. 2-6 Yaş Model Uygulamalı Etek Kalıbı Çizimi – 5.3.1. 2-6 Yaş Model Uygulamalı Etek Teknik Föyü Hazırlama\n5.3. 2-6 Yaş Model Uygulamalı Etek Kalıbı Çizimi – 5.3.2. 2-6 Yaş Model Uygulamalı Etek Kalıbı\n5.4. 2-6 Yaş Model Uygulamalı Etek Kesimi – 5.4.1. 2-6 Yaş Model Uygulamalı Etek Kalite Nitelikleri\n5.4. 2-6 Yaş Model Uygulamalı Etek Kesimi – 5.4.2. 2-6 Yaş Model Uygulamalı Etek Asgari Çalışma Talimatı\n5.4. 2-6 Yaş Model Uygulamalı Etek Kesimi – 5.4.3. 2-6 Yaş Model Uygulamalı Etek Kesim İşlemleri\n5.5. 2-6 Yaş Model Uygulamalı Etek Dikimi – 5.5.1. 2-6 Yaş Model Uygulamalı Etek Dikim Planı ve Makine Parkı\n5.5. 2-6 Yaş Model Uygulamalı Etek Dikimi – 5.5.2. 2-6 Yaş Model Uygulamalı Etek Dikim İşlemleri\n5.5. 2-6 Yaş Model Uygulamalı Etek Dikimi – 5.5.3. 2-6 Yaş Model Uygulamalı Etek Son Ütüsü / 5.5.4. 2-6 Yaş Model Uygulamalı Etek Son Kontrolü",
+          "weights": "2,2,2,6,1,8,1,1,2,2,4,4"
+        },
+        {
+          "theme": "Tişört Üretimi",
+          "hours": "49",
+          "D": "Tişört üretimi yapabilme\nTişört üretimi yapabilme\nTişört üretimi yapabilme\nTişört üretimi yapabilme\nTişört üretimi yapabilme\nTişört üretimi yapabilme\nTişört üretimi yapabilme\nTişört üretimi yapabilme\nTişört üretimi yapabilme\nTişört üretimi yapabilme\nTişört üretimi yapabilme\nTişört üretimi yapabilme",
+          "E": "6.1. Tişört Üretimi için Gerekli Ölçüler – 6.1.1. Yuvarlak Örme Kumaş Özellikleri ve Esneme Oranları\n6.1. Tişört Üretimi için Gerekli Ölçüler – 6.1.2. Standart Ölçü Tablosundan Gerekli Ölçülerin Alınması\n6.1. Tişört Üretimi için Gerekli Ölçüler – 6.1.3. Tişört Üretimi İçin Beden Üzerinden Gerekli Ölçüleri Alma\n6.2. Tişört Kalıp Çizimi – 6.2.1. Tişört Teknik Föyü Hazırlama\n6.2. Tişört Kalıp Çizimi – 6.2.2. Tişört Kalıbı\n6.2. Tişört Kalıp Çizimi – 6.2.3. Tişört Ana ve Yardımcı Malzemelerinin Metraj Hesabı\n6.3. Tişört Kesimi – 6.3.1. Tişört Kalite Nitelikleri\n6.3. Tişört Kesimi – 6.3.2. Tişört Asgari Çalışma Talimatı\n6.3. Tişört Kesimi – 6.3.3. Tişört Kesim İşlemleri\n6.4. Tişört Dikimi – 6.4.1. Tişört Dikim Planı ve Makine Parkı\n6.4. Tişört Dikimi – 6.4.2. Tişört Dikim İşlemleri\n6.4. Tişört Dikimi – 6.4.3. Tişörtün Son Ütüsü / 6.4.4. Tişört Son Kontrolü",
+          "weights": "4,2,4,3,8,4,1,1,2,2,4,4"
+        }
+      ],
+      "hash": "2bf2f3bddbb3b35ee2456196bb526b5bbb82d3089e65ecf5f2f64e2b8b845285",
+      "formDate": "07.09.2026",
+      "grade": "9",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/TEMEL MODA TASARIM TEKNİKLERİ 9 (MODA TASARIM TEKNOLOJİLERİ).pdf",
+      "bookDate": "14.09.2026"
+    },
     {
       "name": "MODADA TEMEL SANAT 10",
       "model": "classic",
@@ -17,19 +126,19 @@
         {
           "theme": "Objeleri renklendirme",
           "hours": "18",
-          "E": "Renkle İlgili Kavramlar\nRenk Gruplarının Sıralanması\nRenk Çemberi – Guaj Boya Tekniğinin Özellikleri\nRenk Çemberi – Guaj Boya Tekniğinin Uygulamasında Dikkat Edilecek\nAyrıntılara Değer Vererek Renk Çemberi Hazırlama\nGuaj Boya Tekniği ile Renk Çemberini Renklendirme",
+          "E": "2.1. Renk Çemberi – 2.1.1. Renkle İlgili Kavramlar\n2.1. Renk Çemberi – 2.1.2. Renk Gruplarının Sıralanması\n2.1. Renk Çemberi – 2.1.4. Guaj Boya Tekniğinin Özellikleri\n2.1. Renk Çemberi – 2.1.5. Guaj Boya Tekniğinin Uygulamasında Dikkat Edilecek\n2.1. Renk Çemberi – 2.1.6. Ayrıntılara Değer Vererek Renk Çemberi Hazırlama\n2.1. Renk Çemberi – 2.1.7. Guaj Boya Tekniği ile Renk Çemberini Renklendirme",
           "D": "Renk çemberi uygular\nRenk çemberi uygular\nRenk kontrastlıkları ile ilgili uygulamaları yapar\nRenk kontrastlıkları ile ilgili uygulamaları yapar\nKolaj tekniği ile yüzey düzenleme yapar.\nKolaj tekniği ile yüzey düzenleme yapar."
         },
         {
           "theme": "Doku yorumlarıyla yüzey oluşturma",
           "hours": "18",
-          "E": "Dokuyla İlgili Temel Kavramlar\nDoku Çeşitlerini ve Özelliklerini Gruplandırma\nIşık ve Gölge Alanlarını Tespit Etme\nDokulu Objelerde Yüzey Çalışmalarını Kara Kalemle Yapma\nÖzgün Yüzey Düzenlemelerini Renklendirme\nDoku Özelliklerine Uygun Renk Seçimi",
+          "E": "3.1. Dokulu Objeleri Kara Kalem Tekniğiyle Etüt Etme – 3.1.1. Dokuyla İlgili Temel Kavramlar\n3.1. Dokulu Objeleri Kara Kalem Tekniğiyle Etüt Etme – 3.1.2. Doku Çeşitlerini ve Özelliklerini Gruplandırma\n3.1. Dokulu Objeleri Kara Kalem Tekniğiyle Etüt Etme – 3.1.3. Işık ve Gölge Alanlarını Tespit Etme\n3.1. Dokulu Objeleri Kara Kalem Tekniğiyle Etüt Etme – 3.1.4. Dokulu Objelerde Yüzey Çalışmalarını Kara Kalemle Yapma\n3.2. Özgün Doku Yorumlarını Renklendirme – 3.2.1. Özgün Yüzey Düzenlemelerini Renklendirme\n3.2. Özgün Doku Yorumlarını Renklendirme – 3.2.2. Doku Özelliklerine Uygun Renk Seçimi",
           "D": "Dokulu objeleri karakalem tekniği ile etüt eder.\nDokulu objeleri karakalem tekniği ile etüt eder.\nYüzey üzerinde doku yorumları çalıĢma yapar.\nYüzey üzerinde doku yorumları çalıĢma yapar.\nÖzgün doku yorumlarını renklendirme yapar.\nÖzgün doku yorumlarını renklendirme yapar."
         },
         {
           "theme": "Desen Tasarımı",
           "hours": "18",
-          "E": "Kumaş Çeşitleri\nModele Uygun Kumaş Çeşitleri\nDesen Tasarım Prensipleri\nDesen Tasarım Çalışmaları\nYapılan Desen Tasarımına Uygun Giysi Çeşidi Seçimi\nDeseni Farklı Yorumlarla Giysiye Aktarma",
+          "E": "4.1. Farklı Kumaş Türlerine Uygun Desen Tasarımı – 4.1.1. Kumaş Çeşitleri\n4.1. Farklı Kumaş Türlerine Uygun Desen Tasarımı – 4.1.2. Modele Uygun Kumaş Çeşitleri\n4.1. Farklı Kumaş Türlerine Uygun Desen Tasarımı – 4.1.3. Desen Tasarım Prensipleri\n4.1. Farklı Kumaş Türlerine Uygun Desen Tasarımı – 4.1.5. Desen Tasarım Çalışmaları\n4.2. Desen Tasarımına Uygun Giysi Tasarımları – 4.2.1. Yapılan Desen Tasarımına Uygun Giysi Çeşidi Seçimi\n4.2. Desen Tasarımına Uygun Giysi Tasarımları – 4.2.2. Deseni Farklı Yorumlarla Giysiye Aktarma",
           "D": "Farklı kumaĢ türlerine uygun desen tasarımı yapar.\nFarklı kumaĢ türlerine uygun desen tasarımı yapar.\nFarklı kumaĢ türlerine uygun desen tasarımı yapar.\nFarklı kumaĢ türlerine uygun desen tasarımı yapar.\nDesen tasarımına uygun giysi tasarımları yapar.\nDesen tasarımına uygun giysi tasarımları yapar.",
           "weights": "4,2,10,10,4,4"
         }
@@ -93,15 +202,16 @@
       "revision": 1
     },
     {
-      "name": "GİYİM AKSESUARLARI 10",
+      "name": "GİYİM AKSESUARLARI 11",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf10/moda.rar",
       "units": [
         {
           "theme": "Şapka yapımı",
           "hours": "30",
-          "E": "Şapka yapımına hazırlık\nŞapka tasarımı\nŞapka uygulaması\nŞapka süsleme\nKapişon tasarım uygulama ve süslemesi\nÇanta ve kemer yapımına hazırlık\nÇanta ve kemer tasarımı\nÇanta ve kemer uygulaması\nÇanta ve kemer süslemesi",
-          "D": "Şapka yapımına hazırlık yapar.\nŞapka tasarımı yapar.\nŞapka uygulaması yapar.\nŞapka süslemesi yapar.\nKapişon tasarım uygulama ve süslemesi yapar."
+          "E": "1.2.3. Şapka Modeline Uygun Ana ve Yardımcı Malzeme Hesabı\n1.3. Şapka Uygulaması – 1.3.1. Şapka Kesimi\n1.3. Şapka Uygulaması – 1.3.2. Şapka Dikimi\n1.4. Şapka Süslemesi – 1.4.1. Şapka Modeline Uygun Süsleme Malzemesi Seçimi\n1.4. Şapka Süslemesi – 1.4.2. Seçilen Malzemelerle Şapka Süsleme İşlemleri\n1.5. Kapüşon Tasarımı, Uygulaması ve Süslemesi – 1.5.1. Kullanım Amacına Uygun Kapüşon Modeli Belirleme\n1.5. Kapüşon Tasarımı, Uygulaması ve Süslemesi – 1.5.2. Modele Uygun Kapüşon Kalıbı Hazırlama\n1.5. Kapüşon Tasarımı, Uygulaması ve Süslemesi – 1.5.3. Kapüşon Modeline Uygun Ana ve Yardımcı Malzeme Belirleme\n1.5. Kapüşon Tasarımı, Uygulaması ve Süslemesi – 1.5.4. Kapüşon Kesimi\n1.5. Kapüşon Tasarımı, Uygulaması ve Süslemesi – 1.5.5. Kapüşon Dikimi\n1.5. Kapüşon Tasarımı, Uygulaması ve Süslemesi – 1.5.6. Kapüşon Modeline Uygun Süsleme Malzemesi Seçimi",
+          "D": "Şapka yapımına hazırlık yapar.\nŞapka yapımına hazırlık yapar.\nŞapka yapımına hazırlık yapar.\nŞapka tasarımı yapar.\nŞapka tasarımı yapar.\nŞapka uygulaması yapar.\nŞapka uygulaması yapar.\nŞapka süslemesi yapar.\nŞapka süslemesi yapar.\nKapişon tasarım uygulama ve süslemesi yapar.\nKapişon tasarım uygulama ve süslemesi yapar.",
+          "weights": "2,2,6,6,4,1,4,1,3,4,4"
         },
         {
           "theme": "Çanta ve kemer yapımı",
@@ -112,16 +222,19 @@
         {
           "theme": "Özel Amaçlı Aksesuar Yapımı",
           "hours": "48",
-          "E": "Özel Amaçlı Aksesuar Yapımı",
-          "D": "Özel Amaçlı Aksesuar Yapımı"
+          "E": "3.1. Özel Amaçlı Aksesuarlar – 3.1.1. Özel Amaçlı Aksesuarların Tanımı ve Çeşitleri\n3.1. Özel Amaçlı Aksesuarlar – 3.1.2. Özel Amaçlı Aksesuarlarda Kullanılan Ana ve Yardımcı Malzemeler\n3.2. Özel Amaçlı Aksesuar Yapımına Hazırlık – 3.2.1. Yapılacak Özel Amaçlı Aksesuarı Belirleme\n3.2. Özel Amaçlı Aksesuar Yapımına Hazırlık – 3.2.2. Özel Amaçlı Aksesuar Yapımında Malzeme Seçimi\n3.3. Özel Amaçlı Aksesuar Tasarımı – 3.3.1. Seçilen Malzemelere Uygun Aksesuar Tasarımı",
+          "D": "Özel Amaçlı Aksesuar Yapımı\nÖzel Amaçlı Aksesuar Yapımı\nÖzel Amaçlı Aksesuar Yapımı\nÖzel Amaçlı Aksesuar Yapımı\nÖzel Amaçlı Aksesuar Yapımı",
+          "weights": "3,4,4,1,1"
         }
       ],
       "hash": "b0317ae3aae82f1f9ae5782acf558d5abed37bb18bf7df6ea77fbc04b4bb6465",
       "formDate": "10.07.2025",
-      "grade": "10",
+      "grade": "11",
       "schoolType": "MTAL",
       "year": "2026-2027",
-      "revision": 1
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/GİYİM AKSESUARLARI 11 (Moda Tasarım Teknolojileri).pdf",
+      "bookDate": "14.09.2026"
     },
     {
       "name": "MODEL TASARIMI 11. SINIF",

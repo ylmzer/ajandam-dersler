@@ -1,8 +1,85 @@
 {
   "schema": 1,
-  "version": 2,
+  "version": 3,
   "area": "Ulaştırma Hizmetleri",
   "courses": [
+    {
+      "name": "LOJİSTİK COĞRAFYASI 9",
+      "model": "maarif",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9/ulastirma.rar",
+      "units": [
+        {
+          "theme": "Türkiye Lojistik Coğrafyası",
+          "hours": "54",
+          "D": "Türkiye lojistik coğrafyasını açıklayabilme",
+          "E": "Türkiye Lojistik Coğrafyası Türkiye'nin Önemli Lojistik Unsurları Türkiye’nin Lojistik Ağları ve Bölgesel Avantajları",
+          "steps": "Komşu ülke-başkent eşleştirmesi yapmak Harita üzerinde Türkiye ve Türkiye’nin komşu ülkelerini göstermek Dilsiz harita üzerindeki uygun yerlere Türkiye ve Türkiye’nin komşu ülkelerini yerleştirmek Dilsiz harita üzerinde Türkiye limanlarını uygun yerlere yerleştirmek Dilsiz harita üzerinde Türkiye havalimanlarını uygun yerlere yerleştirmek Sınır kapısı-il eşleştirmesi yapmak Sınır kapısı-il-çıkış ülkesi eşleştirmesi yapmak Ana kara yolu güzergâhlarının deniz / hava yolları ile düşük emisyonlu entegrasyonunu rapor olarak sunmak",
+          "skills": "SDB2.1",
+          "values": "D3.3, D14.3",
+          "literacy": "OB1, OB2"
+        },
+        {
+          "theme": "Dünya Lojistik Coğrafyası",
+          "hours": "54",
+          "D": "Dünya lojistik coğrafyasını açıklayabilme",
+          "E": "Dünya Lojistik Coğrafyası Avrupa Coğrafyası Dünyada Önemli Lojistik Unsurlar Dünyada Öne Çıkan Kuruluş ve Örgütler",
+          "steps": "Dilsiz harita üzerindeki uygun yerlere Avrupa ülkelerini yerleştirmek Dilsiz harita üzerindeki uygun yerlere Avrupa limanlarını yerleştirmek Dilsiz harita üzerindeki uygun yerlere Avrupa havaalanlarını yerleştirmek Verilen ülkeyi ve bu ülkenin başkentini dilsiz harita üzerindeki uygun yere yazmak Dilsiz harita üzerindeki uygun yerlere dünyadaki önemli havaalanlarını yerleştirmek Dilsiz harita üzerindeki uygun yerlere dünyadaki önemli limanları yerleştirmek Boş haritayı Türkiye ve Avrupa lojistik coğrafyası ile doldurmak Liman kapasitesi artışı ile karbon ayak izi / enerji verimliliği ilişkisini kısa raporla sunmak İthalat-ihracat fark ve benzerliklerini örnek ülkeler üzerinden karşılaştırıp düşük karbonlu alternatifleri sunmak",
+          "skills": "SDB1.2, SDB3.3",
+          "values": "D16.3",
+          "literacy": "OB2, OB4, OB8"
+        }
+      ],
+      "hash": "89c6fca53b845a3a6c6da19687995952992f639a30762b6cb3ce9223c46e293b",
+      "formDate": "07.09.2026",
+      "grade": "9",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/LOJİSTİK COĞRAFYASI 9 (ULAŞTIRMA HİZMETLERİ).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "OFİS PROGRAMLARI 9",
+      "model": "maarif",
+      "source": "https://meslek.meb.gov.tr/upload/dbf9/ulastirma.rar",
+      "units": [
+        {
+          "theme": "Kelime İşlemci",
+          "hours": "64",
+          "D": "Kelime işlemci programını kullanabilme",
+          "E": "Kelime İşlemci Programı Dosya Menüsü Metin ve Paragraf Biçimlendirme Stil Uygulamaları Tablo, Resim, Şekil ve Grafik Oluşturma Sayfa Düzeni ve Sayfa Görünümleri Yazım Denetimi ve Dokümanı Yazma",
+          "steps": "Kelime işlemci programı penceresini tanıtan sunu hazırlamak Kelime işlemci programında İstiklal Marşını yazma ve kaydetmek Kelime işlemci programında verilen metni istenilen özelliklerle düzenlemek Kelime işlemci programında Gençliğe Hitabeyi yazma ve istenilen sitili metne uygulamak Kelime işlemci programında Algoritma hazırlamak Kelime işlemci programında okul yönetim şemasını hazırlamak Kelime işlemci programına haftalık ders programı hazırlamak Kelime işlemci programında sınıf kız-erkek öğrenci grafiği hazırlamak Kelime işlemci programında verilen metnin sayfa düzeni ayarlarını yapmak Kelime işlemci programında verilen metnin yazım ve dilbilgisi denetlemesini yapmak",
+          "skills": "SDB2.2",
+          "values": "D16.3",
+          "literacy": "OB2"
+        },
+        {
+          "theme": "Elektronik Tablolama",
+          "hours": "52",
+          "D": "Sunu hazırlama programını kullanabilme",
+          "E": "Sunu Hazırlama Programı Slaytla Çalışma Slayt Oluşturma Slayt Tasarımı Yapma Slayt Nesneleri ile Çalışma Gösteri Ayarlarını Yapma Yazdırma İşlemleri",
+          "steps": "Sınıf kulübü üye listesi ve basit hesaplama tablosu oluşturmakBiçimsiz tabloyu standart rapor formatına dönüştürmek 3 sayfalı çalışma kitabı düzenleme ve veri doğrulama yapmakKöprü ve çoklu kitap yönetimi ile “bağlantılı rapor” hazırlamak Öğrenci listesinde sıralama ve süzme ile hedef veri bulmakAylık veri setinden grafik üretme ve görsel analiz etmekKantin harcaması analizi yapmak Baskıya hazır rapor hazırlamak",
+          "skills": "SDB1.2",
+          "values": "D3.1",
+          "literacy": "OB7"
+        },
+        {
+          "theme": "Sunu Hazırlama",
+          "hours": "28",
+          "D": "Sunu Hazırlama",
+          "E": "Sunu Hazırlama",
+          "steps": "Sunu hazırlama programında Atatürk’ü tanıtan sunu hazırlamak Sunu hazırlama programında eğitim aldığı alanı tanıtan sunu hazırlamak Sunu hazırlama programında yaşadığı ili tanıtan bir sunu hazırlamak Sunu hazırlama programında yükseköğretimde eğitim almak istediği bölümü tanıtan sunu hazırlamak",
+          "values": "D6.2",
+          "literacy": "OB1"
+        }
+      ],
+      "hash": "1a819a3606343e9ed7863d08b9a11a8b967e942d81f94de4b3ef645e546c450a",
+      "formDate": "07.09.2026",
+      "grade": "9",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
     {
       "name": "TEMEL ULAŞTIRMA 9",
       "model": "maarif",
@@ -12,7 +89,7 @@
           "theme": "Ulaştırma ve Lojistiğe Giriş",
           "hours": "15",
           "D": "Ulaştırma ve lojistik kavramlarını açıklayabilme\nUlaştırma ve lojistik kavramlarını açıklayabilme\nUlaştırma ve lojistik kavramlarını açıklayabilme\nUlaştırma ve lojistik kavramlarını açıklayabilme\nUlaştırma ve lojistik kavramlarını açıklayabilme\nUlaştırma ve lojistik kavramlarını açıklayabilme\nUlaştırma ve lojistik kavramlarını açıklayabilme\nUlaştırma ve lojistik kavramlarını açıklayabilme",
-          "E": "Ulaştırma, Lojistik ve Tedarik Zinciri Kavramları\nUlaştırma ve Lojistiğin Ülke Ekonomisindeki Rolü\nUlaştırma ve Lojistik Sektörü Meslek Haritası\nSektörün İşletme Bilimiyle İlişkisi\nSektörün Matematik Bilimiyle İlişkisi\nSektörün Coğrafya Bilimiyle İlişkisi\nSektörün Tarih Bilimiyle İlişkisi\nSektörün İşletme Departmanlarıyla İlişkisi",
+          "E": "1.1. Ulaştırma ve Lojistik Sektörünün Temel Yapısı – 1.1.1. Ulaştırma, Lojistik ve Tedarik Zinciri Kavramları\n1.1. Ulaştırma ve Lojistik Sektörünün Temel Yapısı – 1.1.2. Ulaştırma ve Lojistiğin Ülke Ekonomisindeki Rolü\n1.1. Ulaştırma ve Lojistik Sektörünün Temel Yapısı – 1.1.3. Ulaştırma ve Lojistik Sektörü Meslek Haritası\n1.2. Ulaştırma ve Lojistik Sektörünün Disiplinler Arası İlişkileri – 1.2.1. Sektörün İşletme Bilimiyle İlişkisi\n1.2. Ulaştırma ve Lojistik Sektörünün Disiplinler Arası İlişkileri – 1.2.2. Sektörün Matematik Bilimiyle İlişkisi\n1.2. Ulaştırma ve Lojistik Sektörünün Disiplinler Arası İlişkileri – 1.2.3. Sektörün Coğrafya Bilimiyle İlişkisi\n1.2. Ulaştırma ve Lojistik Sektörünün Disiplinler Arası İlişkileri – 1.2.4. Sektörün Tarih Bilimiyle İlişkisi\n1.2. Ulaştırma ve Lojistik Sektörünün Disiplinler Arası İlişkileri – 1.2.5. Sektörün İşletme Departmanlarıyla İlişkisi",
           "steps": "Önemli küresel ticaret bölgelerinin ulaştırma ve lojistik sektörü için önemini kavramak. Ulaştırma, lojistik ve tedarik zinciri kavramlarının operasyonel farklarını netleştirmek amacıyla günlük hayattaki süreçlerin farkına varmak. Lojistiğin istihdam, dış ticaret, bölgesel kalkınma ve ülke ekonomisine olan katkılarını yorumlamak Tedarik zinciri sürecinde ulaştırma ve lojistikle ilgili meslekleri bilmek Ulaştırma ve lojistik sektörünün diğer disiplinlerle ilişkisini açıklamak",
           "values": "D6.2",
           "literacy": "OB4, OB7",
@@ -22,7 +99,7 @@
           "theme": "Ulaştırmanın Tarihsel Gelişimi",
           "hours": "18",
           "D": "Ulaştırmanın tarihsel gelişimini açıklayabilme\nUlaştırmanın tarihsel gelişimini açıklayabilme\nUlaştırmanın tarihsel gelişimini açıklayabilme\nUlaştırmanın tarihsel gelişimini açıklayabilme\nUlaştırmanın tarihsel gelişimini açıklayabilme\nUlaştırmanın tarihsel gelişimini açıklayabilme\nUlaştırmanın tarihsel gelişimini açıklayabilme\nUlaştırmanın tarihsel gelişimini açıklayabilme\nUlaştırmanın tarihsel gelişimini açıklayabilme\nUlaştırmanın tarihsel gelişimini açıklayabilme\nUlaştırmanın tarihsel gelişimini açıklayabilme\nUlaştırmanın tarihsel gelişimini açıklayabilme",
-          "E": "İpek Yolu\nBaharat Yolu\nKürk Yolu / Kral Yolu\nAmber Yolu\nÇay ve At Yolu\nTrans Sahra Yolu / Dünyada Kara Yolu Tarihi\nTürkiye’de Kara Yolu Tarihi\nDünyada Demir Yolu Tarihi\nTürkiye’de Demir Yolu Tarihi / Dünyada Deniz Yolu Tarihi\nTürkiye’de Deniz Yolu Tarihi\nWright Kardeşler Öncesi Havacılık Tarihi\nWright Kardeşler ve Modern Havacılığın Doğuşu",
+          "E": "2.2. Ulaştırma Tarihindeki Önemli Güzergâhlar – 2.2.1. İpek Yolu\n2.2. Ulaştırma Tarihindeki Önemli Güzergâhlar – 2.2.2. Baharat Yolu\n2.2. Ulaştırma Tarihindeki Önemli Güzergâhlar – 2.2.3. Kürk Yolu / 2.2.4. Kral Yolu\n2.2. Ulaştırma Tarihindeki Önemli Güzergâhlar – 2.2.5. Amber Yolu\n2.2. Ulaştırma Tarihindeki Önemli Güzergâhlar – 2.2.6. Çay ve At Yolu\n2.2.7. Trans Sahra Yolu / 2.3.1. Dünyada Kara Yolu Tarihi\n2.3. Dünyada ve Türkiye’de Kara Yolu Tarihi – 2.3.2. Türkiye’de Kara Yolu Tarihi\n2.4. Dünyada ve Türkiye’de Demir Yolu Tarihi – 2.4.1. Dünyada Demir Yolu Tarihi\n2.4.2. Türkiye’de Demir Yolu Tarihi / 2.5.1. Dünyada Deniz Yolu Tarihi\n2.5. Dünyada ve Türkiye’de Deniz Yolu Tarihi – 2.5.2. Türkiye’de Deniz Yolu Tarihi\n2.6. Dünyada ve Türkiye’de Hava Yolu Tarihi – 2.6.1. Wright Kardeşler Öncesi Havacılık Tarihi\n2.6. Dünyada ve Türkiye’de Hava Yolu Tarihi – 2.6.2. Wright Kardeşler ve Modern Havacılığın Doğuşu / 2.6.3. Türkiye’de Hava Yolu Tarihi",
           "steps": "Ulaştırma araçlarının gelişimini görsel yorumlama etkinliği yapmak Hicaz ve Bağdat Demir Yolları ile ilgili kavram haritaları yapmak. Ulaştırma tarihindeki önemli kişilerin hayatları ile ilgili sunu ya da pano çalışması yapmak Deniz yolu tarihindeki önemli geçiş noktaları ile ilgili harita çalışması yapmak Türkiye’nin ulaşım koridorları ile poster ya da infografik hazırlamak",
           "values": "D16.2",
           "literacy": "OB1, OB4",
@@ -32,7 +109,7 @@
           "theme": "Temel Lojistik Faaliyetler",
           "hours": "24",
           "D": "Temel lojistik faaliyetleri sıralayabilme\nTemel lojistik faaliyetleri sıralayabilme\nTemel lojistik faaliyetleri sıralayabilme\nTemel lojistik faaliyetleri sıralayabilme",
-          "E": "Taşıma Türleri\nTaşımada Taraflar\nKargo ve Dağıtım Yetki Belgeleri\nKargo Sektöründe Dikkat Edilmesi Gereken Kurallar",
+          "E": "3.1. Taşıma – 3.1.1. Taşıma Türleri\n3.1. Taşıma – 3.1.2. Taşımada Taraflar\n3.8. Kargo – 3.8.1. Kargo ve Dağıtım Yetki Belgeleri\n3.8. Kargo – 3.8.2. Kargo Sektöründe Dikkat Edilmesi Gereken Kurallar",
           "steps": "Farklı yük türleri için taşıma türlerinin (kara, deniz, hava, demir yolu) maliyet, hız ve güvenilirlik kıstaslarını analiz ederek en uygun güzergâh ve mod eşleştirmeleri yapmak Mal kabul süreçlerinin paletleme, barkodlama ve adresleme işlemlerini iş sağlığı ve güvenliği çerçevesinde sistematik olarak örnek olay üzerinden değerlendirmek Depo operasyonlarında gerçekleştirilen eylemleri ve kullanılan ekipmanı ilgili oldukları süreçlerle eşleştirmek Ambalajlama kavramını, doğru ve yanlış uygulama örnekleri üzerinden açıklamak Gümrük sürecinde yer alan temel iş ve işlemleri açıklamak Dağıtım ve teslim sürecinde yaşanan bir hasar durumunda tarafların sorumluluklarını örnek olay üzerinden tespit etmek",
           "skills": "SDB3.3",
           "values": "D16.3",
@@ -43,7 +120,7 @@
           "theme": "İşleyişine Göre Lojistik Türleri",
           "hours": "15",
           "D": "İşleyişine göre lojistik türlerini sıralayabilme\nİşleyişine göre lojistik türlerini sıralayabilme\nİşleyişine göre lojistik türlerini sıralayabilme\nİşleyişine göre lojistik türlerini sıralayabilme\nİşleyişine göre lojistik türlerini sıralayabilme\nİşleyişine göre lojistik türlerini sıralayabilme",
-          "E": "Üçüncü Parti ve Dördüncü Parti Lojistik\nTersine Lojistik\nYeşil Lojistik\nTedarik Lojistiği\nKentsel Lojistik\nE-ticaret Lojistiği",
+          "E": "4.1. Üçüncü Parti ve Dördüncü Parti Lojistik\n4.2. Tersine Lojistik\n4.3. Yeşil Lojistik\n4.4. Tedarik Lojistiği\n4.5. Kentsel Lojistik\n4.6. E-ticaret Lojistiği",
           "steps": "3. parti ve 4. parti lojistik süreçleri için “Hangi Parti?” senaryo analizi yapmak “Geri Dönüş Yolculuğu” Akış Şeması oluşturmak Yeşil lojistik eylem planı hazırlamak Tedarik lojistiğinin tanımı, önemi, süreçteki tarafları ve ham madde akış süreçlerini içeren kavram tablosu hazırlamak. Mikro-dağıtım merkezi vaka çalışması yapmak E-ticaret lojistik süreçleri içeren örnek şirket çalışmaları yapmak",
           "skills": "SDB2.1",
           "values": "D16.2",
@@ -54,7 +131,7 @@
           "theme": "Tedarik Zinciri",
           "hours": "18",
           "D": "Tedarik zinciri aşamalarını açıklayabilme\nTedarik zinciri aşamalarını açıklayabilme\nTedarik zinciri aşamalarını açıklayabilme\nTedarik zinciri aşamalarını açıklayabilme\nTedarik zinciri aşamalarını açıklayabilme\nTedarik zinciri aşamalarını açıklayabilme\nTedarik zinciri aşamalarını açıklayabilme\nTedarik zinciri aşamalarını açıklayabilme\nTedarik zinciri aşamalarını açıklayabilme",
-          "E": "Tedarik Zincirinin Yönetimi\nTedarik Zinciri Yönetiminde Performans Göstergeleri\nTedarik Zinciri Yönetim Stratejileri\nTedarik Zinciri Faaliyetleri\nOtomotiv Sektöründe Tedarik Zinciri Yönetiminin Uygulamaları\nTehlikeli Madde ve Petrokimya Sektöründe Tedarik Zinciri Yönetimi\nTekstil Sektöründe Tedarik Zinciri Yönetimi Uygulamaları\nBozulabilir Gıda ve İlaç Sektöründe Tedarik Zinciri Yönetimi Uygulamaları\nElektronik Ticarette Tedarik Zinciri Uygulamaları",
+          "E": "5.1. Tedarik Zincirinin Temelleri – 5.1.1. Tedarik Zincirinin Yönetimi\n5.1. Tedarik Zincirinin Temelleri – 5.1.2. Tedarik Zinciri Yönetiminde Performans Göstergeleri\n5.1. Tedarik Zincirinin Temelleri – 5.1.3. Tedarik Zinciri Yönetim Stratejileri\n5.1. Tedarik Zincirinin Temelleri – 5.1.4. Tedarik Zinciri Faaliyetleri\n5.2. Sektörlere Özel Tedarik Zinciri Uygulamaları – 5.2.1. Otomotiv Sektöründe Tedarik Zinciri Yönetiminin Uygulamaları\n5.2. Sektörlere Özel Tedarik Zinciri Uygulamaları – 5.2.2. Tehlikeli Madde ve Petrokimya Sektöründe Tedarik Zinciri Yönetimi\n5.2. Sektörlere Özel Tedarik Zinciri Uygulamaları – 5.2.3. Tekstil Sektöründe Tedarik Zinciri Yönetimi Uygulamaları\n5.2. Sektörlere Özel Tedarik Zinciri Uygulamaları – 5.2.4. Bozulabilir Gıda ve İlaç Sektöründe Tedarik Zinciri Yönetimi Uygulamaları\n5.2. Sektörlere Özel Tedarik Zinciri Uygulamaları – 5.2.5. Elektronik Ticarette Tedarik Zinciri Uygulamaları",
           "steps": "Tedarik zinciri süreçlerini sınıflandırmak Tehlikeli madde, elektrik ürün lojistiği, tekstil, canlı hayvan, yaş sebze, otomotiv ve yedek parça lojistiği, maden ürünleri lojistiği ile ilgili vaka çalışması yapmak",
           "skills": "SDB3.3",
           "values": "D16.3",
@@ -64,7 +141,7 @@
           "theme": "Lojistik Merkezler",
           "hours": "18",
           "D": "Lojistik merkez süreçlerini açıklayabilme\nLojistik merkez süreçlerini açıklayabilme\nLojistik merkez süreçlerini açıklayabilme\nLojistik merkez süreçlerini açıklayabilme",
-          "E": "Lojistik Merkezlerin Avantajları\nLojistik Merkez Faaliyetleri\nTürkiye’deki Lojistik Merkez Uygulamaları\nDünyadaki Lojistik Merkez Uygulamaları",
+          "E": "6.1. Lojistik Merkez İşlemleri – 6.1.1. Lojistik Merkezlerin Avantajları\n6.1. Lojistik Merkez İşlemleri – 6.1.2. Lojistik Merkez Faaliyetleri\n6.2. Dünyada ve Türkiye’de Öne Çıkan Lojistik Merkezler – 6.2.1. Türkiye’deki Lojistik Merkez Uygulamaları\n6.2. Dünyada ve Türkiye’de Öne Çıkan Lojistik Merkezler – 6.2.2. Dünyadaki Lojistik Merkez Uygulamaları",
           "steps": "Lojistik merkezdeki işlemler ile sorumlu kurum/birimlerin eşleşmesini yapmak ‘’Konteynerin Günlüğü” senaryo çalışması yapmak",
           "skills": "SDB3.3",
           "values": "D17.3",
@@ -89,14 +166,14 @@
         {
           "theme": "Stok Programı",
           "hours": "54",
-          "E": "Stok ve Stok Yönetimi\nStok Taki̇bi̇nde Bi̇lgi̇sayarli Kontrol Yöntemi\nStok Kontrol ve Taki̇p Programları\nStok Kontrol ve Takip Programlarının Genel Bölümleri",
+          "E": "1.1. Stok Veri Girişi – 1.1.1. Stok ve Stok Yönetimi\n1.1. Stok Veri Girişi – 1.1.2. Stok Taki̇bi̇nde Bi̇lgi̇sayarli Kontrol Yöntemi\n1.1. Stok Veri Girişi – 1.1.3. Stok Kontrol ve Taki̇p Programları\n1.2. Stok Veri Takibi İşlemleri – 1.2.1. Stok Kontrol ve Takip Programlarının Genel Bölümleri",
           "D": "Firma standartlarına uygun olarak program üzerinden stok veri girişi işlemlerini gerçekleştirir\nSisteme nasıl veri girileceğinin ve kayıt yapılacağının üzerinde durulur.\nFirma standartlarına uygun olarak program üzerinden stok veri takibini yapar.\nStok programından çıkış işlemlerinin yapılması sağlanır.",
           "weights": "2,1,2,2"
         },
         {
           "theme": "El Terminali ve Depo Yazılımları",
           "hours": "54",
-          "E": "El Terminallerinin Genel Özellikleri\nEl Terminali ile Bağlantılı Unsurlar\nEl Terminalinin İşlemsel Menüleri\nDepo Yazılım Programlarının Önemi\nDepo Programları ve Özellikleri\nDepo Programlarının İşlemsel Menüleri ve Kullanımı\nDepo Programlarında Akıllı Sistemlerin Kullanımı",
+          "E": "2.1. El Terminali ile Ürün Tanımlaması – 2.1.1. El Terminallerinin Genel Özellikleri\n2.1. El Terminali ile Ürün Tanımlaması – 2.1.2. El Terminali ile Bağlantılı Unsurlar\n2.1. El Terminali ile Ürün Tanımlaması – 2.1.3. El Terminalinin İşlemsel Menüleri\n2.2. Depo Yazılım Programları ile Ürün Takibi – 2.2.1. Depo Yazılım Programlarının Önemi\n2.2. Depo Yazılım Programları ile Ürün Takibi – 2.2.2. Depo Programları ve Özellikleri\n2.2. Depo Yazılım Programları ile Ürün Takibi – 2.2.3. Depo Programlarının İşlemsel Menüleri ve Kullanımı\n2.2. Depo Yazılım Programları ile Ürün Takibi – 2.2.4. Depo Programlarında Akıllı Sistemlerin Kullanımı",
           "D": "Firma standartlarına uygun şekilde program üzerinden el terminali ile ürün tanımlaması yapar.\nEl terminali, RFID, barkod okuyucu kullanımı açıklanır.\nEl terminali ile ürün tanımlaması işlemleri açıklanarak yapılması sağlanır.\nEl terminali ile lokasyon tanımlaması işlemleri açıklanarak yapılması sağlanır.\nEl terminali etiket, ribon, yazıcı arasındaki uyumu açıklanır.\nFirma standartlarına uygun olarak depo yazılımları programları ile ürün takibini gerçekleştirir. (cid:0) Programdan raporlar üzerinde durulur.\nProgramdan depodaki işleyişin takibi açıklanır.",
           "weights": "1,7,7,3,1,12,12"
         }
@@ -202,7 +279,7 @@
         {
           "theme": "Emniyet ve Güvenlik Kavramları",
           "hours": "72",
-          "E": "Havacılıkta Emniyet ve Güvenlik Kavramları\nEmniyet ve Güvenlik Arasındaki Farklar\nHava Aracı Kazaları ve Emniyetsiz Olaylar\nHavacılık Emniyetini Sağlamanın Önemi\nTürk Sivil Havacılık Sistemi Açısından Risk Yönetimi\nUluslararası Kurallarda Belirtilen Uçuş Operasyonu\nBakım ve Yer Emniyeti\nİnsan Hatasına İlişkin Temel Kavramlar\nİnsan Hatalarının Sınıflandırılması\nHata Yönetimi\nİhlallere İlişkin Temel Kavramlar\nKış Operasyonları – De-Icing, Anti-Icing İşlemleri",
+          "E": "2.1. Emniyet ve Güvenlik Kavramları – 2.1.1. Havacılıkta Emniyet ve Güvenlik Kavramları\n2.1. Emniyet ve Güvenlik Kavramları – 2.1.2. Emniyet ve Güvenlik Arasındaki Farklar\n2.1. Emniyet ve Güvenlik Kavramları – 2.1.3. Hava Aracı Kazaları ve Emniyetsiz Olaylar\n2.1. Emniyet ve Güvenlik Kavramları – 2.1.4. Havacılık Emniyetini Sağlamanın Önemi\n2.2. Havacılık Riskleri ve Havacılık Emniyetinde – 2.2.1. Türk Sivil Havacılık Sistemi Açısından Risk Yönetimi\n2.2. Havacılık Riskleri ve Havacılık Emniyetinde – 2.2.2. Uluslararası Kurallarda Belirtilen Uçuş Operasyonu\n2.2. Havacılık Riskleri ve Havacılık Emniyetinde – 2.2.3. Bakım ve Yer Emniyeti\n2.3. İnsan Hatası ve İhlaller – 2.3.1. İnsan Hatasına İlişkin Temel Kavramlar\n2.3. İnsan Hatası ve İhlaller – 2.3.2. İnsan Hatalarının Sınıflandırılması\n2.4. KIŞ OPERASYONLARI İSnissatenm Fiaktörleri Analiz ve Sınıflandırma – 2.3.3. Hata Yönetimi\n2.4. KIŞ OPERASYONLARI İSnissatenm Fiaktörleri Analiz ve Sınıflandırma – 2.3.4. İhlallere İlişkin Temel Kavramlar\n2.4. Kış Operasyonları – 2.4.1. De-Icing, Anti-Icing İşlemleri",
           "D": "Emniyet ve Güvenlik Kavramlarını açıklar.\nEmniyet ve Güvenlik Kavramlarını açıklar.\nEmniyet ve Güvenlik Kavramlarını açıklar.\nEmniyet ve Güvenlik Kavramlarını açıklar.\nHavacılık Riskleri ve Havacılık Emniyetinde Alınabilecek Önlemlerini açıklar.\nHavacılık Riskleri ve Havacılık Emniyetinde Alınabilecek Önlemlerini açıklar.\nHavacılık Riskleri ve Havacılık Emniyetinde Alınabilecek Önlemlerini açıklar.\nİnsan hatası ve ihlal durumlarını açıklar.\nİnsan hatası ve ihlal durumlarını açıklar.\nİnsan hatası ve ihlal durumlarını açıklar.\nİnsan hatası ve ihlal durumlarını açıklar.\nKış Operasyonlarını açıklar."
         }
       ],
@@ -311,14 +388,14 @@
         {
           "theme": "Demir Yolu Taşımacılığı",
           "hours": "25",
-          "E": "Dünyada Deniz Yolu Taşımacılığı\nTürkiye’de Deniz Yolu Taşımacılığı\nDeniz Yolu Taşımacılığının Türleri\nDeniz Yolu Terimleri\nDeniz Yolu Taşımacılığının Bileşenleri\nDünyadaki Önemli Deniz Yolları, Boğazlar ve Kanallar\nDeniz Yolu Taşımacılığında Kullanılan Taşıma Belgesi\nDeniz Yolu ile Yapılan Dış Ticaret Süreci\nDeniz Yolu ile Yapılan Dış Ticaret Sürecinde Gümrükleme İşlemleri\nDeniz Yolu Yük Taşımacılığında Maliyetler ve Fiyatlandırma\nLiman Hizmetleri\nLimanlarda Kullanılan Araç, Gereç ve Ekipman / Önemli Ticaret Limanları",
+          "E": "3.1. Deniz Yolu Taşıma Organizasyonu – 3.1.1. Dünyada Deniz Yolu Taşımacılığı\n3.1. Deniz Yolu Taşıma Organizasyonu – 3.1.2. Türkiye’de Deniz Yolu Taşımacılığı\n3.1. Deniz Yolu Taşıma Organizasyonu – 3.1.4. Deniz Yolu Taşımacılığının Türleri\n3.1. Deniz Yolu Taşıma Organizasyonu – 3.1.5. Deniz Yolu Terimleri\n3.1. Deniz Yolu Taşıma Organizasyonu – 3.1.6. Deniz Yolu Taşımacılığının Bileşenleri\n3.1. Deniz Yolu Taşıma Organizasyonu – 3.1.7. Dünyadaki Önemli Deniz Yolları, Boğazlar ve Kanallar\n3.1. Deniz Yolu Taşıma Organizasyonu – 3.1.8. Deniz Yolu Taşımacılığında Kullanılan Taşıma Belgesi\n3.2. Deniz Yolu Taşımacılığında Gümrükleme ve Faturalandırma İşlemleri – 3.2.1. Deniz Yolu ile Yapılan Dış Ticaret Süreci\n3.2. Deniz Yolu Taşımacılığında Gümrükleme ve Faturalandırma İşlemleri – 3.2.2. Deniz Yolu ile Yapılan Dış Ticaret Sürecinde Gümrükleme İşlemleri\n3.2. Deniz Yolu Taşımacılığında Gümrükleme ve Faturalandırma İşlemleri – 3.2.3. Deniz Yolu Yük Taşımacılığında Maliyetler ve Fiyatlandırma\n3.3. Liman Operasyonları – 3.3.1. Liman Hizmetleri\n3.3. Liman Operasyonları – 3.3.2. Limanlarda Kullanılan Araç, Gereç ve Ekipman / 3.3.3. Önemli Ticaret Limanları",
           "D": "Demir Yolu Taşıma Mevzuatına uygun olarak demir yolu taşıma organizasyonu yapar.\nDemir Yolu Taşıma Mevzuatına uygun olarak demir yolu taşıma organizasyonu yapar.\nDemir Yolu Taşıma Mevzuatına uygun olarak demir yolu taşıma organizasyonu yapar.\nDemir Yolu Taşıma Mevzuatına uygun olarak demir yolu taşıma organizasyonu yapar.\nDemir Yolu Taşıma Mevzuatına uygun olarak demir yolu taşıma organizasyonu yapar.\nDemir Yolu Taşıma Mevzuatına uygun olarak demir yolu taşıma organizasyonu yapar.\nDemir Yolu Taşıma Mevzuatına uygun olarak demir yolu taşıma organizasyonu yapar.\nİş sağlığı ve güvenliği tedbirlerini alarak Demir Yolu Taşıma Mevzuatına uygun şekilde demir yolu taşıma süreci ile ilgili işlemleri yapar.\nİş sağlığı ve güvenliği tedbirlerini alarak Demir Yolu Taşıma Mevzuatına uygun şekilde demir yolu taşıma süreci ile ilgili işlemleri yapar.\nİş sağlığı ve güvenliği tedbirlerini alarak Demir Yolu Taşıma Mevzuatına uygun şekilde demir yolu taşıma süreci ile ilgili işlemleri yapar.\nİş sağlığı ve güvenliği tedbirlerini alarak Demir Yolu Taşıma Mevzuatına uygun şekilde demir yolu taşıma süreci ile ilgili işlemleri yapar.\nİş sağlığı ve güvenliği tedbirlerini alarak Demir Yolu Taşıma Mevzuatına uygun şekilde demir yolu taşıma süreci ile ilgili işlemleri yapar.",
           "weights": "3,4,3,2,8,4,3,4,4,4,5,5"
         },
         {
           "theme": "Deniz Yolu Taşımacılığı",
           "hours": "35",
-          "E": "Hava Yolu Taşımacılığında Uluslararası Kuruluşlar\nHava Yolu Yolcu Taşımacılığına Genel Bakış\nHava Yolu Kargo (Eşya) Taşımacılığına Genel Bakış\nHava Yolu Taşımacılığında Maliyetler ve Ücretlendirme\nYükün Özelliğine Göre Kargolar\nUçağa Yükleme Şekline Göre Kargolar\nHava Yolu Taşımacılığında Kullanılan Taşıma Üniteleri\nHava Yolu Taşımacılığında Kullanılan Uçaklar\nHava Yolu Taşımacılığında Havalimanlarının Rolü\nHavalimanında Yer Hizmetleri",
+          "E": "4.1. Hava Yolu Taşımacılığında Yasal Çerçeve – 4.1.1. Hava Yolu Taşımacılığında Uluslararası Kuruluşlar\n4.1. Hava Yolu Taşımacılığında Yasal Çerçeve – 4.1.4. Hava Yolu Yolcu Taşımacılığına Genel Bakış\n4.1. Hava Yolu Taşımacılığında Yasal Çerçeve – 4.1.5. Hava Yolu Kargo (Eşya) Taşımacılığına Genel Bakış\n4.1. Hava Yolu Taşımacılığında Yasal Çerçeve – 4.1.6. Hava Yolu Taşımacılığında Maliyetler ve Ücretlendirme\n4.2. Kargo Türlerine Göre Yükleme – 4.2.1. Yükün Özelliğine Göre Kargolar\n4.2. Kargo Türlerine Göre Yükleme – 4.2.2. Uçağa Yükleme Şekline Göre Kargolar\n4.3. Taşıma Üniteleri ve Uçak Çeşitlerine Göre Yükleme – 4.3.1. Hava Yolu Taşımacılığında Kullanılan Taşıma Üniteleri\n4.3. Taşıma Üniteleri ve Uçak Çeşitlerine Göre Yükleme – 4.3.2. Hava Yolu Taşımacılığında Kullanılan Uçaklar\n4.4. Havalimanı Yer Hizmetleri Uygulamaları – 4.4.1. Hava Yolu Taşımacılığında Havalimanlarının Rolü\n4.4. Havalimanı Yer Hizmetleri Uygulamaları – 4.4.2. Havalimanında Yer Hizmetleri",
           "D": "Limanlar Kanunu ve Gümrük Mevzuatına uygun olarak deniz yolu taşıma organizasyonu yapar.\nLimanlar Kanunu ve Gümrük Mevzuatına uygun olarak deniz yolu taşıma organizasyonu yapar.\nLimanlar Kanunu ve Gümrük Mevzuatına uygun olarak deniz yolu taşıma organizasyonu yapar.\nLimanlar Kanunu ve Gümrük Mevzuatına uygun olarak deniz yolu taşıma organizasyonu yapar.\nİş sağlığı ve güvenliği tedbirlerini alarak Limanlar Kanunu ve Gümrük Mevzuatına uygun şekilde gümrükten eşya çekimi ve faturalama işlemlerini yapar.\nİş sağlığı ve güvenliği tedbirlerini alarak Limanlar Kanunu ve Gümrük Mevzuatına uygun şekilde gümrükten eşya çekimi ve faturalama işlemlerini yapar.\nİş sağlığı ve güvenliği tedbirlerini alarak Limanlar Kanunu ve Gümrük Mevzuatına uygun şekilde gümrükten eşya çekimi ve faturalama işlemlerini yapar.\nİş sağlığı ve güvenliği tedbirlerini alarak Limanlar Kanunu ve Gümrük Mevzuatına uygun şekilde gümrükten eşya çekimi ve faturalama işlemlerini yapar.\nİş sağlığı ve güvenliği tedbirlerini alarak Limanlar Kanunu ve Gümrük Mevzuatına uygun şekilde liman operasyonlarını gerçekleştirir.\nİş sağlığı ve güvenliği tedbirlerini alarak Limanlar Kanunu ve Gümrük Mevzuatına uygun şekilde liman operasyonlarını gerçekleştirir.",
           "weights": "6,2,5,2,7,1,1,5,3,3"
         },
@@ -331,14 +408,14 @@
         {
           "theme": "Kombine Taşımacılık",
           "hours": "15",
-          "E": "Kombine Taşımacılığın Üstün Yanları\nTaşıma Modlarında Maliyetler\nKombine Taşımacılıkta Kullanılan İngilizce Terimler ve Türkçe Karşılıkları\nRO-RO Taşımacılığı ve RO-LA Taşımacılığı\nKombine Taşımacılıkta Uluslararası Örgütler\nKombine Taşımacılık Bileşenleri\nKombine Taşımacılıkta Tarafların Sorumlulukları",
+          "E": "5.1. Kombine Taşımacılık Organizasyonu – 5.1.1. Kombine Taşımacılığın Üstün Yanları\n5.1. Kombine Taşımacılık Organizasyonu – 5.1.3. Taşıma Modlarında Maliyetler\n5.1. Kombine Taşımacılık Organizasyonu – 5.1.4. Kombine Taşımacılıkta Kullanılan İngilizce Terimler ve Türkçe Karşılıkları\n5.1. Kombine Taşımacılık Organizasyonu – 5.1.5. RO-RO Taşımacılığı ve RO-LA Taşımacılığı\n5.1. Kombine Taşımacılık Organizasyonu – 5.1.6. Kombine Taşımacılıkta Uluslararası Örgütler\n5.1. Kombine Taşımacılık Organizasyonu – 5.2.1. Kombine Taşımacılık Bileşenleri\n5.1. Kombine Taşımacılık Organizasyonu – 5.2.4. Kombine Taşımacılıkta Tarafların Sorumlulukları",
           "D": "İş sağlığı ve güvenliği tedbirlerini alarak Uluslararası Taşıma Acenteleri Birlikleri Federasyonu (FIATA) kurallarına uygun kombine taşımacılık organizasyonu yapar.\nİş sağlığı ve güvenliği tedbirlerini alarak Uluslararası Taşıma Acenteleri Birlikleri Federasyonu (FIATA) kurallarına uygun kombine taşımacılık organizasyonu yapar.\nİş sağlığı ve güvenliği tedbirlerini alarak Uluslararası Taşıma Acenteleri Birlikleri Federasyonu (FIATA) kurallarına uygun kombine taşımacılık organizasyonu yapar.\nİş sağlığı ve güvenliği tedbirlerini alarak Uluslararası Taşıma Acenteleri Birlikleri Federasyonu (FIATA) kurallarına uygun kombine taşımacılık organizasyonu yapar.\nİş sağlığı ve güvenliği tedbirlerini alarak Uluslararası Taşıma Acenteleri Birlikleri Federasyonu (FIATA) kurallarına uygun kombine taşıma işlemlerini yapar.\nİş sağlığı ve güvenliği tedbirlerini alarak Uluslararası Taşıma Acenteleri Birlikleri Federasyonu (FIATA) kurallarına uygun kombine taşıma işlemlerini yapar.\nİş sağlığı ve güvenliği tedbirlerini alarak Uluslararası Taşıma Acenteleri Birlikleri Federasyonu (FIATA) kurallarına uygun kombine taşıma işlemlerini yapar.",
           "weights": "2,1,4,2,1,8,8"
         },
         {
           "theme": "Tehlikeli Madde Taşımacılığı",
           "hours": "15",
-          "E": "Tehlikeli Maddelerin Sınıflandırılması\nTehlikeli Madde Taşıma Kuralları\nHava Yolu ile Tehlikeli Madde Taşımacılığı\nDeniz Yolu ile Tehlikeli Madde Taşımacılığı\nDemir Yolu ile Tehlikeli Madde Taşımacılığı",
+          "E": "6.1. Kara Yolu Tehlikeli Madde Taşımacılığı – 6.1.1. Tehlikeli Maddelerin Sınıflandırılması\n6.1. Kara Yolu Tehlikeli Madde Taşımacılığı – 6.1.2. Tehlikeli Madde Taşıma Kuralları\n6.2. Diğer Taşıma Modlarında Tehlikeli Madde Taşımacılığı – 6.2.1. Hava Yolu ile Tehlikeli Madde Taşımacılığı\n6.2. Diğer Taşıma Modlarında Tehlikeli Madde Taşımacılığı – 6.2.2. Deniz Yolu ile Tehlikeli Madde Taşımacılığı\n6.2. Diğer Taşıma Modlarında Tehlikeli Madde Taşımacılığı – 6.2.3. Demir Yolu ile Tehlikeli Madde Taşımacılığı",
           "D": "İş sağlığı ve güvenliği tedbirlerini alarak Tehlikeli Malların Karayolu ile Uluslararası taşımacılığına İlişkin Avrupa Anlaşması (ADR) Mevzuatına uygun kara yolu tehlikeli madde taşımacılığı işlemlerini yapar.\nİş sağlığı ve güvenliği tedbirlerini alarak Tehlikeli Malların Karayolu ile Uluslararası taşımacılığına İlişkin Avrupa Anlaşması (ADR) Mevzuatına uygun kara yolu tehlikeli madde taşımacılığı işlemlerini yapar.\nİş sağlığı ve güvenliği tedbirlerini alarak Tehlikeli Malların Karayolu ile Uluslararası taşımacılığına İlişkin Avrupa Anlaşması (ADR) Mevzuatına uygun kara yolu tehlikeli madde taşımacılığı işlemlerini yapar.\nİş sağlığı ve güvenliği tedbirlerini alarak Ulusal ve uluslararası mevzuata uygun diğer taşıma modlarında tehlikeli madde taşımacılığı işlemlerini yapar.\nİş sağlığı ve güvenliği tedbirlerini alarak Ulusal ve uluslararası mevzuata uygun diğer taşıma modlarında tehlikeli madde taşımacılığı işlemlerini yapar.",
           "weights": "4,6,4,5,5"
         }
@@ -471,7 +548,7 @@
         {
           "theme": "Uçuş Operasyonu",
           "hours": "48",
-          "E": "Yüklemeye Nezaret Etme – Özel Kargolarda Kullanılan Belgeler\nUçağa Yakıt Alımı – Yakıt İkmali Esnasında Alınan Güvenlik Önlemleri\nUçağa Yakıt Alımı – Yakıt Emniyet Bölgesi\nUçağa Yakıt Alımı – Yakıt İkmali Esnasında Uyulması Gereken Genel Kurallar\nUçağa Yakıt Alımı – Uçakta Yolcu Varken Yakıt İkmali\nUçağa Yakıt Alımı – Yakıt İkmali Esnasında Harekât Memurunun Görevleri\nUçağa Yolcu Alım İşlemi Esnasında Harekât Hizmetleri Memurunun Görevleri\nYük ve Denge Hesaplamaları – Uçak Yapısı\nYük ve Özel Yük Kodları, Tanımları\nYükleme Kuralları\nYükleme Türleri\nYük ve Denge Hesaplamaları – Trip Info / Load and Trim Sheet Hazırlanması",
+          "E": "2.1. Yüklemeye Nezaret Etme – 2.1.1. Özel Kargolarda Kullanılan Belgeler\n2.2. Uçağa Yakıt Alımı – 2.2.1. Yakıt İkmali Esnasında Alınan Güvenlik Önlemleri\n2.2. Uçağa Yakıt Alımı – 2.2.2. Yakıt Emniyet Bölgesi\n2.2. Uçağa Yakıt Alımı – 2.2.3. Yakıt İkmali Esnasında Uyulması Gereken Genel Kurallar\n2.2. Uçağa Yakıt Alımı – 2.2.4. Uçakta Yolcu Varken Yakıt İkmali\n2.2. Uçağa Yakıt Alımı – 2.2.5. Yakıt İkmali Esnasında Harekât Memurunun Görevleri\n2.3. Uçağa Yolcu Alımı – 2.3.1. Uçağa Yolcu Alım İşlemi Esnasında Harekât Hizmetleri Memurunun Görevleri\n2.4. Yük ve Denge Hesaplamaları – 2.4.1. Uçak Yapısı\n2.4. Yük ve Denge Hesaplamaları – 2.4.2. Yük ve Özel Yük Kodları, Tanımları\n2.4. Yük ve Denge Hesaplamaları – 2.4.3. Yükleme Kuralları\n2.4. Yük ve Denge Hesaplamaları – 2.4.4. Yükleme Türleri\n2.4. Yük ve Denge Hesaplamaları – 2.4.5. Trip Info / 2.4.6. Load and Trim Sheet Hazırlanması",
           "D": "Uçuş operasyonunu açıklar.\nUçuş operasyonunu açıklar.\nUçuş operasyonunu açıklar.\nUçuş operasyonunu açıklar.\nGelen uçak hazırlığını açıklar.\nGelen uçak hazırlığını açıklar.\nPark pozisyonu hazırlığını açıklar.\nPark pozisyonu hazırlığını açıklar.\nGidiş sefer hazırlığını açıklar.\nGidiş sefer hazırlığını açıklar.\nBrifing yapmayı açıklar.\nBrifing yapmayı açıklar.",
           "weights": "3,1,1,2,1,1,2,4,3,2,2,2"
         },
@@ -490,14 +567,14 @@
         {
           "theme": "Haberleşme ve Mesajlar",
           "hours": "48",
-          "E": "Gidiş Harekât Mesajları\nGidiş Ramp Mesajları\nGidiş Mesajlarının Arşivlenmesi\nGeliş Harekât Mesajları\nGeliş Ramp Mesajları\nGeliş Mesajlarının Arşivlenmesi\nUçuşa Ait Tüm İlgili Dokümanlar\nŞirket İçi Tüm Basılı Dokümanları Muhafaza Etmek",
+          "E": "4.1. Gidiş Mesajları – 4.1.1. Gidiş Harekât Mesajları\n4.1. Gidiş Mesajları – 4.1.2. Gidiş Ramp Mesajları\n4.1. Gidiş Mesajları – 4.1.3. Gidiş Mesajlarının Arşivlenmesi\n4.2. Geliş Mesajları – 4.2.1. Geliş Harekât Mesajları\n4.2. Geliş Mesajları – 4.2.2. Geliş Ramp Mesajları\n4.2. Geliş Mesajları – 4.2.3. Geliş Mesajlarının Arşivlenmesi\n4.3. Sorumlu Olduğu Uçuş Sonrası Uçuşa Ait Tüm İlgili Dokümanlar – 4.3.1. Uçuşa Ait Tüm İlgili Dokümanlar\n4.3. Sorumlu Olduğu Uçuş Sonrası Uçuşa Ait Tüm İlgili Dokümanlar – 4.3.2. Şirket İçi Tüm Basılı Dokümanları Muhafaza Etmek",
           "D": "Gidiş mesajlarını açıklar.\nGidiş mesajlarını açıklar.\nGidiş mesajlarını açıklar.\nGidiş mesajlarını açıklar.\nGeliş mesajlarını açıklar.\nGeliş mesajlarını açıklar.\nGeliş mesajlarını açıklar.\nSorumlu olduğu uçuş sonrası uçuşa ait tüm ilgili dokümanları açıklar.",
           "weights": "10,4,4,3,1,1,1,1"
         },
         {
           "theme": "Uçak Hizmet Takibi",
           "hours": "24",
-          "E": "Kokpit Ekibinin Sorumlulukları\nHarekât Koordinatörü Görevini Yapan Yer Hizmetleri Personelinin Sorumlulukları\nHarekât Personelinin Sorumlulukları\nYükleme Boşaltma Personelinin Sorumlulukları\nAğırlık ve Denge Formunu Hazırlayan Harekât Personelinin Sorumlulukları\nHarekât Koordinatörü Görevini Üstlenen Yer Hizmetleri Personelinin Sorumlulukları",
+          "E": "5.1. Uçuşa Hazırlık İşlemleri (preflıght Inspectıon) – 5.1.1. Kokpit Ekibinin Sorumlulukları\n5.1. Uçuşa Hazırlık İşlemleri (preflıght Inspectıon) – 5.1.2. Harekât Koordinatörü Görevini Yapan Yer Hizmetleri Personelinin Sorumlulukları\n5.2. Uçağın Gelişinde Verilen Hizmetler (geliş Seferi) – 5.2.1. Harekât Personelinin Sorumlulukları\n5.2. Uçağın Gelişinde Verilen Hizmetler (geliş Seferi) – 5.2.2. Yükleme Boşaltma Personelinin Sorumlulukları\n5.3. Uçağın Gidişinde Verilen Hizmetler (gidiş Seferi) – 5.3.1. Ağırlık ve Denge Formunu Hazırlayan Harekât Personelinin Sorumlulukları\n5.3. Uçağın Gidişinde Verilen Hizmetler (gidiş Seferi) – 5.3.2. Harekât Koordinatörü Görevini Üstlenen Yer Hizmetleri Personelinin Sorumlulukları",
           "D": "Uçağın gelişinde verilen hizmetleri açıklar.\nUçağın gelişinde verilen hizmetleri açıklar.\nUçağın gelişinde verilen hizmetleri açıklar.\nUçağın gidişinde verilen hizmetleri açıklar.\nUçağın gidişinde verilen hizmetleri açıklar.\nUçağın gidişinde verilen hizmetleri açıklar.",
           "weights": "2,1,1,1,1,1"
         }
@@ -558,21 +635,21 @@
         {
           "theme": "HesaplamadaTemel Kavramlar",
           "hours": "33",
-          "E": "Toplama İşlemi\nÇıkarma İşlemi\nÇarpma İşlemi\nBölme İşlemi\nYüzde Hesaplamalar\nYüzde ve Binde Hesaplama – Binde Hesaplamalar\nEBOB\nEbob ve Ekok İşlemleri – EKOK",
+          "E": "1.1.1. Toplama İşlemi\n1.1.2. Çıkarma İşlemi\n1.2. Çarpma ve Bölme-bölünebilme İşlemleri – 1.2.1. Çarpma İşlemi\n1.2. Çarpma ve Bölme-bölünebilme İşlemleri – 1.2.2. Bölme İşlemi\n1.4. Yüzde ve Binde Hesaplama – 1.4.1. Yüzde Hesaplamalar\n1.4. Yüzde ve Binde Hesaplama – 1.4.2. Binde Hesaplamalar\n1.5. Ebob ve Ekok İşlemleri – 1.5.1. EBOB\n1.5. Ebob ve Ekok İşlemleri – 1.5.2. EKOK",
           "D": "Toplama çıkarma işlemlerini yapar.\nToplama çıkarma işlemlerini yapar.\nÇarpma bölme, bölünebilme işlemlerini yapar.\nÇarpma bölme, bölünebilme işlemlerini yapar.\nRasyonel sayı işlemlerini yapar.\nRasyonel sayı işlemlerini yapar.\nYüzde binde işlemlerini yapar.\nOBEB OKEK işlemlerini yapar.",
           "weights": "5,5,5,11,4,3,1,1"
         },
         {
           "theme": "Problem Çözme",
           "hours": "30",
-          "E": "Oran ve Orantı Kavramı\nSayı Problemleri\nKesir Problemleri\nYüzde Problemleri\nKâr-zarar Problemleri\nFaiz Problemleri\nİskonto Problemleri\nİşçi-hareket Problemleri – İşçi Problemleri\nİşçi-hareket Problemleri – Hareket Problemleri",
+          "E": "2.2. Oran ve Orantı – 2.2.1. Oran ve Orantı Kavramı\n2.3. Sayı, Kesir ve Yüzde Problemleri – 2.3.1. Sayı Problemleri\n2.3. Sayı, Kesir ve Yüzde Problemleri – 2.3.2. Kesir Problemleri\n2.3. Sayı, Kesir ve Yüzde Problemleri – 2.3.3. Yüzde Problemleri\n2.4. Kâr, Zarar, Faiz ve İskonto Problemleri – 2.4.1. Kâr-zarar Problemleri\n2.4. Kâr, Zarar, Faiz ve İskonto Problemleri – 2.4.2. Faiz Problemleri\n2.4. Kâr, Zarar, Faiz ve İskonto Problemleri – 2.4.3. İskonto Problemleri\n2.5. İşçi-hareket Problemleri – 2.5.1. İşçi Problemleri\n2.5. İşçi-hareket Problemleri – 2.5.2. Hareket Problemleri",
           "D": "Çarpanlara ayırma işlemlerini yapar.\nÇarpanlara ayırma işlemlerini yapar.\nOran orantı işlemlerini yapar.\nOran orantı işlemlerini yapar.\nSayı, kesir, yüzde problemleri işlemlerini yapar.\nSayı, kesir, yüzde problemleri işlemlerini yapar.\nKar, zarar, faiz, iskonto problemlerini yapar.\nKar, zarar, faiz, iskonto problemlerini yapar.\nİşçi, hareket problemleri işlemlerini yapar.",
           "weights": "8,1,2,3,3,2,4,2,2"
         },
         {
           "theme": "Navlun Hesaplamaları",
           "hours": "27",
-          "E": "Kara Yolu Navlun Hesaplaması – Tam Kamyon Yükü Navlun Hesaplaması\nKara Yolu Navlun Hesaplaması – Tam Kamyonu Doldurmayan Yüklerin ( LTL ) Navlun Hesaplaması\nHava Yolu Hacim Hesaplama\nHava Yolu Navlun Hesaplamada Kullanılan Terimler\nDeniz Yolu Navlun Hesaplamada Kullanılan Terimler\nDeniz Yolu Navlun Hesaplama",
+          "E": "3.1. Kara Yolu Navlun Hesaplaması – 3.1.1. Tam Kamyon Yükü Navlun Hesaplaması\n3.1. Kara Yolu Navlun Hesaplaması – 3.1.2. Tam Kamyonu Doldurmayan Yüklerin ( LTL ) Navlun Hesaplaması\n3.2. Hava Yolu Navlun Hesaplaması – 3.2.1. Hava Yolu Hacim Hesaplama\n3.2. Hava Yolu Navlun Hesaplaması – 3.2.3. Hava Yolu Navlun Hesaplamada Kullanılan Terimler\n3.3. Deniz Yolu Navlun Hesaplaması – 3.3.1. Deniz Yolu Navlun Hesaplamada Kullanılan Terimler\n3.3. Deniz Yolu Navlun Hesaplaması – 3.3.2. Deniz Yolu Navlun Hesaplama",
           "D": "Karayolu navlun hesaplamalarını yapar.\nKarayolu navlun hesaplamalarını yapar.\nHavayolu navlun hesaplamalarını yapar.\nHavayolu navlun hesaplamalarını yapar.\nDenizyolu navlun hesaplamalarını yapar.\nDenizyolu navlun hesaplamalarını yapar.",
           "weights": "1,20,20,10,1,1"
         },
@@ -695,35 +772,35 @@
         {
           "theme": "Ramp Çalışma Alanı",
           "hours": "18",
-          "E": "Ramp Çalışma Alanı – Havaalanı / Havaalanı Terminali\nRamp Çalışma Alanı – Kara ve Hava Sahası / Manevra Sahası\nRamp Çalışma Alanı – Pist / Taksi Yolu\nRamp Çalışma Alanı – Apron / Hareket Sahası\nHava Aracı Bakım Alanı / Uçak Tipleri\nUçakların Ana Bölümleri / Uçak Kapıları\nManuel ve Hidrolik Uçak Ambar Kapıları / Kırmızı Hat Çizgisi\nApron ve Taksi Yolu Kenar Çizgisi / Servis Yolu\nApron İşaretleri – Park İçeri Yönlendirme Çizgisi / Kısıtlanmış Araç Park Alanı\nApron İşaretleri – Park Yeri Emniyet Çizgisi / Ekipman Park Yeri Çizgisi\nApron İşaretleri – Park Yapılamaz Alan / Kırmızı Daire\nÇapraz Çizgili Kırmızı Kare / Yabancı Uçakların Hasar Kontrol İşlemleri",
+          "E": "1.1. Ramp Çalışma Alanı – 1.1.1. Havaalanı / 1.1.2. Havaalanı Terminali\n1.1. Ramp Çalışma Alanı – 1.1.3. Kara ve Hava Sahası / 1.1.4. Manevra Sahası\n1.1. Ramp Çalışma Alanı – 1.1.5. Pist / 1.1.6. Taksi Yolu\n1.1. Ramp Çalışma Alanı – 1.1.7. Apron / 1.1.9. Hareket Sahası\n1.1.10. Hava Aracı Bakım Alanı / 1.2.1. Uçak Tipleri\n1.2. Uçak Tipleri ve Özellikleri – 1.2.2. Uçakların Ana Bölümleri / 1.2.3. Uçak Kapıları\n1.2.4. Manuel ve Hidrolik Uçak Ambar Kapıları / 1.3.1. Kırmızı Hat Çizgisi\n1.3. Apron İşaretleri – 1.3.2. Apron ve Taksi Yolu Kenar Çizgisi / 1.3.4. Servis Yolu\n1.3. Apron İşaretleri – 1.3.5. Park İçeri Yönlendirme Çizgisi / 1.3.6. Kısıtlanmış Araç Park Alanı\n1.3. Apron İşaretleri – 1.3.7. Park Yeri Emniyet Çizgisi / 1.3.8. Ekipman Park Yeri Çizgisi\n1.3. Apron İşaretleri – 1.3.9. Park Yapılamaz Alan / 1.3.10. Kırmızı Daire\n1.3.11. Çapraz Çizgili Kırmızı Kare / 1.4.2. Yabancı Uçakların Hasar Kontrol İşlemleri",
           "D": "Ramp çalışma alanını açıklar.\nRamp çalışma alanını açıklar.\nHava alanı, hava ve kara sahası, manevra sahası, pist, taksi yolu, apron, pat sahası ve hareket sahası görsellerle açıklanır.\nUçak tipleri ve özelliklerini açıklar.\nUçak gövde yapıları ve uçak tiplerine göre uçak bölümleri görsellerle açıklanır.\nUçaktaki servis ve yolcu kapıları nerelerde bulunur ve açılma prosedürleri nelerdir, açıklanır.\nManuel ya da hidrolik uçak ambar kapılarının açılma kuralları örneklerle açıklanır.\nManuel ya da hidrolik uçak ambar kapılarının açılma kuralları örneklerle açıklanır.\nApron İşaretlerini açıklar.\nBilgi ve iletişim teknolojilerinden yararlanılarak apron işaretleri ile ilgili araştırma yapılması sağlanır.\nUçağın gelişinde ve gidişinde hasar kontrol işlemlerini açıklar.\nUçağın gelişinde ve gidişinde hasar kontrolünün önemi ve dikkat edilecek ilkelere uyulmazsa hangi durumlarla karşılaşılacağı görsellerle açıklanır.",
           "weights": "2,2,2,1,2,5,2,2,2,2,1,1"
         },
         {
           "theme": "Ramp ve Uçak Yer Emniyetini Sağlama",
           "hours": "24",
-          "E": "RAMP’taki Ana Tehlikeler\nRamp Emniyeti – Jet Motorunun Tehlike Alanları\nRamp Emniyeti – Pervaneli Uçakların Tehlikeleri\nUçak Emniyet Sahası – Kabin Kapılarının Açılması\nUçaklarda Yükleme ve Boşaltma Durumları",
+          "E": "2.1. Ramp Emniyeti – 2.1.1. RAMP’taki Ana Tehlikeler\n2.1. Ramp Emniyeti – 2.1.2. Jet Motorunun Tehlike Alanları\n2.1. Ramp Emniyeti – 2.1.3. Pervaneli Uçakların Tehlikeleri\n2.2. Uçak Emniyet Sahası – 2.2.1. Kabin Kapılarının Açılması\n2.2. Uçak Emniyet Sahası – 2.2.2. Uçaklarda Yükleme ve Boşaltma Durumları",
           "D": "Ramp Emniyetini açıklar.\nRamp ekipman emniyeti ve ramp’da ana tehlikeler hakkında araştırma yapılması ve bu araştırmaların paylaşılması sağlanır.\nManevra yardımları hakkında araştırma yapılması sağlanır.\nFOD kontrolünü açıklar.\nUçağı takozlama işlemini açıklar.",
           "weights": "2,1,3,1,1"
         },
         {
           "theme": "Yer Hizmet Servis Araçları",
           "hours": "21",
-          "E": "Yolcu Merdivenleri – Çekerli Merdivenler\nYolcu Merdivenleri – Motorlu Merdivenler\nKullanım Suyu İkmal Aracı\nTuvalet Servis (Foseptik) Aracı\nACU (Air Condition Unit)\nAcu, Asu, Gpu Araçları – ASU (Air Starter Unit)\nAcu, Asu, Gpu Araçları – GPU (Ground Power Unit)\nUçak Yükleme Araçları – Çekme Araçları (Traktörler)\nUçak Yükleme Araçları – Bagaj Arabası\nUçak Yükleme Araçları – Dolly\nUçak Yükleme Araçları – Konveyör\nUçak Yükleme Araçları – Forklift / High Loader",
+          "E": "3.1. Yolcu Merdivenleri – 3.1.1. Çekerli Merdivenler\n3.1. Yolcu Merdivenleri – 3.1.2. Motorlu Merdivenler\n3.2. Su İkmal Aracı ve Tuvalet Servis (foseptik) Aracı – 3.2.1. Kullanım Suyu İkmal Aracı\n3.2. Su İkmal Aracı ve Tuvalet Servis (foseptik) Aracı – 3.2.2. Tuvalet Servis (Foseptik) Aracı\n3.3. Acu, Asu, Gpu Araçları – 3.3.1. ACU (Air Condition Unit)\n3.3. Acu, Asu, Gpu Araçları – 3.3.2. ASU (Air Starter Unit)\n3.3. Acu, Asu, Gpu Araçları – 3.3.3. GPU (Ground Power Unit)\n3.4. Uçak Yükleme Araçları – 3.4.1. Çekme Araçları (Traktörler)\n3.4. Uçak Yükleme Araçları – 3.4.2. Bagaj Arabası\n3.4. Uçak Yükleme Araçları – 3.4.3. Dolly\n3.4. Uçak Yükleme Araçları – 3.4.4. Konveyör\n3.4. Uçak Yükleme Araçları – 3.4.5. Forklift / 3.4.6. High Loader",
           "D": "Yolcu merdivenini açıklar.\nYolcu merdivenlerinin kullanılması için gerekli durumlar örneklerle açıklanır.\nSu ikmal aracı ve tuvalet servis aracını açıklar.\nKullanım suyu ikmal aracı ve tuvalet servis aracının kullanımı görsellerle açıklanır.\nACU, ASU, GPU araçlarını açıklar.\nUçak servis ekipmanları (ACU, ASU, GPU) kullanılırken alınması gereken emniyet tedbirleri konusu vurgulanır.\nBagaj çekme traktörü, Bagaj arabası, Palet Konteyner taşıma araçlarını açıklar.\nYük taşıma araçlarının hava şartlarına göre hareket tarzını ve uçak sahası içerisinde nasıl konumlandırılması gerektiğinin araştırılması sağlanır.\nUçak çekme(push back) ve uçak itme(towing) araçlarını açıklar.\nUçak hareket ekipmanları görsellerle açıklanır.\nHasta taşıma aracını(Ambulift) açıklar.\nHasta taşıma aracının kullanım alanları örneklerle açıklanır.",
           "weights": "1,1,2,2,2,1,1,1,1,1,1,1"
         },
         {
           "theme": "Marshalling Yapma",
           "hours": "18",
-          "E": "Marshalling İle İlgili Temel Kavramlar\nMarshalling Sırasında Kullanılması Zorunlu Ekipmanlar\nMarshalling Sırasında Dikkat Edilmesi Gereken Noktalar\nMarshalling Kuralları\nYaklaştırma Sisteminde “Acil Dur” Komutu\nYer Hizmeti Ekipmanının Yerleştirilmesi\nTowbarlı Pushback Operasyonu\nTowbarless Push Back Operasyonu / Manuel Push Back Operasyonu\nTowing ve Push Back Operasyonunda Yaşanacak Acil Durumlar\nPowerback / Power In\nPower Out\nOperasyon Sürecinde Dikkat Edilmesi Gereken Hususlar",
+          "E": "4.1. Marshallıng – 4.1.1. Marshalling İle İlgili Temel Kavramlar\n4.1. Marshallıng – 4.1.2. Marshalling Sırasında Kullanılması Zorunlu Ekipmanlar\n4.1. Marshallıng – 4.1.3. Marshalling Sırasında Dikkat Edilmesi Gereken Noktalar / 4.1.4. Marshalling İşaretleri\n4.1. Marshallıng – 4.1.5. Marshalling Kuralları\n4.1.7. Yaklaştırma Sisteminde “Acil Dur” Komutu / 4.2.1. Operasyon Öncesi Emniyet Kontrolü\n4.2. Yer Hizmeti Ekipmanları – 4.2.2. Yer Hizmeti Ekipmanının Yerleştirilmesi\n4.3. Push Back ve Towıng Operasyonları – 4.3.1. Towbarlı Pushback Operasyonu\n4.3. Push Back ve Towıng Operasyonları – 4.3.2. Towbarless Push Back Operasyonu / 4.3.3. Manuel Push Back Operasyonu\n4.3. Push Back ve Towıng Operasyonları – 4.3.4. Towing ve Push Back Operasyonunda Yaşanacak Acil Durumlar\n4.4. Powerback / Power In / Power Out – 4.4.1. Powerback / 4.4.2. Power In\n4.4. Powerback / Power In / Power Out – 4.4.3. Power Out\n4.4. Powerback / Power In / Power Out – 4.4.4. Operasyon Sürecinde Dikkat Edilmesi Gereken Hususlar / 4.4.5. Operasyonun Gerçekleştirilmemesi Gereken Durumlar",
           "D": "Uçağın gelişinde işaret ile marshalling yapmayı açıklar.\nUçağın gelişinde işaret ile marshalling yapmayı açıklar.\nMarshalling işaretlerinin kullanımı ile ilgili uygulama yapılması sağlanır.\nGuiding sistemi ve guiding sisteminin devreden çıkarılmasını gerektiren acil durum hareket tarzı açıklanır.\nGuiding sistemi ve guiding sisteminin devreden çıkarılmasını gerektiren acil durum hareket tarzı açıklanır.\nYer hizmet ekipmanının uçağa yanaştırılması veya çekilmesi için sınıfta drama tekniği ile marshalling yapılır.\nUçağın gidişinde powerback işlemini açıklar.\nUçağın gidişinde powerback işlemini açıklar.\nPowerback emniyet tedbirleri ve powerback yaparken karşılaşabilecek acil durumlarla ilgili araştırma yapılması sağlanır.\nPush back(Park pozisyonundan çıkış operasyonu) işlemini yapar.\nPush back(Park pozisyonundan çıkış operasyonu) işlemini yapar.\nPusch back operasyonu ile ilgili video izletilir.",
           "weights": "1,1,10,10,2,2,1,1,1,1,1,1"
         },
         {
           "theme": "Yükleme, Yük Boşaltma ve Temizlik İşlemleri",
           "hours": "27",
-          "E": "Yükleme Ana Prensipleri ve Yük Emniyeti\nKabin Yükleme / Bagaj ve Kargo Hizmetleri\nYükleme İşlemleri – Yüklerin Ağırlıkları\nYüklerin Bağlanması / Bagaj Arabası\nYük Boşaltma İşlemleri – Bagaj Konteyneri / Çekme Traktörü\nYük Boşaltma İşlemleri – Konteyner / Palet\nYük Boşaltma İşlemleri – Dolly\nYük Boşaltma İşlemleri – Palet Dolly / Çekerli Konveyör / Motorlu Konveyör\nYük Boşaltma İşlemleri – Forklift\nHigh Loader / Uçak İçi Temizliği\nUçak İçi Verilen Hizmetler – Kabin İçi Temizlik\nTemizlenecek Bölgeler / Uçak İçi Kullanılan Malzemeler",
+          "E": "5.1. Yükleme İşlemleri – 5.1.1. Yükleme Ana Prensipleri ve Yük Emniyeti\n5.1. Yükleme İşlemleri – 5.1.2. Kabin Yükleme / 5.1.3. Bagaj ve Kargo Hizmetleri\n5.1. Yükleme İşlemleri – 5.1.4. Yüklerin Ağırlıkları\n5.1.5. Yüklerin Bağlanması / 5.2.1. Bagaj Arabası\n5.2. Yük Boşaltma İşlemleri – 5.2.2. Bagaj Konteyneri / Çekme Traktörü\n5.2. Yük Boşaltma İşlemleri – 5.2.3. Konteyner / 5.2.4. Palet\n5.2. Yük Boşaltma İşlemleri – 5.2.5. Dolly\n5.2. Yük Boşaltma İşlemleri – 5.2.6. Palet Dolly / 5.2.7. Çekerli Konveyör / Motorlu Konveyör\n5.2. Yük Boşaltma İşlemleri – 5.2.8. Forklift\n5.2.9. High Loader / 5.3.1. Uçak İçi Temizliği\n5.3. Uçak İçi Verilen Hizmetler – 5.3.2. Kabin İçi Temizlik\n5.3. Uçak İçi Verilen Hizmetler – 5.3.3. Temizlenecek Bölgeler / 5.3.4. Uçak İçi Kullanılan Malzemeler",
           "D": "Yükleme İşlemlerini açıklar.\nYükleme İşlemlerini açıklar.\nYükleme prensiplerini, yükleme için uygun ekipmanı ve yükleme talimatı(LIR) açıklanır. Ancak yükleme formu(LIR) düzenletilmez.\nYükleme prensiplerini, yükleme için uygun ekipmanı ve yükleme talimatı(LIR) açıklanır. Ancak yükleme formu(LIR) düzenletilmez.\nYük boşaltma işlemlerini açıklar.\nYük boşaltma işlemlerini açıklar.\nYük boşaltma prensiplerini ve yük boşaltma işleminde dikkat edilmesi gereken hususlar görsellerle açıklanır.\nUçak içi verilen hizmetleri açıklar.\nUçak içi verilen hizmetleri açıklar.\nUçak temizliğini, temizlenmesi gereken bölümleri, uçak temizliğinde kullanılan araç ve gereçler görsellerle açıklanır.\nUçak temizliğini, temizlenmesi gereken bölümleri, uçak temizliğinde kullanılan araç ve gereçler görsellerle açıklanır.\nUçak içi verilen hizmetlerle ilgili araştırma yapılması ve bu araştırmaların paylaşılması sağlanır.",
           "weights": "1,6,6,2,1,1,1,1,1,3,3,3"
         }
@@ -738,7 +815,7 @@
       "bookDate": "14.09.2026"
     },
     {
-      "name": "SEÇMELİ AFET LOJİSTİĞİ 10",
+      "name": "SEÇMELİ AFET LOJİSTİĞİ 11",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf10/ulastirma.rar",
       "units": [
@@ -763,13 +840,13 @@
       ],
       "hash": "ccf228c57147649150cf8c3a08c681be75d6cd805d0431ae9e434661c7f1ca15",
       "formDate": "10.07.2025",
-      "grade": "10",
+      "grade": "11",
       "schoolType": "MTAL",
       "year": "2026-2027",
       "revision": 1
     },
     {
-      "name": "SEÇMELİ DRONE TAŞIMACILIĞI 10",
+      "name": "SEÇMELİ DRONE TAŞIMACILIĞI 11",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf10/ulastirma.rar",
       "units": [
@@ -788,13 +865,13 @@
       ],
       "hash": "938d7e4bd080ecec0854d8c85e61504eddf43f6679b728adcb7286fad4f0abb6",
       "formDate": "10.07.2025",
-      "grade": "10",
+      "grade": "11",
       "schoolType": "MTAL",
       "year": "2026-2027",
       "revision": 1
     },
     {
-      "name": "SEÇMELİ FUAR LOJİSTİĞİ 10",
+      "name": "SEÇMELİ FUAR LOJİSTİĞİ 11",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf10/ulastirma.rar",
       "units": [
@@ -813,13 +890,13 @@
       ],
       "hash": "454918d3a2b4e2a2e06a0feaecd8e66abdddbbdce6a38cc2225df9d24c183510",
       "formDate": "10.07.2025",
-      "grade": "10",
+      "grade": "11",
       "schoolType": "MTAL",
       "year": "2026-2027",
       "revision": 1
     },
     {
-      "name": "SEÇMELİ HAVA YOLUNDA İLETİŞİM 10",
+      "name": "SEÇMELİ HAVA YOLUNDA İLETİŞİM 11",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf10/ulastirma.rar",
       "units": [
@@ -862,13 +939,13 @@
       ],
       "hash": "57b02ec728c7e7943207acfc54438749cf59aa1d2ce44b3d61ba9bf1a7ccaa1c",
       "formDate": "10.07.2025",
-      "grade": "10",
+      "grade": "11",
       "schoolType": "MTAL",
       "year": "2026-2027",
       "revision": 1
     },
     {
-      "name": "SEÇMELİ KARGO VE KURYE 10",
+      "name": "SEÇMELİ KARGO VE KURYE 11",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf10/ulastirma.rar",
       "units": [
@@ -893,13 +970,13 @@
       ],
       "hash": "f5253c93f7a34a2709a251ef1952ed462ffd7833be2ea370fe81f5657da93808",
       "formDate": "10.07.2025",
-      "grade": "10",
+      "grade": "11",
       "schoolType": "MTAL",
       "year": "2026-2027",
       "revision": 1
     },
     {
-      "name": "SEÇMELİ KENTSEL LOJİSTİK 10",
+      "name": "SEÇMELİ KENTSEL LOJİSTİK 11",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf10/ulastirma.rar",
       "units": [
@@ -918,13 +995,13 @@
       ],
       "hash": "05970691e1b85a41e756107eda21eaa12539431e0b5d21c2e3ac83ef5f25b0ce",
       "formDate": "10.07.2025",
-      "grade": "10",
+      "grade": "11",
       "schoolType": "MTAL",
       "year": "2026-2027",
       "revision": 1
     },
     {
-      "name": "SEÇMELİ KÜRESEL ULAŞTIRMA STRATEJİLERİ 10",
+      "name": "SEÇMELİ KÜRESEL ULAŞTIRMA STRATEJİLERİ 11",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf10/ulastirma.rar",
       "units": [
@@ -955,13 +1032,13 @@
       ],
       "hash": "336f18ad6e32ab28fbe343c6a5d9aca7dcae9b9df240ab13522b09456538e8d0",
       "formDate": "10.07.2025",
-      "grade": "10",
+      "grade": "11",
       "schoolType": "MTAL",
       "year": "2026-2027",
       "revision": 1
     },
     {
-      "name": "SEÇMELİ PROJE TAŞIMACILIĞI 10",
+      "name": "SEÇMELİ PROJE TAŞIMACILIĞI 11",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf10/ulastirma.rar",
       "units": [
@@ -980,13 +1057,13 @@
       ],
       "hash": "8a7b9ae7dee624eca496fba63c4825a7f9dda19dad69f72909cf1c32cb65ff41",
       "formDate": "10.07.2025",
-      "grade": "10",
+      "grade": "11",
       "schoolType": "MTAL",
       "year": "2026-2027",
       "revision": 1
     },
     {
-      "name": "SEÇMELİ SİVİL HAVACILIK 10",
+      "name": "SEÇMELİ SİVİL HAVACILIK 11",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf10/ulastirma.rar",
       "units": [
@@ -1017,13 +1094,13 @@
       ],
       "hash": "651decff399379992319af0a1b6641c5294371663e67de2468b0311ba6b44deb",
       "formDate": "10.07.2025",
-      "grade": "10",
+      "grade": "11",
       "schoolType": "MTAL",
       "year": "2026-2027",
       "revision": 1
     },
     {
-      "name": "SEÇMELİ İŞ HAYATINDA İNGİLİZCE 10",
+      "name": "SEÇMELİ İŞ HAYATINDA İNGİLİZCE 11",
       "model": "classic",
       "source": "https://meslek.meb.gov.tr/upload/dbf10/ulastirma.rar",
       "units": [
@@ -1048,7 +1125,7 @@
       ],
       "hash": "0572c37cc06a3b9485a2d45cf54c5cc29df08ee6ab8b17a4cb5f9a2cbada8e17",
       "formDate": "10.07.2025",
-      "grade": "10",
+      "grade": "11",
       "schoolType": "MTAL",
       "year": "2026-2027",
       "revision": 1
@@ -1061,55 +1138,55 @@
         {
           "theme": "Kontuar İşlemleri",
           "hours": "20",
-          "E": "Kontuar Açma İlkeleri\nKontuar Açmada Gerekli Belgeler\nKontuar Açmaya Ait İşlemler – Hava Yolu Personeliyle Yapılan İşlemler\nKontuar Açmaya Ait İşlemler – Birimler Arası Brifing\nKontuar Açmaya Ait İşlemler – Bagaj Toplama Sahası\nUçuş Ekibine Teslim Edilecek Evrak\nFigür\nBagaj Toplama Sahası Kapanış Bilgisi",
+          "E": "1.1. Kontuar Açmaya Ait İşlemler – 1.1.1. Kontuar Açma İlkeleri\n1.1. Kontuar Açmaya Ait İşlemler – 1.1.2. Kontuar Açmada Gerekli Belgeler\n1.1. Kontuar Açmaya Ait İşlemler – 1.1.3. Hava Yolu Personeliyle Yapılan İşlemler\n1.1. Kontuar Açmaya Ait İşlemler – 1.1.4. Birimler Arası Brifing\n1.1. Kontuar Açmaya Ait İşlemler – 1.1.5. Bagaj Toplama Sahası\n1.2. Kontuar Kapatmaya Aıt İşlemler – 1.2.1. Uçuş Ekibine Teslim Edilecek Evrak\n1.2. Kontuar Kapatmaya Aıt İşlemler – 1.2.2. Figür\n1.2. Kontuar Kapatmaya Aıt İşlemler – 1.2.3. Bagaj Toplama Sahası Kapanış Bilgisi",
           "D": "Kontuar açmaya ait işlemleri açıklar.\nKontuar açmaya ait işlemleri açıklar.\nKontuar açmaya ait işlemleri açıklar.\nKontuar açmaya ait işlemleri açıklar.\nKontuar açmaya ait işlemleri açıklar.\nKontuar açmaya ait işlemleri açıklar.\nKontuar kapatmaya ait işlemleri açıklar.\nKontuar kapatmaya ait işlemleri açıklar.",
           "weights": "2,6,1,1,1,2,1,1"
         },
         {
           "theme": "Kimlik ve Bilet Kontrol işlemleri",
           "hours": "25",
-          "E": "Kimlik ve Kimlik Yerine Geçen Belgeler\nBilet ve Bilet Çeşitleri\nYolcuya Karşı Sergilenen Davranışlar\nYolcu Sorgulama\nHavaalanı Şüpheli İşlemler\nSahte Çalıntı Belge Kontrolü\nUçuşa Kabul (Check-in) Çeşitleri\nCheck-ın İşlemleri – Biniş Kartı\nCheck-ın İşlemleri – Bagaj Etiketi\nCheck-ın İşlemleri – Fazla Bagaj Durumunda Ücretlendirme\nCheck-ın İşlemleri – Özel Durumu Olan Yolcular\nCheck-ın İşlemleri – Uçamayan Yolcu İşlemleri",
+          "E": "2.1. Kimlik ve Bilet Kontrol İşlemleri – 2.1.1. Kimlik ve Kimlik Yerine Geçen Belgeler\n2.1. Kimlik ve Bilet Kontrol İşlemleri – 2.1.2. Bilet ve Bilet Çeşitleri\n2.1. Kimlik ve Bilet Kontrol İşlemleri – 2.1.3. Yolcuya Karşı Sergilenen Davranışlar\n2.2. Yolcu Profili Kontrol İşlemleri – 2.2.1. Yolcu Sorgulama\n2.2. Yolcu Profili Kontrol İşlemleri – 2.2.2. Havaalanı Şüpheli İşlemler\n2.2. Yolcu Profili Kontrol İşlemleri – 2.2.3. Sahte Çalıntı Belge Kontrolü\n2.3. Check-ın İşlemleri – 2.3.1. Uçuşa Kabul (Check-in) Çeşitleri\n2.3. Check-ın İşlemleri – 2.3.2. Biniş Kartı\n2.3. Check-ın İşlemleri – 2.3.3. Bagaj Etiketi\n2.3. Check-ın İşlemleri – 2.3.4. Fazla Bagaj Durumunda Ücretlendirme\n2.3. Check-ın İşlemleri – 2.3.5. Özel Durumu Olan Yolcular\n2.3. Check-ın İşlemleri – 2.3.6. Uçamayan Yolcu İşlemleri",
           "D": "Kimlik ve bilet kontrol işlemlerini açıklar.\nKimlik ve bilet kontrol işlemlerini açıklar.\nKimlik ve bilet kontrol işlemlerini açıklar.\nYolcu profili kontrol işlemlerini açıklar.\nYolcu profili kontrol işlemlerini açıklar.\nYolcu profili kontrol işlemlerini açıklar.\nYolcu profili kontrol işlemlerini açıklar.\nYolcu profili kontrol işlemlerini açıklar.\nCheck-in(kayıt) işlemlerini açıklar.\nCheck-in(kayıt) işlemlerini açıklar.\nCheck-in(kayıt) işlemlerini açıklar.\nCheck-in(kayıt) işlemlerini açıklar.",
           "weights": "6,6,2,2,1,2,3,1,2,3,3,3"
         },
         {
           "theme": "Özel Hizmet Gerektiren Yolcu Kabul İşlemleri",
           "hours": "30",
-          "E": "Özel Hizmet Gerektiren Yolcu Tipleri\nÖzel Hizmet Gerektiren Yolcular İçin Kullanılması Gereken Formlar\nÖzel Hizmet Gerektiren Yolcular İçin Bagaj Etiketleri\nEngelli / Hasta Yolcu Transferi\nEngelli Yolcunun Uçuşa Kabul Edilmesinin Koşulları\nTransit Yolcu\nTransfer (Aktarmalı) Yolcu",
+          "E": "3.1. Özel Durumlu Yolcu İşlemleri – 3.1.1. Özel Hizmet Gerektiren Yolcu Tipleri\n3.1. Özel Durumlu Yolcu İşlemleri – 3.1.2. Özel Hizmet Gerektiren Yolcular İçin Kullanılması Gereken Formlar\n3.1. Özel Durumlu Yolcu İşlemleri – 3.1.3. Özel Hizmet Gerektiren Yolcular İçin Bagaj Etiketleri\n3.2. Engelli Yolcu Transfer İşlemleri – 3.2.1. Engelli / Hasta Yolcu Transferi\n3.2. Engelli Yolcu Transfer İşlemleri – 3.2.2. Engelli Yolcunun Uçuşa Kabul Edilmesinin Koşulları\n3.3. Transit / Transfer Yolcu İşlemleri – 3.3.1. Transit Yolcu\n3.3. Transit / Transfer Yolcu İşlemleri – 3.3.2. Transfer (Aktarmalı) Yolcu",
           "D": "Özel durumlu yolcu işlemlerini açıklar.\nÖzel durumlu yolcu işlemlerini açıklar.\nÖzel durumlu yolcu işlemlerini açıklar.\nÖzel durumlu yolcu işlemlerini açıklar.\nÖzel durumlu yolcu işlemlerini açıklar.\nEngelli yolcu transfer işlemlerini açıklar.\nTransit/Transfer yolcu işlemlerini açıklar.",
           "weights": "17,1,1,1,1,1,1"
         },
         {
           "theme": "Bagaj Kabul İşlemleri",
           "hours": "20",
-          "E": "Bagajın Teslim İşlemleri – Bagaj Kabul\nBagajın Teslim İşlemleri – Bagaj Toplama Sahası\nBagajın Teslim İşlemleri – Bagaj Taşıma Limitleri\nBagajın Teslim İşlemleri – Fazla / Excess (ekses) Bagaj\nBagajın Teslim İşlemleri – Bagaj Etiketi ve Yardımcı Etiketler\nBagajın Teslim İşlemleri – Kabin Bagajları / Kıymetli Eşya ve Evrakların Taşınma İlkeleri\nBagajın Teslim İşlemleri – Uçamayan Yolcu Bagaj İşlemleri\nBanda Konulamayan Bagajlar\nBanda Konulamayan Bagajın Şut Altına Gidiş Aşamaları\nBagaj Aksaklıklarının Nedenleri\nKalan Bagajlara Yapılan İşlemler\nYolcu ve Bagaj Gecikme Kodları / Yasal Düzenlemelerin Süreçlere Etkisi",
+          "E": "4.1. Bagajın Teslim İşlemleri – 4.1.1. Bagaj Kabul\n4.1. Bagajın Teslim İşlemleri – 4.1.2. Bagaj Toplama Sahası\n4.1. Bagajın Teslim İşlemleri – 4.1.3. Bagaj Taşıma Limitleri\n4.1. Bagajın Teslim İşlemleri – 4.1.4. Fazla / Excess (ekses) Bagaj\n4.1. Bagajın Teslim İşlemleri – 4.1.5. Bagaj Etiketi ve Yardımcı Etiketler\n4.1. Bagajın Teslim İşlemleri – 4.1.6. Kabin Bagajları / 4.1.7. Kıymetli Eşya ve Evrakların Taşınma İlkeleri\n4.1. Bagajın Teslim İşlemleri – 4.1.8. Uçamayan Yolcu Bagaj İşlemleri\n4.2. Banda Konulmayan Bagajların İşlemleri – 4.2.1. Banda Konulamayan Bagajlar\n4.2. Banda Konulmayan Bagajların İşlemleri – 4.2.2. Banda Konulamayan Bagajın Şut Altına Gidiş Aşamaları\n4.2. Banda Konulmayan Bagajların İşlemleri – 4.2.3. Bagaj Aksaklıklarının Nedenleri\n4.2. Banda Konulmayan Bagajların İşlemleri – 4.2.4. Kalan Bagajlara Yapılan İşlemler\n4.2. Banda Konulmayan Bagajların İşlemleri – 4.2.5. Yolcu ve Bagaj Gecikme Kodları / 4.2.6. Yasal Düzenlemelerin Süreçlere Etkisi",
           "D": "Bagajın teslim işlemlerini açıklar.\nBagajın teslim işlemlerini açıklar.\nBagajın teslim işlemlerini açıklar.\nBagajın teslim işlemlerini açıklar.\nBagajın teslim işlemlerini açıklar.\nBagajın teslim işlemlerini açıklar.\nBagajın teslim işlemlerini açıklar.\nBagajın teslim işlemlerini açıklar.\nBanda konulmayan bagajların işlemlerini açıklar.\nBanda konulmayan bagajların işlemlerini açıklar.\nBanda konulmayan bagajların işlemlerini açıklar.\nBanda konulmayan bagajların işlemlerini açıklar.",
           "weights": "2,1,2,1,5,1,2,2,2,1,1,1"
         },
         {
           "theme": "Yolcunun Uçağa Alım İşlemleri",
           "hours": "20",
-          "E": "Yolcuyu Uçağa Alma İşlemlerı – Yolcu Anonsları\nYolcuyu Uçağa Alma İşlemlerı – Kimlik ve Kimlik Yerine Geçen Belgeler\nYolcuyu Uçağa Alma İşlemlerı – Uçağa Yolcu Alım Sıralaması / Diğer Birimlerle Kurulacak İletişim\nYolcuyu Uçağa Alma İşlemlerı – El Bagajı Ölçülerine Uygun Olmayan İşlemler\nYolcuyu Uçağa Alma İşlemlerı – Uçmayan Yolcu Bagaj Ayrımı\nYolcuyu Uçağa Alma İşlemlerı – Özel Durumlu Yolcu Evrakı / Uçuş Ekibine Teslim Edilecek Evrak\nOverbooked Uçuşlar\nBağlantılı Sefere Yetişememe / Brifingin Önemi\nUçuşun İptali / Uçağın Gecikmesi\nVarış Noktası Değişiklikleri / Diversion\nYolcu Hakları Şikâyet Formu / Birimler Arası Koordineli Çalışma\nRaporlamanın Önemi / Bagaj Teslim İşlemleri",
+          "E": "5.1. Yolcuyu Uçağa Alma İşlemlerı – 5.1.1. Yolcu Anonsları\n5.1. Yolcuyu Uçağa Alma İşlemlerı – 5.1.2. Kimlik ve Kimlik Yerine Geçen Belgeler / 5.1.3. Biniş Kartı ve Eşleştirme İşlemi (Match At Gate)\n5.1. Yolcuyu Uçağa Alma İşlemlerı – 5.1.4. Uçağa Yolcu Alım Sıralaması / 5.1.5. Diğer Birimlerle Kurulacak İletişim\n5.1. Yolcuyu Uçağa Alma İşlemlerı – 5.1.6. El Bagajı Ölçülerine Uygun Olmayan İşlemler / 5.1.7. Eksik Yolcu Tespiti İşlemleri\n5.1. Yolcuyu Uçağa Alma İşlemlerı – 5.1.8. Uçmayan Yolcu Bagaj Ayrımı / 5.1.9. Kapıdan Geçen ve Uçak İçerisindeki Yolcu Sayısı\n5.1. Yolcuyu Uçağa Alma İşlemlerı – 5.1.10. Özel Durumlu Yolcu Evrakı / 5.1.11. Uçuş Ekibine Teslim Edilecek Evrak\n5.2. Uçuş Aksaklıkları Durumundakı İşlemler – 5.2.1. Overbooked Uçuşlar\n5.2. Uçuş Aksaklıkları Durumundakı İşlemler – 5.2.2. Bağlantılı Sefere Yetişememe / 5.2.3. Brifingin Önemi\n5.2. Uçuş Aksaklıkları Durumundakı İşlemler – 5.2.4. Uçuşun İptali / 5.2.5. Uçağın Gecikmesi\n5.2. Uçuş Aksaklıkları Durumundakı İşlemler – 5.2.6. Varış Noktası Değişiklikleri / Diversion / 5.2.7. Sivil Havacılık Yolcu Hakları Yönergesi\n5.2. Uçuş Aksaklıkları Durumundakı İşlemler – 5.2.8. Yolcu Hakları Şikâyet Formu / 5.2.9. Birimler Arası Koordineli Çalışma\n5.2. Uçuş Aksaklıkları Durumundakı İşlemler – 5.2.10. Raporlamanın Önemi / 5.2.11. Bagaj Teslim İşlemleri",
           "D": "Yolcuyu uçağa alma işlemlerini açıklar.\nYolcuyu uçağa alma işlemlerini açıklar.\nYolcuyu uçağa alma işlemlerini açıklar.\nYolcuyu uçağa alma işlemlerini açıklar.\nYolcuyu uçağa alma işlemlerini açıklar.\nYolcuyu uçağa alma işlemlerini açıklar.\nYolcuyu uçağa alma işlemlerini açıklar.\nYolcuyu uçağa alma işlemlerini açıklar.\nYolcuyu uçağa alma işlemlerini açıklar.\nUçuş aksaklıkları durumundaki işlemleri açıklar.\nUçuş aksaklıkları durumundaki işlemleri açıklar.\nUçuş aksaklıkları durumundaki işlemleri açıklar.",
           "weights": "1,1,2,1,1,2,1,1,2,2,3,3"
         },
         {
           "theme": "Gelen Uçak Yolcu İşlemleri",
           "hours": "25",
-          "E": "Gelen Uçağın Mesajlarının Kontrolü\nÖzellikli Yolcu Mesajı / PSM / Passenger Service Message\nÖzel Hizmet Gerektiren Yolcuların Listelenmesi\nÖzel Hizmet Gerektiren Yolcuları Karşılama\nAktarma Yapacak Özellikli Yolcu Bilgileri\nÖzel Hizmet Gerektiren Yolcuları Karşılamada Kullanılan Teçhizatlar\nİç Hat Yolcularını Karşılama\nDış Hat Yolcularını Karşılama\nÖzel Hizmet Gerektiren Yolcu Olması Durumunda Yapılacak İşlemler .156\nAktarmalı Yolcu İşlemleri\nÖzel Durumlu Yolcu Karşılama İşlemleri\nTransit Yolcu İşlemleri / Transfer Yolcu İşlemleri",
+          "E": "6.1. Özellikli Durumların Tespit İşlemleri – 6.1.1. Gelen Uçağın Mesajlarının Kontrolü\n6.1. Özellikli Durumların Tespit İşlemleri – 6.1.2. Özellikli Yolcu Mesajı / PSM / Passenger Service Message\n6.1. Özellikli Durumların Tespit İşlemleri – 6.1.3. Özel Hizmet Gerektiren Yolcuların Listelenmesi\n6.1. Özellikli Durumların Tespit İşlemleri – 6.1.4. Özel Hizmet Gerektiren Yolcuları Karşılama\n6.1. Özellikli Durumların Tespit İşlemleri – 6.1.5. Aktarma Yapacak Özellikli Yolcu Bilgileri\n6.1. Özellikli Durumların Tespit İşlemleri – 6.1.6. Özel Hizmet Gerektiren Yolcuları Karşılamada Kullanılan Teçhizatlar\n6.2. Gerekli Ekipmanları Kontrol Ederek Gelen Uçağın – 6.2.1. İç Hat Yolcularını Karşılama\n6.2. Gerekli Ekipmanları Kontrol Ederek Gelen Uçağın – 6.2.2. Dış Hat Yolcularını Karşılama\n6.2. Gerekli Ekipmanları Kontrol Ederek Gelen Uçağın – 6.2.3. Özel Hizmet Gerektiren Yolcu Olması Durumunda Yapılacak İşlemler .156\n6.2. Gerekli Ekipmanları Kontrol Ederek Gelen Uçağın – 6.2.4. Aktarmalı Yolcu İşlemleri\n6.2. Gerekli Ekipmanları Kontrol Ederek Gelen Uçağın – 6.2.5. Özel Durumlu Yolcu Karşılama İşlemleri\n6.3. Transit / Transfer Yolcularının Yönlendirilmesi İşlemleri – 6.3.1. Transit Yolcu İşlemleri / 6.3.2. Transfer Yolcu İşlemleri",
           "D": "Özellikli durumların tespit işlemlerini açıklar.\nÖzellikli durumların tespit işlemlerini açıklar.\nÖzellikli durumların tespit işlemlerini açıklar.\nÖzellikli durumların tespit işlemlerini açıklar.\nGerekli ekipmanları kontrol ederek gelen uçağın karşılanmasını açıklar.\nGerekli ekipmanları kontrol ederek gelen uçağın karşılanmasını açıklar.\nGerekli ekipmanları kontrol ederek gelen uçağın karşılanmasını açıklar.\nGerekli ekipmanları kontrol ederek gelen uçağın karşılanmasını açıklar.\nTransit/ Transfer yolcularının yönlendirilmesi işlemlerini açıklar.\nTransit/ Transfer yolcularının yönlendirilmesi işlemlerini açıklar.\nTransit/ Transfer yolcularının yönlendirilmesi işlemlerini açıklar.\nTransit/ Transfer yolcularının yönlendirilmesi işlemlerini açıklar."
         },
         {
           "theme": "Özel Uçak İşlemleri",
           "hours": "15",
-          "E": "Gelen Özel Uçak İşlemleri – Firmaların Talep Temini\nGelen Özel Uçak İşlemleri – Talep Mesajlarının Kontrolü\nGiden Özel Uçak İşlemleri – Uçuş İzinleri\nGiden Özel Uçak İşlemleri – Yolculara Refakat İşlemleri",
+          "E": "7.1. Gelen Özel Uçak İşlemleri – 7.1.1. Firmaların Talep Temini\n7.1. Gelen Özel Uçak İşlemleri – 7.1.2. Talep Mesajlarının Kontrolü\n7.2. Giden Özel Uçak İşlemleri – 7.2.1. Uçuş İzinleri\n7.2. Giden Özel Uçak İşlemleri – 7.2.2. Yolculara Refakat İşlemleri",
           "D": "Gelen özel uçak işlemlerini açıklar.\nGelen özel uçak işlemlerini açıklar.\nGiden özel uçak işlemlerini açıklar.\nGiden özel uçak işlemlerini açıklar.",
           "weights": "2,3,2,2"
         },
         {
           "theme": "Sahipsiz, Hasarlı ve Kayıp Eşya İşlemleri",
           "hours": "25",
-          "E": "Kayıp ve Buluntu Eşya Biriminin Yapmış Olduğu İşlemler\nWorld Tracer Bagaj Sistemi / AHL / Kayıp Bagaj Raporu\nPIR / Bagaj Aksaklık Raporu / Eşya Düzensizlik Raporu\nKayıp Eşya Gümrük Ambarı İşlemleri\nUçakta Kabin İçinde Kalan Eşyalar ve Security Zarflar\nHasarlı Bagaj İşlemleri – Bagaj Hasar Türleri / Hasar veya Eksik Raporu\nNezaketen Kayıp Bagaj Raporu\nReroute İşlemleri / ROH / Bulunan Bagajı İsteme\nFOH / Bulunan Bagajı Gönderme / CAH / AHL Kapatma\nKayıp Bagajları Azaltmaya Yönelik Tedbirler\nRush Bagaj Etiketi / İstasyona Yanlış Gelen Bagajlar\nLeft Behind Bagajlar / Toplu Kayıp Bagajlar",
+          "E": "8.1. Kayıp Eşyaya Uygulanacak İşlemler – 8.1.1. Kayıp ve Buluntu Eşya Biriminin Yapmış Olduğu İşlemler\n8.1. Kayıp Eşyaya Uygulanacak İşlemler – 8.1.2. World Tracer Bagaj Sistemi / 8.1.3. AHL / Kayıp Bagaj Raporu\n8.1. Kayıp Eşyaya Uygulanacak İşlemler – 8.1.4. PIR / Bagaj Aksaklık Raporu / Eşya Düzensizlik Raporu / 8.1.5. Manuel Bagaj Arama / TTY Mesajları Sistemi\n8.2. Sahipsiz Bagaj / Eşya İşlemleri – 8.2.1. Kayıp Eşya Gümrük Ambarı İşlemleri\n8.2. Sahipsiz Bagaj / Eşya İşlemleri – 8.2.2. Uçakta Kabin İçinde Kalan Eşyalar ve Security Zarflar / 8.2.3. Raporlama İşlemleri\n8.3. Hasarlı Bagaj İşlemleri – 8.3.1. Bagaj Hasar Türleri / 8.3.2. Hasar veya Eksik Raporu\n8.4. Kayıp Bagaj / Buluntu Eşya İşlemleri – 8.4.1. Nezaketen Kayıp Bagaj Raporu\n8.4. Kayıp Bagaj / Buluntu Eşya İşlemleri – 8.4.2. Reroute İşlemleri / 8.4.3. ROH / Bulunan Bagajı İsteme\n8.4. Kayıp Bagaj / Buluntu Eşya İşlemleri – 8.4.4. FOH / Bulunan Bagajı Gönderme / 8.4.5. CAH / AHL Kapatma\n8.4. Kayıp Bagaj / Buluntu Eşya İşlemleri – 8.4.6. Kayıp Bagajları Azaltmaya Yönelik Tedbirler\n8.5. Rush / Yolcusuz Bagaj İşlemleri – 8.5.1. Rush Bagaj Etiketi / 8.5.2. İstasyona Yanlış Gelen Bagajlar\n8.5. Rush / Yolcusuz Bagaj İşlemleri – 8.5.3. Left Behind Bagajlar / 8.5.4. Toplu Kayıp Bagajlar",
           "D": "Kayıp eşyaya uygulanacak işlemleri açıklar.\nKayıp eşyaya uygulanacak işlemleri açıklar.\nKayıp eşyaya uygulanacak işlemleri açıklar.\nSahipsiz bagaj/eşya işlemlerini açıklar.\nSahipsiz bagaj/eşya işlemlerini açıklar.\nHasarlı bagaj işlemlerini açıklar.\nHasarlı bagaj işlemlerini açıklar.\nHasarlı bagaj işlemlerini açıklar.\nKayıp bagaj/buluntu eşya işlemlerini açıklar.\nKayıp bagaj/buluntu eşya işlemlerini açıklar.\nRush bagaj (yolcusuz) gönderim işlemlerini açıklar.\nRush bagaj (yolcusuz) gönderim işlemlerini açıklar.",
           "weights": "2,7,5,5,4,4,4,1,2,1,1,1"
         }

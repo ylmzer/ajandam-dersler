@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 2,
+  "version": 3,
   "area": "Metal Teknolojisi",
   "courses": [
     {
@@ -12,7 +12,7 @@
           "theme": "Endüstriyel Malzemeler",
           "hours": "6",
           "D": "Endüstriyel Malzemeleri Sınıflandırabilme\nEndüstriyel Malzemeleri Sınıflandırabilme\nEndüstriyel Malzemeleri Sınıflandırabilme\nEndüstriyel Malzemeleri Sınıflandırabilme\nEndüstriyel Malzemeleri Sınıflandırabilme\nEndüstriyel Malzemeleri Sınıflandırabilme",
-          "E": "Malzemelerin Mekanik Özellikleri\nMalzemelerin Fiziksel Özellikleri\nMalzeme Özelliklerinin İmalat Sürecine ve Kullanım\nİmalat Endüstrilerinde Kullanılan Malzemelerin\nMetaller / Seramikler\nPolimerler / Kompozitler",
+          "E": "1.1. Malzemelerin Genel Özellikleri – 1.1.1. Malzemelerin Mekanik Özellikleri\n1.1. Malzemelerin Genel Özellikleri – 1.1.2. Malzemelerin Fiziksel Özellikleri / 1.1.3. Malzemelerin Kimyasal Özellikleri ve Çevre Koşullarına\n1.1.4. Malzeme Özelliklerinin İmalat Sürecine ve Kullanım / 1.2.1. İmalat Endüstrilerinde Kullanılan Malzemeler\n1.2. Endüstriyel Malzemelerin Sınıflandırılması – 1.2.2. İmalat Endüstrilerinde Kullanılan Malzemelerin\n1.3. Endüstriyel Malzemelerin Kullanım Alanları – 1.3.1. Metaller / 1.3.2. Seramikler\n1.3. Endüstriyel Malzemelerin Kullanım Alanları – 1.3.3. Polimerler / 1.3.4. Kompozitler",
           "steps": "Malzemelerin genel özelliklerini açıklamak Endüstriyel imalatta kullanılan malzemeleri sınıflandırmak Endüstriyel malzeme kullanım alanlarını açıklamak",
           "skills": "SDB2.1",
           "values": "D17.2, D6.2",
@@ -22,7 +22,7 @@
           "theme": "Metalik Malzemeler",
           "hours": "30",
           "D": "Metalik Malzemeleri Seçebilme\nMetalik Malzemeleri Seçebilme\nMetalik Malzemeleri Seçebilme\nMetalik Malzemeleri Seçebilme\nMetalik Malzemeleri Seçebilme\nMetalik Malzemeleri Seçebilme\nMetalik Malzemeleri Seçebilme\nMetalik Malzemeleri Seçebilme\nMetalik Malzemeleri Seçebilme\nMetalik Malzemeleri Seçebilme",
-          "E": "Metalik Malzemelerin İletkenlik ve Mekanik Özellikleri\nMetalik Malzemelerin İç Yapısı\nMetalik Malzemelerin Şekil Verilebilirlik Özellikleri\nMetalik Malzemelerin Çevresel Etkilere Karşı Davranışları\nDemir Esaslı Metalik Malzemelerin Genel Özellikleri\nDökme Demir ve Dökme Demir Türleri\nÇelik Malzemeler ve Çelik Türleri\nÇelik Sac (Yassı) Malzemeler ve Üretim Yöntemleri\nSac Malzemelerin Dayanım Özellikleri\nUluslararası Çelik Standartları",
+          "E": "2.1. Metalik Malzemelerin Genel Özellikleri – 2.1.1. Metalik Malzemelerin İletkenlik ve Mekanik Özellikleri\n2.1. Metalik Malzemelerin Genel Özellikleri – 2.1.2. Metalik Malzemelerin İç Yapısı\n2.1. Metalik Malzemelerin Genel Özellikleri – 2.1.3. Metalik Malzemelerin Şekil Verilebilirlik Özellikleri\n2.1. Metalik Malzemelerin Genel Özellikleri – 2.1.4. Metalik Malzemelerin Çevresel Etkilere Karşı Davranışları\n2.2. Demir Esaslı Metalik Malzemeler – 2.2.1. Demir Esaslı Metalik Malzemelerin Genel Özellikleri\n2.2. Demir Esaslı Metalik Malzemeler – 2.2.2. Dökme Demir ve Dökme Demir Türleri\n2.2. Demir Esaslı Metalik Malzemeler – 2.2.3. Çelik Malzemeler ve Çelik Türleri\n2.2. Demir Esaslı Metalik Malzemeler – 2.2.4. Çelik Sac (Yassı) Malzemeler ve Üretim Yöntemleri\n2.2. Demir Esaslı Metalik Malzemeler – 2.2.5. Sac Malzemelerin Dayanım Özellikleri\n2.2. Demir Esaslı Metalik Malzemeler – 2.2.6. Uluslararası Çelik Standartları",
           "steps": "Metalik malzemelerin özelliklerini açıklamak Demir esaslı metalik malzemeleri sınıflandırmak Demir dışı metalik malzemeleri sınıflandırmak Metalik malzemelerin kullanım alanlarını listelemek İşe uygun demir esaslı ve demir dışı malzeme seçimini yapmak",
           "values": "D16.3",
           "literacy": "OB1",
@@ -32,7 +32,7 @@
           "theme": "Seramik Malzemeler",
           "hours": "6",
           "D": "Metalik Malzemeleri Seçebilme\nMetalik Malzemeleri Seçebilme\nMetalik Malzemeleri Seçebilme\nMetalik Malzemeleri Seçebilme\nMetalik Malzemeleri Seçebilme\nMetalik Malzemeleri Seçebilme",
-          "E": "Seramik Malzemelerin Özellikleri / Elektrik ve Isı Yalıtım Özellikleri\nKimyasal Etkilere Karşı Dayanım / Şekil Verme ve İşlenme Sınırlılıkları\nSeramik Malzeme Türleri / İleri Teknoloji Seramikler\nMetal Sektörlerindeki Seramik Kullanım Alanları\nSeramiklerin Elektrik-Elektronik Kullanım Alanları\nUygulama Süreçlerinde Seramik Malzeme Seçim Kriterleri",
+          "E": "3.1. Seramik Malzemelerin Genel Özellikleri – 3.1.1. Seramik Malzemelerin Özellikleri / 3.1.2. Elektrik ve Isı Yalıtım Özellikleri\n3.1. Seramik Malzemelerin Genel Özellikleri – 3.1.3. Kimyasal Etkilere Karşı Dayanım / 3.1.4. Şekil Verme ve İşlenme Sınırlılıkları\n3.2. Seramik Malzemelerin Sınıflandırılması – 3.2.1. Seramik Malzeme Türleri / 3.2.2. İleri Teknoloji Seramikler\n3.3. Seramik Malzemelerin Kullanım Alanları – 3.3.1. Metal Sektörlerindeki Seramik Kullanım Alanları\n3.3. Seramik Malzemelerin Kullanım Alanları – 3.3.3. Seramiklerin Elektrik-Elektronik Kullanım Alanları\n3.4. Seramik Malzeme Seçimi – 3.4.1. Uygulama Süreçlerinde Seramik Malzeme Seçim Kriterleri / 3.4.2. Yanlış Seramik Seçiminin Doğurabileceği Teknik Sonuçlar",
           "steps": "Seramik malzemelerin özelliklerini açıklamak Seramik malzemeleri sınıflandırmak Seramik malzemelerin kullanım alanlarını açıklamak İşe uygun seramik malzeme seçimini yapmak",
           "values": "D18.3",
           "literacy": "OB4",
@@ -42,7 +42,7 @@
           "theme": "Polimer Malzemeler",
           "hours": "6",
           "D": "Seramik Malzemeleri Seçebilme\nSeramik Malzemeleri Seçebilme\nSeramik Malzemeleri Seçebilme\nSeramik Malzemeleri Seçebilme\nSeramik Malzemeleri Seçebilme\nSeramik Malzemeleri Seçebilme",
-          "E": "Polimerlerin Temel Özellikleri\nIsı ve Çevre Koşullarının Polimer Davranışlarına Etkisi\nPolimer Türlerinin Ayırt Edici Özellikleri\nAmbalaj ve Gıda Alanlarında Kullanımı\nSağlık ve Tıbbi Uygulamalarda Kullanımı\nAtölye Ortamında Koruyucu Donanımlarda Kullanımı",
+          "E": "4.1. Polimer Malzemelerin Genel Özellikleri – 4.1.1. Polimerlerin Temel Özellikleri / 4.1.2. Polimerlerin Üstünlükleri ve Sınırlılıkları\n4.1. Polimer Malzemelerin Genel Özellikleri – 4.1.3. Isı ve Çevre Koşullarının Polimer Davranışlarına Etkisi\n4.2.1. Polimer Türlerinin Ayırt Edici Özellikleri / 4.3.1. Elektrik Elektronik Alanında Kullanımı\n4.3. Polimer Malzemelerin Kullanım Alanları – 4.3.2. Ambalaj ve Gıda Alanlarında Kullanımı / 4.3.3. Otomotiv ve Ulaşım Sektöründe Kullanımı\n4.3. Polimer Malzemelerin Kullanım Alanları – 4.3.4. Sağlık ve Tıbbi Uygulamalarda Kullanımı / 4.3.5. Yapı, İnşaat ve Tesisat Alanlarında Kullanımı\n4.3.6. Atölye Ortamında Koruyucu Donanımlarda Kullanımı / 4.4.1. Uygun Olmayan Polimer Seçiminin Doğurabileceği",
           "steps": "Polimer malzemelerin özelliklerini açıklamak Polimer malzemeleri sınıflandırmak Polimer malzemelerin kullanım alanlarını açıklamak İşe uygun polimer malzeme seçimini yapmak",
           "skills": "SDB2.1",
           "values": "D17.2, D18.3",
@@ -53,7 +53,7 @@
           "theme": "Kompozit Malzemeler",
           "hours": "8",
           "D": "Polimer Malzemeleri Seçebilme\nPolimer Malzemeleri Seçebilme\nPolimer Malzemeleri Seçebilme\nPolimer Malzemeleri Seçebilme\nPolimer Malzemeleri Seçebilme\nPolimer Malzemeleri Seçebilme\nPolimer Malzemeleri Seçebilme\nPolimer Malzemeleri Seçebilme",
-          "E": "Kompozit Malzemelerin Özellikleri\nKompozit Malzemelerin Üstünlükleri\nTakviye Türleri Yönünden Kompozit Malzemeler\nMatris Türleri Yönünden Kompozit Malzemeler\nÜretim Yöntemlerine Göre Kompozit Malzemeler\nHavacılık ve Savunma Sanayisinde Kullanım Alanları\nOtomotiv, Spor ve Yapı Sektörlerindeki Kullanım Alanları\nYüksek Dayanım, Korozyon Direnci ve Hafiflik",
+          "E": "5.1. Kompozit Malzemelerin Genel Özellikleri – 5.1.1. Kompozit Malzemelerin Özellikleri\n5.1. Kompozit Malzemelerin Genel Özellikleri – 5.1.2. Kompozit Malzemelerin Üstünlükleri\n5.2. Kompozit Malzemelerin Sınıflandırılması – 5.2.1. Takviye Türleri Yönünden Kompozit Malzemeler\n5.2. Kompozit Malzemelerin Sınıflandırılması – 5.2.2. Matris Türleri Yönünden Kompozit Malzemeler\n5.2. Kompozit Malzemelerin Sınıflandırılması – 5.2.3. Üretim Yöntemlerine Göre Kompozit Malzemeler\n5.3. Kompozit Malzemelerin Kullanım Alanları – 5.3.1. Havacılık ve Savunma Sanayisinde Kullanım Alanları\n5.3. Kompozit Malzemelerin Kullanım Alanları – 5.3.2. Otomotiv, Spor ve Yapı Sektörlerindeki Kullanım Alanları\n5.3. Kompozit Malzemelerin Kullanım Alanları – 5.3.3. Yüksek Dayanım, Korozyon Direnci ve Hafiflik",
           "steps": "Kompozit malzemelerin özelliklerini açıklamak Kompozit malzemeleri sınıflandırmak Kompozit malzemelerin kullanım alanlarını açıklamak İşe uygun kompozit malzeme seçimini yapmak",
           "values": "D19.3",
           "literacy": "OB4"
@@ -62,7 +62,7 @@
           "theme": "Korozyon ve Önleme Yöntemleri",
           "hours": "16",
           "D": "Kompozit Malzemeleri Seçebilme\nKompozit Malzemeleri Seçebilme\nKompozit Malzemeleri Seçebilme\nKompozit Malzemeleri Seçebilme\nKompozit Malzemeleri Seçebilme\nKompozit Malzemeleri Seçebilme\nKompozit Malzemeleri Seçebilme\nKompozit Malzemeleri Seçebilme\nKompozit Malzemeleri Seçebilme",
-          "E": "Korozyon Oluşumu\nÇevresel Koşulların Korozyon Üzerindeki Etkileri\nFarklı Korozyon Türlerinin Malzeme Üzerindeki Etkisi\nKorozyon Önleme Yöntemleri – Uygun Malzeme Seçimi ve Tasarım\nKorozyon Önleme Yöntemleri – Yüzey Kaplama Yöntemleri\nKorozyon Önleme Yöntemleri – Katodik Koruma\nKorozyon Önleme Yöntemleri – Yağlamayla Koruma\nKorozyon Önleme Uygulamaları – Yüzey Hazırlığının Önemi\nGalvaniz Kaplı Yüzeylerin Korozyon Davranışı",
+          "E": "6.1. Korozyon Etkileri – 6.1.1. Korozyon Oluşumu\n6.1. Korozyon Etkileri – 6.1.2. Çevresel Koşulların Korozyon Üzerindeki Etkileri\n6.2. Korozyon Türleri – 6.2.1. Farklı Korozyon Türlerinin Malzeme Üzerindeki Etkisi\n6.3. Korozyon Önleme Yöntemleri – 6.3.1. Uygun Malzeme Seçimi ve Tasarım\n6.3. Korozyon Önleme Yöntemleri – 6.3.2. Yüzey Kaplama Yöntemleri\n6.3. Korozyon Önleme Yöntemleri – 6.3.3. Katodik Koruma\n6.3. Korozyon Önleme Yöntemleri – 6.3.4. Yağlamayla Koruma\n6.4. Korozyon Önleme Uygulamaları – 6.4.1. Yüzey Hazırlığının Önemi\n6.4. Korozyon Önleme Uygulamaları – 6.4.2. Galvaniz Kaplı Yüzeylerin Korozyon Davranışı",
           "steps": "Korozyon etkisini açıklamak Korozyon türlerini sınıflandırmak Korozyona karşı önlemleri sıralamak Korozyon önleme yöntemlerini uygulamak",
           "values": "D17.2, D18.3",
           "literacy": "OB8",
@@ -87,7 +87,7 @@
           "theme": "Teknik Resim Temel Kavramları",
           "hours": "8",
           "D": "Teknik resmin temel kavramlarını açıklayabilme\nTeknik resmin temel kavramlarını açıklayabilme\nTeknik resmin temel kavramlarını açıklayabilme\nTeknik resmin temel kavramlarını açıklayabilme\nTeknik resmin temel kavramlarını açıklayabilme",
-          "E": "Teknik Resmin Sektörel Önemi\nTeknik Resme Özgü Kalemler, Silgiler ve Özellikleri\nTeknik Resme Özgü Cetveller ve Özellikleri\nTeknik Resme Özgü Pergeller, Şablonlar ve Özellikleri\nTeknik Resme Özgü Resim Kâğıtlarının Temel Özellikleri",
+          "E": "1.1. Teknik Resim ve Önemi – 1.1.1. Teknik Resmin Sektörel Önemi\n1.2. Teknik Resimde Kullanılan Kalemler ve Silgiler – 1.2.1. Teknik Resme Özgü Kalemler, Silgiler ve Özellikleri\n1.3. Teknik Resimde Kullanılan Cetveller – 1.3.1. Teknik Resme Özgü Cetveller ve Özellikleri\n1.5. Teknik Resimde Kullanılan Pergel ve Şablonlar – 1.5.1. Teknik Resme Özgü Pergeller, Şablonlar ve Özellikleri\n1.6. Teknik Resimde Kullanılan Resim Kâğıtları – 1.6.1. Teknik Resme Özgü Resim Kâğıtlarının Temel Özellikleri",
           "steps": "Teknik resmin tarihsel gelişimine yönelik pano hazırlamak. Teknik resimde var olan standartların listesini yapmak. Teknik resimde kullanılan kalemler, silgiler ve bunların kullanıldığı yerlerin listesini / tablosunu yapmak. Teknik resimde kullanılan cetvel ve gönyelerin listesini yapmak. Teknik resimde kullanılan pergel ve şablon listelerini yapmak. Kâğıt çeşitlerinin dosyalama uygulamalarını yapmak.",
           "skills": "SDB3.1, SDB3.3",
           "values": "D3.2, D17.2",
@@ -98,7 +98,7 @@
           "theme": "Geometrik Çizimler",
           "hours": "10",
           "D": "Geometrik çizimler Yapabilme\nGeometrik çizimler Yapabilme",
-          "E": "Serbest Elle ve Çizim Takımlarıyla Çizgi Çalışmaları\nTeknik Resim Kurallarına Uygun Geometrik Şekiller Çizme",
+          "E": "2.2. Çizgi Çalışmaları – 2.2.1. Serbest Elle ve Çizim Takımlarıyla Çizgi Çalışmaları\n2.3. Geometrik Şekiller – 2.3.1. Teknik Resim Kurallarına Uygun Geometrik Şekiller Çizme",
           "steps": "Eğik ve dik standart yazı ile alfabe uygulaması yapmak. Eğik ve dik standart yazı ile çeşitli metin uygulamaları yapmak . Serbest elle çizgi çizme uygulaması yapmak. Teknik resim çizim araçları ile çeşitli çizgiler çizmek. Paralel ve dik doğruların çizimini yapmak. Doğru parçalarının bölünmesine ilişkin uygulamalar yapmak. Daire içine çokgen çizmek. Teğet çizim uygulamaları yapmak.",
           "skills": "SDB3.3",
           "values": "D3.1",
@@ -109,7 +109,7 @@
           "theme": "Görünüş Çıkarma ve Kesit Görünüşler",
           "hours": "30",
           "D": "Görünüş çıkarma ve kesit işlemini yapabilme\nGörünüş çıkarma ve kesit işlemini yapabilme\nGörünüş çıkarma ve kesit işlemini yapabilme\nGörünüş çıkarma ve kesit işlemini yapabilme\nGörünüş çıkarma ve kesit işlemini yapabilme\nGörünüş çıkarma ve kesit işlemini yapabilme\nGörünüş çıkarma ve kesit işlemini yapabilme",
-          "E": "Görünüş Çıkarma – İzdüşümler\nGörünüş Çıkarma – Temel İzdüşüm Düzlemleri\nGörünüş Çıkarma – Cisimlerin İzdüşümleri\nGörünüşler\nKesit Düzlemi\nKesit Alma Kuralları\nKesit Alındığı Hâlde Taranmayan Parçalar",
+          "E": "3.1. Görünüş Çıkarma – 3.1.1. İzdüşümler\n3.1. Görünüş Çıkarma – 3.1.2. Temel İzdüşüm Düzlemleri\n3.1. Görünüş Çıkarma – 3.1.3. Cisimlerin İzdüşümleri\n3.1. Görünüş Çıkarma – 3.1.5. Görünüşler\n3.2. Kesit Görünüşler – 3.2.1. Kesit Düzlemi\n3.2. Kesit Görünüşler – 3.2.2. Kesit Alma Kuralları\n3.2. Kesit Görünüşler – 3.2.3. Kesit Alındığı Hâlde Taranmayan Parçalar",
           "steps": "Noktanın izdüşümünü çizmek. Doğrunun izdüşümünü çizmek. Düzlemlerin izdüşümünü çizmek. Cisimlerin izdüşümünü çizmek. Serbest el Teknik resim çizim araçları kullanarak üç görünüş çizmek. Teknik resim çizim araçları kullanarak tek görünüşün yeterli olduğu çizim uygulaması yapmak. Teknik resim çizim araçları kullanarak iki veya daha fazla görünüş çizmek. Yardımcı, detay ve özel görünüş uygulamaları yapmak. Serbest el ve çizim takımlarıyla parçanın özelliğine uygun türde kesit alma uygulamaları yapmak.",
           "skills": "SDB3.3",
           "values": "D3.1",
@@ -120,7 +120,7 @@
           "theme": "Ölçülendirme, Yüzey İşlemleri ve Tolerans",
           "hours": "14",
           "D": "Ölçülendirme, Yüzey ve Tolerans İşlemlerini Yapabilme\nÖlçülendirme, Yüzey ve Tolerans İşlemlerini Yapabilme\nÖlçülendirme, Yüzey ve Tolerans İşlemlerini Yapabilme\nÖlçülendirme, Yüzey ve Tolerans İşlemlerini Yapabilme\nÖlçülendirme, Yüzey ve Tolerans İşlemlerini Yapabilme\nÖlçülendirme, Yüzey ve Tolerans İşlemlerini Yapabilme\nÖlçülendirme, Yüzey ve Tolerans İşlemlerini Yapabilme\nÖlçülendirme, Yüzey ve Tolerans İşlemlerini Yapabilme\nÖlçülendirme, Yüzey ve Tolerans İşlemlerini Yapabilme\nÖlçülendirme, Yüzey ve Tolerans İşlemlerini Yapabilme\nÖlçülendirme, Yüzey ve Tolerans İşlemlerini Yapabilme\nÖlçülendirme, Yüzey ve Tolerans İşlemlerini Yapabilme",
-          "E": "Teknik Resim Kurallarına Uygun Ölçülendirme\nYüzey İşleme Sembollerinin Yapısı ve Çeşitleri\nBoyut Toleransları\nToleranslar – İSO Alıştırmaları\nŞekil ve Konum Toleransları\nİmalatta Kroki Çiziminin Önemi\nKroki Çiziminde İşlem Sırası\nPerspektif Çeşitleri\nParalel Perspektif\nMerkezî Perspektif\nİmalat Resminde Bulunması Gereken Özellikler\nTeknik Resim Kurallarına Uygun Ölçülendirme 217 adını gösterir",
+          "E": "4.1. Ölçülendirme – 4.1.1. Teknik Resim Kurallarına Uygun Ölçülendirme\n4.2. Yüzey İşlemleri – 4.2.1. Yüzey İşleme Sembollerinin Yapısı ve Çeşitleri\n4.3. Toleranslar – 4.3.1. Boyut Toleransları\n4.3. Toleranslar – 4.3.2. İSO Alıştırmaları\n4.3. Toleranslar – 4.3.3. Şekil ve Konum Toleransları\n5.1. Kroki Çizimi – 5.1.1. İmalatta Kroki Çiziminin Önemi\n5.1. Kroki Çizimi – 5.1.2. Kroki Çiziminde İşlem Sırası\n5.2. Perspektif Çizimi – 5.2.1. Perspektif Çeşitleri\n5.2. Perspektif Çizimi – 5.2.2. Paralel Perspektif\n5.2. Perspektif Çizimi – 5.2.3. Merkezî Perspektif\n5.3. İmalat Resmi Çizimi – 5.3.1. İmalat Resminde Bulunması Gereken Özellikler\n4.1. ÖLÇÜLENDİRME 217 Öğrenme biriminin – 4.1.1. Teknik Resim Kurallarına Uygun Ölçülendirme 217 adını gösterir",
           "steps": "Teknik resim kurallarına göre çizilen iş parçasının ölçülendirme uygulamalarını yapmak. Teknik resim kurallarına göre çizilen iş parçası resmi üzerine uygun yüzey işleme işaretleri çizmek.",
           "skills": "SDB3.3",
           "values": "D12.1",
@@ -155,7 +155,7 @@
           "theme": "Metal Teknolojileri Atölyesi ve Özellikleri",
           "hours": "18",
           "D": "Metal Teknolojileri atölyesinin özelliklerini listeleyerek temizlik ve bakımını yapabilme\nMetal Teknolojileri atölyesinin özelliklerini listeleyerek temizlik ve bakımını yapabilme\nMetal Teknolojileri atölyesinin özelliklerini listeleyerek temizlik ve bakımını yapabilme\nMetal Teknolojileri atölyesinin özelliklerini listeleyerek temizlik ve bakımını yapabilme\nMetal Teknolojileri atölyesinin özelliklerini listeleyerek temizlik ve bakımını yapabilme\nMetal Teknolojileri atölyesinin özelliklerini listeleyerek temizlik ve bakımını yapabilme\nMetal Teknolojileri atölyesinin özelliklerini listeleyerek temizlik ve bakımını yapabilme\nMetal Teknolojileri atölyesinin özelliklerini listeleyerek temizlik ve bakımını yapabilme\nMetal Teknolojileri atölyesinin özelliklerini listeleyerek temizlik ve bakımını yapabilme\nMetal Teknolojileri atölyesinin özelliklerini listeleyerek temizlik ve bakımını yapabilme\nMetal Teknolojileri atölyesinin özelliklerini listeleyerek temizlik ve bakımını yapabilme\nMetal Teknolojileri atölyesinin özelliklerini listeleyerek temizlik ve bakımını yapabilme",
-          "E": "Metal Teknolojileri Atölyesinde Karşılaşılacak İş Sağlığı ve Güvenliği Riskleri\nEmniyetli Çalışma Kuralları\nİş Sağlığı ve Güvenliği Kurallarıyla İlgili Levhalar\nOlası Risklere Karşı Acil Durum Tedbirleri\nMetal Teknolojileri Atölyesinde Kullanılan Kişisel Koruyucu Donanımlar\nEndüstriyel Kaynak Atölyesinde Kullanılan Makine ve Araç Gereç\nMetal Form Verme Atölyesinde Kullanılan Makine ve Araç Gereç\nEndüstriyel Kaynak Atölyesinde Kullanılan El Aletleri\nMetale Form Verme Atölyesinde Kullanılan El Aletleri\nElektrikli El Aletleri\nTemizlik ve Bakım Malzemeleri\nTemizlik ve Bakım Uygulamaları",
+          "E": "1.1. İş Sağlığı ve Güvenliği Kuralları – 1.1.1. Metal Teknolojileri Atölyesinde Karşılaşılacak İş Sağlığı ve Güvenliği Riskleri\n1.1. İş Sağlığı ve Güvenliği Kuralları – 1.1.2. Emniyetli Çalışma Kuralları\n1.1. İş Sağlığı ve Güvenliği Kuralları – 1.1.3. İş Sağlığı ve Güvenliği Kurallarıyla İlgili Levhalar\n1.1. İş Sağlığı ve Güvenliği Kuralları – 1.1.4. Olası Risklere Karşı Acil Durum Tedbirleri\n1.1. İş Sağlığı ve Güvenliği Kuralları – 1.1.5. Metal Teknolojileri Atölyesinde Kullanılan Kişisel Koruyucu Donanımlar\n1.2. Atölyede Kullanılan Makine ve Araç Gereç – 1.2.1. Endüstriyel Kaynak Atölyesinde Kullanılan Makine ve Araç Gereç\n1.2. Atölyede Kullanılan Makine ve Araç Gereç – 1.2.2. Metal Form Verme Atölyesinde Kullanılan Makine ve Araç Gereç\n1.3. Metal Atölyesinde Kullanılan El Aletleri – 1.3.1. Endüstriyel Kaynak Atölyesinde Kullanılan El Aletleri\n1.3. Metal Atölyesinde Kullanılan El Aletleri – 1.3.2. Metale Form Verme Atölyesinde Kullanılan El Aletleri\n1.3. Metal Atölyesinde Kullanılan El Aletleri – 1.3.3. Elektrikli El Aletleri\n1.4. Atölyede Temizlik, Bakım ve Düzen – 1.4.1. Temizlik ve Bakım Malzemeleri\n1.4. Atölyede Temizlik, Bakım ve Düzen – 1.4.2. Temizlik ve Bakım Uygulamaları",
           "steps": "İş Sağlığı ve Güvenliği kurallarını uygulamak Endüstriyel Metal Teknolojileri alanı atölyelerinin kısımlarında kullanılan makine araç gereçleri sıralamak Metal teknolojisinde kullanılan el aletlerini gruplandırmak Atölyede temizlik ve düzeni ile ilgili işlemleri yapmak",
           "skills": "SDB2.1",
           "values": "D3.2, D17.2, D18.3, D19.3, D7.2",
@@ -166,70 +166,70 @@
           "theme": "Ölçme ve Kontrol",
           "hours": "24",
           "D": "Ölçme ve kontrol yapabilme\nÖlçme ve kontrol yapabilme\nÖlçme ve kontrol yapabilme\nÖlçme ve kontrol yapabilme\nÖlçme ve kontrol yapabilme\nÖlçme ve kontrol yapabilme\nÖlçme ve kontrol yapabilme\nÖlçme ve kontrol yapabilme\nÖlçme ve kontrol yapabilme\nÖlçme ve kontrol yapabilme\nÖlçme ve kontrol yapabilme\nÖlçme ve kontrol yapabilme",
-          "E": "Ölçü Sistemleri\nÖlçme Birimleri\nÖlçü Aletleri\nÖlçü Aletinin Seçimi / Kalibrasyon İşlemi\nKalibrasyon Etiketi\nUzunluk Ölçme\nÇap Ölçme\nDerinlik Ölçme / Açı Ölçme\nYüzey Kusurları\nYüzey Düzgünlüğünün Kontrolü\nTolerans Kavramı\nTolerans Sembolleri / Toleranslı Ölçme İşlemleri",
+          "E": "2.1. Ölçü Sistemleri ve Ölçme Birimleri – 2.1.1. Ölçü Sistemleri\n2.1. Ölçü Sistemleri ve Ölçme Birimleri – 2.1.2. Ölçme Birimleri\n2.2. Ölçü Aleti Seçimi – 2.2.1. Ölçü Aletleri\n2.2.2. Ölçü Aletinin Seçimi / 2.3.1. Kalibrasyon İşlemi\n2.3. Ölçü Aletlerinin Kalibrasyonu – 2.3.2. Kalibrasyon Etiketi\n2.4. Uzunluk ve Açı Değerini Ölçme – 2.4.1. Uzunluk Ölçme\n2.4. Uzunluk ve Açı Değerini Ölçme – 2.4.2. Çap Ölçme\n2.4. Uzunluk ve Açı Değerini Ölçme – 2.4.3. Derinlik Ölçme / 2.4.4. Açı Ölçme\n2.5. Yüzey Düzgünlüğünü Kontrol Etme – 2.5.1. Yüzey Kusurları\n2.5. Yüzey Düzgünlüğünü Kontrol Etme – 2.5.2. Yüzey Düzgünlüğünün Kontrolü\n2.5. Yüzey Düzgünlüğünü Kontrol Etme – 2.6.1. Tolerans Kavramı\n2.5. Yüzey Düzgünlüğünü Kontrol Etme – 2.6.2. Tolerans Sembolleri / 2.6.3. Toleranslı Ölçme İşlemleri",
           "weights": "1,1,3,3,1,1,1,1,1,2,2,2"
         },
         {
           "theme": "Markalama",
           "hours": "12",
           "D": "Markalama yapabilme\nMarkalama yapabilme\nMarkalama yapabilme\nMarkalama yapabilme\nMarkalama yapabilme",
-          "E": "Markalama İşlemi ve İşlem Sırası\nMarkalama Takım ve Araçları\nMarkalama İşlemi Yüzey Temizleme Yöntemleri\nMarkalama Yüzey Boyama Maddeleri\nMalzeme Yüzeyine Markalama Boyasını Uygulama",
+          "E": "3.1. Metal Yüzeyi Markalama İşlemi için Hazırlama – 3.1.1. Markalama İşlemi ve İşlem Sırası\n3.1. Metal Yüzeyi Markalama İşlemi için Hazırlama – 3.1.2. Markalama Takım ve Araçları\n3.1. Metal Yüzeyi Markalama İşlemi için Hazırlama – 3.1.3. Markalama İşlemi Yüzey Temizleme Yöntemleri\n3.2. Markalama Boyası ile Boyama – 3.2.1. Markalama Yüzey Boyama Maddeleri\n3.2. Markalama Boyası ile Boyama – 3.2.2. Malzeme Yüzeyine Markalama Boyasını Uygulama",
           "weights": "2,4,4,4,4"
         },
         {
           "theme": "Doğrultma ve Düzeltme",
           "hours": "18",
           "D": "Doğrultma ve düzeltme yapabilme\nDoğrultma ve düzeltme yapabilme\nDoğrultma ve düzeltme yapabilme\nDoğrultma ve düzeltme yapabilme\nDoğrultma ve düzeltme yapabilme\nDoğrultma ve düzeltme yapabilme\nDoğrultma ve düzeltme yapabilme\nDoğrultma ve düzeltme yapabilme\nDoğrultma ve düzeltme yapabilme\nDoğrultma ve düzeltme yapabilme\nDoğrultma ve düzeltme yapabilme\nDoğrultma ve düzeltme yapabilme",
-          "E": "Doğrultmada Kullanılan Araç Gereç\nProfillerin Doğrultulmasında Kullanılan Takımlar\nProfillerdeki Biçim Bozukluğunun Şekline Göre Doğrultma İşlemi\nDolu Formdaki Malzemelerin Çeşitleri\nDolu Formdaki Malzemelerin Doğrultulmasında Kullanılan Takımlar\nDolu Formdaki Malzemeleri Biçim Bozukluğunun Şekline Göre Doğrultma\nİnce Sac Malzemelerin Çeşitleri / Sac Malzemelerin Özellikleri\nSac Malzemeleri Doğrultmada Kullanılan Takımlar\nSac Malzemelerdeki Biçim Bozukluğunun Şekline Göre Doğrultma İşlemini Yapma\nLevha Malzemelerin Çeşitleri / Levha Malzemelerin Özellikleri\nLevha Malzemeleri Doğrultmada Kullanılan Takımlar\nLevha Malzemelerdeki Biçim Bozukluğunun Şekline Göre Doğrultma İşlemini Yapma",
+          "E": "4.1. Boru Formundaki Malzemeleri Doğrultma – 4.1.1. Doğrultmada Kullanılan Araç Gereç\n4.1. Boru Formundaki Malzemeleri Doğrultma – 4.1.2. Profillerin Doğrultulmasında Kullanılan Takımlar\n4.1. Boru Formundaki Malzemeleri Doğrultma – 4.1.4. Profillerdeki Biçim Bozukluğunun Şekline Göre Doğrultma İşlemi / 4.1.5. Profilin Düzgünlüğünün Kontrolü\n4.2. Dolu Formdaki Malzemeleri Doğrultma – 4.2.1. Dolu Formdaki Malzemelerin Çeşitleri / 4.2.2. Dolu Formdaki Malzemelerin Özellikleri\n4.2. Dolu Formdaki Malzemeleri Doğrultma – 4.2.3. Dolu Formdaki Malzemelerin Doğrultulmasında Kullanılan Takımlar\n4.2. Dolu Formdaki Malzemeleri Doğrultma – 4.2.5. Dolu Formdaki Malzemeleri Biçim Bozukluğunun Şekline Göre Doğrultma\n4.3. İnce Sac Malzemeleri Doğrultma – 4.3.1. İnce Sac Malzemelerin Çeşitleri / 4.3.2. Sac Malzemelerin Özellikleri\n4.3. İnce Sac Malzemeleri Doğrultma – 4.3.3. Sac Malzemeleri Doğrultmada Kullanılan Takımlar / 4.3.4. Sac Malzemeleri Doğrultmada Dikkat Edilecek Hususlar\n4.3. İnce Sac Malzemeleri Doğrultma – 4.3.5. Sac Malzemelerdeki Biçim Bozukluğunun Şekline Göre Doğrultma İşlemini Yapma\n4.4. Levha Formundaki Malzemeleri Doğrultma – 4.4.1. Levha Malzemelerin Çeşitleri / 4.4.2. Levha Malzemelerin Özellikleri\n4.4. Levha Formundaki Malzemeleri Doğrultma – 4.4.3. Levha Malzemeleri Doğrultmada Kullanılan Takımlar\n4.4. Levha Formundaki Malzemeleri Doğrultma – 4.4.5. Levha Malzemelerdeki Biçim Bozukluğunun Şekline Göre Doğrultma İşlemini Yapma",
           "weights": "2,1,3,3,1,6,1,1,3,3,1,1"
         },
         {
           "theme": "El ile Kesme",
           "hours": "18",
           "D": "El ile kesme yapabilme\nEl ile kesme yapabilme\nEl ile kesme yapabilme\nEl ile kesme yapabilme\nEl ile kesme yapabilme\nEl ile kesme yapabilme\nEl ile kesme yapabilme\nEl ile kesme yapabilme\nEl ile kesme yapabilme\nEl ile kesme yapabilme\nEl ile kesme yapabilme\nEl ile kesme yapabilme",
-          "E": "El Testeresiyle Kesme – Kesmenin Amacı ve Önemi\nEl Testeresiyle Kesme – Kesme Yöntemleri\nEl Testeresi Yardımıyla Talaşlı Kesmede Dikkat Edilecek Hususlar\nEl Testeresi Yardımıyla Talaşlı Kesme Yapılacak Malzemeye Uygun Kesme\nEl Keskisiyle Malzemeyi Ölçüsünde Kesme\nEl Keskisiyle Talaşlı Kesilen Malzemenin Ölçü Kontrolü\nEl Makasıyla Talaşsız Kesmede Dikkat Edilecek Hususlar\nEl Makasıyla Talaşsız Kesme Yapılacak Malzemeye Uygun Kesme İşlemi\nEl Makasıyla Talaşsız Kesilen Malzemenin Ölçüsünü Kontrol Etme\nKollu Makasla Talaşsız Kesme\nKollu Makas Yardımıyla Talaşsız Kesmede Dikkat Edilecek Hususlar\nKollu Makas Yardımıyla Talaşsız Kesme Yapılacak Malzemeye Uygun Kesme İşlemi",
+          "E": "6.1. El Testeresiyle Kesme – 6.1.1. Kesmenin Amacı ve Önemi\n6.1. El Testeresiyle Kesme – 6.1.2. Kesme Yöntemleri\n6.1. El Testeresiyle Kesme – 6.1.3. El Testeresi Yardımıyla Talaşlı Kesmede Dikkat Edilecek Hususlar\n6.1. El Testeresiyle Kesme – 6.1.4. El Testeresi Yardımıyla Talaşlı Kesme Yapılacak Malzemeye Uygun Kesme\n6.2. El Keskisiyle Kesme – 6.2.1. El Keskisiyle Malzemeyi Ölçüsünde Kesme\n6.2.2. El Keskisiyle Talaşlı Kesilen Malzemenin Ölçü Kontrolü / 6.3.1. El (Sac) Makasıyla Talaşsız Kesmede Kullanılan Makaslar\n6.3. El Makasıyla Kesme – 6.3.2. El Makasıyla Talaşsız Kesmede Dikkat Edilecek Hususlar\n6.3. El Makasıyla Kesme – 6.3.3. El Makasıyla Talaşsız Kesme Yapılacak Malzemeye Uygun Kesme İşlemi\n6.3. El Makasıyla Kesme – 6.3.4. El Makasıyla Talaşsız Kesilen Malzemenin Ölçüsünü Kontrol Etme\n6.4. Kollu Makasla Kesme – 6.4.1. Kollu Makasla Talaşsız Kesme\n6.4. Kollu Makasla Kesme – 6.4.2. Kollu Makas Yardımıyla Talaşsız Kesmede Dikkat Edilecek Hususlar\n6.4. Kollu Makasla Kesme – 6.4.3. Kollu Makas Yardımıyla Talaşsız Kesme Yapılacak Malzemeye Uygun Kesme İşlemi",
           "weights": "1,1,1,8,8,4,4,1,7,1,1,1"
         },
         {
           "theme": "Eğeleme",
           "hours": "18",
           "D": "Eğeleme yapabilme\nEğeleme yapabilme\nEğeleme yapabilme\nEğeleme yapabilme\nEğeleme yapabilme\nEğeleme yapabilme\nEğeleme yapabilme\nEğeleme yapabilme\nEğeleme yapabilme\nEğeleme yapabilme\nEğeleme yapabilme\nEğeleme yapabilme",
-          "E": "Eğelemenin Amacı ve Önemi\nEğeyle Mengenede Çalışma Kuralları\nParçaların Mengeneye Bağlanma Şekilleri\nEğenin Tutuluşu ve Duruşla İlgili Kurallar\nDüz Yüzey Oluşturmada Dikkat Edilecek Hususlar\nDüz Yüzey Elde Edilecek Malzemeye Uygun Eğe Seçme\nDüz Yüzeyin Ölçü Kontrolünü Yapma\nSilindirik Yüzey Çeşitleri\nSilindirik Parçalarda Pah Oluşturma\nSilindirik Yüzey Çeşitleri Oluşturmada Dikkat Edilecek Hususlar\nSilindirik Yüzey Elde Edilecek Malzemeye Uygun Eğe Seçimi\nSilindirik Yüzey Elde Edilecek Malzemeye Eğeleme Yapma",
+          "E": "5.1. Eğe Çeşitleri – 5.1.1. Eğelemenin Amacı ve Önemi\n5.2. Metal Parçalarda Eğeyle Düz Yüzeyler Elde Etme – 5.2.1. Eğeyle Mengenede Çalışma Kuralları\n5.2. Metal Parçalarda Eğeyle Düz Yüzeyler Elde Etme – 5.2.2. Parçaların Mengeneye Bağlanma Şekilleri\n5.2. Metal Parçalarda Eğeyle Düz Yüzeyler Elde Etme – 5.2.3. Eğenin Tutuluşu ve Duruşla İlgili Kurallar\n5.2. Metal Parçalarda Eğeyle Düz Yüzeyler Elde Etme – 5.2.4. Düz Yüzey Oluşturmada Dikkat Edilecek Hususlar\n5.2. Metal Parçalarda Eğeyle Düz Yüzeyler Elde Etme – 5.2.5. Düz Yüzey Elde Edilecek Malzemeye Uygun Eğe Seçme\n5.2. Metal Parçalarda Eğeyle Düz Yüzeyler Elde Etme – 5.2.7. Düz Yüzeyin Ölçü Kontrolünü Yapma\n5.3. Metal Parçalarda Eğeyle Silindirik Yüzeyler Elde Etme – 5.3.1. Silindirik Yüzey Çeşitleri\n5.3. Metal Parçalarda Eğeyle Silindirik Yüzeyler Elde Etme – 5.3.2. Silindirik Parçalarda Pah Oluşturma\n5.3. Metal Parçalarda Eğeyle Silindirik Yüzeyler Elde Etme – 5.3.3. Silindirik Yüzey Çeşitleri Oluşturmada Dikkat Edilecek Hususlar\n5.3. Metal Parçalarda Eğeyle Silindirik Yüzeyler Elde Etme – 5.3.4. Silindirik Yüzey Elde Edilecek Malzemeye Uygun Eğe Seçimi\n5.3. Metal Parçalarda Eğeyle Silindirik Yüzeyler Elde Etme – 5.3.5. Silindirik Yüzey Elde Edilecek Malzemeye Eğeleme Yapma",
           "weights": "5,5,1,1,1,2,4,4,1,1,3,3"
         },
         {
           "theme": "Bükme",
           "hours": "18",
           "D": "Bükme yapabilme\nBükme yapabilme\nBükme yapabilme\nBükme yapabilme\nBükme yapabilme\nBükme yapabilme\nBükme yapabilme\nBükme yapabilme\nBükme yapabilme",
-          "E": "Büküm Açınım Boyu Hesaplama – Nötr Eksen Hesaplamasını Yapma\nBüküm Açınım Boyu Hesaplama – Açınım Boyunu Hesaplama\nEl Aletleriyle Bükme İşlemi\nEl Aletleri Kullanarak Bükme İşlemi Yapma\nEl Aletleriyle Bükme – Bükme İşlemi Sonunda Ölçme Kontrol\nSilindir Boru Bükmenin Çalışma Prensipleri\nSilindir Boru Bükme Makinesiyle Bükme İşlemi Yapma\nCaka Kenet Makinesine Ait Çalışma Prensipleri\nCaka Makinesiyle Bükme İşlemi Yapma",
+          "E": "7.1. Büküm Açınım Boyu Hesaplama – 7.1.1. Nötr Eksen Hesaplamasını Yapma\n7.1. Büküm Açınım Boyu Hesaplama – 7.1.2. Açınım Boyunu Hesaplama\n7.2. El Aletleriyle Bükme – 7.2.1. El Aletleriyle Bükme İşlemi\n7.2. El Aletleriyle Bükme – 7.2.2. El Aletleri Kullanarak Bükme İşlemi Yapma\n7.2. El Aletleriyle Bükme – 7.2.3. Bükme İşlemi Sonunda Ölçme Kontrol\n7.3. Levha Formundaki Malzemeleri Silindirle Bükme – 7.3.1. Silindir Boru Bükmenin Çalışma Prensipleri\n7.3. Levha Formundaki Malzemeleri Silindirle Bükme – 7.3.2. Silindir Boru Bükme Makinesiyle Bükme İşlemi Yapma\n7.4. Levha Formdaki Malzemeleri Cakayla Bükme – 7.4.1. Caka Kenet Makinesine Ait Çalışma Prensipleri\n7.4. Levha Formdaki Malzemeleri Cakayla Bükme – 7.4.2. Caka Makinesiyle Bükme İşlemi Yapma",
           "weights": "1,3,1,1,6,6,4,1,1"
         },
         {
           "theme": "Delme-Havşa Açma İşlemleri",
           "hours": "24",
           "D": "Delme-havşa açma işlemlerini yapabilme\nDelme-havşa açma işlemlerini yapabilme\nDelme-havşa açma işlemlerini yapabilme\nDelme-havşa açma işlemlerini yapabilme\nDelme-havşa açma işlemlerini yapabilme\nDelme-havşa açma işlemlerini yapabilme\nDelme-havşa açma işlemlerini yapabilme\nDelme-havşa açma işlemlerini yapabilme\nDelme-havşa açma işlemlerini yapabilme\nDelme-havşa açma işlemlerini yapabilme\nDelme-havşa açma işlemlerini yapabilme\nDelme-havşa açma işlemlerini yapabilme",
-          "E": "Delmenin Amacı ve Önemi\nDelme Yöntemleri / Matkapla Delmede Kullanılan Makineler\nMatkap Makinesi Parçalarının Görevleri / Matkap Ucu Çeşitleri\nMatkap Çapına ve Malzeme Cinsine Göre Devir Sayısı Hesabı\nMalzeme Cinsine Göre Matkap Ucu Kesme Açıları\nBileme Makinesiyle Matkap Ucuna Bileme İşlemi Yapma\nDelinecek Malzeme ve Matkap Makinesini Delme İşlemi İçin Hazırlama\nMatkap Makinelerinde Delme – Uygun Delme Hızı Ayarı Yapma / Soğutma Sıvısı Hazırlama\nMatkapla Delme İşlemi Sırasında Dikkat Edilecek Hususlar\nDelme İşlemi Sonunda Malzemenin Ölçü Kontrolünü Yapma\nMatkaplarda Havşa Açma – Havşa Uçları ve Açıları\nMatkaplarda Havşa Açma – Matkap Makinesi Yardımıyla Deliklere Havşa Açma İşlemi Yapma",
+          "E": "8.1. Matkap Makineleri ve Matkap Uçlarının Özellikleri – 8.1.1. Delmenin Amacı ve Önemi\n8.1. Matkap Makineleri ve Matkap Uçlarının Özellikleri – 8.1.2. Delme Yöntemleri / 8.1.3. Matkapla Delmede Kullanılan Makineler\n8.1. Matkap Makineleri ve Matkap Uçlarının Özellikleri – 8.1.4. Matkap Makinesi Parçalarının Görevleri / 8.1.5. Matkap Ucu Çeşitleri\n8.1.6. Matkap Çapına ve Malzeme Cinsine Göre Devir Sayısı Hesabı / 8.2.1. Matkap Ucu Bilemenin Amacı ve Önemi\n8.2. Kırılmış veya Körelmiş Matkap Uçlarını Bileme – 8.2.2. Malzeme Cinsine Göre Matkap Ucu Kesme Açıları\n8.2. Kırılmış veya Körelmiş Matkap Uçlarını Bileme – 8.2.4. Bileme Makinesiyle Matkap Ucuna Bileme İşlemi Yapma / 8.2.5. Matkap Uç Açılarını Kontrol Etme\n8.3. Matkap Makinelerinde Delme – 8.3.1. Delinecek Malzeme ve Matkap Makinesini Delme İşlemi İçin Hazırlama\n8.3. Matkap Makinelerinde Delme – 8.3.2. Uygun Delme Hızı Ayarı Yapma / 8.3.3. Soğutma Sıvısı Hazırlama\n8.3. Matkap Makinelerinde Delme – 8.3.4. Matkapla Delme İşlemi Sırasında Dikkat Edilecek Hususlar / 8.3.5. Matkapla Tekniğine Uygun Delme İşlemi Yapma\n8.3.6. Delme İşlemi Sonunda Malzemenin Ölçü Kontrolünü Yapma / 8.4.1. Havşa Açmanın Amacı ve Önemi\n8.4. Matkaplarda Havşa Açma – 8.4.2. Havşa Uçları ve Açıları / 8.4.3. Matkapla Havşa Açma İşlemi Sırasında Dikkat Edilecek Hususlar\n8.4. Matkaplarda Havşa Açma – 8.4.4. Matkap Makinesi Yardımıyla Deliklere Havşa Açma İşlemi Yapma / 8.4.5. Havşa Açma İşlemi Sonrasında Oluşan Havşa Ölçülerini",
           "weights": "2,4,3,2,1,3,3,3,2,7,2,2"
         },
         {
           "theme": "Diş Açma",
           "hours": "18",
           "D": "Diş Açabilme\nDiş Açabilme\nDiş Açabilme\nDiş Açabilme\nDiş Açabilme\nDiş Açabilme\nDiş Açabilme\nDiş Açabilme\nDiş Açabilme\nDiş Açabilme\nDiş Açabilme",
-          "E": "Vida\nStandart Vida Çeşitleri\nKılavuzla Deliklere Diş Açma – Kılavuzun Görevi\nKılavuzla Deliklere Diş Açma – Kılavuz Çeşitleri\nKılavuzla Diş Açmada Dikkat Edilecek Hususlar\nKılavuzla Deliklere Diş Açma – Kılavuz Yardımıyla Deliklere Tekniğine Uygun Diş Açma\nPaftanın Görevi\nPafta Çeşitleri\nPaftayla Diş Açmada Dikkat Edilecek Hususlar\nDiş Açılacak Malzeme Çapına Uygun Pafta Seçimi\nPafta Yardımıyla Mil Malzemelere Tekniğine Uygun Diş Açma",
+          "E": "9.1. Vida ve Cıvata Sistemleri – 9.1.1. Vida\n9.1. Vida ve Cıvata Sistemleri – 9.1.2. Standart Vida Çeşitleri\n9.2. Kılavuzla Deliklere Diş Açma – 9.2.1. Kılavuzun Görevi\n9.2. Kılavuzla Deliklere Diş Açma – 9.2.2. Kılavuz Çeşitleri\n9.2. Kılavuzla Deliklere Diş Açma – 9.2.3. Kılavuzla Diş Açmada Dikkat Edilecek Hususlar\n9.2. Kılavuzla Deliklere Diş Açma – 9.2.4. Kılavuz Yardımıyla Deliklere Tekniğine Uygun Diş Açma\n9.3. Mil Üzerine Paftayla Diş Açma – 9.3.1. Paftanın Görevi\n9.3. Mil Üzerine Paftayla Diş Açma – 9.3.2. Pafta Çeşitleri\n9.3. Mil Üzerine Paftayla Diş Açma – 9.3.3. Paftayla Diş Açmada Dikkat Edilecek Hususlar\n9.3. Mil Üzerine Paftayla Diş Açma – 9.3.4. Diş Açılacak Malzeme Çapına Uygun Pafta Seçimi\n9.3. Mil Üzerine Paftayla Diş Açma – 9.3.5. Pafta Yardımıyla Mil Malzemelere Tekniğine Uygun Diş Açma",
           "weights": "1,2,2,2,1,10,10,10,1,1,1"
         },
         {
           "theme": "Perçinli Birleştirme",
           "hours": "18",
           "D": "Perçinli birleştirme yapabilme\nPerçinli birleştirme yapabilme\nPerçinli birleştirme yapabilme\nPerçinli birleştirme yapabilme\nPerçinli birleştirme yapabilme\nPerçinli birleştirme yapabilme\nPerçinli birleştirme yapabilme\nPerçinli birleştirme yapabilme\nPerçinli birleştirme yapabilme\nPerçinli birleştirme yapabilme\nPerçinli birleştirme yapabilme\nPerçinli birleştirme yapabilme",
-          "E": "Birleştirme Çeşitleri\nPerçinin Görevi\nPerçin Çeşitleri ve Sınıflandırılması\nPerçinleme Takımları\nPerçinleme Boyu Hesabı\nPerçin Deliği Oluşturma / Perçinli Birleştirme Çeşitleri\nDöverek Perçin Başı Oluşturma\nPerçinlenecek Delik Merkezlerine Markalama Yapma\nPerçinlenecek Yüzeye Perçin Kalınlığına Göre Matkap veya Zımbayla Delik Açma\nPerçin Boyunun Hesaplanması\nPerçinli Birleştirmede Meydana Gelen Hatalar\nÇekiç Yardımıyla Kapama Yaptırılarak Perçin Başı Oluşturma",
+          "E": "10.1. Perçin Çeşitleri ve Uygulama Yöntemleri – 10.1.1. Birleştirme Çeşitleri\n10.1. Perçin Çeşitleri ve Uygulama Yöntemleri – 10.1.2. Perçinin Görevi\n10.1. Perçin Çeşitleri ve Uygulama Yöntemleri – 10.1.3. Perçin Çeşitleri ve Sınıflandırılması\n10.1. Perçin Çeşitleri ve Uygulama Yöntemleri – 10.1.4. Perçinleme Takımları\n10.1. Perçin Çeşitleri ve Uygulama Yöntemleri – 10.1.5. Perçinleme Boyu Hesabı\n10.1.6. Perçin Deliği Oluşturma / 10.2.1. Perçinli Birleştirme Çeşitleri\n10.2. Parçaları Perçinli Birleştirmeye Hazırlama – 10.2.2. Döverek Perçin Başı Oluşturma\n10.2. Parçaları Perçinli Birleştirmeye Hazırlama – 10.2.3. Perçinlenecek Delik Merkezlerine Markalama Yapma\n10.2. Parçaları Perçinli Birleştirmeye Hazırlama – 10.2.4. Perçinlenecek Yüzeye Perçin Kalınlığına Göre Matkap veya Zımbayla Delik Açma\n10.2. Parçaları Perçinli Birleştirmeye Hazırlama – 10.2.5. Perçin Boyunun Hesaplanması\n10.2. Parçaları Perçinli Birleştirmeye Hazırlama – 10.2.6. Perçinli Birleştirmede Meydana Gelen Hatalar\n10.3. El ve Makineyle Perçinleme Yapma – 10.3.1. Çekiç Yardımıyla Kapama Yaptırılarak Perçin Başı Oluşturma / 10.3.2. Perçinleme Makineleriyle Perçinleme Yapma",
           "weights": "2,1,1,1,2,3,3,1,1,2,1,1"
         },
         {
           "theme": "MAG Kaynak Yöntemi ile Küt Alın Kaynağı (BW)",
           "hours": "30",
           "D": "MAG Kaynak Yöntemi ile Küt Alın Kaynağı (BW) yapabilme\nMAG Kaynak Yöntemi ile Küt Alın Kaynağı (BW) yapabilme\nMAG Kaynak Yöntemi ile Küt Alın Kaynağı (BW) yapabilme\nMAG Kaynak Yöntemi ile Küt Alın Kaynağı (BW) yapabilme\nMAG Kaynak Yöntemi ile Küt Alın Kaynağı (BW) yapabilme\nMAG Kaynak Yöntemi ile Küt Alın Kaynağı (BW) yapabilme\nMAG Kaynak Yöntemi ile Küt Alın Kaynağı (BW) yapabilme\nMAG Kaynak Yöntemi ile Küt Alın Kaynağı (BW) yapabilme\nMAG Kaynak Yöntemi ile Küt Alın Kaynağı (BW) yapabilme\nMAG Kaynak Yöntemi ile Küt Alın Kaynağı (BW) yapabilme\nMAG Kaynak Yöntemi ile Küt Alın Kaynağı (BW) yapabilme",
-          "E": "Ergitme Kaynak Yöntemi\nErgitme Kaynak Yöntemleri – MAG Kaynak Yöntemi\nMag Kaynak Ekipmanı – Ark Kaynak Akımına Ait Elektriksel Özellikler\nMag Kaynak Ekipmanı – İlave Tel (Elektrot) Özellikleri\nMag Kaynak Ekipmanı – Koruyucu Gazlara Ait Özellikler\nKaynak Simülasyonunda (PA) Pozisyonunda Düz Dikiş Çekme\nKaynak Simülasyonunda Düz (PA) Pozisyonda Alın Kaynağı\nMAG Kaynak Uygulamalarına Ait İş Sağlığı ve Güvenliği Önlemleri\nMAG Kaynak Donanımları Kaynağa Hazırlama\nMAG İle Düz (PA) Pozisyonda Alın Kaynağı\nMAG İle Yapılan Kaynağın Kontrolü",
+          "E": "11.1. Ergitme Kaynak Yöntemleri – 11.1.1. Ergitme Kaynak Yöntemi\n11.1. Ergitme Kaynak Yöntemleri – 11.1.2. MAG Kaynak Yöntemi\n11.2. Mag Kaynak Ekipmanı – 11.2.1. Ark Kaynak Akımına Ait Elektriksel Özellikler\n11.2. Mag Kaynak Ekipmanı – 11.2.2. İlave Tel (Elektrot) Özellikleri\n11.2. Mag Kaynak Ekipmanı – 11.2.3. Koruyucu Gazlara Ait Özellikler\n11.3. Kaynak Simülasyonunda (pa) Düz Dikiş Çekme – 11.3.1. Kaynak Simülasyonunda (PA) Pozisyonunda Düz Dikiş Çekme\n11.3. Kaynak Simülasyonunda (pa) Düz Dikiş Çekme – 11.3.2. Kaynak Simülasyonunda Düz (PA) Pozisyonda Alın Kaynağı\n11.4. Mag Kaynak Makinesini Kaynağa Hazırlama – 11.4.1. MAG Kaynak Uygulamalarına Ait İş Sağlığı ve Güvenliği Önlemleri\n11.4. Mag Kaynak Makinesini Kaynağa Hazırlama – 11.4.2. MAG Kaynak Donanımları Kaynağa Hazırlama\n11.5. Mag Kaynak Yöntemiyle Düz (pa) Pozisyonda Küt Alın Kaynak (bw) Uygulaması – 11.5.1. MAG İle Düz (PA) Pozisyonda Alın Kaynağı\n11.5. Mag Kaynak Yöntemiyle Düz (pa) Pozisyonda Küt Alın Kaynak (bw) Uygulaması – 11.5.2. MAG İle Yapılan Kaynağın Kontrolü",
           "weights": "2,1,1,1,2,6,3,3,4,1,1"
         }
       ],
@@ -250,40 +250,40 @@
         {
           "theme": "Taslak Modelleme",
           "hours": "20",
-          "E": "Taslak Ortamında Çalışma – Endüstride Kullanılan Katı Modelleme Programlarının\nTaslak Ortamının Tanıtılması\nTaslak Ortamında Kullanılan Komutlar\nTaslak Ortamında Çalışma – Çizim (Sketch) Komutları\nİlişki Ekleme\nGeometrik İlişkilendirmeler\nKısıtlama Hatalarını Giderme\nGeometrik İlişkileri Gösterme ve Silme\nTaslakta Ölçümlendirme Yapma – Ölçümlendirme Araç Çubuğunu Tanıtma\nTaslakta Ölçümlendirme Yapma – Ölçümlendirme Araç Çubuğundaki Simgelerin Görevleri\nTaslakta Ölçümlendirme Yapma – Hızlı Ölçümlendirme\nTaslakta Ölçümlendirme Yapma – Ölçümlendirme Hataları ve Çözümü / Ölçüyü Değiştirme",
+          "E": "1.1. Taslak Ortamında Çalışma – 1.1.1. Endüstride Kullanılan Katı Modelleme Programlarının\n1.1. Taslak Ortamında Çalışma – 1.1.2. Taslak Ortamının Tanıtılması\n1.1. Taslak Ortamında Çalışma – 1.1.3. Taslak Ortamında Kullanılan Komutlar\n1.1. Taslak Ortamında Çalışma – 1.1.4. Çizim (Sketch) Komutları\n1.2. Taslaklara Geometrik Kısıtlamaları Atama – 1.2.1. İlişki Ekleme\n1.2. Taslaklara Geometrik Kısıtlamaları Atama – 1.2.2. Geometrik İlişkilendirmeler\n1.2. Taslaklara Geometrik Kısıtlamaları Atama – 1.2.3. Kısıtlama Hatalarını Giderme\n1.2. Taslaklara Geometrik Kısıtlamaları Atama – 1.2.4. Geometrik İlişkileri Gösterme ve Silme\n1.3. Taslakta Ölçümlendirme Yapma – 1.3.1. Ölçümlendirme Araç Çubuğunu Tanıtma\n1.3. Taslakta Ölçümlendirme Yapma – 1.3.2. Ölçümlendirme Araç Çubuğundaki Simgelerin Görevleri\n1.3. Taslakta Ölçümlendirme Yapma – 1.3.3. Hızlı Ölçümlendirme\n1.3. Taslakta Ölçümlendirme Yapma – 1.3.4. Ölçümlendirme Hataları ve Çözümü / 1.3.5. Ölçüyü Değiştirme",
           "D": "Taslak ortamında çalışır.\nTaslak ortamında çalışır.\nTaslak ortamında çalışır.\nTaslak ortamında çalışır.\nTaslak ortamında çalışır.\nTaslaklara geometrik kısıtlamalarını atar.\nTaslaklara geometrik kısıtlamalarını atar.\nTaslaklara geometrik kısıtlamalarını atar.\nTaslaklara geometrik kısıtlamalarını atar.\nTaslaklara geometrik kısıtlamalarını atar.\nTaslak ortamında ölçülendirme yapar.\nTaslak ortamında ölçülendirme yapar."
         },
         {
           "theme": "Katı Oluşturma",
           "hours": "36",
-          "E": "Modelleri Oluşturma – Katı Oluşturma Komutları\nModelleri Oluşturma – Katıdan Boşluk Çıkarma\nModelleri Düzenlemek – Katıya Form Verme\nModelleri Düzenlemek – Katı Modelin Ölçümlendirilmesi\nReferans Elemanlarını Atama – Düzlemlerin Katı Modellemedeki Önemi ve Kullanımı\nReferans Elemanlarını Atama – Eksen ve Koordinat Sistemleri Atamadaki Öncelikler",
+          "E": "2.1. Modelleri Oluşturma – 2.1.1. Katı Oluşturma Komutları\n2.1. Modelleri Oluşturma – 2.1.2. Katıdan Boşluk Çıkarma\n2.2. Modelleri Düzenlemek – 2.2.1. Katıya Form Verme\n2.2. Modelleri Düzenlemek – 2.2.2. Katı Modelin Ölçümlendirilmesi\n2.3. Referans Elemanlarını Atama – 2.3.1. Düzlemlerin Katı Modellemedeki Önemi ve Kullanımı\n2.3. Referans Elemanlarını Atama – 2.3.2. Eksen ve Koordinat Sistemleri Atamadaki Öncelikler",
           "D": "Modelleri oluşturur.\nModelleri oluşturur.\nModelleri düzenler.\nReferans elemanlarını atar.\nReferans elemanlarını atar.\nReferans elemanlarını atar."
         },
         {
           "theme": "Sac Metal",
           "hours": "32",
-          "E": "Temel Sac Metal Oluşturma – Sac Büküm Çapı (Radyus)\nTemel Sac Şekli Oluşturma\nTemel Sac Metal Oluşturma – Sac Kenarına Ekleme\nSacları Düzenleme – Köşeler (Corners)\nSacları Düzenleme – Çizgi Yardımıyla Büküm\nKatları Aç (Unfold)\nKatla (Fold)\nDüzleştir (Flatten)",
+          "E": "3.1. Temel Sac Metal Oluşturma – 3.1.1. Sac Büküm Çapı (Radyus)\n3.1. Temel Sac Metal Oluşturma – 3.1.2. Temel Sac Şekli Oluşturma\n3.1. Temel Sac Metal Oluşturma – 3.1.3. Sac Kenarına Ekleme\n3.2. Sacları Düzenleme – 3.2.1. Köşeler (Corners)\n3.2. Sacları Düzenleme – 3.2.2. Çizgi Yardımıyla Büküm\n3.3. Sac Açınımlarını Oluşturma ve Kalıplama – 3.3.1. Katları Aç (Unfold)\n3.3. Sac Açınımlarını Oluşturma ve Kalıplama – 3.3.2. Katla (Fold)\n3.3. Sac Açınımlarını Oluşturma ve Kalıplama – 3.3.3. Düzleştir (Flatten)",
           "D": "Temel sac metal oluşturur.\nTemel sac metal oluşturur.\nSacları düzenler.\nSacları düzenler.\nSac açınımlarını oluşturur ve kalıplar.\nSac açınımlarını oluşturur ve kalıplar.\nSac açınımlarını oluşturur ve kalıplar.\nSac açınımlarını oluşturur ve kalıplar.",
           "weights": "1,3,8,3,6,1,1,1"
         },
         {
           "theme": "Montaj Modelleme",
           "hours": "24",
-          "E": "Katı Modellerin Montajı – Montaj Sayfasının Tanıtılması\nKatı Modellerin Montajı – Montaj Sayfasına Model Eklenmesi\nKatı Modellerin Montajı – Bileşeni Taşı (Move) /Bileşeni Döndür (Rotate)\nKatı Modellerin Montajı – Montaj İlişkileri (Mate)\nKatı Modellerin Montajı – 3.Mekanik Montaj İlişkileri (Mechanical Mates)\nKatı Modellerin Montajı – Montaj Gruplarının İlişkilendirilmesi\nMontaja Kaynak Uygulamak – Katı Modellere Kaynak Uygulaması\nMontaja Kaynak Uygulamak – Montaj Parçalarına Kaynak Uygulama\nMontaja Kaynak Uygulamak – Üç Boyutlu Taslak Çizimi (3D Sketch)",
+          "E": "4.1. Katı Modellerin Montajı – 4.1.1. Montaj Sayfasının Tanıtılması\n4.1. Katı Modellerin Montajı – 4.1.2. Montaj Sayfasına Model Eklenmesi\n4.1. Katı Modellerin Montajı – 4.1.3. Bileşeni Taşı (Move) /Bileşeni Döndür (Rotate)\n4.1. Katı Modellerin Montajı – 4.1.4. Montaj İlişkileri (Mate)\n4.1. Katı Modellerin Montajı – 4.1.4. 3.Mekanik Montaj İlişkileri (Mechanical Mates)\n4.1. Katı Modellerin Montajı – 4.1.5. Montaj Gruplarının İlişkilendirilmesi\n4.2. Montaja Kaynak Uygulamak – 4.2.1. Katı Modellere Kaynak Uygulaması\n4.2. Montaja Kaynak Uygulamak – 4.2.2. Montaj Parçalarına Kaynak Uygulama\n4.2. Montaja Kaynak Uygulamak – 4.2.3. Üç Boyutlu Taslak Çizimi (3D Sketch)",
           "D": "Katı modellerin montajını yapar.\nKatı modellerin montajını yapar.\nKatı modellerin montajını yapar.\nKatı modellerin montajını yapar.\nKatı modellerin montajını yapar.\nKatı modellerin montajını yapar.\nKatı modellerin montajını yapar.\nKatı modellerin montajını yapar.\nKatı modellerin montajını yapar.",
           "weights": "1,4,4,3,1,6,1,1,1"
         },
         {
           "theme": "Katı Modeli Teknik Resme Aktarma",
           "hours": "16",
-          "E": "Çizim Sayfasının Oluşturulması\nStandart Kâğıt Seçimi ve Antet Çizimi\nModelin Teknik Resim Sayfasına Aktarılması\nBaskı Ön İzleme (Print Preview)\nYazıcı Ayarları\nYazdırma",
+          "E": "5.1. Katı Modeli İki Boyutlu Resme Çevirme – 5.1.1. Çizim Sayfasının Oluşturulması\n5.1. Katı Modeli İki Boyutlu Resme Çevirme – 5.1.2. Standart Kâğıt Seçimi ve Antet Çizimi\n5.1. Katı Modeli İki Boyutlu Resme Çevirme – 5.1.3. Modelin Teknik Resim Sayfasına Aktarılması\n5.2. İki Boyutlu veya Katıyı Yazdırma /çizdirme – 5.2.1. Baskı Ön İzleme (Print Preview)\n5.2. İki Boyutlu veya Katıyı Yazdırma /çizdirme – 5.2.2. Yazıcı Ayarları\n5.2. İki Boyutlu veya Katıyı Yazdırma /çizdirme – 5.2.3. Yazdırma",
           "D": "Katı modeli iki boyutlu resme çevirir.\nKatı modeli iki boyutlu resme çevirir.\nKatı modeli iki boyutlu resme çevirir.\nİki boyutlu ve katıyı çizer.\nİki boyutlu ve katıyı çizer.\nİki boyutlu ve katıyı çizer.",
           "weights": "1,2,16,1,1,1"
         },
         {
           "theme": "Animasyon",
           "hours": "16",
-          "E": "Animasyonun Gereği ve Önemi\nAnimasyon Hareketleri\nHareket Etüdü Özellikleri (Motion Study Properties)\nDemontaj Animasyon Resmin Önemi ve Gereği\nAnimasyonu Kaydetme",
+          "E": "6.1. Animasyon Parametrelerini Uygulama – 6.1.1. Animasyonun Gereği ve Önemi\n6.1. Animasyon Parametrelerini Uygulama – 6.1.2. Animasyon Hareketleri\n6.1. Animasyon Parametrelerini Uygulama – 6.1.3. Hareket Etüdü Özellikleri (Motion Study Properties)\n6.2. Animasyonları Oluşturma ve Kaydetme – 6.2.2. Demontaj Animasyon Resmin Önemi ve Gereği\n6.2. Animasyonları Oluşturma ve Kaydetme – 6.2.3. Animasyonu Kaydetme",
           "D": "Animasyon parametrelerini uygular.\nAnimasyon parametrelerini uygular.\nAnimasyon parametrelerini uygular.\nAnimasyonları oluşturur ve kaydeder.\nAnimasyonları oluşturur ve kaydeder.",
           "weights": "2,10,6,4,4"
         }
@@ -359,7 +359,7 @@
         {
           "theme": "Elektrot ve Plazma ile Kesme",
           "hours": "24",
-          "E": "Kömür Elektrot ile Kesme\nKÖMÜR ELEKTROT İLE KESME • Metal kesme elektrodu 10.2. METAL ELEKTROT İLE KESME\nMETAL ELEKTROT İLE KESME • Plazma kesme torcu\nPLAZMA ARKI İLE KESME • Basınçlı hava\nPlazma Arkı ile Kesme",
+          "E": "10.1. Kömür Elektrot ile Kesme\n10.1. KÖMÜR ELEKTROT İLE KESME • Metal kesme elektrodu 10.2. METAL ELEKTROT İLE KESME\n10.2. METAL ELEKTROT İLE KESME • Plazma kesme torcu\n10.3. PLAZMA ARKI İLE KESME • Basınçlı hava\n10.3. Plazma Arkı ile Kesme",
           "D": "Kömür elektrotla kesme yapar.\nKömür elektrotla kesme yapar.\nMetal elektrotla kesme yapar.\nMetal elektrotla kesme yapar.\nPlazma arkı ile kesme yapar."
         }
       ],
@@ -380,39 +380,39 @@
         {
           "theme": "Oksi-Gaz ile Kaynak",
           "hours": "8",
-          "E": "Oksi-Gaz Kaynak Donanımları\nHortumların Yapısı ve Renkleri\nEmniyet Valfleri (Alev Kesiciler)\nOksijen ve Asetilen Tüplerini Açıp Kapatma ve Manometre\nÜflecin Yakılıp Söndürülmesi\nAlev Çeşitleri\nYatayda Telsiz Dikiş – Oksi-Gaz ile Dikiş Çekmek\nYatayda Telsiz Dikiş – Telsiz Dikiş",
+          "E": "1.2. Oksi-gaz Kaynağı – 1.2.1. Oksi-Gaz Kaynak Donanımları\n1.5. YATAYDA TELLİ DİKİŞ • Oksi-gaz kaynak – 1.2.3. Hortumların Yapısı ve Renkleri\n1.5. YATAYDA TELLİ DİKİŞ • Oksi-gaz kaynak – 1.2.4. Emniyet Valfleri (Alev Kesiciler)\n1.5. YATAYDA TELLİ DİKİŞ • Oksi-gaz kaynak – 1.2.5. Oksijen ve Asetilen Tüplerini Açıp Kapatma ve Manometre\n1.3. Üflecin Yakılıp Söndürülmesi ile – 1.3.1. Üflecin Yakılıp Söndürülmesi\n1.3. Üflecin Yakılıp Söndürülmesi ile – 1.3.2. Alev Çeşitleri\n1.4. Yatayda Telsiz Dikiş – 1.4.1. Oksi-Gaz ile Dikiş Çekmek\n1.4. Yatayda Telsiz Dikiş – 1.4.2. Telsiz Dikiş",
           "D": "Oksijen ve asetilen tüplerini açıp kapatma ve manometre (Regülâtör) ayarını açıklar.\nOksijen ve asetilen tüplerini açıp kapatma ve manometre (Regülâtör) ayarını açıklar.\nÜflecin yakılıp söndürülmesi ile alev oluşturma ve alev ayarını açıklar.\nÜflecin yakılıp söndürülmesi ile alev oluşturma ve alev ayarını açıklar.\nOksi gaz ile yatayda telsiz kaynak dikişini açıklar.\nOksi gaz ile yatayda telsiz kaynak dikişini açıklar.\nOksi gaz ile yatayda telli kaynak dikişini açıklar.\nOksi gaz ile yatayda telli kaynak dikişini açıklar."
         },
         {
           "theme": "Oksi-Gaz ile Küt Ek Kaynağı",
           "hours": "6",
-          "E": "Yatayda Sağdan Sola Küt Ek Kaynağı (alın Kaynağı)\nYatayda Soldan Sağa Küt Ek Kaynağı (alın Kaynağı)\nYATAYDA KENET KAYNAĞI • Kenet 2.4. OKSİ-GAZ KAYNAĞINDA YAPILAN KAYNAK DİKİŞİNİN\nYATAYDA SAĞDAN SOLA KÜT EK KAYNAĞI • Kaynak ağzı\nYATAYDA SOLDAN SAĞA KÜT EK KAYNAĞI • Tahribatlı muayene\nOKSİ-GAZ KAYNAĞINDA YAPILAN KAYNAK • Görsel muayene",
+          "E": "2.2. Yatayda Sağdan Sola Küt Ek Kaynağı (alın Kaynağı)\n2.3. Yatayda Soldan Sağa Küt Ek Kaynağı (alın Kaynağı)\n2.1. YATAYDA KENET KAYNAĞI • Kenet 2.4. OKSİ-GAZ KAYNAĞINDA YAPILAN KAYNAK DİKİŞİNİN\n2.2. YATAYDA SAĞDAN SOLA KÜT EK KAYNAĞI • Kaynak ağzı\n2.3. YATAYDA SOLDAN SAĞA KÜT EK KAYNAĞI • Tahribatlı muayene\n2.4. OKSİ-GAZ KAYNAĞINDA YAPILAN KAYNAK • Görsel muayene",
           "D": "Oksi gaz ile yatayda kenet eki kaynağını açıklar.\nOksi gaz ile yatayda kenet eki kaynağını açıklar.\nOksi gaz ile yatayda sağdan sola küt ek kaynak dikişini açıklar.\nOksi gaz ile yatayda sağdan sola küt ek kaynak dikişini açıklar.\nOksi gaz ile yatayda soldan sağa küt ek kaynağını açıklar.\nOksi gaz ile yatayda soldan sağa küt ek kaynağını açıklar."
         },
         {
           "theme": "Oksi Gaz ile Kesme",
           "hours": "8",
-          "E": "Malzemelerin Kesilebilme Özellikleri\nKesme İşlemi Öncesi Tavlama\nKesme İşleminde Kullanılan Üfleçler\nOksi-Gaz ile Düz Kesme İşleminin Yapılması\nOksi-Gaz ile Kesme Uygulamalarında\nOksi-Gaz ile Kesimde İş Güvenliği",
+          "E": "3.2. Kesme Üfleci Kullanılarak El ile Düz Kesme – 3.2.1. Malzemelerin Kesilebilme Özellikleri\n3.2. Kesme Üfleci Kullanılarak El ile Düz Kesme – 3.2.2. Kesme İşlemi Öncesi Tavlama\n3.2. Kesme Üfleci Kullanılarak El ile Düz Kesme – 3.2.3. Kesme İşleminde Kullanılan Üfleçler\n3.3. KESME ÜFLECİ KULLANILARAK EL İLE • Lüle – 3.2.5. Oksi-Gaz ile Düz Kesme İşleminin Yapılması\n3.3. Kesme Üfleci Kullanılarak El ile Dairesel Kesme – 3.3.1. Oksi-Gaz ile Kesme Uygulamalarında\n3.3. Kesme Üfleci Kullanılarak El ile Dairesel Kesme – 3.3.2. Oksi-Gaz ile Kesimde İş Güvenliği",
           "D": "Oksi gaz ile kesme üflecinde alev ayarını açıklar.\nOksi gaz ile kesme üflecinde alev ayarını açıklar.\nOksi gaz kaynak donanımlarını kullanarak kesme üfleci ile düz kesmeyi açıklar.\nOksi gaz kaynak donanımlarını kullanarak kesme üfleci ile düz kesmeyi açıklar.\nOksi gaz kaynak donanımlarını kullanarak kesme üfleci ile dairesel kesmeyi açıklar.\nOksi gaz kaynak donanımlarını kullanarak kesme üfleci ile dairesel kesmeyi açıklar."
         },
         {
           "theme": "Lehimleme",
           "hours": "4",
-          "E": "Yumuşak Lehimlemede Kullanılan Araç Gereç\nYumuşak Lehimlemede Temizlik / Yumuşak Lehimleme Uygulaması\nSert Lehimlemenin Amacı ve Önemi\nSert Lehimlemede Kullanılan Yöntemler",
+          "E": "4.1.2. Yumuşak Lehimlemede Kullanılan Araç Gereç\n4.2. SERT LEHİMLEME • • S H e a r v t y l a e l h a i r mleme – 4.1.3. Yumuşak Lehimlemede Temizlik / 4.1.4. Yumuşak Lehimleme Uygulaması\n4.2. Sert Lehimleme – 4.2.1. Sert Lehimlemenin Amacı ve Önemi / 4.2.2. Sert Lehimlemenin Kullanıldığı Yerler\n4.2. Sert Lehimleme – 4.2.3. Sert Lehimlemede Kullanılan Yöntemler / 4.2.4. Sert Lehimleme İşlem Basamakları",
           "D": "Yumuşak lehimlemeyi açıklar.\nYumuşak lehimlemeyi açıklar.\nSert lehimlemeyi açıklar.\nSert lehimlemeyi açıklar.",
           "weights": "2,1,1,1"
         },
         {
           "theme": "Elektrik Direnç Kaynağı",
           "hours": "4",
-          "E": "Elektrik Direnç Kaynağının Uygulanması\nElektrik Direnç Kaynağının Avantaj ve Dezavantajları\nElektrik Direnç Kaynağının Çeşitleri",
+          "E": "5.1.2. Elektrik Direnç Kaynağının Uygulanması\n5.1.3. Elektrik Direnç Kaynağının Avantaj ve Dezavantajları\n5.1.4. Elektrik Direnç Kaynağının Çeşitleri",
           "D": "Sac parçaların direnç kaynağı ile birleştirme işlemini açıklar.\nSac parçaların direnç kaynağı ile birleştirme işlemini açıklar.\nYuvarlak ve kare kesitli malzemeleri direnç kaynağı ile birleştirme işlemini açıklar.",
           "weights": "1,1,1"
         },
         {
           "theme": "Elektrik Arkı ile Düz Kaynak",
           "hours": "4",
-          "E": "Elektrik Ark Kaynağı / Elektrik Ark Kaynağının İlkeleri\nElektrik Ark Kaynağı Yönteminin Avantaj ve Dezavantajları\nKaynak Pozisyonları / Kaynak Yöntem Şartnamesi\nYatayda Düz Kaynak – Parçaların Kaynağa Hazırlanması / Elektrik Ark Kaynağında İş Güvenliği",
+          "E": "6.1.1. Elektrik Ark Kaynağı / 6.1.2. Elektrik Ark Kaynağının İlkeleri\n6.1.3. Elektrik Ark Kaynağı Yönteminin Avantaj ve Dezavantajları / 6.1.4. Elektrik Ark Kaynağı Makinesi ve Ekipmanları\n6.2. YATAYDA DÜZ KAYNAK • • Y A a rk ta o y l d u a ş t d u ü rm z a kaynak – 6.1.6. Kaynak Pozisyonları / 6.1.7. Kaynak Yöntem Şartnamesi\n6.2. Yatayda Düz Kaynak – 6.2.1. Parçaların Kaynağa Hazırlanması / 6.2.3. Elektrik Ark Kaynağında İş Güvenliği",
           "D": "Elektrik ark kaynak makinesini kaynağa hazırlamayı açıklar.\nElektrik ark kaynak makinesini kaynağa hazırlamayı açıklar.\nYatayda düz kaynak dikişini açıklar.\nYatayda düz kaynak dikişini açıklar.",
           "weights": "1,7,2,2"
         },
@@ -425,7 +425,7 @@
         {
           "theme": "Elektrik Ark Kaynağı ile Yatayda Köşe Kaynakları",
           "hours": "12",
-          "E": "İç Köşe Kaynağında Elektrot Hareketleri\nYatayda Dış Köşe Kaynağı – İki Kenarı Açık Dış Köşe Kaynağı\nYatayda Dış Köşe Kaynağı – Yarı Açık Dış Köşe Kaynağı",
+          "E": "8.1.2. İç Köşe Kaynağında Elektrot Hareketleri\n8.2. Yatayda Dış Köşe Kaynağı – 8.2.1. İki Kenarı Açık Dış Köşe Kaynağı\n8.2. Yatayda Dış Köşe Kaynağı – 8.2.2. Yarı Açık Dış Köşe Kaynağı",
           "D": "Yatayda iç köşe kaynağını açıklar. Elektrik arkı ile yatayda iç köşe kaynağı yapma yöntemi açıklanır.\nYatayda dış köşe kaynağını açıklar. Elektrik arkı ile yatayda dış köşe kaynağı yapma yöntemi açıklanır.\nYatayda flanş kaynağını açıklar. Elektrik arkı ile yatayda flanş kaynağı yapma yöntemi açıklanır.",
           "weights": "1,1,1"
         },
@@ -438,7 +438,7 @@
         {
           "theme": "Kaynak Hataları",
           "hours": "4",
-          "E": "Çatlaklar\nSıçrantılar (Ark Sıçraması)\nYanma Oluğu\nÇarpılma (Şekil Değişimi)",
+          "E": "10.1.2. Çatlaklar\n10.1.3. Sıçrantılar (Ark Sıçraması)\n10.1.4. Yanma Oluğu\n10.2. ARK ÜFLEMESİ • • Ç Sı a ç t r la a k n t h ı a h t a a t s a ı sı – 10.1.6. Çarpılma (Şekil Değişimi)",
           "D": "Kaynak hatalarını açıklar.\nKaynak hatalarını açıklar.\nArk üflemesini açıklar.\nArk üflemesini açıklar.",
           "weights": "2,1,2,2"
         },
@@ -502,7 +502,7 @@
         {
           "theme": "Çelik Olmayan Metallerin Kaynağı",
           "hours": "24",
-          "E": "Bakır Kaynağı\nPirinç Kaynağı\nAlüminyum ve Alaşımlarının Kaynağı",
+          "E": "7.1. Bakır Kaynağı\n7.2. Pirinç Kaynağı\n7.3. Alüminyum ve Alaşımlarının Kaynağı",
           "D": "Elektrik ark kaynak yöntemi ile bakır gereçlerin yatayda küt ek kaynağını yapar.\n300 C0 ön tavlama yapılır.\nElektrik ark kaynak yöntemi ile pirinç gereçlerin yatayda küt ek kaynağını yapar.",
           "weights": "2,2,2"
         },
@@ -515,7 +515,7 @@
         {
           "theme": "Büyük Çaplı Boruların Kaynağı",
           "hours": "56",
-          "E": "Büyük Çaplı Boruların Alın Kaynağı\nBüyük Çaplı Boruların Flanş Kaynağı\nBüyük Çaplı Boruların “t” Kaynağı",
+          "E": "9.1. Büyük Çaplı Boruların Alın Kaynağı\n9.2. Büyük Çaplı Boruların Flanş Kaynağı\n9.3. Büyük Çaplı Boruların “t” Kaynağı",
           "D": "Elektrik ark kaynak yöntemi ile büyük çaplı borulara dik, tavan ve yatay konumda alın kaynağı yapar.\nElektrik ark kaynak yöntemi ile büyük çaplı borulara dik, tavan ve yatay konumda flanş kaynağı yapar.\nElektrik ark kaynak yöntemi ile büyük çaplı borulara dik, tavan ve yatay konumda T birleştirme kaynağı yapar.",
           "weights": "2,2,2"
         }
@@ -537,59 +537,59 @@
         {
           "theme": "Yatayda Kalın Parçaların Kaynağı Yöntemi",
           "hours": "6",
-          "E": "Kaynak Ağzı Açmanın Önemi / Kaynak Ağzı Çeşit ve Sembolleri\nKaynak Ağzı Açma Yöntemleri\nKaynağın Yapılışında Alınacak Önlemler\nYatayda V Kaynağı – Kök Dikişinin Gerekliliği ve Önemi\nYatayda V Kaynağı – Kök Dikişini Çekme / V Kaynağında Uygulanacak İşlem Basamakları\nKaynak Dikişi Temizliği / K Kaynağında Uygulanacak İşlem Basamakları",
+          "E": "1.1. Yatayda Kalın Parçalara Kaynak Ağzı Açma – 1.1.1. Kaynak Ağzı Açmanın Önemi / 1.1.2. Kaynak Ağzı Çeşit ve Sembolleri\n1.1. Yatayda Kalın Parçalara Kaynak Ağzı Açma – 1.1.3. Kaynak Ağzı Açma Yöntemleri / 1.1.4. Yatayda Kalın Parçaların Kaynağında Dikkat Edilecek Noktalar\n1.1.5. Kaynağın Yapılışında Alınacak Önlemler / 1.2.1. V Kaynak Ağzının Standart Ölçüleri ve Açıları\n1.2. Yatayda V Kaynağı – 1.2.2. Kök Dikişinin Gerekliliği ve Önemi / 1.2.3. Parçaları V Birleştirme Kaynağını Yapacak Şekilde Puntalama\n1.2. Yatayda V Kaynağı – 1.2.4. Kök Dikişini Çekme / 1.2.5. V Kaynağında Uygulanacak İşlem Basamakları\n1.2.6. Kaynak Dikişi Temizliği / 1.3.2. K Kaynağında Uygulanacak İşlem Basamakları",
           "D": "Çelik gereçlere rutil elektrotla yatayda V kaynağının yapılış yöntemini açıklar.\nÇelik gereçlere rutil elektrotla yatayda V kaynağının yapılış yöntemini açıklar.\nÇelik gereçlere rutil elektrotla yatayda V kaynağının yapılış yöntemini açıklar.\nÇelik gereçlere rutil elektrotla yatayda K kaynağının yapılış yöntemini açıklar.\nÇelik gereçlere rutil elektrotla yatayda K kaynağının yapılış yöntemini açıklar.\nÇelik gereçlere rutil elektrotla yatayda K kaynağının yapılış yöntemini açıklar.",
           "weights": "2,4,3,3,3,3"
         },
         {
           "theme": "Dolgu Kaynağı Yöntemi",
           "hours": "4",
-          "E": "Tek Sıra Yüzey Dolgu Kaynağı\nÜst Üste Dolgu Kaynağı\nMil ve Muylunun Kullanıldığı Yerler\nMil Dolgu Kaynağının Yapılış Amaçları",
+          "E": "2.2. Yüzey Dolgu Kaynağı – 2.2.1. Tek Sıra Yüzey Dolgu Kaynağı\n2.2. Yüzey Dolgu Kaynağı – 2.2.2. Üst Üste Dolgu Kaynağı / 2.2.3. Yüzey Dolgu Kaynağı Yapılırken Dikkat Edilecek Noktalar\n2.3. Mil Dolgu Kaynağı – 2.3.1. Mil ve Muylunun Kullanıldığı Yerler\n2.3. Mil Dolgu Kaynağı – 2.3.2. Mil Dolgu Kaynağının Yapılış Amaçları / 2.3.3. Mil Dolgu Kaynağı Yapılırken Dikkat Edilecek Hususlar",
           "D": "Çelik gereçlere yatayda yüzey dolgu kaynağının yapılış yöntemin açıklar.\nÇelik gereçlere yatayda yüzey dolgu kaynağının yapılış yöntemin açıklar.\nÇelik gereçlere yatayda mil dolgu kaynağının yapılış yöntemini açıklar.\nÇelik gereçlere yatayda mil dolgu kaynağının yapılış yöntemini açıklar.",
           "weights": "2,2,2,2"
         },
         {
           "theme": "Dikey Kaynaklar Yöntemi",
           "hours": "10",
-          "E": "Yukarıdan Aşağıya Dik Küt Ek Kaynağının Yapılışı\nUygulama Alanları\nKaynak Esnasında Dikkat Edilecek Hususlar\nAşağıdan Yukarıya Dik Küt Ek Kaynağının Yapılışı\nAşağıdan Yukarıya V Kaynağının Yapılışı\nAşağıdan Yukarıya İç Köşe Kaynağının Yapılışı\nYukarıdan Aşağıya İç Köşe Kaynağının Yapılışı\nYukarıdan Aşağıya Dış Köşe Kaynağının Yapılışı",
+          "E": "3.2. Yukarıdan Aşağıya Küt Ek Kaynağı – 3.2.1. Yukarıdan Aşağıya Dik Küt Ek Kaynağının Yapılışı\n3.2. Yukarıdan Aşağıya Küt Ek Kaynağı – 3.2.2. Uygulama Alanları\n3.2. Yukarıdan Aşağıya Küt Ek Kaynağı – 3.2.3. Kaynak Esnasında Dikkat Edilecek Hususlar\n3.3. Aşağıdan Yukarıya Küt Ek Kaynağı – 3.3.1. Aşağıdan Yukarıya Dik Küt Ek Kaynağının Yapılışı\n3.4. Aşağıdan Yukarıya V Kaynağı – 3.4.1. Aşağıdan Yukarıya V Kaynağının Yapılışı\n3.5. Aşağıdan Yukarıya İç Köşe Kaynağı – 3.5.1. Aşağıdan Yukarıya İç Köşe Kaynağının Yapılışı\n3.6. Yukarıdan Aşağıya İç Köşe Kaynağı – 3.6.1. Yukarıdan Aşağıya İç Köşe Kaynağının Yapılışı\n3.7. Yukarıdan Aşağıya Dış Köşe Kaynağı – 3.7.1. Yukarıdan Aşağıya Dış Köşe Kaynağının Yapılışı",
           "D": "Rutil elektrotla yukarıdan aşağıya dik küt ek kaynağının yapılış yöntemini açıklar.\nRutil elektrotla yukarıdan aşağıya dik küt ek kaynağının yapılış yöntemini açıklar.\nRutil elektrotla aşağıdan yukarıya dik küt ek kaynağının yapılış yöntemini açıklar.\nRutil elektrotla aşağıdan yukarıya dik küt ek kaynağının yapılış yöntemini açıklar.\nRutil elektrotla aşağıdan yukarıya dik V kaynağının yapılış yöntemini açıklar.\nRutil elektrotla aşağıdan yukarıya dik iç köşe kaynağının yapılış yöntemini açıklar.\nRutil elektrotla aşağıdan yukarıya dik iç köşe kaynağının yapılış yöntemini açıklar.\nRutil elektrotla yukarıdan aşağıya dik iç köşe kaynağının yapılış yöntemini açıklar.",
           "weights": "1,1,1,3,3,4,1,1"
         },
         {
           "theme": "Korniş ve Tavan Kaynakları Yöntemi",
           "hours": "10",
-          "E": "Yan Küt Ek Kaynağının Yapılışı\nYan Küt Ek Kaynağının Uygulama Alanları\nYan V Kaynağının Yapılışı\nYan V Kaynağının Uygulama Alanları\nYan İç Köşe Kaynağının Yapılışı\nYan İç Köşe Uygulama Alanları\nTavan Küt Ek Kaynağının Yapılışı\nTavan Küt Ek Kaynağının Uygulama Alanları\nTavan V Kaynağının Yapılışı\nTavan V Kaynağının Uygulama Alanları",
+          "E": "4.2. Yan (korniş / Duvar) Küt Ek Kaynağı – 4.2.1. Yan Küt Ek Kaynağının Yapılışı\n4.2. Yan (korniş / Duvar) Küt Ek Kaynağı – 4.2.2. Yan Küt Ek Kaynağının Uygulama Alanları / 4.2.3. Yan Küt Ek Kaynağında Dikkat Edilecek Hususlar\n4.3. Yan V Kaynağı – 4.3.1. Yan V Kaynağının Yapılışı\n4.3. Yan V Kaynağı – 4.3.2. Yan V Kaynağının Uygulama Alanları / 4.3.3. Yan V Kaynağında Dikkat Edilecek Hususlar\n4.4. Yan İç Köşe Kaynağı – 4.4.1. Yan İç Köşe Kaynağının Yapılışı\n4.4. Yan İç Köşe Kaynağı – 4.4.2. Yan İç Köşe Uygulama Alanları / 4.4.3. Yan İç Köşe Kaynağında Dikkat Edilecek Hususlar\n4.5. Tavan Küt Ek Kaynağı – 4.5.1. Tavan Küt Ek Kaynağının Yapılışı\n4.5. Tavan Küt Ek Kaynağı – 4.5.2. Tavan Küt Ek Kaynağının Uygulama Alanları / 4.5.3. Tavan Küt Ek Kaynağında Dikkat Edilecek Hususlar\n4.6. Tavan V Kaynağı – 4.6.1. Tavan V Kaynağının Yapılışı\n4.6. Tavan V Kaynağı – 4.6.2. Tavan V Kaynağının Uygulama Alanları / 4.6.3. Tavan V Kaynağında Dikkat Edilecek Hususlar",
           "D": "Rutil elektrotla yan küt ek kaynağının yapılış yöntemini açıklar.\nRutil elektrotla yan küt ek kaynağının yapılış yöntemini açıklar.\nRutil elektrotla yan V kaynağının yapılış yöntemini açıklar.\nRutil elektrotla yan V kaynağının yapılış yöntemini açıklar.\nRutil elektrotla yan iç köşe kaynağının yapılış yöntemini açıklar.\nRutil elektrotla yan iç köşe kaynağının yapılış yöntemini açıklar.\nRutil elektrotla tavan küt ek kaynağının yapılış yöntemini açıklar.\nRutil elektrotla tavan küt ek kaynağının yapılış yöntemini açıklar.\nRutil elektrotla tavan V kaynağının yapılış yöntemini açıklar.\nRutil elektrotla tavan V kaynağının yapılış yöntemini açıklar.",
           "weights": "1,3,2,2,2,2,1,1,1,1"
         },
         {
           "theme": "Selülozik ve Bazik Elektrotla Kaynak Yöntemi",
           "hours": "8",
-          "E": "Selülozik Elektrotların Endüstrideki Yeri ve Önemi\nRutil ve Selülozik Elektrotların Farkları\nSelülozik Elektrot ile Küt Ek Kaynağının Yapılışı\nKaynak Yönteminin Uygulanışında Dikkat Edilmesi Gereken\nBazik Elektrodun Özellikleri\nBazik Elektrotların Endüstrideki Yeri ve Önemi\nKaynağa Başlamadan Önce Elektrotların Kurutulması\nBazik Elektrot ile Küt Ek Kaynağının Yapılışı",
+          "E": "5.1. Selülozik Elektrot ile Küt Ek Kaynağı – 5.1.1. Selülozik Elektrotların Endüstrideki Yeri ve Önemi\n5.1. Selülozik Elektrot ile Küt Ek Kaynağı – 5.1.2. Rutil ve Selülozik Elektrotların Farkları\n5.1. Selülozik Elektrot ile Küt Ek Kaynağı – 5.1.3. Selülozik Elektrot ile Küt Ek Kaynağının Yapılışı\n5.1. Selülozik Elektrot ile Küt Ek Kaynağı – 5.1.4. Kaynak Yönteminin Uygulanışında Dikkat Edilmesi Gereken\n5.2. Bazik Elektrot ile Küt Ek Kaynağı – 5.2.1. Bazik Elektrodun Özellikleri\n5.2. Bazik Elektrot ile Küt Ek Kaynağı – 5.2.2. Bazik Elektrotların Endüstrideki Yeri ve Önemi\n5.2. Bazik Elektrot ile Küt Ek Kaynağı – 5.2.3. Kaynağa Başlamadan Önce Elektrotların Kurutulması\n5.2. Bazik Elektrot ile Küt Ek Kaynağı – 5.2.4. Bazik Elektrot ile Küt Ek Kaynağının Yapılışı / 5.2.6. Bazik Elektrot Paketlerinin Üzerindeki Çizelgelerin ve",
           "D": "Selülozik elektrotla yatayda küt ek kaynağının yapılış yöntemini açıklar.\nSelülozik elektrotla yatayda küt ek kaynağının yapılış yöntemini açıklar.\nSelülozik elektrotla yatayda küt ek kaynağının yapılış yöntemini açıklar.\nSelülozik elektrotla yatayda küt ek kaynağının yapılış yöntemini açıklar.\nBazik elektrotla yatayda küt ek kaynağının yapılış yöntemini açıklar.\nBazik elektrotla yatayda küt ek kaynağının yapılış yöntemini açıklar.\nBazik elektrotla yatayda küt ek kaynağının yapılış yöntemini açıklar.\nBazik elektrotla yatayda küt ek kaynağının yapılış yöntemini açıklar."
         },
         {
           "theme": "Dökme Demir Kaynağı Yöntemi",
           "hours": "6",
-          "E": "Dökme Demir Kaynağında Kullanılan Döküm Elektrotlar\nDökme Demir Kaynağında Ters Kutuplama\nÇatlakların Başlangıç ve Bitiş Noktalarına Delik Delinmesi\nÇatlamış Dökme Demir Kaynağının Yapılışı\nKaynak Yönteminin Uygulanışı ve Kaynak Sonrası Yapılacak\nKırılmış Kalın Kesitli Dökme Demirlere Kaynak Ağzı",
+          "E": "6.2. Çatlamış Dökme Demirlerin Kaynağı – 6.2.1. Dökme Demir Kaynağında Kullanılan Döküm Elektrotlar\n6.2. Çatlamış Dökme Demirlerin Kaynağı – 6.2.2. Dökme Demir Kaynağında Ters Kutuplama\n6.2. Çatlamış Dökme Demirlerin Kaynağı – 6.2.3. Çatlakların Başlangıç ve Bitiş Noktalarına Delik Delinmesi\n6.2. Çatlamış Dökme Demirlerin Kaynağı – 6.2.5. Çatlamış Dökme Demir Kaynağının Yapılışı\n6.2. Çatlamış Dökme Demirlerin Kaynağı – 6.2.6. Kaynak Yönteminin Uygulanışı ve Kaynak Sonrası Yapılacak\n6.3. Kırılmış Dökme Demirlerin Kaynağı – 6.3.1. Kırılmış Kalın Kesitli Dökme Demirlere Kaynak Ağzı / 6.3.2. Kırılmış Dökme Demir Kaynağının Yapılışı",
           "D": "Döküm elektrot ile çatlamış dökme demirlerin kaynağının yapılış yöntemini açıklar.\nDöküm elektrot ile çatlamış dökme demirlerin kaynağının yapılış yöntemini açıklar.\nDöküm elektrot ile çatlamış dökme demirlerin kaynağının yapılış yöntemini açıklar.\nDöküm elektrot ile çatlamış dökme demirlerin kaynağının yapılış yöntemini açıklar.\nDöküm elektrot ile çatlamış dökme demirlerin kaynağının yapılış yöntemini açıklar.\nDöküm elektrot ile çatlamış dökme demirlerin kaynağının yapılış yöntemini açıklar."
         },
         {
           "theme": "Çelik Olmayan Metallerin Kaynağı Yöntemi",
           "hours": "12",
-          "E": "Bakır Kaynağında Ters Kutuplama Yapmanın Önemi\nBakır Kaynağı – Ön Tavlama Yapma\nBakır Kaynağı – Isı Toplayıcı Altlıklar\nBakır Kaynağının Yapılışı\nBakır Kaynağı – Kaynak Yönteminin Uygulanışı ve Kaynak Sonrası Yapılacak\nPirinç Kaynağında Ters Kutuplama Yapmanın Önemi\nPirinç Kaynağı – Çinko Yanmasına Karşı Havalandırmanın Önemi\nPirinç Kaynağının Yapılışı\nAlüminyum ve Alaşımlarının Kaynağında Ters Kutuplama\nKaynak Öncesi Elektrotların Kurutulması\nAlüminyum ve Alaşımlarının Yüzeylerinin Mekanik ve\nAlüminyum ve Alaşımlarının Kaynağının Yapılışı",
+          "E": "7.1. Bakır Kaynağı – 7.1.1. Bakır Kaynağında Ters Kutuplama Yapmanın Önemi\n7.1. Bakır Kaynağı – 7.1.2. Ön Tavlama Yapma\n7.1. Bakır Kaynağı – 7.1.3. Isı Toplayıcı Altlıklar\n7.1. Bakır Kaynağı – 7.1.4. Bakır Kaynağının Yapılışı\n7.1. Bakır Kaynağı – 7.1.5. Kaynak Yönteminin Uygulanışı ve Kaynak Sonrası Yapılacak\n7.2. Pirinç Kaynağı – 7.2.1. Pirinç Kaynağında Ters Kutuplama Yapmanın Önemi\n7.2. Pirinç Kaynağı – 7.2.3. Çinko Yanmasına Karşı Havalandırmanın Önemi\n7.2. Pirinç Kaynağı – 7.2.4. Pirinç Kaynağının Yapılışı\n7.3. Alüminyum ve Alaşımlarının Kaynağı – 7.3.1. Alüminyum ve Alaşımlarının Kaynağında Ters Kutuplama\n7.3. Alüminyum ve Alaşımlarının Kaynağı – 7.3.2. Kaynak Öncesi Elektrotların Kurutulması\n7.3. Alüminyum ve Alaşımlarının Kaynağı – 7.3.3. Alüminyum ve Alaşımlarının Yüzeylerinin Mekanik ve\n7.3. Alüminyum ve Alaşımlarının Kaynağı – 7.3.4. Alüminyum ve Alaşımlarının Kaynağının Yapılışı",
           "D": "Elektrik ark kaynak yöntemi ile bakır gereçlerin yatayda küt ek kaynağının yapılış yöntemini açıklar.\nElektrik ark kaynak yöntemi ile bakır gereçlerin yatayda küt ek kaynağının yapılış yöntemini açıklar.\nElektrik ark kaynak yöntemi ile bakır gereçlerin yatayda küt ek kaynağının yapılış yöntemini açıklar.\nElektrik ark kaynak yöntemi ile bakır gereçlerin yatayda küt ek kaynağının yapılış yöntemini açıklar.\nElektrik ark kaynak yöntemi ile pirinç gereçlerin yatayda küt ek kaynağının yapılış yöntemini açıklar.\nElektrik ark kaynak yöntemi ile pirinç gereçlerin yatayda küt ek kaynağının yapılış yöntemini açıklar.\nElektrik ark kaynak yöntemi ile pirinç gereçlerin yatayda küt ek kaynağının yapılış yöntemini açıklar.\nElektrik ark kaynak yöntemi ile pirinç gereçlerin yatayda küt ek kaynağının yapılış yöntemini açıklar.\nElektrik ark kaynak yöntemi ile alüminyum gereçlerin yatayda küt ek kaynağının yapılış yöntemini açıklar.\nElektrik ark kaynak yöntemi ile alüminyum gereçlerin yatayda küt ek kaynağının yapılış yöntemini açıklar.\nElektrik ark kaynak yöntemi ile alüminyum gereçlerin yatayda küt ek kaynağının yapılış yöntemini açıklar.\nElektrik ark kaynak yöntemi ile alüminyum gereçlerin yatayda küt ek kaynağının yapılış yöntemini açıklar."
         },
         {
           "theme": "Alaşımlı Çeliklerin Kaynağı Yöntemi",
           "hours": "6",
-          "E": "Paslanmaz Çelik Kaynağının Yapılışında İşlem Sıraları\nPaslanmaz Çelik Kaynağının Uygulanışı ve Kaynak Sonrası\nTakım Çeliği Kaynağının Yapılışı\nTakım Çeliği Kaynağının Uygulanışı ve Kaynak Sonrası",
+          "E": "8.2. Paslanmaz Çeliklerin Kaynağı – 8.2.1. Paslanmaz Çelik Kaynağının Yapılışında İşlem Sıraları\n8.2. Paslanmaz Çeliklerin Kaynağı – 8.2.2. Paslanmaz Çelik Kaynağının Uygulanışı ve Kaynak Sonrası\n8.3. Takım Çeliklerinin Kaynağı – 8.3.1. Takım Çeliği Kaynağının Yapılışı\n8.3. Takım Çeliklerinin Kaynağı – 8.3.2. Takım Çeliği Kaynağının Uygulanışı ve Kaynak Sonrası",
           "D": "Elektrik ark kaynak yöntemi ile paslanmaz çelik gereçlerin yatayda küt ek kaynağının yapılış yöntemini açıklar.\nElektrik ark kaynak yöntemi ile paslanmaz çelik gereçlerin yatayda küt ek kaynağının yapılış yöntemini açıklar.\nElektrik ark kaynak yöntemi ile takım çeliklerinin yatayda küt ek kaynağının yapılış yöntemini açıklar.\nElektrik ark kaynak yöntemi ile takım çeliklerinin yatayda küt ek kaynağının yapılış yöntemini açıklar."
         },
         {
           "theme": "Büyük Çaplı Boruların Kaynağı Yöntemi",
           "hours": "10",
-          "E": "Büyük Çaplı Boruların Endüstrideki Yeri ve Önemi\nÇelik Konstrüksiyonda Büyük Çaplı Borular\nBüyük Çaplı Borulara Kaynak Ağzı Açma\nBüyük Çaplı Boruların Alın Kaynağının Uygulanışı ve Kaynak\nFlanşlı Birleştirmelerde Kaynak Ağzı Açma / Flanş Kaynağının Yapılışı\nFlanş Kaynağının Uygulanışı ve Kaynak Sonrası Yapılacak\nT Kaynağında Parçaların Alıştırılması\nT Birleştirme Arakesit Kaynağında Dikkat Edilecek Hususlar\nL Kaynağında Parçaların Alıştırılması\nL Kaynağının Yapılışında Dikkat Edilecek Hususlar",
+          "E": "9.1. Büyük Çaplı Borular – 9.1.1. Büyük Çaplı Boruların Endüstrideki Yeri ve Önemi / 9.1.2. Gaz ve Sıvı İletiminde Kullanılan Büyük Çaplı Borular\n9.1.3. Çelik Konstrüksiyonda Büyük Çaplı Borular / 9.2.1. Büyük Çaplı Boruların Alın Kaynağında Parçaların Alıştırılması\n9.2. Büyük Çaplı Boruların Alın Kaynağı – 9.2.2. Büyük Çaplı Borulara Kaynak Ağzı Açma / 9.2.3. Büyük Çaplı Boruların Alın Kaynağının Yapılışı\n9.2.4. Büyük Çaplı Boruların Alın Kaynağının Uygulanışı ve Kaynak / 9.3.1. Flanş Kaynağında Parçaların Alıştırılması\n9.3. Büyük Çaplı Boruların Flanş Kaynağı – 9.3.2. Flanşlı Birleştirmelerde Kaynak Ağzı Açma / 9.3.3. Flanş Kaynağının Yapılışı\n9.3.4. Flanş Kaynağının Uygulanışı ve Kaynak Sonrası Yapılacak / 9.4.1. T Birleştirme Yapılacak Boruların Arakesitleri\n9.4. Büyük Çaplı Boruların T Kaynağı – 9.4.2. T Kaynağında Parçaların Alıştırılması / 9.4.3. T Birleştirmelerde Kaynak Ağzı Açma\n9.4. Büyük Çaplı Boruların T Kaynağı – 9.4.4. T Birleştirme Arakesit Kaynağında Dikkat Edilecek Hususlar\n9.5. Büyük Çaplı Boruların L Kaynağı – 9.5.1. L Kaynağında Parçaların Alıştırılması / 9.5.2. L Birleştirmelerde Kaynak Ağzı Açma\n9.5. Büyük Çaplı Boruların L Kaynağı – 9.5.3. L Kaynağının Yapılışında Dikkat Edilecek Hususlar",
           "D": "Elektrik ark kaynak yöntemi ile büyük çaplı borulara dik, tavan ve yatay konumda alın kaynağının yapılış yöntemini açıklar.\nElektrik ark kaynak yöntemi ile büyük çaplı borulara dik, tavan ve yatay konumda alın kaynağının yapılış yöntemini açıklar.\nElektrik ark kaynak yöntemi ile büyük çaplı borulara dik, tavan ve yatay konumda alın kaynağının yapılış yöntemini açıklar.\nElektrik ark kaynak yöntemi ile büyük çaplı borulara dik, tavan ve yatay konumda alın kaynağının yapılış yöntemini açıklar.\nElektrik ark kaynak yöntemi ile büyük çaplı borulara dik, tavan ve yatay konumda alın kaynağının yapılış yöntemini açıklar.\nElektrik ark kaynak yöntemi ile büyük çaplı borulara dik, tavan ve yatay konumda alın kaynağının yapılış yöntemini açıklar.\nElektrik ark kaynak yöntemi ile büyük çaplı borulara dik, tavan ve yatay konumda alın kaynağının yapılış yöntemini açıklar.\nElektrik ark kaynak yöntemi ile büyük çaplı borulara dik, tavan ve yatay konumda alın kaynağının yapılış yöntemini açıklar.\nElektrik ark kaynak yöntemi ile büyük çaplı borulara dik, tavan ve yatay konumda alın kaynağının yapılış yöntemini açıklar.\nElektrik ark kaynak yöntemi ile büyük çaplı borulara dik, tavan ve yatay konumda alın kaynağının yapılış yöntemini açıklar."
         }
       ],
@@ -610,7 +610,7 @@
         {
           "theme": "MİG-MAG ile Yatayda Küt Ek Kaynağı",
           "hours": "15",
-          "E": "MIG-MAG Kaynak Makinelerinde Manometrelerin Koruyucu Gaz Tüplerine\nTel Çapına Uygun Makaraların Değiştirilmesi\nMIG-MAG Kaynak Makinesini Kaynağa Hazırlama\nMıg-mag ile Küt Ek Kaynağı – Tel Hız Ayarı\nMıg-mag ile Küt Ek Kaynağı – Tel Çapına Uygun Koruyucu Gaz Basıncı Ayarı",
+          "E": "1.1. Mıg-mag Kaynak Makinesi Nin Kaynağı – 1.1.1. MIG-MAG Kaynak Makinelerinde Manometrelerin Koruyucu Gaz Tüplerine\n1.1. Mıg-mag Kaynak Makinesi Nin Kaynağı – 1.1.2. Tel Çapına Uygun Makaraların Değiştirilmesi\n1.1. Mıg-mag Kaynak Makinesi Nin Kaynağı – 1.1.3. MIG-MAG Kaynak Makinesini Kaynağa Hazırlama\n1.2. Mıg-mag ile Küt Ek Kaynağı – 1.2.1. Tel Hız Ayarı\n1.2. Mıg-mag ile Küt Ek Kaynağı – 1.2.2. Tel Çapına Uygun Koruyucu Gaz Basıncı Ayarı",
           "D": "MİG-MAG kaynak makinesini kaynağa hazır hale getirir.\nMİG-MAG kaynak makinesini kaynağa hazır hale getirir.\nMİG-MAG kaynak makinesini kaynağa hazır hale getirir.\nMİG-MAG ile küt ek kaynağı yapar.\nMİG-MAG ile küt ek kaynağı yapar.",
           "weights": "3,1,1,1,1"
         },
@@ -623,7 +623,7 @@
         {
           "theme": "MİG-MAG ile Yatayda Boru ve Profil Kaynağı",
           "hours": "15",
-          "E": "Kaynağa Hazırlama\nPuntalama\nKaynak",
+          "E": "3.1. Mıg-mag ile Boru Küt Ek Kaynağı Yöntemi – 3.1.1. Kaynağa Hazırlama\n3.1. Mıg-mag ile Boru Küt Ek Kaynağı Yöntemi – 3.1.2. Puntalama\n3.1. Mıg-mag ile Boru Küt Ek Kaynağı Yöntemi – 3.1.3. Kaynak",
           "D": "MİG-MAG ile boru küt ek kaynağı yapar.\nMİG-MAG ile boru küt ek kaynağı yapar.\nMİG-MAG ile profil kaynağı yapar.",
           "weights": "3,2,2"
         },
@@ -648,7 +648,7 @@
         {
           "theme": "MİG-MAG- TİG ile Büyük Çaplı Boruların Kaynağı",
           "hours": "40",
-          "E": "Büyük Çaplı Boruların Alın Kaynağı\nBüyük Çaplı Boruların Flanş Kaynağı\nBüyük Çaplı Boruların T Kaynağı\nBüyük Çaplı Boruların L Kaynağı",
+          "E": "7.1. Büyük Çaplı Boruların Alın Kaynağı\n7.2. Büyük Çaplı Boruların Flanş Kaynağı\n7.3. Büyük Çaplı Boruların T Kaynağı\n7.4. Büyük Çaplı Boruların L Kaynağı",
           "D": "MİG-MAG-TİG kaynak yöntemi ile büyük çaplı borulara dik, tavan ve yatay konumda alın kaynağı yapar.\nMİG-MAG-TİG kaynak yöntemi ile büyük çaplı borulara dik, tavan ve yatay konumda alın kaynağı yapar.\nMİG-MAG-TİG kaynak yöntemi ile büyük çaplı borulara dik, tavan ve yatay konumda flanş kaynağı yapar.\nMİG-MAG-TİG kaynak yöntemi ile büyük çaplı borulara dik, tavan ve yatay konumda flanş kaynağı yapar.",
           "weights": "10,2,2,2"
         }
@@ -670,47 +670,47 @@
         {
           "theme": "MİG-MAG ile Yatayda Küt Ek Kaynağı Yöntemi",
           "hours": "8",
-          "E": "MIG-MAG Kaynağında Kullanılan Gazların Özellikleri\nMIG-MAG Kaynak Makinesinde Kullanılan Tel Çapına Uygun Sürme\nMıg-mag Kaynak Makinesi – Kullanılan Tel Çapına Uygun Koruyucu Gaz Basıncının Ayarı\nMIG-MAG Kaynak Makinesinin Kaynağa Hazırlanması\nMIG-MAG Kaynağı ile Küt Ek Kaynağında Kullanılan Kaynak Parametreleri\nMIG-MAG Kaynağında Dikkat Edilecek Hususlar",
+          "E": "1.1. Mıg-mag Kaynak Makinesi – 1.1.1. MIG-MAG Kaynağında Kullanılan Gazların Özellikleri\n1.1. Mıg-mag Kaynak Makinesi – 1.1.2. MIG-MAG Kaynak Makinesinde Kullanılan Tel Çapına Uygun Sürme\n1.1. Mıg-mag Kaynak Makinesi – 1.1.3. Kullanılan Tel Çapına Uygun Koruyucu Gaz Basıncının Ayarı\n1.1. Mıg-mag Kaynak Makinesi – 1.1.4. MIG-MAG Kaynak Makinesinin Kaynağa Hazırlanması\n1.2. Mıg-mag ile Küt Ek Kaynağı – 1.2.1. MIG-MAG Kaynağı ile Küt Ek Kaynağında Kullanılan Kaynak Parametreleri\n1.2. Mıg-mag ile Küt Ek Kaynağı – 1.2.2. MIG-MAG Kaynağında Dikkat Edilecek Hususlar",
           "D": "MİG-MAG kaynak makinesini kaynağa hazırlamayı açıklar.\nMİG-MAG kaynak makinesini kaynağa hazırlamayı açıklar.\nMİG-MAG kaynak makinesini kaynağa hazırlamayı açıklar.\nMİG-MAG ile küt ek kaynak iş ve işlemleri açıklar.\nMİG-MAG ile küt ek kaynak iş ve işlemleri açıklar.\nMİG-MAG ile küt ek kaynak iş ve işlemleri açıklar."
         },
         {
           "theme": "MİG-MAG ile Yatayda Köşe Kaynağı Yöntemi",
           "hours": "12",
-          "E": "MIG-MAG ile İç Köşe Kaynağında Kullanılan Kaynak Parametreleri\nMIG-MAG ile İç Köşe Kaynağında Dikkat Edilecek Hususlar\nMIG-MAG ile Flanş Kaynağında Kullanılan Kaynak Parametreleri\nMIG-MAG ile Flanş Kaynağında Dikkat Edilecek Hususlar\nMIG-MAG ile Dış Köşe Kaynağında Kullanılan Kaynak Parametreleri\nMIG-MAG ile Dış Köşe Kaynağında Dikkat Edilecek Hususlar",
+          "E": "2.1. Mıg-mag ile İç Köşe Kaynağı – 2.1.1. MIG-MAG ile İç Köşe Kaynağında Kullanılan Kaynak Parametreleri\n2.1. Mıg-mag ile İç Köşe Kaynağı – 2.1.2. MIG-MAG ile İç Köşe Kaynağında Dikkat Edilecek Hususlar\n2.2. Mıg-mag ile Flanş Kaynağı – 2.2.1. MIG-MAG ile Flanş Kaynağında Kullanılan Kaynak Parametreleri\n2.2. Mıg-mag ile Flanş Kaynağı – 2.2.2. MIG-MAG ile Flanş Kaynağında Dikkat Edilecek Hususlar\n2.3. Mıg-mag ile Dış Köşe Kaynağı – 2.3.1. MIG-MAG ile Dış Köşe Kaynağında Kullanılan Kaynak Parametreleri\n2.3. Mıg-mag ile Dış Köşe Kaynağı – 2.3.2. MIG-MAG ile Dış Köşe Kaynağında Dikkat Edilecek Hususlar",
           "D": "MİG-MAG ile iç köşe kaynağı yöntemini açıklar.\nMİG-MAG ile iç köşe kaynağı yöntemini açıklar.\nMİG-MAG ile flanş kaynağı yöntemini açıklar.\nMİG-MAG ile flanş kaynağı yöntemini açıklar.\nMİG-MAG ile dış köşe kaynağı yöntemini açıklar.\nMİG-MAG ile dış köşe kaynağı yöntemini açıklar.",
           "weights": "2,2,2,1,1,1"
         },
         {
           "theme": "MİG-MAG ile Yatayda Boru ve Profil Kaynağı Yöntemi",
           "hours": "6",
-          "E": "MIG-MAG ile Boru Küt Ek Kaynağında Kullanılan Kaynak Parametreleri\nMIG-MAG ile Boru Küt Ek Kaynağında Dikkat Edilecek Hususlar\nMIG-MAG ile Profil Kaynağında Kullanılan Kaynak Parametreleri\nMIG-MAG ile Profil Kaynağında Dikkat Edilecek Hususlar",
+          "E": "3.1. Mıg-mag ile Boru Küt Ek Kaynağı Yöntemi – 3.1.1. MIG-MAG ile Boru Küt Ek Kaynağında Kullanılan Kaynak Parametreleri\n3.1. Mıg-mag ile Boru Küt Ek Kaynağı Yöntemi – 3.1.2. MIG-MAG ile Boru Küt Ek Kaynağında Dikkat Edilecek Hususlar\n3.2. MIG-MAG ile Profil Kaynağı – 3.2.1. MIG-MAG ile Profil Kaynağında Kullanılan Kaynak Parametreleri\n3.2. MIG-MAG ile Profil Kaynağı – 3.2.2. MIG-MAG ile Profil Kaynağında Dikkat Edilecek Hususlar",
           "D": "MİG-MAG ile boru küt ek kaynağı yöntemini açıklar.\nMİG-MAG ile boru küt ek kaynağı yöntemini açıklar.\nMİG-MAG ile profil kaynağı yöntemini açıklar.\nMİG-MAG ile profil kaynağı yöntemini açıklar.",
           "weights": "2,1,1,1"
         },
         {
           "theme": "MİG-MAG ile Pozisyon Kaynakları Yöntemi",
           "hours": "8",
-          "E": "Dik Pozisyonda Kaynakların Kullanıldığı Yerler\nMIG-MAG ile Dik Küt Ek Kaynağında Kullanılan Kaynak Parametreleri\nMIG-MAG ile Dik Küt Ek Kaynağında Dikkat Edilecek Hususlar\nSıcak Metal Düşmelerine Karşı Alınacak Güvenlik Önlemleri ve\nMIG-MAG ile Aşağıdan Yukarıya ve Yukarıdan Aşağıya Dik İç Köşe\nMIG-MAG ile Aşağıdan Yukarıya ve Yukarıdan Aşağıya Dik İç\nMIG-MAG ile Yan (Duvar) Kaynağında Küt Ek ve Bindirme Pozisyonlarında\nMIG-MAG ile Yan (Duvar) Kaynağında Kullanılan Kaynak Parametreleri",
+          "E": "4.1. Mıg-mag ile Dik Küt Ek Kaynağı – 4.1.1. Dik Pozisyonda Kaynakların Kullanıldığı Yerler\n4.1. Mıg-mag ile Dik Küt Ek Kaynağı – 4.1.2. MIG-MAG ile Dik Küt Ek Kaynağında Kullanılan Kaynak Parametreleri\n4.1. Mıg-mag ile Dik Küt Ek Kaynağı – 4.1.3. MIG-MAG ile Dik Küt Ek Kaynağında Dikkat Edilecek Hususlar\n4.1. Mıg-mag ile Dik Küt Ek Kaynağı – 4.1.4. Sıcak Metal Düşmelerine Karşı Alınacak Güvenlik Önlemleri ve\n4.2. Mıg-mag ile Dik Köşe Kaynağı – 4.2.1. MIG-MAG ile Aşağıdan Yukarıya ve Yukarıdan Aşağıya Dik İç Köşe\n4.2. Mıg-mag ile Dik Köşe Kaynağı – 4.2.2. MIG-MAG ile Aşağıdan Yukarıya ve Yukarıdan Aşağıya Dik İç\n4.3. Mıg-mag ile Yan (duvar) Kaynağı – 4.3.2. MIG-MAG ile Yan (Duvar) Kaynağında Küt Ek ve Bindirme Pozisyonlarında\n4.3. Mıg-mag ile Yan (duvar) Kaynağı – 4.3.1. MIG-MAG ile Yan (Duvar) Kaynağında Kullanılan Kaynak Parametreleri",
           "D": "MİG-MAG kaynak yöntemi ile dik küt ek kaynağı yöntemini açıklar.\nMİG-MAG kaynak yöntemi ile dik küt ek kaynağı yöntemini açıklar.\nMİG-MAG kaynak yöntemi ile dik küt ek kaynağı yöntemini açıklar.\nMİG-MAG kaynak yöntemi ile dik küt ek kaynağı yöntemini açıklar.\nMİG-MAG kaynak yöntemi ile dik küt ek kaynağı yöntemini açıklar.\nMİG-MAG kaynak yöntemi ile dik küt ek kaynağı yöntemini açıklar.\nMİG-MAG kaynak yöntemi ile dik küt ek kaynağı yöntemini açıklar.\nMİG-MAG kaynak yöntemi ile dik küt ek kaynağı yöntemini açıklar."
         },
         {
           "theme": "TİG Kaynağı Yöntemi",
           "hours": "16",
-          "E": "TIG Kaynağının Endüstrideki Yeri ve Önemi\nTIG Kaynak Yönteminin Diğer Kaynak Yöntemlerine Göre Avantaj ve Dezavantajları\nTIG Kaynağı için Gerekli Temel ve Yardımcı Elemanların Özellikleri\nAlaşımlı Çeliklerin Özellikleri\nTIG ile Alaşımlı Çeliklerin Kaynağının Yapılış Yöntemi\nTIG ile Alaşımlı Çeliklerin Kaynağında Dikkat Edilecek Hususlar\nAlüminyum ve Alaşımlarının Özellikleri\nTIG ile Alüminyum ve Alaşımlarının Kaynak Yöntemi\nTIG ile Alüminyum ve Alaşımlarının Kaynağında Dikkat Edilecek Hususlar\nBakır ve Alaşımlarının Özellikleri\nTIG ile Bakır ve Alaşımlarının Kaynağının Yapılış Yöntemi\nTIG ile Bakır ve Alaşımlarının Kaynağında Dikkat Edilecek Hususlar",
+          "E": "5.1. Tıg Kaynak Makinesini Kaynağa Hazırlama – 5.1.1. TIG Kaynağının Endüstrideki Yeri ve Önemi\n5.1. Tıg Kaynak Makinesini Kaynağa Hazırlama – 5.1.2. TIG Kaynak Yönteminin Diğer Kaynak Yöntemlerine Göre Avantaj ve Dezavantajları\n5.1. Tıg Kaynak Makinesini Kaynağa Hazırlama – 5.1.3. TIG Kaynağı için Gerekli Temel ve Yardımcı Elemanların Özellikleri\n5.2. Tıg ile Alaşımlı Çeliklerin Kaynağı – 5.2.1. Alaşımlı Çeliklerin Özellikleri\n5.2. Tıg ile Alaşımlı Çeliklerin Kaynağı – 5.2.2. TIG ile Alaşımlı Çeliklerin Kaynağının Yapılış Yöntemi\n5.2. Tıg ile Alaşımlı Çeliklerin Kaynağı – 5.2.3. TIG ile Alaşımlı Çeliklerin Kaynağında Dikkat Edilecek Hususlar\n5.3. Tıg ile Alüminyum ve Alaşımlarının Kaynağı – 5.3.1. Alüminyum ve Alaşımlarının Özellikleri\n5.3. Tıg ile Alüminyum ve Alaşımlarının Kaynağı – 5.3.2. TIG ile Alüminyum ve Alaşımlarının Kaynak Yöntemi\n5.3. Tıg ile Alüminyum ve Alaşımlarının Kaynağı – 5.3.3. TIG ile Alüminyum ve Alaşımlarının Kaynağında Dikkat Edilecek Hususlar\n5.4. Tıg ile Bakır ve Alaşımlarının Kaynağı – 5.4.1. Bakır ve Alaşımlarının Özellikleri\n5.4. Tıg ile Bakır ve Alaşımlarının Kaynağı – 5.4.2. TIG ile Bakır ve Alaşımlarının Kaynağının Yapılış Yöntemi\n5.4. Tıg ile Bakır ve Alaşımlarının Kaynağı – 5.4.3. TIG ile Bakır ve Alaşımlarının Kaynağında Dikkat Edilecek Hususlar",
           "D": "TİG kaynak makinesini kaynağa hazırlanması yöntemini açıklar.\nTİG kaynak makinesini kaynağa hazırlanması yöntemini açıklar.\nTİG kaynak makinesini kaynağa hazırlanması yöntemini açıklar.\nTİG ile alaşımlı çeliklere yatay konumda küt ek kaynağı yöntemini açıklar.\nTİG ile alaşımlı çeliklere yatay konumda küt ek kaynağı yöntemini açıklar.\nTİG ile alaşımlı çeliklere yatay konumda küt ek kaynağı yöntemini açıklar.\nTİG ile alüminyum ve alaşımlarının yatay konumda küt ek kaynağı yöntemini açıklar\nTİG ile alüminyum ve alaşımlarının yatay konumda küt ek kaynağı yöntemini açıklar\nTİG ile alüminyum ve alaşımlarının yatay konumda küt ek kaynağı yöntemini açıklar\nTİG ile bakır ve alaşımlarının yatay konumda küt ek kaynağı yöntemini açıklar\nTİG ile bakır ve alaşımlarının yatay konumda küt ek kaynağı yöntemini açıklar\nTİG ile bakır ve alaşımlarının yatay konumda küt ek kaynağı yöntemini açıklar",
           "weights": "1,2,3,1,1,1,2,2,1,1,2,2"
         },
         {
           "theme": "MİG Kaynağı Yöntemi",
           "hours": "12",
-          "E": "MIG Kaynağı ile MAG Kaynağı Arasındaki Farklar\nMIG Yöntemi ile Kaynatılan Paslanmaz Çeliklerin Sınıflandırılması\nMIG ile Alaşımlı Çeliklerin Kaynağının Yapılış Yöntemi\nMIG ile Alaşımlı Çeliklerin Kaynağında Dikkat Edilecek Hususlar\nYuvarlak Yuvalı Makaralar Kullanılmasının Gerekliliği\nMIG ile Alüminyum Alaşımlarının Kaynağının Yapılış Yöntemi\nArgon Helyum Karışımı Gazlar\nÇinko Yanmalarına Karşı Kişisel Koruyucular Kullanılmasının Gerekliliği\nMIG ile Bakır ve Alaşımlarının Kaynağının Yapılış Yöntemi\nMIG ile Bakır ve Alaşımlarının Kaynağında Dikkat Edilecek Hususlar\nÖzlü Tel Elektrotların Dolgu Kaynağında Kullanılmasının Önemi\nÖzlü Tel Çeşitleri / Özlü Tel ile Dolgu Kaynağının Yapılış Yöntemi",
+          "E": "6.1. Mıg ile Alaşımlı Çeliklerin Kaynağı – 6.1.1. MIG Kaynağı ile MAG Kaynağı Arasındaki Farklar\n6.1. Mıg ile Alaşımlı Çeliklerin Kaynağı – 6.1.2. MIG Yöntemi ile Kaynatılan Paslanmaz Çeliklerin Sınıflandırılması\n6.1. Mıg ile Alaşımlı Çeliklerin Kaynağı – 6.1.3. MIG ile Alaşımlı Çeliklerin Kaynağının Yapılış Yöntemi\n6.1. Mıg ile Alaşımlı Çeliklerin Kaynağı – 6.1.4. MIG ile Alaşımlı Çeliklerin Kaynağında Dikkat Edilecek Hususlar\n6.2. Mıg ile Alüminyum ve Alaşımlarının Kaynağı – 6.2.1. Yuvarlak Yuvalı Makaralar Kullanılmasının Gerekliliği\n6.2. Mıg ile Alüminyum ve Alaşımlarının Kaynağı – 6.2.2. MIG ile Alüminyum Alaşımlarının Kaynağının Yapılış Yöntemi\n6.3. Mıg ile Bakır ve Alaşımlarının Kaynağı – 6.3.1. Argon Helyum Karışımı Gazlar\n6.3. Mıg ile Bakır ve Alaşımlarının Kaynağı – 6.3.2. Çinko Yanmalarına Karşı Kişisel Koruyucular Kullanılmasının Gerekliliği\n6.3. Mıg ile Bakır ve Alaşımlarının Kaynağı – 6.3.3. MIG ile Bakır ve Alaşımlarının Kaynağının Yapılış Yöntemi\n6.3. Mıg ile Bakır ve Alaşımlarının Kaynağı – 6.3.4. MIG ile Bakır ve Alaşımlarının Kaynağında Dikkat Edilecek Hususlar\n6.4. Özlü Elektrotla Dolgu Kaynağı – 6.4.1. Özlü Tel Elektrotların Dolgu Kaynağında Kullanılmasının Önemi\n6.4. Özlü Elektrotla Dolgu Kaynağı – 6.4.2. Özlü Tel Çeşitleri / 6.4.3. Özlü Tel ile Dolgu Kaynağının Yapılış Yöntemi",
           "D": "MİG kaynak yöntemi ile alaşımlı çeliklere yatay konumda küt ek kaynağı yöntemini açıklar\nMİG kaynak yöntemi ile alaşımlı çeliklere yatay konumda küt ek kaynağı yöntemini açıklar\nMİG kaynak yöntemi ile alaşımlı çeliklere yatay konumda küt ek kaynağı yöntemini açıklar\nMİG kaynak yöntemi ile alaşımlı çeliklere yatay konumda küt ek kaynağı yöntemini açıklar\nMİG kaynak yöntemi ile alaşımlı çeliklere yatay konumda küt ek kaynağı yöntemini açıklar\nMİG kaynak yöntemi ile alaşımlı çeliklere yatay konumda küt ek kaynağı yöntemini açıklar\nMİG kaynak yöntemi ile alaşımlı çeliklere yatay konumda küt ek kaynağı yöntemini açıklar\nMİG kaynak yöntemi ile alaşımlı çeliklere yatay konumda küt ek kaynağı yöntemini açıklar\nMİG kaynak yöntemi ile alaşımlı çeliklere yatay konumda küt ek kaynağı yöntemini açıklar\nMİG kaynak yöntemi ile alaşımlı çeliklere yatay konumda küt ek kaynağı yöntemini açıklar\nMİG kaynak yöntemi ile alaşımlı çeliklere yatay konumda küt ek kaynağı yöntemini açıklar\nMİG kaynak yöntemi ile alaşımlı çeliklere yatay konumda küt ek kaynağı yöntemini açıklar",
           "weights": "2,1,1,2,1,1,2,1,1,2,1,1"
         },
         {
           "theme": "MİG-MAG-TİG ile Büyük Çaplı Boruların Kaynağı Yöntemi",
           "hours": "10",
-          "E": "Büyük Çaplı Boruların Alın Kaynaklarında Parçaların Alıştırılması\nKaynak Ağzı Açılması Gerekliliği\nKaynak Yönteminin Yapılışı\nKaynak Yönteminin Uygulanışı ve Kaynak Sonrası Yapılacak İşlemler\nBüyük Çaplı Boruların Flanş Kaynaklarında Parçaların Alıştırılması\nT Birleştirme Yapılacak Boruların Arakesitleri\nBüyük Çaplı Boruların T Kaynaklarında Parçaların Alıştırılması\nKaynak Ağzı Açılması\nBüyük Çaplı Boruların L Kaynaklarında Parçaların Alıştırılması",
+          "E": "7.1. Büyük Çaplı Boruların Alın Kaynağı – 7.1.1. Büyük Çaplı Boruların Alın Kaynaklarında Parçaların Alıştırılması\n7.1. Büyük Çaplı Boruların Alın Kaynağı – 7.1.2. Kaynak Ağzı Açılması Gerekliliği\n7.1. Büyük Çaplı Boruların Alın Kaynağı – 7.1.3. Kaynak Yönteminin Yapılışı\n7.1. Büyük Çaplı Boruların Alın Kaynağı – 7.1.4. Kaynak Yönteminin Uygulanışı ve Kaynak Sonrası Yapılacak İşlemler\n7.2. Büyük Çaplı Boruların Flanş Kaynağı – 7.2.1. Büyük Çaplı Boruların Flanş Kaynaklarında Parçaların Alıştırılması\n7.3. Büyük Çaplı Boruların T Kaynağı – 7.3.1. T Birleştirme Yapılacak Boruların Arakesitleri\n7.3. Büyük Çaplı Boruların T Kaynağı – 7.3.2. Büyük Çaplı Boruların T Kaynaklarında Parçaların Alıştırılması\n7.3. Büyük Çaplı Boruların T Kaynağı – 7.3.3. Kaynak Ağzı Açılması\n7.4. Büyük Çaplı Boruların L Kaynağı – 7.4.1. Büyük Çaplı Boruların L Kaynaklarında Parçaların Alıştırılması",
           "D": "MİG-MAG-TİG kaynak yöntemi ile büyük çaplı borulara dik, tavan ve yatay konumda alın kaynağı yöntemini açıklar\nMİG-MAG-TİG kaynak yöntemi ile büyük çaplı borulara dik, tavan ve yatay konumda alın kaynağı yöntemini açıklar\nMİG-MAG-TİG kaynak yöntemi ile büyük çaplı borulara dik, tavan ve yatay konumda alın kaynağı yöntemini açıklar\nMİG-MAG-TİG kaynak yöntemi ile büyük çaplı borulara dik, tavan ve yatay konumda flanş kaynağı yöntemini açıklar\nMİG-MAG-TİG kaynak yöntemi ile büyük çaplı borulara dik, tavan ve yatay konumda flanş kaynağı yöntemini açıklar\nMİG-MAG-TİG kaynak yöntemi ile büyük çaplı borulara dik, tavan ve yatay konumda flanş kaynağı yöntemini açıklar\nMİG-MAG-TİG kaynak yöntemi ile büyük çaplı borulara dik, tavan ve yatay konumda T birleştirme kaynağı yöntemini açıklar\nMİG-MAG-TİG kaynak yöntemi ile büyük çaplı borulara dik, tavan ve yatay konumda T birleştirme kaynağı yöntemini açıklar\nMİG-MAG-TİG kaynak yöntemi ile büyük çaplı borulara dik, tavan ve yatay konumda T birleştirme kaynağı yöntemini açıklar",
           "weights": "1,1,1,1,3,3,1,2,2"
         }
@@ -870,6 +870,546 @@
       "year": "2026-2027",
       "revision": 1,
       "book": "/upload/dersmateryali/pdf/METAL DOĞRAMA TEKNOLOJİSİ 11 (Metal Teknolojisi).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "MAKİNE ELEMANLARI 11-12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/metal.rar",
+      "units": [
+        {
+          "theme": "Birleştirme Elemanları",
+          "hours": "36",
+          "E": "Makineler\nSökülebilen Birleştirme Elemanları\nSökülemeyen Birleştirme Elemanları\nYağlar Ve Yağlama",
+          "D": "Makinenin tanımını yaparak sınıflandırır.\nKuvvet-enerji üreten makinaları listelemesi sağlanır.\nİş (almaç) makinalarını listelemesi sağlanır.\nSökülebilen birleştirme elemanlarının tanıtarak kullanıldığı yerleri açıklar.\nKamaların tanımı ve kullanıldığı yerleri açıklanır.\nPimlerin tanımı ve kullanıldığı yerleri açıklanır.\nVidaların tanımı, çeşitleri ve kullanıldığı yerleri açıklanır.\nCıvata ve somunun tanımı, çeşitleri ve kullanıldığı yerleri açıklanır.\nSaplamalar, rondela ve emniyet saclarının tanımı, çeşitleri ve kullanıldığı yerleri açıklanır.\nSökülemeyen birleştirme elemanlarının tanıtarak kullanıldığı yerleri açıklar.\nPerçinlerin tanımı ve çeşitleri açıklanır.\nPerçinleme işleminde dikkat edilecek hususlar sıralanır.\nKaynaklı birleştirmenin tanımı ve çeşitleri açıklanır.\nKaynaklı birleştirme işlemlerinde dikkat edilecek hususlar sıralanır."
+        },
+        {
+          "theme": "Hareket İletme Elemanları",
+          "hours": "36",
+          "E": "Miller, Muylu Ve Yataklar\nKayış, Kasnak, Dişli Çark Ve Zincirler\nKavramalar\nKaldırma Ve Taşıma Araçları",
+          "D": "Miller, muylular ve yatakların tanımını yaparak kullanıldığı yerleri açıklar.\nMillerin tanımı ve çeşitlerini açıklar.\nMillerin kullanıldığı yerleri sıralar.\nMuyluların tanımı ve çeşitlerini açıklar.\nMuyluların kullanıldığı yerleri sıralar.\nYatakların tanımı ve çeşitlerini açıklar.\nYatakların kullanıldığı yerleri sıralar.\nYatakların temizlenmesi ve yağlanmasını açıklar.\nYatakların sökülüp takılmasını açıklar.\nKayış, kasnak, dişli çarklar ve zincirlerin tanımını yaparak kullanıldığı yerleri açıklar.\nKasnağın tanımı ve çeşitlerini açıklar.\nKasnağın kullanıldığı yerleri listeler.\nKayışların tanımı ve çeşitlerini açıklar.\nKayışların kullanıldığı yerleri listeler."
+        }
+      ],
+      "hash": "a0b8c66cc0f427f23b141c855f1449ce0431c8f1efdaadfdb580068445e12a2d",
+      "formDate": "10.07.2025",
+      "grade": "11-12",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/MAKİNE ELEMANLARI 11-12 (Makine ve Tasarım Tek).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "OKSİ-GAZ KAYNAĞI 12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/metal.rar",
+      "units": [
+        {
+          "theme": "Oksi-Gaz ile Yatay Köşe Kaynakları",
+          "hours": "35",
+          "E": "Yatayda Telsiz Dış Köşe Kaynağı\nYatayda Telli Dış Köşe Kaynağı\nYatayda Telli İç Köşe Kaynağı\nFlanş Kaynağı",
+          "D": "Yatayda telsiz dış köşe kaynağı yapar.\nYatayda telsiz dış köşe kaynağı yapma işlem sırasını sıralatır.\nYatayda telsiz dış köşe kaynağı yaptırır.\nYatayda telli dış köşe kaynağı yapar.\nYatayda sağdan sola – soldan sağa telli dış köşe kaynağı yapma işlem sırasını sıralatır.\nYatayda sağdan sola – soldan sağa telli dış köşe kaynağını yaptırır.\nYatayda telli iç köşe kaynağı yapar.\nYatayda sağdan sola – soldan sağa telli iç köşe kaynağı yapma işlem sırasını sıralatır.\nYatayda sağdan sola – soldan sağa telli iç köşe kaynağını yaptırır.\nFlanş kaynağı yapar.\nYatayda sağdan sola – soldan sağa flanş kaynağı yapma işlem sırasını sıralatır.\nYatayda sağdan sola – soldan sağa flanş kaynağını yaptırır."
+        },
+        {
+          "theme": "Oksi Gaz ile Boru ve Profillerin Kaynağı",
+          "hours": "35",
+          "E": "Küçük Çaplı Boruların Alın Kaynağı\nKüçük Çaplı Boruların T Kaynağı\nProfillere Küt Ek Kaynağı\nProfillere Köşe Kaynağı",
+          "D": "Küçük çaplı boruların alın kaynağını yapar.\nBoru çeşitlerini sıralatır.\nBoru kaynağında dikkat edilecek hususları açıklatır.\nKüçük çaplı boruların alın kaynağını yaptırır.\nKüçük çaplı boruların T kaynağı yapar.\nAra kesiti açıklatır.\nKüçük çaplı boruların T kaynağını yaptırır.\nProfillere küt ek kaynağı yapar.\nProfil boruların küt ek kaynağında kaynak yönü sırasının önemini açıklatır.\nYatayda profil boruların küt ek kaynağını yaptırır.\nSızdırmazlık kontrolü yaptırır.\nProfillere köşe kaynağı yapar.\nProfil boruların köşe birleştirme yöntemlerini sıralatır.\nYatayda profil boruların köşe kaynağını yaptırır."
+        },
+        {
+          "theme": "Oksi Gaz ile Dikey Kaynaklar",
+          "hours": "45",
+          "E": "Aşağıdan Yukarıya / Yukarıdan Aşağıya Telli Dik Küt Ek Kaynağı\nYukarıdan Aşağıya Telsiz Dış Köşe Kaynağı\nYukarıdan Aşağıya Telli Dış Köşe Kaynağı\nTelli Dik İç Köşe Kaynağı\nDik Konumda Flanş Kaynağı",
+          "D": "Aşağıdan yukarıya / yukarıdan aşağıya telli dik küt ek kaynağı yapar.\nDik kaynaklarda parça kalınlığına göre kaynak yönü seçimini açıklatır.\nAşağıdan yukarıya telli dik küt ek kaynağını yaptırır.\nYukarıdan aşağıya telli dik küt ek kaynağını yaptırır.\nYukarıdan aşağıya telsiz dış köşe kaynağı yapar.\nYukarıdan aşağıya telsiz dış köşe kaynağında dikkat edilecek hususları açıklatır.\nYukarıdan aşağıya telsiz dış köşe kaynağı yaptırır.\nYukarıdan aşağıya telli dış köşe kaynağı yapar.\nYukarıdan aşağıya telli dış köşe kaynağının yapılış yöntemini açıklatır.\nYukarıdan aşağıya telli dış köşe kaynağı yaptırır.\nTelli dik iç köşe kaynağı yapar.\nAşağıdan yukarıya / yukarıdan aşağıya telli dik iç köşe kaynağının yapılış yöntemini açıklatır.\nAşağıdan yukarıya telli iç köşe kaynağını ya yaptırır.\nYukarıdan aşağıya telli iç köşe kaynağını yaptırır."
+        },
+        {
+          "theme": "Oksi Gaz ile Korniş ve Tavan Kaynakları",
+          "hours": "25",
+          "E": "Yan Küt Ek Kaynağı\nTavan Küt Ek Kaynağı\nTavan İç Köşe Kaynağı",
+          "D": "Yan küt ek kaynağı yapar.\nYan küt ek kaynağının yapılış yöntemini açıklatır.\nSağdan sola yan küt ek kaynağını yaptırır.\nTavan küt ek kaynağı yapar.\nSağdan sola ve soldan sağa tavan küt ek kaynaklarının yapılış yöntemlerini açıklatır.\nSağdan sola tavan küt ek kaynağı yaptırır.\nSoldan sağa tavan küt ek kaynağı yaptırır.\nTavan iç köşe kaynağı yapar.\nSağdan sola tavan iç köşe kaynağının yapılış yöntemini açıklatır.\nSağdan sola tavan iç köşe kaynağı yaptırır."
+        },
+        {
+          "theme": "Oksi Gaz ile Dökme Demir ve Alüminyum Kaynağı",
+          "hours": "20",
+          "E": "Oksi Gaz İle Dökme Demir Kaynağı\nOksi Gaz İle Alüminyum Kaynağı",
+          "D": "Oksi gaz ile dökme demir kaynağı yapar.\nDökme demiri tanımlayarak çeşitlerini sıralatır.\nDökme demirlerin içerisindeki elementleri sıralatır.\nDöküm gereçlerin kaynağa hazırlık aşamalarını sıralatır.\nOksi Gaz ile dökme demir çeşitlerinin kaynağını yaptırır.\nOksi gaz ile alüminyum kaynağı yapar.\nElement ve alaşımı açıklatır.\nAlüminyumu ve alaşımlarının özelliklerini açıklatır.\nOksi Gaz ile alüminyum gereçlerin kaynağını yaptırır."
+        },
+        {
+          "theme": "Oksi Gaz ile Bakır ve Alaşımlarının Kaynağı",
+          "hours": "20",
+          "E": "Oksi Gaz İle Bakır Kaynağı\nOksi Gaz İle Pirinç Kaynağı\nOksi Gaz İle Bronz Kaynağı",
+          "D": "Oksi gaz ile bakır kaynağı yapar.\nBakır ve çeşitlerini açıklatır.\nBakır gereçlerin kaynağına etki eden faktörleri sıralatır.\nOksi Gaz ile bakır gereçlerin kaynağını yaptırır.\nOksi gaz ile bakır kaynağı yapar.\nPirinci ve çeşitlerini açıklatır.\nPirinç gereçlerin kaynağına etki eden faktörleri sıralatır.\nOksi Gaz ile pirinç gereçlerin kaynağını yaptırır.\nOksi gaz ile bronz kaynağı yapar.\nBronz ve çeşitlerini açıklatır.\nBronz gereçlerin kaynağına etki eden faktörleri sıralatır.\nOksi Gaz ile bronz gereçlerin kaynağını yaptırır."
+        }
+      ],
+      "hash": "542f93550204e2cf4e958084eec83155fc3cd81ca4303faf4edc55a3c398d72e",
+      "formDate": "10.07.2025",
+      "grade": "12",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/OKSİ-GAZ KAYNAĞI 11-12 (Metal Teknolojisi).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "ÇELİK YAPILANDIRMA 12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/metal.rar",
+      "units": [
+        {
+          "theme": "İmalat Tasarımı ve Hazırlığı",
+          "hours": "36",
+          "E": "İmalatı/ Tasarımı Yapılacak Ürünü Tespit Etme.\nÇelik Konstrüksiyon ve Elemanlarının Yapım Resmi\nProjelendirilmiş Montaj, Yapım Resimleri Yardımı İle Malzeme ve Maliyet Analizi\nİmalatı Yapılacak Çelik Konstrüksiyon Malzemesini Temin Etme.\nİmalatı Yapılacak Çelik Konstrüksiyonun Üretim Yöntem ve Teknikleri",
+          "D": "İmalatı/ tasarımı yapılacak ürünü tespit eder.\nÇelik yapılarda tasarım yaklaşımlarını sıralaması sağlanır.\nÇelik yapıların tasarım sürecini açıklaması sağlanır.\nÇelik yapı çeşitlerini sıralaması sağlanır.\nÇelik yapı imalatında kullanılan birleştirme yöntemlerini sıralaması sağlanır.\nÇelik yapılardaki sistem ve mekanizmaları açıklaması sağlanır.\nİmalatı yapılacak çelik yapıyı tespit etmesi sağlanır.\nİmalatla ilgili teknik bilgiler toplaması sağlanır.\nProje hazırlığı yapması sağlanır.\nÇelik konstrüksiyon ve elemanlarının yapım resmini çizer.\nYapı çeliklerinin kullanım alanlarını açıklaması sağlanır.\nKuvvet hesaplamalarına etki eden faktörleri sıralaması sağlanır.\nİmalatı yapılacak çelik yapının dayanım hesaplarını yapması sağlanır.\nİmalatı yapılacak çelik yapının moment ve ağırlık merkezi hesaplarını yapması sağlanır."
+        },
+        {
+          "theme": "İmalatta Montaj",
+          "hours": "20",
+          "E": "Alt Grupları\nAlt Grupların Birbiri ile Birleştirilmesi",
+          "D": "Alt grupları yapar.\nBirleştirme yöntemlerini sıralaması sağlanır.\nBirleştirme sırasında meydana gelen çarpılmalara karşı alınacak tedbirleri sıralaması sağlanır.\nKalıp yapım tekniklerini açıklaması sağlanır.\nAlt grupların birbiri ile birleştirilmesinde dikkat edilecek hususları açıklaması sağlanır.\nİmalatı yapılacak alt grupların birleştirme zeminini/kalıbını tasarlaması ve hazırlaması sağlanır.\nKalıplarda/serbest zeminde alt grupların birleştirmesini yapması sağlanır.\nAlt grupların birleştirmesi sonrası ölçü ve gönye kontrolünü yapması sağlanır.\nAlt grupların birleştirilmesi sonrası oluşan çarpılmaların düzeltilmesi sağlanır.\nAlt grupların birbiri ile birleştirilmesini yapar.\nGrupların birleştirileceği zemin türlerini sıralaması sağlanır.\nGrupların birbiri ile birleştirmesinde dikkat edilecek hususları açıklaması sağlanır.\nGrupların birbiri ile birleştirmesinde görülen çarpılma nedenlerini ve alınacak önlemleri sıralaması sağlanır.\nBirleştirme yöntemine göre malzeme ve araç-gereç hazırlığı yapması sağlanır."
+        },
+        {
+          "theme": "Sevkiyat ve Yerine / Şantiyede Montaj",
+          "hours": "16",
+          "E": "Grup ve Alt Grupların Montaj Sırasına Göre Nakliyesi\nGrup ve Alt Grupları Yerinde/Yerine Montaj",
+          "D": "Grup ve alt grupların montaj sırasına göre nakliyesini yapar.\nAmbalaj ve etiketleme yöntemlerini sıralamasını sağlanır.\nSevkiyatı yapılacak grupları montaj sırasına göre listelemesi sağlanır.\nYükleme-indirme ve sevkiyat sırasında oluşabilecek kazalara karşı alınacak güvenlik tedbirlerini alması sağlanır.\nKaldırma/indirme, yükleme alet ve makinalarını tanıması, kullanması sağlanır.\nSevkiyatı yapılacak grupları montaj sırasına göre numaralandırıp /kodlaması sağlanır.\nTaşıma iskeleleri kurması sağlanır.\nMontaj parçalarının nakliyesini yapması sağlanır.\nGrup ve alt grupları yerinde/yerine montaj yapar.\nMontajda kullanılacak araç ve gereçleri listelemesi sağlanır.\nGrupların zemine montajında kullanılan bağlama yöntemlerini açıklaması sağlanır.\nŞantiyede/yerinde montajda dikkat edilecek hususları açıklaması sağlanır.\nMontajda kullanılacak araç ve gereçleri hazırlar.\nSeçilen birleştirme yöntemi ile grupların/alt grupların birbirine veya zemine montajını yapması sağlanır."
+        }
+      ],
+      "hash": "9d69df5798649d853009e58a20613583fad95019d20c4c88e2a76539f635dd6e",
+      "formDate": "10.07.2025",
+      "grade": "12",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "İLERİ DÜZEY METAL İŞLEME 12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/metal.rar",
+      "units": [
+        {
+          "theme": "NC ve CNC İş Tezgâhları",
+          "hours": "28",
+          "E": "1.1. Nc ve Cnc İştezgahları – 1.1.1. NC ve CNC’nin Endüstride Kullanım Alanları\n1.1. Nc ve Cnc İştezgahları – 1.1.2. NC ve CNC Iş Tezgâhlarının Avantaj ve Dezavantajları\n1.1. Nc ve Cnc İştezgahları – 1.1.3. NC ve CNC Kesme Tezgâhlarının Çeşitleri\n1.1. Nc ve Cnc İştezgahları – 1.1.4. NC ve CNC Kesme Tezgâhlarının Çalışma Sistemleri,\n1.1. Nc ve Cnc İştezgahları – 1.1.5. NC ve CNC Bükme Tezgâhlarının Çeşitleri\n1.1. Nc ve Cnc İştezgahları – 1.1.6. NC ve CNC Bükme Tezgâhlarının Çalışma Sistemleri,\n1.2. Kesme ve Bükme Yapılacak İş Alanında Alınması Gereken – 1.2.1. Kesme ve Bükme işlemlerinde Kullanılacak Kişisel Koruyucu\n1.2. Kesme ve Bükme Yapılacak İş Alanında Alınması Gereken – 1.2.2. NC ve CNC Kesme ve Bükme Tezgâhlarının\n1.3. Kesilecek ve Bükülecek Parçaların İmalat Resmi – 1.3.1. Iki Boyutlu çizimin Yapılması ve Üretim Programının Hazırlanması",
+          "D": "NC ve CNC İş Tezgâhlarını tanır.\nNC ve CNC’ nin endüstrideki kullanım alanlarını açıklar.\nNC ve CNC kesme tezgâhlarının çeşitlerini sıralar.\nNC ve CNC kesme tezgâhlarının çalışma sistemlerini ve genel özelliklerini açıklar.\nNC ve CNC bükme tezgâhlarının çeşitlerini sıralar.\nNC ve CNC bükme tezgâhlarının çalışma sistemlerini ve genel özelliklerini açıklar.\nKesme / Bükme yapılacak iş alanında alınması gereken güvenlik kurallarını açıklar.\nKişisel koruyucu donanımları tanır ve kullanır.\nKişisel, makine ve araç gereçlerin güvenlik donanımlarını kullanmanın çalışan ve iş güvenliği açısından önemini açıklar."
+        },
+        {
+          "theme": "NC ve CNC’ de Kesme",
+          "hours": "18",
+          "E": "NC Ve CNC Tezgâhın Kesme Parametrelerini Belirleme\nNC Ve CNC Tezgâhta Kesim İşlemini Yapma\nKesim Sonrası İşlemleri Yapma",
+          "D": "NC ve CNC tezgâhın kesme parametrelerini belirler.\nNC ve CNC kesme tezgâhlarında çalışma öncesi bakım ve kontrolün önemini açıklar.\nNC ve CNC kesim tezgâhlarında kesme işlemini işlem sırasına göre açıklar.\nNC ve CNC kesme tezgâhlarının çalışma öncesi kontrollerini yapar.\nNC ve CNC kesme tezgâhının kesim özelliklerine uygun kesicileri seçer.\nCNC kesme tezgâhlarında kullanılan gazları listeler.\nCNC kesme tezgâhlarında kullanılan gaz basınçlarını açıklar.\nNC ve CNC tezgâhta kesim işlemini yapar.\nNC ve CNC’ de kesilecek malzemeyi tezgâh tablasına yükler, gönyesinde bağlar.\nCNC kesme tezgâhında kesiciyi referans noktasına gönderir.\nHazırladığı program ya da verileri CNC kesme tezgâhına aktarır.\nNC ve CNC kesim tezgâhında kesme işlemini yapar.\nNC ve CNC kesme tezgâhını emniyetli şekilde kapatır."
+        },
+        {
+          "theme": "NC ve CNC’ de Bükme",
+          "hours": "18",
+          "E": "3.1. Nc ve Cnc Tezgâhların Bükme Parametrelerini Belirlemek – 3.1.1. NC ve CNC Bükme Tezgâhlarında Çalışma Öncesi Yapılacak Kontroller\n3.1. Nc ve Cnc Tezgâhların Bükme Parametrelerini Belirlemek – 3.1.2. NC ve CNC Bükme Tezgâhlarında Dikkat Edilecek Hususlar\n3.1. Nc ve Cnc Tezgâhların Bükme Parametrelerini Belirlemek – 3.1.3. NC, CNC Büküm Tezgâhlarında Bükme Işlem Sırası\n3.1. Nc ve Cnc Tezgâhların Bükme Parametrelerini Belirlemek – 3.1.4. NC ve CNC Bükme Tezgâhlarında Kalıp Seçimi ve Büküm Tabloları\n3.1. Nc ve Cnc Tezgâhların Bükme Parametrelerini Belirlemek – 3.1.5. NC ve CNC Bükme Tezgâhlarında Büküm Hataları\n3.2. Nc ve Cnc Tezgâhlarda Büküm İşlemini Yapmak – 3.2.1. NC ve CNC Tezgâhlarında Büküm Programının Hazırlanması\n3.2. Nc ve Cnc Tezgâhlarda Büküm İşlemini Yapmak – 3.2.2. NC ve CNC Tezgâhlarında Büküm Işleminin Uygulanması",
+          "D": "NC ve CNC tezgâhın bükme parametrelerini belirler.\nNC ve CNC bükme tezgâhlarının çalışma öncesi kontrollerini yapar.\nCNC bükme tezgâhına hazırladığı çizim/programı aktarır.\nCNC bükme tezgâhında iş simülasyonunu yapar, simülasyonu çalıştırır.\nBükülecek iş parçasının açınım boyu hesaplamasını yapar.\nBükme işleminde kullanılan kalıp çeşitlerini sıralar.\nBüküm programına uygun kalıbı seçer.",
+          "weights": "1,2,3,9,2,5,5"
+        },
+        {
+          "theme": "NC ve CNC’ de Üretim Sonrası İşlemler",
+          "hours": "8",
+          "E": "4.1. Ürün Kontrol ve Sevk İşlemleri – 4.1.1. Işlenen Malzemelere Yönelik Toplama Tasnif ve Temizleme Işlemleri\n4.1. Ürün Kontrol ve Sevk İşlemleri – 4.1.2. Kesilen ve Bükülen Parçaların Ölçme ve Kontrol Işlemleri\n4.1. Ürün Kontrol ve Sevk İşlemleri – 4.1.3. Imalat Bilgi Formlarını Düzenleme\n4.1. Ürün Kontrol ve Sevk İşlemleri – 4.1.4. Tasnif Edilerek Istiflenen Parçaların Stok Alanına Sevk Edilmesi\n4.2. Makine Kontrol ve Bakım İşlemleri – 4.2.1. Iş Tezgâhlarında Oluşması Muhtemel Arızalar\n4.2. Makine Kontrol ve Bakım İşlemleri – 4.2.2. Iş Tezgâhlarının Periyodik Bakım ve Kontrol Işlemleri\n4.2. Makine Kontrol ve Bakım İşlemleri – 4.2.3. Periyodik Bakım Kartları\n4.2. Makine Kontrol ve Bakım İşlemleri – 4.2.4. Tezgâhta Oluşan Arızalar Için Arıza Bildiriminde Bulunma",
+          "D": "Ürün kontrol ve sevk işlemlerini yapar.\nİşlenen malzemelere yönelik toplama, tasnif ve temizleme işlemlerini yapar.\nKesilen/bükülen malzemelerin gerekli kontrollerini yaparak hatalı ürünleri ayırır.\nİmalat bilgi formlarını (üretim takip, ürün etiketi, kalite kontrol, hurda takip, sevk) düzenler.\nKontrol ve bakım işlemlerini yapar.\nİş Tezgâhlarında oluşması muhtemel sorunları sıralar.\nİş Tezgâhlarının günlük, haftalık ve aylık bakım işlemlerini açıklar ve yapar.\nİş Tezgâhlarının periyodik bakımlarını bakım kartına işler.",
+          "weights": "3,4,3,3,3,7,1,1"
+        }
+      ],
+      "hash": "6cbff6670a4dbc8dfa2e79f396202e34ef4866d21d70905de61d7da557617b5c",
+      "formDate": "10.07.2025",
+      "grade": "12",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/İLERİ DÜZEY METAL İŞLEME 11-12 (Metal Teknolojisi).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "İLERİ KAYNAK YÖNTEMLERİ 12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/metal.rar",
+      "units": [
+        {
+          "theme": "Tozaltı Kaynağı",
+          "hours": "26",
+          "E": "1.1. İş Sağlığı ve Güvenliği Kurallarıyla Kişisel Koruyucu Donanımlar – 1.1.1. Kaynaklı İmalat Süreçlerinin Çalışan Sağlığı Açısından Tehlikeleri\n1.1.3. Makine ve Kaynak Ekipmanlarına Ait Koruyucu Donanımlar / 1.2.1. Tozaltı Kaynak Yönteminin Tanımı\n1.2. Tozaltı Kaynak Yöntemi – 1.2.2. Tozaltı Kaynak Yönteminin Kullanım Alanları\n1.2.3. Tozaltı Kaynak Yönteminin Endüstrideki Önemi / 1.3.1. Tozaltı Kaynak Makinesi Çeşitleri\n1.3. Tozaltı Kaynak Donanımı – 1.3.2. Tozaltı Kaynak Makinesinin Kısımları\n1.4. Tozaltı Kaynak Sarf Malzemeleri – 1.4.1. Koruyucu Toz Çeşitleri / 1.4.2. Koruyucu Tozların Özellikleri ve Kaynağa Etkileri\n1.4. Tozaltı Kaynak Sarf Malzemeleri – 1.4.3. Tel Elektrot Çeşitleri\n1.4.4. Tel Elektrotların Özellikleri ve Kullanım Alanları / 1.5.1. Tozaltı Kaynağı İle Yatayda Küt Ek Kaynağı Yapılırken Dikkat Edilecek Hususlar\n1.5. Yatayda Küt Ek Kaynağı – 1.5.2. Tozaltı Kaynağı İle Yatayda Küt Ek Kaynağının Yapılış Yöntemi\n1.6. Yatayda İç Köşe Kaynağı – 1.6.1. Tozaltı Kaynağı İle Yatayda İç Köşe Kaynağı Yapılırken Dikkat Edilecek Hususlar\n1.7. Düz ve Silindirik Yüzeylerin Dolgu Kaynağı – 1.7.1. Düz ve Silindirik Yüzeylerin Dolgu Kaynağında Kullanılan Elektrotlar\n1.7. Düz ve Silindirik Yüzeylerin Dolgu Kaynağı – 1.7.2. Tozaltı Kaynağı İle Düz Yüzeylerde Dolgu Kaynağı Yapılışı",
+          "D": "İş sağlığı ve güvenliği kurallarını ve kişisel koruyucuları kullanılmasının çalışanların sağlığı açısından önemini açıklar.\nKişisel koruyucu donanımların kullanılmasının çalışanların sağlığı açısından önemini açıklar.\nMakine araç gereçlerin koruyucularının kullanılmasının kişisel ve makine araç gereçlerin güvenliği açısından önemini açıklar.\nTozaltı kaynak yöntemini açıklar.\nTozaltı kaynak yöntemini açıklar\nTozaltı kaynak yönteminin kullanım alanlarını açıklar.\nTozaltı kaynak donanımını açıklar.\nTozaltı kaynak makinesi çeşitlerini sıralar\nTozaltı kaynak ünitesinin kısımlarını açıklar.\nTozaltı kaynağı sarf malzemelerini açıklar.\nKoruyucu toz çeşitlerini sıralar.\nKoruyucu tozların özelliklerini ve kaynağa etkilerini açıklar",
+          "weights": "12,2,1,15,8,8,2,9,10,2,2,2"
+        },
+        {
+          "theme": "Özel Kaynak Yöntemleri",
+          "hours": "22",
+          "E": "2.1. Projeksiyon (kabartmalı) Kaynak Yöntemi – 2.1.1. Projeksiyon (Kabartmalı) Kaynak Yönteminin Yapılışı\n2.1.4. Projeksiyon (Kabartmalı) Kaynak Yöntemi İle Kaynatılan Malzemeler / 2.2.3. Yakma Alın Kaynak Yönteminin Üstünlükleri\n2.2.4. Yakma Alın Kaynak Yöntemi ile kaynatılan Malzemeler / 2.3.3. Basınç Alın Kaynak Yönteminin Üstünlükleri\n2.3.4. Basınç Alın Kaynak Yöntemi İle Kaynatılan Malzemeleri / 2.4.2. Yüksek Frekans Direnç Kaynağının Endüstrideki Yeri ve Önemi\n2.4.3. Yüksek Frekans Direnç Kaynak Yönteminin Üstünlükleri / 2.5.2. Elektron Işın Kaynağının Endüstrideki Yeri ve Önemi\n2.5.3. Elektron Işın Kaynak Yönteminin Üstünlükleri / 2.6.2. Lazer Işın Kaynağının Endüstrideki Yeri ve Önemi\n2.6.3. Lazer Işın Kaynak Yönteminin Üstünlükleri / 2.7.1. Plazma Ark Kaynağının Yapılışı\n2.7.2. Plazma Ark Kaynağının Endüstrideki Yeri ve Önemi / 2.8.1. Ultrasonik Kaynağın Yapılışı\n2.8.2. Ultrasonik Kaynağının Endüstrideki Yeri ve Önemi / 2.9.1. Sürtünme Kaynağının Yapılışı\n2.9. Sürtünme Kaynağı (frıctıon Weldıng) – 2.9.2. Sürtünme Kaynağının Endüstrideki Yeri ve Önemi / 2.9.4. Sürtünme Kaynak Yöntemi İle Kaynatılan Malzemeler\n2.10. Yüksek Mekanik Enerjili Kaynak (ımpact Weldıng) – 2.10.1. Yüksek Mekanik Enerjili Kaynağın Yapılışı\n2.11. Difüzyon Kaynağı (dıffusıon Weldıng) – 2.11.1. Difüzyon Kaynağının Yapılışı / 2.11.4. Difüzyon Kaynak Yöntemi İle Kaynatılan Malzemeler",
+          "D": "Projeksiyon kabartmalı kaynak yöntemini açıklar.\nProjeksiyon kabartmalı kaynağın endüstrideki yeri ve önemi açıklatılır.\nProjeksiyon kabartmalı kaynağın üstünlüklerini sıralar.\nProjeksiyon kabartmalı kaynak ile kaynak yapılabilen malzemeleri sıralatılır.\nProjeksiyon kabartmalı kaynağın yapılış yöntemini açıklaması sağlanır.\nYakma alın kaynağı yöntemini açıklar.\nYakma alın kaynağının üstünlüklerini sıralatılır.\nYakma alın kaynağı ile kaynak yapılabilen malzemeleri sıralatılır.\nYakma alın kaynağının yapılış yöntemini açıklaması sağlanır.\nBasınç alın kaynağı yöntemini açıklar.\nBasınç alın kaynağının endüstrideki yeri ve önemini açıklaması sağlanır.\nBasınç alın kaynağının üstünlüklerini sıralatılır.",
+          "weights": "5,6,3,6,7,18,6,6,8,3,6,6"
+        },
+        {
+          "theme": "Kaynak Otomasyonu Sistemleri",
+          "hours": "24",
+          "E": "Kaynak Otomasyonu Sistemleri",
+          "D": "Ultrasonik kaynak yöntemini açıklar.\nUltrasonik kaynağının endüstrideki yeri ve önemini açıklaması sağlanır.\nUltrasonik kaynağının üstünlüklerini sıralatılır.\nUltrasonik kaynağı ile kaynak yapılabilen malzemeleri sıralatılır.\nUltrasonik kaynağının yapılış yöntemini açıklaması sağlanır.\nSürtünme kaynağı yöntemini açıklar.\nSürtünme kaynağının endüstrideki yeri ve önemini açıklaması sağlanır.\nSürtünme kaynağının üstünlüklerini sıralatılır.\nSürtünme kaynağı ile kaynak yapılabilen malzemeleri sıralatılır.\nSürtünme kaynağının yapılış yöntemini açıklaması sağlanır.\nYüksek mekanik enerjili kaynak yöntemini açıklar.\nYüksek mekanik enerjili kaynağının endüstrideki yeri ve önemini açıklaması sağlanır.\nYüksek mekanik enerjili kaynağının üstünlüklerini sıralatılır.\nYüksek mekanik enerjili kaynağı ile kaynak yapılabilen malzemeleri sıralatılır."
+        }
+      ],
+      "hash": "435a2b904192608e8926f339e8f33c22b9b09b91bfaa6c6a6bc0972f3462684c",
+      "formDate": "10.07.2025",
+      "grade": "12",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/İLERİ KAYNAK YÖNTEMLERİ 11-12 (METAL TEKNOLOJİSİ).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "CİSİMLERİN DAYANIMI 11-12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/metal.rar",
+      "units": [
+        {
+          "theme": "Kuvvet Sistemleri",
+          "hours": "36",
+          "E": "Genel Kavram Ve Tanımlar\nKuvvetlerin Birleştirilmesi Ve Bileşke Kuvvetin Bulunması\nKuvvetlerin Ayrıştırılması Ve Bileşenlerinin Bulunması\nMoment Ve Mesnet Tepkiler\nAğırlık Merkezi",
+          "D": "Kuvvet sistemleri birim hesaplarını yapar.\nKuvvetlerle ilgili genel kavramlar açıklanır.\nKuvvet elemanları ve vektörler açıklanır.\nHesaplar önce örneklerle anlatılır sonra öğrencilerin verilen soruları yapmaları sağlanır.\nKuvvetlerin bileşkesini bulur.\nBileşke kuvvet açıklanır.\nBileşke kuvvet bulma metotları açıklanır.\nBileşke hesapları önce örneklerle anlatılır sonra öğrencilerin verilen soruları yapmaları sağlanır.\nKuvvetlerin ayrıştırılmış bileşenlerini bulur.\nKuvvetlerin ayrışması açıklanır.\nKuvvet ayrışma hesapları anlatılır.\nAyrışma hesapları önce örneklerle anlatılır sonra öğrencilerin verilen soruları yapmaları sağlanır.\nMoment ve mesnet hesapları yapar.\nMoment tanımlanır."
+        },
+        {
+          "theme": "Dayanım Bilgisi",
+          "hours": "36",
+          "E": "Basılma Dayanımı\nÇekilme Dayanımı\nKesilme Dayanımı\nEğilme Dayanımı\nBurulma Dayanımı\nBurkulma Dayanımı\nBirleşik Dayanım",
+          "D": "Basılma dayanımı hesabı yapar.\nBasılmayı tanımlar.\nGerilimi tanımlar.\nYazı düzenleme komutları açıklanır.\nHesaplama işlemleri önce örneklerle anlatılır sonra öğrencilerin verilen soruları yapmaları sağlanır.\nÇekilme dayanımı hesabı yapar.\nÇekilme dayanımını tanımlar.\nHooke Kanunu’nu açıklar.\nÇekilmeye zorlanan elemanları bulma işlemlerini önce örneklerle anlatılır sonra öğrencilerin verilen soruları yapmaları sağlanır.\nKesilme dayanımı hesabı yapar.\nKesilme dayanımını açıklar.\nCıvataların kesilme dayanımını hesaplar\nPerçinlerin kesilme dayanımını hesaplar.\nKamaların kesilme dayanımını hesaplar."
+        }
+      ],
+      "hash": "561ac148a3d2b3d0ab46b652d4c0288d4dd827191179b1e0b530f24560de8f39",
+      "formDate": "10.07.2025",
+      "grade": "11-12",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/CİSİMLERİN DAYANIMI 11 (Makine ve Tasarım Tek).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "DOĞRAMA RESMİVE İMALATI 12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/metal.rar",
+      "units": [
+        {
+          "theme": "Demir Doğrama",
+          "hours": "33",
+          "E": "Demir Doğrama Ölçüsünü Alma\nDemir Doğrama Resmini Çizme\nDemir Doğrama Gereçlerini Hazırlama\nDemir Doğrama Gereçlerinin Birleştirme\nDemir Doğramayı Yerine Montajı",
+          "D": "Demir doğrama imalatı için çeşitli tasarımlar yapar.\nDoğramanın tanımını yaparak çeşitlerini sıralatır\nDemir doğrama ölçüsü alınırken dikkat edilecek hususları açıklatır.\nDemir doğrama yapılacak yerin ölçüsünü aldırtılır.\nDemir doğrama tasarımları yaptırtılır.\nDemir doğramaların imalat resmini çizer.\nDemir doğrama tasarımı yaparken dikkat edilecek hususları açıklatır.\nDemir doğramanın malzeme listesini çıkararak maliyet hesabı yaptırtır.\nDemir doğramanın imalat resmini çizdirtir.\nDemir doğrama gereçlerini birleştirme işlemine hazırlar.\nDemir doğramaların birleştirme öncesi yapılması gereken biçimlendirme işlemlerini sıralatır.\nDemir doğrama gereçlerini hazırlanan plana göre kesme, eğme, bükme ve delme işlemlerini yaptırtır.\nDemir doğrama gereçlerini ölçü ve gönyede birleştirir.\nDemir doğrama elemanlarının birleştirilmesinde dikkat edilecek hususları açıklatır."
+        },
+        {
+          "theme": "Metal Parmaklıklar",
+          "hours": "21",
+          "E": "Parmaklık Ölçüsünü Alma\nParmaklık Resmini Çizme\nParmaklık Gereçlerini Hazırlama\nParmaklık Gereçlerinin Birleştirmesi\nParmaklığın Yerine Montajı",
+          "D": "Metal parmaklıkların imalatı için çeşitli tasarımlar yapar.\nParmaklığın tanımını yaparak çeşitlerini listeletir.\nParmaklık ölçüsü alınırken dikkat edilecek hususları açıklatır.\nParmaklık tasarımları yaptırtır.\nMetal parmaklıkların imalat resmini çizer.\nParmaklık tasarımı yaparken dikkat edilecek hususları açıklatır.\nParmaklıkların maliyet hesabını yapar.\nParmaklıkların imalat resmini çizer.\nMetal parmaklık gereçlerini birleştirme işlemine hazırlar.\nMalzemelerin çeşit ve profiline göre kesim yöntemlerini açıklatır.\nParmaklık gereçlerini hazırlarken dikkat edilecek hususları açıklatır.\nParmaklık gereçlerini kesim planına göre kesme, delme, eğme, bükme işlemlerini yaptırtır.\nMetal parmaklık gereçlerini ölçü ve gönyede birleştirir.\nParmaklık gereçlerini birleştirmede dikkat edilecek hususları açıklatır."
+        },
+        {
+          "theme": "Alüminyum Doğrama",
+          "hours": "21",
+          "E": "Alüminyum Doğrama Ölçüsünü Alma\nAlüminyum Doğrama Resmi Çizme\nAlüminyum Doğrama Gereçlerini Hazırlama\nAlüminyum Doğrama Gereçlerinin Birleştirmesi\nAlüminyum Doğramanın Yerine Montajı",
+          "D": "Alüminyum doğramalar için çeşitli tasarımlar yapar.\nAlüminyum doğrama çeşitlerini listeletir.\nAlüminyum doğramanın avantaj ve dezavantajlarını sıralatır.\nAlüminyum doğrama ölçüsü alınırken dikkat edilecek hususları açıklatır.\nAlüminyum doğrama tasarımları yaptırtır.\nAlüminyum doğramaların imalat resmini çizer.\nAlüminyum doğrama resmi çiziminde dikkat edilecek hususları açıklatır.\nAlüminyum doğrama çeşitlerinin maliyet hesabını yaptırır.\nAlüminyum doğramaların imalat resmini çizdirtir.\nAlüminyum doğrama gereçlerini birleştirme işlemine hazırlar.\nAlüminyum doğrama çeşitlerinde birleştirme öncesi yapılması gereken biçimlendirme işlemlerini sıralatır.\nAlüminyum doğrama gereçlerine eğme, bükme ve delme işlemleri yaptırtır.\nAlüminyum doğrama gereçlerini ölçü ve gönyede birleştirir.\nAlüminyum doğrama gereçlerinin birleştirilmesinde dikkat edilecek hususları açıklatır."
+        },
+        {
+          "theme": "PVC Doğrama",
+          "hours": "18",
+          "E": "PVC Doğrama İçin Tasarımlar Yapma\nPVC Doğrama Resmini Çizme\nPVC Doğrama Gereçlerini Birleştirme İşlemine Hazırlama\nPVC Doğrama Gereçlerinin Birleştirilmesi\nPVC Doğramayı Yerine Montajı",
+          "D": "PVC doğramaların imalatı için çeşitli tasarımlar yapar.\nPVC doğrama çeşitlerini listeletir.\nPVC doğramanın avantaj ve dezavantajlarını sıralatır.\nPVC doğrama ölçüsü alınırken dikkat edilecek hususları açıklatır.\nPVC doğrama tasarımları yaptırır.\nPVC doğramaların imalat resmini çizer.\nPVC doğrama resmi çiziminde dikkat edilecek hususları açıklatır.\nPVC doğrama çeşitlerinin maliyet hesabını yaptırır.\nPVC doğramaların imalat resmini çizdirtir.\nPVC doğrama gereçlerini birleştirme işlemine hazırlar.\nPVC doğrama çeşitlerinde birleştirme öncesi yapılması gereken biçimlendirme işlemlerini sıralatır.\nPVC doğrama gereçlerine eğme, bükme ve delme işlemleri yaptırır.\nPVC doğrama gereçlerini nakliye ölçü ve gönyede birleştirir.\nPVC doğrama gereçlerinin birleştirilmesinde dikkat edilecek hususları açıklatır."
+        },
+        {
+          "theme": "Asma Tavan ve Dış Cephe Kaplama",
+          "hours": "15",
+          "E": "Asma Tavan Ve Dış Cephe Kaplama İle İlgili Tasarımlar Yapma\nAsma Tavan Ve Dış Cephe Kaplama Resmi Çizme\nAsma Tavan Ve Dış Cephe Kaplama Gereçlerini İmalata Hazırlama\nAsma Tavan Ve Dış Cephe Kaplamasının Montajını Yapma",
+          "D": "Asma tavan ve dış cephe kaplama ile ilgili çeşitli tasarımlar yapar.\nAsma tavan ve dış cephe kaplama çeşitleri ve kullanım alanlarını sıralatır.\nAsma tavan ve dış cephe kaplaması tasarımları yaptırır.\nAsma tavan ve dış cephe kaplamalarının imalat resmini çizer.\nAsma tavan ve dış cephe kaplama çizimi yaparken dikkat edilecek hususları açıklatır.\nAsma tavan ve dış cephe kaplama çeşitlerinin maliyet hesabını yaptırır.\nAsma tavan ve dış cephe kaplama uygulama projelerini çizdirir.\nAsma tavan ve dış cephe kaplama gereçlerini imalata hazırlar.\nAsma tavan ve dış cephe kaplamada biçimlendirme işlemlerini sıralatır.\nAsma tavan ve dış cephe kaplama gereçlerinin birleştirilmesinde dikkat edilecek hususları açıklatır.\nAsma tavan ve dış cephe kaplama gereçlerine eğme, bükme ve delme işlemlerini yaptırır.\nAsma tavan ve dış cephe kaplamanın montajını yapar.\nAsma tavan ve dış cephe kaplama gereçlerinin birleştirilmesinde dikkat edilecek hususları açıklatır.\nAsma tavan ve dış cephe kaplama işlemi yaptırır."
+        }
+      ],
+      "hash": "d7f2a7bc65e0f38275f3014989c5a2d15b4a3dad4ce31b84b6fc3022f8a4f533",
+      "formDate": "10.07.2025",
+      "grade": "12",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "SEÇMELİ ISIL İŞLEM TEKNİKLERİ 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/metal.rar",
+      "units": [
+        {
+          "theme": "Tavlanmış Gereçlerin Sıcaklıklarını Ölçme",
+          "hours": "12",
+          "E": "Lambalı pirometre ile sıcaklık ölçme\nIşınmalı pirometre ile sıcaklık ölçme",
+          "D": "Lambalı pirometre ile sıcaklık ölçme yapar.\nSıcaklık ölçmenin öneminin açıklanması sağlanır.\nSıcaklık birimlerinin dönüşümlerinin açıklanmasını sağlar.\nSıcaklık ölçme araçlarını sıralanması sağlanır.\nLambalı pirometrelerin çalışma prensibinin açıklanması sağlanır.\nLambalı pirometre kullanırken dikkat edilecek hususların açıklanması sağlanır.\nLambalı pirometre ile sıcaklık ölçümü yapılacak malzemenin hazırlanması sağlanır.\nLambalı pirometre ile sıcaklık ölçümü yapılacak malzemenin tavlanması sağlanır.\nLambalı pirometrenin direnç ayarını yapması sağlanır.\nLambalı pirometre ile malzemenin sıcaklığının ölçülmesi sağlanır.\nIşınmalı pirometre ile sıcaklık ölçme yapar.\nIşınmalı pirometrenin kısımlarının sıralanması sağlanır.\nIşınmalı pirometrelerin çalışma prensibinin açıklanması sağlanır.\nIşınmalı pirometre kullanırken dikkat edilecek hususlarının açıklanması sağlanır."
+        },
+        {
+          "theme": "Isıl İşlemler",
+          "hours": "48",
+          "E": "Sertleştirme yapma\nGerginlik giderme yapma\nNormalleştirme yapma\nYumuşatma yapma",
+          "D": "Sertleştirme yapar.\nMalzemelerin içyapı özelliklerinin açıklanması sağlanır.\nDemir karbon denge diyagramının açıklanması sağlanır.\nÇelikleri sınıflandırılması sağlanır.\nKatkı elemanlarının çeliğe kazandırdığı özelliklerinaçıklanması sağlanır.\nÇeliğe uygulanan ısıl işlem çeşitlerini sıralanması sağlanır.\nSertleştirme işleminin yapılış yöntemini açıklanması sağlanır.\nSertleştirmede dikkat edilecek hususların açıklanması sağlanır.\nSoğutma ortamlarını sıralanması sağlanır.\nSertleştirme işlemi ortamını ve donanımını hazırlanması sağlanır.\nSertleştirme işlemi için malzemenin homojen olarak tavlaması sağlanır.\nSertleştirilecek malzemenin hızlı soğutarak sertleştirilmesi sağlanır.\nGerginlik giderme yapar.\nGerginlik giderme yöntemlerinin sıralaması sağlanır."
+        },
+        {
+          "theme": "Metal Yüzeylerinde Bölgesel Sertleştirme",
+          "hours": "15",
+          "E": "Alevle yüzey sertleştirme yapma\nEndüksiyon akımı ile yüzey sertleştirme yapma",
+          "D": "Alevle yüzey sertleştirme yapar.\nYüzey sertleştirmenin endüstrideki yerinin ve öneminin açıklanması sağlanır.\nYüzey sertleştirme çeşitlerinin sıralanması sağlanır.\nAlevle yüzey sertleştirme donanımlarının sıralanması sağlanır.\nAlevle yüzey sertleştirme işlemi yapılışının açıklanması sağlanır.\nAlevle yüzey sertleştirmede dikkat edilecek hususların açıklanması sağlanır.\nAlevle yüzey sertleştirme ortamının ve donanımını hazırlanması sağlanır.\nAlevle sertleştirilecek malzemenin istenilen derinlikte ve sertleştirme sıcaklığında tavlanması sağlanır.\nMalzeme yüzeyine soğutma sıvısı püskürterek soğutma işleminin yapılması sağlanır.\nAlevle sertleştirilen yüzeyin sertliğinin ölçülmesi sağlanır.\nEndüksiyon akımı ile yüzey sertleştirme yapar.\nEndüksiyon akımı ile yüzey sertleştirme donanımlarının sıralanması sağlanır.\nEndüksiyon akımı ile sertleştirme uygulanan metallerin sıralanması sağlanır.\nEndüksiyon akımı ile yüzey sertleştirme işleminin yapılışının açıklanması sağlanır."
+        },
+        {
+          "theme": "Karbon Oranı Düşük Çeliklerde Yüzey Sertleştirme",
+          "hours": "33",
+          "E": "Katı Sementasyonla Yüzey Sertleştirme Yapma\nSıvı Sementasyonla Yüzey Sertleştirme Yapma\nGaz Sementasyonla Yüzey Sertleştirme Yapma",
+          "D": "Katı sementasyonla yüzey sertleştirme yapar.\nNitrürasyon işleminin açıklanması sağlanır.\nSementasyon işlemi çeşitlerinin sıralanması sağlanır.\nKatı sementasyon için gerekli donanımın ve malzemelerin sıralanması sağlanır.\nKatı sementasyonla yüzey sertleştirme işleminin yapılışının açıklanması sağlanır.\nKatı sementasyonla yüzey sertleştirmede dikkat edilecek hususların açıklanması sağlanır.\nKatı sementasyon için gerekli donanımın ve malzemelerin hazırlanması sağlanır.\nKatı sementasyon ile yüzeyi sertleştirilecek malzemenin sementasyon kutusunda ısıtılması sağlanır.\nKatı sementasyon malzemesine uygun süre ve ortamda sertleştirme tavının uygulanması sağlanır.\nKatı sementasyon ile yüzeyi sertleştirilen malzemenin sertliğinin ölçülmesi sağlanır.\nSıvı sementasyonla yüzey sertleştirme yapar.\nSıvı sementasyon için gerekli donanım ve malzemelerinin sıralanması sağlanır.\nSıvı sementasyonla yüzey sertleştirme işleminin yapılışının açıklanması sağlanır.\nSıvı sementasyonla yüzey sertleştirmede dikkat edilecek hususların açıklanması sağlanır."
+        }
+      ],
+      "hash": "e4f687f87bceaf6398ecf2721997a3ff6c61d12b67abf22a399548ba999c09bd",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "MALZEME BİLGİSİ 11-12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/metal.rar",
+      "units": [
+        {
+          "theme": "Malzeme Bilimi",
+          "hours": "12",
+          "E": "Malzemelerin Sınıflandırılması\nTasarımda Malzeme Seçimi\nAlaşımlar\nAllatropi- Faz Dönüşümleri",
+          "D": "Malzemenin tanımı ve sınıflandırmasını yapar.\nMalzemeyi tanımlattırır.\nMalzemelerin sınıflandıttırır.\nTasarıma uygun malzeme seçimi yapar.\nMalzemenin içyapısını açıklatır.\nAlaşımların tanımı ve alaşım yapmayı açıklar.\nTek fazlı alaşımları açıklatır.\nÇift fazlı alaşımları açıklatır.\nAtomik difüzyonu açıklatır.\nErgime ve katılaşmanın açıklanmasını yaptırır.\nAllatropi-Faz dönüşümlerini açıklayarak denge diyagramlarını çizer.\nDemirin allatropisini açıklattırır.\nDemir karbon ikilisini incelttirir.\nDemir karbon denge diyagramını incelettirir."
+        },
+        {
+          "theme": "Demir Üretimi",
+          "hours": "8",
+          "E": "Ham Demir Üretimi\nDökme Demirler",
+          "D": "Ham demir üretimini açıklar.\nDemir filizlerini tanıttırır.\nYüksek fırında ham demirin elde edilmesini açıklattırır.\nYüksek fırından elde edilen ürünleri sıralattırır.\nDökme demir üretimini açıklar\nDökme demir çeşitlerini sıralattırır.\nKatılaşma şekilleri ve içyapıları açıklattırır.\nDöküm malzemelerde aranan özellikleri sıralattırır."
+        },
+        {
+          "theme": "Çelik Üretimi",
+          "hours": "12",
+          "E": "Çelik Üretim Yöntemleri\nÇeliklerin Sınıflandırılması\nÇelikte Katkı Elemanlarının Etkisi Ve Çelik Standartları.",
+          "D": "Çelik üretim yöntemlerini açıklar.\nBessemer-Thomas yöntemini tanıtır.\nSiemens-Martin yöntemini tanıtır.\nOksijen üfleme yöntemini tanıtır\nElektro çelik yöntemini tanıtır.\nÇeliklerin sınıflandırmasını yapar.\nÜretim yöntemine göre çelikleri sıralattırır.\nKullanım alanlarına göre çelikleri sıralattırır.\nKimyasal bileşimine göre çelikleri sıralattırır.\nKaliteye göre çelikleri sıralattırır.\nSertleştirme ortamlarına göre çelikler sıralattırır.\nÇelikte katkı elemanlarının etkilerini ve çelik standartlarını açıklar.\nÇelikte katkı elemanlarını sıralattırır.\nKatkı elemanlarının çeliğe kazandırdığı özellikleri açıklar."
+        },
+        {
+          "theme": "Çeliklerin Isıl İşlemleri",
+          "hours": "8",
+          "E": "Isıl İşlemin Amaçları\nTavlama Çeşitleri\nSertleştirme\nYüzey Sertleştirme",
+          "D": "Isıl işlemin amaçlarını açıklar.\nIsıl işlemlerinin amaçlarını sıralattırır.\nDemir-Sementit denge diyagramını çizerek bölgeleri açıklattırır.\nÇeliklerde tavlama işlemini açıklar.\nÇeliklerde tavlama çeşitlerini sıralattırır.\nTavlama işlemlerinin amaçlarını sıralattırır.\nÇeliklerde sertleştirme işlemini açıklar.\nÇeliklerde sertleştirme işleminin aşamalarını açıklattırır.\nSerleştirme işleminde su vermede kullanılan sıvıları açıklattırır.\nYüzey sertleştirme işlemlerini açıklar.\nKimyasal bileşimini değiştirerek yapılan yüzey sertleştirme işlemini açıklattırır.\nKimyasal bileşimini değiştirmeden yapılan yüzey sertleştirme işlemini açıklattırır."
+        },
+        {
+          "theme": "Korozyon",
+          "hours": "4",
+          "E": "Korozyon Çeşitleri\nKorozyondan Korunma",
+          "D": "Korozyon çeşitlerini açıklar.\nKorozyonu tanımlattırır.\nKimyasal korozyonu açıklattırır.\nElektrokimyasal korozyonu açıklattırır.\nKorozyondan korunma yöntemlerini açıklar.\nAlaşım yaparak korozyondan korunma yöntemini açıklattırır.\nKorozyona neden olan cisimleri uzaklaştırarak korozyondan korunmayı açıklattırır.\nKatodik korumayı açıklattırır.\nKaplama İle korumayı açıklattırır."
+        },
+        {
+          "theme": "Demir Dışı Malzemeler",
+          "hours": "8",
+          "E": "Demir Olmayan Metaller\nPlastikler\nKompozitler",
+          "D": "Demir olmayan metalleri açıklar.\nDemir olmayan metalleri sıralattırır.\nDemir olmayan metalleri ve alaşımlarının özelliklerini açıklattırır.\nPlastik malzemeleri açıklar.\nPlastiklerin genel özelliklerini açıklattırır.\nPlastiklerin üretim metotlarını gruplandırtır.\nPlastikleri açıklattırır.\nKompozit malzemeleri açıklar.\nKompozit malzemeleri açıklattırır.\nKompozit malzemelerin avantajlarını sıralar."
+        },
+        {
+          "theme": "Malzeme Muayene Yöntemleri",
+          "hours": "8",
+          "E": "Atölye Deneyleri\nTeknolojik Deneyler\nMekanik Deneyler\nTahribatsız Malzeme Muayenesi",
+          "D": "Malzemelere atölyede yapılacak basit deneyleri açıklar.\nGörünüş ile malzeme muayeneyi açıklar\nSes deneyi ile malzeme muayeneyi açıklar\nKıvılcım deneyi ile malzeme cinsini belirleme deneyini açıklar.\nMalzemelere uygulanan teknolojik deneyleri açıklar.\nBükme ve kırma deneyi temel prensibi hakkında bilgi verir.\nEğme, bükme ve katlama deneyi temel prensibi hakkında bilgi verir.\nKaynak dikişlerini kontrol deneyi temel prensibi hakkında bilgi verir.\nBorulara uygulanan deneyleri hakkında bilgi verir.\nBurma deneyi temel prensibi hakkında bilgi verir.\nMalzemelere uygulanan mekanik deneyleri açıklar.\nÇekme deneyinin temel prensibi hakkında bilgi verir.\nBasma deneyinin temel prensibi hakkında bilgi verir.\nKesme deneyinin temel prensibi hakkında bilgi verir."
+        },
+        {
+          "theme": "Toz Metalürjisi",
+          "hours": "12",
+          "E": "Toz Üretim Yöntemleri\nToz Şekillendirme\nSinterleme\nSerbest Şekilli Üretim\nBitirme İşlemleri",
+          "D": "Toz üretim yöntemlerini açıklar.\nMekanik üretim yöntemleri hakkında bilgi verir\nKimyasal üretim yöntemleri hakkında bilgi verir\nToz şekillendirme yöntemlerini açıklar.\nÖzellik esaslı şekillendirme hakkında bilgi verir.\nBağlayıcılar ve şekillendirme şartları hakkında bilgi verir.\nEnjeksiyon kalıplama hakkında bilgi verir.\nSinterleme kavramlarını açıklar.\nSinterlemenin esasları hakkında bilgi verir.\nSinterleme aşamalarını sıralar.\nSerbest şekilli üretim sistemini açıklar.\nTakımsız üretim kavramını açıklar\nHam talaş kaldırma yöntemini açıklar\nKatman teknolojileri yöntemini açıklar"
+        }
+      ],
+      "hash": "1eace239d65fa83a7640ea38bf6655173a2b9d8c66982668fcab14669045cd8c",
+      "formDate": "10.07.2025",
+      "grade": "11-12",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/GEMİ MALZEME BİLGİSİ 11-12 (Gemi Yapımı).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "METAL YÜZEY VE MUAYENE İŞLEMLERİ 11-12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/metal.rar",
+      "units": [
+        {
+          "theme": "Yüzey Temizleme",
+          "hours": "8",
+          "E": "Metal Yüzeyleri Mekaniksel Yollarla Temizleme\nMetal Yüzeyleri Kimyasal Yollarla Temizleme",
+          "D": "Metallerin yüzeylerini mekanik yöntemler ile temizler.\nKorozyon hakkında bilgi verir.\nMetal yüzeylerini temizleme amaçlarını sıralar.\nMetal yüzeylerini mekaniksel yolla temizleme yöntemleri hakkında bilgi verir.\nKişisel koruyucuların kullanılması çalışanların sağlığı açısından önemi üzerinde durulur.\nMetal yüzeylerini mekaniksel olarak temizleyerek boyama işlemine hazır hale getirmesi sağlanır.\nMetallerin yüzeylerini kimyasal yöntemler ile temizler.\nKimyasal temizleme yönteminin diğer yöntemlere göre avantajlarını sıralar.\nMetalin cinsine göre çözeltiler hazırlayarak temizleme işlemini yapması, yıkama ve kurulama işlemini yapma hakkında bilgi verir.\nKimyasal çözeltilere karşı kişisel koruyucuları kullanması sağlanır.\nTemizlenecek metalin cinsine göre çözeltiler hazırlanarak temizleme işlemini yapması sağlanır.\nTemizleme işlemi sonrası yıkama ve kurulama işlemini yapması sağlanır."
+        },
+        {
+          "theme": "Yüzeyleri Renklendirme ve Parlatma",
+          "hours": "12",
+          "E": "Kimyasal Yolla Renklendirme\nIsıtarak Renklendirme\nMetal Yüzeylerini Parlatma",
+          "D": "Metallerin yüzeylerini kimyasal bileşik banyosunda renklendirerek yıkama işlemi yapar.\nEloksal işlemini tarif eder.\nKimyasal bileşik banyosunda renklendirme ve yıkama işlemini açıklar.\nRenklendirilecek metal yüzeyini mekanik veya kimyasal olarak temizlemesi sağlanır.\nKimyasal bileşik banyosunda renklendirme ve yıkama işlemini yapması sağlanır.\nMetallerin yüzeylerini uygun tav sıcaklığında ısı emdirme yöntemi ile renklendirerek vernikleme işlemi yapar.\nMenevişleme işlemini tarif eder.\nTav sıcaklığı ve meneviş renklerini açıklar.\nTav araçları ve yakıtları hakkında bilgi verir.\nMetal parça uygun tav sıcaklığında ve sürede renklendirme işlemi yapar.\nRenklendirme yapılan metal yüzeyine vernikleme işlemi yapması sağlanır.\nMakinelere bağlanan parlatma fırçaları ile metallerin yüzeylerini parlatır.\nMetal yüzeylerini parlatmada kullanılan bez ve pastalar hakkında bilgi verir.\nParlatma işleminde dikkat edilecek hususları sıralar."
+        },
+        {
+          "theme": "Yüzeyleri Boyama",
+          "hours": "12",
+          "E": "Klasik Yöntemle (Fırça İle) Boyama\nPüskürtme Yöntemi İle Boya\nElektro Statik (Toz) Püskürtme İle Boya",
+          "D": "Temizlik, astar boya ve macunlama sonrası metal yüzeyleri klasik yöntemle (fırça ile) boyar.\nMetal yüzeylerini boyamanın amacı ve önemini açıklar.\nAstar boya ve macunların kullanılma amaçlarını sıralar.\nBoyaları sınıflandırır.\nAna renkleri karıştırarak elde edilebilen ara renkleri listeler.\nFırça, rulo ve boyaları koruma ve saklama koşullarını açıklar.\nMetal yüzeylere macunlama ve astar boya yapması sağlanır.\nFırça ile metal yüzeyleri boyaması sağlanır.\nPüskürtme yöntemi ile metal yüzeylerini boyar.\nKompresörler ve boya tabancalarının çalışma prensiplerini açıklar.\nPüskürtme yöntemi ile boyamada dikkat edilecek hususları sıralar.\nPüskürtme yöntemi ile boyamada boya tabancası ayarlarını yapması sağlanır.\nBayama sonrası boya tabancasının temizliğinin yapılması sağlanır.\nElektro statik toz boya yöntemi ile metal yüzeylerini boyar."
+        },
+        {
+          "theme": "Tahribatsız Muayene",
+          "hours": "12",
+          "E": "Penetran sıvı ile kontrol\nUltrasonik kontrol\nRöntgen ile kontrol\nManyetik kontrol\nBasınç ile kontrol",
+          "D": "Penetran sıvı yöntemi ile malzeme yüzeyindeki kılcal çatlakları tespit eder.\nMalzeme muayene yöntemlerinden tahribatsız muayene yöntemlerini sıralar.\nKılcal çatlakların malzemelerde ne gibi sorunlara sebep olabileceklerini açıklar.\nPenetran sıvıyı kaynak bölgesine uygulayarak ara yıkama işlemlerini yapmasını sağlar.\nKuru ve sıvı geliştiricileri kullanarak kılcal çatlakları tespit ettirir.\nSon temizleme işlemini yaptırır.\nUltrasonik muayene cihazı ile malzeme içerisindeki hataların yerini ve büyüklüğünü tespit eder.\nUltrasonik muayene yönteminin temel prensibi hakkında bilgi verir.\nUltrasonik muayene yönteminin diğer yöntemlere göre üstünlüklerini sıralar.\nUltrasonik cihazın osiloskop ekranında hataların yerini ve büyüklüğünü tespit ettirerek göstertir.\nRöntgen muayene cihazı ile malzeme içerisindeki hataların yerini ve boyutunu tespit eder.\nRadyografik muayene yönteminin temel prensibi hakkında bilgi verir.\nRadyografik görüntüler ile hangi hataların tespit edildiğini listeler.\nRöntgen cihazı ile çektiği filmi banyo ettirir."
+        },
+        {
+          "theme": "Tahribatlı Muayene",
+          "hours": "16",
+          "E": "Çekme deneyi\nBasma deneyi\nKırma deneyi\nEğme deneyi",
+          "D": "Metal malzemelere çekme deneyi ile tahribatlı muayene yapar.\nTahribatlı muayene yöntemlerini sıralar.\nMalzemelerin kristal yapılarını açıklar.\nÇekme deneyi yöntemini açıklar.\nÇekme deney numunesi hazırlayarak deneyi yapmasını sağlar.\nGerilim uzama, yüzde uzama, kesit daralması ve elastikiyet modülü hesaplamalarının yapılması istenir.\nMetal malzemelere basma deneyi ile tahribatlı muayene yapar.\nBasma deneyi yapmanın amaçlarını sıralar.\nBasma deneyi yöntemini açıklar.\nBasma deney numunesi hazırlayarak deneyi yapmasını sağlar.\nBasma gerilimi, ezilme yüzdesi ve kesit büyümesi hesaplarını yapması istenir.\nMetal malzemelere kırma deneyi ile tahribatlı muayene yapar.\nKırma deneyi yapmanın amaçlarını sıralar.\nKırma deneyi yöntemini açıklar."
+        },
+        {
+          "theme": "Sertlik Ölçme",
+          "hours": "12",
+          "E": "Brinell deneyi\nRockwell deneyi\nVickers deneyi\nShore deneyi",
+          "D": "Brinell sertlik ölçme yöntemi ile metal malzemelerin sertlik değerini hesaplar.\nSertlik kavramını tanımlar.\nSertlik ölçme yöntemlerini sıralar.\nBrinell sertlik ölçme yöntemini açıklar.\nDeney numunesini hazırlayarak sertlik ölçümünü yapmasını sağlar.\nFormülü kullanarak malzeme sertliğini hesaplaması istenir.\nRockwell sertlik ölçme yöntemi ile metal malzemelerin sertlik değerini hesaplar.\nRockwell sertlik ölçmede kullanılan uç çeşitlerini sıralar.\nRockwell sertlik ölçme yöntemini açıklar.\nDeney numunesini hazırlayarak sertlik ölçümünü yapmasını sağlar.\nSertlik değerini cihazdan okuyarak sınıf ile paylaşması istenir.\nVickers sertlik ölçme yöntemi ile metal malzemelerin sertlik değerini hesaplar.\nVickers sertlik ölçmede kullanılan uç çeşitlerini sıralar.\nVickers sertlik ölçme yöntemini açıklar."
+        }
+      ],
+      "hash": "485f5298792af4347921be01565d5f0ea0bf639969c7e09598003d1038adde9a",
+      "formDate": "10.07.2025",
+      "grade": "11-12",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "SICAK ŞEKİLLENDİRME 12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/metal.rar",
+      "units": [
+        {
+          "theme": "Sıcak İş Takımlarıyla Kesme, Yarma Delme",
+          "hours": "24",
+          "E": "Sıcak Kesme\nSıcak Yarma\nSıcak Delme",
+          "D": "Sıcak kesme yapar.\nSıcak kesmede kullanılan takım, araç ve gereçleri sıralatılır.\nParçayı kesme takımları ile istenilen ölçü ve biçimde kestirir.\nSıcak yarma yapar.\nSıcak yarmada kullanılan takım, araç ve gereçleri sıralatılır.\nParçayı kesme takımları ile istenilen ölçü ve biçimde yardırır.\nSıcak delme yapar.\nSıcak delmede kullanılan takım, araç ve gereçleri sıralatılır.\nParçayı delme takımları ile istenilen ölçü ve biçimde deldirir."
+        },
+        {
+          "theme": "Malzemeleri Sıcak Olarak İzleme, Bükerek, Burarak ve Yararak Motifleme",
+          "hours": "24",
+          "E": "Malzemelere İzleme\nEğme-Bükme İle Motif\nBurma-Yarma İle Motif",
+          "D": "Malzemelere izleme yapar.\nİzlemenin süsleme demirciliğindeki yeri ve önemini açıklatır.\nParça üzerinde çekiç ve varyoz kullanarak izleme yaptırır.\nEğme-Bükme ile motif yapar.\nMotiflerin çeşitlerinin sıralatır.\nÇizilmiş resimlere göre istenilen ölçü ve şekilde motifler yaptırır.\nBurma-Yarma ile motif yapar.\nBurma ve yarma ile motif yapma yöntemlerini açıkltır.\nÇizilmiş resimlere göre burma ve yarma motifleri yaptırır."
+        },
+        {
+          "theme": "Malzemeleri Sıcak Olarak Döverek Motif ve Ferforje Eşyalar",
+          "hours": "16",
+          "E": "Döverek (Yayma Ve Yığma İle) Motif\nFerforje Eşyalar",
+          "D": "Döverek (yayma ve yığma ile) motif yapar.\nYayma ve yığma ile motif yapma yöntemlerinin açıklatır.\nÇizilmiş resimlere göre yayma ve yığma motifleri yaptırır.\nFerforje eşyalar yapar.\nSüsleme işlerinin kullanılma alanlarını açıklatır.\nFerforje eşyada kullanılacak motifleri kalıpta yaparak, birleştirir."
+        },
+        {
+          "theme": "Tek Yüzlü ve Maşalı Kalıplar",
+          "hours": "16",
+          "E": "Tek Yüzlü Kalıplar\nMaşalı Kalıplar",
+          "D": "Tek yüzlü kalıplar yapar.\nSıcak şekillendirme kalıplarını sınıflandırtır.\nTek yüzlü kalıpların yapım tekniklerinin açıklatır.\nTek yüzlü kalıp çeşitleri yapımı ve çalışma tekniklerinin açıklatır.\nTek yüzlü kalıp çeşitleri yaptırtır.\nTek yüzlü kalıpta şekillendirilecek gerece gerekiyorsa ön biçimlendirme yaptırtır.\nMaşalı kalıplar yapar.\nMaşalı kalıpların kullanım alanlarını çalışma tekniklerini açıklatır.\nMaşalı kalıpta şekillendirilecek gerece gerekiyorsa ön biçimlendirme yaptırtır."
+        },
+        {
+          "theme": "Açık Kalıplar",
+          "hours": "12",
+          "E": "Açık Sıcak İş Kalıbını Makineye Bağlama\nAçık Sıcak İş Kalıpları",
+          "D": "Açık sıcak iş kalıbını makineye bağlar.\nSıcak iş makineleri ve çeşitlerini açıklartır.\nAçık sıcak iş kalıbının alt ve üst kalıbını makineye bağlatır.\nAçık sıcak iş kalıplarında üretim yapar.\nAçık sıcak iş kalıplarını tanımlatır.\nAçık sıcak iş kalıplarında üretim yaptırtır."
+        },
+        {
+          "theme": "Yarı Açık ve Kapalı Kalıplar",
+          "hours": "16",
+          "E": "Yarı Açık Sıcak İş Kalıpları\nKapalı Sıcak İş Kalıpları",
+          "D": "Yarı açık sıcak iş kalıpları yapar.\nYarı açık sıcak iş kalıplarını tanımlatır.\nYarı açık sıcak iş kalıplarında üretim yaptırtır.\nKapalı sıcak iş kalıpları yapar.\nKapalı kalıpları tanımlatır.\nKapalı sıcak iş kalıbında üretim yaptırtır."
+        },
+        {
+          "theme": "Bükme ve Çapak Alma Kalıplar",
+          "hours": "16",
+          "E": "Sıcak İş Bükme Kalıpları\nÇapak Alma Kalıpları",
+          "D": "Sıcak iş bükme kalıpları yapar.\nElastik ve plastik şekillendirmeyi açıklatır.\nAçınım boyu hesaplamalarının gerekliliğini açıklatır.\nBükme kalıbını yaptırtır.\nÇapak alma kalıpları yapar.\nÇapak alma kalıplarının çeşitlerini açıklatır.\nMakinede çapak alma işlemini yaptırtır."
+        },
+        {
+          "theme": "Tav Fırınları ve Tavlama",
+          "hours": "8",
+          "E": "Tavlama İşlemi Öncesi Fırını Hazırlama\nFırın Isıtma Sistemini Ayar Ve Kontrollerini Yapma\nFırını Tavlama Sıcaklığına Çıkarma",
+          "D": "Tavlama işlemi öncesi fırını hazırlar.\nHatta su vererek borularda kaçak olup olmadığını kontrol ettirtir.\nSuların geri dönüş tankına dolup dolmadığının kontrol ettirtir.\nFırındaki tüm valflerin kontrolünün yaptırır.\nFırındaki fanlara enerji vererek çalışmasının kontrol ettirir.\nFırının bakımı bitince pencerelerin refrakterle kaplatır.\nFırın alt kısmına iki adet, cehennemliğe bir adet pilot borusu yerleştirir.\nFırın ısıtma sistemini ayar ve kontrollerini yapar.\nYakma hava fanının çalıştırtır.\nAna gaz vanasını açtırılarak şatof valfine kadar gaz verdirir.\nFırın emniyet valfini kurdurur.\nMazotlu üstüpü ile ateşletir.\nFırın sıcaklığının pilotlarla 120 °C ye kadar çıkartır.\nFırını tavlama sıcaklığına çıkarır."
+        },
+        {
+          "theme": "Haddeleme",
+          "hours": "12",
+          "E": "Sıcak Hadde Tezgâhını Çalışmaya Hazır Hale Getirme\nTavlanmış Malzemeyi Hadde Sistemine Göre Haddeleme\nSoğuk Hadde Tezgâhını Çalışmaya Hazır Hale Getirme\nSoğuk Malzemeyi Hadde Sistemine Göre Haddeleme",
+          "D": "Sıcak hadde tezgâhını çalışmaya hazır hale getirir.\nSıcak hadde merdaneleri hazırlatır.\nSıcak hadde merdane değişimlerini yaptırır.\nTakılacak olan sıcak hadde merdanelerinin çaplarına göre paso hattı ayarlatır.\nSıcak hadde merdanelerinin işlem sırasına göre yerlerine taktırır.\nSıcak hadde tezgâhına kalibre yaptırır.\nTavlanmış malzemeyi hadde sistemine göre haddeler.\nSıcak hadde gruplarını harekete geçirtir.\nSıcak haddeleme işleminin kontrol ettirir.\nAşınmış paso kanallarının yeni kanallarla değiştirtir.\nSistem arızası anında üretim hattına müdahale ettirir.\nSoğuk hadde tezgâhını çalışmaya hazır hale getirir.\nSoğuk hadde merdanelerini hazırlatır.\nSoğuk hadde merdane değişimlerini yaptırır."
+        }
+      ],
+      "hash": "bb68b22d0065caa0f9414507933c54d7b1b485665a1ac42864381ed03799dd91",
+      "formDate": "10.07.2025",
+      "grade": "12",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1
+    },
+    {
+      "name": "TEMEL ELEKTRİK 11-12",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/metal.rar",
+      "units": [
+        {
+          "theme": "İletkenler",
+          "hours": "12",
+          "E": "1.2.1. Kablo Soyma Aletleri Kullanımı\n1.2.2. Kablo Özellikleri\n1.3. İletkenleri Bükme – 1.3.1. Kablo Çeşitleri ve Özellikleri\n2.1. Tekli Düz Ek Yapma – 2.1.1. İletkenleri Birbirine Ekleme Yöntemi\n2.1. Tekli Düz Ek Yapma – 2.1.2. Tekli Düz Ek\n2.2. Çiftli Düz Ek Yapma – 2.2.1. Çiftli Düz Ek\n2.2. Çiftli Düz Ek Yapma – 2.2.2. “T” Ek",
+          "D": "İletkenleri uygun ölçüde keser.\nElektriği ve elektrikte kullanılan birimleri tanımlaması sağlanır.\nİletkenleri kesmede kullanılan takımları sıralaması sağlanır.\nİletken üzerindeki yalıtkanı tekniğe uygun olarak soyar.\nİletkenlerin üzerindeki yalıtkanların soyulmasında dikkat edilecek hususları açıklaması sağlanır.\nSoyduğu iletkenleri tekniğe uygun olarak büker.\nKablonun bükümünde dikkat edilecek hususları açıklaması sağlanır.",
+          "weights": "2,1,5,5,1,1,1"
+        },
+        {
+          "theme": "İletkenlerin Bağlanması",
+          "hours": "12",
+          "E": "2.3. Klemens ile Bağlantı Yapma – 2.3.1. Klemens\n2.3. Klemens ile Bağlantı Yapma – 2.3.2. Klemens Bağlantısı\n2.3. Klemens ile Bağlantı Yapma – 2.3.3. Farklı Tip Klemensler\n2.4. İletkenlerin Terminale Bağlantısını Yapma – 2.4.2. Terminale Bağlantı İçin Kablo Uçlarının Hazırlanması\n2.4. İletkenlerin Terminale Bağlantısını Yapma – 2.4.2. Terminale Bağlantı Yapma Yöntemleri\n2.5. Topraklı Fiş ve Prize Kablo Bağlantısı Yapmak – 2.5.1. Topraklama\n2.5. Topraklı Fiş ve Prize Kablo Bağlantısı Yapmak – 2.5.2. Topraklama Çeşitleri",
+          "D": "Soyduğu iletkeni tekli düz ek ile bağlar.\nEk yeri yalıtımının önemini açıklaması sağlanır.\nÇok telli iletkenlere tekli düz ek yapması sağlanır.\nSoyduğu iletkeni çiftli düz ek ile bağlar.\nTek telli iletkenlere çiftli düz ek yapması sağlanır.\nTekli ve çiftli - T - ek yapması sağlanır.\nSoyduğu iletkeni klemens ile bağlantı yapar.",
+          "weights": "2,1,3,1,5,5,5"
+        },
+        {
+          "theme": "Elektrik Devreleri",
+          "hours": "12",
+          "E": "2.5.4. Toprak Hattı Kontrolü\n2.5.5. Sıfırlama\n2.5.6. Topraklı Fiş ve Priz Bağlantıları\n3.1. Basit Elektrik Devresi Kurma ve Çalıştırma – 3.1.1. Elektrik Devresi\n3.1. Basit Elektrik Devresi Kurma ve Çalıştırma – 3.1.2. Elektrik Akım Çeşitleri\n3.2. Basit Faz (enerji) Kontrol Yapma – 3.2.1. Enerji Kontrol ve Ölçü aletleri\n3.3. Basit Müdahale ile Motor Devir Yönünü Değiştirmek – 3.3.1. Elektrik Motorları",
+          "D": "Basit elektrik devresi kurarak çalıştırır.\nElektrik devresi çeşitlerini açıklaması sağlanır.\nAçık devre uygulaması yapması sağlanır.\nKısa devre uygulaması yapması sağlanır.\nElektrikçilikte kullanılan ölçü aleti ve çeşitlerini sıralaması sağlanır.\nDoğru akım ve alternatif akımı açıklaması sağlanır.\nFaz ve nötr tespiti yapması sağlanır.",
+          "weights": "2,1,7,2,3,9,9"
+        }
+      ],
+      "hash": "a14c71bac8c2844406634e541969955fb9dbcc52772fa35839371dc761e5e29b",
+      "formDate": "10.07.2025",
+      "grade": "11-12",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/TEMEL ELEKTRİK 11 (Makine ve Tasarım Tek).pdf",
+      "bookDate": "14.09.2026"
+    },
+    {
+      "name": "MESLEKİ YABANCI DİL 11",
+      "model": "classic",
+      "source": "https://meslek.meb.gov.tr/upload/dbf10/metal.rar",
+      "units": [
+        {
+          "theme": "Yabancı Dilde Soğuk Şekillendirme",
+          "hours": "24",
+          "E": "Temel kavramları teknik yabancı dille ifade etme\nSoğuk şekillendirmede kullanılan araç ve makineleri teknik yabancı dille ifade etme",
+          "D": "Metal teknolojisi alanı ile ilgili temel kavramları sıralar.\nMetal teknolojisi alanı ile ilgili temel kavramları İngilizceye çevirir.\nMetal teknolojisi alanı ile ilgili temel kavramları İngilizce cümle içinde kullanır.\nSoğuk şekillendirmede kullanılan takım isimlerini sıralar.\nSoğuk şekillendirmede kullanılan makine isimlerini sıralar.\nSoğuk şekillendirmede kullanılan takım isimlerini İngilizceye çevirir.\nSoğuk şekillendirmede kullanılan takım isimlerini cümle içinde kullanır.\nSoğuk şekillendirmede kullanılan makine isimlerini İngilizceye çevirir.\nSoğuk şekillendirmede kullanılan makine isimlerini İngilizce cümle içinde kullanır."
+        },
+        {
+          "theme": "Yabancı Dilde Sıcak Şekillendirme",
+          "hours": "24",
+          "E": "Sıcak şekillendirme ile ilgili terim ve kavramları teknik yabancı dille ifade etme\nSıcak şekillendirmede kullanılan araç ve makineleri teknik yabancı dille ifade etme",
+          "D": "Sıcak şekillendirme ile ilgili terim ve kavramları sıralar.\nSıcak şekillendirme ile ilgili terim ve kavramları İngilizceye çevirir.\nSıcak şekillendirme ile ilgili terim ve kavramları İngilizce cümle içinde kullanır.\nSıcak şekillendirmede kullanılan takım isimlerini sıralar.\nSıcak şekillendirmede kullanılan makine isimlerini sıralar.\nSıcak şekillendirmede kullanılan takım isimlerini İngilizceye çevirir.\nSıcak şekillendirmede kullanılan takım isimlerini cümle içinde kullanır.\nSıcak şekillendirmede kullanılan makine isimlerini İngilizceye çevirir.\nSıcak şekillendirmede kullanılan makine isimlerini İngilizce cümle içinde kullanır."
+        },
+        {
+          "theme": "Yabancı Dilde Kaynaklı Birleştirme",
+          "hours": "24",
+          "E": "Kaynak ile ilgili terim ve kavramları teknik yabancı dille ifade etme\nElektrik ark kaynağında kullanılan araç ve makineleri teknik yabancı dille ifade etme\nOksigaz kaynağında kullanılan araç ve ekipmanları teknik yabancı dille ifade etme",
+          "D": "Kaynak ile ilgili terim ve kavramları sıralar.\nKaynak ile ilgili terim ve kavramları İngilizceye çevirir.\nKaynak ile ilgili terim ve kavramları İngilizce cümle içinde kullanır.\nElektrik ark kaynağında kullanılan takım isimlerini sıralar.\nElektrik ark kaynağında kullanılan makine isimlerini sıralar.\nElektrik ark kaynağında kullanılan takım isimlerini İngilizceye çevirir.\nElektrik ark kaynağında kullanılan takım isimlerini cümle içinde kullanır.\nElektrik ark kaynağında kullanılan makine isimlerini İngilizceye çevirir.\nElektrik ark kaynağında kullanılan makine isimlerini İngilizce cümle içinde kullanır.\nOksigaz kaynağında kullanılan takım ve donanımların isimlerini sıralar.\nOksigaz kaynağında kullanılan takım ve donanımların isimlerini İngilizceye çevirir."
+        }
+      ],
+      "hash": "adad9a81bd48ec9b4b6549cc409c7bd39796fb98b9266dc11b6ceed10980c880",
+      "formDate": "10.07.2025",
+      "grade": "11",
+      "schoolType": "MTAL",
+      "year": "2026-2027",
+      "revision": 1,
+      "book": "/upload/dersmateryali/pdf/MESLEKİ YABANCI DİL 11-12 (Metal Teknolojisi).pdf",
       "bookDate": "14.09.2026"
     },
     {
