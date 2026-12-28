@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 4,
+  "version": 5,
   "area": "Çocuk Gelişimi ve Eğitimi",
   "courses": [
     {
@@ -16,7 +16,7 @@
           "steps": "Genital sistemde yer alan organlar ve bunların göreviyle ilgili eşleştirme kartları hazırlamak Bebeğin anne karnındaki gelişim sürecini araştırarak bu dönemleri görsellerle gösteren bir zaman çizelgesi hazırlamak",
           "skills": "SDB1.1",
           "literacy": "OB1",
-          "weights": "3,2,4,4,7,7,1,1,3,2,2,2"
+          "weights": "30,20,40,35,35,5,5,10,30,20,20,20"
         },
         {
           "theme": "Doğum ve Yenidoğan",
@@ -27,7 +27,7 @@
           "skills": "SDB2.2",
           "values": "D3.4",
           "literacy": "OB1, OB2",
-          "weights": "2,1,1,5,1,3,1,3,3"
+          "weights": "5,5,10,50,10,30,10,30,60"
         },
         {
           "theme": "Doğum Sonrası Dönem",
@@ -82,7 +82,7 @@
           "skills": "SDB1.1, SDB2.2",
           "values": "D3.1, D3.2, D17.3, D18.1, D19.1",
           "literacy": "OB1, OB2, OB4, OB9",
-          "weights": "12,30,1,13,4,4,2,5,5"
+          "weights": "120,200,10,130,40,10,10,50,200"
         },
         {
           "theme": "Müzik Arşivi",
@@ -92,7 +92,7 @@
           "steps": "Okul öncesi dönem çocuklarına uygun müzik türleri örneklerini içeren dijital sunum hazırlamak Farklı kaynaklar ve yapay zekâdan faydalanarak seçilen müzik türlerini içeren dijital arşiv oluşturmak",
           "values": "D3.2, D3.4",
           "literacy": "OB1, OB2, OB5, OB9",
-          "weights": "11,8,2,2"
+          "weights": "110,80,20,110"
         },
         {
           "theme": "Drama Etkinlikleri",
@@ -102,7 +102,7 @@
           "steps": "Teknoloji bağımlılığı, akran zorbalığı, yeşil dönüşüm, tasarruf vb. konularla ilgili planladığı drama etkinliğini uygulamak",
           "skills": "SDB1.1, SDB2.1, SDB2.2",
           "values": "D5.2, D17.3",
-          "weights": "7,7,30,12,12"
+          "weights": "70,70,200,120,200"
         },
         {
           "theme": "Drama Etkinliklerinde Materyal ve Ortam",
@@ -113,7 +113,7 @@
           "skills": "SDB2.1, SDB2.2",
           "values": "D3.4, D17.3",
           "literacy": "OB3, OB9",
-          "weights": "1,12,8,4,2,2"
+          "weights": "10,120,80,40,20,10"
         }
       ],
       "hash": "ee957e2db5565a37f50414e4cc26c203981fa2368ba4698978e51fbf4d04be5d",

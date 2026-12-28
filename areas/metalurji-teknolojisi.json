@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 4,
+  "version": 5,
   "area": "Metalürji Teknolojisi",
   "courses": [
     {
@@ -16,7 +16,7 @@
           "steps": "Metalürji üretim teknolojileri ile ilgili kavramları açıklamak. Kalıbı ve dökümü yapılmış eski kalıp kumunu elemek Eski kalıp kumuna sırasıyla kuru ve yaş katkı maddelerini ilave etmek",
           "values": "D14.3",
           "literacy": "OB1, OB8",
-          "weights": "2,2,1,1,1,3,5,2,8,3,3,3"
+          "weights": "20,5,5,5,5,30,50,20,80,30,30,50"
         },
         {
           "theme": "Modelsiz Kalıp Yapımı",
@@ -25,7 +25,7 @@
           "E": "2.1. Modelsiz Derecede Sıkıştırma – 2.1.1. Döküm Derecesi ve Bölümleri\n2.1. Modelsiz Derecede Sıkıştırma – 2.1.2. Yüzey Ayırıcılar ve Kalıplama Kumları\n2.1. Modelsiz Derecede Sıkıştırma – 2.1.3. Modelsiz Alt ve Üst Derece Sıkıştırma\n2.2. Kalıp Sıkılığını Ölçme – 2.2.1. Kalıp Sıkılığını Ölçme Cihazları\n2.2. Kalıp Sıkılığını Ölçme – 2.2.2. Kalıp Sıkılığı Değerlerini Yorumlama\n2.2. Kalıp Sıkılığını Ölçme – 2.2.3. Kalıp Sıkılığının Döküm Kalitesine Etkisi\n2.2. Kalıp Sıkılığını Ölçme – 2.2.4. Kalıpta Sıkılık Ölçümü\n2.3. Modelsiz Şekil Oluşturma – 2.3.1. Kalıp El ve Meydan Takımları\n2.3. Modelsiz Şekil Oluşturma – 2.3.2. Alt Derecede Modelsiz Şekil Oluşturma\n2.3. Modelsiz Şekil Oluşturma – 2.3.3. Alt ve Üst Derece Yüzey Uyumu",
           "steps": "Modelsiz alt ve üst dereceyi sıkıştırmak Kalıp sıkılığını ölçmek Kalıpta modelsiz şekil oluşturmak",
           "literacy": "OB2",
-          "weights": "5,3,5,1,1,2,2,8,4,4"
+          "weights": "50,30,50,10,10,20,20,80,40,10"
         },
         {
           "theme": "Modelli Kalıp Yapımı",
@@ -34,7 +34,7 @@
           "E": "3.1. Dikdörtgen Model – 3.1.1. Modelin Malzemeleri, Çeşitleri ve Özellikleri / 3.1.2. Model Konikliği ve Derece Uyumu\n3.1. Dikdörtgen Model – 3.1.3. Şiş Çekme ve Takalama / 3.1. Dikdörtgen Model – 3.1.4. Dikdörtgen Modeli Kalıplama / 3.2. Yolluk Bağlantısı Yapma – 3.2.1. Yolluk Sistemi\n3.2. Yolluk Bağlantısı Yapma – 3.2.2. Modele Uygun Yolluk Seçimi / 3.2.3. Kalıbı Güvenli Kapatma / 3.2.4. Modele Yolluk Bağlantısı Yapma\n3.3. Çıkıcı Bağlantısı Yapma – 3.3.1. Çıkıcı ve Gaz Tahliyesi / 3.3. Çıkıcı Bağlantısı Yapma – 3.3.2. Üst Derecede Çıkıcı Bağlantısı Yapma / 3.4. Besleyici Bağlantısı Yapma – 3.4.1. Çöküntü Oluşumunun Nedeni\n3.4. Besleyici Bağlantısı Yapma – 3.4.2. Besleyicinin Çöküntüyü Önlemedeki Görevi / 3.4.3. Besleyici Yeri ve Boyutunu Belirleme\n3.4. Besleyici Bağlantısı Yapma – 3.4.4. Modele Besleyici Bağlantısı Yapma / 3.5. Firkete Hazırlama – 3.5.1. Firkete ve Dökümdeki Görevi / 3.5. Firkete Hazırlama – 3.5.2. Firkete ile Kalıplama\n3.6. Ana Derece Yapma – 3.6.1. Ana Derece ve Dökümdeki Görevi / 3.6.2. Mala Yüzeyi ve Model Konumu / 3.6.3. Ana Derecenin Kalıplama Sürecindeki Önemi\n3.6. Ana Derece Yapma – 3.6.4. Ana Dereceyi Mala Yüzeyine Göre Şekillendirme / 3.6. Ana Derece Yapma – 3.6.5. Ana Derece Hazırlayarak Kalıplama / 3.7. Mont Alma – 3.7.1. Mont ve Kalıplamadaki İşlevi\n3.7. Mont Alma – 3.7.2. Mont Alarak Kalıplama / 3.8. Eğreti Parçalı Modelleri Kalıplama – 3.8.1. Eğreti Parça ve Kullanım Amacı\n3.8. Eğreti Parçalı Modelleri Kalıplama – 3.8.2. Eğreti Parçalı Modellerin Kalıplanmasında Temel İlkeler / 3.8. Eğreti Parçalı Modelleri Kalıplama – 3.8.3. Eğreti Parçalı Modelin Kalıbını Yapma / 3.9. Çivi Kullanma – 3.9.1. Kalıpta Çivi Kullanımı\n3.9. Çivi Kullanma – 3.9.2. Döküm Çivilerinin Özellikleri ve Kullanım Alanları / 3.9. Çivi Kullanma – 3.9.3. İnce Dilimli Modeli Çiviyle Kalıplama / 3.10. Teğet Yolluk Bağlama – 3.10.1. Teğet Yolluğun Görevi\n3.10. Teğet Yolluk Bağlama – 3.10.2. Dairesel Modele Teğet Yolluk Bağlama / 3.11. Boynuz Yolluk Kullanma – 3.11.1. Boynuz Yolluk ve Görevi / 3.11. Boynuz Yolluk Kullanma – 3.11.2. Modele Boynuz Yolluk Bağlama",
           "steps": "Dikdörtgen kesitli modeli kalıplamak Kalıba çeşitli yolluk bağlantılarını yapmak Kalıba çıkıcı bağlantısını açmak Uygun büyüklükteki kalıplara besleyici bağlantısını yapmak Modele uygun firketeyi hazırlayarak kalıp yapmak Modele uygun ana derece hazırlayarak kalıplamak Modeli mont alarak derece içinde kalıplamak Eğreti parçalı modelleri kalıplamak İnce dilimli modeli çivi kullanarak kalıplamak Dairesel modellere teğet yolluk bağlantısı yapmak Uygun modellere boynuz yolluk uygulaması yapmak",
           "values": "D17.2",
-          "weights": "8,18,6,5,3,10,1,4,5,4,5,5"
+          "weights": "80,180,60,50,30,100,10,40,50,40,50,60"
         },
         {
           "theme": "Pota Ocağı",
@@ -44,7 +44,7 @@
           "steps": "Onarım harcı malzemelerini hazırlamak Pota ocağındaki hasarlı bölümleri hazırlanan astar ile onarmak Pota ocağını çalıştırmak Grafit potayı tavlamak",
           "values": "D16.3",
           "literacy": "OB7",
-          "weights": "9,4,3,1,4,4,6,6,1,1"
+          "weights": "90,40,30,10,40,40,60,5,5,50"
         },
         {
           "theme": "Alüminyum Alaşımları",
@@ -54,7 +54,7 @@
           "steps": "Alüminyum kalıp kumunu hazırlayarak belirlenen modeli kalıplamak Alüminyum alaşımlarını ergiterek kalıba dökmek",
           "skills": "SDB1.1",
           "values": "D9.3",
-          "weights": "3,2,4,1,1,1,2,4,4"
+          "weights": "30,20,40,10,10,10,20,40,90"
         },
         {
           "theme": "Dökülen İşleri El İle Temizleme",
@@ -64,7 +64,7 @@
           "steps": "Döküm sonrası işleri kalıptan elle ayırmak Döküm sonrası işlerin yüzey temizliğini elle yapmak Döküm parçanın ek kısımlarını iş sağlığı ve güvenliği tedbirlerine uygun biçimde markalamak ve kesmek Döküm işlere eğeleme işlemi yapmak",
           "skills": "SDB2.2",
           "values": "D16.3, D18.2",
-          "weights": "1,2,4,1,3,1,1,2,1,3,2,2"
+          "weights": "10,20,40,10,30,10,10,20,10,30,20,30"
         },
         {
           "theme": "Dökülen İşleri Makine İle Temizleme",
@@ -75,7 +75,7 @@
           "skills": "SDB3.1",
           "values": "D12.2",
           "literacy": "OB4",
-          "weights": "2,1,4,4,2,2,6,2,4,1,1,1"
+          "weights": "20,10,40,40,20,20,60,20,40,10,10,50"
         }
       ],
       "hash": "d553ff23b0bc993dba11320cc10287d6e304236f3d94042cc27ec7a675437b28",
@@ -101,7 +101,7 @@
           "skills": "SDB3.1, SDB3.3",
           "values": "D3.2, D17.2",
           "literacy": "OB1, OB4",
-          "weights": "3,5,4,5,5"
+          "weights": "30,50,40,50,60"
         },
         {
           "theme": "Geometrik Çizimler",
@@ -112,7 +112,7 @@
           "skills": "SDB3.3",
           "values": "D3.1",
           "literacy": "OB4",
-          "weights": "13,13"
+          "weights": "130,200"
         },
         {
           "theme": "Görünüş Çıkarma ve Kesit Görünüşler",
@@ -123,7 +123,7 @@
           "skills": "SDB3.3",
           "values": "D3.1",
           "literacy": "OB4",
-          "weights": "1,2,26,30,1,13,13"
+          "weights": "10,20,200,200,10,130,200"
         },
         {
           "theme": "Ölçülendirme, Yüzey İşlemleri ve Tolerans",
@@ -270,7 +270,7 @@
           "hours": "16",
           "E": "6.1. İtme Arabasıyla Fırınları Boşaltma\n6.2. Kömüre Soğutma İşlemi Yapma (Sulu Söndürme)\n6.3. Kömüre Soğutma İşlemi Yapma (Kuru Söndürme)\n6.4. Kömüre Soğutma İşlemi Yapma (Soğutma)",
           "D": "Isıtma fırınlarını itme arabasına boşaltır.\nIsıtma fırınlarını itme arabasına boşaltır.\nKok kömürüne soğutma işlemi yapar.\nKok kömürüne soğutma işlemi yapar.",
-          "weights": "2,2,2,2"
+          "weights": "20,20,20,40"
         },
         {
           "theme": "7.Demir cevherinin Zenginleştirilmesi",
@@ -283,7 +283,7 @@
           "hours": "48",
           "E": "8.1. Sinterlenecek Malzemeleri Hazırlama\n8.2. Sinter Ham Maddesi Hazırlama\n8.3. Sinter Ham Maddesini Pişirme\n8.4. Sinterin Yüksek Fırına Sevkini Yapma",
           "D": "Sinterlenecek malzemeleri hazırlar.\nSinterlenecek malzemeleri hazırlar.\nSinterlenecek malzemeleri hazırlar.\nSinterlenecek malzemeleri hazırlar.",
-          "weights": "2,2,2,2"
+          "weights": "20,20,20,40"
         },
         {
           "theme": "9.Kanal Yapma",
@@ -323,7 +323,7 @@
           "hours": "36",
           "E": "2.1. Modelleri Oluşturma – 2.1.1. Katı Oluşturma Komutları – 2.1.1.1. Ekstrüzyon ile Katı Oluşturma (Extrude Boss /Base)\n2.1. Modelleri Oluşturma – 2.1.1. Katı Oluşturma Komutları – 2.1.1.2. Döndürerek Katı Oluşturma (Revolved Boss /Base)\n2.1. Modelleri Oluşturma – 2.1.1. Katı Oluşturma Komutları – 2.1.1.3. Süpürerek Katı Oluşturma (Swept Boss /Base)\n2.1. Modelleri Oluşturma – 2.1.1. Katı Oluşturma Komutları – 2.1.1.4. Loft İle Katı Oluşturma (Lofted Boss /Base)\n2.1. Modelleri Oluşturma – 2.1.2. Katıdan Boşluk Çıkarma – 2.1.2.1. Ekstrüzyon ile Kes (Extruded Cut)\n2.1. Modelleri Oluşturma – 2.1.2. Katıdan Boşluk Çıkarma – 2.1.2.2. Döndürme ile Kesme (Revolved Cut)\n2.1. Modelleri Oluşturma – 2.1.2. Katıdan Boşluk Çıkarma – 2.1.2.3. Kıvrımlı Kes\n2.2. Modelleri Düzenlemek – 2.2.1. Katıya Form Verme – 2.2.1.1. Radyus (Fillet)\n2.2. Modelleri Düzenlemek – 2.2.1. Katıya Form Verme – 2.2.1.2. Pah (Chamfer)\n2.2. Modelleri Düzenlemek – 2.2.1. Katıya Form Verme – 2.2.1.3. Kabuk (Shell)\n2.2. Modelleri Düzenlemek – 2.2.1. Katıya Form Verme – 2.2.1.4. Draft (Sivrileştirme Konikleştirme)\n2.2. Modelleri Düzenlemek – 2.2.1. Katıya Form Verme – 2.2.1.5. Feder (Rib)\n2.2. Modelleri Düzenlemek – 2.2.1. Katıya Form Verme – 2.2.1.6. Delik Sihirbazı (Hole Wizard)\n2.2. Modelleri Düzenlemek – 2.2.1. Katıya Form Verme – 2.2.1.7. Aynalama\n2.2. Modelleri Düzenlemek – 2.2.1. Katıya Form Verme – 2.2.1.8. Doğrusal Çoğaltma (Linear Pattern)\n2.2. Modelleri Düzenlemek – 2.2.1. Katıya Form Verme – 2.2.1.9. Dairesel Çoğaltma (Circle Pattern)\n2.2. Modelleri Düzenlemek – 2.2.2. Katı Modelin Ölçümlendirilmesi\n2.3. Referans Elemanlarını Atama – 2.3.1. Düzlemlerin Katı Modellemedeki Önemi ve Kullanımı – 2.3.1.1. Düzlem (Plane)\n2.3. Referans Elemanlarını Atama – 2.3.2. Eksen ve Koordinat Sistemleri Atamadaki Öncelikler – 2.3.2.1. Bir Çizgi /Kenar /Eksen\n2.3. Referans Elemanlarını Atama – 2.3.2. Eksen ve Koordinat Sistemleri Atamadaki Öncelikler – 2.3.2.2. İki Düzlem\n2.3. Referans Elemanlarını Atama – 2.3.2. Eksen ve Koordinat Sistemleri Atamadaki Öncelikler – 2.3.2.3. İki Nokta /Tepe Noktası\n2.3. Referans Elemanlarını Atama – 2.3.2. Eksen ve Koordinat Sistemleri Atamadaki Öncelikler – 2.3.2.4. Silindirik /Konik Yüz\n2.3. Referans Elemanlarını Atama – 2.3.2. Eksen ve Koordinat Sistemleri Atamadaki Öncelikler – 2.3.2.5. Nokta ve Yüz /Düzlem\n2.3. Referans Elemanlarını Atama – 2.3.2. Eksen ve Koordinat Sistemleri Atamadaki Öncelikler – 2.3.2.6. Koordinat Ekleme (Coordinate System)",
           "D": "Modelleri oluşturur.\nModelleri oluşturur.\nModelleri oluşturur.\nModelleri oluşturur.\nModelleri oluşturur.\nModelleri oluşturur.\nModelleri oluşturur.\nModelleri oluşturur.\nModelleri düzenler.\nModelleri düzenler.\nModelleri düzenler.\nModelleri düzenler.\nReferans elemanlarını atar.\nReferans elemanlarını atar.\nReferans elemanlarını atar.\nReferans elemanlarını atar.\nReferans elemanlarını atar.\nReferans elemanlarını atar.\nReferans elemanlarını atar.\nReferans elemanlarını atar.\nReferans elemanlarını atar.\nReferans elemanlarını atar.\nReferans elemanlarını atar.\nReferans elemanlarını atar.",
-          "weights": "4,1,2,1,1,1,5,1,1,1,1,1,1,1,1,1,4,2,2,2,1,1,1,1"
+          "weights": "40,10,20,10,10,10,50,10,10,10,5,5,5,5,5,5,40,20,3,3,3,10,10,10"
         },
         {
           "theme": "Sac Metal",
@@ -336,21 +336,21 @@
           "hours": "24",
           "E": "4.1. Katı Modellerin Montajı – 4.1.1. Montaj Sayfasının Tanıtılması\n4.1. Katı Modellerin Montajı – 4.1.2. Montaj Sayfasına Model Eklenmesi – 4.1.2.1. Bileşen Ekle (Insert Component)\n4.1. Katı Modellerin Montajı – 4.1.2. Montaj Sayfasına Model Eklenmesi – 4.1.2.2. Yeni Parça (New Part)\n4.1. Katı Modellerin Montajı – 4.1.3. Bileşeni Taşı (Move) /Bileşeni Döndür (Rotate)\n4.1. Katı Modellerin Montajı – 4.1.4. Montaj İlişkileri (Mate) – 4.1.4.1. Standart İlişkilendirmeler (Standart Mate)\n4.1. Katı Modellerin Montajı – 4.1.4. Montaj İlişkileri (Mate) – 4.1.4.2. Gelişmiş İlişkilendirmeler (Advanced Mates)\n4.1. Katı Modellerin Montajı – 4.1.4. 3.Mekanik Montaj İlişkileri (Mechanical Mates) – 4.1.4.1. Standart İlişkilendirmeler (Standart Mate)\n4.1. Katı Modellerin Montajı – 4.1.4. 3.Mekanik Montaj İlişkileri (Mechanical Mates) – 4.1.4.2. Gelişmiş İlişkilendirmeler (Advanced Mates)\n4.1. Katı Modellerin Montajı – 4.1.5. Montaj Gruplarının İlişkilendirilmesi\n4.2. Montaja Kaynak Uygulamak – 4.2.2. Montaj Parçalarına Kaynak Uygulama\n4.2. Montaja Kaynak Uygulamak – 4.2.3. Üç Boyutlu Taslak Çizimi (3D Sketch) – 4.2.3.1. Taslağın Yapılandırılması\n4.2. Montaja Kaynak Uygulamak – 4.2.3. Üç Boyutlu Taslak Çizimi (3D Sketch) – 4.2.3.2. Profil Oluşturma /Yapısal Eleman (Structural Member)\n4.2. Montaja Kaynak Uygulamak – 4.2.3. Üç Boyutlu Taslak Çizimi (3D Sketch) – 4.2.3.3. Buda /Uzat (Trim/Extend)\n4.2. Montaja Kaynak Uygulamak – 4.2.3. Üç Boyutlu Taslak Çizimi (3D Sketch) – 4.2.3.4. Pah (Chamfer)\n4.2. Montaja Kaynak Uygulamak – 4.2.3. Üç Boyutlu Taslak Çizimi (3D Sketch) – 4.2.3.5. Profil Kapatma (End Cap)\n4.2. Montaja Kaynak Uygulamak – 4.2.3. Üç Boyutlu Taslak Çizimi (3D Sketch) – 4.2.3.6. Bayrak (Gusset)\n4.2. Montaja Kaynak Uygulamak – 4.2.3. Üç Boyutlu Taslak Çizimi (3D Sketch) – 4.2.3.7. 3B (3D) Taslak Katı Modele Kaynak Uygulama\n4.2. Montaja Kaynak Uygulamak – 4.2.3. Üç Boyutlu Taslak Çizimi (3D Sketch) – 4.2.3.8. Kesim Listesi\n4.2. Montaja Kaynak Uygulamak – 4.2.3. Üç Boyutlu Taslak Çizimi (3D Sketch) – 4.2.3.9. Profil Taslağı Düzenleme\n4.2. Montaja Kaynak Uygulamak – 4.2.3. Üç Boyutlu Taslak Çizimi (3D Sketch) – 4.2.3.10. Profil Kütüphanesine Profil Taslağı Ekleme",
           "D": "Katı modellerin montajını yapar.\nKatı modellerin montajını yapar.\nKatı modellerin montajını yapar.\nKatı modellerin montajını yapar.\nKatı modellerin montajını yapar.\nKatı modellerin montajını yapar.\nKatı modellerin montajını yapar.\nKatı modellerin montajını yapar.\nKatı modellerin montajını yapar.\nKatı modellerin montajını yapar.\nKatı modellerin montajını yapar.\nKatı modellerin montajını yapar.\nKatı modellerin montajını yapar.\nKatı modellerin montajını yapar.\nKatı modellerin montajını yapar.\nKatı modellerin montajını yapar.\nKatı modellerin montajını yapar.\nKatı modellerin montajını yapar.\nKatı modellerin montajını yapar.\nKatı modellerin montajını yapar.",
-          "weights": "1,3,1,1,2,2,2,2,7,2,2,1,1,1,1,1,1,1,1,1"
+          "weights": "10,30,10,10,10,7,7,7,70,20,5,5,10,5,5,3,3,3,30,30"
         },
         {
           "theme": "Katı Modeli Teknik Resme Aktarma",
           "hours": "16",
           "E": "5.1. Katı Modeli İki Boyutlu Resme Çevirme – 5.1.1. Çizim Sayfasının Oluşturulması\n5.1. Katı Modeli İki Boyutlu Resme Çevirme – 5.1.2. Standart Kâğıt Seçimi ve Antet Çizimi\n5.1. Katı Modeli İki Boyutlu Resme Çevirme – 5.1.3. Modelin Teknik Resim Sayfasına Aktarılması – 5.1.3.1. Paleti Göster (View Palette)\n5.1. Katı Modeli İki Boyutlu Resme Çevirme – 5.1.3. Modelin Teknik Resim Sayfasına Aktarılması – 5.1.3.2. Model Görünümü (Model View)\n5.1. Katı Modeli İki Boyutlu Resme Çevirme – 5.1.3. Modelin Teknik Resim Sayfasına Aktarılması – 5.1.3.3. Standart 3’lü Görünüm (Standard 3 View)\n5.1. Katı Modeli İki Boyutlu Resme Çevirme – 5.1.3. Modelin Teknik Resim Sayfasına Aktarılması – 5.1.3.4. Yansıtılmış Görünüm (Projected View) / 5.1.3.5. Yardımcı Görünüm (Auxiliary View)\n5.1. Katı Modeli İki Boyutlu Resme Çevirme – 5.1.3. Modelin Teknik Resim Sayfasına Aktarılması – 5.1.3.6. Ön (Front)\n5.1. Katı Modeli İki Boyutlu Resme Çevirme – 5.1.3. Modelin Teknik Resim Sayfasına Aktarılması – 5.1.3.7. Yan (Left)\n5.1. Katı Modeli İki Boyutlu Resme Çevirme – 5.1.3. Modelin Teknik Resim Sayfasına Aktarılması – 5.1.3.8. Üst (Top)\n5.1. Katı Modeli İki Boyutlu Resme Çevirme – 5.1.3. Modelin Teknik Resim Sayfasına Aktarılması – 5.1.3.9. Perspektif (İsometric)\n5.1. Katı Modeli İki Boyutlu Resme Çevirme – 5.1.3. Modelin Teknik Resim Sayfasına Aktarılması – 5.1.3.10. Çizim Ölçeği / 5.1.3.11. Ölçümlendirme\n5.1. Katı Modeli İki Boyutlu Resme Çevirme – 5.1.3. Modelin Teknik Resim Sayfasına Aktarılması – 5.1.3.12. Kesit ve Detay Görünüş\n5.1. Katı Modeli İki Boyutlu Resme Çevirme – 5.1.3. Modelin Teknik Resim Sayfasına Aktarılması – 5.1.3.13. Detay Görünüm (Detail View)\n5.1. Katı Modeli İki Boyutlu Resme Çevirme – 5.1.3. Modelin Teknik Resim Sayfasına Aktarılması – 5.1.3.14. Kopuk Görünüm (Break View)\n5.2. İki Boyutlu veya Katıyı Yazdırma /çizdirme – 5.2.1. Baskı Ön İzleme (Print Preview)\n5.2. İki Boyutlu veya Katıyı Yazdırma /çizdirme – 5.2.2. Yazıcı Ayarları / 5.2.3. Yazdırma",
           "D": "Katı modeli iki boyutlu resme çevirir.\nKatı modeli iki boyutlu resme çevirir.\nKatı modeli iki boyutlu resme çevirir.\nKatı modeli iki boyutlu resme çevirir.\nKatı modeli iki boyutlu resme çevirir.\nKatı modeli iki boyutlu resme çevirir.\nKatı modeli iki boyutlu resme çevirir.\nKatı modeli iki boyutlu resme çevirir.\nİki boyutlu ve katıyı çizer.\nİki boyutlu ve katıyı çizer.\nİki boyutlu ve katıyı çizer.\nİki boyutlu ve katıyı çizer.\nİki boyutlu ve katıyı çizer.\nİki boyutlu ve katıyı çizer.\nİki boyutlu ve katıyı çizer.\nİki boyutlu ve katıyı çizer.",
-          "weights": "1,2,1,2,2,2,1,1,1,1,2,3,1,5,1,1"
+          "weights": "10,20,10,20,3,3,3,5,5,10,10,30,10,50,10,30"
         },
         {
           "theme": "Animasyon",
           "hours": "16",
           "E": "6.1. Animasyon Parametrelerini Uygulama – 6.1.1. Animasyonun Gereği ve Önemi\n6.1. Animasyon Parametrelerini Uygulama – 6.1.2. Animasyon Hareketleri – 6.1.2.1. Hareket Etüdü (Motion Study)\n6.1. Animasyon Parametrelerini Uygulama – 6.1.2. Animasyon Hareketleri – 6.1.2.2. Motor\n6.1. Animasyon Parametrelerini Uygulama – 6.1.2. Animasyon Hareketleri – 6.1.2.3. Hesapla (Calculate)\n6.1. Animasyon Parametrelerini Uygulama – 6.1.2. Animasyon Hareketleri – 6.1.2.4. Animasyonları Düzenleme\n6.1. Animasyon Parametrelerini Uygulama – 6.1.2. Animasyon Hareketleri – 6.1.2.5. Hareket Zaman Çubuğu (Move Time Bar)\n6.1. Animasyon Parametrelerini Uygulama – 6.1.2. Animasyon Hareketleri – 6.1.2.6. Baştan Oynat (Play from Start)\n6.1. Animasyon Parametrelerini Uygulama – 6.1.2. Animasyon Hareketleri – 6.1.2.7. Oynat (Play) / 6.1.2.8. Durdur (Stop)\n6.1. Animasyon Parametrelerini Uygulama – 6.1.2. Animasyon Hareketleri – 6.1.2.9. Yürütme Yolu (0 sec)\n6.1. Animasyon Parametrelerini Uygulama – 6.1.2. Animasyon Hareketleri – 6.1.2.10. Yürütme Hızı (Playback Speed)\n6.1. Animasyon Parametrelerini Uygulama – 6.1.2. Animasyon Hareketleri – 6.1.2.11. Yürütme Modu (Playback Mode)\n6.1. Animasyon Parametrelerini Uygulama – 6.1.2. Animasyon Hareketleri – 6.1.2.12. Otomatik Anahtar (Autokey)\n6.1. Animasyon Parametrelerini Uygulama – 6.1.2. Animasyon Hareketleri – 6.1.2.13. Anahtar Ekle /Güncelle (Add /Update Key)\n6.1. Animasyon Parametrelerini Uygulama – 6.1.3. Hareket Etüdü Özellikleri (Motion Study Properties)\n6.2. Animasyonları Oluşturma ve Kaydetme – 6.2.2. Demontaj Animasyon Resmin Önemi ve Gereği\n6.2. Animasyonları Oluşturma ve Kaydetme – 6.2.3. Animasyonu Kaydetme – 6.2.3.1. Animasyonu Kaydet (Save Animation) / 6.2.3.2. Animasyon Sihirbazı (Animation Wizard)",
           "D": "Animasyon parametrelerini uygular.\nAnimasyon parametrelerini uygular.\nAnimasyon parametrelerini uygular.\nAnimasyon parametrelerini uygular.\nAnimasyon parametrelerini uygular.\nAnimasyon parametrelerini uygular.\nAnimasyon parametrelerini uygular.\nAnimasyon parametrelerini uygular.\nAnimasyonları oluşturur ve kaydeder.\nAnimasyonları oluşturur ve kaydeder.\nAnimasyonları oluşturur ve kaydeder.\nAnimasyonları oluşturur ve kaydeder.\nAnimasyonları oluşturur ve kaydeder.\nAnimasyonları oluşturur ve kaydeder.\nAnimasyonları oluşturur ve kaydeder.\nAnimasyonları oluşturur ve kaydeder.",
-          "weights": "2,1,3,3,1,1,1,1,1,1,1,1,3,6,4,4"
+          "weights": "5,5,30,5,5,3,3,3,2,2,2,2,30,60,40,80"
         }
       ],
       "hash": "849c0c1801978a9bc509c6ece7846d694bda3a187bbcef6e3019b60a40d08574",
@@ -378,7 +378,7 @@
           "hours": "4",
           "E": "2.1. Yığın ve Elek Analizi\n2.2. Kok Sertliği, Kükürt ve Rutubet Tayini",
           "D": "Yığın ağırlık cihazını ve elek analiz cihazını tanıtır.\nRutubet tayini, kok sertlik hesabı ve kükürt tayin deneylerinin aşamalarını açıklar.",
-          "weights": "5,5"
+          "weights": "50,10"
         },
         {
           "theme": "Kamaralarda koklaştırma",
@@ -430,70 +430,70 @@
           "hours": "12",
           "E": "1.1. Maça Kumu – 1.1.1. Maçanın Tanımı\n1.1. Maça Kumu – 1.1.2. Maça Kumunda Bulunması Gereken Özellikler\n1.1. Maça Kumu – 1.1.3. Maça Kumlarına Katılan Katkı Maddeleri\n1.3. Maçada Bulunması Gereken Özellikler – 1.3.1. Maça Sandığı\n1.3. Maçada Bulunması Gereken Özellikler – 1.3.2. Maça Başı\n1.6. Maçaların Boyanması – 1.6.1. Boya Çeşitleri – 1.6.1.1. Karbonlu Maddeler\n1.6. Maçaların Boyanması – 1.6.1. Boya Çeşitleri – 1.6.1.2. Madeni Toz Refrakter Malzemeler\n1.6. Maçaların Boyanması – 1.6.2. Maça Boyama Yöntemleri\n1.7. Maçaların Kurutulması – 1.7.1. Kurutmanın Önemi\n1.7. Maçaların Kurutulması – 1.7.2. Maça Kurutma Fırını",
           "D": "Maça kumlarının genel özelliklerini açıklar.\nMaça kumlarının genel özelliklerini açıklar.\nMaça iskeletinin işlevini açıklar.\nMaçanın özelliklerini sıralar.\nMaçanın özelliklerini sıralar.\nMumlu ipin maçadaki görevini açıklar.\nMaça ceketinin görevini açıklar.\nMaça ceketinin görevini açıklar.\nMaça boyasının görevini açıklar.\nMaçaları kurutmanın önemini açıklar. Maça kurutmanın önemini ve kurutma fırınlarını açıklaması sağlanır.",
-          "weights": "1,1,1,1,1,1,1,1,1,1"
+          "weights": "10,10,10,10,10,10,3,3,3,10"
         },
         {
           "theme": "Reçineli Maça",
           "hours": "5",
           "E": "2.1. Reçineli Maça Kumu – 2.1.1. Reçineli Maça Kumunun Bileşimi – 2.1.1.1. Reçine Çeşitleri\n2.1. Reçineli Maça Kumu – 2.1.1. Reçineli Maça Kumunun Bileşimi – 2.1.1.2. Sertleştiriciler\n2.2. Reçineli Kum ile Maça Yapma – 2.2.1. Reçineli Maça Yönteminin Üstünlükleri\n2.2. Reçineli Kum ile Maça Yapma – 2.2.2. Reçineli Maça Yönteminin Zayıflıkları",
           "D": "Reçineli maça kumunun bileşimini açıklar.\nReçineli maça kumunun bileşimini açıklar.\nReçineli maçanın özelliklerini açıklar. Reçineli maçanın fayda ve sakıncalarını açıklaması sağlanır.\nReçineli maçanın özelliklerini açıklar. Reçineli maçanın fayda ve sakıncalarını açıklaması sağlanır.",
-          "weights": "2,2,2,2"
+          "weights": "10,10,5,5"
         },
         {
           "theme": "Cam SuluMaça",
           "hours": "5",
           "E": "3.1. Cam Sulu Maça Kumu – 3.1.1. Cam Sulu Maça Kumunun Bileşimi\n3.1. Cam Sulu Maça Kumu – 3.1.2. Cam Sulu Maça Kumunun Özellikleri\n3.2. Cam Sulu Maça Kumu ile Maça Yapma – 3.2.1. Cam Sulu Maça Yönteminin Üstünlükleri\n3.2. Cam Sulu Maça Kumu ile Maça Yapma – 3.2.2. Cam Sulu Maça Yönteminin Zayıflıkları",
           "D": "Cam sulu maça kumunun bileşimini açıklar.\nCam sulu maça kumunun bileşimini açıklar.\nCam sulu maçanın özelliklerini açıklar.\nCam sulu maçanın özelliklerini açıklar.",
-          "weights": "1,1,1,1"
+          "weights": "10,10,5,5"
         },
         {
           "theme": "Beziryağlı Maça",
           "hours": "6",
           "E": "4.1. Bezir Yağlı Maça Kumu Hazırlama – 4.1.1. Bezir Yağlı Maça Kumunun Bileşimi\n4.1. Bezir Yağlı Maça Kumu Hazırlama – 4.1.2. Bezir Yağlı Maça Kumunun Özellikleri\n4.2. Bezir Yağlı Kum ile Maça Yapma – 4.2.1. Bezir Yağlı Maça Yapımı Yönteminin Üstünlükleri\n4.2. Bezir Yağlı Kum ile Maça Yapma – 4.2.2. Bezir Yağlı Maça Yapımı Yönteminin Zayıflıkları\n4.3. Bezir Yağlı Maçayı Pişirme – 4.3.1. Maçayı Tavaya Alma\n4.3. Bezir Yağlı Maçayı Pişirme – 4.3.2. Maçayı Pişirme",
           "D": "Beziryağlı maça kumunun bileşimini açıklar.\nBeziryağlı maça kumunun bileşimini açıklar.\nBeziryağlı maçanın özelliklerini açıklar.\nBeziryağlı maçayı pişirmenin amacını açıklar.\nBeziryağlı maçayı pişirmenin amacını açıklar.\nMaça yapıştırıcısının görevini açıklar.",
-          "weights": "2,1,1,1,1,1"
+          "weights": "5,5,3,3,3,20"
         },
         {
           "theme": "MakinedeMaça Yapma",
           "hours": "5",
           "E": "5.1. Sıcak Kutu Yöntemi – 5.1.1. Maça Yapma Makinelerinin Çeşitleri – 5.1.1.1. Kumu El ile Sıkıştırılan Maça Yapma Makineleri\n5.1. Sıcak Kutu Yöntemi – 5.1.1. Maça Yapma Makinelerinin Çeşitleri – 5.1.1.2. Kumu Sonsuz Vida ile Sıkıştırılan Maça Yapma Makineleri\n5.1. Sıcak Kutu Yöntemi – 5.1.1. Maça Yapma Makinelerinin Çeşitleri – 5.1.1.3. Kumu Püskürtme ile Sıkıştırılan Maça Yapma Makineleri\n5.2. Soğuk Kutu Yöntemi – 5.2.1. Soğuk Kutu Maça Yapma Yöntemi\n5.2. Soğuk Kutu Yöntemi – 5.2.2. 3D Yöntemi ile Maça Yapma / 5.2.3. Maça Yapma Makinelerinin Bakımları",
           "D": "Sıcak kutu yöntemini açıklar.\nSıcak kutu yöntemini açıklar.\nSıcak kutu yöntemini açıklar.\nSoğuk kutu yöntemini açıklar.\nSoğuk kutu yöntemini açıklar.",
-          "weights": "2,2,1,1,1"
+          "weights": "3,3,3,10,30"
         },
         {
           "theme": "Maçalı Kalıplar",
           "hours": "10",
           "E": "6.2. Kalıba Maça Yerleştirme – 6.2.1. Kalıba Maça Yerleştirmede Dikkat Edilecek Noktalar\n6.2. Kalıba Maça Yerleştirme – 6.2.2. Sıvı Metal Basıncının Dengelenmesi – 6.2.2.1. Ağırlıklar\n6.2. Kalıba Maça Yerleştirme – 6.2.2. Sıvı Metal Basıncının Dengelenmesi – 6.2.2.2. Kelepçeler\n6.2. Kalıba Maça Yerleştirme – 6.2.2. Sıvı Metal Basıncının Dengelenmesi – 6.2.2.3. Sürgüler\n6.2. Kalıba Maça Yerleştirme – 6.2.2. Sıvı Metal Basıncının Dengelenmesi – 6.2.2.4. Bağlama Cıvataları",
           "D": "Kalıpta yağlı grafitin görevini açıklar.\nKalıpta yağlı grafitin görevini açıklar.\nMaçayı kalıba tekniğe uygun olarak yerleştirmeyi açıklar.\nMaçayı kalıba tekniğe uygun olarak yerleştirmeyi açıklar.\nMaça desteğini kullanma amacını açıklar.",
-          "weights": "1,1,1,1,1"
+          "weights": "10,10,5,5,20"
         },
         {
           "theme": "Taşıma Potaları",
           "hours": "6",
           "E": "7.1. Taşıma Potasını Astarlama – 7.1.1. Taşıma Potaları Çeşitleri – 7.1.1.1. El Potaları\n7.1. Taşıma Potasını Astarlama – 7.1.1. Taşıma Potaları Çeşitleri – 7.1.1.2. Vinç Potaları\n7.1. Taşıma Potasını Astarlama – 7.1.1. Taşıma Potaları Çeşitleri – 7.1.1.3. Arabalı Potalar\n7.1. Taşıma Potasını Astarlama – 7.1.1. Taşıma Potaları Çeşitleri – 7.1.1.4. Özel Potalar\n7.2. Taşıma Potasını Boyayarak Kurutma – 7.2.1. Taşıma Potalarını Boyarken ve Kuruturken Dikkat Edilecek Noktalar\n7.2. Taşıma Potasını Boyayarak Kurutma – 7.2.2. Kapasitelerine Göre Pota Ölçüleri",
           "D": "Taşıma potasının görevini açıklar.\nTaşıma potasının görevini açıklar.\nTaşıma potasının görevini açıklar.\nTaşıma potasını boyama ve kurutma amacını açıklar.\nTaşıma potasını boyama ve kurutma amacını açıklar.\nTaşıma potasını boyama ve kurutma amacını açıklar.",
-          "weights": "1,1,1,1,1,1"
+          "weights": "10,10,5,5,10,10"
         },
         {
           "theme": "Endüksiyon Ocağı",
           "hours": "10",
           "E": "8.1.1. Elektrikli Ocaklar – 8.1.1.1. Elektrik Direnç Ocakları\n8.1.1. Elektrikli Ocaklar – 8.1.1.2. Ark Ocakları / 8.1.1.3. Endüksiyon Ocakları\n8.2. Endüksiyon Ocağında Kontroller – 8.2.1. Endüksiyon Ocağını Çalıştırmadan Yapılması Gereken Kontroller\n8.2. Endüksiyon Ocağında Kontroller – 8.2.2. Endüksiyon Ocağında Oluşabilecek Hatalar ve Çözümleri – 8.2.2.1. Ocak Ortasında Cüruf Birikimi / 8.2.2.2. Soğutma Esnasında Astarlarda Çatlak Oluşumu\n8.2. Endüksiyon Ocağında Kontroller – 8.2.2. Endüksiyon Ocağında Oluşabilecek Hatalar ve Çözümleri – 8.2.2.3. Ocaklardan Refrakter Aşınımı\n8.2. Endüksiyon Ocağında Kontroller – 8.2.2. Endüksiyon Ocağında Oluşabilecek Hatalar ve Çözümleri – 8.2.2.4. Karbon Yedirme / 8.2.2.5. Astarın Tabakalanması ve Kabuklanması\n8.2. Endüksiyon Ocağında Kontroller – 8.2.3. Endüksiyon Ocağında Alınabilecek Güvenlik Önlemleri – 8.2.3.1. Topraklama Kaçağı Koruması\n8.2. Endüksiyon Ocağında Kontroller – 8.2.3. Endüksiyon Ocağında Alınabilecek Güvenlik Önlemleri – 8.2.3.2. Kısa Devre Koruması / 8.2.3.3. Ocak Yan Koruyucu\n8.2. Endüksiyon Ocağında Kontroller – 8.2.3. Endüksiyon Ocağında Alınabilecek Güvenlik Önlemleri – 8.2.3.4. Ocak Astarının İncelmesinin Tespit Edilmesi\n8.3. Endüksiyon Ocağını Çalıştırma – 8.3.1. Endüksiyon Ocağı İlk Çalıştırma / 8.3.2. Endüksiyon Ocağının Astarının Sinterlenmesi",
           "D": "Endüksiyon ocağını tanıtır.\nEndüksiyon ocağını tanıtır.\nEndüksiyon ocağını tanıtır.\nEndüksiyon ocağını tanıtır.\nEndüksiyon ocağında metal ergitiminden önce son kontrolleri açıklar.\nEndüksiyon ocağında metal ergitiminden önce son kontrolleri açıklar.\nEndüksiyon ocağında metal ergitiminden önce son kontrolleri açıklar.\nEndüksiyon ocağını tekniğe uygun olarak çalıştırma sürecini açıklar.\nEndüksiyon ocağını tekniğe uygun olarak çalıştırma sürecini açıklar.\nEndüksiyon ocağını tekniğe uygun olarak çalıştırma sürecini açıklar.",
-          "weights": "1,7,1,1,1,2,2,2,1,1"
+          "weights": "10,70,10,10,10,10,3,3,3,30"
         },
         {
           "theme": "Gri(Esmer) Dökme demir",
           "hours": "8",
           "E": "9.1. Dökme Demir – 9.1.1. Demir ve Elde Edilmesi – 9.1.1.1. Demir Filizlerinin Tanıtılması / 9.1.1.2. Ham Demirin Elde Edilmesi\n9.1. Dökme Demir – 9.1.1. Demir ve Elde Edilmesi – 9.1.1.3. Demir Alaşımlarının Üstünlükleri / 9.1.2. Dökme Demirin Tanıtılması – 9.1.2.1. Dökme Demir Çeşitleri\n9.1. Dökme Demir – 9.1.2. Dökme Demirin Tanıtılması – 9.1.2.2. Dökme Demirin Kimyasal Bileşimi / 9.1.2.3. Dökme Demirin Yapı Bileşenleri (Mikro Yapısı) / 9.1.2.4. Karbon- Silisyum ve Soğuma Hızının Mikro Yapıya Etkileri\n9.1. Dökme Demir – 9.1.2. Dökme Demirin Tanıtılması – 9.1.2.5. Dökme Demir Özellikleri / 9.1.2.6. Dökme Demirlerin Kalıp Kumu\n9.1. Dökme Demir – 9.2.1. Gri Dökme Demirin Kimyasal Bileşimi / 9.2.2. Gri Dökme Demirin Bileşiminde Bulunan Elementler\n9.1. Dökme Demir – 9.2.3. Gri Dökme Demirin Yapı Bileşenleri (Mikro Yapısı) / 9.2.4. Gri Dökme Demire Katılan Elementler ve Etkileri / 9.2.5. Gri Dökme Demirin Mekanik Özellikleri\n9.1. Dökme Demir – 9.2.6. Gri Dökme Demirlerin Isıl İşlemleri / 9.2.7. Gri Dökme Demirin Özellikleri\n9.1. Dökme Demir – 9.2.8. Gri Dökme Demirin Kullanıldığı Yerler / 9.2.9. Gri Dökme Demirlerin Normlarla Gösterilmesi / 9.2.10. Gri Dökme Demirin Ergitilmesi",
           "D": "Dökme demiri genel olarak tanıtır.\nDökme demiri genel olarak tanıtır.\nDökme demiri genel olarak tanıtır.\nDökme demiri genel olarak tanıtır.\nGri dökme demiri genel olarak tanıtır.\nGri dökme demiri genel olarak tanıtır.\nGri dökme demiri genel olarak tanıtır.\nGri dökme demiri genel olarak tanıtır.",
-          "weights": "2,1,2,1,1,4,1,1"
+          "weights": "20,10,20,10,10,40,10,20"
         },
         {
           "theme": "Kimyasal Analizler",
           "hours": "5",
           "E": "10.1. Sıcaklık Ölçme (Pirometre) – 10.1.1. Daldırmalı Pirometre (Isıl Çift)\n10.1. Sıcaklık Ölçme (Pirometre) – 10.1.2. Optik (Lambalı) Pirometre\n10.1. Sıcaklık Ölçme (Pirometre) – 10.1.3. Işınmalı Pirometre\n10.2. Metal Analizi – 10.2.1. Metal Analizi İçin Numune Hazırlama\n10.2. Metal Analizi – 10.2.2. Spektrometre ile Analiz – 10.2.2.1. Analiz Prensibi ve Kısımları / 10.2.3. Karbon – Silis Analiz Cihazı",
           "D": "Pirometreyi genel olarak tanıtır.\nPirometreyi genel olarak tanıtır.\nPirometreyi genel olarak tanıtır.\nMetal analiz cihazını genel olarak tanıtır.\nMetal analiz cihazını genel olarak tanıtır.",
-          "weights": "1,1,1,2,2"
+          "weights": "10,5,5,20,30"
         }
       ],
       "hash": "6a91ade0bfb2efb57c18de64d702a679f57e8636edc55a2fe7caeee343014e70",
@@ -614,42 +614,42 @@
           "hours": "20",
           "E": "1.1. Magnezyum Üfleme Öncesi Hazırlık Yapma – 1.1.1. Torpidodaki Sıcak Metal Seviyesinin Kontrolü\n1.1. Magnezyum Üfleme Öncesi Hazırlık Yapma – 1.1.2. Torpidonun İç ve Dış Kısmının Kontrolü\n1.1. Magnezyum Üfleme Öncesi Hazırlık Yapma – 1.1.3. Ağız İçindeki Cüruf ve Metal Parçalarının Temizlenmesi\n1.1. Magnezyum Üfleme Öncesi Hazırlık Yapma – 1.1.4. Termokuplla Sıvı Sıcaklığının Ölçülmesi\n1.1. Magnezyum Üfleme Öncesi Hazırlık Yapma – 1.1.5. Elektronik Tartıda Magnezyum Miktarının Ölçülmesi\n1.1. Magnezyum Üfleme Öncesi Hazırlık Yapma – 1.1.6. Sistemdeki Azot Basıncının Kontrolü\n1.1. Magnezyum Üfleme Öncesi Hazırlık Yapma – 1.1.7. Magnezyum Enjeksiyonuna Hazırlık\n1.2. Magnezyum Enjeksiyonu Yapma – 1.2.1. Torpido Üzerindeki Emiş Fanlarının Çalıştırılması\n1.2. Magnezyum Enjeksiyonu Yapma – 1.2.2. Lansın Torpidoya Daldırılması\n1.2. Magnezyum Enjeksiyonu Yapma – 1.2.3. Sıvı Metale Magnezyum ve Azotun Üflenmesi\n1.2. Magnezyum Enjeksiyonu Yapma – 1.2.4. Lansın Torpidodan Alınarak Soğutulması",
           "D": "Çelik üretimindeki kükürdü gidermek amacıyla magnezyum üfleme öncesi hazırlık yapar.\nTorpidodaki sıcak metalin seviyesinin kontrol edilmesi sağlanır.\nTorpidonun dış ve iç kısmında aşınma veya düşme olup olmadığının kontrol edilmesi sağlanır.\nAğız içindeki cüruf ve metal parçalarının temizlenmesi sağlanır.\nTermokupol ile sıvı metal sıcaklığının ölçülmesi sağlanır.\nElektronik tartıda magnezyum miktarının kontrol edilmesi sağlanır.\nSistemdeki azot basıncının kontrol edilmesi sağlanır.\nSıvı metal içindeki kükürt oranını gidermek amacıyla magnezyum üflemesi yapar.\nTorpido üzerindeki emiş fanlarının çalıştırılması sağlanır.\nLansın torpidoya daldırılması sağlanır.\nSıvı metale magnezyum ve azotun üflenmesini sağlanır.",
-          "weights": "2,1,1,1,1,1,3,3,3,1,1"
+          "weights": "5,5,5,5,10,15,15,3,3,3,30"
         },
         {
           "theme": "2.Sıvı Çelik Üretimi",
           "hours": "40",
           "E": "2.1. Ocağa Çelik Hurdasını Şarj Etme – 2.1.1. Hurdaların Vagonlarla Hurda Çukuruna Getirilmesi\n2.1. Ocağa Çelik Hurdasını Şarj Etme – 2.1.2. Hurdaların Hurda Kantarlarında Tartılması\n2.1. Ocağa Çelik Hurdasını Şarj Etme – 2.1.3. Tartılan Hurdaların Şarj Arabalarına veya Şarj Sepetlerine Doldurulması\n2.1. Ocağa Çelik Hurdasını Şarj Etme – 2.1.4. Şarj Sepeti Transferi\n2.1. Ocağa Çelik Hurdasını Şarj Etme – 2.1.5. Hurdaların Konvertör ya da Ocağa Yüklenmesi\n2.2. Ocağa Sıvı Ham Demiri Şarj Etme – 2.2.1. Sıvı Ham Demirin Çelikhaneye Getirilmesi\n2.2. Ocağa Sıvı Ham Demiri Şarj Etme – 2.2.2. Torpidonun Boşaltma Çukuruna Alınması\n2.2. Ocağa Sıvı Ham Demiri Şarj Etme – 2.2.3. Sıvı Ham Demirin Tartılması\n2.2. Ocağa Sıvı Ham Demiri Şarj Etme – 2.2.4. Sıvı Ham Demirin Potalara Alınması\n2.2. Ocağa Sıvı Ham Demiri Şarj Etme – 2.2.5. Vinç Yardımıyla Sıvı Metali Konvertöre Şarj Etme",
           "D": "Sıvı çelik üretiminde ocağa çelik hurdasını şarj eder.\nHurdaların vagonlarla hurda çukuruna getirilmesi sağlanır.\nHurdaların hurda kantarlarında tartılması sağlanır.\nTartılan hurdaları şarj arabalarına doldurulması sağlanır.\nŞarj arabasını vinç yardımı ile ocağın yanına götürülmesi sağlanır.\nSıvı çelik üretiminde ocağa sıvı ham demiri şarj eder.\nSıvı ham demirin torpidolarla çelikhaneye getirilmesi sağlanır.\nTorpidoların boşaltma çukuruna alınması sağlanır.\nSıvı ham demirin Load–cell tartı sistemi ile tartılması sağlanır.\nSıvı ham demirin potalara alınması sağlanır.",
-          "weights": "2,1,1,1,4,4,1,1,1,1"
+          "weights": "5,5,5,5,40,5,5,5,5,30"
         },
         {
           "theme": "3.Çelikte Katkı Maddeleri",
           "hours": "20",
           "E": "3.1. Katkı Maddelerini Hazırlama – 3.1.1. Ergimiş Çelik İçin Kireç Taşı Hazırlama\n3.1. Katkı Maddelerini Hazırlama – 3.1.2. Ergimiş Çelik Üretimi İçin Fluorspat Hazırlama\n3.1. Katkı Maddelerini Hazırlama – 3.1.3. Ergimiş Çelik İçin Demir Oksit Hazırlama\n3.1. Katkı Maddelerini Hazırlama – 3.1.4. Ergimiş Çelik İçin Ferromangan Hazırlama\n3.1. Katkı Maddelerini Hazırlama – 3.1.5. Ergimiş Çelik İçin Ferrosilisyum Hazırlama\n3.1. Katkı Maddelerini Hazırlama – 3.1.6. Ergimiş Çelik İçin Alüminyum Hazırlama\n3.2. Katkı Maddelerini İlave Etme – 3.2.1. İlaveden Önce Ferroalaşımların Tartılması\n3.2. Katkı Maddelerini İlave Etme – 3.2.2. Katkı Maddelerinin Konvertöre Yüklenmesi\n3.2. Katkı Maddelerini İlave Etme – 3.2.3. Katkı Sonrası Kimyasal Analizin Kontrolü\n3.2. Katkı Maddelerini İlave Etme – 3.2.4. Katkı Maddelerinin Analize Uygun Şekilde İlave Edilmesi",
           "D": "Sıvı çelik üretimi öncesi katkı maddelerini hazırlar.\nErgimiş çelik için kireç taşı hazırlanması sağlanır.\nErgimiş çelik için fluorspat hazırlar.\nErgimiş çelik için demir oksit hazırlanması sağlanır.\nErgimiş çelik için ferro mangan hazırlanması sağlanır.\nErgimiş çelik için alüminyum hazırlanması sağlanır.\nSıvı çelik üretimi öncesi hazırladığı katkı maddelerini ilave eder.\nİlaveden önce çeşitli ferro alaşımlarının tartılması sağlanır.\nKatkı maddelerinin konvertöre yüklenmesi sağlanır.\nKatkı sonrası sıvı metalin kimyasal analizinin kontrol edilmesi sağlanır.",
-          "weights": "1,1,1,1,1,4,1,1,1,1"
+          "weights": "10,5,5,10,20,20,10,5,5,40"
         },
         {
           "theme": "4.Döküm Potası",
           "hours": "50",
           "E": "4.1. Döküm Potasında Skal ve Cüruf Temizliği Yapma – 4.1.1. Dökümü Biten Potanın Transfer Arabasına Konması\n4.1. Döküm Potasında Skal ve Cüruf Temizliği Yapma – 4.1.2. Potanın Tumba Edilmesi\n4.1. Döküm Potasında Skal ve Cüruf Temizliği Yapma – 4.1.3. Tumba İşlemi Tamamlanan Potanın Sehpaya Yatırılması\n4.1. Döküm Potasında Skal ve Cüruf Temizliği Yapma – 4.1.4. Pota İçindeki Skal ve Cüruf Temizliği\n4.2. Döküm Potasına Refrakter Tuğla Örgüsü Yapma – 4.2.1. Döküm Potası Tabanının Refrakter Tuğlayla Örülmesi\n4.2. Döküm Potasına Refrakter Tuğla Örgüsü Yapma – 4.2.2. Döküm Potası Yan Duvarına Astar Örülmesi / 4.2.3. Döküm Potasının Tuğla Arkası Dolgusu\n4.2. Döküm Potasına Refrakter Tuğla Örgüsü Yapma – 4.2.4. Pota Ağzına Sıva Yapımı\n4.3. Potayı Döküme Hazırlama – 4.3.1. Döküm Potasının İçindeki Refrakter Astarın Kontrolü\n4.3. Potayı Döküme Hazırlama – 4.3.2. Döküm Potasının Dış Mekanik Kısmının Kontrolü\n4.3. Potayı Döküme Hazırlama – 4.3.3. Oksijenle Nozul Yuvasının Açılması\n4.3. Potayı Döküme Hazırlama – 4.3.4. Sürgü Plakasında Düzeltme Yapılması\n4.3. Potayı Döküme Hazırlama – 4.3.5. Vinçle Potanın Sehpadan Kaldırılması / 4.3.6. Potanın Transfer Arabasına Yerleştirilmesi",
           "D": "Döküm potasında skal ve cüruf temizliği yapar.\nDökümü biten potanın transfer arabasına bırakılması sağlanır.\nPotanın tumba sahasına götürülerek tumba edilmesi sağlanır.\nPotanın içindeki skalın ve cürufun temizlenmesi sağlanır.\nDöküm potasına refrakter tuğla örgüsü yapar.\nDöküm potası yan duvarına astar örülmesi sağlanır.\nDöküm potası tuğla arkası dolgusunun yapılması sağlanır.\nPota ağzına sıva yapılması sağlanır.\nPota içi refrakterlerin gözle kontrol edilmesi sağlanır.\nPotanın dış mekanik kısmının kontrolünün yapılması sağlanır.\nSürgü plakasında düzeltme yapılması sağlanır.\nVinçle potanın sehpadan kaldırılması sağlanır.",
-          "weights": "1,1,1,5,5,2,3,3,1,1,1,1"
+          "weights": "10,10,25,25,10,10,30,5,5,10,10,40"
         },
         {
           "theme": "5.Sürekli Döküm",
           "hours": "50",
           "E": "5.1. Tesisi Döküme Hazırlama – 5.1.1. Sürekli Döküm Kalıbının Ölçü Kontrolü\n5.1. Tesisi Döküme Hazırlama – 5.1.2. Slap Yolunun Hat Kontrolü / 5.1.3. Slap Yolunda Kuklanın Kalıba Alınması\n5.1. Tesisi Döküme Hazırlama – 5.1.4. Saçma ve Talaş İlavesi\n5.1. Tesisi Döküme Hazırlama – 5.1.5. Döküm Öncesi Son Konumlandırma / 5.2. Tandişi Döküme Hazırlama – 5.2.1. Tandişin Tandiş Arabasına Alınması\n5.2. Tandişi Döküme Hazırlama – 5.2.2. Tandişe Daldırma Nozulunun Takılması\n5.2. Tandişi Döküme Hazırlama – 5.2.3. Tandişin Kok Gazıyla Isıtılması / 5.2.4. Metakon Sürgü Plakalarının Sökümü\n5.3. Slap Numunesi Alma – 5.3.1. Kalıptan Numune Alınması\n5.3. Slap Numunesi Alma – 5.3.2. Numune Kartuşunun Numune Tabancasına Takılması / 5.3.3. Kartuşun Sıvı Çeliğe Daldırılması\n5.3. Slap Numunesi Alma – 5.3.4. Sıvı Metal Numunesinin Hızla Soğutulması\n5.4. Slap Dökümü Yapma – 5.4.1. Döküm Potasının Tarete Konulması / 5.4.2. Pota Sürgü Silindirinin Bağlanması\n5.4. Slap Dökümü Yapma – 5.4.3. Tandiş Arabası Üzerindeki Brülör Kapağının Kaldırılması\n5.4. Slap Dökümü Yapma – 5.4.4. Tandiş Arabasının Döküm Pozisyonuna Alınması / 5.4.5. Sıvı Çeliğin Slap Kalıplarına Doldurulması",
           "D": "Sürekli döküm tesisini döküme hazırlar.\nSlap yolunun hat kontrolünün yapılması sağlanır.\nKuklanın kalıp içerisine alınması sağlanır.\nSistemi döküm konumuna alınması sağlanır.\nTandişi tandiş arabasına alınması sağlanır.\nMetekon sürgü plakalarının sökülmesi sağlanır.\nTandişin döküme alınması sağlanır.\nKalıptan numune alınması sağlanır.\nKartuşun sıvı çeliğe daldırılması sağlanır.\nSıvı çeliğin slap kalıplarına dökümünü yapar.\nPota sürgü silindirinin bağlanması sağlanır.\nTandiş arabasının döküm pozisyonuna alınması sağlanır.",
-          "weights": "1,1,1,4,4,4,4,1,3,3,1,1"
+          "weights": "10,10,10,40,20,20,5,5,30,5,5,40"
         },
         {
           "theme": "6.Tavlama",
           "hours": "30",
           "E": "6.1. Tavlama İşlemi Öncesi Fırını Hazırlama – 6.1.1. Hatta Su Vererek Sızdırmazlık Kontrolü\n6.1. Tavlama İşlemi Öncesi Fırını Hazırlama – 6.1.2. Geri Dönüş Tankının Kontrolü\n6.1. Tavlama İşlemi Öncesi Fırını Hazırlama – 6.1.3. Fırındaki Valflerin Kontrolü\n6.1. Tavlama İşlemi Öncesi Fırını Hazırlama – 6.1.4. Fırındaki Fanların Kontrolü / 6.1.5. Pencerelerin Refrakterle Kapatılması\n6.1. Tavlama İşlemi Öncesi Fırını Hazırlama – 6.1.6. Fırının Alt Kısmına ve Cehennemliğe Pilot Borusu Yerleştirme\n6.2. Fırın Isıtma Sisteminin Ayar ve Kontrollerini Yapma – 6.2.1. Yakma Hava Fanının Çalıştırılması\n6.2. Fırın Isıtma Sisteminin Ayar ve Kontrollerini Yapma – 6.2.2. Gazın Şatof Valfine İletilmesi\n6.2. Fırın Isıtma Sisteminin Ayar ve Kontrollerini Yapma – 6.2.3. Fırın Emniyet Valfinin Kurulması / 6.2.4. Mazotlu Üstüpüyle Ateşleme\n6.2. Fırın Isıtma Sisteminin Ayar ve Kontrollerini Yapma – 6.2.5. Fırın Sıcaklığının Artırılması\n6.3. Fırını Tavlama Sıcaklığına Çıkarma – 6.3.1. Fırının Brülörlerden Ateşlenmesi\n6.3. Fırını Tavlama Sıcaklığına Çıkarma – 6.3.2. Fırına Malzeme Şarjının Yapılması\n6.3. Fırını Tavlama Sıcaklığına Çıkarma – 6.3.3. Yarı Mamul Şarjının Yapılması / 6.3.4. Fırının Doldurulması İşlemi",
           "D": "Tavlama işlemi öncesi fırını hazırlar.\nHatta su vererek borularda kaçak olup olmadığını kontrol edilmesi sağlanır.\nFırındaki tüm valflerin kontrolünün yapılması sağlanır.\nFırındaki fanlara enerji vererek çalışmasının kontrol edilmesi sağlanır.\nFırın alt kısmına iki adet, cehennemliğe bir adet pilot borusu yerleştirilmesi sağlanır.\nFırın ısıtma sistemini ayar ve kontrollerini yapar.\nAna gaz vanasını açtırılarak şatof valfine kadar gaz verilmesi sağlanır.\nFırın emniyet valfinin kurulması sağlanır.\nFırın sıcaklığının pilotlarla 120 °C ye kadar çıkarılması sağlanır.\nFırını tavlama sıcaklığına çıkarır.\nFırına malzeme şarjının yapılması sağlanır.\nFırın sıcaklığı 750 °C yi bulduğunda cehennemlik girişine kadar yarı mamul şarjının yapılması sağlanır.",
-          "weights": "2,2,1,1,3,3,1,1,3,3,1,1"
+          "weights": "3,3,3,10,30,5,5,10,30,5,5,40"
         },
         {
           "theme": "7.Haddeleme",
@@ -859,21 +859,21 @@
           "hours": "12",
           "E": "1.2.1. Kablo Soyma Aletleri Kullanımı\n1.2.2. Kablo Özellikleri\n1.3. İletkenleri Bükme – 1.3.1. Kablo Çeşitleri ve Özellikleri\n2.1. Tekli Düz Ek Yapma – 2.1.1. İletkenleri Birbirine Ekleme Yöntemi\n2.1. Tekli Düz Ek Yapma – 2.1.2. Tekli Düz Ek\n2.2. Çiftli Düz Ek Yapma – 2.2.1. Çiftli Düz Ek\n2.2. Çiftli Düz Ek Yapma – 2.2.2. “T” Ek",
           "D": "İletkenleri uygun ölçüde keser.\nElektriği ve elektrikte kullanılan birimleri tanımlaması sağlanır.\nİletkenleri kesmede kullanılan takımları sıralaması sağlanır.\nİletken üzerindeki yalıtkanı tekniğe uygun olarak soyar.\nİletkenlerin üzerindeki yalıtkanların soyulmasında dikkat edilecek hususları açıklaması sağlanır.\nSoyduğu iletkenleri tekniğe uygun olarak büker.\nKablonun bükümünde dikkat edilecek hususları açıklaması sağlanır.",
-          "weights": "2,1,5,5,1,1,1"
+          "weights": "5,5,50,5,5,10,40"
         },
         {
           "theme": "İletkenlerin Bağlanması",
           "hours": "12",
           "E": "2.3. Klemens ile Bağlantı Yapma – 2.3.1. Klemens\n2.3. Klemens ile Bağlantı Yapma – 2.3.2. Klemens Bağlantısı\n2.3. Klemens ile Bağlantı Yapma – 2.3.3. Farklı Tip Klemensler\n2.4. İletkenlerin Terminale Bağlantısını Yapma – 2.4.2. Terminale Bağlantı İçin Kablo Uçlarının Hazırlanması\n2.4. İletkenlerin Terminale Bağlantısını Yapma – 2.4.2. Terminale Bağlantı Yapma Yöntemleri\n2.5. Topraklı Fiş ve Prize Kablo Bağlantısı Yapmak – 2.5.1. Topraklama\n2.5. Topraklı Fiş ve Prize Kablo Bağlantısı Yapmak – 2.5.2. Topraklama Çeşitleri",
           "D": "Soyduğu iletkeni tekli düz ek ile bağlar.\nEk yeri yalıtımının önemini açıklaması sağlanır.\nÇok telli iletkenlere tekli düz ek yapması sağlanır.\nSoyduğu iletkeni çiftli düz ek ile bağlar.\nTek telli iletkenlere çiftli düz ek yapması sağlanır.\nTekli ve çiftli - T - ek yapması sağlanır.\nSoyduğu iletkeni klemens ile bağlantı yapar.",
-          "weights": "2,1,3,1,5,5,5"
+          "weights": "5,5,30,10,50,10,10"
         },
         {
           "theme": "Elektrik Devreleri",
           "hours": "12",
           "E": "2.5.4. Toprak Hattı Kontrolü\n2.5.5. Sıfırlama\n2.5.6. Topraklı Fiş ve Priz Bağlantıları\n3.1. Basit Elektrik Devresi Kurma ve Çalıştırma – 3.1.1. Elektrik Devresi\n3.1. Basit Elektrik Devresi Kurma ve Çalıştırma – 3.1.2. Elektrik Akım Çeşitleri\n3.2. Basit Faz (enerji) Kontrol Yapma – 3.2.1. Enerji Kontrol ve Ölçü aletleri\n3.3. Basit Müdahale ile Motor Devir Yönünü Değiştirmek – 3.3.1. Elektrik Motorları",
           "D": "Basit elektrik devresi kurarak çalıştırır.\nElektrik devresi çeşitlerini açıklaması sağlanır.\nAçık devre uygulaması yapması sağlanır.\nKısa devre uygulaması yapması sağlanır.\nElektrikçilikte kullanılan ölçü aleti ve çeşitlerini sıralaması sağlanır.\nDoğru akım ve alternatif akımı açıklaması sağlanır.\nFaz ve nötr tespiti yapması sağlanır.",
-          "weights": "2,1,7,2,3,9,9"
+          "weights": "20,10,70,20,30,90,10"
         }
       ],
       "hash": "a14c71bac8c2844406634e541969955fb9dbcc52772fa35839371dc761e5e29b",
@@ -1048,14 +1048,14 @@
           "hours": "36",
           "E": "1.1. Sabit Metal Kalıbı Döküme Hazırlama – 1.1.1. Savurma Döküm ve Savurma Dökümün Önemi\n1.1. Sabit Metal Kalıbı Döküme Hazırlama – 1.1.2. Savurma Dökümün Sınıflandırılması – 1.1.2.1. Yatay Eksenli Savurma Döküm\n1.1. Sabit Metal Kalıbı Döküme Hazırlama – 1.1.2. Savurma Dökümün Sınıflandırılması – 1.1.2.2. Düşey Eksenli Savurma Döküm\n1.1. Sabit Metal Kalıbı Döküme Hazırlama – 1.1.2. Savurma Dökümün Sınıflandırılması – 1.1.2.3. Eğik Eksenli Savurma Döküm\n1.1. Sabit Metal Kalıbı Döküme Hazırlama – 1.1.3. Savurma Döküm Kalıpları\n1.1. Sabit Metal Kalıbı Döküme Hazırlama – 1.1.4. Savurma Döküm Potası\n1.3. Dökülen İşi Kalıptan Çıkarma – 1.3.1. Savurma Dökümün Üstün Yönleri\n1.3. Dökülen İşi Kalıptan Çıkarma – 1.3.2. Savurma Dökümün Zayıf Yönleri",
           "D": "Sabit metal kalıbı döküme hazırlar.\nSabit metal kalıbı döküme hazırlar.\nSabit metal kalıbı döküme hazırlar.\nMetali ergiterek hazırladığı kalıba döker.\nMetali ergiterek hazırladığı kalıba döker.\nMetali ergiterek hazırladığı kalıba döker.\nDökülen işi kalıptan çıkarır.\nDökülen işi kalıptan çıkarır.",
-          "weights": "2,1,1,1,1,3,3,3"
+          "weights": "5,5,10,5,5,30,10,10"
         },
         {
           "theme": "Hassas Döküm",
           "hours": "36",
           "E": "2.1. Mum Model – 2.1.1. Hassas Döküm\n2.1. Mum Model – 2.1.2. Model Malzemeleri – 2.1.2.1. Mumlar\n2.1. Mum Model – 2.1.2. Model Malzemeleri – 2.1.2.2. Plastikler\n2.1. Mum Model – 2.1.3. Mum Model Yapım Aşamaları\n2.3. Seramik Kalıp Malzemesi – 2.3.1. Refrakter Malzemeler\n2.3. Seramik Kalıp Malzemesi – 2.3.2. Bağlayıcılar\n2.3. Seramik Kalıp Malzemesi – 2.3.3. Seramik Kalıp Malzemesi Bileşimi",
           "D": "İstenen bir modelden mum model yapar.\nİstenen bir modelden mum model yapar.\nYaptığı mum modelleri ekleyerek salkım hale getirir.\nSeramik kalıp malzemesini sıra ile karıştırır.\nSalkım mum modeli seramikle kaplar.\nMumu tekniğe uygun olarak seramik kalıptan boşaltır\nMumu boşaltılan seramik kalıpları pişirerek döküm yapar.",
-          "weights": "1,1,1,4,1,1,1"
+          "weights": "10,13,13,13,10,55,55"
         }
       ],
       "hash": "d9efee3a7460b9330e0ab843918f407e3007db0ac392a29127666d54597d4bdc",

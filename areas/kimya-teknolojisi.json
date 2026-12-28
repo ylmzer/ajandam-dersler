@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 4,
+  "version": 5,
   "area": "Kimya Teknolojisi",
   "courses": [
     {
@@ -15,7 +15,7 @@
           "E": "1.1. Laboratuvarda Çalışma Kuralları – 1.1.1. Laboratuvarda Temel Çalışma Kuralları\n1.1. Laboratuvarda Çalışma Kuralları – 1.1.2. Güvenlik ve Uyarı İşaretleri\n1.1. Laboratuvarda Çalışma Kuralları – 1.1.3. Kişisel Koruyucu Donanımlar (KKD)\n1.1. Laboratuvarda Çalışma Kuralları – 1.1.4. Laboratuvarda Bulunması Gereken Güvenlik Araçları\n1.1. Laboratuvarda Çalışma Kuralları – 1.1.5. Güvenlik Bilgi Formu\n1.1. Laboratuvarda Çalışma Kuralları – 1.1.6. Kimyasal Maddelere ve Ürünlere Ait Etiketler ve Etiketleme\n1.1. Laboratuvarda Çalışma Kuralları – 1.1.7. Laboratuvar Kazalarında İlk Yardım\n1.2. Laboratuvardaki Malzemeler ve Temizliği – 1.2.1. Laboratuvarda Kullanılan Malzemeler\n1.2. Laboratuvardaki Malzemeler ve Temizliği – 1.2.2. Laboratuvarda Kullanılan Cihazlar\n1.2. Laboratuvardaki Malzemeler ve Temizliği – 1.2.3. Laboratuvar Ekipmanlarının Temizliği",
           "steps": "Laboratuvarda kullanılan kimyasalların malzeme güvenlik bilgi formları ile ilgili bilgileri öğrencilerle beraber değerlendirmek Laboratuvar malzemelerinin tanınmasıyla ilgili uygulama yapmak Laboratuvar ekipmanlarının temizliğine ilişkin uygulama yapmak",
           "values": "D2.2, D18.2",
-          "weights": "1,3,3,1,1,2,1,2,2,2"
+          "weights": "10,30,5,5,10,10,10,20,20,30"
         },
         {
           "theme": "Mesleki Sayısal İşlemler",
@@ -24,7 +24,7 @@
           "E": "2.1. Basit Matematiksel İşlemler – 2.1.1. Rasyonel Sayılarda İşlemler\n2.1. Basit Matematiksel İşlemler – 2.1.2. Ondalık Sayılarda İşlemler\n2.1. Basit Matematiksel İşlemler – 2.1.3. Üslü Sayılarda İşlemler\n2.1. Basit Matematiksel İşlemler – 2.1.4. Köklü Sayılarda İşlemler\n2.1. Basit Matematiksel İşlemler – 2.1.5. Oran-Orantı Hesaplamaları",
           "steps": "Kesirli, Ondalıklı, Üslü ve Köklü sayılarla dört işlem yapmak Oran/orantı hesapları yapmak On tabanına göre logaritma işlemi yapmak Logaritmayı kullanarak pH hesaplaması yapmak",
           "values": "D5.3",
-          "weights": "9,5,4,3,3"
+          "weights": "90,50,40,30,120"
         },
         {
           "theme": "Element ve Bileşikler",
@@ -33,7 +33,7 @@
           "E": "3.3. Atomun Yapısı – 3.3.1. Atomu Oluşturan Tanecikler\n3.3. Atomun Yapısı – 3.3.2. Atomla İlgili Kavramlar\n3.4. Atom Orbitalleri – 3.4.1. Bohr Atom Teorisi / 3.4.2. Modern Atom Teorisi\n3.4. Atom Orbitalleri – 3.4.3. Elektronların Orbitallere Dağılımı (Konfigürasyon)\n3.4. Atom Orbitalleri – 3.4.4. Küresel Simetri\n3.5. Periyodik Tabloya Yerleşim – 3.5.1. Periyodik Tabloda Elementlerin Yerleşim Esasları / 3.5.2. Elementlerin Elektron Dizilimi ve Periyodik Tabloda Yer Bulma\n3.5. Periyodik Tabloya Yerleşim – 3.5.3. Elementlerin Sınıflandırılması\n3.6. Periyodik Özellikler – 3.6.1. Atom Yarıçapı\n3.6. Periyodik Özellikler – 3.6.2. İyonlaşma Enerjisi / 3.6.3. Elektron İlgisi\n3.6. Periyodik Özellikler – 3.6.4. Elektronegatiflik\n3.6. Periyodik Özellikler – 3.6.5. Metalik-Ametalik Özellik\n3.7. Kimyasal Türler Arası Etkileşimler – 3.7.1. Güçlü Etkileşimler / 3.7.2. Zayıf Etkileşimler",
           "steps": "Verilen örnekleri element ve bileşik olarak sınıflandırmak Element sembolleri ve bileşik formülleriyle isimleri eşleştirme uygulaması yapmak Atom numarası verilen elementlerin periyodik tablodaki yerini bularak sınıflandırmak Periyodik tablodaki blokları özelliklerine göre sınıflandırmak Katyon ve anyonlardan bileşik oluşturup adlandırmak Molekül modelleriyle bileşik oluşturmak ve bağ yapılarını açıklamak Maddelerin fiziksel özelliklerini (çözünürlük, erime noktası, kaynama noktası vb.) yapılarındaki bağlar bakımından incelemek",
           "skills": "SDB2.2",
-          "weights": "2,4,2,3,4,3,3,2,4,4,3,3"
+          "weights": "20,20,20,30,40,30,30,20,40,15,15,200"
         },
         {
           "theme": "Kimyasal Tepkimeler",
@@ -44,7 +44,7 @@
           "skills": "SDB2.2",
           "values": "D3.4, D17.2",
           "literacy": "OB7",
-          "weights": "2,4,11,2,3,6,3,3"
+          "weights": "20,40,110,20,30,60,30,80"
         },
         {
           "theme": "Kütle ve Hacim",
@@ -53,7 +53,7 @@
           "E": "5.1. Kütle – 5.1.1. Kütle Ölçümü\n5.1. Kütle – 5.1.2. Kütle Ölçüm Araçları\n5.2. Hacim – 5.2.1. Sıvılarda Hacim Ölçümü\n5.2. Hacim – 5.2.2. Katılarda Hacim Ölçümü",
           "steps": "Analitik terazide tartım işlemi yapmak Bir maddeden belirli miktarda tartım almak Pipetle hacim ölçmek Mezürle hacim ölçmek Büretle hacim ölçmek Düzgün bir geometrik şekle sahip cismin hacmini hesaplamak Düzgün geometrik şekli olmayan katıların hacmini ölçmek",
           "values": "D17.2",
-          "weights": "1,5,4,4"
+          "weights": "10,50,40,70"
         },
         {
           "theme": "Özkütle ve Viskozite",
@@ -63,7 +63,7 @@
           "steps": "Süzme ile ayırma yapmak Özkütle farkı ile ayırma yapmak Çözünürlük farkı ile ayırma yapmak Katı iyodu süblimleştirmek Mıknatıslama yöntemiyle ayırma işlemi yapmak Damıtma ile ayırma uygulaması yapmak Ekstraksiyonla ayırma uygulaması yapmak Kristallendirme ile ayırma uygulaması yapmak",
           "values": "D2.1, D5.2, D17.2",
           "literacy": "OB8",
-          "weights": "2,6,2,2,2,2,2"
+          "weights": "20,60,20,10,10,20,10"
         },
         {
           "theme": "Karışımlar",
@@ -74,21 +74,21 @@
           "skills": "SDB2.2",
           "values": "D17.2, D18.2",
           "literacy": "OB7",
-          "weights": "2,2,2,3,1,2,2,4,2,2"
+          "weights": "20,20,20,30,10,20,20,40,20,20"
         },
         {
           "theme": "Çözelti Hazırlama",
           "hours": "60",
           "D": "Çözelti hazırlayabilme\nÇözelti hazırlayabilme\nÇözelti hazırlayabilme\nÇözelti hazırlayabilme\nÇözelti hazırlayabilme\nÇözelti hazırlayabilme\nÇözelti hazırlayabilme\nÇözelti hazırlayabilme\nÇözelti hazırlayabilme\nÇözelti hazırlayabilme",
           "E": "8.1. Kütlece ve Hacimce % Derişim – 8.1.1. Kütlece % Derişim\n8.1. Kütlece ve Hacimce % Derişim – 8.1.2. Hacimce % Derişim\n8.1. Kütlece ve Hacimce % Derişim – 8.1.3. Yüzde Çözeltileri Hazırlarken Dikkat Edilecek Hususlar\n8.2. MOLAR, NORMAL, MOLAL ve ppm DERİŞİM – 8.2.1. Molar Derişim (Molarite)\n8.2. MOLAR, NORMAL, MOLAL ve ppm DERİŞİM – 8.2.2. Normal Derişim (Normalite)\n8.2. MOLAR, NORMAL, MOLAL ve ppm DERİŞİM – 8.2.3. Molal Derişim (Molalite)\n8.2. MOLAR, NORMAL, MOLAL ve ppm DERİŞİM – 8.2.4. ppm (parts per million) Derişim\n8.2. MOLAR, NORMAL, MOLAL ve ppm DERİŞİM – 8.2.5. Molar Çözeltilerin Hazırlanması\n8.3. Çözeltileri Seyreltme ve Deriştirme – 8.3.1. Seyreltme\n8.3. Çözeltileri Seyreltme ve Deriştirme – 8.3.2. Deriştirme",
-          "weights": "1,1,2,2,1,1,2,5,2,2"
+          "weights": "10,10,20,20,10,10,20,50,20,40"
         },
         {
           "theme": "Asitler ve Bazlar",
           "hours": "20",
           "D": "Asit, baz, tuz ve oksitlerin özellikleriyle ilgili deney yapabilme\nAsit, baz, tuz ve oksitlerin özellikleriyle ilgili deney yapabilme\nAsit, baz, tuz ve oksitlerin özellikleriyle ilgili deney yapabilme\nAsit, baz, tuz ve oksitlerin özellikleriyle ilgili deney yapabilme\nAsit, baz, tuz ve oksitlerin özellikleriyle ilgili deney yapabilme\nAsit, baz, tuz ve oksitlerin özellikleriyle ilgili deney yapabilme\nAsit, baz, tuz ve oksitlerin özellikleriyle ilgili deney yapabilme\nAsit, baz, tuz ve oksitlerin özellikleriyle ilgili deney yapabilme\nAsit, baz, tuz ve oksitlerin özellikleriyle ilgili deney yapabilme\nAsit, baz, tuz ve oksitlerin özellikleriyle ilgili deney yapabilme\nAsit, baz, tuz ve oksitlerin özellikleriyle ilgili deney yapabilme\nAsit, baz, tuz ve oksitlerin özellikleriyle ilgili deney yapabilme",
           "E": "9.1. Asitlerin Özellikleri – 9.1.1. Asitlerin Genel Özellikleri\n9.1. Asitlerin Özellikleri – 9.1.2. Asitlerin Hayatımızdaki Etkileri\n9.2. Bazların Özellikleri – 9.2.1. Bazların Genel Özellikleri\n9.2. Bazların Özellikleri – 9.2.2. Bazların Hayatımızdaki Etkileri\n9.3. pH ÖLÇÜMÜ – 9.3.1. İndikatörler\n9.3. pH ÖLÇÜMÜ – 9.3.2. pH Kavramı\n9.3. pH ÖLÇÜMÜ – 9.3.3. Asit ve Baz Çözeltilerinin pH Ölçümü\n9.4. Tuzların Özellikleri – 9.4.1. Tuzların Genel Özellikleri\n9.4. Tuzların Özellikleri – 9.4.2. Tuzların Sınıflandırılması\n9.4. Tuzların Özellikleri – 9.4.3. Laboratuvarda ve Günlük Yaşamda Sık Karşılaşılan Tuzlar\n9.5. Oksitlerin Özellikleri – 9.5.1. Oksitlerin Sınıflandırılması\n9.5. Oksitlerin Özellikleri – 9.5.2. Oksijenin Diğer İkili Bileşikleri",
-          "weights": "1,5,2,3,2,1,2,2,2,3,1,1"
+          "weights": "10,50,20,30,20,10,20,10,10,30,10,30"
         }
       ],
       "hash": "c03f05293988fcd5c29d5dfa21930915f43838dc85fa7a866f3934adfd154b49",

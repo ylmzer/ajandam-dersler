@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 4,
+  "version": 5,
   "area": "Uçak Bakım",
   "courses": [
     {
@@ -25,7 +25,7 @@
           "E": "2.1. Avometre ile Akım Ölçme – 2.1.1. Elektrik Akımı\n2.1. Avometre ile Akım Ölçme – 2.1.2. Akım Şiddeti, Birimleri ve Dönüşümleri / 2.1.3. Elektrik Akımı Çeşitleri\n2.1. Avometre ile Akım Ölçme – 2.1.4. Avometrelerde Akım Kademesi\n2.1. Avometre ile Akım Ölçme – 2.1.5. Akım Ölçme / 2.2. Avometre ile Gerilim Ölçme – 2.2.1. Temel Kavramlar\n2.2. Avometre ile Gerilim Ölçme – 2.2.2. Gerilim Birimleri ve Dönüşümleri\n2.2. Avometre ile Gerilim Ölçme – 2.2.3. Avometrelerde Gerilim Ölçüm Kademesi / 2.2.4. Gerilim ve EMK Ölçme\n2.3. Avometre ile Direnç Ölçme – 2.3.1. Direnç\n2.3. Avometre ile Direnç Ölçme – 2.3.2. Direnç Birimleri ve Dönüşümleri / 2.3.3. Avometrelerde Direnç Ölçüm Kademesi\n2.3. Avometre ile Direnç Ölçme – 2.3.4. Direnç Ölçme\n2.4. Avometreyle Akım-gerilim-direnç Ölçme – 2.4.1. Avometre Çeşitleri / 2.5. Güç ve İş Ölçümlerini Yapma – 2.5.1. Elektriksel İş ve Enerji\n2.5. Güç ve İş Ölçümlerini Yapma – 2.5.2. Elektriksel Güç\n2.5. Güç ve İş Ölçümlerini Yapma – 2.5.3. İş, Güç ve Enerji Hesaplamaları / 2.5.4. İş ve Güç Ölçme",
           "steps": "Avometreyi devreye bağlayarak akım ölçmek Avometreyi devreye bağlayarak gerilim ölçmek Direnç değerlerini avometre ile ölçmek Avometre ile akım-gerilim-direnç ölçmek İş, güç ve enerji ile ilgili hesaplama ve ölçümleri yapmak",
           "values": "D3.3",
-          "weights": "1,5,1,3,1,2,2,2,2,5,2,2"
+          "weights": "10,50,10,30,10,20,10,10,20,50,20,80"
         },
         {
           "theme": "Dirençli Devrelerde Elektrik Kanunları",
@@ -35,7 +35,7 @@
           "steps": "Renk kodu ile bulunan direnci, avometreyle de ölçerek karşılaştırmak Bağladığı dirençlerin avometre ile toplamını ölçerek hesap yoluyla bulduğu değer ile karşılaştırmak Potansiyometre ve reostadaki direnç değişimini sağlayarak akım-gerilimdeki değişikliği tespit etmek Wheatstone köprüsüne bilinmeyen direnci bağlayarak ölçme işlemini yapmak Ohm kanunu deneyini yapmak ve deney ölçümleri ile ohm kanunu hesaplamalarını karşılaştırmak Ohm ve Kirchhoff’un akım ve gerilim kanunlarına göre karışık bağlı devre kurmak, teorik hesaplamalar yapmak ve kurulan devrede akım ve gerilim ölçümleri gerçekleştirmek Deney sonuçları ile hesaplama sonuçlarını karşılaştırmak ve Ohm ile Kirchhoff kanunlarının doğruluğunu değerlendirmek",
           "values": "D3.4",
           "literacy": "OB2, OB4",
-          "weights": "1,4,3,2,2,2,2,1,2,1,2,2"
+          "weights": "10,40,30,20,10,10,5,5,20,10,20,30"
         },
         {
           "theme": "Kondansatörler",
@@ -106,7 +106,7 @@
           "skills": "SDB3.1, SDB3.3",
           "values": "D3.2, D17.2",
           "literacy": "OB1, OB4",
-          "weights": "3,5,4,5,5"
+          "weights": "30,50,40,50,60"
         },
         {
           "theme": "Geometrik Çizimler",
@@ -117,7 +117,7 @@
           "skills": "SDB3.3",
           "values": "D3.1",
           "literacy": "OB4",
-          "weights": "13,13"
+          "weights": "130,200"
         },
         {
           "theme": "Görünüş Çıkarma ve Kesit Görünüşler",
@@ -128,7 +128,7 @@
           "skills": "SDB3.3",
           "values": "D3.1",
           "literacy": "OB4",
-          "weights": "1,2,26,30,1,13,13"
+          "weights": "10,20,200,200,10,130,200"
         },
         {
           "theme": "Ölçülendirme, Yüzey İşlemleri ve Tolerans",
@@ -174,7 +174,7 @@
           "skills": "SDB2.2",
           "values": "D3.4, D17.2",
           "literacy": "OB2, OB4",
-          "weights": "2,2,8,7,7,7,1,22,2,16,2,2"
+          "weights": "20,20,80,70,3,3,3,200,20,160,20,140"
         },
         {
           "theme": "Korozyon",
@@ -185,7 +185,7 @@
           "skills": "SDB2.2",
           "values": "D3.3, D17.2",
           "literacy": "OB4",
-          "weights": "1,9,7,2,2,3,7,7,2,1,1,1"
+          "weights": "10,90,70,20,15,15,70,10,10,10,10,50"
         },
         {
           "theme": "Sökülebilir Bağlantılar",
@@ -196,7 +196,7 @@
           "skills": "SDB2.2",
           "values": "D3.2, D17.2",
           "literacy": "OB2",
-          "weights": "21,7,7,5,1,1,1,5,2,2,2,2"
+          "weights": "200,70,70,50,10,10,10,50,20,10,10,60"
         },
         {
           "theme": "Tahribatsız Muayene",
@@ -206,7 +206,7 @@
           "steps": "Bir uçak parçasının temizlik ve kirlilik kontrolünü yapmak Kuru penetrant ya da kuru floresan tip tahribatsız muayene yöntemlerini uygulamak Demir bir parça üzerinde manyetik parçacık yöntemi ile süreksizlik kontrolü yapmak Eddy Current yöntemiyle malzeme üzerinde süreksizlik kontrolü yapmak Kompozit malzemeler üzerindeki süreksizlikleri Phased Array yöntemi ile tespit etmek Radyografik kontrol filmini gözle değerlendirmek",
           "values": "D16.1",
           "literacy": "OB2",
-          "weights": "1,2,10,1,10,4,8,11,2,2,8,8"
+          "weights": "10,20,100,10,100,40,80,110,20,20,80,70"
         },
         {
           "theme": "Hareket İletim Elemanları",
@@ -217,7 +217,7 @@
           "skills": "SDB2.2",
           "values": "D16.3",
           "literacy": "OB4",
-          "weights": "3,9,14,21,28,7,6,9,13,5,4,4"
+          "weights": "30,90,140,200,200,70,60,90,130,50,40,200"
         }
       ],
       "hash": "776d1b27f27991e536c245c899cd05eca6d20428ee50cd8cc5ed5b51554ce7ff",
@@ -723,14 +723,14 @@
           "hours": "16",
           "E": "3.1. Bakım İşlemlerinde İnsandan Kaynaklanan Hataları Önlemek – 3.1.1. İnsan Faktörünün Önemi\n3.1. Bakım İşlemlerinde İnsandan Kaynaklanan Hataları Önlemek – 3.1.2. İnsan Faktörüne Bağlı Olaylar – 3.1.2.1. Hata Modelleri\n3.1. Bakım İşlemlerinde İnsandan Kaynaklanan Hataları Önlemek – 3.1.3. Hata Yapılmasını Kolaylaştıran Etkenler / 3.1.4. Murphy Kanunları\n3.2. Performansı Olumlu Yönde Artıracak Tedbirler Almak – 3.2.1. İnsan Performansı ve Sınırlılıkları – 3.2.1.1. Görme\n3.2. Performansı Olumlu Yönde Artıracak Tedbirler Almak – 3.2.1. İnsan Performansı ve Sınırlılıkları – 3.2.1.2. İşitme\n3.2. Performansı Olumlu Yönde Artıracak Tedbirler Almak – 3.2.1. İnsan Performansı ve Sınırlılıkları – 3.2.1.3. Bilgi İşleme / 3.2.1.4. Dikkat ve Algılama\n3.2. Performansı Olumlu Yönde Artıracak Tedbirler Almak – 3.2.1. İnsan Performansı ve Sınırlılıkları – 3.2.1.5. Hafıza\n3.2. Performansı Olumlu Yönde Artıracak Tedbirler Almak – 3.2.1. İnsan Performansı ve Sınırlılıkları – 3.2.1.6. Kapalı Yer Fobisi ve Fiziksel Erişim / 3.2.1.7. Performansa Etki Eden Faktörler\n3.2. Performansı Olumlu Yönde Artıracak Tedbirler Almak – 3.2.1. İnsan Performansı ve Sınırlılıkları – 3.2.1.8. Performansı Artırıcı Faktörler\n3.3. Fiziksel Çevreden Kaynaklanan Olumsuzlukları Ortadan – 3.3.1. Gürültü\n3.3. Fiziksel Çevreden Kaynaklanan Olumsuzlukları Ortadan – 3.3.2. Duman / 3.3.3. Aydınlatma\n3.3. Fiziksel Çevreden Kaynaklanan Olumsuzlukları Ortadan – 3.3.4. İklim ve Sıcaklık\n3.3. Fiziksel Çevreden Kaynaklanan Olumsuzlukları Ortadan – 3.3.5. Hareket ve Titreşim\n3.3. Fiziksel Çevreden Kaynaklanan Olumsuzlukları Ortadan – 3.3.6. Çalışma Ortamı / 3.4. Görev Esnasında Meydana Gelebilecek Olumsuzlukları Ortadan – 3.4.1. Fiziksel İş\n3.4. Görev Esnasında Meydana Gelebilecek Olumsuzlukları Ortadan – 3.4.2. Tekrarlanan Görevler\n3.4. Görev Esnasında Meydana Gelebilecek Olumsuzlukları Ortadan – 3.4.3. Göz ile Kontrol / 3.4.4. Karmaşık Sistemler",
           "D": "Ulusal ve uluslararası havacılık standartlarına göre bakım işlemlerinde insandan kaynaklanan hataları önler.\nUlusal ve uluslararası havacılık standartlarına göre bakım işlemlerinde insandan kaynaklanan hataları önler.\nİnsana bağlı olayları inceler ve açıklar.\nMurphy yasasını açıklayarak, örneklendirir.\nUlusal ve uluslararası havacılık standartlarına göre performans arttırıcı tedbirleri alır.\nİnsan performansı ve sınırlarını (tahditlerini) açıklar.\nİnsan performansı ve sınırlarını (tahditlerini) açıklar.\nGörme, işitme, bilgi işlem, dikkat ve algılama, hafıza, kapalı ortam korkusu (fobisi) ve fiziki erişim konularını açıklar.\nPerformansa etki eden faktörleri açıklar, arttırıcı tedbirler alır.\nUlusal ve uluslararası havacılık standartlarına göre fiziksel çevreden kaynaklanan olumsuzlukları ortadan kaldırır.\nGürültü, duman, aydınlatma, iklim, sıcaklık, hareket, titreşim, çalışma ortamı unsurlarını açıklar.\nGürültü, duman, aydınlatma, iklim, sıcaklık, hareket, titreşim, çalışma ortamı unsurlarını açıklar.\nFiziksel çevre olumsuzluklarını ortadan kaldırmak için gerekli tedbirleri alır.\nUlusal ve uluslararası havacılık standartlarına göre görevi esnasında meydana gelebilecek olumsuzluklara karşı tedbir alır.\nFiziki çalışma, tekrarlanan görevler, gözle kontrol ve karmaşık sistemleri açıklar.\nGörev esnasında meydana gelebilecek olumsuzlukları ortadan kaldırmak için gerekli güvenlik ekipmanlarını hazırlar.",
-          "weights": "1,2,4,1,1,1,1,1,2,1,1,1,1,2,1,1"
+          "weights": "10,20,40,10,5,5,10,10,20,10,10,7,7,7,10,20"
         },
         {
           "theme": "İş Yerindeki Tehlikeleri Önlemek İçin Gerekli Tedbirleri Alma",
           "hours": "20",
           "E": "4.1. Bireysel Sorumluluk ve Grup Sorumluluğu Kazandırmak – 4.1.2. Motivasyon – 4.1.2.1. Maslow’un İhtiyaçlar Hiyerarşisi Teorisi\n4.1. Bireysel Sorumluluk ve Grup Sorumluluğu Kazandırmak – 4.1.2. Motivasyon – 4.1.2.2. Herzberg’in İki Faktör Teorisi\n4.1. Bireysel Sorumluluk ve Grup Sorumluluğu Kazandırmak – 4.1.3. Yoğun Baskı (Stres)\n4.1. Bireysel Sorumluluk ve Grup Sorumluluğu Kazandırmak – 4.1.4. Kültür\n4.1. Bireysel Sorumluluk ve Grup Sorumluluğu Kazandırmak – 4.1.5. Ekip Çalışması\n4.1. Bireysel Sorumluluk ve Grup Sorumluluğu Kazandırmak – 4.1.6. Yönetim ve Yönetici – 4.1.6.1. Yönetim\n4.1. Bireysel Sorumluluk ve Grup Sorumluluğu Kazandırmak – 4.1.6. Yönetim ve Yönetici – 4.1.6.2. Yönetici\n4.2. Ekip İletişimi Kurarak İşlemleri Kayıt Altına Almak – 4.2.1. Ekip İçi ve Ekipler Arası İletişim – 4.2.1.1. Ekip İçi İletişim\n4.2. Ekip İletişimi Kurarak İşlemleri Kayıt Altına Almak – 4.2.1. Ekip İçi ve Ekipler Arası İletişim – 4.2.1.2. Ekipler Arası İletişim\n4.2. Ekip İletişimi Kurarak İşlemleri Kayıt Altına Almak – 4.2.2. Güncel ve Geçerli Kayıt Defteri Tutma\n4.3. İş Yerinde Oluşabilecek Tehlikeleri Önlemek – 4.3.1. İş Yeri Tehlikeleri ve Bu Tehlikelerden Korunma Yöntemleri – 4.3.1.1. Sağlık ve Güvenlik Kanunu\n4.3. İş Yerinde Oluşabilecek Tehlikeleri Önlemek – 4.3.1. İş Yeri Tehlikeleri ve Bu Tehlikelerden Korunma Yöntemleri – 4.3.1.2. Sorumluluk Alanları\n4.3. İş Yerinde Oluşabilecek Tehlikeleri Önlemek – 4.3.1. İş Yeri Tehlikeleri ve Bu Tehlikelerden Korunma Yöntemleri – 4.3.1.3. Çalışanın Sorumlulukları\n4.3. İş Yerinde Oluşabilecek Tehlikeleri Önlemek – 4.3.2. Acil Durumların Yönetimi – 4.3.2.1. Acil Durum Planları\n4.3. İş Yerinde Oluşabilecek Tehlikeleri Önlemek – 4.3.3. İş Yerinde Oluşabilecek Tehlikeleri Ortadan Kaldırma",
           "D": "Ulusal ve uluslararası havacılık standartlarına göre bireysel ve grup sorumluluğu kazanır.\nUlusal ve uluslararası havacılık standartlarına göre bireysel ve grup sorumluluğu kazanır.\nSorumluluk kavramı, motivasyon, yaş baskısı, kültür, denetim, yönetim kavramlarını açıklar.\nSorumluluk kavramı, motivasyon, yaş baskısı, kültür, denetim, yönetim kavramlarını açıklar.\nUlusal ve uluslararası havacılık standartlarına göre ekip iletişimi kurarak işlemleri kayıt altına alır.\nEkip içi ve ekipler arası iletişim ve iletişim kayıtlarının tutulmasını açıklar.\nEkip içi ve ekipler arası iletişim ve iletişim kayıtlarının tutulmasını açıklar.\nGüncel ve geçerli kayıt, kayıt defteri tutmayı gösterir.\nGüncel ve geçerli kayıt, kayıt defteri tutmayı gösterir.\nUlusal ve uluslararası havacılık standartlarına göre iş yerinde oluşabilecek tehlikeleri önler.\nİşyeri tehlikeleri ve korunma yöntemlerini açıklar.\nİşyeri tehlikeleri ve korunma yöntemlerini açıklar.\nAcil durumların yönetimini açıklar ve uygular.\nAcil durumların yönetimini açıklar ve uygular.\nİşyerinde oluşabilecek tehlikeleri ortadan kaldırmak için tedbirler alır.",
-          "weights": "1,1,1,1,1,1,2,1,1,4,1,2,1,2,2"
+          "weights": "10,10,10,5,5,10,10,10,10,40,10,20,10,20,30"
         }
       ],
       "hash": "dde28b4b2f1434be73d2ea25aa14388dc6dbc93e72265785183456ccbd61adbf",

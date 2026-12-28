@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 4,
+  "version": 5,
   "area": "Mobilya ve İç Mekân Tasarımı",
   "courses": [
     {
@@ -27,7 +27,7 @@
           "skills": "SDB1.2",
           "values": "D3.4, D16.3",
           "literacy": "OB4",
-          "weights": "2,2,2,5,1,1,3,5,11,11"
+          "weights": "20,10,10,50,10,10,30,50,110,20"
         }
       ],
       "hash": "eadc3f71891ad83815b21aae7de5e00fb862e43619460f5d471de872c8714440",
@@ -53,7 +53,7 @@
           "skills": "SDB3.1, SDB3.3",
           "values": "D3.2, D17.2",
           "literacy": "OB1, OB4",
-          "weights": "3,5,4,5,5"
+          "weights": "30,50,40,50,60"
         },
         {
           "theme": "Geometrik Çizimler",
@@ -64,7 +64,7 @@
           "skills": "SDB3.3",
           "values": "D3.1",
           "literacy": "OB4",
-          "weights": "13,13"
+          "weights": "130,200"
         },
         {
           "theme": "Görünüş Çıkarma ve Kesit Görünüşler",
@@ -75,7 +75,7 @@
           "skills": "SDB3.3",
           "values": "D3.1",
           "literacy": "OB4",
-          "weights": "1,2,26,30,1,13,13"
+          "weights": "10,20,200,200,10,130,200"
         },
         {
           "theme": "Ölçülendirme, Yüzey İşlemleri ve Tolerans",
@@ -120,7 +120,7 @@
           "steps": "Ağaç örneklerini inceleyerek fiziksel yapısı, lif yönü, doku ve kusurlarını ayırt etmek Farklı ağaç türlerini tanıyarak yerli ve yabancı türlerini sınıflandırmak Nem ölçümü yapmak İstifleme ve depolama planını dijital sunum hazırlamak",
           "values": "D16.3, D3.4",
           "literacy": "OB1, OB4",
-          "weights": "1,1,3,4,17,2,3,3,4,5,1,1"
+          "weights": "10,10,30,40,170,20,30,30,40,50,10,50"
         },
         {
           "theme": "Ahşap Birleştirmeler",
@@ -130,7 +130,7 @@
           "steps": "Ağaç işlerinde kullanılan el aletleri ve takımlarını iş parçası üzerinde kullanmak El aletlerinde kaba ve ince bileme yapmak Farklı ölçü aletleriyle ölçüm yapmak İş parçasını markalamak Ahşap malzemede istenilen ölçüde yüz, cumba ve makta rendelemesi yapmak Ahşap malzemede istenen ölçüde en, boy ve kalınlık yönünde kesim yapmak En birleştirme temrin uygulaması yapmak Boy birleştirme temrin uygulaması yapmak Birleştirme çeşidine göre yapılan temrin parçasının ölçme ve kontrol aletleriyle kontrolünü yapmak",
           "skills": "SDB2.1, SDB2.2",
           "values": "D17.2",
-          "weights": "2,1,4,3,1,1,4,2,2,4,2,2"
+          "weights": "20,10,40,30,10,20,20,20,20,40,20,120"
         },
         {
           "theme": "Ahşap Uygulamalar",
@@ -141,7 +141,7 @@
           "skills": "SDB2.1",
           "values": "D17.2, D18.2",
           "literacy": "OB4",
-          "weights": "13,13"
+          "weights": "130,100"
         }
       ],
       "hash": "632f14e8fa1bdd964bacf3fb1b8437327a368d36d7129839815d786e0418a836",
@@ -175,7 +175,7 @@
           "hours": "64",
           "E": "3.1. Etajer Çizimi – 3.1.1. Net Resim Çizimi\n3.1. Etajer Çizimi – 3.1.2. Net Resmin Ölçülendirilmesi\n3.1. Etajer Çizimi – 3.1.3. Desen ve Gölgelendirme Yapılması\n3.1. Etajer Çizimi – 3.1.4. Net Resim Üzerinde Kesit Yerlerinin İşaretlenmesi\n3.1. Etajer Çizimi – 3.1.5. Net Resim Üzerinden Kesit Yerlerinin Çizimi\n3.1. Etajer Çizimi – 3.1.6. Ölçekli Detay Resminin Çizimi",
           "D": "Temel teknik resim ve CAD çizim kurallarına uygun bilgisayarda etajer çizimi yapar\nEtajerin ölçülendirilmesi yaptırılır\nEtajerin net resmi üzerinden kesit yerlerinin işaretlenmesi yaptırılır\nTemel teknik resim ve CAD çizim kurallarına uygun bilgisayarda komodin çizimi yapar\nKomodinin ölçülendirilmesi yaptırılır\nKomodinin net resmi üzerinden kesit yerlerinin işaretlenmesi yaptırılır",
-          "weights": "1,1,1,1,1,1"
+          "weights": "10,10,10,10,10,200"
         }
       ],
       "hash": "beb13f551c96c336f8e007f0df234a3157b1ccea9ce371c71a13a7b7792760dc",
@@ -197,7 +197,7 @@
           "hours": "16",
           "E": "1.1. Şerit Testere Makinesi – 1.1.1. Şerit Testere Makinesinin Çalışma Prensibi\n1.1. Şerit Testere Makinesi – 1.1.2. Şerit Testere Makinesinde Alınması Gereken Çalışma ve İş Güvenliği Tedbirleri / 1.1.3. Şerit Testere Lamasının Sökülüp Takılması\n1.1. Şerit Testere Makinesi – 1.1.4. Şerit Testere Makinesinde Muhtemel Hatalar ve Sebepleri / 1.1.5. Şerit Testere Makinesinin Bakımı\n1.2. Planya Makinesi – 1.2.1. Planya Makinesinin Çalışma Prensibi / 1.2.2. Planya Makinesinde Yüzey Rendeleme\n1.2. Planya Makinesi – 1.2.3. Planya Makinesinde Cumba Rendeleme / 1.2.4. Planya Makinesinde Alınması Gereken Çalışma ve İş Güvenliği Tedbirleri\n1.2. Planya Makinesi – 1.2.5. Planya Makinesinin Bıçaklarının Sökülüp Takılması / 1.2.6. Planya Makinesinin Bakımı\n1.3. Kalınlık Makinesi – 1.3.1. Kalınlık Makinesinin Çalışma Prensibi\n1.3. Kalınlık Makinesi – 1.3.2. Kalınlık Makinesinde Parça Kalınlığı Çıkarmak / 1.3.3. Kalınlık Makinesinde Alınması Gereken Çalışma ve İş Güvenliği Tedbirleri\n1.3. Kalınlık Makinesi – 1.3.4. Kalınlık Makinesinin Bıçaklarının Sökülüp Takılması / 1.3.5. Kalınlık Makinesinde Muhtemel Hatalar ve Sebepleri\n1.3. Kalınlık Makinesi – 1.3.6. Kalınlık Makinesinin Bakımı / 1.4. Daire Testere Makinesi – 1.4.1. Daire Testere Makinesinin Çalışma Prensibi\n1.4. Daire Testere Makinesi – 1.4.2. Daire Testere Makinesinde Kesim Uygulamaları / 1.4.3. Daire Testere Makinesinde Alınması Gereken Çalışma ve İş Güvenliği Tedbirleri\n1.4. Daire Testere Makinesi – 1.4.4. Daire Testere Makinesinin Bıçaklarının Sökülüp Takılması / 1.4.5. Daire Testere Makinesinin Bakımı",
           "D": "İş sağlığı ve güvenliği kurallarına uygun olarak Planya makinesini açıklar\nMakineler teorik olarak sınıfta işlendikten sonra makine başında uygulamalı olarak gösterilmelidir.\nKişisel koruyucu Donanımlar açıklanır.\nAhşap atölyesinde alınacak iş sağlığı ve güvenliği kuralları açıklanır.\nAhşap atölyesinde makine, araç-gereç ve çalışma tezgâhları ile ilgili iş sağlığı ve güvenliği tedbirleri hatırlatılır\nMakinenin tanımı ve genel yapısı açıklanır\nPlanya bıçaklarının sökülüp takılması açıklanır ve uygulatılır\nMakinenin bakımını açıklanır.\nİş sağlığı ve güvenliği kurallarına uygun olarak Kalınlık makinesini açıklar\nMakinenin tanımı ve genel yapısı açıklanır\nMakinede çalışma güvenliği açıklanır ve makine başında uygulamalı gösterilir\nBıçaklarının sökülüp takılması açıklanır ve uygulamalı gösterilir",
-          "weights": "5,4,2,5,2,2,3,1,2,7,3,3"
+          "weights": "50,40,20,50,20,20,30,10,20,70,30,30"
         },
         {
           "theme": "Şekillendirme Makineleri",
@@ -210,7 +210,7 @@
           "hours": "16",
           "E": "2.1. Freze Makineleri – 2.1.1. Yatay Freze Makinesi – 2.1.1.1. Yatay Freze Makinesinin Çalışma Prensibi\n2.1. Freze Makineleri – 2.1.1. Yatay Freze Makinesi – 2.1.1.2. Yatay Freze Makinesinde Alınması Gereken Çalışma ve İş Güvenliği Tedbirleri / 2.1.1.3. Yatay Freze Makinesinde Bıçakların Takılıp Sökülmesi\n2.1. Freze Makineleri – 2.1.1. Yatay Freze Makinesi – 2.1.1.4. Yatay Freze Makinesinin Bakımı\n2.1. Freze Makineleri – 2.1.2. Dikey (Şaküli) Freze Makinesi – 2.1.2.1. Dikey (Şaküli) Freze Makinesinin Çalışma Prensibi / 2.1.2.2. Dikey (Şaküli) Freze Makinesinde Alınması Gereken Çalışma ve İş Güvenliği Tedbirleri\n2.1. Freze Makineleri – 2.1.2. Dikey (Şaküli) Freze Makinesi – 2.1.2.3. Dikey (Şaküli) Freze Makinesinde Kullanılan Bıçakların Takılıp Sökülmesi\n2.1. Freze Makineleri – 2.1.2. Dikey (Şaküli) Freze Makinesi – 2.1.2.4. Dikey (Şaküli) Freze Makinesinin Bakımı / 2.2. Delik Makineleri – 2.2.1. Delik Makinesinin Çalışma Prensibi\n2.2. Delik Makineleri – 2.2.2. Yatay Delik Makinesi – 2.2.2.1. Yatay Delik Makinesinde Alınması Gereken Çalışma ve İş Güvenliği Tedbirleri\n2.2. Delik Makineleri – 2.2.2. Yatay Delik Makinesi – 2.2.2.2. Yatay Delik Makinesinde Matkap Uçlarının Takılıp Sökülmesi / 2.2.2.3. Yatay Delik Makinesinin Bakımı\n2.2. Delik Makineleri – 2.2.3. Dikey Delik Makinesi – 2.2.3.1. Dikey Delik Makinesinin Çalışma Prensibi\n2.2. Delik Makineleri – 2.2.3. Dikey Delik Makinesi – 2.2.3.2. Dikey Delik Makinesinde Alınması Gereken Çalışma ve İş Güvenliği Tedbirleri / 2.2.3.3. Dikey Delik Makinesinde Matkapların Takılıp Sökülmesi\n2.2. Delik Makineleri – 2.2.3. Dikey Delik Makinesi – 2.2.3.4. Dikey Delik Makinesinde Kullanılan Matkap Çeşitleri\n2.2. Delik Makineleri – 2.2.3. Dikey Delik Makinesi – 2.2.3.5. Dikey Delik Makinesinin Bakımı / 2.3. Torna Makineleri – 2.3.2. Torna Makinesinde Alınması Gereken Çalışma ve İş Güvenliği Tedbirleri\n2.3. Torna Makineleri – 2.3.3. Torna Makinesine İş Parçasının Bağlanması\n2.3. Torna Makineleri – 2.3.4. Torna Makinesinde Kullanılan Ölçme Aletleri / 2.3.5. Torna Makinesinde Kullanılan Kesiciler (Torna Kalemleri)\n2.3. Torna Makineleri – 2.3.6. Torna Makinesinde Torna Yapma\n2.3. Torna Makineleri – 2.3.7. Torna Makinesi Çeşitleri / 2.3.8. Torna Makinesinin Bakımı",
           "D": "İş sağlığı ve güvenliği kurallarına uygun olarak El freze makinesini açıklar\nİş sağlığı ve güvenliği kurallarına uygun olarak El freze makinesini açıklar\nMakinenin tanımı ve genel yapısı açıklanır\nMakinede çalışma güvenliği açıklanır\nMakinenin bakımı açıklanır.\nİş sağlığı ve güvenliği kurallarına uygun olarak El planya makinesini açıklar\nMakinenin tanımı ve genel yapısı açıklanır\nMakinede çalışma güvenliği açıklanır\nMakinenin bakımı açıklanır.\nMakinenin bakımı açıklanır.\nİş sağlığı ve güvenliği kurallarına uygun olarak El dekupaj makinesini açıklar\nMakinenin tanımı ve genel yapısı açıklanır\nMakinede çalışma güvenliği açıklanır\nMakinenin bakımı açıklanır.\nİş sağlığı ve güvenliği kurallarına uygun olarak El daire testere makinesini açıklar\nMakinenin tanımı ve genel yapısı açıklanır",
-          "weights": "4,2,1,4,4,3,1,3,2,3,3,8,8,2,1,1"
+          "weights": "40,20,10,40,15,15,10,30,20,30,40,40,10,10,10,30"
         },
         {
           "theme": "Zımparalama Makineleri",
@@ -244,35 +244,35 @@
           "hours": "70",
           "E": "1.1. Üretim Atölyesinde İş Sağlığı ve İş Güvenliği – 1.1.1. Makine Atölyesinde Kişisel Koruyucu Donanımların Kullanımına Yönelik Talimatlar\n1.1. Üretim Atölyesinde İş Sağlığı ve İş Güvenliği – 1.1.2. Makinelerde Çalışma Güvenliği Kuralları\n1.2. Kesim ve Malzeme Listesi Hazırlama – 1.2.1. Ürünün Projelendirilmesi\n1.2. Kesim ve Malzeme Listesi Hazırlama – 1.2.2. Kesim Listesi Hazırlama\n1.2. Kesim ve Malzeme Listesi Hazırlama – 1.2.3. Malzeme Listesi Hazırlama\n1.2. Kesim ve Malzeme Listesi Hazırlama – 1.2.4. Üretim Planı",
           "D": "Üretim atölyesinde iş sağlığı ve güvenliği yönergesi doğrultusunda tedbirleri alır.\nÜretim atölyesinde iş sağlığı ve güvenliği yönergesi doğrultusunda kaba kesim yapma kurallarını dikkate alarak uygulatır.\nİş resmine uygun malzeme listesi hazırlar\nŞerit testere makinesinde boy ve elyaf yönünde kesme kuralları açıklanır.\nPlanya makinesinde rendeleme kuralları açıklar\nİş resmine uygun daire testere makinesinde ebatlama yapar.",
-          "weights": "2,1,1,1,1,1"
+          "weights": "5,5,10,10,5,5"
         },
         {
           "theme": "Makinelerde Şekillendirme Yapma",
           "hours": "85",
           "E": "2.1. İş Parçasını Markalama – 2.1.1. Markalamada Yöntem ve Teknikler\n2.1. İş Parçasını Markalama – 2.1.2. İş Alışkanlığı ve Güvenliği\n2.2. Torna Makinesinde Şekillendirme – 2.2.1. Torna Makinesinde Yöntem ve Teknikler\n2.3. Makinelerde Delik Açma – 2.3.1. Delik Makinesinde Delik Açma Yöntem ve Teknikleri\n2.4. Makinelerde Yüzey ve Kenar Şekillendirme – 2.4.1. Freze Makinesinde Kullanılan Yöntem ve Teknikler\n2.5. Makinelerde Zımparalama – 2.5.1. Zımpara Makinesinde Kullanılan Yöntem ve Teknikler",
           "D": "İş resmine uygun parçaların markalamasını yapar\nİş resmine uygun torna makinesinde şekillendirme yapar\nTorna makinesinin ayarları açıklanır ve ayar yaptırılır\nAhşap delme işlemi ve şekilleri açıklanır.\nDelme işlemi için iş resmine uygun markalama yaptırılır\nÖlçme aletleri ile kontrol yaptırılır",
-          "weights": "2,2,4,3,2,2"
+          "weights": "10,10,40,30,20,10"
         },
         {
           "theme": "Ahşap Yüzeyleri Süsleme",
           "hours": "48",
           "E": "4.1. Yüzeye Motif Oluşturma – 4.1.1. Çizilen Motifi Aktarma\n4.1. Yüzeye Motif Oluşturma – 4.1.2. İş Alışkanlığı ve Güvenliği\n4.2. Kaplama ile Kakma (marketri) Yapımı – 4.2.1. Filato Yapımı\n4.2. Kaplama ile Kakma (marketri) Yapımı – 4.2.2. Kumlama (Gölgelendirme)\n4.4. Oyma Yapımı – 4.4.1. Yüzey Oymacılığı\n4.4. Oyma Yapımı – 4.4.2. Tabi Şekil Oymacılığı\n4.4. Oyma Yapımı – 4.4.3. Dekupe Oymacılığı",
           "D": "İş resmine uygun yüzeye motif oluşturur\nMotife uygun marketri yapar\nKesilen kaplamalar motife uygun birleştirtilir\nMotife uygun birleştirilen kaplamalar yüzeye preslenerek yapıştırtılır\nMotife uygun kakma yapar\nUygun el aletlerini seçimi açıklanır\nYerleştirilecek malzeme kesimi yerleştirmesi yaptırtılır",
-          "weights": "1,3,1,14,1,1,1"
+          "weights": "10,30,10,140,10,10,10"
         },
         {
           "theme": "Montaj Ve Perdah",
           "hours": "21",
           "E": "3.1. Birleştirme Yapma – 3.1.1. Tutkal Çeşitleri ve Kullanım Alanları\n3.1. Birleştirme Yapma – 3.1.2. Sıkma ve Yapıştırma Aletleri\n3.1. Birleştirme Yapma – 3.1.3. Tutkallama Yaparken Dikkat Edilmesi Gereken Hususlar\n3.1. Birleştirme Yapma – 3.1.4. Birleştirme (Montaj) Yapma Yöntem ve Teknikleri\n3.1. Birleştirme Yapma – 3.1.5. İş Alışkanlığı ve Güvenliği\n3.2. Perdah Yapma – 3.2.1. Sistireleme ve Zımparalama\n3.2. Perdah Yapma – 3.2.2. Kabartma ve Son Kat Zımparalama",
           "D": "İş resmine uygun iş parçalarının birleştirmesini yapar\nGerekli parçalara tutkal sürtürtülür\nİş parçalarını işkence yardımıyla birbirine bağlatılır\nİşin perdahını yapar\nİşe uygun zımparayla zımparalama yaptırılır\nSistireleme yaptırılır\nSon kat zımparalaması yaptırılır",
-          "weights": "2,2,1,4,1,1,1"
+          "weights": "20,5,5,40,10,10,10"
         },
         {
           "theme": "Ahşap Yüzeylere Üst Yüzey İşlemleri Uygulama",
           "hours": "28",
           "E": "5.1.1. Vernik Uygulama Araçları\n5.1.2. Dolgu Vernikleri ve Genel Özellikleri\n5.1.3. İş Alışkanlığı ve Güvenliği\n5.2. Son Kat Verniği Uygulama – 5.2.1. Son Kat Vernikleri ve Genel Özellikleri\n5.2. Son Kat Verniği Uygulama – 5.2.2. Ahşap Yüzeylerde Yapılan Dekoratif İşlemler ve Uygulamalar",
           "D": "İşe uygun dolgu verniği uygular\nİşe uygun dolgu verniği uygulatılır\nUygun zımparayla zımparalama yaptırılır\nİşe uygun son kat verniği uygular\nKuruma süresini uygulama yöntemleri açıklanır",
-          "weights": "1,2,1,2,2"
+          "weights": "10,20,10,20,70"
         }
       ],
       "hash": "d4d47a9774041dbd6f993bec506166ea1ceaaf5c2df2fa71e74185af88388112",
@@ -300,14 +300,14 @@
           "hours": "48",
           "E": "2.1. Üç Boyutlu Çizime Hazırlık – 2.1.1. Bilgisayarda CAD Programının Kurulumu\n2.1. Üç Boyutlu Çizime Hazırlık – 2.1.2. Üç Boyutlu Çalışma Arayüzünün Hazırlanması\n2.1. Üç Boyutlu Çizime Hazırlık – 2.1.3. Üç Boyutlu Çizimde Kullanılacak Araç Çubuklarını Aktif Hâle Getirme\n2.1. Üç Boyutlu Çizime Hazırlık – 2.1.4. Çalışma Ortamını Kaydetme\n2.1. Üç Boyutlu Çizime Hazırlık – 2.1.5. Üç Boyutlu Çizimde Yeni Dosya Açma ve Yapılan Çizimi Kaydetme\n2.2. Üç Boyutlu Çizim Komutları – 2.2.1. Üç Boyutlu Çizim Temel Bilgileri – 2.2.1.1. Araç Çubukları\n2.2. Üç Boyutlu Çizim Komutları – 2.2.1. Üç Boyutlu Çizim Temel Bilgileri – 2.2.1.2. Görüntü Kontrolleri\n2.2. Üç Boyutlu Çizim Komutları – 2.2.1. Üç Boyutlu Çizim Temel Bilgileri – 2.2.1.3. Ekran Kontrolleri\n2.2. Üç Boyutlu Çizim Komutları – 2.2.2. Üç Boyutlu Nesne Modelleme – 2.2.2.1. Üç Boyutlu Çizim İşlemleri\n2.2. Üç Boyutlu Çizim Komutları – 2.2.2. Üç Boyutlu Nesne Modelleme – 2.2.2.2. İki Boyutlu Modellemeden Üç Boyutlu Modellemeye Geçme\n2.2. Üç Boyutlu Çizim Komutları – 2.2.3. İki Boyuttan Üç Boyuta Geçiş Komutları – 2.2.3.1. Join (birleştirme)\n2.2. Üç Boyutlu Çizim Komutları – 2.2.3. İki Boyuttan Üç Boyuta Geçiş Komutları – 2.2.3.2. Region (alan/bölge oluşturma)\n2.2. Üç Boyutlu Çizim Komutları – 2.2.3. İki Boyuttan Üç Boyuta Geçiş Komutları – 2.2.3.3. Boundary (sınır oluşturma)\n2.2. Üç Boyutlu Çizim Komutları – 2.2.4. Üç Boyutlu Modellemede Kullanılan Araç Çubukları – 2.2.4.1. Modeling (modelleme) Araç Çubuğu\n2.2. Üç Boyutlu Çizim Komutları – 2.2.4. Üç Boyutlu Modellemede Kullanılan Araç Çubukları – 2.2.4.2. Solid Editing Araç Çubuğu",
           "D": "Teknik resim ve CAD çizim tekniğine uygun mobilya ve iç mekânda üç boyutlu çizime hazırlık yapar.\nTeknik resim ve CAD çizim tekniğine uygun mobilya ve iç mekânda üç boyutlu çizime hazırlık yapar.\nYasal program kullanım ilkelerine uygun CAD programını bilgisayara kurma açıklanır\nYasal program kullanım ilkelerine uygun CAD programını bilgisayara kurma açıklanır\nÜç boyutlu bilgisayar programını çalıştırılması ve başlatılması açıklanır\nİşleme uygun program menülerini kullanımı açıklanır\nİşleme uygun program menülerini kullanımı açıklanır\nYeni dosya açma ve kayıt etme açıklanır\nYeni dosya açma ve kayıt etme açıklanır\nTeknik resim ve CAD çizim tekniğine uygun üç boyutlu çizim komutlarını kullanır.\nTekniğine uygun üç boyutlu temel çizimler çizdirilir\nTekniğine uygun üç boyutlu temel çizimler çizdirilir\nYapılan üç boyutlu çizimler üzerinde ekleme ve çıkarmalar yaptırılır\nYapılan üç boyutlu çizimler üzerinde ekleme ve çıkarmalar yaptırılır\nÜç boyutlu çizilen yüzeylerde düzenlemeler yaptırlır",
-          "weights": "2,1,1,1,2,2,4,4,2,1,1,1,2,30,30"
+          "weights": "5,5,5,5,20,20,20,10,10,10,10,10,20,200,200"
         },
         {
           "theme": "Bilgisayarda Üç Boyutlu Tek Mobilya Çizimi",
           "hours": "124",
           "E": "3.1. Üç Boyutlu Elbise Askılığı Çizimi\n3.1. Uygulama\n3.2. Üç Boyutlu Asma Dolap Çizimi\n3.3. Üç Boyutlu Şifonyer Çizimi\n3.4. Üç Boyutlu Keson Çizimi\n3.5. Üç Boyutlu Konsol Çizimi\n3.6. Üç Boyutlu Kitaplık Çizimi\n3.7. Üç Boyutlu Zigon Sehpa Çizimi",
           "D": "Teknik resim ve CAD çizim tekniğine uygun üç boyutlu elbise askılığı (duvar panosu) çizer.\nÜç boyutlu elbise askılığı çizdirilir\nÖlçülendirme kuralları açıklanır\nKesit yerleri belirleme ile ilgili kurallar açıklanır\nMontaj resmi çizme kuralları açıklanır\nüç boyutlu çizim yapılacak bütün tek mobilyalar için aynı sıralama ve kuralların geçerli olduğu hatırlatılır\nÜç boyutlu asma dolap çizdirilir\nÜç boyutlu şifonyer çizdirilir",
-          "weights": "8,2,10,10,11,16,12,12"
+          "weights": "80,20,100,100,110,160,120,10"
         }
       ],
       "hash": "2e0e95540114c8289854e1b69ae759176acdf0391695f5d8569a9f6f497494b5",
@@ -372,14 +372,14 @@
           "hours": "24",
           "E": "4.1.3. Mobilya Tasarımında Antropometrik Ölçülerin Önemi\n4.2.2. Mobilya Düzenlemeleri\n4.2. Mekanlârın ve Mobilyaların Ölçü Normları – 4.2.4. Yapı Elemanlarına Göre Mobilya Tasarlama",
           "D": "İç mekanda ergonomi kurallarını açıklar.\nİç mekanda ergonomi kurallarına uyarak mobilya tasarım çizimleri yapar\nTemel tasarım elemanlarını kurallara uygun kullanarak çizim yaptırılır",
-          "weights": "23,10,10"
+          "weights": "200,100,200"
         },
         {
           "theme": "Mobilya Stilleri",
           "hours": "18",
           "E": "5.1. Klasik Mobilya Stilleri – 5.1.2. Tarihsel Süreçlere Göre Klasik Mobilya Stilleri\n5.1. Klasik Mobilya Stilleri – 5.1.3. Klasik Mobilya Stilleri ve Teknikleri",
           "D": "Klasik mobilya stillerini açıklar\nModern mobilya stillerini açıklar",
-          "weights": "30,30"
+          "weights": "200,200"
         }
       ],
       "hash": "84da8df8dd069dc7d1440bc5f0c214040badb6b466c85b7674e89d6fd0df72ed",
@@ -716,21 +716,21 @@
           "hours": "27",
           "E": "1.1. Mimari Mekânda Ölçü Alma – 1.1.1. Ölçü Aletleri\n1.1. Mimari Mekânda Ölçü Alma – 1.1.2. Ölçü Alma Kuralları\n1.2. Donatı Elemanlarının Keşfi – 1.2.1. Mobilya Elemanları\n1.2. Donatı Elemanlarının Keşfi – 1.2.2. Donatı Keşif Hazırlama Aşamaları\n1.2. Donatı Elemanlarının Keşfi – 1.2.3. Keşif Cetveli\n1.4. İş Resminin Çizilmesi – 1.4.1. Elektrik ve Sıhhi Tesisat Elemanlarının Krokide Gösterilmesi\n1.4. İş Resminin Çizilmesi – 1.4.2. Mobilya Elemanlarının Krokide Gösterilmesi",
           "D": "Ölçü aletlerini kullanarak mekân ölçüsünü eksiksiz alır.\nÖlçü alma kuralları açıklanır.\nMobilya elemanları sınıflandırılır.\nDonatı keşif hazırlama aşamaları açıklanır.\nHazırlanan ince yapı keşfini kurallara uygun kesif cetveline doldurur.\nSıva, boya, tavan kaplama, yer döşemesi, duvar kaplaması, doğrama, cam yüzeyler, merdiven, alçı- kartonpiyerin keşif hazırlama aşamaları açıklanır.\nSıhhi ve elektrik tesisat yerleri belirtilir.",
-          "weights": "1,3,2,2,8,1,1"
+          "weights": "10,30,20,20,80,10,60"
         },
         {
           "theme": "İç Mekanda Metraj",
           "hours": "63",
           "E": "2.1. Uzunluk, Hacim, Alan Ölçü Birimleri ve Kullanıldığı – 2.1.1. Uzunluk Hesaplamaları\n2.1. Uzunluk, Hacim, Alan Ölçü Birimleri ve Kullanıldığı – 2.1.2. Alan Hesaplamaları – 2.1.2.1. Karenin Alanı\n2.1. Uzunluk, Hacim, Alan Ölçü Birimleri ve Kullanıldığı – 2.1.2. Alan Hesaplamaları – 2.1.2.2. Dikdörtgenin Alanı\n2.1. Uzunluk, Hacim, Alan Ölçü Birimleri ve Kullanıldığı – 2.1.2. Alan Hesaplamaları – 2.1.2.3. Yamuğun Alanı\n2.1. Uzunluk, Hacim, Alan Ölçü Birimleri ve Kullanıldığı – 2.1.2. Alan Hesaplamaları – 2.1.2.4. Üçgenin Alanı\n2.1. Uzunluk, Hacim, Alan Ölçü Birimleri ve Kullanıldığı – 2.1.2. Alan Hesaplamaları – 2.1.2.5. Dairenin Alanı\n2.1. Uzunluk, Hacim, Alan Ölçü Birimleri ve Kullanıldığı – 2.1.3. Hacim Hesaplamaları – 2.1.3.1. Küpün Hacmi\n2.1. Uzunluk, Hacim, Alan Ölçü Birimleri ve Kullanıldığı – 2.1.3. Hacim Hesaplamaları – 2.1.3.2. Dikdörtgenler Prizmasının Hacmi\n2.1. Uzunluk, Hacim, Alan Ölçü Birimleri ve Kullanıldığı – 2.1.3. Hacim Hesaplamaları – 2.1.3.3. Silindirin Hacmi\n2.1. Uzunluk, Hacim, Alan Ölçü Birimleri ve Kullanıldığı – 2.1.4. Uzunluk, Hacim ve Alan Ölçülerinin Hesaplanması",
           "D": "Metraj hazırlama için uzunluk, hacim ve alan ölçü birimlerini doğru hesaplar.\nuzunluk, hacim ve alan ölçülerinin kullanım yerleri açıklanır.\nuzunluk, hacim ve alan ölçülerinin formülleri verilir.\nİş resmine uygun kesim listesi hazırlar.\nKaba ve ince kesim açıklanır.\nMalzemeye uygun fire oranları açıklanır.\nİş resmine uygun malzeme listesi hazırlar.\nYapılacak işe göre kullanılacak malzemeleri sıralar.\nİş resmine uygun maliyet hesabı yapar\nMaliyet hesabını oluşturan unsurları açıklanır",
-          "weights": "2,2,1,1,1,1,1,1,1,1"
+          "weights": "20,5,5,5,5,5,5,5,5,190"
         },
         {
           "theme": "İş Anlaşması",
           "hours": "18",
           "E": "3.1. Fiyat Teklifi Hazırlama – 3.1.1. Teklif Birim Fiyatlı İşlerde Teklif Mektubu\n3.1. Fiyat Teklifi Hazırlama – 3.1.2. Anahtar Teslimi Götürü Bedel Teklif Mektubu\n3.2. Teknik Şartname Hazırlama – 3.2.1. Sözleşme\n3.2. Teknik Şartname Hazırlama – 3.2.2. Şartname\n3.3. İş Programı Hazırlama – 3.3.1. Çubuk Programlama Yöntemi (GANTT Şeması)",
           "D": "İş resmine uygun fiyat teklifi hazırlar.\nFiyat teklifi hazırlama çeşitleri ve kuralları açıklanır.\nSözleşme ve içeriği açıklanır.\nŞartname ve çeşitleri açıklanır.\nYapılacak işe uygun iş programı hazırlar.",
-          "weights": "1,7,1,5,5"
+          "weights": "10,70,10,50,50"
         }
       ],
       "hash": "7b8257a30ba2e49ea0d14505b00a4072b7027e84141c1c4a7eeb7fd230565e8a",
@@ -816,7 +816,7 @@
           "hours": "63",
           "E": "1.1. Kitaplık Mobilyasının Katı Modelleme Çizimi – 1.1.1. Kitaplık Ürün ve Parça Kodlarını Oluşturma\n1.1. Kitaplık Mobilyasının Katı Modelleme Çizimi – 1.1.2. Kitaplığın Katı Modelinin Renklendirilmesi / 1.1.3. Kitaplık Katı Modelinin Patlatılmış Çizimi\n1.1. Kitaplık Mobilyasının Katı Modelleme Çizimi – 1.1.4. Kitaplık Aksesuarlarını Belirleme / 1.1.5. Kitaplığın Çizim ve Montaj Talimatları\n1.2. Çalışma Masası Mobilyasının Katı Modelleme Çizimi – 1.2.1. Çalışma Masası Ürün ve Parça Kodlarını Oluşturma\n1.2. Çalışma Masası Mobilyasının Katı Modelleme Çizimi – 1.2.2. Çalışma Masası Katı Modelinin Renklendirilmesi / 1.2.3. Çalışma Masası Katı Modellemenin Patlatılmış Çizimi\n1.2. Çalışma Masası Mobilyasının Katı Modelleme Çizimi – 1.2.4. Çalışma Masası Aksesuarlarını Belirleme / 1.2.5. Çalışma Masasının Çizim ve Montaj Talimatları\n1.3. Tv Ünitesi Mobilyasının Katı Modelleme Çizimi – 1.3.1. TV Ünitesinin Ürün ve Parça Kodlarını Oluşturma\n1.3. Tv Ünitesi Mobilyasının Katı Modelleme Çizimi – 1.3.2. TV Ünitesi Katı Modelinin Renklendirilmesi / 1.3.3. TV Ünitesi Katı Modellemenin Patlatılmış Çizimi\n1.3. Tv Ünitesi Mobilyasının Katı Modelleme Çizimi – 1.3.4. TV Ünitesi Aksesuarlarını Belirleme / 1.3.5. TV Ünitesinin Çizim ve Montaj Talimatları\n1.4. Yemek Masası Mobilyasının Katı Modelleme Çizimi – 1.4.1. Yemek Masası Ürün ve Parça Kodlarını Oluşturma\n1.4. Yemek Masası Mobilyasının Katı Modelleme Çizimi – 1.4.2. Yemek Masası Katı Modelinin Renklendirilmesi / 1.4.3. Yemek Masası Katı Modelinin Patlatılmış Çizimi\n1.4. Yemek Masası Mobilyasının Katı Modelleme Çizimi – 1.4.4. Yemek Masası Aksesuarlarını Belirleme / 1.4.5. Yemek Masasının Çizim ve Montaj Talimatları",
           "D": "Teknik resim ve CAD çizim tekniğine uygun kitaplığın katı modelini çizer.\nÜrün kodu ve parça kodlarını oluşturur.\nKatı modelleme çizimi yapar.\nKatı modeli patlatılmış çizimini yapar.\nAksesuarlarını belirtir.\nMontaj sırasına göre işlem basamaklarının çizim ve montaj talimatlarını yapar.\nÜrün kodu ve parça kodlarını oluşturur.\nKatı modelleme çizimi yapar.\nKatı modeli patlatılmış çizimini yapar.\nAksesuarlarını belirtir.\nMontaj sırasına göre işlem basamaklarının çizim ve montaj talimatlarını yapar.\nTeknik resim ve CAD çizim tekniğine uygun TV ünitesinin katı modelini çizer.",
-          "weights": "2,3,15,1,2,11,1,3,12,12,3,3"
+          "weights": "20,30,150,10,20,110,10,30,120,15,15,10"
         },
         {
           "theme": "Mobilya Montaj İşlemleri",
@@ -844,14 +844,14 @@
           "hours": "70",
           "E": "1.1. Ecza Dolabı Yapımı – 1.1.1. Ecza Dolabı İş Resminin Çizilmesi\n1.1. Ecza Dolabı Yapımı – 1.1.2. Kesim ve Malzeme Listesinin Hazırlanması\n1.1. Ecza Dolabı Yapımı – 1.1.3. Ecza Dolabı Parçalarının Hazırlanması – 1.1.3.1. İş Parçası Kesimi Yapma\n1.1. Ecza Dolabı Yapımı – 1.1.3. Ecza Dolabı Parçalarının Hazırlanması – 1.1.3.2. Sürme Cam Kinişi Açma\n1.1. Ecza Dolabı Yapımı – 1.1.3. Ecza Dolabı Parçalarının Hazırlanması – 1.1.3.3. Arkalık Lambasını Açma\n1.1. Ecza Dolabı Yapımı – 1.1.4. Ecza Dolabı Montaj (Birleştirme) Konstrüksiyonlarını Hazırlama – 1.1.4.1. Markalama Yapma\n1.1. Ecza Dolabı Yapımı – 1.1.4. Ecza Dolabı Montaj (Birleştirme) Konstrüksiyonlarını Hazırlama – 1.1.4.2. Kavelalı Köşe Birleştirme Yapma\n1.1. Ecza Dolabı Yapımı – 1.1.4. Ecza Dolabı Montaj (Birleştirme) Konstrüksiyonlarını Hazırlama – 1.1.4.3. Yabancı Çıtalı Kinişli Köşe Birleştirme Yapma\n1.1. Ecza Dolabı Yapımı – 1.1.4. Ecza Dolabı Montaj (Birleştirme) Konstrüksiyonlarını Hazırlama – 1.1.4.4. Gönyeburun Köşe Birleştirme Yapma\n1.1. Ecza Dolabı Yapımı – 1.1.5. Gövde Montajını Yapma\n1.1. Ecza Dolabı Yapımı – 1.1.6. Sürme Cam Kapak Hazırlama ve Cam Kapak Montajı Yapma\n1.1. Ecza Dolabı Yapımı – 1.1.7. Üst Yüzey İşlemleri Yapma / 1.1.8. Arkalık Hazırlama ve Gövdeye Takma\n1.1. Ecza Dolabı Yapımı – 1.1.9. Ecza Dolabı Kullanım Yeri Seçimi ve Montajı Hakkında Dikkat Edilmesi Gereken Hususlar\n1.2. Komodin Yapımı – 1.2.1. Komodin İş Resmi Çizme\n1.2. Komodin Yapımı – 1.2.2. Komodin Kesim ve Malzeme Listesi Hazırlama\n1.2. Komodin Yapımı – 1.2.3. Komodin İş Parçalarını Hazırlama – 1.2.3.1. Kesim Yapma\n1.2. Komodin Yapımı – 1.2.3. Komodin İş Parçalarını Hazırlama – 1.2.3.2. Cumba Bandı Yapıştırma\n1.2. Komodin Yapımı – 1.2.3. Komodin İş Parçalarını Hazırlama – 1.2.3.3. Arkalık Kinişi Açma\n1.2. Komodin Yapımı – 1.2.4. Komodin Montaj Konstrüksiyonlarını Hazırlama – 1.2.4.2. Kavelalı ve T Bağlantılı Köşe Birleştirme Yapma\n1.2. Komodin Yapımı – 1.2.4. Komodin Montaj Konstrüksiyonlarını Hazırlama – 1.2.4.3. Minifiksli Köşe Birleştirme Yapma\n1.2. Komodin Yapımı – 1.2.4. Komodin Montaj Konstrüksiyonlarını Hazırlama – 1.2.4.5. Vidalı Birleştirme Yapma\n1.2. Komodin Yapımı – 1.2.5. Gövde Montajı Yapma ve Aksesuar Takma\n1.2. Komodin Yapımı – 1.2.6. Arkalık Yapma\n1.2. Komodin Yapımı – 1.2.7. Çekmece Kutusu Yapma / 1.2.8. Kapak Montajı Yapma",
           "D": "İş sağlığı ve güvenliği kurallarına uyarak düzgün, ölçüsünde, kurallara uygun şekilde Ecza dolabı yapar.\nİş sağlığı ve güvenliği kurallarına uyarak düzgün, ölçüsünde, kurallara uygun şekilde Ecza dolabı yapar.\nİş sağlığı ve güvenliği kurallarına uyarak düzgün, ölçüsünde, kurallara uygun şekilde Ecza dolabı yapar.\nİş resmine uygun kesim ve malzeme listesi hazırlanır.\nİş resmine uygun kesim ve malzeme listesi hazırlanır.\nİş resmine uygun kesim ve malzeme listesi hazırlanır.\nDolap toplama konstrüksiyon kuralları açıklanır.\nDolap toplama konstrüksiyon kuralları açıklanır.\nGövde bağlantısında kavela veya yabancı çıta birleştirme kullanılır.\nGövde bağlantısında kavela veya yabancı çıta birleştirme kullanılır.\nGövde bağlantısında kavela veya yabancı çıta birleştirme kullanılır.\nArkalık konstrüksiyonu lambalı olmalıdır.\nArkalık konstrüksiyonu lambalı olmalıdır.\nArkalık konstrüksiyonu lambalı olmalıdır.\nİş sağlığı ve güvenliği kurallarına uyarak düzgün, ölçüsünde, kurallara uygun şekilde komodin yapar.\nİş sağlığı ve güvenliği kurallarına uyarak düzgün, ölçüsünde, kurallara uygun şekilde komodin yapar.\nİş resmini tasarlarken Çekmece ve kapaklı olmasına dikkat edilir.\nİş resmini tasarlarken Çekmece ve kapaklı olmasına dikkat edilir.\nİş resmini tasarlarken Çekmece ve kapaklı olmasına dikkat edilir.\nGövde bağlantısında Minifix ve T bağlantı elemanları kullanılmalıdır.\nGövde bağlantısında Minifix ve T bağlantı elemanları kullanılmalıdır.\nGövde bağlantısında Minifix ve T bağlantı elemanları kullanılmalıdır.\nArkalık konstrüksiyonu kinişli olmalıdır.\nArkalık konstrüksiyonu kinişli olmalıdır.",
-          "weights": "1,1,2,1,1,1,1,1,1,2,2,2,7,1,3,3,1,3,2,3,3,2,2,2"
+          "weights": "10,10,20,10,10,10,10,5,5,20,20,20,70,10,30,5,5,30,20,30,10,10,20,80"
         },
         {
           "theme": "Masif İşler",
           "hours": "74",
           "E": "2.1. Sehpa Yapımı – 2.1.1. Zigon Sehpa Resminin Çizilmesi\n2.1. Sehpa Yapımı – 2.1.2. Kesim ve Malzeme Listesinin Hazırlanması\n2.1. Sehpa Yapımı – 2.1.3. Sehpa Parçalarının Kesilmesi\n2.1. Sehpa Yapımı – 2.1.4. Zigon Sehpa Ayağı Hazırlamak – 2.1.4.1. Parçaları Ölçüsüne Getirme\n2.1. Sehpa Yapımı – 2.1.4. Zigon Sehpa Ayağı Hazırlamak – 2.1.4.2. Zıvana Markalaması Yapımı / 2.1.4.3. Zıvana Geçme Hazırlama\n2.1. Sehpa Yapımı – 2.1.4. Zigon Sehpa Ayağı Hazırlamak – 2.1.4.4. Ayak-Kayıt Montajı Yapılması\n2.1. Sehpa Yapımı – 2.1.5. Marketri Uygulaması Yapılması – 2.1.5.1. Yüz ve Astar Kaplamasını Hazırlama\n2.1. Sehpa Yapımı – 2.1.5. Marketri Uygulaması Yapılması – 2.1.5.2. Motif Kesimi Yapımı\n2.1. Sehpa Yapımı – 2.1.5. Marketri Uygulaması Yapılması – 2.1.5.3. Marketri Fonu Yapıştırma\n2.1. Sehpa Yapımı – 2.1.5. Marketri Uygulaması Yapılması – 2.1.5.4. Marketri Perdahı Yapımı / 2.1.6. Üst Yüzey İşlemlerinin Yapılması\n2.1. Sehpa Yapımı – 2.1.7. Gövde Montajının Yapılması\n2.2. Ekmek Dolabı Yapımı – 2.2.1. Ekmek Dolabı İş Resminin Çizilmesi\n2.2. Ekmek Dolabı Yapımı – 2.2.3. Ekmek Dolabı Parçalarının Hazırlanması – 2.2.3.1. İş Parçalarının Kesilmesi\n2.2. Ekmek Dolabı Yapımı – 2.2.3. Ekmek Dolabı Parçalarının Hazırlanması – 2.2.3.2. İş Parçalarının Ölçüsüne Getirilmesi\n2.2. Ekmek Dolabı Yapımı – 2.2.4. Birleşim Elemanlarının Hazırlanması – 2.2.4.1. Markalama Yapılması / 2.2.4.2. Zıvana Geçme Elemanlarını Hazırlama\n2.2. Ekmek Dolabı Yapımı – 2.2.5. Gövde Yapımı – 2.2.5.1. Gövde Parçalarının Şekillendirilmesi\n2.2. Ekmek Dolabı Yapımı – 2.2.5. Gövde Yapımı – 2.2.5.2. Kavela ve Minifix Bağlantı Eleman Yerlerinin Hazırlanması\n2.2. Ekmek Dolabı Yapımı – 2.2.6. Kapak Yapılması – 2.2.6.1. Çerçeve Kapak Yapımı\n2.2. Ekmek Dolabı Yapımı – 2.2.6. Kapak Yapılması – 2.2.6.2. Stor Kapak Yapımı\n2.2. Ekmek Dolabı Yapımı – 2.2.7. Çekmece Yapımı / 2.2.8. Masif Ahşabı Koruma – 2.2.8.1. Ahşabı Yakarak Dış Etkilerden Koruma (Shou Sugi Ban)\n2.2. Ekmek Dolabı Yapımı – 2.2.8. Masif Ahşabı Koruma – 2.2.8.2. Ahşap Koruyucu ve Vernik Katmanları ile Ahşabı Koruma\n2.2. Ekmek Dolabı Yapımı – 2.2.9. Ekmek Dolabı Montajı Yapılması – 2.2.9.1. Gövde Montajı Yapımı\n2.2. Ekmek Dolabı Yapımı – 2.2.9. Ekmek Dolabı Montajı Yapılması – 2.2.9.2. Arkalık Montajı Yapımı\n2.2. Ekmek Dolabı Yapımı – 2.2.9. Ekmek Dolabı Montajı Yapılması – 2.2.9.3. Kapak Montajı Yapımı / 2.2.9.4. Çekmece Montajı Yapımı",
           "D": "İş sağlığı ve güvenliği kurallarına uyarak düzgün, ölçüsünde, kurallara uygun şekilde sehpa yapar.\nİş sağlığı ve güvenliği kurallarına uyarak düzgün, ölçüsünde, kurallara uygun şekilde sehpa yapar.\nİş sağlığı ve güvenliği kurallarına uyarak düzgün, ölçüsünde, kurallara uygun şekilde sehpa yapar.\nİş sağlığı ve güvenliği kurallarına uyarak düzgün, ölçüsünde, kurallara uygun şekilde sehpa yapar.\nSehpa çizimi tasarlanırken zigon olmasına dikkat edilmelidir.\nSehpa çizimi tasarlanırken zigon olmasına dikkat edilmelidir.\nSehpa çizimi tasarlanırken zigon olmasına dikkat edilmelidir.\nSehpa çizimi tasarlanırken zigon olmasına dikkat edilmelidir.\nSehpa konstrüksiyonunda Zıvanalı ayak kayıt birleştirme kullanılmalıdır.\nSehpa konstrüksiyonunda Zıvanalı ayak kayıt birleştirme kullanılmalıdır.\nSehpa konstrüksiyonunda Zıvanalı ayak kayıt birleştirme kullanılmalıdır.\nSehpa konstrüksiyonunda Zıvanalı ayak kayıt birleştirme kullanılmalıdır.\nSehpa tablasının yapımında marketri çalışması uygulanmalıdır.\nSehpa tablasının yapımında marketri çalışması uygulanmalıdır.\nSehpa tablasının yapımında marketri çalışması uygulanmalıdır.\nSehpa tablasının yapımında marketri çalışması uygulanmalıdır.\nİş sağlığı ve güvenliği kurallarına uyarak düzgün, ölçüsünde, kurallara uygun şekilde ekmek dolabı yapar.\nİş sağlığı ve güvenliği kurallarına uyarak düzgün, ölçüsünde, kurallara uygun şekilde ekmek dolabı yapar.\nİş sağlığı ve güvenliği kurallarına uyarak düzgün, ölçüsünde, kurallara uygun şekilde ekmek dolabı yapar.\nİş sağlığı ve güvenliği kurallarına uyarak düzgün, ölçüsünde, kurallara uygun şekilde ekmek dolabı yapar.\nEkmek dolabı tasarlanırken kapak konstrüksiyonu Stor olarak düşünülmelidir.\nEkmek dolabı tasarlanırken kapak konstrüksiyonu Stor olarak düşünülmelidir.\nEkmek dolabı tasarlanırken kapak konstrüksiyonu Stor olarak düşünülmelidir.\nEkmek dolabı tasarlanırken kapak konstrüksiyonu Stor olarak düşünülmelidir.",
-          "weights": "3,3,2,3,7,3,2,4,1,4,7,3,3,1,1,1,1,1,2,2,3,2,2,2"
+          "weights": "30,10,10,30,70,30,20,40,10,40,70,30,5,5,10,10,10,10,20,20,30,20,40,40"
         }
       ],
       "hash": "f4df51f977e81abab63a7ecc5447adf1a5fb6a3c31a339d1b2608325c3ad6c2a",
@@ -873,42 +873,42 @@
           "hours": "48",
           "E": "1.1. Cam Programı ile Çizim Yapma – 1.1.1. CAM Programının Kurulması / 1.1.2. CAM Programını Çalıştırma\n1.1. Cam Programı ile Çizim Yapma – 1.1.3. CAM Program Arayüzü / 1.1.4. CAM Programı Şerit Çubuğu (Ribbon Bar) / 1.1.5. Radyal Menü\n1.2. Çizim Sayfası ve Ekran Kontrol Ayarları – 1.2.1. CAM Programı Özelleştirme / 1.2.2. CAM Programı Çizim Sayfası\n1.2. Çizim Sayfası ve Ekran Kontrol Ayarları – 1.2.3. CAM Programı Yakalama Komutları / 1.2.4. CAM Programı Çizim Komutları / 1.2.5. CAM Programı Düzenleme Komutları\n1.2. Çizim Sayfası ve Ekran Kontrol Ayarları – 1.2.6. CAM Programı Özellik Tanımlama / 1.2.7. CAM Programı Görünüm Komutları\n1.3. Cam Pogramı Üç Boyutlu Çizim – 1.3.1. 3D Sekmesi / 1.3.2. Çalışma Alanları Sekmesi / 1.3.3. 3D ve Yüzeyler Paneli\n1.4. Cam Programına Dışarıdan Çizim Aktarma ve Çizim Verme – 1.4.1. CAD Dosyası Al / 1.4.2. CAD Dosyası Ver\n1.5. Cam Programına Takım Yolu Oluşturma ve Simülasyon Yapma – 1.5.1. Takım Seç / 1.5.2. Takım Tanımlama / 1.5.3. Takım Yönü\n1.5. Cam Programına Takım Yolu Oluşturma ve Simülasyon Yapma – 1.5.4. Kaba veya Bitiş / 1.5.5. Cam Programında Simülasyon Yapma\n1.5. Cam Programına Takım Yolu Oluşturma ve Simülasyon Yapma – 1.5.6. Boşaltma / 1.5.7. 3D Oyma / 1.5.8. Delik / Makine Oyukları\n1.5. Cam Programına Takım Yolu Oluşturma ve Simülasyon Yapma – 1.5.9. Çoklu Delme / 1.5.10. Manuel Takım Yolu\n1.5. Cam Programına Takım Yolu Oluşturma ve Simülasyon Yapma – 1.5.11. Spline ve Polyline Boyunca İşle / 1.5.12. 3D İşleme / 1.5.13. Cam Programında NC Dosyası İşlemleri",
           "D": "Bilgisayar karşısında ergonomik oturuş kurallarına uyarak CAM programı ile çizim yapar.\nYasal program kullanma ilkelerine uygun CAM programının kurulumunu açıklanır\nİşlem yapılacak işe uygun program menülerini kullanımı açıklanır\nYeni dosya açar ve kayıt yaptırılır\nBilgisayar karşısında ergonomik kullanım özelliklerine uyarak çizim sayfası ve ekran kontrol ayarlarını yapar.\nAraç çubuklarının yerlerini isteğe ve ihtiyaca göre değiştirme açıklanır\nEkran kontrol komutlarını açıklanır\nÇizim sınırlarını belirlenmesi yaptırılır\nÇizim ayarları diyalog kutusunu kullanarak gerekli belirlemeleri ve ayarları yaptırılır\nDosyalama ilkelerine uygun yaptığı işlemler kayıt ettirilir\nErgonomik kullanıma dikkat ederek bilgi-sayarda iki boyutlu ve üç boyutlu çizim yapar.\nÇizimi yapılacak iş resmine uygun iki boyutlu çizim ekranını düzenleme açıklanır",
-          "weights": "3,3,6,27,13,9,2,4,6,13,5,5"
+          "weights": "30,30,60,200,130,90,20,40,60,130,50,110"
         },
         {
           "theme": "CNC MAKİNELERİNDE EBATLAMA",
           "hours": "18",
           "E": "2.1. Cnc Ebatlama Makinesinin Kısımları – 2.1.1. CNC Ebatlama Makinesine Veri Girişi ve Optimizasyon Yapma\n2.2. Cnc Tezgâhında Ebatlama İşlemi Yapma – 2.2.1. CNC Ebatlama Makinesinin Açılması ve Eksenlerini Sıfırlama\n2.2. Cnc Tezgâhında Ebatlama İşlemi Yapma – 2.2.2. CNC Ebatlama Makinesi İle Otomatik ve Manuel Kesim\n2.2. Cnc Tezgâhında Ebatlama İşlemi Yapma – 2.2.3. CNC Ebatlama Makinesinde Çalışma Güvenliği\n2.2. Cnc Tezgâhında Ebatlama İşlemi Yapma – 2.2.4. CNC Ebatlama Makinesinin Bakımı",
           "D": "İş sağlığı ve güvenliği kurallarına uyarak CNC tezgahında ebatlama kontrol panelini kullanır.\nCNC ebatlama makinesine kesicileri taktırılır\nİş sağlığı ve güvenliği kurallarına uyarak CNC tezgahında ebatlama işlemi yapar.\nCNC ebatlama makinelerinde kesilecek tablaları iş güvenliği önlemlerini alarak makinesini yükletilir\nCNC ebatlama makinelerinde kesim yaptırılır.",
-          "weights": "4,1,1,1,1"
+          "weights": "40,10,10,25,25"
         },
         {
           "theme": "CNC MAKİNELERİNDE KENAR VE YÜZEY FREZELEME",
           "hours": "18",
           "E": "3.1.1. Makinenin Kısımları\n3.1.2. Makineye Program Yükleme ve Makineyi Çalıştırma\n3.1.3. CAM Programı Yardımıyla “G” Kodları Hazırlama ve Uygulama\n3.1.4. Takım Yolu Hazırlama ve Uygulama Komutları\n3.2. Cnc İşlem Merkezi (vakum Fincanlı Cnc Makineler) – 3.2.2. Makineyi Çalıştırma ve İşlem Yapma\n3.2. Cnc İşlem Merkezi (vakum Fincanlı Cnc Makineler) – 3.2.3. Takım Değiştirme\n3.2. Cnc İşlem Merkezi (vakum Fincanlı Cnc Makineler) – 3.2.4. Makinelerde Çalışma Kuralları ve İş Güvenliği",
           "D": "İş sağlığı ve güvenliği kurallarına uyarak CNC tezgahının kenar ve yüzey frezeleme işlemi için kontrol panelini kullanır.\nCNC frezeleme makinesine çalışmaya hazırlattırılır\nİş güvenliği önlemlerini alarak CNC frezeleme makinesine kesicileri taktırılır.\nİş sağlığı ve güvenliği kurallarına uyarak CNC tezgahında frezeleme işlemi yapar.\nCNC frezeleme makinelerinde işlenecek parçaları hazırlatılır\nCNC frezeleme makinelerinde işlenecek parçaları makineye sabitleştirilir\nCNC frezeleme makinelerinde frezeleme işlemi yaptırılır",
-          "weights": "5,3,7,30,3,3,3"
+          "weights": "50,30,70,200,30,30,10"
         },
         {
           "theme": "CNC MAKİNELERİNDE DELME İŞLEMLERİ",
           "hours": "15",
           "E": "4.1. Makinenin Genel Yapısı – 4.1.1. Gövde\n4.1. Makinenin Genel Yapısı – 4.1.2. Tabla / 4.1.3. İşlem Merkezi (Çoklu Delik Ünitesi ve CNC Freze)\n4.1. Makinenin Genel Yapısı – 4.1.4. Parça Tutucular / 4.1.5. Parça Dayama ve Sıkıştırma Sistemleri\n4.1. Makinenin Genel Yapısı – 4.1.6. Motorlar / 4.1.7. Magazin\n4.1. Makinenin Genel Yapısı – 4.1.8. Pnömatik Pedallar (Baskı Merdaneleri) / 4.1.9. Kontrol Ünitesi\n4.2. Makinede Uygulama İşlemleri – 4.2.1. İşletim Sistemi / 4.2.2. Makineyi Çalıştırma\n4.2. Makinede Uygulama İşlemleri – 4.2.3. Makineye Program Yüklenmesi ve Programı Çalıştırma / 4.3. Cam Programı – 4.3.1. Cam Program Menülerinin Tanıtılması\n4.3. Cam Programı – 4.3.2. Program Uygulamaları / 4.4. Çizim Menüsü Komut Uygulamaları – 4.4.1. Çember Çizimi\n4.4. Çizim Menüsü Komut Uygulamaları – 4.4.2. Dörtgen Çizimi / 4.4.3. Çizgi Çizme\n4.4. Çizim Menüsü Komut Uygulamaları – 4.4.4. Blok Çizgi Çizme / 4.4.5. Yay Çizimi\n4.4. Çizim Menüsü Komut Uygulamaları – 4.4.6. Köşe Yuvarlama / 4.4.7. Çizimlerin CNC İşlemlere Dönüştürülmesi\n4.4. Çizim Menüsü Komut Uygulamaları – 4.4.8. Çizimlerin Boyanması / 4.4.9. Silme Komutları",
           "D": "İş sağlığı ve güvenliği kurallarına uyarak CNC tezgahının delme işlemi için kontrol panelini kullanır.\nİş sağlığı ve güvenliği kurallarına uyarak CNC tezgahının delme işlemi için kontrol panelini kullanır.\nCNC delme makinesini çalışması açıklanır\nİş güvenliği önlemlerini alarak CNC delme makinesine kesicileri taktırılır\nCNC delme makinesine veri giriş yaptırılır\nİş sağlığı ve güvenliği kurallarına uyarak CNC tezgahında delme işlemi yapar.\nCNC delme makinelerinde delinecek iş parçaları hazırlatılır\nCNC delme makinelerinde delinecek iş parçaları hazırlatılır\nİş güvenliği önlemlerini alarak CNC delme makinelerinde delinecek iş parçalarını makineye yükletilir\nCNC delme makinelerinde delinecek iş parçalarının makineye sabitleştirilir\nCNC delme makinelerinde delme işlemi yaptırılır\nCNC delme makinelerinin periyodik bakımları açıklanır",
-          "weights": "1,2,1,1,1,1,3,10,1,1,1,1"
+          "weights": "10,20,10,5,5,10,30,100,10,10,10,30"
         },
         {
           "theme": "CNC MAKİNELERİNDE TORNALAMA İŞLEMLERİ",
           "hours": "15",
           "E": "5.1. Cnc Torna Makinesinin Genel Yapısı – 5.1.1. Şasi (Gövde)\n5.1. Cnc Torna Makinesinin Genel Yapısı – 5.1.2. Fener-Fener Mili-Mahmuz Punta\n5.1. Cnc Torna Makinesinin Genel Yapısı – 5.1.3. Gezer Punta Kaidesi ve Konik Mil / 5.1.4. Parça Tutma Tırnakları (Merkezleme)\n5.1. Cnc Torna Makinesinin Genel Yapısı – 5.1.5. Kesici Takım Ünitesi (İşlem Ünitesi)\n5.1. Cnc Torna Makinesinin Genel Yapısı – 5.1.6. Magazin / 5.1.7. Kontrol Ünitesi\n5.1. Cnc Torna Makinesinin Genel Yapısı – 5.1.8. Hareket Motorları\n5.3. Cnc Torna Makinesini Çalıştırma – 5.3.1. Ana Güç Şalterinin Açılması, Programın Açılması\n5.3. Cnc Torna Makinesini Çalıştırma – 5.3.2. Makineye Program Yüklenmesi ve Çalıştırma / 5.3.3. Makineye Parça Bağlanması ve Çalıştırma\n5.4. Cnc Torna Cam Programı – 5.4.1. Ekran Sekmeleri\n5.4. Cnc Torna Cam Programı – 5.4.2. Çizim ve Düzenleme Menüsü Komutları / 5.4.3. İşlem Menüsü Komutları\n5.5. Makine Kesicilerinin Değiştirilmesi – 5.5.1. Top Bıçağı Değiştirme\n5.5. Makine Kesicilerinin Değiştirilmesi – 5.5.2. Torna Bıçağı Değiştirme / 5.5.3. Freze Bıçağı Değiştirme",
           "D": "İş sağlığı ve güvenliği kurallarına uyarak tekniğine uygun şekilde tornalama işlemleri için CNC tezgahının kontrol panelini kullanır.\nİş sağlığı ve güvenliği kurallarına uyarak tekniğine uygun şekilde tornalama işlemleri için CNC tezgahının kontrol panelini kullanır.\nCNC tornalama makinesini çalışması açıklanır\nİş güvenliği önlemlerini alarak CNC tornalama makinesine kesicileri taktırılır\nCNC tornalama makinesine veri giriş yaptırılır\nCNC tornalama makinesine veri giriş yaptırılır\nİş sağlığı ve güvenliği kurallarına uyarak CNC tezgahında tornalama işlemi yapar.\nCNC tornalama makinelerinde torna yapılacak iş parçaları hazırlatılır\nİş güvenliği önlemlerini alarak CNC tornalama makinelerinde delinecek iş parçalarını makineye bağlatılır\nİş güvenliği önlemlerini alarak CNC tornalama makinelerinde delinecek iş parçalarını makineye bağlatılır\nCNC tornalama makinelerinde tornalama işlemi yaptırılır\nCNC tornalama makinelerinin periyodik bakımları açıklanır",
-          "weights": "2,1,1,2,2,1,1,3,1,18,1,1"
+          "weights": "5,5,10,20,20,10,15,15,10,180,10,50"
         },
         {
           "theme": "LAZER MAKİNELERİNDE AHŞAP SÜSLEME YAPMA",
           "hours": "30",
           "E": "6.1. Lazer Makineleri Ahşap Kesme – 6.1.1. CNC Lazer Makineleri\n6.1. Lazer Makineleri Ahşap Kesme – 6.1.2. Co2 (Karbondioksit) Lazer Makineleri\n6.1. Lazer Makineleri Ahşap Kesme – 6.1.3. CNC Lazer Yazılımı\n6.1. Lazer Makineleri Ahşap Kesme – 6.1.4. CNC Lazer Makinelerinde Kesme İşlemi\n6.4. Lazer Makineleri Ahşap Yakma – 6.4.1. Lazer Makinelerinde Çalışma Güvenliği\n6.4. Lazer Makineleri Ahşap Yakma – 6.4.2. Lazer Makinelerinin Bakımı",
           "D": "İş sağlığı ve güvenliği kurallarına uyarak tekniğine uygun şekilde lazer makinelerinde ahşap kesme işlemi yapar.\nİş güvenliği önlemlerini alarak lazer makinesinde kesme işlemi için kullanılan gaz karışım ayarları yaptırılır\nLazer makinesinde kesme işlemi yaptırılır\nLazer makinesinde oyma işlemi için iş resmi hazırlatılır\nLazer makinesinde oyma işlemi yaptırılır\nİş sağlığı ve güvenliği kurallarına uyarak tekniğine uygun şekilde Lazer makinelerinde ahşap kakma işlemi yapar.",
-          "weights": "1,5,1,13,13,13"
+          "weights": "10,50,10,130,45,45"
         }
       ],
       "hash": "4d849c37563d477a367fac97e106833081511add4492c54e1958319b16e73aa1",
@@ -963,21 +963,21 @@
           "hours": "24",
           "E": "1.1. Ahşap Atölyesinde İş Sağlığı ve Güvenliği – 1.1.1. Ahşap Atölyesinde Kişisel Koruyucu Donanımlar\n1.1. Ahşap Atölyesinde İş Sağlığı ve Güvenliği – 1.1.2. Ahşap Atölyesinde Alınacak İş Sağlığı ve Güvenliği Tedbirleri\n1.1. Ahşap Atölyesinde İş Sağlığı ve Güvenliği – 1.1.3. Makinelerde Çalışma Güvenliği\n1.2. Mobilya Üretimini Planlamada Ölçü Alma – 1.2.1. Mimari Planı Okuma\n1.2. Mobilya Üretimini Planlamada Ölçü Alma – 1.2.2. Mekân Ölçüsü Alma\n1.2. Mobilya Üretimini Planlamada Ölçü Alma – 1.2.3. Taslak Çizim Yapma\n1.3. Panel Mobilya Üretimini Planlamada Malzeme ve Kesim Listesi Hazırlama – 1.3.1. Malzeme Seçimi Yapma\n1.3. Panel Mobilya Üretimini Planlamada Malzeme ve Kesim Listesi Hazırlama – 1.3.2. Kesim ve Malzeme Listesi Hazırlama\n1.3. Panel Mobilya Üretimini Planlamada Malzeme ve Kesim Listesi Hazırlama – 1.3.3. İş Parçası Desen Yönleri İle İşlem Görecek Kenarları Belirleme",
           "D": "Ahşap atölyesinde iş sağlığı ve güvenliği yönergesi doğrultusunda tedbirleri alır.\nKişisel koruyucu Donanımlar hatırlatılır\nAhşap atölyesinde makine, araç-gereç ve çalışma tezgâhları ile ilgili iş sağlığı ve güvenliği tedbirleri hatırlatılır\nİş resmine uygun mobilya üretimini planlamada ölçü alır\nTaslak çizimi yaptırılır\nMimari planı doğru okuma açıklanır\nİş resmine ve işe uygun malzemeyi seçme açıklanır\nParça kesim listesini hazırlatılır\nİşlem görecek kenarları seçme açıklanır",
-          "weights": "3,3,1,8,4,3,3,9,9"
+          "weights": "30,30,10,80,40,30,30,90,60"
         },
         {
           "theme": "Tablaları Hazırlama",
           "hours": "128",
           "E": "2.2. Kenar ve Yüzey İşlemleri Yapma – 2.2.1. Kenar Bantlama\n2.2. Kenar ve Yüzey İşlemleri Yapma – 2.2.2. Markalama Yapma\n2.2. Kenar ve Yüzey İşlemleri Yapma – 2.2.3. Delik Delme\n2.2. Kenar ve Yüzey İşlemleri Yapma – 2.2.4. Kiniş ve Lamba Açma\n2.3. Arkalık, Taç, Baza ve Ayak Yapma – 2.3.1. Arkalık Yapma\n2.3. Arkalık, Taç, Baza ve Ayak Yapma – 2.3.2. Taç Yapma\n2.3. Arkalık, Taç, Baza ve Ayak Yapma – 2.3.3. Baza ve Ayak Yapma",
           "D": "İş resmine uygun parçaların kesimini yapar\nİş resmine uygun iş parçalarının gerekli ölçülerde kesimi yaptırılır\nİş resmine uygun kenar yüzey işlemleri yapar\nDelme işlemi için iş resmine uygun markalama yaptırılır\nMarkalamaya ve iş resmine göre yatay ve dikey delik makinesinde delme işlemi yaptırılır\nİş resmine uygun Taç, Arkalık, Baza ve Ayak yapar\nİş resmine uygun kapağı yapar",
-          "weights": "2,5,15,2,2,1,1"
+          "weights": "20,50,150,20,5,5,110"
         },
         {
           "theme": "Mobilya Montajı Yapma",
           "hours": "56",
           "E": "3.1. Bağlantı Gereçlerinin Montajını Yapma – 3.1.1. Kavela İle Köşe Birleştirme\n3.1. Bağlantı Gereçlerinin Montajını Yapma – 3.1.2. Minifix İle Köşe Birleştirme\n3.1. Bağlantı Gereçlerinin Montajını Yapma – 3.1.3. Çektirme İle Köşe Birleştirme / 3.1.4. Vida İle Köşe Birleştirme\n3.1. Bağlantı Gereçlerinin Montajını Yapma – 3.1.5. Raf Pimi Takma\n3.1. Bağlantı Gereçlerinin Montajını Yapma – 3.1.6. Çekmece Rayı Takma\n3.2. Mobilya Elemanlarının Montajını Yapma – 3.2.1. Baza ve Ayak Montajı Yapma / 3.2.2. Arkalık Montajı Yapma\n3.2. Mobilya Elemanlarının Montajını Yapma – 3.2.3. Taç Şekillendirme ve Montajını Yapma\n3.2. Mobilya Elemanlarının Montajını Yapma – 3.2.4. Çekmece Parçaları Montajını Yapma\n3.2. Mobilya Elemanlarının Montajını Yapma – 3.2.5. Kapak Montajı Yapma / 3.2.6. Kulp Montajı Yapma\n3.3. Mobilyanın Sevkiyat Ambalajını Yapma – 3.3.1. Mobilya Ambalajının Faydaları\n3.3. Mobilyanın Sevkiyat Ambalajını Yapma – 3.3.2. Mobilya Ambalaj Malzemeleri\n3.3. Mobilyanın Sevkiyat Ambalajını Yapma – 3.3.3. Mobilya Ambalajının Özellikleri / 3.3.4. Mobilya Sevk Araçları",
           "D": "İşin resmine uygun Bağlantı gereçlerini takar\nİşin resmine göre gerekli bağlantı gerecini taktırılır\nİş resmine uygun çekmece rayı takar\nGerekli kapak aksesuarların montajını yaptırılır\nİşin resmine uygun Mobilyanın montajını yapar\nİş resmine uygun taç malzemesi şekillendirtilir\nİş resmine uygun arkalık montajı yaptırılır\nİş resmine uygun baza montajı yaptırılır\nİş resmine uygun ayak montajı yaptırılır\nÇekmece parçalarını işin resmine göre montaj yaptırılır\nRayı takılan çekmeceyi işin resmine göre yerine taktırılır\nYerine takılan çekmecenin klapasını taktırılır",
-          "weights": "1,1,1,1,1,2,2,5,5,5,1,1"
+          "weights": "10,5,5,5,5,20,20,50,50,5,5,70"
         },
         {
           "theme": "Duvar Kaplama Yapma",
@@ -990,7 +990,7 @@
           "hours": "48",
           "E": "5.1. Parke Döşeme Yapma – 5.1.1. Parke Çeşitleri\n5.1. Parke Döşeme Yapma – 5.1.2. Parke Döşeme Şekilleri\n5.1. Parke Döşeme Yapma – 5.1.3. Parke Elemanlarını Hazırlama\n5.2. Tahta Döşeme (rabıta) Yapma – 5.2.1. Yüzey Ölçüsü Alma\n5.2. Tahta Döşeme (rabıta) Yapma – 5.2.2. Döşeme Tahtaları Hazırlama\n5.2. Tahta Döşeme (rabıta) Yapma – 5.2.3. Izgara (Kadron) Hazırlama\n5.2. Tahta Döşeme (rabıta) Yapma – 5.2.4. Süpürgelik Hazırlama\n5.3. Zemin Döşeme Montajı Yapma – 5.3.1. Parke Montajı Yapma\n5.3. Zemin Döşeme Montajı Yapma – 5.3.2. Tahta (Rabıta) Montajı Yapma\n5.3. Zemin Döşeme Montajı Yapma – 5.3.3. Süpürgelik Montajı Yapma\n5.3. Zemin Döşeme Montajı Yapma – 5.3.4. Perdah Yapma\n5.3. Zemin Döşeme Montajı Yapma – 5.3.5. Üst Yüzey İşlemleri (Vernikleme) Yapma",
           "D": "İş resmine uygun parke yapar\nParke yapılacak yüzeyin ölçüsünü alma açıklanır\nÖlçüsü alınan yüzeye göre istenilen özellikte malzeme hazırlatılır\nİş resmine uygun ölçülerde parkeler kestirilir\nİş resmine uygun konstrüksiyonda birleştirme yaptırılır\nİş resmine uygun rabıta yapar\nRabıta yapılacak yüzeyin ölçüsünü alma açıklanır\nÖlçüsü alınan yüzeye göre istenilen özellikte malzeme hazırlatılır\nİş resmine uygun ölçülerde rabıtaları kestirilir\nİş resmine uygun konstrüksiyonda birleştirme yaptırılır\nİş resmine uygun zemin döşemesi yapar\nParkeleri tekniğine uygun olarak döşettirilir",
-          "weights": "4,3,5,1,4,4,1,8,8,2,2,2"
+          "weights": "40,30,50,10,40,5,5,80,80,20,20,70"
         }
       ],
       "hash": "e2e3b2e6ec7da361f634afca500ee44abc8d80a39f92fe44de3291e806346dce",
@@ -1012,35 +1012,35 @@
           "hours": "16",
           "E": "1.1. Doğal Ahşap Malzemeler – 1.1.1. Kaplamalar – 1.1.1.1. Elde Ediliş Yöntemlerine Göre Kaplamalar\n1.1. Doğal Ahşap Malzemeler – 1.1.2. Kontrplaklar – 1.1.2.1. Kontrplakların Üretimi\n1.1. Doğal Ahşap Malzemeler – 1.1.2. Kontrplaklar – 1.1.2.2. Kontrplakların Kullanıldığı Yerler\n1.1. Doğal Ahşap Malzemeler – 1.1.3. Masif Paneller – 1.1.3.1. Masif Panellerin Üretimi\n1.1. Doğal Ahşap Malzemeler – 1.1.3. Masif Paneller – 1.1.3.2. Masif Panellerin Kullanıldığı Yerler\n1.2. Yapay Ahşap Malzemeler – 1.2.1. Yonga Levhalar (Sunta) – 1.2.1.1. Yonga Levhaların Üretimi\n1.2. Yapay Ahşap Malzemeler – 1.2.1. Yonga Levhalar (Sunta) – 1.2.1.2. Yonga Levhaların Sınıflandırılması\n1.2. Yapay Ahşap Malzemeler – 1.2.1. Yonga Levhalar (Sunta) – 1.2.1.3. Yonga Levhaların Kullanıldığı Yerler\n1.2. Yapay Ahşap Malzemeler – 1.2.2. Lif Levhalar (MDF) – 1.2.2.1. Lif Levhaların Üretimi\n1.2. Yapay Ahşap Malzemeler – 1.2.2. Lif Levhalar (MDF) – 1.2.2.2. Lif Levhaların Kullanıldığı Yerler\n1.2. Yapay Ahşap Malzemeler – 1.2.3. Kaplanmış Yonga Levhalar (Suntalam) – 1.2.3.1. Kaplanmış Yonga Levhaların (Suntalam) Kullanıldığı Yerler\n1.2. Yapay Ahşap Malzemeler – 1.2.4. Kaplanmış Lif Levhalar (MDF Lam) – 1.2.4.1. Kaplanmış Lif Levhaların Kullanıldığı Yerler\n1.3. Özel Üretim Yapay Ahşap Malzemeler – 1.3.1. Werzalit Levhalar – 1.3.1.1. Werzalit Levhaların Kullanıldığı Yerler\n1.3. Özel Üretim Yapay Ahşap Malzemeler – 1.3.2. Kompakt Levhalar – 1.3.2.1. Kompakt Levhaların Kullanıldığı Yerler\n1.3. Özel Üretim Yapay Ahşap Malzemeler – 1.3.3. Ahşap Kompozit Paneller",
           "D": "Lif levhaları sıralar\nLif levhaları sıralar\nYonga levhaları açıklanır\nKaplanmış yonga levhaları açıklanır\nKaplanmış lif levhaları açıklanır\nAhşap malzemeleri açıklar\nAhşap malzemeleri açıklar\nKaplamaları açıklanır\nKontraplakları açıklanır\nMasif panelleri açıklanır\nÖzel üretim malzemelerini açıklar.\nÖzel üretim malzemelerini açıklar.\nVerzalit levhaları açıklanır\nKompakt malzemeleri açıklanır\n.",
-          "weights": "9,2,4,2,2,3,2,4,2,3,1,2,2,2,2"
+          "weights": "90,20,40,20,20,30,20,40,20,30,10,20,20,20,10"
         },
         {
           "theme": "Tutkal Ve Yapıştırıcılar",
           "hours": "8",
           "E": "2.1. Plastik (pva) Tutkallar – 2.1.1. Plastik Tutkalların (PVA) Kullanıldığı Yerler\n2.2. Üre Formaldehit Tutkalı – 2.2.1. Üre Formaldehit Tutkalının Kullanıldığı Yerler\n2.3. Melamin Formaldehit Tutkalı – 2.3.1. Melamin Formaldehit Tutkalının Kullanıldığı Yerler\n2.4. Yüksek Sıcaklıkta Eriyen Tutkallar – 2.4.1. Yüksek Sıcaklıkta Eriyen Tutkalların Kullanıldığı Yerler / 2.5. Epoksi Reçine Tutkalı – 2.5.1. Epoksi Reçine Tutkalının Kullanıldığı Yerler\n2.6. Kontakt ve Şok Yapıştırıcılar – 2.6.1. Kontakt Yapıştırıcılar\n2.6. Kontakt ve Şok Yapıştırıcılar – 2.6.2. Şok (Hızlı) Yapıştırıcılar\n2.6. Kontakt ve Şok Yapıştırıcılar – 2.6.3. Kontak ve Şok Yapıştırıcıların Kullanıldığı Yerler\n2.7. Rezorsin Formaldehit Reçine Tutkalı – 2.7.1. Rezorsin Formaldehit Reçine Tutkalının Kullanıldığı Yerler / 2.8. Poliüretan Bazlı Tutkallar – 2.8.1. Poliüretan Bazlı Tutkalların Kullanıldığı Yerler",
           "D": "Plastik tutkalları açıklar\nPlastik tutkalların kullanıldığı yerleri açıklanır\nÜreformaldehit tutkalların kullanıldığı yerleri açıklanır\nMelamin tutkalların kullanıldığı yerleri açıklanır\nYüksek sıcaklıkta eriyen tutkalların kullanıldığı yerleri açıklanır\nEpoksit reçine tutkalları açıklar\nKontak ve şok yapıştırıcıları açıklar.\nRezorsin formaldehit reçine tutkalını açıklar.",
-          "weights": "6,2,4,2,1,2,3,3"
+          "weights": "60,20,40,20,10,20,30,50"
         },
         {
           "theme": "Mobilya Tamamlayıcı Aksesuarları",
           "hours": "28",
           "E": "3.1. Mobilyalarda Kullanılan Bağlantı Elemanları – 3.1.1. Vidalar – 3.1.1.1. Vida Çeşitleri ve Kullanıldığı Yerler\n3.1. Mobilyalarda Kullanılan Bağlantı Elemanları – 3.1.2. Çiviler – 3.1.2.1. Çivi Çeşitleri ve Kullanıldığı Yerler\n3.1. Mobilyalarda Kullanılan Bağlantı Elemanları – 3.1.3. Dübeller 102 – 3.1.3.1. Dübel Çeşitleri ve Kullanıldığı Yerler\n3.1. Mobilyalarda Kullanılan Bağlantı Elemanları – 3.1.4. Çektirme ve Modül Bağlantıları – 3.1.4.1. Çektirme ve Modül Bağlantıları Çeşitleri ve Kullanıldığı Yerler\n3.2. Mobilya Yapımını Tamamlayıcı Aksesuarlar – 3.2.1. Çekmece Rayları – 3.2.1.1. Rayların Çeşitleri ve Kullanıldığı Yerler\n3.2. Mobilya Yapımını Tamamlayıcı Aksesuarlar – 3.2.2. Sürgü Kapak Sistemleri – 3.2.2.1. Sürgü Kapak Sistem Çeşitleri ve Kullanıldığı Yerler\n3.2. Mobilya Yapımını Tamamlayıcı Aksesuarlar – 3.2.3. Menteşeler – 3.2.3.1. Menteşe Çeşitleri ve Kullanıldığı Yerler\n3.2. Mobilya Yapımını Tamamlayıcı Aksesuarlar – 3.2.4. Makaslar – 3.2.4.1. Makas Çeşitleri ve Kullanıldığı Yerler\n3.2. Mobilya Yapımını Tamamlayıcı Aksesuarlar – 3.2.5. Kilitler – 3.2.5.1. Kilit Çeşitleri ve Kullanıldığı Yerler\n3.2. Mobilya Yapımını Tamamlayıcı Aksesuarlar – 3.2.6. Kulp ve Saplar – 3.2.6.1. Kulp Çeşitleri ve Kullanıldığı Yerler\n3.2. Mobilya Yapımını Tamamlayıcı Aksesuarlar – 3.2.6. Kulp ve Saplar – 3.2.6.2. Sap Çeşitleri ve Kullanıldığı Yerler\n3.2. Mobilya Yapımını Tamamlayıcı Aksesuarlar – 3.2.7. Çıtçıtlar – 3.2.7.1. Çıtçıt Çeşitleri ve Kullanıldığı Yerler\n3.3. Baza-ayak Yapım Teknikleri – 3.3.1. Bazalar\n3.3. Baza-ayak Yapım Teknikleri – 3.3.2. Ayaklar",
           "D": "Mobilyalarda kullanılan bağlantı elemanlarını sınıflandırır\nVidalar açıklanır\nÇiviler açıklanır\nDübeller açıklanır\nÇektirme ve modül bağlantıları açıklanır\nBaza ayak takma tekniklerini sınıflandırır\nBaza (kasa) ayak bağlantı şekilleri açıklanır\nGövdeye ayak birleştirme şekilleri, açıklanır\nMobilya yapımını tamamlayacak aksesuarları açıklar\nRaylar ve sürgü kapak sistemleri açıklanır\nKilitler açıklar\nDüşme kapak makasları açıklanır\nMenteşeler açıklanır\nKulplar ve sapları açıklanır",
-          "weights": "3,4,4,9,13,8,9,3,6,2,2,2,5,5"
+          "weights": "30,40,40,90,130,80,90,30,60,20,20,20,50,120"
         },
         {
           "theme": "Çekmece Konstrüksiyonları",
           "hours": "10",
           "E": "4.1. Konumuna Göre Çekmeceler – 4.1.1. Mobilya Yüzeyinden Görünen Çekmeceler\n4.1. Konumuna Göre Çekmeceler – 4.1.2. Mobilya Yüzeyinden Görünmeyen (Kapak Arkası) Çekmeceler\n4.2. Bağlantı Yerine ve Çalışma Biçimine Göre Çekmeceler – 4.2.1. Zemin Tablasına Bağlı Çalışan Çekmeceler\n4.2. Bağlantı Yerine ve Çalışma Biçimine Göre Çekmeceler – 4.2.2. Yan Tablaya Bağlı Çalışan Çekmeceler\n4.2. Bağlantı Yerine ve Çalışma Biçimine Göre Çekmeceler – 4.2.3. Üst Tablaya Bağlı Çalışan Çekmeceler\n4.3. Kullanılan Malzemeye Göre Çekmeceler – 4.3.1. Ahşap Çekmeceler\n4.3. Kullanılan Malzemeye Göre Çekmeceler – 4.3.2. Yapay Ahşap Çekmeceler\n4.3. Kullanılan Malzemeye Göre Çekmeceler – 4.3.3. Plastik Çekmeceler\n4.3. Kullanılan Malzemeye Göre Çekmeceler – 4.3.4. Metal Çekmeceler",
           "D": "Çekmece köşe birleştirme şekillerini açıklar.\nDişli birleştirmeler açıklanır\nYabancı çıtalı birleştirme açıklanır\nMinifiks ve vidalı birleştirme açıklanır\nİçerlek çekmeceler açıklanır\nDışarlak çekmeceler açıklanır\nBindirme çekmeceler açıklanır\nYüz beraber çekmeceler açıklanır\nKullanış biçimlerine göre çekmeceleri açıklar",
-          "weights": "3,2,1,1,3,6,1,1,1"
+          "weights": "30,20,10,10,30,60,10,10,10"
         },
         {
           "theme": "Kapak Konstrüksiyonları",
           "hours": "10",
           "E": "5.1. Açılış Şekillerine Göre Kapaklar – 5.1.1. Dönerek Açılan Kapaklar – 5.1.1.1. Yana Dönerek Açılan Kapaklar\n5.1. Açılış Şekillerine Göre Kapaklar – 5.1.1. Dönerek Açılan Kapaklar – 5.1.1.2. Yukarı Dönerek Açılan (Kalkar) Kapaklar\n5.1. Açılış Şekillerine Göre Kapaklar – 5.1.1. Dönerek Açılan Kapaklar – 5.1.1.3. Aşağı Dönerek Açılan (Düşer) Kapaklar\n5.1. Açılış Şekillerine Göre Kapaklar – 5.1.1. Dönerek Açılan Kapaklar – 5.1.1.4. Katlanarak Açılan (Akordeon) Kapaklar\n5.1. Açılış Şekillerine Göre Kapaklar – 5.1.2. Sürme (Raylı) Kapaklar\n5.1. Açılış Şekillerine Göre Kapaklar – 5.1.3. Stor Kapaklar\n5.2. Malzeme Çeşitleri ve Yapım Şekillerine Göre Kapaklar – 5.2.1. Tabla Kapaklar\n5.2. Malzeme Çeşitleri ve Yapım Şekillerine Göre Kapaklar – 5.2.2. Çerçeve Kapaklar\n5.2. Malzeme Çeşitleri ve Yapım Şekillerine Göre Kapaklar – 5.2.3. Cam kapaklar",
           "D": "Açılış şekillerine göre kapak çeşitlerini açıklar.\nDönerek açılan kapakları açıklanır\nDışarlak kapakları açıklanır\nYüzbeyüz kapakları açıklanır\nSürme kapakları açıklanır\nDüşme kapakları açıklanır\nKatlanır kapakları açıklanır\nMalzeme çeşitlerine göre kapakları açıklar\nCam kapakları açıklanır",
-          "weights": "3,1,1,3,3,2,4,3,3"
+          "weights": "30,10,10,30,30,20,40,30,30"
         }
       ],
       "hash": "f2e996d41dee955fdff180af05ced94f4b6e1a3dc9893a7f40f5bd3b999d7745",
@@ -1260,42 +1260,42 @@
           "hours": "12",
           "E": "1.1. Mobilya Endüstrisinde Üst Yüzey İşlemlerin Gelişimi – 1.1.1. Ağaç Eşyayı Korumak\n1.1. Mobilya Endüstrisinde Üst Yüzey İşlemlerin Gelişimi – 1.1.2. Ağaç Eşyayı Güzelleştirme / 1.3. Ağaç Malzemenin Üst Yüzey İşlemlerine Etkisi – 1.3.1. Odunun Kullanım Şekli\n1.4. Ağaç Malzemenin Üst Yüzey İşlemlerine Hazırlanması – 1.4.1. Kaplanmış Yüzeylerde Görülen Kusurlar – 1.4.1.1. Dalgalanma\n1.4. Ağaç Malzemenin Üst Yüzey İşlemlerine Hazırlanması – 1.4.1. Kaplanmış Yüzeylerde Görülen Kusurlar – 1.4.1.2. Kabarma / 1.4.1.3. Çatlama\n1.4. Ağaç Malzemenin Üst Yüzey İşlemlerine Hazırlanması – 1.4.1. Kaplanmış Yüzeylerde Görülen Kusurlar – 1.4.1.4. Ezilme\n1.4. Ağaç Malzemenin Üst Yüzey İşlemlerine Hazırlanması – 1.4.1. Kaplanmış Yüzeylerde Görülen Kusurlar – 1.4.1.5. Ek Yeri Açılması / 1.4.1.6. Kaplama Bandı Lekesi\n1.4. Ağaç Malzemenin Üst Yüzey İşlemlerine Hazırlanması – 1.4.1. Kaplanmış Yüzeylerde Görülen Kusurlar – 1.4.1.7. Diğerleri\n1.4. Ağaç Malzemenin Üst Yüzey İşlemlerine Hazırlanması – 1.4.2. Tutkal Lekesi Temizlemede Dikkat Edilecek Hususlar / 1.4.3. Reçine Temizlemede Dikkat Edilecek Hususlar\n1.5. Yüzeyleri Ahşap ile Onarma – 1.5.1. Ahşap Yüzeylerde Görülen Yüzey Bozuklukları – 1.5.1.2. Kırılma\n1.5. Yüzeyleri Ahşap ile Onarma – 1.5.1. Ahşap Yüzeylerde Görülen Yüzey Bozuklukları – 1.5.1.4. Açma / 1.5.1.5. Büyük Budaklar\n1.5. Yüzeyleri Ahşap ile Onarma – 1.5.2. Yüzeyleri Ahşapla Onarmada Yapılan İşlemler – 1.5.2.1. Boşaltma\n1.5. Yüzeyleri Ahşap ile Onarma – 1.5.2. Yüzeyleri Ahşapla Onarmada Yapılan İşlemler – 1.5.2.2. Alıştırma / 1.5.2.3. Yapıştırma",
           "D": "İş sağlığı ve güvenliği kurallarına uyarak düzgün, kurallara uygun şekilde yüzeyi ahşapla onarma yapar.\nİş sağlığı ve güvenliği kurallarına uyarak düzgün, kurallara uygun şekilde yüzeyi ahşapla onarma yapar.\nİş sağlığı ve güvenliği kurallarına uyarak düzgün, kurallara uygun şekilde yüzeyi ahşapla onarma yapar.\nOnarım yüzeyine uygun boşaltma ve alıştırma işlemleri açıklanır.\nOnarım yüzeyine uygun boşaltma ve alıştırma işlemleri açıklanır.\nOnarım yüzeyine uygun boşaltma ve alıştırma işlemleri açıklanır.\nİş sağlığı ve güvenliği kurallarına uyarak düzgün, kurallara uygun şekilde yüzeyi kaplama ile onarma yapar.\nİş sağlığı ve güvenliği kurallarına uyarak düzgün, kurallara uygun şekilde yüzeyi kaplama ile onarma yapar.\nİş sağlığı ve güvenliği kurallarına uyarak düzgün, kurallara uygun şekilde yüzeyi kaplama ile onarma yapar.\nNumune iş parçası üzerine kaplama alıştırması uygulatılır.\nNumune iş parçası üzerine kaplama alıştırması uygulatılır.\nNumune iş parçası üzerine kaplama alıştırması uygulatılır.",
-          "weights": "1,9,1,1,1,1,1,3,1,1,1,1"
+          "weights": "10,90,10,10,10,10,15,15,10,10,10,10"
         },
         {
           "theme": "Ahşap Yüzeylere Boyama Yapma",
           "hours": "12",
           "E": "2.3. Zımparalama – 2.3.1. Zımpara Çeşitleri\n2.3. Zımparalama – 2.3.2. Zımpara Tezgâhı / 2.3.3. Zımparalama İşleminde Dikkat Edilmesi Gereken Hususlar\n2.3. Zımparalama – 2.3.4. Zımpara Kâğıt Türleri ve Zımpara Makineleri / 2.4. Ahşap Boyalar – 2.4.1. Kimyasal Boya Maddeleri\n2.4. Ahşap Boyalar – 2.4.2. Boyanın Kuruması\n2.4. Ahşap Boyalar – 2.4.3. Selülozik Sistemler / 2.4.4. Poliüretan Sistemler\n2.4. Ahşap Boyalar – 2.4.5. Akrilik Boyalar / 2.4.6. Ahşap Renklendirici ve Koruyucular\n2.4. Ahşap Boyalar – 2.4.7. UV (Ultraviyole) Kürlenmeli Sistemler\n2.4. Ahşap Boyalar – 2.4.8. Su Bazlı Sistemler / 2.4.9. İç Mekânda Kullanılan Ahşap Ürünlere Boya Yapma\n2.4. Ahşap Boyalar – 2.4.10. Şeffaf Boya ile Ahşabın Boyanması / 2.5. Örtücü Boya (lake) Uygulaması – 2.5.1. Lake Boya Uygulama Aşamaları\n2.5. Örtücü Boya (lake) Uygulaması – 2.5.2. Su Bazlı Boya İle Uygulama Yapma\n2.6. Boya Uygulama Gereçleri – 2.6.1. Boya Fırçaları / 2.6.2. Boya Ruloları\n2.6. Boya Uygulama Gereçleri – 2.6.3. Vernik Bezleri / 2.6.4. Püskürtme Tabancaları",
           "D": "İş sağlığı ve güvenliği kurallarına uyarak düzgün, kurallara uygun şekilde ahşap yüzeylerde boyamaya hazırlık yapar.\nİş sağlığı ve güvenliği kurallarına uyarak düzgün, kurallara uygun şekilde ahşap yüzeylerde boyamaya hazırlık yapar.\nİş sağlığı ve güvenliği kurallarına uyarak düzgün, kurallara uygun şekilde ahşap yüzeylerde boyamaya hazırlık yapar.\nBoyamada kullanılan kimyasalların özellikleri açıklanır.\nBoyamada kullanılan kimyasalların özellikleri açıklanır.\nBoyamada kullanılan kimyasalların özellikleri açıklanır.\nİş sağlığı ve güvenliği kurallarına uyarak düzgün, kurallara uygun şekilde ahşap yüzeylerde boyama çalışması yapar.\nİş sağlığı ve güvenliği kurallarına uyarak düzgün, kurallara uygun şekilde ahşap yüzeylerde boyama çalışması yapar.\nİş sağlığı ve güvenliği kurallarına uyarak düzgün, kurallara uygun şekilde ahşap yüzeylerde boyama çalışması yapar.\nNumune iş parçası üzerine Astar ve son kat boyama işlemleri uygulatılır.\nNumune iş parçası üzerine Astar ve son kat boyama işlemleri uygulatılır.\nNumune iş parçası üzerine Astar ve son kat boyama işlemleri uygulatılır.",
-          "weights": "2,2,1,1,1,1,1,1,3,1,1,1"
+          "weights": "20,20,10,5,5,3,3,3,30,10,10,30"
         },
         {
           "theme": "Ahşap Yüzeylerde Boyama Ve Vernikleme Hatalarını Giderme",
           "hours": "6",
           "E": "3.1. Hata Yapma Nedenleri / 3.2. Kabarcıklanma (kaynama)\n3.3. Zımpara İzleri / 3.4. Vernik-boya Akıntısı\n3.5. Portakal Yüzey / 3.6. Yüzey Matlaşması\n3.7. Silikonlaşma / 3.8. Kırışma-büzüşme-zemin Oynatma\n3.9. Boya ve Vernik Çatlakları / 3.10. Beyaz Lekeler (vernik Zımpara Tozu)\n3.11. Zımpara Zorluğu / 3.12. Kuru Püskürtme (toz Düşmesi)",
           "D": "İş sağlığı ve güvenliği kurallarına uyarak düzgün, kurallara uygun şekilde ahşap yüzeylerde yapıştırıcı lekelerini çıkarır\nİş sağlığı ve güvenliği kurallarına uyarak düzgün, kurallara uygun şekilde ahşap yüzeylerde yapıştırıcı lekelerini çıkarır\nMobilya üretiminde kullanılan yapıştırıcıların yüzeyde bıraktığı lekeleri çıkartma yöntemleri açıklanır.\nİş sağlığı ve güvenliği kurallarına uyarak düzgün, kurallara uygun şekilde ahşap yüzeylerde kabarcık ve akıntı hatalarını giderir.\nİş sağlığı ve güvenliği kurallarına uyarak düzgün, kurallara uygun şekilde ahşap yüzeylerde kabarcık ve akıntı hatalarını giderir.\nNumune iş parçası üzerine yüzeylerde kabarcık ve akıntı hatalarını giderme yöntemlerini uygular.",
-          "weights": "1,1,1,1,2,2"
+          "weights": "10,10,10,10,20,20"
         },
         {
           "theme": "Ahşap Yüzeyde Dekoratif İşlemler",
           "hours": "18",
           "E": "4.1. Yüzey Eskitme – 4.1.1. Yüzeyin Tel Fırçayla Aşındırılarak Eskitilmesi\n4.1. Yüzey Eskitme – 4.1.2. Yüzeyin Pürmüzle Eskitilmesi\n4.1. Yüzey Eskitme – 4.1.3. Yüzeyin Zımparayla Aşındırılması\n4.3. Örtücü Boyalarla Yapılan Dekoratif Boyama Yöntemleri (lakdekor) – 4.3.1. Ponpon Yüzey Boyama\n4.3. Örtücü Boyalarla Yapılan Dekoratif Boyama Yöntemleri (lakdekor) – 4.3.2. Fasarit Yüzey\n4.3. Örtücü Boyalarla Yapılan Dekoratif Boyama Yöntemleri (lakdekor) – 4.3.3. Mermer Boyama\n4.3. Örtücü Boyalarla Yapılan Dekoratif Boyama Yöntemleri (lakdekor) – 4.3.4. Kabartma Yüzey\n4.3. Örtücü Boyalarla Yapılan Dekoratif Boyama Yöntemleri (lakdekor) – 4.3.5. Budak Doku (Yapay Desen Oluşturma)\n4.3. Örtücü Boyalarla Yapılan Dekoratif Boyama Yöntemleri (lakdekor) – 4.3.6. Fon (Açma) Yüzey\n4.3. Örtücü Boyalarla Yapılan Dekoratif Boyama Yöntemleri (lakdekor) – 4.3.7. Pentür Yüzey\n4.3. Örtücü Boyalarla Yapılan Dekoratif Boyama Yöntemleri (lakdekor) – 4.3.8. Çatlak Boyama İşlemi",
           "D": "İş sağlığı ve güvenliği kurallarına uyarak düzgün, kurallara uygun şekilde ahşap yüzeylerde dekoratif ipek ve yaldızlı baskı yapar.\nİş sağlığı ve güvenliği kurallarına uyarak düzgün, kurallara uygun şekilde ahşap yüzeylerde dekoratif ipek ve yaldızlı baskı yapar.\nAhşap yüzeylerde dekoratif ipek ve yaldızlı baskı yapma yöntemleri açıklanır.\nAhşap yüzeylerde dekoratif ipek ve yaldızlı baskı yapma yöntemleri açıklanır.\nİş sağlığı ve güvenliği kurallarına uyarak düzgün, kurallara uygun şekilde ahşap yüzeylerde yüzeyi yakarak dekoratif işlemler yapar.\nİş sağlığı ve güvenliği kurallarına uyarak düzgün, kurallara uygun şekilde ahşap yüzeylerde yüzeyi yakarak dekoratif işlemler yapar.\nAhşap yüzeylerde yüzeyi yakarak dekoratif işlemler yapma yöntemleri açıklanır.\nAhşap yüzeylerde yüzeyi yakarak dekoratif işlemler yapma yöntemleri açıklanır.\nİş sağlığı ve güvenliği kurallarına uyarak düzgün, kurallara uygun şekilde ahşap yüzeylerde kimyasallarla renk açar.\nİş sağlığı ve güvenliği kurallarına uyarak düzgün, kurallara uygun şekilde ahşap yüzeylerde kimyasallarla renk açar.\nNumune iş parçası üzerine amonyak ile dikkatlice renk açar.",
-          "weights": "2,1,2,1,1,2,1,4,4,1,1"
+          "weights": "5,5,20,10,10,20,10,40,5,5,60"
         },
         {
           "theme": "Ahşap Yüzeylere Vernik Uygulama",
           "hours": "16",
           "E": "5.1. Selülozik Dolgu Verniği – 5.1.1. Selülozik Sistemlerin Tanımı\n5.1. Selülozik Dolgu Verniği – 5.1.2. Selülozik Dolgu Verniği Uygulama Araçlarının Kullanım Alanları\n5.1. Selülozik Dolgu Verniği – 5.1.3. Vernik Atölyesinin Özellikleri\n5.2. Selülozik Son Kat Vernik – 5.2.1. Selülozik Son Kat Parlak Mat Vernik Uygulama Araçlarının Kullanım Alanları\n5.4. Poliüretan Son Kat Verniği – 5.4.1. Poliüretan Son Kat Verniğin Kullanım Alanları\n5.5. Su Bazlı Dolgu Verniği – 5.5.1. Uygulama Araçlarının Kullanım Alanları\n5.12. Reçine Bazlı (epoksi) Sistem – 5.12.1. Uygulama Alanları ve Özellikleri\n5.12. Reçine Bazlı (epoksi) Sistem – 5.12.2. Uygulama Aşamaları – 5.12.2.1. Ön Hazırlık (Kompozisyonun Oluşturma)\n5.12. Reçine Bazlı (epoksi) Sistem – 5.12.2. Uygulama Aşamaları – 5.12.2.2. Tutunma Yüzeyi ve Kaçak Kontrol Uygulaması (Bariyer Uygulaması)\n5.12. Reçine Bazlı (epoksi) Sistem – 5.12.2. Uygulama Aşamaları – 5.12.2.3. Epoksi Dökümü\n5.12. Reçine Bazlı (epoksi) Sistem – 5.12.2. Uygulama Aşamaları – 5.12.2.4. Epoksi Dökülen Ürünün Zımparalanması",
           "D": "İş sağlığı ve güvenliği kurallarına uyarak düzgün, kurallara uygun şekilde ahşap yüzeylere dolgu verniği uygular.\nSelülozik dolgu verniğinin özellikleri açıklanır.\nSentetik dolgu verniğinin özellikleri açıklanır\nPoliüretan dolgu verniğinin özellikleri açıklanır\nAkrilik dolgu verniğinin özellikleri açıklanır\nSu bazlı dolgu verniğinin özellikleri açıklanır.\nİş sağlığı ve güvenliği kurallarına uyarak düzgün, kurallara uygun şekilde ahşap yüzeylere son kat verniği uygular.\nSelülozik son kat verniğin özellikleri açıklanır.\nPoliüretan son kat verniğin özellikleri açıklanır\nPolyester son kat verniğin özellikleri açıklanır\nAkrilik son kat verniğin özellikleri açıklanır",
-          "weights": "1,1,3,1,1,5,5,1,1,1,1"
+          "weights": "10,10,30,10,10,50,5,5,5,5,50"
         },
         {
           "theme": "Mobilya Seri Üretiminde Vernikleme",
           "hours": "8",
           "E": "6.2. Seri Üretimde Boya ve Vernikleme Makineleri – 6.2.1. Ham Parça Zımparalama Makinesi\n6.2. Seri Üretimde Boya ve Vernikleme Makineleri – 6.2.2. CNC Kontrollü Püskürtme Makineleri\n6.2. Seri Üretimde Boya ve Vernikleme Makineleri – 6.2.3. Dolgu Verniği Zımpara Makineleri\n6.2. Seri Üretimde Boya ve Vernikleme Makineleri – 6.2.4. Perde Dökme Makineleri\n6.2. Seri Üretimde Boya ve Vernikleme Makineleri – 6.2.5. Silindir Boya Sürme Makineleri\n6.2. Seri Üretimde Boya ve Vernikleme Makineleri – 6.2.6. Pasta Polish (Poliş) Makineleri",
           "D": "İş sağlığı ve güvenliği kurallarına uyarak düzgün, kurallara uygun şekilde ahşap yüzeyleri CNC makinalarında vernikleme yapar.\nCNC tezgâhların çalışma sistemleri açıklanır.\nİş sağlığı ve güvenliği kurallarına uyarak düzgün, kurallara uygun şekilde ahşap yüzeyleri lak dökme makinasında vernikleme yapar.\nİş sağlığı ve güvenliği kurallarına uyarak düzgün, kurallara uygun şekilde ahşap yüzeyleri elektrostatikle vernikleme yapar.\nElektro statik vernik kabini ve özellikleri açıklanır.\nİş sağlığı ve güvenliği kurallarına uyarak düzgün, kurallara uygun şekilde ahşap yüzeyleri vernikleme kabininde vernikleme yapar.",
-          "weights": "1,1,1,1,1,1"
+          "weights": "10,10,10,10,5,5"
         }
       ],
       "hash": "9fb1ce8dfbfec060747b2651e01cfa96e4b7706e9b1b22a29312c29343bd062e",

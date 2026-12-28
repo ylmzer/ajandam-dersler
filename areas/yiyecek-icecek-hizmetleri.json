@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 4,
+  "version": 5,
   "area": "Yiyecek İçecek Hizmetleri",
   "courses": [
     {
@@ -16,7 +16,7 @@
           "steps": "Mutfakta oluşabilecek tehlike ve kazalara yönelik senaryolar oluşturmak Mutfaktaki tehlike ve kazalara karşı oluşturulan senaryolara karşı önlem ve tedbirleri almak Mutfak atölyesinde riskleri belirlemek üzere çeşitli öğrenme etkinlikleri (ramak kala vb.) düzenlemek Gıda zehirlenmesi türleri ile zehirlenmeye neden olan etmenleri ilişkilendirmek Mutfakta oluşabilecek dış kanamalara, yaralanmalara ve zehirlenmelere karşı örnek senaryolar oluşturularak değerlendirme yapmak",
           "skills": "SDB2.2, SDB3.3",
           "values": "D16.3",
-          "weights": "2,5,8,1,7,2,2,3,3,3"
+          "weights": "25,25,80,10,70,20,15,15,20,20"
         },
         {
           "theme": "Kişisel Hijyen",
@@ -27,7 +27,7 @@
           "skills": "SDB2.1",
           "values": "D16.3, D13.4",
           "literacy": "OB1, OB7",
-          "weights": "1,5,3,8,2,3,1,1"
+          "weights": "10,50,30,80,20,30,10,20"
         },
         {
           "theme": "Hijyen ve Sanitasyon",
@@ -38,7 +38,7 @@
           "skills": "SDB2.1",
           "values": "D3.3",
           "literacy": "OB1, OB4",
-          "weights": "1,2,1,2,4,6,1,2,2,2"
+          "weights": "10,20,10,20,40,60,10,20,20,30"
         },
         {
           "theme": "Mutfak Üniteleri",
@@ -48,7 +48,7 @@
           "steps": "Atölyelerde bulunan mutfak üniteleri ve araç gereç öğrencilere gösterilerek anlatmak Mutfakta bulunan araç gereçten oluşan görseller hazırlamak",
           "skills": "SDB2.1",
           "literacy": "OB1, OB4",
-          "weights": "2,4,4,3,8,16,16"
+          "weights": "20,40,15,15,80,160,40"
         },
         {
           "theme": "Besin Ögeleri",
@@ -59,7 +59,7 @@
           "skills": "SDB2.1, SDB2.2",
           "values": "D3.3, D13.1",
           "literacy": "OB1, OB4",
-          "weights": "2,11,2,3,2,4,5,1,4,9,11,11"
+          "weights": "20,110,20,30,20,40,50,10,40,90,110,60"
         },
         {
           "theme": "Besin Grupları",
@@ -70,7 +70,7 @@
           "skills": "SDB2.1",
           "values": "D3.3, D13.1, D13.4",
           "literacy": "OB1, OB4",
-          "weights": "2,3,2,6,1,3,1,3,1,2,3,3"
+          "weights": "20,30,20,60,10,30,10,30,10,20,30,10"
         },
         {
           "theme": "Menü Oluşturma",
@@ -81,7 +81,7 @@
           "skills": "SDB2.1",
           "values": "D13.1, D13.4",
           "literacy": "OB1, OB4",
-          "weights": "4,1,4,4"
+          "weights": "40,10,40,60"
         }
       ],
       "hash": "5b6dd3aa7d77f2c55d38bdfbf495bb4f432f1381ac29e65d11fde67609e94000",
@@ -159,7 +159,7 @@
           "steps": "Masaları temizlemek, taşımak ve yerleştirmek Metal servis takımlarını temizlemek, taşımak ve yerleştirmek. Tabakları, bardakları, servis takımlarını temizlemek, taşımak ve yerleştirmek Masa ve büfe örtülerini katlamak, sermek ve toplamak Peçeteleri kullanım yerlerine göre seçmek, katlamak ve yerleştirmek Tabakları, bardakları, metal servis takımlarını ve menaj takımlarını servis çeşitlerine uygun şekilde masaya yerleştirmek",
           "skills": "SDB2.1, SDB3.2",
           "values": "D3.1, D3.4",
-          "weights": "7,3,3,9,6,1,1,1,1,1,3,4,5,1,5,3,3"
+          "weights": "70,30,30,90,60,10,10,5,5,15,15,40,50,10,50,30,50"
         },
         {
           "theme": "Bulaşık Yıkama ve Atık Yönetimi",
@@ -167,7 +167,7 @@
           "D": "Bulaşık yıkama ve atık yönetimi yapabilme\nBulaşık yıkama ve atık yönetimi yapabilme\nBulaşık yıkama ve atık yönetimi yapabilme",
           "E": "2.1. Bulaşık Yıkama – 2.1.1. Elde ve Makinede Bulaşık Yıkama – 2.1.1.1. Elde Bulaşık Yıkama\n2.1. Bulaşık Yıkama – 2.1.1. Elde ve Makinede Bulaşık Yıkama – 2.1.1.2. Makinede Bulaşık Yıkama\n2.2. Atık Yönetimi – 2.2.1. Atıkların Ayrıştırılması, Toplanması ve Ortamdan Uzaklaştırılması – 2.2.1.1. Sıfır Atık",
           "values": "D7.1",
-          "weights": "3,6,6"
+          "weights": "30,60,30"
         },
         {
           "theme": "Garnitürler",
@@ -177,7 +177,7 @@
           "steps": "Bulaşıkları sıyırmak, gruplara ayırmak, elde veya makinede yıkamak ve yerleştirmek Bulaşık yıkama işlem basamaklarına göre bunların uygulamasını yapmak Sıfır atık ilkesine uygun olarak atıkları ortamdan uzaklaştırmak Öğrencilere geri dönüşümün önemi anlatmak ve farklı atık türlerini (kâğıt, plastik, cam vb.) sınıflandırmak Organik atıklardan kompost yapılabileceğini öğretmek ve basit bir kompost kutusu yapmak Atıkları azaltmak için neler yapabileceğini tartışmak Öğrencilerin çevre temizliği ve atık yönetimi bilincini artırmak için kampanyalar düzenlemek ve topluluk içinde farkındalık yaratmalarını sağlamak",
           "values": "D5.2",
           "literacy": "OB8",
-          "weights": "5,8,2,2,1,3,5,4,4,1,1,1,1"
+          "weights": "50,80,20,5,5,30,50,40,5,5,10,10,40"
         },
         {
           "theme": "Çorbalar",
@@ -188,7 +188,7 @@
           "skills": "SDB2.1, SDB2.2",
           "values": "D3.3, D7.2",
           "literacy": "OB4",
-          "weights": "1,5,2,1,1,1,6,2,1,1,1,3,3,3"
+          "weights": "10,50,20,10,10,10,60,20,10,10,10,30,30,30"
         },
         {
           "theme": "Yumurtalar",
@@ -197,7 +197,7 @@
           "E": "5.1. Yumurtaları Pişirmeye Hazırlama – 5.1.1. Yumurtanın Yapısı ve Besin Değeri\n5.1. Yumurtaları Pişirmeye Hazırlama – 5.1.2. Yumurtanın Mutfaktaki Yeri ve Önemi\n5.1. Yumurtaları Pişirmeye Hazırlama – 5.1.3. Yumurtanın Tazelik ve Bayatlık Kontrolü\n5.1. Yumurtaları Pişirmeye Hazırlama – 5.1.4. Yumurtanın Saklanması\n5.1. Yumurtaları Pişirmeye Hazırlama – 5.1.5. Yumurtaları Satın Alma ve Depolama İlkeleri\n5.2. Yumurtadan Ürünler Hazırlama – 5.2.1. Yumurtayla Hazırlanan Temel Ürünler – 5.2.1.1. Haşlama Yöntemiyle Yumurta Pişirme\n5.2. Yumurtadan Ürünler Hazırlama – 5.2.1. Yumurtayla Hazırlanan Temel Ürünler – 5.2.1.2. Sahanda Yumurta Pişirme\n5.2. Yumurtadan Ürünler Hazırlama – 5.2.1. Yumurtayla Hazırlanan Temel Ürünler – 5.2.1.3. Çırparak Yumurta Pişirme\n5.2. Yumurtadan Ürünler Hazırlama – 5.2.1. Yumurtayla Hazırlanan Temel Ürünler – 5.2.1.4. Krep Yapım Aşamalarına Göre Yumurtalar",
           "steps": "Kahverengi, beyaz ve sebze fondları hazırlamak ve saklamak Berrak, kremalı, taneli, püreli çorba çeşitleri hazırlamak Türk mutfağına özgü et-tavuk suyu çorbaları hazırlamak Türk mutfağına özgü süzme çorbalar hazırlamak Türk mutfağına özgü yoğurtlu çorbalar hazırlamak Türk mutfağına özgü terbiyeli çorbalar hazırlamak Türk mutfağına özgü meyaneli çorbalar hazırlamak Tarhana çorbası hazırlamak Uluslararası soğuk ve sıcak çorba çeşitlerini hazırlamak",
           "skills": "SDB2.1, SDB2.2",
-          "weights": "2,2,1,1,2,2,2,3,3"
+          "weights": "20,20,10,10,10,20,20,30,70"
         },
         {
           "theme": "Kolay Hamur İşleri",
@@ -208,7 +208,7 @@
           "skills": "SDB2.2",
           "values": "D3.3, D3.4",
           "literacy": "OB4",
-          "weights": "6,2,6,1,6,1,8,8,1,1,3,1,1,1"
+          "weights": "60,20,60,10,60,10,80,5,5,15,15,10,35,35"
         }
       ],
       "hash": "69136e52e92b7ba6e3c20dc50c5529b373509512fda6352751da83c45ebab88e",
@@ -560,42 +560,42 @@
           "hours": "12",
           "E": "1.1. Uluslararası Mutfaklar\n1.2. Uluslararası Sıcak Özel Çorbalar\n1.3. Uluslararası Soğuk Özel Çorbalar",
           "D": "Uluslararası düzeyde kabul görmüş ve kültürlerin özelliğini taşıyan mutfakları açıklar.\nUluslararası mutfakları listeler.\nFarklı uluslara ait sıcak özel çorba çeşitleri listeler.",
-          "weights": "3,4,4"
+          "weights": "30,40,40"
         },
         {
           "theme": "Sıcak ve Soğuk Soslar",
           "hours": "24",
           "E": "2.1. Sütten Yapılan Soslar – 2.1.1. Bechamel Sosun Kullanıldığı Yerler\n2.1. Sütten Yapılan Soslar – 2.1.2. Bechamel Sosun Türevleri / 2.1.3. Bechamel Sosun Saklanması\n2.2. Domatesten Yapılan Soslar – 2.2.1. Domates Sosun Kullanıldığı Yerler\n2.2. Domatesten Yapılan Soslar – 2.2.2. Domates Sosun Türevleri / 2.2.3. Domates Sosun Saklanması\n2.3. Sıvı Yağdan Yapılan Soslar – 2.3.1. Mayonez Sosun Kullanıldığı Yerler\n2.3. Sıvı Yağdan Yapılan Soslar – 2.3.2. Mayonez Sosun Türevleri / 2.3.3. Mayonez Sosun Saklanması\n2.4. Beyaz Fond ile Yapılan Soslar – 2.4.1. Veloute Sosun Kullanıldığı Yerler\n2.4. Beyaz Fond ile Yapılan Soslar – 2.4.2. Veloute Sosun Türevleri / 2.4.3. Veloute Sosun Saklanması\n2.5. KAHVERENGi FOND İLE YAPILAN SOSLAR – 2.5.1. Demi Glace Sosun Kullanıldığı Yerler\n2.5. KAHVERENGi FOND İLE YAPILAN SOSLAR – 2.5.2. Demi Glace Sosun Türevleri / 2.5.3. Demi Glace Sosun Saklanması\n2.6. Tereyağı ile Yapılan Soslar – 2.6.1. Hollandaise Sosun Kullanıldığı Yerler\n2.6. Tereyağı ile Yapılan Soslar – 2.6.2. Hollandaise Sosun Türevleri / 2.6.3. Hollandaise Sosun Saklanması",
           "D": "Reçetesine uygun şekilde sütle yapılan soslar hazırlar.\nSos kavramı ve çeşitleri açıklar.\nSoslar içeriğine göre sınıflar.\nSütten yapılan sos ve türeyenleri, türeyenlerin kullanım yerleri ve yapım aşamaları açıklar.\nReçetesine uygun şekilde domatesle yapılan soslar hazırlar.\nDomatesten yapılan sos ve türeyenleri, türeyenlerin kullanım yerleri ve yapım aşamaları açıklar.\nSıvı yağla yapılan sos ve türeyenleri, türeyenlerin kullanım yerleri ve yapım aşamaları açıklar.\nReçetesine uygun şekilde beyaz fond ile yapılan soslar hazırlar.\nSıvı yağla yapılan sos ve türeyenleri, türeyenlerin kullanım yerleri ve yapım aşamaları açıklar.\nReçetesine uygun şekilde kahverengi fond ile yapılan soslar hazırlar.\nKahverengi fondla yapılan sos ve türeyenleri, türeyenlerin kullanım yerleri ve yapım aşamaları açıklar.\nReçetesine uygun şekilde tereyağı ile yapılan soslar hazırlar.",
-          "weights": "2,3,3,3,3,3,3,3,3,3,3,3"
+          "weights": "15,15,15,15,15,15,15,15,15,15,30,30"
         },
         {
           "theme": "Patates Garnitürleri",
           "hours": "28",
           "E": "3.1. Yağda Kızartılarak Hazırlanan Garnitürler – 3.1.1. Bol Yağda Kızaran Patates Garnitürlerini Hazırlama İlkeleri\n3.1. Yağda Kızartılarak Hazırlanan Garnitürler – 3.1.2. Bir Kere Kızaran Patates Garnitürleri / 3.1.3. İki Kere Kızaran Patates Garnitürleri\n3.1. Yağda Kızartılarak Hazırlanan Garnitürler – 3.1.4. Ön Kızartması Yapılmış Patateslerin Bekletilme İlkeleri / 3.2. Haşlanarak Hazırlanan Garnitürler – 3.2.1. Haşlanarak Hazırlanan Patates Garnitürlerinin Özellikleri\n3.2. Haşlanarak Hazırlanan Garnitürler – 3.2.2. Haşlanarak Hazırlanan Patates Garnitürlerinin Çeşitleri / 3.2.3. Haşlanarak Hazırlanan Patates Garnitürlerinin Pişirilmesi\n3.3. Sote Edilerek Hazırlanan Garnitürler – 3.3.1. Sote Edilerek Hazırlanan Patates Garnitürlerinin Özellikleri\n3.3. Sote Edilerek Hazırlanan Garnitürler – 3.3.2. Sote Edilerek Hazırlanan Patates Garnitürlerinin Çeşitleri / 3.3.3. Sote Edilerek Hazırlanan Patates Garnitürlerinin Pişirilmesi\n3.4. Püre Hâline Getirilerek Hazırlanan Garnitürler – 3.4.1. Püre Hâline Getirilerek Hazırlanan Patates Garnitürlerinin Özellikleri / 3.4.2. Püre Hâline Getirilerek Hazırlanan Patates Garnitürlerinin Çeşitleri\n3.4. Püre Hâline Getirilerek Hazırlanan Garnitürler – 3.4.3. Püre Hâline Getirilerek Hazırlanan Patates Garnitürlerinin Pişirilmesi / 3.5. Kroket Hâline Getirilerek Hazırlanan Garnitürler – 3.5.1. Kroket Hazırlama İlkeleri\n3.5. Kroket Hâline Getirilerek Hazırlanan Garnitürler – 3.5.2. Kroket Çeşitleri\n3.5. Kroket Hâline Getirilerek Hazırlanan Garnitürler – 3.5.3. Kroketin Kullanıldığı Yerler / 3.6. Fırında Hazırlanan Garnitürler – 3.6.1. Fırında Hazırlanan Patates Garnitürlerinin Pişirme İlkeleri\n3.6. Fırında Hazırlanan Garnitürler – 3.6.2. Fırında Hazırlanan Patates Garnitürlerinin Çeşitleri / 3.6.3. Fırında Hazırlanan Patates Garnitürlerinin Kullanıldığı Yerler\n3.7. Şekillendirildikten Sonra İşlem Görerek Hazırlanan Garnitürler – 3.7.1. Şekillendirildikten Sonra İşlem Gören Patates Garnitürleri Hazırlama Tekniği / 3.7.2. Şekillendirildikten Sonra İşlem Gören Patates Garnitürleri Çeşitleri",
           "D": "Reçetesine uygun şekilde istenilen kıvam, renk, lezzet ve görünümde patates garnitürlerini bol yağda kızartarak (frit) hazırlar.\nReçetesine uygun şekilde istenilen kıvam, renk, lezzet ve görünümde patates garnitürlerini bol yağda kızartarak (frit) hazırlar.\nReçetesine uygun şekilde istenilen kıvam, renk, lezzet ve görünümde patates garnitürlerini bol yağda kızartarak (frit) hazırlar.\nReçetesine uygun şekilde istenilen kıvam, renk, lezzet ve görünümde patates garnitürlerini bol yağda kızartarak (frit) hazırlar.\nBol yağda kızaran patates garnitürlerini hazırlama ilkelerini açıklar.\nBol yağda kızaran patates garnitürlerini hazırlama ilkelerini açıklar.\nBol yağda kızaran patates garnitürlerini hazırlama ilkelerini açıklar.\nBol yağda kızaran patates garnitürlerini hazırlama ilkelerini açıklar.\nBir kere kızaran patates garnitürlerini açıklar.\nBir kere kızaran patates garnitürlerini açıklar.\nBir kere kızaran patates garnitürlerini açıklar.\nBir kere kızaran patates garnitürlerini açıklar.",
-          "weights": "2,1,3,3,3,3,3,3,3,3,3,3"
+          "weights": "5,5,30,30,15,15,15,15,15,15,30,30"
         },
         {
           "theme": "Etlerin Hazırlanması",
           "hours": "20",
           "E": "4.1. Gövde Etleri – 4.1.1. Etlerin Sınıflandırılması\n4.1. Gövde Etleri – 4.1.2. Et Satın Alınırken Dikkat Edilmesi Gerekenler\n4.1. Gövde Etleri – 4.1.3. Et İşlemede Kullanılan Araçlar\n4.1. Gövde Etleri – 4.1.4. Gövde Etlerinin Kullanım Amacına Göre Sınıflandırılması\n4.1. Gövde Etleri – 4.1.5. Et Saklama Yöntemleri\n4.1. Gövde Etleri – 4.1.6. Etlere Uygulanan (Terbiye) Marinat Yöntemleri\n4.4. Kümes Hayvanları – 4.4.1. Kümes Hayvanlarının Parçalanması\n4.4. Kümes Hayvanları – 4.4.2. Kümes Hayvanlarının Bağlanması",
           "D": "Kullanım amacına ve pişirme usulüne göre gövde etlerini kullanıma hazırlar.\nEtleri sınıflandırır.\nEtin kalitesine etki eden etmenleri sıralar.\nEtlerle ilgili terimleri açıklar.\nKullanım amacına göre etleri listeler.\nEtten hazırlanan ürünleri listeler.\nSığır ve dana etinin özellikleri açıklar\nKullanım amacına ve pişirme usulüne göre koyun ve kuzu eti parçalarını kullanıma hazırlar.",
-          "weights": "2,2,3,1,5,10,2,2"
+          "weights": "20,15,15,10,50,100,20,50"
         },
         {
           "theme": "Et Pişirme",
           "hours": "36",
           "E": "5.1. Haşlanarak Pişirilen Etler\n5.2. Kavrularak Sos İçinde Pişirilen Etler\n5.3. Buharda ve Kendi Suyunda Pişirilen Etler\n5.4. Bol Yağda Pişirilen Etler\n5.5. Az Yağda Uzun Süre Pişirilen Etler\n5.6. Sote Edilerek Pişirilen Etler\n5.7. Graten Edilerek Pişirilen Etler\n5.8. Fırında Çevrilerek Pişirilen Etler\n5.9. Izgarada Pişirilen Etler",
           "D": "Reçetesine uygun şekilde istenilen kıvam, renk, lezzet ve görünümde haşlama yöntemi ile eti pişirir.\nEtlerin uluslararası haşlama usullerini açıklar.\nEtlerin basınçlı tencerede haşlanmasında dikkat edilecek noktaları açıklar.\nPoché pişirme yöntemini ve pişirmeye uygun etleri açıklar.\nReçetesine uygun şekilde istenilen kıvam, renk, lezzet ve görünümde kavurarak sos içinde eti pişirir.\nPişirmede dikkat edilecek noktaları açıklar.\nReçetesine uygun şekilde istenilen kıvam, renk, lezzet ve görünümde buharda ve kendi suyunda eti pişirir\nBuharda ve kendi suyunda (etüvé) pişirme tekniklerinde kullanılan araçları sıralar.\nBuharda ve kendi suyunda (etüvé) pişirme tekniklerinde dikkat edilecek noktaları açıklar.",
-          "weights": "7,4,6,4,4,4,4,4,4"
+          "weights": "70,40,60,40,40,40,40,40,40"
         },
         {
           "theme": "Balıklar ve Su Ürünleri",
           "hours": "16",
           "E": "6.1. Balıkları Pişirmeye Hazırlık – 6.1.1. Balıkların Menüdeki Yeri ve Önemi\n6.1. Balıkları Pişirmeye Hazırlık – 6.1.2. Balıkların Sınıflandırılması\n6.1. Balıkları Pişirmeye Hazırlık – 6.1.3. Balık Satın Alınırken Dikkat Edilecek Noktalar / 6.1.4. Balıkların Temizlenmesi ve Porsiyonlanması\n6.1. Balıkları Pişirmeye Hazırlık – 6.1.5. Balıkların Saklanması\n6.1. Balıkları Pişirmeye Hazırlık – 6.1.6. İşlenmiş Balıklar ve Kullanım Alanları / 6.1.7. Havyar Çeşitleri ve Kullanım Alanları\n6.2. Balık Pişirme – 6.2.1. Balık Pişirilirken Dikkat Edilecek Noktalar\n6.2. Balık Pişirme – 6.2.2. Balıkların Marinasyonu\n6.2. Balık Pişirme – 6.2.3. Balıkların Yanında Servis Yapılan Garnitür ve Soslar / 6.2.4. Balık Pişirme Teknikleri\n6.3. Kabuklu ve Kabuksuz Su Ürünlerini Pişirmeye Hazırlık – 6.3.1. Su Ürünlerinin Mutfakta ve Menülerdeki Yeri, Önemi\n6.3. Kabuklu ve Kabuksuz Su Ürünlerini Pişirmeye Hazırlık – 6.3.2. Su Ürünlerinin Sınıflandırılması / 6.3.3. Su Ürünleri Satın Alınırken Dikkat Edilecek Noktalar\n6.3. Kabuklu ve Kabuksuz Su Ürünlerini Pişirmeye Hazırlık – 6.3.4. Su Ürünlerinin Temizlenmesi ve Ayıklanması\n6.3. Kabuklu ve Kabuksuz Su Ürünlerini Pişirmeye Hazırlık – 6.3.5. Su Ürünlerinin Saklanması / 6.4. Kabuklu ve Kabuksuz Su Ürünlerini Pişirme – 6.4.1. Kabuklu ve Kabuksuz Su Ürünlerini Pişirme Teknikleri",
           "D": "Reçeteye göre balıkları pişirmeye hazırlar.\nBalıkların özellikleri, çeşitleri ve sınıflandırılmasını listeler.\nBalıkların porsiyonlanması açıklar.\nİşlenmiş balıkların saklanması ve kullanımını açıklar.\nReçetesine uygun şekilde balıkları pişirir\nBalıkları pişirme tekniklerini açıklar.\nUygun pişirme teknikleri ile balıkları pişirir.\nKabuklu-kabuksuz su ürünlerinin özellikleri, çeşitlerini sıralar.\nSu ürünlerinin temizlenmesi ve ayıklanmasını açıklar.\nHazır işlenmiş (fresh/dondurulmuş) su ürünlerinin saklanması ve kullanılmasını açıklar.\nKabuklu kabuksuz su ürünlerini pişirmek için ayıklar.\nKabuklu-kabuksuz su ürünlerini pişirmede dikkat edilecek noktalar sıralar.",
-          "weights": "1,1,6,6,4,4,1,13,13,1,3,3"
+          "weights": "10,10,60,20,20,5,5,130,5,5,30,80"
         },
         {
           "theme": "Salata ve Salata Sosları",
@@ -608,28 +608,28 @@
           "hours": "12",
           "E": "8.3. Türk Mutfağına Özgü Pilavlar – 8.3.1. Sebzeli Pilavlar\n8.3. Türk Mutfağına Özgü Pilavlar – 8.3.2. Etli Pilavlar\n8.3. Türk Mutfağına Özgü Pilavlar – 8.3.3. Kuru Baklagil Kullanılan Pilavlar\n8.3. Türk Mutfağına Özgü Pilavlar – 8.3.4. Hamur ve Yufkalı Pilavlar",
           "D": "Pilav ile ilgili ön hazırlıkları yaparak tekniğine uygun pilavlar hazırlar.\nPilav pişirmede kullanılan araçlar ve gereçleri listeler ve pilav pişirmede dikkat edilecek noktaları açıklar.\nReçetesine uygun uluslararası mutfaklara özgü pilavlar hazırlar.\nReçetesine uygun Türk mutfağına özgü pilavlar hazırlar.",
-          "weights": "4,2,2,2"
+          "weights": "40,20,20,20"
         },
         {
           "theme": "Makarna ve Makarna Sosları",
           "hours": "8",
           "E": "9.2. Uluslararası Mutfaklara Özgü Makarna Çeşitleri – 9.2.1. Makarna Hamurunun Hazırlanması\n9.2. Uluslararası Mutfaklara Özgü Makarna Çeşitleri – 9.2.2. Makarna Şekilleri\n9.2. Uluslararası Mutfaklara Özgü Makarna Çeşitleri – 9.2.3. Makarnanın Pişirilmesi",
           "D": "Reçetesine uygun şekilde makarna sosları hazırlar.\nMakarna soslarını sıralar.\nUluslararası makarna çeşitlerinin hamurunu hazırlar.",
-          "weights": "1,2,2"
+          "weights": "10,20,70"
         },
         {
           "theme": "Tatlı Yapım Teknikleri",
           "hours": "24",
           "E": "10.1. Sütlü Tatlılar – 10.1.1. Türk Mutfağına Özgü Sütlü Tatlılar\n10.1. Sütlü Tatlılar – 10.1.2. Uluslararası Sütlü Tatlılar\n10.2. Meyve Tatlıları – 10.2.1. Türk Mutfağına Özgü Meyve Tatlıları\n10.2. Meyve Tatlıları – 10.2.2. Uluslararası Meyve Tatlıları\n10.3. Hamur Tatlıları – 10.3.1. Mayalı Hamur Tatlıları\n10.3. Hamur Tatlıları – 10.3.2. Pişirilerek Hazırlanan Hamur Tatlıları\n10.3. Hamur Tatlıları – 10.3.3. Çırpılarak Hazırlanan Hamur Tatlıları\n10.3. Hamur Tatlıları – 10.3.4. Bisküvi Hamurundan Hazırlanan Tatlılar",
           "D": "Tekniğine uygun sütlü tatlıları hazırlar.\nTürk mutfağına özgü sütlü tatlılar hazırlar.\nUluslararası sütlü tatlıları hazırlar.\nTekniğine uygun meyve tatlıları hazırlar.\nUluslararası meyve tatlılarını hazırlar.\nTürk mutfağına özgü meyve tatlıları hazırlar.\nTekniğine uygun hamur tatlılarını hazırlar.\nMayalı hamurlardan tatlılar hazırlar.",
-          "weights": "5,4,7,2,3,3,3,3"
+          "weights": "50,40,70,20,30,30,30,200"
         },
         {
           "theme": "Yeni Yemek Reçeteleri",
           "hours": "12",
           "E": "11.2. Yeni Yapılan Yemek Tadımı – 11.2.1. Panelist Seçimi\n11.2. Yeni Yapılan Yemek Tadımı – 11.2.2. Test Ortamının Hazırlanması\n11.2. Yeni Yapılan Yemek Tadımı – 11.2.3. Tadımı Yapılacak Ürünlerin Hazırlanması\n11.2. Yeni Yapılan Yemek Tadımı – 11.2.4. Reçetelerin Test Edilmesi",
           "D": "Mesleği ile ilgili doküman ve bilgi birikimini kullanarak yeni yemek reçeteleri tasarlar.\nYeni yemek reçetesi tasarlamak için araştırılması gereken dokümanları listeler.\nYemeğin değerlendirilmesinde yer alacak kişiler ve özelliklerini açıklar.\nYeni tasarlanan yemeği fotoğraflamanın önemini açıklar.",
-          "weights": "2,2,1,1"
+          "weights": "3,3,3,60"
         }
       ],
       "hash": "c0949ae5a887a549f695383aa75a5f9a61294e4c951c48a8b5b77c95351d3247",
@@ -1348,21 +1348,21 @@
           "hours": "58",
           "E": "1.5. Et Çorbaları – 2.1.1. Musakkalar\n1.5. Et Çorbaları – 2.1.2. Oturtmalar\n1.5. Et Çorbaları – 2.1.3. Bastılar\n1.5. Et Çorbaları – 2.1.4. Mücverler\n1.5. Et Çorbaları – 2.1.5. Silkmeler\n1.5. Et Çorbaları – 2.1.6. Tavalar\n1.5. Et Çorbaları – 2.1.7. Kavurmalar\n1.5. Et Çorbaları – 2.1.8. Güveçler\n1.5. Et Çorbaları – 2.2.2. Pilakiler",
           "D": "Reçetesine uygun Türk mutfağına özgü sebze çorbaları hazırlar.\nTürk mutfağında çorbanın yeri ve önemi açıklatılır.\nTürk mutfağına özgü çorbalar sınıflandırılır.\nTürk mutfağına özgü sebze çorbaları aşamalarına göre hazırlatılır.\nReçetesine uygun Türk mutfağına özgü tahıl ve tahıl ürünlerinden çorbalar hazırlar.\nTürk mutfağına özgü tahıl ve tahıl ürünleri çorbaları aşamalarına göre hazırlatılır.\nReçetesine uygun Türk mutfağına özgü sütlü ve yoğurtlu çorbalar hazırlar.\nTürk mutfağına özgü sütlü ve yoğurtlu çorbaları aşamalarına göre hazırlatılır.\nReçetesine uygun Türk mutfağına özgü",
-          "weights": "1,1,1,1,1,1,1,13,13"
+          "weights": "10,3,3,3,3,3,3,130,200"
         },
         {
           "theme": "Türk Mutfağına Özgü Sebze Yemekleri",
           "hours": "24",
           "E": "4.1. Zeytinyağlı Dolma ve Sarmalar – 4.1.1. Zeytinyağlı Dolma ve Sarma İçi\n4.1. Zeytinyağlı Dolma ve Sarmalar – 4.1.2. Zeytinyağlı Dolma ve Sarmalarda Kullanılan Sebze ve Meyveler\n4.2. Etli Dolma ve Sarmalar – 4.2.1. Etli Dolma ve Sarma İçi\n4.2. Etli Dolma ve Sarmalar – 4.2.2. Etli Dolma ve Sarmalarda Kullanılan Sebze ve Meyveler\n4.3. Et Dolma ve Sarmaları – 4.3.1. Et Dolma ve Et Sarma İçi\n4.3. Et Dolma ve Sarmaları – 4.3.2. Et Dolma ve Sarmalarında Kullanılan Etler\n4.4. Kümes Hayvanlarıyla Hazırlanan Dolma ve Sarmalar – 4.4.1. Kümes Hayvanlarında Kullanılan Dolma ve Sarma İçi\n4.4. Kümes Hayvanlarıyla Hazırlanan Dolma ve Sarmalar – 4.4.2. Kümes Hayvanlarının Dolma ve Sarma Olarak Hazırlanması",
           "D": "Reçetesine uygun Türk mutfağına özgü sıcak sebze yemeklerini pişirir.\nTürk mutfağına özgü sıcak sebze yemeklerinin yeri ve önemini açıklattırır.\nTürk mutfağına özgü sıcak sebze yemeklerini sıralattırır.\nTürk mutfağına özgü sıcak sebze yemeklerini hazırlatılır.\nReçetesine uygun Türk mutfağına özgü soğuk sebze yemeklerini pişirir.\nTürk mutfağına özgü soğuk sebze yemeklerinin yeri ve önemini açıklattırır.\nTürk mutfağına özgü soğuk sebze yemeklerini sıralattırır.\nTürk mutfağına özgü soğuk sebze yemeklerini hazırlatılır.",
-          "weights": "1,6,6,6,6,4,4,4"
+          "weights": "10,60,30,30,20,20,20,20"
         },
         {
           "theme": "Türk Mutfağına Özgü Kuru Baklagil Yemekleri",
           "hours": "24",
           "E": "5.1. Erişte ve Mantı Hamuru Hazırlama – 5.1.1. Erişte Hamuru Hazırlama\n5.1. Erişte ve Mantı Hamuru Hazırlama – 5.1.2. Mantı Hamuru Hazırlama\n6.1. Kebaplar – 6.1.1. Izgara Kebapları\n6.1. Kebaplar – 6.1.2. Fırın Kebapları\n6.1. Kebaplar – 6.1.3. Tencere Kebapları\n6.2. Köfteler – 6.2.1. Kuru Köfteler\n6.2. Köfteler – 6.2.2. Sulu Köfteler",
           "D": "Reçetesine uygun Türk mutfağına özgü sıcak kuru baklagil yemeklerini pişirir.\nReçetesine uygun Türk mutfağına özgü sıcak kuru baklagil yemeklerini pişirir.\nPişirmeye başlamandan önce kuru baklagillerin ön hazırlıklarını yaptırır.\nTürk mutfağına özgü sıcak kuru baklagil yemeklerini hazırlatılır.\nTürk mutfağına özgü sıcak kuru baklagil yemeklerini hazırlatılır.\nReçetesine uygun Türk mutfağına özgü soğuk kuru baklagil yemeklerini pişirir.\nTürk mutfağına özgü soğuk kuru baklagil yemeklerini hazırlatılır.",
-          "weights": "2,15,4,3,3,3,3"
+          "weights": "20,150,40,30,30,30,80"
         },
         {
           "theme": "Türk Mutfağına Özgü Dolma ve Sarmalar",
@@ -1393,7 +1393,7 @@
           "hours": "82",
           "E": "8.1. Kıyılarak Yapılan Hamurlardan Ürünler Hazırlama – 8.1.1. Kıyılarak Yapılan Hamurların Hazırlanmasında Dikkat Edilecek Noktalar\n8.1. Kıyılarak Yapılan Hamurlardan Ürünler Hazırlama – 8.1.2. Hazırlanan Ürünlerde Aranan Özellikler ve Ürünü Süsleme / 8.2. Mayalı Hamurlardan Ürünler Hazırlama – 8.2.1. Mayanın Hamurdaki Etkileri ve Mayalandırma Yöntemleri\n8.2. Mayalı Hamurlardan Ürünler Hazırlama – 8.2.2. Mayalandırmaya Etki Eden Etmenler / 8.2.3. Mayalı Hamurun Özellikleri ve Kalitesine Etki Eden Etmenler\n8.2. Mayalı Hamurlardan Ürünler Hazırlama – 8.2.4. Mayalı Hamur Hazırlama / 8.2.5. Mayalı Hamuru Pişirme\n8.3. Ekmek Çeşitleri – 8.3.1. Ekmeğin Tanımı ve Tarihçesi / 8.3.2. Türk Gıda Kodeksi Ekmek ve Ekmek Çeşitleri Tebliği\n8.3. Ekmek Çeşitleri – 8.3.3. Ekmek Hazırlama / 8.4. Özleştirilerek Yapılan Hamurlardan Ürünler Hazırlama – 8.4.1. Özleştirilerek Yapılan Hamur Çeşitleri ve Özellikleri\n8.4. Özleştirilerek Yapılan Hamurlardan Ürünler Hazırlama – 8.4.2. Özleştirilerek Yapılan Hamurların Hazırlanmasında Dikkat Edilecek Noktalar / 8.4.3. Özleştirilerek Yapılan Hamuru Hazırlama\n8.5. Çırpılarak Yapılan Hamurlarla Ürünler Hazırlama – 8.5.1. Çırpılarak Yapılan Hamur Ürünleri Çeşitleri / 8.5.2. Çırpılarak Yapılan Hamuru Hazırlama\n8.5. Çırpılarak Yapılan Hamurlarla Ürünler Hazırlama – 8.5.3. Çırpılarak Yapılan Hamurların Hazırlanmasında Dikkat Edilecek Noktalar / 8.5.4. Çırpılarak Yapılan Hamurların Pişirilmesinde Dikkat Edilecek Noktalar\n8.6. Pişirilerek Yapılan Hamurlarla Ürünler Hazırlama – 8.6.1. Pataşu Hamuru Hazırlama / 8.6.2. Pataşu Hamurunu Pişirme\n8.6. Pişirilerek Yapılan Hamurlarla Ürünler Hazırlama – 8.6.3. Krema ve Sos Hazırlama / 8.7. Yağlı Hamurlarla Ürünler Hazırlama – 8.7.1. Yağlı Hamur Hazırlama\n8.7. Yağlı Hamurlarla Ürünler Hazırlama – 8.7.2. İç Harcı Hazırlama ve Hamura Şekil Verme / 8.7.3. Yağlı Hamurlarla Hazırlanan Ürünleri Pişirme",
           "D": "Reçeteye göre kıyılarak yapılan hamurlardan ürünler (bisküvi, kurabiye, tulip, tulie, tart ve kiş) hazırlar.\nReçeteye göre kıyılarak yapılan hamurlardan ürünler (bisküvi, kurabiye, tulip, tulie, tart ve kiş) hazırlar.\nKıyılarak yapılan hamurlardan hazırlanan ürünlerin (bisküvi, kurabiye, tulip, tulie, tart ve kiş) tanımını yapar.\nKıyılarak yapılan hamurların hazırlanmasında dikkat edilecek noktaları açıklatırır.\nKıyılarak yapılan hamurlardan hazırlanan ürününlerde aranan özellikleri açıklatırır.\nPişen üründe aranan özellikler ve ürünü süsleme açıklatılır.\nKıyılarak yapılan hamurlardan ürünler (bisküvi, kurabiye, tulip, tulie, tart ve kiş) hazırlatılır.\nReçeteye göre mayalı hamurlardan ürünler hazırlar.\nMaya tanımlatılır, mayanın hamurdaki etkileri ve mayalandırma yöntemleri açıklatılır.\nMayalandırmaya etki eden etmenler, mayalı hamurun özellikleri ve mayalı hamurun kalitesine etki eden etmenler açıklatılır.\nMayalı hamur hazırlatılır.\nMayalı hamurun pişirilmesinde dikkat edilecek noktalar açıklatılır.",
-          "weights": "1,19,1,14,1,8,14,1,24,1,16,16"
+          "weights": "10,190,10,140,10,80,140,10,200,10,160,120"
         },
         {
           "theme": "Açık Büfe",

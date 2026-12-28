@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 4,
+  "version": 5,
   "area": "Hasta ve Yaşlı Hizmetleri",
   "courses": [
     {
@@ -17,7 +17,7 @@
           "skills": "SDB2.2",
           "values": "D3.4",
           "literacy": "OB1, OB2, OB4",
-          "weights": "2,14,6,6"
+          "weights": "20,140,60,60"
         },
         {
           "theme": "Hareket Sistemi",
@@ -28,7 +28,7 @@
           "skills": "SDB2.2",
           "values": "D3.3, D3.4",
           "literacy": "OB2, OB4",
-          "weights": "12,5,9,9"
+          "weights": "120,50,90,200"
         },
         {
           "theme": "Sinir Sistemi",
@@ -39,7 +39,7 @@
           "skills": "SDB2.2",
           "values": "D3.4",
           "literacy": "OB1, OB2, OB4",
-          "weights": "4,9,7,7"
+          "weights": "40,90,70,80"
         },
         {
           "theme": "Endokrin Sistem",
@@ -50,7 +50,7 @@
           "skills": "SDB2.2",
           "values": "D3.3, D3.4",
           "literacy": "OB1, OB4",
-          "weights": "5,3,3,3"
+          "weights": "50,30,30,110"
         },
         {
           "theme": "Dolaşım Sistemi",
@@ -61,7 +61,7 @@
           "skills": "SDB2.2",
           "values": "D3.4",
           "literacy": "OB2, OB4",
-          "weights": "4,10,9,9"
+          "weights": "40,100,90,150"
         },
         {
           "theme": "Solunum Sistemi",
@@ -72,7 +72,7 @@
           "skills": "SDB2.2",
           "values": "D3.4",
           "literacy": "OB2, OB4",
-          "weights": "4,3,6,6"
+          "weights": "40,30,60,70"
         },
         {
           "theme": "Sindirim Sistemi",
@@ -83,7 +83,7 @@
           "skills": "SDB2.2",
           "values": "D3.3, D3.4, D16.3",
           "literacy": "OB1, OB2, OB4",
-          "weights": "18,2,3,3"
+          "weights": "180,20,30,80"
         },
         {
           "theme": "Üriner Sistem",
@@ -94,7 +94,7 @@
           "skills": "SDB2.2",
           "values": "D3.4",
           "literacy": "OB1, OB4",
-          "weights": "6,1,1,1"
+          "weights": "60,10,10,80"
         },
         {
           "theme": "Üreme Sistemi",
@@ -105,7 +105,7 @@
           "skills": "SDB2.2",
           "values": "D16.1",
           "literacy": "OB2, OB4",
-          "weights": "3,2,7,7"
+          "weights": "30,20,70,80"
         },
         {
           "theme": "Duyu Organları",
@@ -116,7 +116,7 @@
           "skills": "SDB2.2",
           "values": "D3.4, D16.3",
           "literacy": "OB2, OB4",
-          "weights": "8,7,2,2"
+          "weights": "80,70,20,10"
         }
       ],
       "hash": "c8a3e22a38704f10f637e2694a9e06255a6a5de4fb4691cec3e8de8bdd33178c",
@@ -142,7 +142,7 @@
           "skills": "SDB1.1, SDB1.2",
           "values": "D3.2, D3.4",
           "literacy": "OB1, OB2",
-          "weights": "3,4,10,1,1,7,1,3,1,2,6,2,1,1,5,2,2"
+          "weights": "30,40,100,10,35,35,10,30,10,20,60,20,10,10,50,20,20"
         },
         {
           "theme": "Sterilizasyon",
@@ -153,7 +153,7 @@
           "skills": "SDB2.2",
           "values": "D3.2, D3.4, D13.4, D18.1",
           "literacy": "OB1",
-          "weights": "4,3,2,7,3,5,4,9,9,9"
+          "weights": "40,30,20,70,30,50,40,90,20,20"
         },
         {
           "theme": "Dezenfeksiyon",
@@ -164,7 +164,7 @@
           "skills": "SDB1.2",
           "values": "D13.4",
           "literacy": "OB1, OB2, OB4",
-          "weights": "2,1,1,3,4,2,1,5,8,1,1"
+          "weights": "20,10,15,15,40,20,10,50,80,10,30"
         },
         {
           "theme": "Atık Yönetimi",
@@ -175,7 +175,7 @@
           "skills": "SDB1.1, SDB2.2",
           "values": "D5.2, D18.2",
           "literacy": "OB1, OB4, OB8",
-          "weights": "1,1,1,1,2,2,1,4,4,1,1,1"
+          "weights": "10,5,5,10,20,20,10,40,5,5,10,40"
         }
       ],
       "hash": "e0c25d357caad9933f5c3ed1bf5ecf8618b6aa1d717827e1003af400af9bddb9",
@@ -201,7 +201,7 @@
           "skills": "SDB1.1, SDB2.1, SDB2.2",
           "values": "D5.1",
           "literacy": "OB1, OB2, OB4, OB6, OB8",
-          "weights": "3,3,2,5,2,1,8,5,5,2,3,3"
+          "weights": "30,30,20,50,20,10,80,50,50,20,30,70"
         },
         {
           "theme": "Etik ve Meslek Etiği",
@@ -212,7 +212,7 @@
           "skills": "SDB1.1, SDB2.1, SDB2.2",
           "values": "D1.3, D5.1, D6.2",
           "literacy": "OB1, OB4",
-          "weights": "1,4,3,2,2,6,6,6"
+          "weights": "10,40,30,20,30,30,20,20"
         },
         {
           "theme": "Mesleki Mevzuat ve Mobbing",
@@ -223,7 +223,7 @@
           "skills": "SDB1.1, SDB2.1, SDB2.2, SDB2.3",
           "values": "D1.1, D1.2, D5.1, D6.2",
           "literacy": "OB1, OB2, OB4, OB6",
-          "weights": "1,5,2,4,4,1,3,3"
+          "weights": "10,50,20,40,5,5,30,40"
         },
         {
           "theme": "Kişiler Arası Etkili İletişim",
@@ -234,7 +234,7 @@
           "skills": "SDB2.1, SDB2.2",
           "values": "D5.1",
           "literacy": "OB1, OB2, OB4",
-          "weights": "1,1,2,3,6,2,4,3,3"
+          "weights": "10,10,20,30,60,20,40,30,60"
         },
         {
           "theme": "Toplumsal İletişim Kuralları",
@@ -245,7 +245,7 @@
           "skills": "SDB2.1, SDB2.2",
           "values": "D5.1, D6.2, D14.1",
           "literacy": "OB1, OB2, OB4",
-          "weights": "1,1,1,1,3,6,2,3,3"
+          "weights": "10,5,5,15,15,60,20,30,40"
         },
         {
           "theme": "Sağlık Hizmetleri Sunumunda Etkili İletişim",
@@ -256,7 +256,7 @@
           "skills": "SDB2.1, SDB2.2, SDB2.3",
           "values": "D5.1, D14.1",
           "literacy": "OB1, OB2, OB4",
-          "weights": "1,2,8,2,4,2,4,1,1,5,1,1"
+          "weights": "10,20,80,20,40,20,40,10,10,50,10,30"
         }
       ],
       "hash": "855c672de4bd485a12c10c878a53eb6b4b71252a86dff77060e6bb9c8be144f8",
@@ -337,7 +337,7 @@
           "hours": "35",
           "E": "3.1. Erişkinlerde Temel Yaşam Desteği – 3.1.1. Temel Yaşam Desteği / 3.1.2. Güvenliğin Sağlanması / 3.1.3. Bilincin Değerlendirilmesi ve 112 Acil Yardım Aranması\n3.1. Erişkinlerde Temel Yaşam Desteği – 3.1.4. Havayolu Açıklığının Sağlanması / 3.1.7. Erişkinlerde Solunum Desteği (Suni Solunum)\n3.1. Erişkinlerde Temel Yaşam Desteği – 3.1.8. Temel Yaşam Desteğini Sonlandırma Ölçütleri / 3.2. ÇOCUKLARDA TEMEL YaŞAM DESTEĞİ – 3.2.4. Çocuklarda Solunumun Değerlendirilmesi\n3.2. ÇOCUKLARDA TEMEL YaŞAM DESTEĞİ – 3.2.5. Çocuklarda Solunumun Sağlanması / 3.3.8. Otomatik Şok Cihazı (OED) Uygulama Prensipleri\n3.2. ÇOCUKLARDA TEMEL YaŞAM DESTEĞİ – 3.3.9. Erişkinlerde Otomatik Şok Cihazı (OED) Uygulama / 4.1. Dış Kanamalarda İlk Yardım – 4.1.2. Kanamanın Değerlendirilmesi\n4.1. Dış Kanamalarda İlk Yardım – 4.1.3. Dış Kanamalarda Kanama Durdurma Yöntemleri / 4.2. İÇ KANAMA ve ŞOKTA İLK YARDIM – 4.2.2. Şokta İlk Yardım\n4.2. İÇ KANAMA ve ŞOKTA İLK YARDIM – 4.2.3. Burun ve Kulak Kanamasında İlk Yardım / 4.3. Yaralanmalarda İlk Yardım – 4.3.3. Göğüs Yaralanmalarında İlk Yardım\n4.3. Yaralanmalarda İlk Yardım – 4.3.4. Karın Yaralanmalarında İlk Yardım / 5.1. KIRIK, ÇIKIK VE BUrKULMALARDA TEMEL UYGULAMALAR – 5.1.2. Kırık Belirtileri ve Kırıkta İlk Yardım\n5.1. KIRIK, ÇIKIK VE BUrKULMALARDA TEMEL UYGULAMALAR – 5.1.3. Çıkık Belirtileri ve Çıkıkta İlk Yardım / 5.1.6. Sargı Yöntemleri\n5.2. BAŞ VE OMURGA KIRIkLARINDA İLK YARDIM UYGULAMALARI – 5.2.1. Baş ve Omurga Kırıklarında İlk Yardım / 5.3. Üst Ekstremite Kırık, Çıkık ve Burkulmalarında İlk Yardım Uygulamaları – 5.3.2. Omuz Çıkığında İlk Yardım Uygulaması\n5.3. Üst Ekstremite Kırık, Çıkık ve Burkulmalarında İlk Yardım Uygulamaları – 5.3.3. Kol Kemiği (Pazı Kemiği) Kırığında İlk Yardım Uygulaması\n5.4. Alt Ekstremite Kırık, Çıkık ve Burkulmalarında İlk Yardım Uygulamaları – 5.4.2. Uyluk Kemiği Kırığında İlk Yardım Uygulamaları / 5.4.5. Ayak ve Ayak Bileği Kırık ve Burkulmalarında İlk Yardım Uygulamaları",
           "D": "Sağlık Bakanlığı Temel Yaşam Desteği Rehberi’ne uygun yetişkinde temel yaşam desteği uygular.\nSağlık Bakanlığı Temel Yaşam Desteği Rehberi’ne uygun yetişkinde temel yaşam desteği uygular.\nSağlık Bakanlığı Temel Yaşam Desteği Rehberi’ne uygun yetişkinde temel yaşam desteği uygular.\nSağlık Bakanlığı Temel Yaşam Desteği Rehberi’ne uygun yetişkinde temel yaşam desteği uygular.\nSağlık Bakanlığı Temel Yaşam Desteği Rehberi’ne uygun yetişkinde temel yaşam desteği uygular.\nSağlık Bakanlığı Temel Yaşam Desteği Rehberi’ne uygun yetişkinde temel yaşam desteği uygular.\nSağlık Bakanlığı Temel Yaşam Desteği Rehberi’ne uygun yetişkinde temel yaşam desteği uygular.\nSağlık Bakanlığı Temel Yaşam Desteği Rehberi’ne uygun yetişkinde temel yaşam desteği uygular.\nSağlık Bakanlığı Temel Yaşam Desteği Rehberi’ne uygun yetişkinde temel yaşam desteği uygular.\nSağlık Bakanlığı Temel Yaşam Desteği Rehberi’ne uygun yetişkinde temel yaşam desteği uygular.\nSağlık Bakanlığı Temel Yaşam Desteği Rehberi’ne uygun yetişkinde temel yaşam desteği uygular.\nSağlık Bakanlığı Temel Yaşam Desteği Rehberi’ne uygun yetişkinde temel yaşam desteği uygular.",
-          "weights": "2,3,6,11,24,17,12,8,16,5,10,10"
+          "weights": "20,30,60,110,200,170,120,80,160,50,100,110"
         },
         {
           "theme": "Kanama Ve Yaralanmalarda İlk Yardım",
@@ -356,14 +356,14 @@
           "hours": "35",
           "E": "6.1. Acil Bakım Gerektiren Hastalıklarda İlk Yardım – 6.1.1. Bilinç Bozuklukları / 6.1.2. Bilinç Bozukluklarında İlk Yardım\n6.1. Acil Bakım Gerektiren Hastalıklarda İlk Yardım – 6.1.3. Ateşli Havalede İlk Yardım / 6.1.4. Epilepside (Sara) İlk Yardım / 6.1.5. İnmede (Felç) İlk Yardım\n6.1. Acil Bakım Gerektiren Hastalıklarda İlk Yardım – 6.1.6. Şeker Hastalığına (Diyabet) Bağlı Acil Durumlar / 6.1.7. Alerji ve Şiddetli Alerjide (Anafilaksi) İlk Yardım\n6.1. Acil Bakım Gerektiren Hastalıklarda İlk Yardım – 6.1.8. Nefes Darlığı İlk Yardım / 6.1.9. Vücut Sıvı Dengesi Bozukluklarında İlk Yardım / 6.1.10. Göğüs Ağrısı ve Çeşitleri (Kalp Spazmı, Kalp Krizi)\n6.1. Acil Bakım Gerektiren Hastalıklarda İlk Yardım – 6.1.11. Kalp Spazmı İle Kalp Krizi Arasındaki Farklılıklar / 6.1.12. Göğüs Ağrısında İlk Yardım\n6.2. Zehirlenmelerde İlk Yardım – 6.2.1. Sindirim Yoluyla Zehirlemeler / 6.2.2. Solunum Yoluyla Zehirlenmeler / 6.2.3. Enjeksiyon Yoluyla Zehirlenmeler\n6.2. Zehirlenmelerde İlk Yardım – 6.2.4. Ciltten Emilim Yoluyla Zehirlenmeler / 6.2.5. Göze Sıçrayan Maddelerle Zehirlenmeler / 6.2.6. Hayvan Isırık ve Sokmalarında İlk Yardım\n6.2. Zehirlenmelerde İlk Yardım – 6.2.7. Arı Sokmasında İlk Yardım / 6.2.8. Akrep Sokmasında İlk Yardım\n6.2. Zehirlenmelerde İlk Yardım – 6.2.9. Deniz Canlıları Sokmasında İlk Yardım / 6.2. Zehirlenmelerde İlk Yardım – 6.2.10. Yılan Isırığında İlk Yardım / 6.3. Sıcak Çarpması, Yanık ve Donmalarda İlk Yardım – 6.3.1. Sıcak Çarpmasında İlk Yardım\n6.3. Sıcak Çarpması, Yanık ve Donmalarda İlk Yardım – 6.3.2. Yanıklarda İlk Yardım / 6.3.3. Donmalarda İlk Yardım\n6.3. Sıcak Çarpması, Yanık ve Donmalarda İlk Yardım – 6.3.4. Hipotermide İlk Yardım\n6.4. Yabancı Cisim Kaçmasında İlk Yardım – 6.4.3. Burun İçine Yabancı Cisim Kaçmasında İlk Yardım / 6.4.4. Yutulan Yabancı Cisimlerde İlk Yardım / 6.4.5. Suda Boğulmalarda İlk Yardım",
           "D": "Sağlık Bakanlığı İlk Yardım Rehberi’ne uygun acil bakım gerektiren hastalıklarda ilk yardım uygular.\nSağlık Bakanlığı İlk Yardım Rehberi’ne uygun acil bakım gerektiren hastalıklarda ilk yardım uygular.\nSağlık Bakanlığı İlk Yardım Rehberi’ne uygun acil bakım gerektiren hastalıklarda ilk yardım uygular.\nSağlık Bakanlığı İlk Yardım Rehberi’ne uygun acil bakım gerektiren hastalıklarda ilk yardım uygular.\nSağlık Bakanlığı İlk Yardım Rehberi’ne uygun acil bakım gerektiren hastalıklarda ilk yardım uygular.\nSağlık Bakanlığı İlk Yardım Rehberi’ne uygun acil bakım gerektiren hastalıklarda ilk yardım uygular.\nSağlık Bakanlığı İlk Yardım Rehberi’ne uygun acil bakım gerektiren hastalıklarda ilk yardım uygular.\nSağlık Bakanlığı İlk Yardım Rehberi’ne uygun acil bakım gerektiren hastalıklarda ilk yardım uygular.\nSağlık Bakanlığı İlk Yardım Rehberi’ne uygun acil bakım gerektiren hastalıklarda ilk yardım uygular.\nSağlık Bakanlığı İlk Yardım Rehberi’ne uygun acil bakım gerektiren hastalıklarda ilk yardım uygular.\nSağlık Bakanlığı İlk Yardım Rehberi’ne uygun acil bakım gerektiren hastalıklarda ilk yardım uygular.\nSağlık Bakanlığı İlk Yardım Rehberi’ne uygun acil bakım gerektiren hastalıklarda ilk yardım uygular.",
-          "weights": "4,6,4,3,3,2,6,1,7,7,1,1"
+          "weights": "40,60,40,30,30,20,60,10,70,70,10,80"
         },
         {
           "theme": "Hasta / Yaralı Taşıma",
           "hours": "28",
           "E": "2.1. Acil Taşıma Teknikleri ile Hasta/yaralı Taşıma – 2.1.1. Hasta/Yaralı Taşınmasında Genel Kurallar\n2.1. Acil Taşıma Teknikleri ile Hasta/yaralı Taşıma – 2.1.2. Sürükleme Yöntemiyle Hasta/Yaralı Taşıma\n2.1. Acil Taşıma Teknikleri ile Hasta/yaralı Taşıma – 2.1.3. Araç İçinden Hasta/Yaralı Çıkarma (Rentek Manevrası)\n2.2. Kısa Mesafede Hızlı Taşıma Teknikleri ile Hasta/yaralı Taşıma – 2.2.1. Bir Kişiyle Hasta/Yaralı Taşıma Yöntemleri\n2.2. Kısa Mesafede Hızlı Taşıma Teknikleri ile Hasta/yaralı Taşıma – 2.2.2. İki Kişiyle Hasta/Yaralı TaşımaYöntemleri\n2.3. Sedye Oluşturarak Hasta/yaralı Taşıma – 2.3.1. Battaniye ile Sedye Oluşturma Yöntemi\n2.3. Sedye Oluşturarak Hasta/yaralı Taşıma – 2.3.2. Sedye Üzerine Hasta/Yaralı Yerleştirme Yöntemleri\n2.3. Sedye Oluşturarak Hasta/yaralı Taşıma – 2.3.2. Sedyeyle Hasta/Yaralı Taşıma Yöntemleri",
           "D": "Sağlık Bakanlığı İlk Yardım Rehberi’ne ve vücut mekaniklerine uygun acil taşıma teknikleri ile hasta/yaralı taşır.\nSağlık Bakanlığı İlk Yardım Rehberi’ne ve vücut mekaniklerine uygun acil taşıma teknikleri ile hasta/yaralı taşır.\nSağlık Bakanlığı İlk Yardım Rehberi’ne ve vücut mekaniklerine uygun acil taşıma teknikleri ile hasta/yaralı taşır.\nSağlık Bakanlığı İlk Yardım Rehberi’ne ve vücut mekaniklerine uygun kısa mesafede hızlı taşıma teknikleri ile hasta/ yaralı taşır.\nSağlık Bakanlığı İlk Yardım Rehberi’ne ve vücut mekaniklerine uygun kısa mesafede hızlı taşıma teknikleri ile hasta/ yaralı taşır.\nSağlık Bakanlığı İlk Yardım Rehberi’ne ve vücut mekaniklerine uygun kısa mesafede hızlı taşıma teknikleri ile hasta/ yaralı taşır.\nSağlık Bakanlığı İlk Yardım Rehberi’ne ve vücut mekaniklerine uygun sedye oluşturarak hasta/yaralı taşır.\nSağlık Bakanlığı İlk Yardım Rehberi’ne ve vücut mekaniklerine uygun sedye oluşturarak hasta/yaralı taşır.",
-          "weights": "1,5,3,5,4,4,10,10"
+          "weights": "10,50,30,50,40,50,50,30"
         },
         {
           "theme": "Hasta/Yaşlının Beslenmesi",
@@ -397,7 +397,7 @@
           "hours": "16",
           "E": "2.1.1. Bireye Yönelik Koruyucu Önlemlerin Önemi ____________\n2.1.2. Bağışıklama ______________________________________\n2.1.3. Bağışıklama Çeşitleri _______________________________ – 2.1.3.1. Doğal Bağışıklık (Doğuştan Gelen Bağışıklık) _________\n2.1.6. Aşı ile Serum Arasındaki Farklar ______________________\n2.2. Çevreye Yönelik Koruyucu Önlemler _____________127 – 2.2.1. Çevreye Yönelik Koruyucu Önlemlerin Önemi ___________\n2.2. Çevreye Yönelik Koruyucu Önlemler _____________127 – 2.2.2. Enfeksiyon Kontrol Yönetmeliği ______________________",
           "D": "Enfeksiyon Hastalıklarında Koruyucu Önlemler\nEnfeksiyon Hastalıklarında Koruyucu Önlemler\nEnfeksiyon Hastalıklarında Koruyucu Önlemler\nEnfeksiyon Hastalıklarında Koruyucu Önlemler\nEnfeksiyon Hastalıklarında Koruyucu Önlemler\nEnfeksiyon Hastalıklarında Koruyucu Önlemler",
-          "weights": "2,1,4,2,4,4"
+          "weights": "5,5,40,20,40,10"
         },
         {
           "theme": "Enfeksiyon Kontrolü",
@@ -470,28 +470,28 @@
           "hours": "10",
           "E": "3.1. Toplumsal Kurallar – 3.1.1. Görgü Kuralları\n3.1. Toplumsal Kurallar – 3.1.3. Din Kuralları\n3.1. Toplumsal Kurallar – 3.1.4. Ahlak Kuralları\n3.1. Toplumsal Kurallar – 3.1.5. Hukuk Kuralları\n3.1. Toplumsal Kurallar – 3.1.6. İnsan Haklarını Düzenleyen Kurallar ve Farklılıkları\n3.2. Toplumsal Gruplar – 3.2.1. Toplumsal Grupların Özelliklerine Göre Sağlıklı İletişim\n3.2. Toplumsal Gruplar – 3.2.2. Farklı Gruplarda Sağlıklı İletişim\n3.2. Toplumsal Gruplar – 3.2.3. Toplumun Sağlık Kurumları İle İlişkisi",
           "D": "Toplumsal İletişim\nToplumsal İletişim\nToplumsal İletişim\nToplumsal İletişim\nToplumsal İletişim\nToplumsal İletişim\nToplumsal İletişim\nToplumsal İletişim",
-          "weights": "2,2,2,1,1,1,4,4"
+          "weights": "20,3,3,3,10,10,40,40"
         },
         {
           "theme": "Sağlıkta İletişim",
           "hours": "12",
           "E": "4.4.1. Hasta ile İletişim\n4.1.2. Hasta İle Sağlık Personeli İletişimindeki Davranışlar\n4.1.3. Çocuk Hasta İle İletişim Kurma Yolları\n4.1.4. Özel Durumu Olan Hastalarla İletişim Kurma Yolları\n4.1.5. Yaşlı Hasta İle İletişim Kurma Yolları\n4.2. Hasta Yakını ile İletişim – 4.2.1. Özel Durumu Olan Hastaların Yakınları İle İletişim Kurma Yolları / 4.2.2. Yakını Ölen Kişilerle İletişim Kurma Yolları\n4.3. Engelli Bireylerle İletişim – 4.3.1. Görme Yetersizliği Olan Bireyler İle İletişim Kurma Yolları\n4.3. Engelli Bireylerle İletişim – 4.3.2. Konuşma Yetersizliği Olan Bireyler İle İletişim Kurma Yolları\n4.3. Engelli Bireylerle İletişim – 4.3.3. İşitme Yetersizliği Olan Bireyler İle İletişim Kurma Yolları\n4.3. Engelli Bireylerle İletişim – 4.3.4. Zihinsel Yetersizliği Olan Bireyler İle İletişim Kurma Yolları\n4.4. Olağanüstü Durumlarda İletişim – 4.4.1. Afet Durumlarında İletişim Kurma Yolları\n4.4. Olağanüstü Durumlarda İletişim – 4.4.2. Salgın Durumlarında İletişim Kurma Yolları / 4.4.3. Kaza Durumlarında İletişim Kurma Yolları",
           "D": "Sağlıkta İletişim\nSağlıkta İletişim\nSağlıkta İletişim\nSağlıkta İletişim\nSağlıkta İletişim\nSağlıkta İletişim\nSağlıkta İletişim\nSağlıkta İletişim\nSağlıkta İletişim\nSağlıkta İletişim\nSağlıkta İletişim\nSağlıkta İletişim",
-          "weights": "1,1,1,2,3,3,3,1,1,3,2,2"
+          "weights": "10,10,10,20,30,30,5,5,10,30,20,40"
         },
         {
           "theme": "Yaşlı Hizmetleri",
           "hours": "16",
           "E": "5.1. Yaşlıya Hizmet Veren Kurum ve Kuruluşlar – 5.1.1. Yaşlıya Hizmet Veren Kurum ve Kuruluşların Görev, Yetki ve Sorumlulukları\n5.1. Yaşlıya Hizmet Veren Kurum ve Kuruluşlar – 5.1.2. Sosyal Hizmet\n5.1. Yaşlıya Hizmet Veren Kurum ve Kuruluşlar – 5.1.3. Sosyal Hizmet Veren Kurum ve Kuruluşlar – 5.1.3.1. Kamu Kurumuna Bağlı Kuruluşlar\n5.1. Yaşlıya Hizmet Veren Kurum ve Kuruluşlar – 5.1.3. Sosyal Hizmet Veren Kurum ve Kuruluşlar – 5.1.3.2. Yerel Yönetimlere Bağlı Kuruluşlar\n5.1. Yaşlıya Hizmet Veren Kurum ve Kuruluşlar – 5.1.3. Sosyal Hizmet Veren Kurum ve Kuruluşlar – 5.1.3.3. Sosyal Hizmet Faaliyeti Sunan Sivil Toplum Kuruluşları\n5.1. Yaşlıya Hizmet Veren Kurum ve Kuruluşlar – 5.1.3. Sosyal Hizmet Veren Kurum ve Kuruluşlar – 5.1.3.4. Özel Sektöre Bağlı Kuruluşlar\n5.2. İnsan Hakları, Hasta ve Yaşlı Hakları ile İlgili Mevzuat – 5.2.1. Yaşlı Hakları İle İlgili Mevzuat ve Önemi\n5.2. İnsan Hakları, Hasta ve Yaşlı Hakları ile İlgili Mevzuat – 5.2.2. Hasta Hakları İle İlgili Mevzuat\n5.2. İnsan Hakları, Hasta ve Yaşlı Hakları ile İlgili Mevzuat – 5.2.3. Yaşlılarla İlgili Ulusal ve Uluslararası Politika\n5.2. İnsan Hakları, Hasta ve Yaşlı Hakları ile İlgili Mevzuat – 5.2.4. Sağlıkla İlgili Ulusal ve Uluslararası Kuruluşlar",
           "D": "Yaşlı Hizmetleri\nYaşlı Hizmetleri\nYaşlı Hizmetleri\nYaşlı Hizmetleri\nYaşlı Hizmetleri\nYaşlı Hizmetleri\nYaşlı Hizmetleri\nYaşlı Hizmetleri\nYaşlı Hizmetleri\nYaşlı Hizmetleri",
-          "weights": "6,1,1,1,2,4,2,3,2,2"
+          "weights": "60,10,10,10,10,40,20,30,20,50"
         },
         {
           "theme": "Etik Kavramlar Ve Mesleki Değerler",
           "hours": "14",
           "E": "6.1. Etik Kavramları 126 Öğrenme – 6.1.1. Tıp Etiği ve İlkeleri\n6.1. Etik Kavramları 126 Öğrenme – 6.1.2. Etik Kurullar ve İşleyişi\n6.1. Etik Kavramları 126 Öğrenme – 6.1.3. Mesleki Etik ve Mesleki Değerler\n6.1. Etik Kavramları 126 Öğrenme – 6.1.4. Etik Kuralların Sağlık Hizmetine Katkıları / 6.1.5. Etik Sorunlar\n6.1. Etik Kavramları 126 Öğrenme – 6.2.2. İş Birliğinin Mesleğe Katkıları\n6.1. Etik Kavramları 126 Öğrenme – 6.2.3. Ekip Çalışmasının Önemi\n6.1. Etik Kavramları 126 Öğrenme – 6.2.4. Ekip Çalışmasının Özellikleri / 6.2.5. Sağlık Ekibinin Amaçları\n6.1. Etik Kavramları 126 Öğrenme – 6.2.6. Sağlık Ekibi Üyeleri ve Görevleri\n6.3. Mesleğin Sorumluluk ve Yükümlülükleri – 6.3.1. Yaşlı/Hasta Bakım Mesleğinin Tanım ve Kriterleri\n6.3. Mesleğin Sorumluluk ve Yükümlülükleri – 6.3.2. Hasta/Yaşlı Bakım Elemanının Görev ve Sorumlulukları\n6.3. Mesleğin Sorumluluk ve Yükümlülükleri – 6.3.3. Yaşlı/Hasta Bakımı Mesleği İle İlgili Mevzuat / 6.3.4. Yaşlı Bakımında Yasal Sorunlar – 6.3.4.1. Yaşlı İhmali\n6.3. Mesleğin Sorumluluk ve Yükümlülükleri – 6.3.4. Yaşlı Bakımında Yasal Sorunlar – 6.3.4.1. Yaşlı İstismarı\n6.3. Mesleğin Sorumluluk ve Yükümlülükleri – 6.3.5. Yaşlı İhmal ve İstismarında Çözüm Yolları\n6.3. Mesleğin Sorumluluk ve Yükümlülükleri – 6.3.6. Yaşlı Bakım Elemanlarının Genel Mesleki Sorunları / 6.3.7. Yaşlı Bakım Elemanın Karşılaştığı Sorunlara Yönelik Çözümler",
           "D": "Etik Kavramlar Ve Mesleki Değerler\nEtik Kavramlar Ve Mesleki Değerler\nEtik Kavramlar Ve Mesleki Değerler\nEtik Kavramlar Ve Mesleki Değerler\nEtik Kavramlar Ve Mesleki Değerler\nEtik Kavramlar Ve Mesleki Değerler\nEtik Kavramlar Ve Mesleki Değerler\nEtik Kavramlar Ve Mesleki Değerler\nEtik Kavramlar Ve Mesleki Değerler\nEtik Kavramlar Ve Mesleki Değerler\nEtik Kavramlar Ve Mesleki Değerler\nEtik Kavramlar Ve Mesleki Değerler\nEtik Kavramlar Ve Mesleki Değerler\nEtik Kavramlar Ve Mesleki Değerler",
-          "weights": "1,2,1,4,4,1,2,3,1,1,3,1,1,1"
+          "weights": "10,20,10,40,5,5,20,30,10,10,30,10,5,5"
         }
       ],
       "hash": "246aa166ab252e86a968413db1f1395ce973f602aa0613e290bc955c4f300a40",
@@ -513,7 +513,7 @@
           "hours": "14",
           "E": "1.1. AFET – 1.2.1. Oluşuna ve Hızına Göre Afet Çeşitleri\n1.1. AFET – 1.2.2. Afetin Sonuçları\n1.3. Afetin İnsan Hayatına Etkileri – 1.3.1. Fiziksel Etkiler\n1.3. Afetin İnsan Hayatına Etkileri – 1.4.1. Türkiye’de Depremler\n1.3. Afetin İnsan Hayatına Etkileri – 1.4.2. Türkiye’de Heyelan ve Kaya Düşmesi\n1.3. Afetin İnsan Hayatına Etkileri – 1.4.3. Türkiye’de Sel, Su Baskınları\n1.3. Afetin İnsan Hayatına Etkileri – 1.4.4. Türkiye’de Çığ\n1.3. Afetin İnsan Hayatına Etkileri – 1.4.5. Türkiye’de Erozyon\n1.3. Afetin İnsan Hayatına Etkileri – 1.4.6. Türkiye’de Kuraklık\n1.5. Afetle ile Mücadele Evreleri ve Özellikleri – 1.5.1. Zarar Önleme ve Azaltma Evresi\n1.5. Afetle ile Mücadele Evreleri ve Özellikleri – 1.5.2. Hazırlık Evresi\n1.5. Afetle ile Mücadele Evreleri ve Özellikleri – 1.5.3. Müdahale Evresi / 1.5.4. İyileştirme Evresi",
           "D": "Afetlerle mücadelede temel bilgi ve kavramları açıklar.\nAfetlerle mücadelede temel bilgi ve kavramları açıklar.\nAfet çeşitlerini açıklar.\nAfet çeşitlerini açıklar.\nAfetlerin etkilerini sıralar.\nAfetlerin etkilerini sıralar.\nÜlkemizde sık yaşanan afetleri sıralar.\nAfetle mücadele evrelerini açıklar.\nAfetle mücadele evrelerini açıklar.\nÇevremizdeki tehlike ve riskleri genel olarak açıklar.\nÇevremizdeki tehlike ve riskleri genel olarak açıklar.\nBinalarda afete dönüşebilecek yapısal ve yapısal olmayan tehlike ve riskleri açıklar.",
-          "weights": "1,1,3,1,1,1,1,1,1,1,1,1"
+          "weights": "10,10,30,10,10,10,10,10,10,10,10,20"
         },
         {
           "theme": "Afete Dönüşebilecek Tehlike ve Riskler",
@@ -532,7 +532,7 @@
           "hours": "6",
           "E": "4.1. Toplumsal Yardım – 4.1.2. Toplumsal Güç Birliğinin Unsurları ve Sorumlulukları\n4.2. Resmi Kurumlar Dışındaki Afet Gönüllüleri – 4.2.1. Toplum Afet Müdahale Ekipleri (TAME)\n4.2. Resmi Kurumlar Dışındaki Afet Gönüllüleri – 4.2.6. Mahalle Afet Gönüllüsü Olma\n4.2. Resmi Kurumlar Dışındaki Afet Gönüllüleri – 4.2.7. Mahalle Afet Gönüllülerinin Sorumlulukları\n4.3. Afetlerde Resmi Kurumlarla Birlikte Çalışılankuruluşlar – 4.3.1. Türk Kızılay Derneği\n4.4. Afetlerde Kriz Yönetimi – 4.4.1. Kriz Masasında Olması Gereken Temsilciler",
           "D": "Afet Hazırlıklarında Toplumsal Güç Birliği\nAfet Hazırlıklarında Toplumsal Güç Birliği\nAfet Hazırlıklarında Toplumsal Güç Birliği\nAfet Hazırlıklarında Toplumsal Güç Birliği\nAfet Hazırlıklarında Toplumsal Güç Birliği\nAfet Hazırlıklarında Toplumsal Güç Birliği",
-          "weights": "2,2,2,1,1,1"
+          "weights": "20,20,5,5,10,10"
         },
         {
           "theme": "Afet Öncesi Alınacak Tedbirler",
@@ -584,21 +584,21 @@
           "hours": "96",
           "E": "1.1. Vücut Sıcaklığını Ölçme – 1.1.1. Vücut Sıcaklığının Oluşumu ve Düzenlenmesi\n1.1. Vücut Sıcaklığını Ölçme – 1.1.2. Vücut Sıcaklığının Sınıflandırılması\n1.1. Vücut Sıcaklığını Ölçme – 1.1.3. Vücut Sıcaklığı Ölçüm Araçları ve Özellikleri\n1.1. Vücut Sıcaklığını Ölçme – 1.1.4. Ölçüm Yapılan Bölgeye Göre Vücut Sıcaklık Referans Değerleri\n1.1. Vücut Sıcaklığını Ölçme – 1.1.6. Vücut Sıcaklığı Ölçümünde Dikkat Edilecek Noktalar",
           "D": "İş sağlığı ve güvenliği tedbirlerini alarak tekniğine uygun tansiyon ölçer.\nKan basıncının, yaşam bulguları açısından önemi açıklanır.\nKan basıncı ölçüm işleminde dikkat edilmesi gereken noktaları sıralanır.\nVücut ısısı ölçüm araçlarının çeşitleri ve özellikleri açıklanır.\nNabız kavramı açıklanır.",
-          "weights": "2,2,1,3,3"
+          "weights": "20,5,5,30,10"
         },
         {
           "theme": "Hasta/ Yaşlının Transferi",
           "hours": "84",
           "E": "2.1. Vücut Mekaniği – 2.1.1. Vücut Mekaniği İlkeleri – 2.1.1.1. Eklemlerin Doğru Kullanılması\n2.1. Vücut Mekaniği – 2.1.1. Vücut Mekaniği İlkeleri – 2.1.1.2. Kasların Doğru Kullanımı\n2.1. Vücut Mekaniği – 2.1.1. Vücut Mekaniği İlkeleri – 2.1.1.3. Harekete Etki Eden Fizik Kurallarının (Denge) Kullanımı\n2.1. Vücut Mekaniği – 2.1.2. Hasta/Yaşlıda Vücut Mekaniğini Koruma İlkeleri\n2.1. Vücut Mekaniği – 2.1.3. Vücut Mekaniğinin Doğru Kullanımı – 2.1.3.1. Vücut Mekaniğine Uygun Ayakta Duruş\n2.1. Vücut Mekaniği – 2.1.3. Vücut Mekaniğinin Doğru Kullanımı – 2.1.3.2. Vücut Mekaniğine Uygun Oturma\n2.1. Vücut Mekaniği – 2.1.3. Vücut Mekaniğinin Doğru Kullanımı – 2.1.3.3. Vücut Mekaniğine Uygun Yürüme\n2.1. Vücut Mekaniği – 2.1.3. Vücut Mekaniğinin Doğru Kullanımı – 2.1.3.4. Vücut Mekaniğine Uygun Yatış Pozisyonu\n2.1. Vücut Mekaniği – 2.1.4. Vücut Mekaniğinin Doğru Kullanılmadığı Durumlarda Görülen Bozukluklar – 2.1.4.1. Ayakta Görülen Bozukluklar\n2.1. Vücut Mekaniği – 2.1.4. Vücut Mekaniğinin Doğru Kullanılmadığı Durumlarda Görülen Bozukluklar – 2.1.4.2. Kaburgada Görülen Bozukluklar\n2.1. Vücut Mekaniği – 2.1.4. Vücut Mekaniğinin Doğru Kullanılmadığı Durumlarda Görülen Bozukluklar – 2.1.4.3. Omurgada Görülen Bozukluklar\n2.1. Vücut Mekaniği – 2.1.5. Hasta/Yaşlıda Fiziksiksel Aktivitenin Önemi",
           "D": "Sağlık personeli denetiminde önerilen sıcak ve soğuk basit uygulamayı yapar.\nYaş (ıslak) ve kuru uygulamaların avantaj ve dezavantajları sıralanır.\nSıcak basit uygulamalar açıklanır.\nKuru sıcak uygulama işleminde kullanılacak malzemeler ve kullanım şekilleri açıklanır.\nSoğuk basit uygulamalar açıklanır.\nKuru soğuk uygulama işleminde kullanılacak malzemeler ve kullanım şekilleri açıklanır.\nOksijen tedavisinin amacı açıklanır.\nOksijen vermede kullanılan malzemeler ve özellikleri açıklanır.\nUygulama esnasında hijyen kurallarına özen gösterilmesi üzerinde durulur.\nEvde bakım hizmetlerinin sınıflandırılması açıklanır.\nEvde bakımın önemi ve faydaları açıklanır.\nTürkiye’de evde sağlık hizmeti veren kuruluşlar açıklanır.",
-          "weights": "2,1,2,4,1,1,1,1,1,1,2,2"
+          "weights": "5,5,20,40,10,5,5,10,10,10,10,10"
         },
         {
           "theme": "Sıcak Soğuk Ve Oksijen Bakım Uygulamaları",
           "hours": "40",
           "E": "3.1. Sıcak ve Soğuk Basit Uygulamalar – 3.1.1. Yaş (Islak) ve Kuru Uygulamalar\n3.1. Sıcak ve Soğuk Basit Uygulamalar – 3.1.2. Sıcak ve Soğuk Uygulama Risk Faktörleri\n3.1. Sıcak ve Soğuk Basit Uygulamalar – 3.1.3. Sıcak Uygulamalar\n3.1. Sıcak ve Soğuk Basit Uygulamalar – 3.1.4. Sıcak Uygulama Yöntemleri – 3.1.4.1. Kuru Sıcak Uygulama Yöntemleri ve Kullanılan Malzemeler\n3.1. Sıcak ve Soğuk Basit Uygulamalar – 3.1.4. Sıcak Uygulama Yöntemleri – 3.1.4.2. Yaş Sıcak Uygulama Yöntemleri ve Kullanılan Malzemeler",
           "D": "Sıcak Soğuk Ve Oksijen Bakım Uygulamaları\nSıcak Soğuk Ve Oksijen Bakım Uygulamaları\nSıcak Soğuk Ve Oksijen Bakım Uygulamaları\nSıcak Soğuk Ve Oksijen Bakım Uygulamaları\nSıcak Soğuk Ve Oksijen Bakım Uygulamaları",
-          "weights": "1,1,2,8,8"
+          "weights": "10,10,10,80,10"
         },
         {
           "theme": "Evde Bakım Hizmetleri",
@@ -611,21 +611,21 @@
           "hours": "32",
           "E": "4.1. Sosyal Rehabilitasyon Etkinlikleri – 4.1.1. Yaşlanma\n4.1. Sosyal Rehabilitasyon Etkinlikleri – 4.1.2. Dünyada ve Türkiyede Yaşlı Nüfus Oranı\n4.1. Sosyal Rehabilitasyon Etkinlikleri – 4.1.4. Rehabilitasyon Ekibi\n4.1. Sosyal Rehabilitasyon Etkinlikleri – 4.1.5. Rehabilitasyon Hizmet Türleri\n4.1. Sosyal Rehabilitasyon Etkinlikleri – 4.1.6. Sosyal Rehabilitasyon – 4.1.6.1. Sosyal Rehabilitasyonun Kapsamı\n4.1. Sosyal Rehabilitasyon Etkinlikleri – 4.1.6. Sosyal Rehabilitasyon – 4.1.6.2. Sosyal Rehabilitasyonun Önemi\n4.1. Sosyal Rehabilitasyon Etkinlikleri – 4.1.7. Yaşlı Bireyin Geriatrik Değerlendirilmesi\n4.1. Sosyal Rehabilitasyon Etkinlikleri – 4.1.9. Türkiye’de Yaşlı Bakım Hizmetleri\n4.1. Sosyal Rehabilitasyon Etkinlikleri – 4.1.10. Yaşlı Bireyin Kurum Psikolojisi\n4.1. Sosyal Rehabilitasyon Etkinlikleri – 4.1.11. Yaşlı Bireyler İçin Sosyal Rehabilitasyon Etkinlikleri\n4.2. Fiziksel Rehabilitasyon Faaliyetleri – 4.2.1. Fiziksel Aktivite ve Egzersiz\n4.2. Fiziksel Rehabilitasyon Faaliyetleri – 4.2.2. Yaşlılıkta Fizyolojik Değişiklikler ve Bunların Sistemlere Etkisi\n4.2. Fiziksel Rehabilitasyon Faaliyetleri – 4.2.3. Fiziksel Egzersiz Türleri\n4.2. Fiziksel Rehabilitasyon Faaliyetleri – 4.2.4. Düzenli Fiziksel Aktivitenin Yaşlıya Etkileri\n4.2. Fiziksel Rehabilitasyon Faaliyetleri – 4.2.5. Sedanter Yaşlıya Yaklaşım\n4.2. Fiziksel Rehabilitasyon Faaliyetleri – 4.2.6. Yaşlılarda Fiziksel Aktiviteyi Artırmak İçin Önerilen Motivasyon Yöntemleri\n4.2. Fiziksel Rehabilitasyon Faaliyetleri – 4.2.7. Fiziksel Egzersiz Programının Temel Özellikleri\n4.2. Fiziksel Rehabilitasyon Faaliyetleri – 4.2.8. Fiziksel Egzersiz Programının Planlanmasındaki Temel Unsurlar\n4.2. Fiziksel Rehabilitasyon Faaliyetleri – 4.2.9. Fiziksel Aktivitenin Şiddeti\n4.2. Fiziksel Rehabilitasyon Faaliyetleri – 4.2.10. Hasta/Yaşlının Egzersiz Programında Dikkat Etmesi Gereken Noktalar\n4.2. Fiziksel Rehabilitasyon Faaliyetleri – 4.2.11. Hasta/Yaşlıda Örnek Egzersiz Uygulamaları",
           "D": "Rehabilitasyon Hizmetleri\nRehabilitasyon Hizmetleri\nRehabilitasyon Hizmetleri\nRehabilitasyon Hizmetleri\nRehabilitasyon Hizmetleri\nRehabilitasyon Hizmetleri\nRehabilitasyon Hizmetleri\nRehabilitasyon Hizmetleri\nRehabilitasyon Hizmetleri\nRehabilitasyon Hizmetleri\nRehabilitasyon Hizmetleri\nRehabilitasyon Hizmetleri\nRehabilitasyon Hizmetleri\nRehabilitasyon Hizmetleri\nRehabilitasyon Hizmetleri\nRehabilitasyon Hizmetleri\nRehabilitasyon Hizmetleri\nRehabilitasyon Hizmetleri\nRehabilitasyon Hizmetleri\nRehabilitasyon Hizmetleri\nRehabilitasyon Hizmetleri",
-          "weights": "2,4,3,1,1,1,4,1,1,4,1,2,3,4,2,1,1,1,2,1,1"
+          "weights": "20,20,30,10,10,20,20,10,10,40,10,20,30,40,20,10,5,5,20,10,30"
         },
         {
           "theme": "Aktivite Ve Uğraş Terapisi",
           "hours": "44",
           "E": "6.1. Fiziksel Aktivite Programları – 6.1.1. El Becerileri Aktiviteleri – 6.1.1.1. El Becerisi Aktivitelerinin Temel Prensipleri\n6.1. Fiziksel Aktivite Programları – 6.1.1. El Becerileri Aktiviteleri – 6.1.1.2. Hasta/Yaşlıya Uygulanabilecek El Becerisi Aktiviteleri\n6.1. Fiziksel Aktivite Programları – 6.1.2. Günlük Yaşam Aktivitelerinin Temel Prensipleri – 6.1.2.1. Günlük Yaşam Aktivitelerinin Değerlendirilmesi\n6.1. Fiziksel Aktivite Programları – 6.1.2. Günlük Yaşam Aktivitelerinin Temel Prensipleri – 6.1.2.2. Günlük Aktivitelerde Kullanılacak Malzemeler\n6.1. Fiziksel Aktivite Programları – 6.1.3. Fiziksel Aktivitelerin Olumlu Etkileri\n6.1. Fiziksel Aktivite Programları – 6.1.4. Biyomekanik Yaklaşımlar\n6.2. Zihinsel Aktivite Programları – 6.2.1. Zihinsel Aktivitelerin Temel Prensipleri\n6.2. Zihinsel Aktivite Programları – 6.2.2. Zihinsel Aktivitelerin Olumlu Etkileri\n6.2. Zihinsel Aktivite Programları – 6.2.3. Bellek İdmanları (Eğitimleri) – 6.2.3.1. Belleğin Sınıflandırılması\n6.2. Zihinsel Aktivite Programları – 6.2.3. Bellek İdmanları (Eğitimleri) – 6.2.3.2. Belleğin Değerlendirilmesi\n6.2. Zihinsel Aktivite Programları – 6.2.3. Bellek İdmanları (Eğitimleri) – 6.2.3.3. Bellek Eğitimleri\n6.2. Zihinsel Aktivite Programları – 6.2.4. Hasta/Yaşlıya Uygulanabilecek Zihinsel Aktiviteler\n6.2. Zihinsel Aktivite Programları – 6.2.5. Zihinsel Aktiviteyi Artırıcı Çeşitli Müdahale Yöntemleri",
           "D": "Aktivite Ve Uğraş Terapisi\nAktivite Ve Uğraş Terapisi\nAktivite Ve Uğraş Terapisi\nAktivite Ve Uğraş Terapisi\nAktivite Ve Uğraş Terapisi\nAktivite Ve Uğraş Terapisi\nAktivite Ve Uğraş Terapisi\nAktivite Ve Uğraş Terapisi\nAktivite Ve Uğraş Terapisi\nAktivite Ve Uğraş Terapisi\nAktivite Ve Uğraş Terapisi\nAktivite Ve Uğraş Terapisi\nAktivite Ve Uğraş Terapisi",
-          "weights": "1,3,3,8,8,3,2,1,1,1,2,7,7"
+          "weights": "10,30,30,80,15,15,20,10,10,10,10,70,10"
         },
         {
           "theme": "Terminal Dönem Ve Sonrası İşlemler",
           "hours": "32",
           "E": "7.1. Terminal Dönemde Bakım Hizmetleri – 7.1.1. Terminal Dönemde Görülen Sorunlar ve Hasta Bakımı – 7.1.1.1. Solunum Sistemi Sorunlarında Hasta Bakımı\n7.1. Terminal Dönemde Bakım Hizmetleri – 7.1.1. Terminal Dönemde Görülen Sorunlar ve Hasta Bakımı – 7.1.1.2. Dolaşım Sistemi Sorunlarında Hasta Bakımı\n7.1. Terminal Dönemde Bakım Hizmetleri – 7.1.1. Terminal Dönemde Görülen Sorunlar ve Hasta Bakımı – 7.1.1.3. Sindirim Sistemi Sorunlarında Hasta Bakımı\n7.1. Terminal Dönemde Bakım Hizmetleri – 7.1.1. Terminal Dönemde Görülen Sorunlar ve Hasta Bakımı – 7.1.1.4. Sinir Sistemi Sorunlarında Hasta Bakımı\n7.1. Terminal Dönemde Bakım Hizmetleri – 7.1.1. Terminal Dönemde Görülen Sorunlar ve Hasta Bakımı – 7.1.1.5. Boşaltım Sistemi Sorunlarında Hasta Bakımı\n7.1. Terminal Dönemde Bakım Hizmetleri – 7.1.1. Terminal Dönemde Görülen Sorunlar ve Hasta Bakımı – 7.1.1.6. Kas ve İskelet Sistemi Sorunlarında Hasta Bakımı\n7.1. Terminal Dönemde Bakım Hizmetleri – 7.1.1. Terminal Dönemde Görülen Sorunlar ve Hasta Bakımı – 7.1.1.7. Deriyle İlgili Sorunlarda Hasta Bakımı\n7.1. Terminal Dönemde Bakım Hizmetleri – 7.1.1. Terminal Dönemde Görülen Sorunlar ve Hasta Bakımı – 7.1.1.8. Duyu Organlarıyla İlgili Sorunlarda Hasta Bakımı\n7.1. Terminal Dönemde Bakım Hizmetleri – 7.1.1. Terminal Dönemde Görülen Sorunlar ve Hasta Bakımı – 7.1.1.9. Psikososyal Durumla İlgili Sorunlarda Hasta Bakımı\n7.1. Terminal Dönemde Bakım Hizmetleri – 7.1.2. Terminal Dönemdeki Hastanın Kişisel Bakımı\n7.1. Terminal Dönemde Bakım Hizmetleri – 7.1.3. Palyatif Bakım\n7.1. Terminal Dönemde Bakım Hizmetleri – 7.1.4. Terminal Dönemdeki Hastanın Tepkileri\n7.1. Terminal Dönemde Bakım Hizmetleri – 7.1.5. Terminal Dönemdeki Hasta ve Yakınlarına Yaklaşım\n7.2. Ölüm Sonrası İşlemler – 7.2.1. Ölümü Yaklaşan Hastada Ölüm Belirtileri\n7.2. Ölüm Sonrası İşlemler – 7.2.2. Ölüm Sonrası Yapılması Gereken İşlemler",
           "D": "Terminal Dönem Ve Sonrası İşlemler\nTerminal Dönem Ve Sonrası İşlemler\nTerminal Dönem Ve Sonrası İşlemler\nTerminal Dönem Ve Sonrası İşlemler\nTerminal Dönem Ve Sonrası İşlemler\nTerminal Dönem Ve Sonrası İşlemler\nTerminal Dönem Ve Sonrası İşlemler\nTerminal Dönem Ve Sonrası İşlemler\nTerminal Dönem Ve Sonrası İşlemler\nTerminal Dönem Ve Sonrası İşlemler\nTerminal Dönem Ve Sonrası İşlemler\nTerminal Dönem Ve Sonrası İşlemler\nTerminal Dönem Ve Sonrası İşlemler\nTerminal Dönem Ve Sonrası İşlemler\nTerminal Dönem Ve Sonrası İşlemler",
-          "weights": "1,1,2,1,1,1,2,2,1,1,2,2,5,1,1"
+          "weights": "10,10,20,10,10,10,10,5,5,10,10,20,50,10,10"
         }
       ],
       "hash": "289ea50dadef3ebef2bf7e88ed56cced80223e57c167af1967c89c6b47808395",
@@ -653,7 +653,7 @@
           "hours": "12",
           "E": "4.1.1. Sağlıklı Beslenme Kuralları – 4.1.1.1. Engelli Bireye Uygun Besin Ögelerinin Seçilmesinin Önemi\n4.2. Engel Durumuna Göre Beslenme – 4.2.1. Engel Durumuna Göre Beslenme İlkeleri ve Engelli Bireyin Beslenmesi",
           "D": "Engelli Bireylerde Toplumsal Uyum\nEngelli Bireylerde Toplumsal Uyum",
-          "weights": "2,2"
+          "weights": "20,200"
         },
         {
           "theme": "Engelli Bireylere Sosyal Destek Veren Kurum Ve Kuruluşlar",
@@ -678,7 +678,7 @@
           "hours": "16",
           "E": "2.3. Engelli Bakım Planı – 2.3.1. Engelli Bakım Planı Yapma – 2.3.1.1. Bakım Planının Amacının Belirlenmesi\n2.3. Engelli Bakım Planı – 2.3.1. Engelli Bakım Planı Yapma – 2.3.1.2. Planlama\n2.3. Engelli Bakım Planı – 2.3.1. Engelli Bakım Planı Yapma – 2.3.1.3. Bakım Planının Uygulanması\n2.3. Engelli Bakım Planı – 2.3.1. Engelli Bakım Planı Yapma – 2.3.1.4. Bakım Planının Değerlendirilmesi",
           "D": "Bakım Planı Hazırlama\nBakım Planı Hazırlama\nBakım Planı Hazırlama\nBakım Planı Hazırlama",
-          "weights": "2,4,4,4"
+          "weights": "20,20,5,5"
         },
         {
           "theme": "İlaç Takibi",
@@ -754,7 +754,7 @@
           "hours": "12",
           "E": "8.1. Öğrenme Güçlüğü Olan Bireyler – 8.1.2. Öğrenme Güçlüğünün Sınıflandırılması – 8.1.2.1. Öğrenme Güçlüğü Engelinin Türüne Göre Sınıflandırılması\n8.1. Öğrenme Güçlüğü Olan Bireyler – 8.1.2. Öğrenme Güçlüğünün Sınıflandırılması – 8.1.2.2. Öğrenme Güçlüğü Engelinin Seviyesine Göre Sınıflandırılması\n8.1. Öğrenme Güçlüğü Olan Bireyler – 8.1.3. Öğrenme Güçlüğünün Belirtileri\n8.1. Öğrenme Güçlüğü Olan Bireyler – 8.1.4. Öğrenme Güçlüğünün Sebepleri",
           "D": "Öğrenme Güçlüğü\nÖğrenme Güçlüğü\nÖğrenme Güçlüğü\nÖğrenme Güçlüğü",
-          "weights": "2,2,3,3"
+          "weights": "20,15,15,10"
         },
         {
           "theme": "Uyum Güçlüğü",
@@ -845,14 +845,14 @@
           "hours": "16",
           "E": "1.1. Farmakoloji ile İlgili Temel Kavramlara Giriş – 1.1.1. Farmakolojinin Bölümleri\n1.1. Farmakoloji ile İlgili Temel Kavramlara Giriş – 1.1.2. İlaçlarla İlgili Temel Kavramlar\n1.1. Farmakoloji ile İlgili Temel Kavramlara Giriş – 1.1.3. İlaçların Elde Edildiği Kaynaklar – 1.1.3.1. Doğal Kaynaklı İlaçlar\n1.1. Farmakoloji ile İlgili Temel Kavramlara Giriş – 1.1.3. İlaçların Elde Edildiği Kaynaklar – 1.1.3.2. Sentetik İlaçlar\n1.1. Farmakoloji ile İlgili Temel Kavramlara Giriş – 1.1.3. İlaçların Elde Edildiği Kaynaklar – 1.1.3.3. DNA Rekombinant Teknolojisi İlaçları\n1.1. Farmakoloji ile İlgili Temel Kavramlara Giriş – 1.1.4. İlaçların Adlandırılması\n1.1. Farmakoloji ile İlgili Temel Kavramlara Giriş – 1.1.5. İlaçların Farmasötik Şekilleri ve Özellikleri – 1.1.5.1. Katı Farmasötik Şekiller\n1.1. Farmakoloji ile İlgili Temel Kavramlara Giriş – 1.1.5. İlaçların Farmasötik Şekilleri ve Özellikleri – 1.1.5.2. Yarı Katı Farmasötik Şekiller\n1.1. Farmakoloji ile İlgili Temel Kavramlara Giriş – 1.1.5. İlaçların Farmasötik Şekilleri ve Özellikleri – 1.1.5.3. Sıvı Farmasötik Şekiller\n1.2. İlaçların Veriliş Yolları – 1.2.2. İlaçların Farmakokinetiği – 1.2.2.1. Absorpsiyon (Emilim)\n1.2. İlaçların Veriliş Yolları – 1.2.2. İlaçların Farmakokinetiği – 1.2.2.2. Dağılım\n1.2. İlaçların Veriliş Yolları – 1.2.2. İlaçların Farmakokinetiği – 1.2.2.3. Metabolizma\n1.2. İlaçların Veriliş Yolları – 1.2.2. İlaçların Farmakokinetiği – 1.2.2.4. Eliminasyon (Vücuttan Atılma)\n1.2. İlaçların Veriliş Yolları – 1.2.3. İlaçların Farmakodinamiği\n1.2. İlaçların Veriliş Yolları – 1.2.4. İlaçların Etkisini Değiştiren Faktörler\n1.2. İlaçların Veriliş Yolları – 1.2.5. İlaç Bağımlılığı / 1.2.6. Akılcı İlaç Kullanımı",
           "D": "Farmakoloji ile ilgili temel kavramları ve ilaçların farmasötik şekillerini ayırt eder.\nİlaçlarla ilgili temel kavramlar sıralanır.\nİlaçların elde edildiği kaynaklar gruplandırılır.\nİlaçların farmasötik şekilleri ve özellikleri sıralanır.\nİlaçların veriliş yolları sıralanır.\nSistemik ilaç uygulama yolları gruplandırılır.\nİlaçların farmakokinetiği açıklanır.\nİlaçların etkisini değiştiren faktörler sıralanır.\nAkılcı ilaç kullanımı açıklanır.\nSolunum yolu hastalıklarının genel belirtileri sıralanır.\nSık görülen üst solunum yolu hastalıkları sıralanır.\nÜst solunum yolu hastalıklarının komplikasyonları açıklanır.\nÜst solunum yolu hastalıklarında kullanılan ilaçlar açıklanır.\nSık görülen alt solunum yolu hastalıkları sıralanır.\nAlt solunum yolu hastalıklarının komplikasyonları açıklanır.\nAlt solunum yolu hastalıklarında kullanılan ilaçlar açıklanır.",
-          "weights": "1,4,4,4,4,1,1,1,7,1,1,1,1,1,1,1"
+          "weights": "10,40,2,2,2,2,10,35,35,10,2,2,2,2,10,50"
         },
         {
           "theme": "Solunum Sistemi Hastalıkları",
           "hours": "16",
           "E": "2.1. Üst Solunum Yolu Hastalıkları – 2.1.1. Rinit (Nezle)\n2.1. Üst Solunum Yolu Hastalıkları – 2.1.2. Tonsilit\n2.1. Üst Solunum Yolu Hastalıkları – 2.1.3. Farenjit\n2.1. Üst Solunum Yolu Hastalıkları – 2.1.4. Larenjit\n2.1. Üst Solunum Yolu Hastalıkları – 2.1.5. Sinüzit\n2.2. Alt Solunum Yolu Hastalıkları – 2.2.1. Bronşit\n2.2. Alt Solunum Yolu Hastalıkları – 2.2.2. Bronşektazi\n2.2. Alt Solunum Yolu Hastalıkları – 2.2.3. Pnömoni (Zatürre)\n2.2. Alt Solunum Yolu Hastalıkları – 2.2.4. Atelektazi\n2.2. Alt Solunum Yolu Hastalıkları – 2.2.5. Amfizem\n2.2. Alt Solunum Yolu Hastalıkları – 2.2.6. Kronik Obstrüktif Akciğer Hastalığı (KOAH)\n2.2. Alt Solunum Yolu Hastalıkları – 2.2.7. Astım / 2.2.8. Akciğer Kanseri",
           "D": "Pıhtılaşma bozukluklarında kullanılan ilaçlar açıklanır.\nLösemilerin nedenleri, belirti ve bulguları ile tanı yöntemleri sıralanır.\nÖzofagus ve mide hastalıklarını ve kullanılan ilaçları açıklar.\nSindirim sistemi hastalıklarında kullanılan genel tanı yöntemleri sıralanır.\nÖzofagus hastalıklarının komplikasyonları açıklanır.\nÖzofagus hastalıklarında kullanılan ilaçlar açıklanır.\nMide hastalıklarının komplikasyonları açıklanır.\nMide hastalıklarında kullanılan ilaçlar açıklanır.\nİnce bağırsak hastalıklarının nedenleri, belirti ve bulguları ile tanı yöntemleri sıralanır.\nİnce bağırsak hastalıklarının tedavi ve bakım yöntemleri açıklanır.\nKalın bağırsak ve rektum hastalıklarının komplikasyonları açıklanır.\nKalın bağırsak ve rektum hastalıklarında kullanılan ilaçlar açıklanır.",
-          "weights": "1,4,1,1,2,3,2,1,1,1,2,2"
+          "weights": "10,40,10,10,20,30,20,10,10,10,20,80"
         },
         {
           "theme": "Dolaşım Sistemi ve Kan Hastalıkları",
@@ -865,42 +865,42 @@
           "hours": "18",
           "E": "4.1. Özofagus ve Mide Hastalıkları – 4.1.1. Özofagus Hastalıkları – 4.1.1.1. Akalazya\n4.1. Özofagus ve Mide Hastalıkları – 4.1.1. Özofagus Hastalıkları – 4.1.1.2. Kalazya / 4.1.1.3. Gastroözofageal Reflü\n4.1. Özofagus ve Mide Hastalıkları – 4.1.1. Özofagus Hastalıkları – 4.1.1.4. Hiatus Hernisi\n4.1. Özofagus ve Mide Hastalıkları – 4.1.1. Özofagus Hastalıkları – 4.1.1.5. Özofajit / 4.1.1.6. Özofagus Kanseri\n4.1. Özofagus ve Mide Hastalıkları – 4.1.2. Mide Hastalıkları – 4.1.2.1. Gastrit / 4.1.2.2. Mide Ülserleri / Peptik Ülser\n4.1. Özofagus ve Mide Hastalıkları – 4.1.2. Mide Hastalıkları – 4.1.2.3. Mide Kanseri\n4.2. İnce ve Kalın Bağırsak Hastalıkları – 4.2.1. İnce Bağırsak Hastalıkları – 4.2.1.1. Çölyak Hastalığı / 4.2.1.2. Duodenum Ülserleri\n4.2. İnce ve Kalın Bağırsak Hastalıkları – 4.2.1. İnce Bağırsak Hastalıkları – 4.2.1.3. İntestinal Obstrüksiyon\n4.2. İnce ve Kalın Bağırsak Hastalıkları – 4.2.1. İnce Bağırsak Hastalıkları – 4.2.1.4. Abdominal Herniler / 4.2.1.5. Crohn Hastalığı\n4.2. İnce ve Kalın Bağırsak Hastalıkları – 4.2.2. Kalın Bağırsak ve Rektum Hastalıkları – 4.2.2.1. Ülseratif Kolit / 4.2.2.2. Kolon Divertikülü\n4.2. İnce ve Kalın Bağırsak Hastalıkları – 4.2.2. Kalın Bağırsak ve Rektum Hastalıkları – 4.2.2.3. Hemoroit\n4.2. İnce ve Kalın Bağırsak Hastalıkları – 4.2.2. Kalın Bağırsak ve Rektum Hastalıkları – 4.2.2.4. Apandisit / 4.2.2.5. Rektum Fistülleri\n4.2. İnce ve Kalın Bağırsak Hastalıkları – 4.2.2. Kalın Bağırsak ve Rektum Hastalıkları – 4.2.2.6. Rektal Prolapsus\n4.2. İnce ve Kalın Bağırsak Hastalıkları – 4.2.2. Kalın Bağırsak ve Rektum Hastalıkları – 4.2.2.7. Kolon Kanseri / 4.3. Karaciğer ve Safra Kesesi Hastalıkları – 4.3.1. Karaciğer Hastalıkları – 4.3.1.1. Karaciğer Yağlanması\n4.3. Karaciğer ve Safra Kesesi Hastalıkları – 4.3.1. Karaciğer Hastalıkları – 4.3.1.2. Hepatit / 4.3.1.3. Siroz\n4.3. Karaciğer ve Safra Kesesi Hastalıkları – 4.3.1. Karaciğer Hastalıkları – 4.3.1.4. Karaciğer Kanseri\n4.3. Karaciğer ve Safra Kesesi Hastalıkları – 4.3.2. Safra Kesesi Hastalıkları – 4.3.2.1. Kolelitiyazis / 4.3.2.2. Kolesistit\n4.3. Karaciğer ve Safra Kesesi Hastalıkları – 4.3.3. Pankreas Hastalıkları – 4.3.3.1. Pankreatit / 4.3.3.2. Pankreas Kanseri",
           "D": "Kulak hastalıklarında kullanılan ilaçlar açıklanır.\nBurun hastalıklarının nedenleri, belirti ve bulguları ile tanı yöntemleri sıralanır.\nBurun hastalıklarında kullanılan ilaçlar açıklanır.\nGöz hastalıklarının nedenleri, belirti ve bulguları ile tanı yöntemleri sıralanır.\nGöz hastalıklarında kullanılan ilaçlar açıklanır.\nÜriner sistem hastalıklarının genel belirtileri sıralanır.\nÜriner sistem hastalıklarında kullanılan genel tanı yöntemleri sıralanır.\nÜriner sistem hastalıklarının nedenleri, belirti ve bulguları ile tanı yöntemleri sıralanır.\nÜriner sistem hastalıklarının komplikasyonları açıklanır.\nÜriner sistem hastalıklarında kullanılan ilaçlar açıklanır.\nSık görülen erkek genital sistem hastalıkları sıralanır.\nErkek genital sistem hastalıklarının nedenleri, belirti ve bulguları ile tanı yöntemleri sıralanır.\nErkek genital sistem hastalıklarının tedavi ve bakım yöntemlerini açıklanır.\nErkek genital sistem hastalıklarında kullanılan ilaçlar açıklanır.\nKadın genital sistem hastalıklarının genel belirtileri sıralanır.\nSık görülen kadın genital sistem hastalıkları gruplandırılır.\nUterus hastalıkları sıralanır.\nUterus hastalıklarının komplikasyonları, tedavi yöntemleri ve uygulanan bakım yöntemleri açıklanır.",
-          "weights": "1,2,1,3,3,2,2,1,3,2,1,2,1,5,4,1,2,2"
+          "weights": "10,20,10,30,30,20,20,10,30,20,10,20,10,50,40,10,20,50"
         },
         {
           "theme": "Endokrin Sistem Hastalıkları",
           "hours": "16",
           "E": "5.1. Hipofiz Bezi Hastalıkları – 5.1.1. Jigantizm\n5.1. Hipofiz Bezi Hastalıkları – 5.1.2. Akromegali\n5.1. Hipofiz Bezi Hastalıkları – 5.1.3. Dwarfizm (Cücelik)\n5.1. Hipofiz Bezi Hastalıkları – 5.1.4. Diabetes İnsipidus\n5.2. Tiroit ve Paratiroit Bezi Hastalıkları – 5.2.1. Tiroit Bezi Hastalıkları – 5.2.1.1. Hipertiroidizm\n5.2. Tiroit ve Paratiroit Bezi Hastalıkları – 5.2.1. Tiroit Bezi Hastalıkları – 5.2.1.2. Hipotiroidizm\n5.2. Tiroit ve Paratiroit Bezi Hastalıkları – 5.2.1. Tiroit Bezi Hastalıkları – 5.2.1.3. Guatr\n5.2. Tiroit ve Paratiroit Bezi Hastalıkları – 5.2.2. Paratiroit Bezi Hastalıkları – 5.2.2.1. Hiperparatiroidizm\n5.2. Tiroit ve Paratiroit Bezi Hastalıkları – 5.2.2. Paratiroit Bezi Hastalıkları – 5.2.2.2. Hipoparatiroidizm\n5.3. Pankreas Hastalıkları – 5.3.1. Diabetes Mellitus – 5.3.1.1. Tip 1 Diabetes Mellitus\n5.3. Pankreas Hastalıkları – 5.3.1. Diabetes Mellitus – 5.3.1.2. Tip 2 Diabetes Mellitus\n5.3. Pankreas Hastalıkları – 5.3.1. Diabetes Mellitus – 5.3.1.3. Gestasyonel Diabetes Mellitus\n5.3. Pankreas Hastalıkları – 5.3.2. Hipoglisemi\n5.3. Pankreas Hastalıkları – 5.3.3. Diabetik Ketoasidoz\n5.4. Sürrenal (adrenal, Böbrek Üstü) Bez Hastalıkları – 5.4.1. Addison Hastalığı (Adrenal Yetmezlik)\n5.4. Sürrenal (adrenal, Böbrek Üstü) Bez Hastalıkları – 5.4.2. Cushing Sendromu / 5.4.3. Feokromasitoma",
           "D": "Salpinks hastalıklarının sıralanır.\nSalpinks hastalıklarının nedenleri, belirti ve bulguları ile tanı yöntemleri sıralanır.\nSalpinks hastalıklarında kullanılan ilaçlar açıklanır.\nOvaryum hastalıklarının nedenleri, belirti ve bulguları ile tanı yöntemleri sıralanır.\nOvaryum hastalıklarında kullanılan ilaçlar açıklanır.\nKemik, eklem ve kas hastalıklarının genel belirtileri sıralanır.\nSık görülen kemik hastalıkları sınıflandırılır.\nKemik hastalıklarının komplikasyonları açıklanır.\nKemik hastalıklarında kullanılan ilaçlar açıklanır.\nEklem hastalıklarının nedenleri, belirti ve bulguları ile tanı yöntemleri sıralanır.\nEklem hastalıklarının tedavi ve bakım yöntemleri açıklanır.\nKas hastalıklarını ve kullanılan ilaçları açıklar.\nKas hastalıklarının nedenleri, belirti ve bulguları ile tanı yöntemleri sıralanır.\nKas hastalıklarının tedavi ve bakım yöntemleri açıklanır.\nOtoimmun bozuklukları ve kullanılan ilaçları açıklar.\nSık görülen otoimmun bozukluklar sıralanır.",
-          "weights": "1,2,1,4,2,2,1,1,2,2,2,1,1,2,2,2"
+          "weights": "10,20,10,40,20,20,10,10,20,20,20,10,10,20,20,50"
         },
         {
           "theme": "Sinir ve Duyu Sistemi Hastalıkları",
           "hours": "16",
           "E": "6.1. Santral Sinir Sistemi Hastalıkları – 6.1.1. Migren / 6.1.2. Epilepsi\n6.1. Santral Sinir Sistemi Hastalıkları – 6.1.3. Kafa İçi Basınç Artış Sendromu (KİBAS) / 6.1.4. Nörodejeneratif Hastalıklar – 6.1.4.1. Parkinson\n6.1. Santral Sinir Sistemi Hastalıkları – 6.1.4. Nörodejeneratif Hastalıklar – 6.1.4.2. Amiyotrofik Lateral Skleroz (ALS) / 6.1.4.3. Alzheimer\n6.1. Santral Sinir Sistemi Hastalıkları – 6.1.4. Nörodejeneratif Hastalıklar – 6.1.4.4. Multipl Skleroz (MS) / 6.1.4.5. Myastenia Gravis (MG)\n6.1. Santral Sinir Sistemi Hastalıkları – 6.1.5. Beyin Tümörleri / 6.1.6. Merkezi Sinir Sisteminin Enfeksiyon Hastalıkları – 6.1.6.1. Menenjit\n6.1. Santral Sinir Sistemi Hastalıkları – 6.1.6. Merkezi Sinir Sisteminin Enfeksiyon Hastalıkları – 6.1.6.2. Beyin Apseleri\n6.1. Santral Sinir Sistemi Hastalıkları – 6.1.7. Disk Hernileri – 6.1.7.2. Lomber Disk Hernisi (Bel Fıtığı) / 6.1.8. Omurilik Yaralanmaları\n6.2. Serebrovasküler Hastalıklar – 6.2.1. İnme (Felç) – 6.2.1.1. İskemik İnme / 6.2.1.2. Hemorajik İnme\n6.2. Serebrovasküler Hastalıklar – 6.2.2. Kanamalar / 6.3. Duyu Organı Hastalıkları – 6.3.1. Cilt Hastalıkları – 6.3.1.1. Ürtiker (Kurdeşen)\n6.3. Duyu Organı Hastalıkları – 6.3.1. Cilt Hastalıkları – 6.3.1.2. Atopik Dermatit (Egzama) / 6.3.1.3. Psöriyazis (Sedef)\n6.3. Duyu Organı Hastalıkları – 6.3.1. Cilt Hastalıkları – 6.3.1.4. Melanositik Nevüs (Ben) / 6.3.1.5. Verruca (Siğil) / 6.3.1.6. Vitiligo\n6.3. Duyu Organı Hastalıkları – 6.3.2. Kulak Hastalıkları – 6.3.2.1. Otitis Media / 6.3.2.2. Meniere Hastalığı\n6.3. Duyu Organı Hastalıkları – 6.3.2. Kulak Hastalıkları – 6.3.2.3. Dış Kulak Yolu Yabancı Cisimleri / 6.3.3. Burun Hastalıkları – 6.3.3.1. Septum Deviasyonu\n6.3. Duyu Organı Hastalıkları – 6.3.3. Burun Hastalıkları – 6.3.3.2. Nazal Polip / 6.3.4. Göz Hastalıkları – 6.3.4.1. Katarakt\n6.3. Duyu Organı Hastalıkları – 6.3.4. Göz Hastalıkları – 6.3.4.2. Glokom / 6.3.4.3. Sarı Nokta Hastalığı\n6.3. Duyu Organı Hastalıkları – 6.3.4. Göz Hastalıkları – 6.3.4.4. Hordeolum (Arpacık) / 6.3.4.5. Konjonktivit / 6.3.4.6. Kırılma Kusurları",
           "D": "Sinir ve Duyu Sistemi Hastalıkları\nSinir ve Duyu Sistemi Hastalıkları\nSinir ve Duyu Sistemi Hastalıkları\nSinir ve Duyu Sistemi Hastalıkları\nSinir ve Duyu Sistemi Hastalıkları\nSinir ve Duyu Sistemi Hastalıkları\nSinir ve Duyu Sistemi Hastalıkları\nSinir ve Duyu Sistemi Hastalıkları\nSinir ve Duyu Sistemi Hastalıkları\nSinir ve Duyu Sistemi Hastalıkları\nSinir ve Duyu Sistemi Hastalıkları\nSinir ve Duyu Sistemi Hastalıkları\nSinir ve Duyu Sistemi Hastalıkları\nSinir ve Duyu Sistemi Hastalıkları\nSinir ve Duyu Sistemi Hastalıkları\nSinir ve Duyu Sistemi Hastalıkları",
-          "weights": "3,2,3,2,3,3,5,2,4,2,2,2,1,2,1,1"
+          "weights": "30,20,30,20,30,30,50,20,40,20,20,20,10,20,10,60"
         },
         {
           "theme": "Üro-Genital Sistem Hastalıkları",
           "hours": "18",
           "E": "7.1. Üriner Sistem Hastalıkları – 7.1.1. Sistit\n7.1. Üriner Sistem Hastalıkları – 7.1.2. Pyelonefrit\n7.1. Üriner Sistem Hastalıkları – 7.1.3. Glomerülonefrit\n7.1. Üriner Sistem Hastalıkları – 7.1.4. Nefrotik Sendrom (Nefroz)\n7.1. Üriner Sistem Hastalıkları – 7.1.5. Böbrek Yetmezliği – 7.1.5.1. Akut Böbrek Yetmezliği\n7.1. Üriner Sistem Hastalıkları – 7.1.5. Böbrek Yetmezliği – 7.1.5.2. Kronik Böbrek Yetmezliği\n7.1. Üriner Sistem Hastalıkları – 7.1.6. Üriner Sistem Taşları\n7.1. Üriner Sistem Hastalıkları – 7.1.7. Böbrek Kanserleri\n7.1. Üriner Sistem Hastalıkları – 7.1.8. Polikistik Böbrek / 7.1.9. Üriner İnkontinans\n7.2. Erkek Genital Sistem Hastalıkları – 7.2.1. Orşit\n7.2. Erkek Genital Sistem Hastalıkları – 7.2.2. Prostat Hipertrofisi\n7.2. Erkek Genital Sistem Hastalıkları – 7.2.3. Prostat Kanseri\n7.3. Kadın Genital Sistem Hastalıkları – 7.3.1. Uterus Hastalıkları – 7.3.1.1. Servisit\n7.3. Kadın Genital Sistem Hastalıkları – 7.3.1. Uterus Hastalıkları – 7.3.1.2. Uterus Prolapsusu\n7.3. Kadın Genital Sistem Hastalıkları – 7.3.1. Uterus Hastalıkları – 7.3.1.3. Uterus Tümörleri\n7.3. Kadın Genital Sistem Hastalıkları – 7.3.2. Salpinks Hastalıkları – 7.3.2.1. Salpenjit\n7.3. Kadın Genital Sistem Hastalıkları – 7.3.2. Salpinks Hastalıkları – 7.3.2.2. Ektopik Gebelik (Dış Gebelik)\n7.3. Kadın Genital Sistem Hastalıkları – 7.3.3. Ovaryum Hastalıkları – 7.3.3.1. Polikistik Over Sendromu (PCOS) / 7.3.3.2. Over Kanseri",
           "D": "Üro-Genital Sistem Hastalıkları\nÜro-Genital Sistem Hastalıkları\nÜro-Genital Sistem Hastalıkları\nÜro-Genital Sistem Hastalıkları\nÜro-Genital Sistem Hastalıkları\nÜro-Genital Sistem Hastalıkları\nÜro-Genital Sistem Hastalıkları\nÜro-Genital Sistem Hastalıkları\nÜro-Genital Sistem Hastalıkları\nÜro-Genital Sistem Hastalıkları\nÜro-Genital Sistem Hastalıkları\nÜro-Genital Sistem Hastalıkları\nÜro-Genital Sistem Hastalıkları\nÜro-Genital Sistem Hastalıkları\nÜro-Genital Sistem Hastalıkları\nÜro-Genital Sistem Hastalıkları\nÜro-Genital Sistem Hastalıkları\nÜro-Genital Sistem Hastalıkları",
-          "weights": "1,1,2,1,2,1,1,2,3,1,1,6,1,2,5,2,1,1"
+          "weights": "10,10,10,10,20,10,10,20,30,10,10,60,10,20,50,20,10,70"
         },
         {
           "theme": "Kemik, Eklem ve Kas Hastalıkları",
           "hours": "18",
           "E": "8.1. Kemik ve Eklem Hastalıkları – 8.1.1. Kemik Hastalıkları – 8.1.1.1. Kırıklar\n8.1. Kemik ve Eklem Hastalıkları – 8.1.1. Kemik Hastalıkları – 8.1.1.2. Osteomyelit\n8.1. Kemik ve Eklem Hastalıkları – 8.1.1. Kemik Hastalıkları – 8.1.1.3. Osteoporoz\n8.1. Kemik ve Eklem Hastalıkları – 8.1.1. Kemik Hastalıkları – 8.1.1.4. Osteomalazi\n8.1. Kemik ve Eklem Hastalıkları – 8.1.1. Kemik Hastalıkları – 8.1.1.5. Omurganın Postür Bozuklukları\n8.1. Kemik ve Eklem Hastalıkları – 8.1.1. Kemik Hastalıkları – 8.1.1.6. Gelişimsel Kalça Displazisi\n8.1. Kemik ve Eklem Hastalıkları – 8.1.1. Kemik Hastalıkları – 8.1.1.7. Halluks Valgus\n8.1. Kemik ve Eklem Hastalıkları – 8.1.1. Kemik Hastalıkları – 8.1.1.8. Kemik Tümörleri\n8.1. Kemik ve Eklem Hastalıkları – 8.1.2. Eklem Hastalıkları – 8.1.2.1. Romatoid Artrit (Eklem Romatizması)\n8.1. Kemik ve Eklem Hastalıkları – 8.1.2. Eklem Hastalıkları – 8.1.2.2. Osteoartrit (Eklem Kireçlenmesi)\n8.1. Kemik ve Eklem Hastalıkları – 8.1.2. Eklem Hastalıkları – 8.1.2.3. Ankilozan Spondilit\n8.1. Kemik ve Eklem Hastalıkları – 8.1.2. Eklem Hastalıkları – 8.1.2.4. Gut Artriti\n8.1. Kemik ve Eklem Hastalıkları – 8.1.2. Eklem Hastalıkları – 8.1.2.5. Akut Romatizmal Ateş (ARA)\n8.2. Kas Hastalıkları – 8.2.1. Duchenne Müsküler Distrofi (DMD)\n8.2. Kas Hastalıkları – 8.2.2. Enflamatuvar Miyopatiler\n8.2. Kas Hastalıkları – 8.2.3. Fibromiyalji Sendromu\n8.2. Kas Hastalıkları – 8.2.4. Spinal Müsküler Atrofi (SMA)",
           "D": "Kemik, Eklem ve Kas Hastalıkları\nKemik, Eklem ve Kas Hastalıkları\nKemik, Eklem ve Kas Hastalıkları\nKemik, Eklem ve Kas Hastalıkları\nKemik, Eklem ve Kas Hastalıkları\nKemik, Eklem ve Kas Hastalıkları\nKemik, Eklem ve Kas Hastalıkları\nKemik, Eklem ve Kas Hastalıkları\nKemik, Eklem ve Kas Hastalıkları\nKemik, Eklem ve Kas Hastalıkları\nKemik, Eklem ve Kas Hastalıkları\nKemik, Eklem ve Kas Hastalıkları\nKemik, Eklem ve Kas Hastalıkları\nKemik, Eklem ve Kas Hastalıkları\nKemik, Eklem ve Kas Hastalıkları\nKemik, Eklem ve Kas Hastalıkları\nKemik, Eklem ve Kas Hastalıkları",
-          "weights": "1,1,1,1,2,1,1,2,1,1,1,1,3,1,1,2,2"
+          "weights": "10,10,10,10,20,10,10,20,10,10,10,10,30,10,10,10,40"
         },
         {
           "theme": "İmmunolojik ve Alerjik Hastalıklar",
           "hours": "8",
           "E": "9.1. Otoimmün Bozukluklar – 9.1.1. Sistemik Lupus Eritematozus (SLE)\n9.1. Otoimmün Bozukluklar – 9.1.2. Ailesel Akdeniz Ateşi (AAA)\n9.1. Otoimmün Bozukluklar – 9.1.3. Diğer Otoimmün Hastalıklar\n9.2. Alerjik Hastalıklar – 9.2.1. Gıda Alerjileri / 9.2.2. Alerjik Astım\n9.2. Alerjik Hastalıklar – 9.2.3. Deri Alerjileri\n9.2. Alerjik Hastalıklar – 9.2.4. Alerjik Rinit\n9.2. Alerjik Hastalıklar – 9.2.5. Alerjik Konjonktivit\n9.2. Alerjik Hastalıklar – 9.2.6. İlaç Alerjileri / 9.2.7. Arı ve Böcek Alerjileri",
           "D": "İmmunolojik ve Alerjik Hastalıklar\nİmmunolojik ve Alerjik Hastalıklar\nİmmunolojik ve Alerjik Hastalıklar\nİmmunolojik ve Alerjik Hastalıklar\nİmmunolojik ve Alerjik Hastalıklar\nİmmunolojik ve Alerjik Hastalıklar\nİmmunolojik ve Alerjik Hastalıklar\nİmmunolojik ve Alerjik Hastalıklar",
-          "weights": "2,1,5,2,1,1,1,1"
+          "weights": "20,10,50,20,10,10,10,10"
         }
       ],
       "hash": "81bfba302ed62dc4383ab526ad891ac9852d5977100ee7267c8c34c33ac8325e",
@@ -922,42 +922,42 @@
           "hours": "17",
           "E": "1.1. Hidroterapi Kavramı – 1.1.1. Suyun Vücut Üzerinde Oluşturduğu Etkiler\n1.1. Hidroterapi Kavramı – 1.1.2. Hidroterapi Uygulamalarının Sınıflandırılması\n1.1. Hidroterapi Kavramı – 1.1.3. Hidroterapi Kullanım Alanları (Endikasyon)\n1.1. Hidroterapi Kavramı – 1.1.4. Hidroterapi Komplikasyon ve Kontrendikasyonları\n1.1. Hidroterapi Kavramı – 1.1.5. Hidroterapi Tedavisinde Dikkat Edilmesi Gerekenler\n1.2. Hidroterapi Tedavi Uygulamaları – 1.2.1. Hidroterapi Tedavi Yöntemleri\n1.2. Hidroterapi Tedavi Uygulamaları – 1.2.2. Hidroterapide Kullanılan Araç Gereç ve Ekipmanlar",
           "D": "Hidroterapi kavramını ve kullanım alanlarını açıklar.\nHidroterapi tedavi uygulamalarını sınıflandırır.\nOturma banyosunun özelliklerini açıklar.\nOturma banyosunun hangi hastalıklarda kullanıldığını açıklar.\nOturma banyosu uygulamasının yapılmasında sağlık personeline yardım eder.\nBuhar banyosunun özelliklerini ve kullanıldığı hastalıkları açıklar.\nBuhar banyosu uygulamasının yapılmasında sağlık personeline yardım eder.",
-          "weights": "5,1,1,1,2,1,1"
+          "weights": "50,10,10,10,10,10,30"
         },
         {
           "theme": "Oturma Banyosu Uygulamaları",
           "hours": "20",
           "E": "2.1. Oturma Banyosunun Özellikleri – 2.1.1. Tam Daldırma Banyoları – 2.1.1.1. Sıcak Tam Daldırma Banyosu\n2.1. Oturma Banyosunun Özellikleri – 2.1.1. Tam Daldırma Banyoları – 2.1.1.2. Soğuk Tam Daldırma Banyosu\n2.1. Oturma Banyosunun Özellikleri – 2.1.1. Tam Daldırma Banyoları – 2.1.1.3. Ilık (Nötr) Tam Daldırma Banyosu\n2.1. Oturma Banyosunun Özellikleri – 2.1.2. Kısmi Daldırma Banyoları – 2.1.2.1. Ekstremiteler İçin Daldırma Banyoları\n2.1. Oturma Banyosunun Özellikleri – 2.1.2. Kısmi Daldırma Banyoları – 2.1.2.2. Oturma Banyosu Uygulamaları\n2.1. Oturma Banyosunun Özellikleri – 2.1.3. Zıt Banyolar\n2.1. Oturma Banyosunun Özellikleri – 2.1.4. Girdap Banyoları\n2.3. Oturma Banyosu Uygulaması – 2.3.1. Tam Daldırma Banyosu Uygulama\n2.3. Oturma Banyosu Uygulaması – 2.3.2. Kısmi Daldırma Banyosunda Uygulama\n2.3. Oturma Banyosu Uygulaması – 2.3.4. Zıt Banyo Uygulaması",
           "D": "Hidroterapide irrigasyon uygulaması özelliklerini ve hangi durumlarda kullanıldığını açıklar.\nHidroterapide irrigasyon uygulaması özelliklerini ve hangi durumlarda kullanıldığını açıklar.\nHidroterapide irrigasyon uygulamalarında sağlık personeline yardım eder.\nSıcak soğuk uygulamaların özelliklerini ve hangi hastalıklarda kullanıldığını açıklar.\nSıcak soğuk uygulamaların özelliklerini ve hangi hastalıklarda kullanıldığını açıklar.\nKuru ısı, nemli ısı, yaş ısı uygulamalarında sağlık personeline yardım eder.\nSoğuk kompres, buz uygulamalarında sağlık personeline yardım eder.\nSoğuk kompres, buz uygulamalarında sağlık personeline yardım eder.\nHavuz içi egzersiz uygulama özellikleri ve hangi hastalıklarda kullanıldığını açıklar.\nHavuz içi egzersiz uygulamalarında sağlık personeline yardım eder.",
-          "weights": "1,1,2,2,2,1,5,1,1,1"
+          "weights": "10,10,20,20,20,10,50,10,10,30"
         },
         {
           "theme": "Buhar Banyosu Uygulamaları",
           "hours": "17",
           "E": "3.1. Buhar Banyosunun Özellikleri – 3.1.1. Buhar Banyosu\n3.1. Buhar Banyosunun Özellikleri – 3.1.2. Sauna\n3.1. Buhar Banyosunun Özellikleri – 3.1.3. Parafin Banyosu\n3.1. Buhar Banyosunun Özellikleri – 3.1.4. İnhalasyon Uygulamaları\n3.2. Buhar Banyosu Uygulaması – 3.2.1. Buhar Banyosu Uygulamaları\n3.2. Buhar Banyosu Uygulaması – 3.2.2. Sauna Uygulamaları\n3.2. Buhar Banyosu Uygulaması – 3.2.3. Parafin Banyosu Uygulamaları",
           "D": "Buhar Banyosu Uygulamaları\nBuhar Banyosu Uygulamaları\nBuhar Banyosu Uygulamaları\nBuhar Banyosu Uygulamaları\nBuhar Banyosu Uygulamaları\nBuhar Banyosu Uygulamaları\nBuhar Banyosu Uygulamaları",
-          "weights": "1,2,2,2,1,1,1"
+          "weights": "10,20,20,20,10,10,70"
         },
         {
           "theme": "İrrigasyon Uygulamalarına",
           "hours": "17",
           "E": "4.1. İrrigasyon Özellikleri – 4.1.1. Diş Eti Hastalıklarında İrrigasyon\n4.1. İrrigasyon Özellikleri – 4.1.2. Nazal ve Nazofarengeal Hastalıklarda İrrigasyon\n4.1. İrrigasyon Özellikleri – 4.1.3. Kulak Hastalıklarında İrrigasyon\n4.1. İrrigasyon Özellikleri – 4.1.4. Vajinal İrrigasyon\n4.1. İrrigasyon Özellikleri – 4.1.5. Açık Yaralarda ve Yanıklarda İrrigasyon\n4.1. İrrigasyon Özellikleri – 4.1.6. Kronik Kabızlıklarda ve Kolon Rahatsızlıklarında İrrigasyon\n4.2. İrrigasyon Uygulamaları – 4.2.1. Oral İrrigasyon\n4.2. İrrigasyon Uygulamaları – 4.2.2. Kulak İrrigasyonu\n4.2. İrrigasyon Uygulamaları – 4.2.3. Bağırsak İrrigasyon Uygulamaları\n4.2. İrrigasyon Uygulamaları – 4.2.4. Yara İrrigasyonu",
           "D": "İrrigasyon Uygulamalarına\nİrrigasyon Uygulamalarına\nİrrigasyon Uygulamalarına\nİrrigasyon Uygulamalarına\nİrrigasyon Uygulamalarına\nİrrigasyon Uygulamalarına\nİrrigasyon Uygulamalarına\nİrrigasyon Uygulamalarına\nİrrigasyon Uygulamalarına\nİrrigasyon Uygulamalarına",
-          "weights": "1,1,1,1,1,2,1,1,5,5"
+          "weights": "10,10,10,10,10,10,10,10,50,20"
         },
         {
           "theme": "Sıcak-Soğuk Kompres Uygulamaları",
           "hours": "20",
           "E": "5.1. Sıcak, Soğuk Uygulamaların Özellikleri – 5.1.1. Sıcak Uygulamalar\n5.1. Sıcak, Soğuk Uygulamaların Özellikleri – 5.1.2. Sıcak Uygulama Yapılması Gereken Bazı Durumlar\n5.1. Sıcak, Soğuk Uygulamaların Özellikleri – 5.1.3. Soğuk Uygulamalar\n5.1. Sıcak, Soğuk Uygulamaların Özellikleri – 5.1.4. Soğuk Uygulama Yapılması Gereken Bazı Durumlar\n5.1. Sıcak, Soğuk Uygulamaların Özellikleri – 5.1.5. Sıcak ve Soğuk Uygulama Risk Faktörleri\n5.2. Kuru Isı ve Nemli (yaş, Islak) Isı Uygulamaları – 5.2.1. Sıcak Uygulamalarda Yaş Isı ve Kuru Isı Uygulama Yöntemleri\n5.2. Kuru Isı ve Nemli (yaş, Islak) Isı Uygulamaları – 5.2.2. Yaş Sıcak Isı Uygulama Yöntemleri ve Kullanılan Malzemeler\n5.2. Kuru Isı ve Nemli (yaş, Islak) Isı Uygulamaları – 5.2.3. Kuru Sıcak Isı Uygulama Yöntemleri ve Kullanılan Malzemeler\n5.3. Soğuk Kompres ve Buz Uygulamaları – 5.3.1. Soğuk Uygulamalarda Yaş Isı ve Kuru Isı Uygulama Yöntemleri\n5.3. Soğuk Kompres ve Buz Uygulamaları – 5.3.2. Yaş Soğuk Isı Uygulama Yöntemleri ve Kullanılan Malzemeler\n5.3. Soğuk Kompres ve Buz Uygulamaları – 5.3.3. Kuru Soğuk Isı Uygulama Yöntemleri ve Kullanılan Malzemeler",
           "D": "Sıcak-Soğuk Kompres Uygulamaları\nSıcak-Soğuk Kompres Uygulamaları\nSıcak-Soğuk Kompres Uygulamaları\nSıcak-Soğuk Kompres Uygulamaları\nSıcak-Soğuk Kompres Uygulamaları\nSıcak-Soğuk Kompres Uygulamaları\nSıcak-Soğuk Kompres Uygulamaları\nSıcak-Soğuk Kompres Uygulamaları\nSıcak-Soğuk Kompres Uygulamaları\nSıcak-Soğuk Kompres Uygulamaları\nSıcak-Soğuk Kompres Uygulamaları",
-          "weights": "1,1,1,1,2,1,2,2,11,2,2"
+          "weights": "10,10,10,10,10,10,20,40,40,20,40"
         },
         {
           "theme": "Havuz İçi Egzersiz Uygulamaları",
           "hours": "17",
           "E": "6.1. Havuz İçi Egzersiz Uygulama Özellikleri – 6.1.1. Havuz İçi Egzersiz Uygulamalarında Kullanılan Araç Gereçler\n6.1. Havuz İçi Egzersiz Uygulama Özellikleri – 6.1.2. Havuz Tedavisinin Fizyolojik Etkileri\n6.2. Havuz İçi Egzersiz Uygulamaları – 6.2.1. Havuz İçi Aktivite ve Egzersizlere Hazırlık\n6.2. Havuz İçi Egzersiz Uygulamaları – 6.2.2. Su İçi Yürüme Egzersizleri\n6.2. Havuz İçi Egzersiz Uygulamaları – 6.2.3. Su İçi Top ile Egzersizler\n6.2. Havuz İçi Egzersiz Uygulamaları – 6.2.4. Su Yüzeyinde Durma Çalışmaları\n6.2. Havuz İçi Egzersiz Uygulamaları – 6.2.5. Tek Bacak Üzerinde Denge Egzersizleri\n6.2. Havuz İçi Egzersiz Uygulamaları – 6.2.6. Türbülans ve Top Oyunu Çalışmaları\n6.2. Havuz İçi Egzersiz Uygulamaları – 6.2.7. Engelli Çalışma\n6.2. Havuz İçi Egzersiz Uygulamaları – 6.2.8. Aktiviteleri ve Egzersizleri Tekrar Etme ve Geliştirme Çalışmaları",
           "D": "Havuz İçi Egzersiz Uygulamaları\nHavuz İçi Egzersiz Uygulamaları\nHavuz İçi Egzersiz Uygulamaları\nHavuz İçi Egzersiz Uygulamaları\nHavuz İçi Egzersiz Uygulamaları\nHavuz İçi Egzersiz Uygulamaları\nHavuz İçi Egzersiz Uygulamaları\nHavuz İçi Egzersiz Uygulamaları\nHavuz İçi Egzersiz Uygulamaları\nHavuz İçi Egzersiz Uygulamaları",
-          "weights": "4,5,5,2,1,3,1,2,1,1"
+          "weights": "40,50,10,10,10,30,10,20,10,10"
         }
       ],
       "hash": "48773fd7a7e6bfebefbbfa96a4e49fa2b4f4022c694744f91df6043421eb77fc",
@@ -1132,21 +1132,21 @@
           "hours": "16",
           "E": "2.1. Sosyal Sigorta Kavramı ve Mevzuatı – 2.1.1. Sosyal Sigorta Kavramı\n2.1. Sosyal Sigorta Kavramı ve Mevzuatı – 2.1.2. Sosyal Güvenlik Sistemi – 2.1.2.1. Sosyal Sigorta\n2.1. Sosyal Sigorta Kavramı ve Mevzuatı – 2.1.2. Sosyal Güvenlik Sistemi – 2.1.2.2. Özel Sigorta\n2.1. Sosyal Sigorta Kavramı ve Mevzuatı – 2.1.3. Sosyal Sigorta ve Mevzuat – 2.1.3.1. Kısa Vadeli Sigorta Kolları\n2.1. Sosyal Sigorta Kavramı ve Mevzuatı – 2.1.3. Sosyal Sigorta ve Mevzuat – 2.1.3.2. Uzun Vadeli Sigorta Kolları\n2.2. Sosyal Sigortanın Sağlık Finansmanı Üzerine Etkileri – 2.2.1. Sosyal Sigortanın Sağlık Finansmanı İle İlişkisi\n2.2. Sosyal Sigortanın Sağlık Finansmanı Üzerine Etkileri – 2.2.2. Sosyal Sigortanın Sağlık Finansmanına Etkisi – 2.2.2.1. Finansal Kaynak Üzerine Olan Etkileri\n2.2. Sosyal Sigortanın Sağlık Finansmanı Üzerine Etkileri – 2.2.2. Sosyal Sigortanın Sağlık Finansmanına Etkisi – 2.2.2.2. Hakkaniyet Üzerine Etkileri\n2.2. Sosyal Sigortanın Sağlık Finansmanı Üzerine Etkileri – 2.2.2. Sosyal Sigortanın Sağlık Finansmanına Etkisi – 2.2.2.3. Verimlilik Üzerine Etkileri",
           "D": "Sosyal Sigorta Ve Finansman Üzerine Etkileri\nSosyal Sigorta Ve Finansman Üzerine Etkileri\nSosyal Sigorta Ve Finansman Üzerine Etkileri\nSosyal Sigorta Ve Finansman Üzerine Etkileri\nSosyal Sigorta Ve Finansman Üzerine Etkileri\nSosyal Sigorta Ve Finansman Üzerine Etkileri\nSosyal Sigorta Ve Finansman Üzerine Etkileri\nSosyal Sigorta Ve Finansman Üzerine Etkileri\nSosyal Sigorta Ve Finansman Üzerine Etkileri",
-          "weights": "3,1,3,2,3,1,1,1,1"
+          "weights": "30,10,30,20,30,10,10,15,15"
         },
         {
           "theme": "Sağlık Sigortası Ödeme Yöntemler",
           "hours": "16",
           "E": "3.1. Sağlık Sigortası Kavramı – 3.1.1. Sağlık Sigortasında Riskler\n3.1. Sağlık Sigortası Kavramı – 3.1.2. Sağlık Sigortasının Önemi ve Faydaları\n3.2. Sağlık Sigortası Türleri – 3.2.1. Özel ve Kamu Özelliğine Göre Sağlık Sigortası Çeşitleri – 3.2.1.1. Sosyal Sağlık Sigortası\n3.2. Sağlık Sigortası Türleri – 3.2.1. Özel ve Kamu Özelliğine Göre Sağlık Sigortası Çeşitleri – 3.2.1.2. Özel Sağlık Sigortası\n3.2. Sağlık Sigortası Türleri – 3.2.2. Hayat ve Hayat Dışı Özelliklerine Göre Sağlık Sigortası Çeşitleri – 3.2.2.1. Sağlık Sigortası\n3.2. Sağlık Sigortası Türleri – 3.2.2. Hayat ve Hayat Dışı Özelliklerine Göre Sağlık Sigortası Çeşitleri – 3.2.2.2. Hastalık Sigortası\n3.2. Sağlık Sigortası Türleri – 3.2.2. Hayat ve Hayat Dışı Özelliklerine Göre Sağlık Sigortası Çeşitleri – 3.2.2.3. Seyahat Sağlık Sigortası",
           "D": "Sağlık Sigortası Ödeme Yöntemler\nSağlık Sigortası Ödeme Yöntemler\nSağlık Sigortası Ödeme Yöntemler\nSağlık Sigortası Ödeme Yöntemler\nSağlık Sigortası Ödeme Yöntemler\nSağlık Sigortası Ödeme Yöntemler\nSağlık Sigortası Ödeme Yöntemler",
-          "weights": "1,1,1,3,1,1,1"
+          "weights": "10,10,10,30,10,30,30"
         },
         {
           "theme": "Türkiye’de Sağlık Hizmetleri Finansmanı",
           "hours": "16",
           "E": "4.1. Sağlık Hizmetlerinin Piyasa Ekonomisi Aracılığıyla Finansmanı – 4.1.1. Sağlık Hizmetleri Finansmanı Ödeme Yöntemleri\n4.1. Sağlık Hizmetlerinin Piyasa Ekonomisi Aracılığıyla Finansmanı – 4.1.2. Cepten Ödemeler Yoluyla Sağlık Hizmetleri Finansmanı\n4.1. Sağlık Hizmetlerinin Piyasa Ekonomisi Aracılığıyla Finansmanı – 4.1.3. Özel Sağlık Sigortası Yoluyla Sağlık Hizmetleri Finansmanı\n4.2. Sağlık Hizmetlerinin Kamu Ekonomisi Aracılığıyla Finansmanı – 4.2.1. Zorunlu Sosyal Sigorta İle Sağlık Hizmetleri Finansmanı\n4.2. Sağlık Hizmetlerinin Kamu Ekonomisi Aracılığıyla Finansmanı – 4.2.2. Vergi Gelirleri İle Sağlık Hizmetleri Finansmanı",
           "D": "Türkiye’de Sağlık Hizmetleri Finansmanı\nTürkiye’de Sağlık Hizmetleri Finansmanı\nTürkiye’de Sağlık Hizmetleri Finansmanı\nTürkiye’de Sağlık Hizmetleri Finansmanı\nTürkiye’de Sağlık Hizmetleri Finansmanı",
-          "weights": "2,2,4,2,2"
+          "weights": "20,20,40,20,30"
         },
         {
           "theme": "Dünyada Ve Türkiye’de Sağlık Sigortası",
@@ -1174,28 +1174,28 @@
           "hours": "18",
           "E": "1.1. Sağlık Turizmi – 1.1.1. Turizm ve Özellikleri\n1.1. Sağlık Turizmi – 1.1.2. Turizm Çeşitleri\n1.1. Sağlık Turizmi – 1.1.3. Sağlık Turizmiyle İlgili Kavramlar\n1.1. Sağlık Turizmi – 1.1.4. Sağlık Turizminin Gelişmesine Katkı Sağlayan Faktörler\n1.1. Sağlık Turizmi – 1.1.5. Sağlık Turizminin Temel Özellikleri\n1.1. Sağlık Turizmi – 1.1.6. Sağlık Turizmi Çeşitleri\n1.1. Sağlık Turizmi – 1.1.7. Sağlık Turizminin Avantajları\n1.1. Sağlık Turizmi – 1.1.8. Sağlık Turizminin Diğer Turizm Türlerinden Farkı\n1.2. Sağlık Turizmi Paydaşları – 1.2.1. Sağlık Turizmi Paydaşlarınının Sınıflandırılması\n1.2. Sağlık Turizmi Paydaşları – 1.2.2. Türkiye’de Sağlık Turizminde Rol Alan Paydaşlar",
           "D": "Sağlık Turizmi kavramını açıklar.\nSağlık Turizmi kavramını açıklar.\nSağlık Turizmi kavramının paydaşlarını ayırt eder.\nÜlkemizdeki sağlık turizmi merkezlerini açıklar.\nÜlkemizin sağlık turizmi açısından özelliklerini açıklar.\nTermal su kaynakları kavramını açıklar.\nTermal su kaynakları kavramını açıklar.\nTermal su kaynaklarının kullanım alanlarını sıralar.\nTürkiye’deki termal turizm bölgeleri açıklar.\nDünyada sağlık turizmi bölgelerini açıklar.",
-          "weights": "1,1,3,1,1,4,4,2,1,1"
+          "weights": "10,10,30,10,10,40,10,10,10,130"
         },
         {
           "theme": "Türkiye’de Sağlık Turizmi Merkezleri",
           "hours": "18",
           "E": "2.1. Sağlık Turizmi Merkezleri – 2.1.1. Sağlık Turizmi Merkezleri ve Özellikleri\n2.1. Sağlık Turizmi Merkezleri – 2.1.2. Sağlık Turizmi Merkezlerinin Tarihçesi\n2.1. Sağlık Turizmi Merkezleri – 2.1.3. Türkiye’deki Sağlık Turizmi Merkezleri\n2.2. Türkiye’nin Sağlık Turizmi Açısından Özellikleri – 2.2.1. Türkiye’nin Sağlık Turizmi Açısından Güçlü Yönleri\n2.2. Türkiye’nin Sağlık Turizmi Açısından Özellikleri – 2.2.2. Türkiye’nin Sağlık Turizmi Açısından Zayıf Yönleri\n2.2. Türkiye’nin Sağlık Turizmi Açısından Özellikleri – 2.2.3. Sağlık Turizmi Alanında Türkiye’nin Fırsatları\n2.2. Türkiye’nin Sağlık Turizmi Açısından Özellikleri – 2.2.4. Sağlık Turizmi Alanında Türkiye’nin Dezavantajları\n2.2. Türkiye’nin Sağlık Turizmi Açısından Özellikleri – 2.2.5. Türkiye’de Sağlık Turizmi Politikaları",
           "D": "Türkiye’de Sağlık Turizmi Merkezleri\nTürkiye’de Sağlık Turizmi Merkezleri\nTürkiye’de Sağlık Turizmi Merkezleri\nTürkiye’de Sağlık Turizmi Merkezleri\nTürkiye’de Sağlık Turizmi Merkezleri\nTürkiye’de Sağlık Turizmi Merkezleri\nTürkiye’de Sağlık Turizmi Merkezleri\nTürkiye’de Sağlık Turizmi Merkezleri",
-          "weights": "3,3,9,1,1,1,1,1"
+          "weights": "30,30,90,10,10,5,5,30"
         },
         {
           "theme": "Termal Su Kaynakları",
           "hours": "16",
           "E": "3.1. Termal Su – 3.1.1. Termal Suların Oluşumu\n3.1. Termal Su – 3.1.2. Geçmişten Bugüne Termal Su\n3.1. Termal Su – 3.1.3. Türkiye’de Jeotermal Su Kaynakları\n3.1. Termal Su – 3.1.4. Termal Su İle İlgili Tanımlar\n3.1. Termal Su – 3.1.5. Termal Su Kaynaklarının Özellikleri\n3.1. Termal Su – 3.1.6. Jeotermal Sularda Çözünmüş Hâlde Bulunan Elementler\n3.2. Termal Su Kaynaklarının Kullanım Alanları – 3.2.1. Jeotermal Kaynakların Kullanım Alanları\n3.2. Termal Su Kaynaklarının Kullanım Alanları – 3.2.2. Termal Su Kaynaklarının İçeriğine Göre Sınıflandırılması",
           "D": "Termal Su Kaynakları\nTermal Su Kaynakları\nTermal Su Kaynakları\nTermal Su Kaynakları\nTermal Su Kaynakları\nTermal Su Kaynakları\nTermal Su Kaynakları\nTermal Su Kaynakları",
-          "weights": "2,4,2,3,3,4,4,4"
+          "weights": "20,40,20,30,20,20,40,40"
         },
         {
           "theme": "Dünyada Ve Türkiye’ De Sağlık Turizmi",
           "hours": "20",
           "E": "4.1. Türkiye’deki Termal Turizm Kent Bölge ve Merkezleri – 4.1.1. Güney Marmara Termal Turizm Bölgesi\n4.1. Türkiye’deki Termal Turizm Kent Bölge ve Merkezleri – 4.1.2. Güney Ege Termal Turizm Bölgesi\n4.1. Türkiye’deki Termal Turizm Kent Bölge ve Merkezleri – 4.1.3. Frigya Termal Turizm Bölgesi\n4.1. Türkiye’deki Termal Turizm Kent Bölge ve Merkezleri – 4.1.4. Orta Anadolu Termal Turizm Bölgesi / 4.1.5. Kuzey Anadolu Termal Turizm Merkezi\n4.1. Türkiye’deki Termal Turizm Kent Bölge ve Merkezleri – 4.1.6. Doğu Marmara Termal Turizm Merkezi\n4.1. Türkiye’deki Termal Turizm Kent Bölge ve Merkezleri – 4.1.7. Batı Karadeniz Termal Turizm Merkezi\n4.1. Türkiye’deki Termal Turizm Kent Bölge ve Merkezleri – 4.1.8. Termal Turizm Kent Merkezleri\n4.2. Dünyada Sağlık Turizmi Merkezleri – 4.2.1. Dünyada Sağlık Turizminin Önemi / 4.2.2. Hindistan\n4.2. Dünyada Sağlık Turizmi Merkezleri – 4.2.4. Singapur\n4.2. Dünyada Sağlık Turizmi Merkezleri – 4.2.5. Amerika Birleşik Devletleri (ABD)\n4.2. Dünyada Sağlık Turizmi Merkezleri – 4.2.6. Malezya\n4.2. Dünyada Sağlık Turizmi Merkezleri – 4.2.7. Almanya / 4.2.8. Meksika",
           "D": "Dünyada Ve Türkiye’ De Sağlık Turizmi\nDünyada Ve Türkiye’ De Sağlık Turizmi\nDünyada Ve Türkiye’ De Sağlık Turizmi\nDünyada Ve Türkiye’ De Sağlık Turizmi\nDünyada Ve Türkiye’ De Sağlık Turizmi\nDünyada Ve Türkiye’ De Sağlık Turizmi\nDünyada Ve Türkiye’ De Sağlık Turizmi\nDünyada Ve Türkiye’ De Sağlık Turizmi\nDünyada Ve Türkiye’ De Sağlık Turizmi\nDünyada Ve Türkiye’ De Sağlık Turizmi\nDünyada Ve Türkiye’ De Sağlık Turizmi\nDünyada Ve Türkiye’ De Sağlık Turizmi",
-          "weights": "4,2,3,2,1,1,6,2,1,1,1,1"
+          "weights": "40,20,30,20,10,10,60,20,10,5,5,10"
         }
       ],
       "hash": "3ef7679eae22043a385551176e04357a671f7773cdf0fb9dbfe83f6c2f708bdc",
@@ -1217,28 +1217,28 @@
           "hours": "13",
           "E": "1.1. Sağlık Turizmi ve Turistin Sağlığı – 1.1.1. Sağlık Turizmi\n1.1. Sağlık Turizmi ve Turistin Sağlığı – 1.1.2. Sağlık Turizminin Faydaları / 1.1.3. Sağlık Turizminde Türkiye’nin Yeri\n1.1. Sağlık Turizmi ve Turistin Sağlığı – 1.1.4. Sağlık Turizminin Özellikleri / 1.1.5. Turist Sağlığı\n1.1. Sağlık Turizmi ve Turistin Sağlığı – 1.1.6. Turist Sağlığı Kapsamında Turistlerin Karşılaşabileceği Sorunlar\n1.1. Sağlık Turizmi ve Turistin Sağlığı – 1.1.7. Turist Sağlığını Korumak İçin Alınacak Önlemler / 1.1.8. Turizm Sektöründe Çalışanların Sağlığı\n1.1. Sağlık Turizmi ve Turistin Sağlığı – 1.1.9. Turist Sağlığı ve Sağlık Turizminin Farkları / 1.2. Sağlık Turizmi Türleri – 1.2.1. Medikal (Tıbbi) Turizm\n1.2. Sağlık Turizmi Türleri – 1.2.2. Türkiye’de Medikal Turizm\n1.2. Sağlık Turizmi Türleri – 1.2.3. Termal Turizm / 1.2.4. Kür Uygulama Türleri\n1.2. Sağlık Turizmi Türleri – 1.2.5. Türkiye’de Termal Turizm / 1.2.6. Termal Turizm İşletmelerinin Özellikleri\n1.2. Sağlık Turizmi Türleri – 1.2.7. Yaşlı (Üçüncü Yaş) Turizmi\n1.2. Sağlık Turizmi Türleri – 1.2.8. Yaşlı Turizmi Talep Nedenleri / 1.2.9. Yaşlı Turistlerin Ortak Özellikleri\n1.2. Sağlık Turizmi Türleri – 1.2.10. Türkiye’de Yaşlı Turizmi / 1.2.11. Medikal, Termal ve İleri Yaş Turizminin Farkları",
           "D": "Sağlık Turizmi ve Turistin Sağlığı kavramları arasındaki farkları açıklar.\nSağlık Turizmi ve Turistin Sağlığı kavramları arasındaki farkları açıklar.\nSağlık Turizmi türlerini açıklar.\nSağlık Turizmi türlerini açıklar.\nHasta Hakları kavramını, sağlık personelinin, sağlık hizmetleri sunumunda sorumluluklarını açıklar.\nHasta Hakları kavramını, sağlık personelinin, sağlık hizmetleri sunumunda sorumluluklarını açıklar.\nSağlık turizmi ile ilgili yasal düzenlemeler açıklar.\nSağlık kurumlarındaki uluslararası hasta birimlerinin özellik ve görevlerini açıklar.\nSağlık kurumlarındaki uluslararası hasta birimlerinin özellik ve görevlerini açıklar.\nSağlık turizminde uluslararası hasta döngüsü paydaşlarını ve özelliklerini açıklar.\nSağlık turizminde uluslararası hasta döngüsü paydaşlarını ve özelliklerini açıklar.\nSağlık turizminde aracı kurum/kuruluşları sıralar.",
-          "weights": "2,3,1,1,2,3,1,2,2,2,1,1"
+          "weights": "20,30,10,10,10,30,10,20,20,5,5,70"
         },
         {
           "theme": "Sağlık Hukuku",
           "hours": "15",
           "E": "2.1. Hasta Hakları ve Sağlık Personeli Sorumlulukları – 2.1.1. Hasta Hakları\n2.1. Hasta Hakları ve Sağlık Personeli Sorumlulukları – 2.1.2. Sağlık Personelinin Hizmet Sunumundaki Sorumlulukları\n2.2. Sağlık Turizmi ile İlgili Yasal Düzenlemeler – 2.2.1. Uluslararası Sağlık Turizmi ve Turistin Sağlığı Hakkında Yönetmelik\n2.2. Sağlık Turizmi ile İlgili Yasal Düzenlemeler – 2.2.2. Kaplıca Yönetmeliği\n2.2. Sağlık Turizmi ile İlgili Yasal Düzenlemeler – 2.2.3. Konaklama Tesisleri Bünyesinde Kurulacak Sağlık Tesisleri Konulu Genelge\n2.2. Sağlık Turizmi ile İlgili Yasal Düzenlemeler – 2.2.4. 6322 Sayılı Kanunla Getirilen Sağlık Turizminde Gelir ve Kurumlar Vergisi İndirimi\n2.2. Sağlık Turizmi ile İlgili Yasal Düzenlemeler – 2.2.5. Uluslararası Sağlık Hizmetleri A.Ş (USHAŞ) Görev, Yetki ve Sorumluluğu",
           "D": "Sağlık Hukuku\nSağlık Hukuku\nSağlık Hukuku\nSağlık Hukuku\nSağlık Hukuku\nSağlık Hukuku\nSağlık Hukuku",
-          "weights": "5,4,3,2,2,1,1"
+          "weights": "50,40,30,20,20,10,80"
         },
         {
           "theme": "Sağlık Kurumlarında Sağlık Turizmi Yapılanması",
           "hours": "15",
           "E": "3.1. Sağlık Kurumlarındaki Uluslararası Hasta Birimi – 3.1.1. Uluslararası Hasta Birimi Özellikleri\n3.1. Sağlık Kurumlarındaki Uluslararası Hasta Birimi – 3.1.2. Uluslararası Hasta Birimi Görevleri\n3.1. Sağlık Kurumlarındaki Uluslararası Hasta Birimi – 3.1.3. Sağlık Turizm Hastasının İzleyeceği Yollar\n3.2. Sağlık Turizminde Uluslararası Hasta Döngüsü Paydaşları – 3.2.1. Uluslararası Hasta Döngüsü Paydaşları",
           "D": "Sağlık Kurumlarında Sağlık Turizmi Yapılanması\nSağlık Kurumlarında Sağlık Turizmi Yapılanması\nSağlık Kurumlarında Sağlık Turizmi Yapılanması\nSağlık Kurumlarında Sağlık Turizmi Yapılanması",
-          "weights": "3,2,2,2"
+          "weights": "30,20,20,110"
         },
         {
           "theme": "Sağlık Turizminde Aracı Kurum/Kuruluşlar",
           "hours": "15",
           "E": "4.1. Sağlık Turizmi Aracı Kurumlar – 4.1.1. Sağlık Turizminde Aracı Kurum/Kuruluşlar ile İlgili Usul ve Esaslar\n4.1. Sağlık Turizmi Aracı Kurumlar – 4.1.2. Sağlık Turizmi Aracı Kurum/Kuruluş Çeşitleri\n4.1. Sağlık Turizmi Aracı Kurumlar – 4.1.3. Aracı Kuruluşlarda Bulunması Gereken Özellikler\n4.2. Sağlık Turizmi Aracı Kurumların Görevleri – 4.2.1. Sağlık Turizmi Aracı Kuruluşların Görev ve Sorumlulukları\n4.2. Sağlık Turizmi Aracı Kurumların Görevleri – 4.2.2. Sağlık Turizminde Aracı Kurumların Yerine Getirmesi Gereken İşlemler\n4.2. Sağlık Turizmi Aracı Kurumların Görevleri – 4.2.3. Sağlık Turizmindeki Aracı Kurum/Kuruluşların Genel İşleyişi\n4.2. Sağlık Turizmi Aracı Kurumların Görevleri – 4.2.4. Sağlık Turizmi Aracı Kuruluşları Talep Nedenleri",
           "D": "Sağlık Turizminde Aracı Kurum/Kuruluşlar\nSağlık Turizminde Aracı Kurum/Kuruluşlar\nSağlık Turizminde Aracı Kurum/Kuruluşlar\nSağlık Turizminde Aracı Kurum/Kuruluşlar\nSağlık Turizminde Aracı Kurum/Kuruluşlar\nSağlık Turizminde Aracı Kurum/Kuruluşlar\nSağlık Turizminde Aracı Kurum/Kuruluşlar",
-          "weights": "2,2,3,1,2,1,1"
+          "weights": "20,20,30,10,20,10,70"
         },
         {
           "theme": "Sağlık Turizminde Devlet Desteği Ve Teşvikler",
@@ -1272,14 +1272,14 @@
           "hours": "36",
           "E": "2.1. Türkiye’deki Termal Sağlık Uygulamaları – 2.1.1. Termal Sağlık Uygulamalarının Gelişimi\n2.1. Türkiye’deki Termal Sağlık Uygulamaları – 2.1.2. Türkiye’de Termal Sağlık Uygulamalarında Önemli Merkezler – 2.1.2.1. Marmara Bölgesi Termal Sağlık Merkezleri\n2.1. Türkiye’deki Termal Sağlık Uygulamaları – 2.1.2. Türkiye’de Termal Sağlık Uygulamalarında Önemli Merkezler – 2.1.2.2. Ege Bölgesi\n2.1. Türkiye’deki Termal Sağlık Uygulamaları – 2.1.2. Türkiye’de Termal Sağlık Uygulamalarında Önemli Merkezler – 2.1.2.3. İç Anadolu Bölgesi\n2.1. Türkiye’deki Termal Sağlık Uygulamaları – 2.1.2. Türkiye’de Termal Sağlık Uygulamalarında Önemli Merkezler – 2.1.2.4. Doğu Anadolu Bölgesi\n2.1. Türkiye’deki Termal Sağlık Uygulamaları – 2.1.2. Türkiye’de Termal Sağlık Uygulamalarında Önemli Merkezler – 2.1.2.5. Karadeniz Bölgesi\n2.1. Türkiye’deki Termal Sağlık Uygulamaları – 2.1.2. Türkiye’de Termal Sağlık Uygulamalarında Önemli Merkezler – 2.1.2.6. Güneydoğu Anadolu Bölgesi\n2.1. Türkiye’deki Termal Sağlık Uygulamaları – 2.1.2. Türkiye’de Termal Sağlık Uygulamalarında Önemli Merkezler – 2.1.2.7. Akdeniz Bölgesi\n2.2. Dünyada Termal Sağlık Uygulamaları – 2.2.1. Dünyada Termal Sağlık Uygulamalarının Gelişimi\n2.2. Dünyada Termal Sağlık Uygulamaları – 2.2.2. Termal Sağlık Uygulamalarında Dünyadaki Önemli Merkezler – 2.2.2.1. Japonya\n2.2. Dünyada Termal Sağlık Uygulamaları – 2.2.2. Termal Sağlık Uygulamalarında Dünyadaki Önemli Merkezler – 2.2.2.2. Almanya\n2.2. Dünyada Termal Sağlık Uygulamaları – 2.2.2. Termal Sağlık Uygulamalarında Dünyadaki Önemli Merkezler – 2.2.2.3. Fransa\n2.2. Dünyada Termal Sağlık Uygulamaları – 2.2.2. Termal Sağlık Uygulamalarında Dünyadaki Önemli Merkezler – 2.2.2.4. Macaristan\n2.2. Dünyada Termal Sağlık Uygulamaları – 2.2.2. Termal Sağlık Uygulamalarında Dünyadaki Önemli Merkezler – 2.2.2.5. İtalya\n2.2. Dünyada Termal Sağlık Uygulamaları – 2.2.2. Termal Sağlık Uygulamalarında Dünyadaki Önemli Merkezler – 2.2.2.6. Çekya\n2.2. Dünyada Termal Sağlık Uygulamaları – 2.2.2. Termal Sağlık Uygulamalarında Dünyadaki Önemli Merkezler – 2.2.2.7. İspanya\n2.2. Dünyada Termal Sağlık Uygulamaları – 2.2.2. Termal Sağlık Uygulamalarında Dünyadaki Önemli Merkezler – 2.2.2.8. Rusya",
           "D": "Dünyada Ve Türkiye’de Termal Sağlık Uygulamaları\nDünyada Ve Türkiye’de Termal Sağlık Uygulamaları\nDünyada Ve Türkiye’de Termal Sağlık Uygulamaları\nDünyada Ve Türkiye’de Termal Sağlık Uygulamaları\nDünyada Ve Türkiye’de Termal Sağlık Uygulamaları\nDünyada Ve Türkiye’de Termal Sağlık Uygulamaları\nDünyada Ve Türkiye’de Termal Sağlık Uygulamaları\nDünyada Ve Türkiye’de Termal Sağlık Uygulamaları\nDünyada Ve Türkiye’de Termal Sağlık Uygulamaları\nDünyada Ve Türkiye’de Termal Sağlık Uygulamaları\nDünyada Ve Türkiye’de Termal Sağlık Uygulamaları\nDünyada Ve Türkiye’de Termal Sağlık Uygulamaları\nDünyada Ve Türkiye’de Termal Sağlık Uygulamaları\nDünyada Ve Türkiye’de Termal Sağlık Uygulamaları\nDünyada Ve Türkiye’de Termal Sağlık Uygulamaları\nDünyada Ve Türkiye’de Termal Sağlık Uygulamaları\nDünyada Ve Türkiye’de Termal Sağlık Uygulamaları",
-          "weights": "3,4,5,1,1,1,1,2,3,1,1,1,1,1,2,1,1"
+          "weights": "30,40,50,10,10,10,10,10,30,10,10,5,5,10,10,10,20"
         },
         {
           "theme": "Balneoterapi Uygulamaları",
           "hours": "36",
           "E": "3.1. İnternal Balneoterapi Uygulamaları – 3.1.1. Balneoterapi\n3.1. İnternal Balneoterapi Uygulamaları – 3.1.2. Balneolojik Kaynaklar – 3.1.2.1. Balneolojik Sular\n3.1. İnternal Balneoterapi Uygulamaları – 3.1.2. Balneolojik Kaynaklar – 3.1.2.2. Peloidler\n3.1. İnternal Balneoterapi Uygulamaları – 3.1.2. Balneolojik Kaynaklar – 3.1.2.3. Balneolojik Gazlar\n3.1. İnternal Balneoterapi Uygulamaları – 3.1.3. Balneoterapinin Endikasyon ve Kontrendikasyonları\n3.1. İnternal Balneoterapi Uygulamaları – 3.1.4. Balneoterapi Yöntemleri – 3.1.4.1. İçme Kürleri\n3.1. İnternal Balneoterapi Uygulamaları – 3.1.4. Balneoterapi Yöntemleri – 3.1.4.2. İnhalasyon Uygulamaları\n3.1. İnternal Balneoterapi Uygulamaları – 3.1.4. Balneoterapi Yöntemleri – 3.1.4.3. Lavajlar (İrrigasyonlar)\n3.2. Eksternal Balneoterapi Uygulamaları – 3.2.1. Banyoların Etki Mekanizmaları – 3.2.1.1. Banyoların Mekanik Etkileri\n3.2. Eksternal Balneoterapi Uygulamaları – 3.2.1. Banyoların Etki Mekanizmaları – 3.2.1.2. Banyoların Termik Etkileri\n3.2. Eksternal Balneoterapi Uygulamaları – 3.2.1. Banyoların Etki Mekanizmaları – 3.2.1.3. Banyoların Kimyasal Etkileri\n3.2. Eksternal Balneoterapi Uygulamaları – 3.2.1. Banyoların Etki Mekanizmaları – 3.2.1.4. Banyoların Genel Etkileri\n3.2. Eksternal Balneoterapi Uygulamaları – 3.2.2. Termomineralli Sularla Yapılan Banyolar\n3.2. Eksternal Balneoterapi Uygulamaları – 3.2.3. Gaz Banyoları",
           "D": "Balneoterapi Uygulamaları\nBalneoterapi Uygulamaları\nBalneoterapi Uygulamaları\nBalneoterapi Uygulamaları\nBalneoterapi Uygulamaları\nBalneoterapi Uygulamaları\nBalneoterapi Uygulamaları\nBalneoterapi Uygulamaları\nBalneoterapi Uygulamaları\nBalneoterapi Uygulamaları\nBalneoterapi Uygulamaları\nBalneoterapi Uygulamaları\nBalneoterapi Uygulamaları\nBalneoterapi Uygulamaları",
-          "weights": "1,1,1,1,4,2,1,4,2,1,1,1,5,5"
+          "weights": "10,10,13,13,13,20,10,40,20,10,10,25,25,30"
         },
         {
           "theme": "Peloidoterapi Uygulamaları",

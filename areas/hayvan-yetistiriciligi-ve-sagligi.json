@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 4,
+  "version": 5,
   "area": "Hayvan Yetiştiriciliği ve Sağlığı",
   "courses": [
     {
@@ -17,7 +17,7 @@
           "skills": "SDB2.1, SDB2.2",
           "values": "D5.2, D16.3, D17.2, D18.3",
           "literacy": "OB1, OB4, OB7",
-          "weights": "3,5,2,13,4,2,3,7,2,5,2,2"
+          "weights": "30,50,20,130,40,20,30,70,20,50,20,100"
         },
         {
           "theme": "Büyükbaş Hayvan Seçimi",
@@ -28,7 +28,7 @@
           "skills": "SDB2.1",
           "values": "D17.2",
           "literacy": "OB3, OB4, OB7",
-          "weights": "6,3,4,5,5,3,3"
+          "weights": "60,30,40,50,50,30,190"
         },
         {
           "theme": "Küçükbaş Hayvan Seçimi",
@@ -39,7 +39,7 @@
           "skills": "SDB2.1",
           "values": "D16.3",
           "literacy": "OB2, OB3, OB4",
-          "weights": "17,3,3,1,4,1,1,1"
+          "weights": "170,30,30,10,40,10,10,70"
         },
         {
           "theme": "Kanatlı Hayvan Seçimi",
@@ -50,7 +50,7 @@
           "skills": "SDB2.1",
           "values": "D16.3",
           "literacy": "OB1, OB4, OB7",
-          "weights": "5,4,5,3,2,1,1"
+          "weights": "50,40,50,30,20,10,70"
         },
         {
           "theme": "Hayvanların Yem İhtiyacını Temin",
@@ -61,7 +61,7 @@
           "skills": "SDB2.1, SDB2.2",
           "values": "D16.3, D17.2",
           "literacy": "OB2, OB3, OB7",
-          "weights": "1,2,16,4,2,3,1,3,3,3"
+          "weights": "10,20,160,40,20,30,10,30,30,50"
         },
         {
           "theme": "Yemleri Depolama",
@@ -71,7 +71,7 @@
           "steps": "Kaba yemleri depolama koşullarına göre uygun depolarda muhafaza etmek. Kesif yemleri depolama koşullarına göre uygun depolarda muhafaza etmek. Yem katkı maddelerini uygun koşullarda muhafaza etmek. Yem saklama koşullarını kontrol etmek. Yemin fiziksel kontrolünü yapmak.",
           "values": "D17.2, D18.2",
           "literacy": "OB3, OB4",
-          "weights": "3,2,2,3,1,3,4,4"
+          "weights": "30,20,20,30,10,30,40,40"
         }
       ],
       "hash": "f61f1a28222618224ed0549238ae463d32aa4b1df540036d0831f6a9ec6bdffb",
@@ -97,7 +97,7 @@
           "skills": "SDB2.1, SDB3.3",
           "values": "D16.3",
           "literacy": "OB2, OB3",
-          "weights": "1,19,4,2,3,2,4,2,2,7,7"
+          "weights": "10,190,40,20,30,20,40,20,20,70,20"
         },
         {
           "theme": "Hayvanlarda Deri ve Mukoza",
@@ -108,7 +108,7 @@
           "skills": "SDB2.1",
           "values": "D16.3, D18.1, D17.2",
           "literacy": "OB2",
-          "weights": "2,11,1,3,3"
+          "weights": "20,110,10,30,20"
         },
         {
           "theme": "Hayvanlarda Sindirim Sistemi",
@@ -119,7 +119,7 @@
           "skills": "SDB2.1, SDB2.2, SDB3.3",
           "values": "D16.3, D18.1",
           "literacy": "OB2, OB4",
-          "weights": "9,5,1,3,4,2,4,5,5"
+          "weights": "90,50,10,30,40,20,40,50,20"
         },
         {
           "theme": "Hayvanlarda Solunum ve Dolaşım Sistemi",
@@ -130,7 +130,7 @@
           "skills": "SDB2.1",
           "values": "D16.3",
           "literacy": "OB2, OB7",
-          "weights": "1,2,5,6,2,3,2,4,2,5,5,5"
+          "weights": "10,20,50,60,20,30,20,40,20,50,50,20"
         },
         {
           "theme": "Hayvanlarda Boşaltım Sistemi ve Genital Sistem",
@@ -141,7 +141,7 @@
           "skills": "SDB2.1, SDB3.3",
           "values": "D16.3, D18.1",
           "literacy": "OB2, OB7",
-          "weights": "9,2,6,2,6,6"
+          "weights": "90,20,60,20,60,20"
         },
         {
           "theme": "Hayvanlarda Sinir Sistemi",
@@ -152,7 +152,7 @@
           "skills": "SDB2.2",
           "values": "D16.3, D18.1",
           "literacy": "OB2",
-          "weights": "8,4,4"
+          "weights": "80,40,160"
         }
       ],
       "hash": "8d1586dfb19e3402edc7eb9c8586cf98815a1a4e0eb05f281eba28835536307c",
@@ -174,28 +174,28 @@
           "hours": "12",
           "E": "1.1. Kişisel Hijyen – 1.1.1. Vücut (Beden) Temizliği\n1.1. Kişisel Hijyen – 1.1.2. Banyo Yapmanın Önemi\n1.1. Kişisel Hijyen – 1.1.3. El ve Ayak Bakımı\n1.1. Kişisel Hijyen – 1.1.4. Ağız ve Diş Bakımı / 1.1.5. Tırnak Bakımı\n1.1. Kişisel Hijyen – 1.1.6. Cilt Bakımı ve Sağlığı\n1.1. Kişisel Hijyen – 1.1.7. Eldiven Çeşitleri ve Eldiven Giyme Çıkartma Tekniği\n1.1. Kişisel Hijyen – 1.1.8. İş Kıyafetleri ve Koruyucu Malzemeler\n1.2. Bulaşıcı Hastalıklara Karşı Alınacak Önlemler – 1.2.1. Zoonoz Hastalıklar / 1.2.2. Enfeksiyon Etkenlerinin İnsana Bulaşma Şekilleri\n1.2. Bulaşıcı Hastalıklara Karşı Alınacak Önlemler – 1.2.3. Hastalıkların Bulaşmasına Karşı Alınması Gereken Önlemler\n1.2. Bulaşıcı Hastalıklara Karşı Alınacak Önlemler – 1.2.4. Kontamine Olmuş İş Kıyafetinin Temizlik ve Dezenfeksiyonu\n1.3. İş Sağlığı ve Güvenliği Önlemleri – 1.3.1. İş Sağlığı ve Güvenliği\n1.3. İş Sağlığı ve Güvenliği Önlemleri – 1.3.2. İş Yerinde Risk Analizi / 1.3.3. Risklere Karşı Alınabilecek Önlemler",
           "D": "Gerekli araç gereci kullanarak düzenli aralıklarla kişisel temizlik yapar.\nGerekli araç gereci kullanarak düzenli aralıklarla kişisel temizlik yapar.\nGerekli araç gereci kullanarak düzenli aralıklarla kişisel temizlik yapar.\nGerekli araç gereci kullanarak düzenli aralıklarla kişisel temizlik yapar.\nBulaşıcı ve zoonoz hastalıklara karşı özel önlem alır.\nBulaşıcı ve zoonoz hastalıklara karşı özel önlem alır.\nBulaşıcı ve zoonoz hastalıklara karşı özel önlem alır.\nBulaşıcı ve zoonoz hastalıklara karşı özel önlem alır.\nMevzuata uygun olarak iş sağlığı ve güvenliği önlemlerini alır.\nMevzuata uygun olarak iş sağlığı ve güvenliği önlemlerini alır.\nMevzuata uygun olarak iş sağlığı ve güvenliği önlemlerini alır.\nMevzuata uygun olarak iş sağlığı ve güvenliği önlemlerini alır.",
-          "weights": "2,3,4,3,2,2,3,5,5,2,2,2"
+          "weights": "15,15,40,30,20,20,30,50,10,10,25,25"
         },
         {
           "theme": "Mikroorganizmaların Özellikleri",
           "hours": "28",
           "E": "2.1. Mikroskop Ayarları ve Preparat İnceleme Yöntemleri – 2.1.1. Mikroskop Çeşitleri\n2.1. Mikroskop Ayarları ve Preparat İnceleme Yöntemleri – 2.1.2. Mikroskobun Kısımları ve İşlevleri / 2.1.3. Mikroskop Kullanımında Dikkat Edilecek Noktalar\n2.1. Mikroskop Ayarları ve Preparat İnceleme Yöntemleri – 2.1.4. Preparat Hazırlama\n2.1. Mikroskop Ayarları ve Preparat İnceleme Yöntemleri – 2.1.5. Mikroskopta Preparat İnceleme Basamakları / 2.1.6. Mikroskobun Temizliği ve Bakımı\n2.2. Bakterilerin Özellikleri – 2.2.1. Mikroorganizmalar\n2.2. Bakterilerin Özellikleri – 2.2.2. Mikroorganizmaların Sınıflandırılması / 2.2.3. Mikroorganizmaların İsimlendirilmesi\n2.2. Bakterilerin Özellikleri – 2.2.4. Bakteriler\n2.3. Mantarlar (funguslar) – 2.3.1. Mantarların (Fungusların) Özellikleri / 2.3.2. Mantarların Sınıflandırılması\n2.3. Mantarlar (funguslar) – 2.3.3. Mayalar\n2.3. Mantarlar (funguslar) – 2.3.4. Küfler / 2.3.5. Maya ve Küf Preparatı Hazırlama Tekniği\n2.4. Virüslerin Özellikleri – 2.4.1. Virüslerin Sınıflandırılması\n2.4. Virüslerin Özellikleri – 2.4.2. Virüslerin Genel Özellikleri / 2.4.3. Virüslerden Kaynaklanan Önemli Hastalıklar",
           "D": "Mikroskop ayarları ve preparat inceleme yöntemleri açıklar.\nMikroskop ayarları ve preparat inceleme yöntemleri açıklar.\nMikroskop ayarları ve preparat inceleme yöntemleri açıklar.\nMikroskop ayarları ve preparat inceleme yöntemleri açıklar.\nMikroskop ayarları ve preparat inceleme yöntemleri açıklar.\nMikroskop ayarları ve preparat inceleme yöntemleri açıklar.\nMikroskop ayarları ve preparat inceleme yöntemleri açıklar.\nMikroskop ayarları ve preparat inceleme yöntemleri açıklar.\nMikroskop ayarları ve preparat inceleme yöntemleri açıklar.\nMikroskop ayarları ve preparat inceleme yöntemleri açıklar.\nMikroskop ayarları ve preparat inceleme yöntemleri açıklar.\nMikroskop ayarları ve preparat inceleme yöntemleri açıklar.",
-          "weights": "3,3,3,3,1,3,7,1,2,6,1,1"
+          "weights": "30,30,15,15,10,30,70,10,20,60,10,20"
         },
         {
           "theme": "Dezenfeksiyon ve Antisepsi",
           "hours": "18",
           "E": "3.1. Dezenfeksiyon Öncesi Hazırlıklar – 3.1.1. Dezenfeksiyon ve Antisepsi ile İlgili Terimler / 3.1.2. Dezenfeksiyonun Önemi\n3.1. Dezenfeksiyon Öncesi Hazırlıklar – 3.1.3. Dezenfeksiyon Amacıyla Kullanılan Kimyasal Maddeler ve Etki Mekanizmaları / 3.1.4. Dezenfektanların Kombine Edilerek Birlikte Kullanılması / 3.1.5. Dezenfektanlarda Aranacak Özellikler\n3.1. Dezenfeksiyon Öncesi Hazırlıklar – 3.1.6. Dezenfeksiyon İşlemini Etkileyen Temel Faktörler / 3.1.7. Dezenfektanların Hazırlanması ve Kullanılmasında Dikkat Edilecek Noktalar / 3.1.8. Etkilerine Göre Dezenfektanlar\n3.1. Dezenfeksiyon Öncesi Hazırlıklar – 3.1.9. Dezenfektan Solüsyonu Hazırlarken Uyulması Gereken Kurallar / 3.1.10. Dezenfeksiyon Öncesi Temizliğin Önemi / 3.1.11. Bulaşıcı Hayvan Hastalıkları ile Mücadelede Temizlik ve Dezenfeksiyon\n3.1. Dezenfeksiyon Öncesi Hazırlıklar – 3.1.12. Yüzey Dezenfeksiyonu ve Önemi / 3.1.13. Temizlikte Deterjan Kullanımı / 3.1.14. Genel Temizlik Kuralları\n3.1. Dezenfeksiyon Öncesi Hazırlıklar – 3.1.15. Temizlikte Kullanılan Araç Gereçler / 3.1.16. Dezenfeksiyon Öncesi Yapılması Gereken Temizlikler / 3.1.17. Önemli Dezenfektanlar\n3.1. Dezenfeksiyon Öncesi Hazırlıklar – 3.1.18. Barınakların, Çiftlik Malzemelerinin ve Nakil Araçlarının Temizlenmesi\n3.2. Dezenfeksiyon Yöntemleri – 3.2.4. Yüzde Çözelti Hazırlama ve Yoğun Çözeltilerin Seyreltilmeleri / 3.2.5. Kapalı Hayvan Barınaklarının Dezenfeksiyonu / 3.2.6. Çiftlik Malzemelerinin Dezenfeksiyonu\n3.2. Dezenfeksiyon Yöntemleri – 3.2.7. Dezenfeksiyon İşleminden Sonra Belge Düzenlenmesi / 3.2.8. Hayvan Nakil Araçlarının Dezenfeksiyonu / 3.2.9. Fumigasyon Yöntemi İle Dezenfeksiyon\n3.3. Antisepsi İşlemleri – 3.3.1. Antiseptik Olarak Kullanılan Kimyasal Maddeler / 3.3.2. Antiseptiklerde Aranacak Özellikler / 3.3.3. Asepsi ve Antisepsiyi Etkileyen Faktörler\n3.3. Antisepsi İşlemleri – 3.3.4. Antiseptiklerin Kullanılmasında Dikkat Edilecek Noktalar / 3.3.5. Antiseptiklerin Hazırlanması / 3.3.6. Ellerin (Cilt-Deri) Antisepsisinde Kullanılacak Ürünler, Kimyasal Maddeler\n3.3. Antisepsi İşlemleri – 3.3.7. El (Cilt-Deri) Antiseptiklerinin Kullanılmasında Dikkat Edilecek Hususlar / 3.3.8. Cerrahi El Temizliği ve Antisepsisi / 3.3.9. Derinin Antisepsisi Öncesi Temizliği ve Antisepsi Tekniği",
           "D": "Talimata uygun şekilde dezenfeksiyon öncesi hazırlıkları yapar.\nTalimata uygun şekilde dezenfeksiyon öncesi hazırlıkları yapar.\nTalimata uygun şekilde dezenfeksiyon öncesi hazırlıkları yapar.\nTalimata uygun şekilde dezenfeksiyon öncesi hazırlıkları yapar.\nTalimata uygun şekilde dezenfeksiyon öncesi hazırlıkları yapar.\nTalimata uygun şekilde dezenfeksiyon öncesi hazırlıkları yapar.\nKişisel hijyen tedbirlerini alarak uygun yöntemle tekniğine\nKişisel hijyen tedbirlerini alarak uygun yöntemle tekniğine\nKişisel hijyen tedbirlerini alarak uygun yöntemle tekniğine\nKişisel hijyen tedbirlerini alarak uygun yöntemle tekniğine\nKişisel hijyen tedbirlerini alarak uygun yöntemle tekniğine\nKişisel hijyen tedbirlerini alarak uygun yöntemle tekniğine",
-          "weights": "2,2,4,1,1,3,6,2,5,3,2,2"
+          "weights": "20,20,40,10,10,30,60,20,50,30,20,30"
         },
         {
           "theme": "Sterilizasyon",
           "hours": "14",
           "E": "4.1. Sterilizasyon Öncesi Hazırlıklar – 4.1.1. Sterilizasyonun Tanımı ve Önemi\n4.1. Sterilizasyon Öncesi Hazırlıklar – 4.1.2. Sterilizasyon Yöntemlerinin Sınıflandırılması\n4.1. Sterilizasyon Öncesi Hazırlıklar – 4.1.3. Sterilize Edilecek Araç Gereçlerin Özellikleri\n4.1. Sterilizasyon Öncesi Hazırlıklar – 4.1.4. Sterilizasyona Hazırlık\n4.2. Isıl İşlem Uygulamaları ile Sterilizasyon Yöntemleri – 4.2.1. Kuru Isıl İşlemle Sterilizasyon\n4.2. Isıl İşlem Uygulamaları ile Sterilizasyon Yöntemleri – 4.2.2. Buharla Sterilizasyon\n4.2. Isıl İşlem Uygulamaları ile Sterilizasyon Yöntemleri – 4.2.3. Sterilizasyonun Devamlılığının Sağlanması\n4.3. Kimyasal Yöntemle Sterilizasyon – 4.3.1. Kimyasal Yöntemlerle Sterilizasyon Gerektiren Durumlar\n4.3. Kimyasal Yöntemle Sterilizasyon – 4.3.2. Sterilizasyon Amacıyla Kullanılan Kimyasal Maddeler\n4.3. Kimyasal Yöntemle Sterilizasyon – 4.3.3. Kimyasal Yöntemle Sterilizasyonun Uygulanma Şekilleri\n4.3. Kimyasal Yöntemle Sterilizasyon – 4.3.4. Kimyasalların Metaller Üzerindeki Korozyon Etkisinin Önlenmesi",
           "D": "Uygulanacak sterilizasyon yöntemine göre sterilizasyon öncesi hazırlıkları yapar.\nUygulanacak sterilizasyon yöntemine göre sterilizasyon öncesi hazırlıkları yapar.\nUygulanacak sterilizasyon yöntemine göre sterilizasyon öncesi hazırlıkları yapar.\nUygulanacak sterilizasyon yöntemine göre sterilizasyon öncesi hazırlıkları yapar.\nUygulanacak sterilizasyon yöntemine göre sterilizasyon öncesi hazırlıkları yapar.\nUygulanacak sterilizasyon yöntemine göre sterilizasyon öncesi hazırlıkları yapar.\nİş sağlığı ve güvenliği tedbirlerini alarak ısı yöntemlerini uygulayarak sterilizasyon yapar.\nİş sağlığı ve güvenliği tedbirlerini alarak ısı yöntemlerini uygulayarak sterilizasyon yapar.\nİş sağlığı ve güvenliği tedbirlerini alarak ısı yöntemlerini uygulayarak sterilizasyon yapar.\nİş sağlığı ve güvenliği tedbirlerini alarak ısı yöntemlerini uygulayarak sterilizasyon yapar.\nİş sağlığı ve güvenliği tedbirlerini alarak ısı yöntemlerini uygulayarak sterilizasyon yapar.",
-          "weights": "1,1,1,6,3,5,5,1,2,1,1"
+          "weights": "10,5,5,60,30,50,50,10,20,10,20"
         }
       ],
       "hash": "af5499fde3f2c18b5213512e36daaa69834f5304804351d7e2b00893248451d7",
@@ -326,14 +326,14 @@
           "hours": "10",
           "E": "2.1. Otlak Kapasitesi ve Otlatma Sistemleri – 2.1.1. Meralardan Yararlanmanın Teknik Esasları ve Otlatmanın Planlanması\n2.1. Otlak Kapasitesi ve Otlatma Sistemleri – 2.1.2. Otlatma Mevsimi ve Otlatma Olgunluğu Evresi / 2.1.3. Hayvan Tür ve Sayısına Göre Otlak Kapasitesinin Hesaplanması\n2.1. Otlak Kapasitesi ve Otlatma Sistemleri – 2.1.4. Otlatma Sistemleri\n2.2. Hayvanları Yaylada ve Merada Otlatma – 2.2.1. Yaylaların Hayvancılık Açısından Önemi / 2.2.2. Hayvanları Merada Otlatmanın Faydaları\n2.2. Hayvanları Yaylada ve Merada Otlatma – 2.2.3. Yaylada Bulunması Gereken Özellikler\n2.2. Hayvanları Yaylada ve Merada Otlatma – 2.2.4. Zararlı ve Zehirli Bitkilere Karşı Alınması Gereken Önlemler / 2.2.5. Mera ve Yaylada Sürü Yönetimi\n2.2. Hayvanları Yaylada ve Merada Otlatma – 2.2.6. Yaylaya ve Meraya Çıkmadan Önce Yapılması Gereken Hazırlıklar\n2.2. Hayvanları Yaylada ve Merada Otlatma – 2.2.7. Yaylada Yapılan İşlemler / 2.2.8. Hayvanları Yaylada ve Merada Otlatırken Dikkat Edilmesi Gereken Hususlar\n2.3. Hayvanları Sulama – 2.3.1. Hayvanların Su İhtiyacı\n2.3. Hayvanları Sulama – 2.3.2. Hayvanlara Verilecek Suyun Özellikleri / 2.3.3. Hayvanların Sulanmasında Kullanılan Araç Gereç ve Sistemler",
           "D": "Hayvan türü ve sayısına göre otlakların otlatma kapasitesini ve otlatma sistemlerini açıklar.\nHayvan türü ve sayısına göre otlakların otlatma kapasitesini ve otlatma sistemlerini açıklar.\nHayvan türü ve sayısına göre otlakların otlatma kapasitesini ve otlatma sistemlerini açıklar.\nHayvan türü ve sayısına göre otlakların otlatma kapasitesini ve otlatma sistemlerini açıklar.\nHayvan türü ve sayısına göre otlakların otlatma kapasitesini ve otlatma sistemlerini açıklar.\nBüyükbaş ve küçükbaş hayvanların yaylada ve merada otlatılması ile ilgili işlemleri açıklar.\nBüyükbaş ve küçükbaş hayvanların yaylada ve merada otlatılması ile ilgili işlemleri açıklar.\nBüyükbaş ve küçükbaş hayvanların yaylada ve merada otlatılması ile ilgili işlemleri açıklar.\nBüyükbaş ve küçükbaş hayvanların yaylada ve merada otlatılması ile ilgili işlemleri açıklar.\nBüyükbaş ve küçükbaş hayvanların yaylada ve merada otlatılması ile ilgili işlemleri açıklar.",
-          "weights": "1,1,6,1,1,3,1,1,2,2"
+          "weights": "10,10,60,10,15,15,10,10,20,50"
         },
         {
           "theme": "Büyükbaş Hayvanların Bakım ve Beslenmesi",
           "hours": "30",
           "E": "3.1. Buzağıların Bakımı ve Beslenmesi – 3.1.1. Buzağı Beslenmesinin Önemi ve Buzağı Beslemede Dikkat Edilecek Hususlar / 3.1.2. Buzağı Kulübelerinin ve Kulübe Ekipmanlarının Özellikleri\n3.1. Buzağıların Bakımı ve Beslenmesi – 3.1.3. Buzağı Barınağının Temizliği ve Dezenfeksiyonu / 3.1.4. Ağız Sütü / 3.1.5. Buzağıları Besleme Yöntemleri\n3.1. Buzağıların Bakımı ve Beslenmesi – 3.1.6. Buzağıların Kulübelerde Bakımı ve Beslenmesi / 3.1.7. Buzağı Başlangıç Yemlerinin ve Büyütme Yemlerinin Özellikleri\n3.1. Buzağıların Bakımı ve Beslenmesi – 3.1.8. Buzağıların Sütten Kesilmesi / 3.1. Buzağıların Bakımı ve Beslenmesi – 3.1.9. Süt Danası Yetiştiriciliği / 3.2. Gebe Büyükbaş Hayvanların Beslenmesi – 3.2.1. Düvelerin Yem İhtiyacı, Bakımı ve Beslenmesi\n3.2. Gebe Büyükbaş Hayvanların Beslenmesi – 3.2.2. Gebe Hayvanlara Verilecek Yemlerin Özellikleri / 3.2.3. Gebe Büyükbaş Hayvanların Yem İhtiyacı, Bakımı ve Beslenmesi\n3.2. Gebe Büyükbaş Hayvanların Beslenmesi – 3.2.4. Gebe Hayvanların Doğum Öncesi Bakımı ve Beslenmesinde Dikkat Edilecek Hususlar\n3.3. Laktasyon Dönemindeki Büyükbaş Hayvanların Beslenmesi – 3.3.3. Metabolizma Hastalıklarına Karşı Alınacak Önlemler / 3.3.4. Yemleme Sistemleri\n3.3. Laktasyon Dönemindeki Büyükbaş Hayvanların Beslenmesi – 3.3.5. Süt Sığırlarında Kuru Madde Tüketimi ve Bunu Etkileyen Faktörler\n3.4. Kasaplık Büyükbaş Hayvanların Beslenmesi – 3.4.1. Besiye Alınacak Hayvanların Özellikleri / 3.4.2. Besi Programı Hazırlamanın Önemi ve Besi Programı Hazırlarken Dikkat Edilecek Hususlar\n3.4. Kasaplık Büyükbaş Hayvanların Beslenmesi – 3.4.3. Besiye Alınan Büyükbaş Hayvanların Yaşama ve Verim Payı Besin İhtiyacı / 3.4.4. Besi Programları / 3.4.5. Düve Besisi\n3.4. Kasaplık Büyükbaş Hayvanların Beslenmesi – 3.4.6. Besi Hayvanlarının Bakımında ve Beslenmesinde Dikkat Edilecek Hususlar / 3.4.7. Besi Performansı, Besi Süresi ve Besiden Çıkarma\n3.5. Boğaların Beslenmesi – 3.5.1. Damızlık Boğa Adayı Buzağıların Seçimi / 3.5.2. Boğa Adaylarının Besin ve Yem İhtiyaçları / 3.5.3. Boğaların Beslenme Dönemleri",
           "D": "Buzağıların bakım ve beslenmesi ile ilgili ilke ve yöntemleri açıklar.\nBuzağıların bakım ve beslenmesi ile ilgili ilke ve yöntemleri açıklar.\nBuzağıların bakım ve beslenmesi ile ilgili ilke ve yöntemleri açıklar.\nBuzağıların bakım ve beslenmesi ile ilgili ilke ve yöntemleri açıklar.\nGebe büyükbaş hayvanların bakım ve beslenmesi ile ilgili ilke ve yöntemleri açıklar.\nGebe büyükbaş hayvanların bakım ve beslenmesi ile ilgili ilke ve yöntemleri açıklar.\nGebe büyükbaş hayvanların bakım ve beslenmesi ile ilgili ilke ve yöntemleri açıklar.\nGebe büyükbaş hayvanların bakım ve beslenmesi ile ilgili ilke ve yöntemleri açıklar.\nLaktasyon dönemindeki büyükbaş hayvanların bakım ve beslenmesi ile ilgili ilke ve yöntemleri açıklar.\nLaktasyon dönemindeki büyükbaş hayvanların bakım ve beslenmesi ile ilgili ilke ve yöntemleri açıklar.\nLaktasyon dönemindeki büyükbaş hayvanların bakım ve beslenmesi ile ilgili ilke ve yöntemleri açıklar.\nLaktasyon dönemindeki büyükbaş hayvanların bakım ve beslenmesi ile ilgili ilke ve yöntemleri açıklar.",
-          "weights": "1,3,1,3,1,2,3,3,1,2,3,3"
+          "weights": "10,30,10,30,10,20,30,30,10,20,30,30"
         },
         {
           "theme": "Küçükbaş Hayvanların Bakım ve Beslenmesi",
@@ -352,7 +352,7 @@
           "hours": "12",
           "E": "6.1. Civcivler Gelmeden Önceki Hazırlıklar – 6.1.1. Kümeslerin ve Kümes İçi Ekipmanların Hazırlanması\n6.1. Civcivler Gelmeden Önceki Hazırlıklar – 6.1.2. Civcivlerin Kümes İçi İhtiyaçları\n6.2. Civcivlerin Kümese Getirildikleri İlk Gün Yapılacak İşlemler – 6.2.1. Civcivlerin Geldiği Gün Yapılacak İşlemler\n6.3. Civcivleri Ana Makinesinde Büyütme İlkeleri – 6.3.1. Civcivlerin Ana Makinesine Taşınması ve Yerleştirilmesi\n6.4. Civcivlerin Yerde veya Kafeste Bakımı ve Beslenmesi – 6.4.1. Civcivlerin Yerde Bakımı ve Beslenmesi\n6.4. Civcivlerin Yerde veya Kafeste Bakımı ve Beslenmesi – 6.4.2. Civcivlerin Kafeste Bakımı ve Beslenmesi\n6.4. Civcivlerin Yerde veya Kafeste Bakımı ve Beslenmesi – 6.4.3. Canlı Ağırlık Takibinin Yapılması\n6.4. Civcivlerin Yerde veya Kafeste Bakımı ve Beslenmesi – 6.4.4. Civcivlerde Aşılama İşlemleri",
           "D": "Civcivler gelmeden önceki hazırlıkları açıklar.\nCivcivler gelmeden önceki hazırlıkları açıklar.\nCivcivler geldiği gün yapılacak işlemleri açıklar.\nCivcivler geldiği gün yapılacak işlemleri açıklar.\nCivcivleri ana makinesinde büyütme ilkelerini açıklar.\nCivcivleri ana makinesinde büyütme ilkelerini açıklar.\nCivcivlerin yerde ve kafeste bakım ve beslenmesini açıklar.\nCivcivlerin yerde ve kafeste bakım ve beslenmesini açıklar.",
-          "weights": "4,4,3,3,1,1,1,1"
+          "weights": "40,40,30,30,10,10,20,20"
         },
         {
           "theme": "Tavukların Bakım ve Beslenmesi",
@@ -959,7 +959,7 @@
           "hours": "9",
           "E": "3.1. Uygulama: Elle Sağım\n3.2. Uygulama: Makine ile Sağım\n3.2. UYGULAMA: MAKİNE İLE SAĞIM 72 515 Yoğurt Yapımında Kullanılan Süte Isıl İşlem Uygulaması",
           "D": "El ile sağım yapar.\nEl ile sağım yapar.\nMakine ile sağım yapar.",
-          "weights": "11,30,30"
+          "weights": "110,200,10"
         },
         {
           "theme": "Süte Yapılan Ön İşlemler",

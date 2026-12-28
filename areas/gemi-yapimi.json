@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 4,
+  "version": 5,
   "area": "Gemi Yapımı",
   "courses": [
     {
@@ -16,7 +16,7 @@
           "steps": "Gemilerin genel özelliklerini anlatan sunum hazırlamak Gemi çeşitlerini anlatan sunum hazırlamak Gemi yapımında kullanılan malzemelerle ilgili kartlar hazırlamak",
           "values": "D3.3",
           "literacy": "OB2",
-          "weights": "3,2,3,1,1,1,4,9,4,4"
+          "weights": "30,20,30,10,10,20,20,90,40,30"
         },
         {
           "theme": "İş Sağlığı ve Güvenliği",
@@ -26,7 +26,7 @@
           "steps": "Tersanelerde yaşanan iş kazalarıyla ilgili rapor hazırlamak Kişisel koruyucu donanımı kullanmak Atölye donanımını tanıtan posterler hazırlamak Makine ve tezgâhların kullanımı ile ilgili afişler hazırlamak",
           "values": "D3.3",
           "literacy": "OB1, OB2",
-          "weights": "21,21"
+          "weights": "200,30"
         },
         {
           "theme": "Ölçme, Kontrol ve Markalama İşlemleri",
@@ -36,7 +36,7 @@
           "steps": "Metrik sistemde alt ve üst katlar arasındaki dönüşüm hesaplamalarını yapmak Kumpas ile parça kalınlığını, derinliğini ve çapını ölçmek Ölçü aletleri ile ilgili kartlar hazırlamak İş parçası üzerine markalama yapmak",
           "skills": "SDB3.3",
           "values": "D3.3, D17.2",
-          "weights": "1,1,1"
+          "weights": "10,10,130"
         },
         {
           "theme": "Kesme İşlemleri",
@@ -45,7 +45,7 @@
           "E": "4.1. Metal Malzemelerde Kesme İşlemleri – 4.1.1. Talaşlı Kesme\n4.1. Metal Malzemelerde Kesme İşlemleri – 4.1.2. Talaşsız Kesme\n4.2. Borularda Kesme İşlemleri – 4.2.1. Borularda Kesme İşleminde Kullanılan Araçlar\n4.3. Ahşap Malzemelerde Kesme İşlemleri – 4.3.1. Kesme Türleri\n4.3. Ahşap Malzemelerde Kesme İşlemleri – 4.3.2. Ahşap Malzemeleri Kesme İşleminde Kullanılan Araçlar",
           "steps": "Kesme aletleri ile ilgili kartlar hazırlamak Testere ile metal malzemenin kesimini yapmak Boru keskisi ile boruların kesimini yapmak Testere ile ahşap malzemenin kesimini yapmak",
           "values": "D3.3, D17.2",
-          "weights": "3,5,4,3,3"
+          "weights": "30,50,40,30,110"
         },
         {
           "theme": "Yüzey Düzeltme İşlemleri",
@@ -64,7 +64,7 @@
           "steps": "İstenen açı ve ölçüde bükme işlemi yapmak Parçaların keskin köşelerine pah ve radius işlemi yapmak",
           "skills": "SDB3.3",
           "values": "D5.1",
-          "weights": "6,7,2,2"
+          "weights": "60,70,20,50"
         },
         {
           "theme": "Malzemelere Form Verme İşlemleri",
@@ -75,7 +75,7 @@
           "skills": "SDB2.2",
           "values": "D5.2",
           "literacy": "OB2",
-          "weights": "11,3,7,2,1,1"
+          "weights": "110,30,70,20,10,60"
         },
         {
           "theme": "Malzemeleri Birleştirme",
@@ -85,14 +85,14 @@
           "steps": "Model üzerinden şablon çıkarma uygulamaları yapmak Çıkarılan şablon ile model uygulamaları yapmak",
           "skills": "SDB2.2",
           "values": "D17.2",
-          "weights": "7,8,3,10,24,24"
+          "weights": "70,80,30,100,200,200"
         },
         {
           "theme": "Şablon ve Model İmalatı",
           "hours": "32",
           "D": "Şablon hazır- layabilme ve model imalatı yapabilme\nŞablon hazır- layabilme ve model imalatı yapabilme\nŞablon hazır- layabilme ve model imalatı yapabilme\nŞablon hazır- layabilme ve model imalatı yapabilme",
           "E": "9.1. Şablon Çıkarma – 9.1.1. Metal Malzemelerden Şablon Çıkarma\n9.1. Şablon Çıkarma – 9.1.2. Ahşap Malzemelerden Şablon Çıkarma\n9.2. Model İmalatı – 9.2.1. Metal Malzemelerde Model İmalatı\n9.2. Model İmalatı – 9.2.2. Ahşap Malzemelerde Model İmalatı",
-          "weights": "3,4,1,1"
+          "weights": "30,40,10,40"
         }
       ],
       "hash": "d1f8376e5639a0f73c861ef8bd41da79806ebff6b3b0d46da66ad684890f3ee0",
@@ -118,7 +118,7 @@
           "skills": "SDB3.1, SDB3.3",
           "values": "D3.2, D17.2",
           "literacy": "OB1, OB4",
-          "weights": "3,5,4,5,5"
+          "weights": "30,50,40,50,60"
         },
         {
           "theme": "Geometrik Çizimler",
@@ -129,7 +129,7 @@
           "skills": "SDB3.3",
           "values": "D3.1",
           "literacy": "OB4",
-          "weights": "13,13"
+          "weights": "130,200"
         },
         {
           "theme": "Görünüş Çıkarma ve Kesit Görünüşler",
@@ -140,7 +140,7 @@
           "skills": "SDB3.3",
           "values": "D3.1",
           "literacy": "OB4",
-          "weights": "1,2,26,30,1,13,13"
+          "weights": "10,20,200,200,10,130,200"
         },
         {
           "theme": "Ölçülendirme, Yüzey İşlemleri ve Tolerans",
@@ -182,7 +182,7 @@
           "hours": "24",
           "E": "2.1. Posta İmalatı ve Montajı – 2.1.1. Postaların Hazırlanması – 2.1.1.1. Endaze Planına Göre Kalıp Hazırlama\n2.1. Posta İmalatı ve Montajı – 2.1.1. Postaların Hazırlanması – 2.1.1.2. Posta Forması Çekme ve Tekne Üzerinden Kalıp Alma\n2.1. Posta İmalatı ve Montajı – 2.1.1. Postaların Hazırlanması – 2.1.1.3. Bilgisayar Çıktıları Yardımıyla Kalıp Hazırlama\n2.1. Posta İmalatı ve Montajı – 2.1.2. Posta İmalatı – 2.1.2.3. Kontrplak Posta\n2.2. Ahşap Döşek İmalatı ve Montajı – 2.2.1. Ahşap Döşek İmalatı\n2.2. Ahşap Döşek İmalatı ve Montajı – 2.2.2. Ahşap Döşek Montajı\n2.3. Destek Elemanları İmalatı ve Montajı – 2.3.1. Sotropo (İç Omurga) İmalatı ve Montajı\n2.3. Destek Elemanları İmalatı ve Montajı – 2.3.2. Stringer (Istralya) İmalatı ve Montajı\n2.3. Destek Elemanları İmalatı ve Montajı – 2.3.3. Braket İmalatı ve Montajı",
           "D": "Projeye uygun olarak tezgâh hattını oluşturur.\nProjeye uygun olarak tezgâh hattını oluşturur.\nİş sağlığı ve güvenliği tedbirlerini alarak ve kişisel koruyucu donanımlarını kullanarak omurga ve montajını yapar.\nİş sağlığı ve güvenliği tedbirlerini alarak ve kişisel koruyucu donanımlarını kullanarak omurga ve montajını yapar.\nİş sağlığı ve güvenliği tedbirlerini alarak ve kişisel koruyucu donanımlarını kullanarak omurga ve montajını yapar.\nEndaze planına göre baş, kıç bodoslama ve montajı yapar.\nEndaze planına göre baş, kıç bodoslama ve montajı yapar.\nEndaze planına göre baş, kıç bodoslama ve montajı yapar.\nEndaze planına göre baş, kıç bodoslama ve montajı yapar.",
-          "weights": "1,1,3,5,1,7,1,1,1"
+          "weights": "10,10,30,50,10,70,10,10,30"
         },
         {
           "theme": "Yat Borda Yapı Elemanları ve Montajı",
@@ -219,7 +219,7 @@
           "hours": "16",
           "E": "7.1. Yat Donatım Elemanlarının İmalatı ve Montajı – 7.1.1. Vardavela İmalatı ve Montajı\n7.1. Yat Donatım Elemanlarının İmalatı ve Montajı – 7.1.2. Pasarella İmalatı ve Montajı\n7.1. Yat Donatım Elemanlarının İmalatı ve Montajı – 7.1.3. Baston İmalatı ve Montajı\n7.1. Yat Donatım Elemanlarının İmalatı ve Montajı – 7.1.4. Yelken Direği İmalatı ve Montajı\n7.1. Yat Donatım Elemanlarının İmalatı ve Montajı – 7.1.5. Donatım Elemanları ve Montajı",
           "D": "Projeye uygun olarak yat kamarası yapar.\nProjeye uygun olarak yat kamarası yapar.\nGenel plana göre kamara mobilyaları yapar.\nGenel plana göre kamara mobilyaları yapar.\nGenel plana göre kamara mobilyaları yapar.",
-          "weights": "1,2,1,2,2"
+          "weights": "10,20,10,20,20"
         },
         {
           "theme": "Yat Kamarası ve Mobilyaları",
@@ -238,7 +238,7 @@
           "hours": "32",
           "E": "10.2. Bar–mutfak Mobilyaları İmalatı ve Montajı – 10.2.1. Mutfak Mobilyaları\n10.2. Bar–mutfak Mobilyaları İmalatı ve Montajı – 10.2.2. Vitrin Mobilyası\n10.2. Bar–mutfak Mobilyaları İmalatı ve Montajı – 10.2.3. Bar Bankosu\n10.2. Bar–mutfak Mobilyaları İmalatı ve Montajı – 10.2.4. Bar Sandalyesi",
           "D": "Projeye göre kaptan köşkü-üst bina imalatı yapar.\nProjeye göre kaptan köşkü-üst bina imalatı yapar.\nProjeye göre kaptan köşkü-üst bina imalatı yapar.\nProjeye göre kaptan köşkü-üst bina ve mobilyaları yapar. Kaptan köşkü ve üst bina mobilyaları yaptırılarak montajları yaptırılır.",
-          "weights": "1,1,1,1"
+          "weights": "10,10,15,15"
         },
         {
           "theme": "Kaptan Köşkü-Üst Bina ve Mobilyaları",

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 4,
+  "version": 5,
   "area": "Basım Teknolojileri",
   "courses": [
     {
@@ -16,7 +16,7 @@
           "steps": "Matbaanın tarihsel gelişimini gösteren pano veya dijital sunum hazırlamak Baskı öncesi, baskı ve baskı sonrası aşamalarında yapılan işlemleri belirleyerek basım süreci akış şeması hazırlamak Farklı baskı sistemlerinin özelliklerini karşılaştırarak karşılaştırma tablosu oluşturmak",
           "skills": "SDB2.2",
           "literacy": "OB4",
-          "weights": "1,1,3,3,1,1,4,1,1,1,1,1"
+          "weights": "10,10,30,5,5,10,40,10,10,5,5,30"
         },
         {
           "theme": "Basım Teknolojilerinin Çevre Üzerindeki Etkileri",
@@ -26,7 +26,7 @@
           "steps": "Kâğıt, karton, mürekkep ve kimyasal atıkları özelliklerine göre sınıflandırarak atık sınıflandırma tablosu hazırlamak Basım atölyelerinde enerji verimliliğini destekleyen bilgilendirici kartlar hazırlamak",
           "values": "D5.2, D17.2",
           "literacy": "OB8",
-          "weights": "1,1,3,1,1,1"
+          "weights": "10,15,15,10,10,10"
         },
         {
           "theme": "Baskı Malzemesi Olarak Kâğıt",
@@ -36,7 +36,7 @@
           "steps": "Atık kâğıtlardan kâğıt yapımı uygulaması yapmak Kâğıt türlerini kullanım alanlarına göre sınıflandırarak sınıflandırma tablosu hazırlamak Farklı kâğıt örnekleri üzerinde kâğıdın su yönünü belirlemek Verilen ölçü ve ağırlık bilgilerine göre kâğıt gramajını hesaplamak",
           "values": "D5.2",
           "literacy": "OB4, OB7, OB8",
-          "weights": "1,3,1,3,3,1,3,1,1"
+          "weights": "10,30,10,30,30,10,30,10,10"
         },
         {
           "theme": "Kâğıt Kesim İşlemleri",
@@ -45,7 +45,7 @@
           "E": "5.1. Kâğıt Kesiminde İş Sağlığı ve Güvenliği – 5.1.1. Basım İşletmelerinde Genel Güvenlik Kuralları\n5.1. Kâğıt Kesiminde İş Sağlığı ve Güvenliği – 5.1.2. Kesim İşlemi Sırasında Oluşabilecek İş Kazaları ve Önlemler\n5.1. Kâğıt Kesiminde İş Sağlığı ve Güvenliği – 5.1.3. Giyotin Makinelerinde Özel Güvenlik Kuralları\n5.2. El Aletleriyle Kâğıt Kesimi – 5.2.1. Kesim İşlemleri\n5.2. El Aletleriyle Kâğıt Kesimi – 5.2.2. Elle Kesim İşleminde Kullanılan Araç Gereç\n5.2. El Aletleriyle Kâğıt Kesimi – 5.2.3. Ölçü Alma ve İşaretleme\n5.2. El Aletleriyle Kâğıt Kesimi – 5.2.4. Elle Kesim Uygulaması\n5.2. El Aletleriyle Kâğıt Kesimi – 5.2.5. Kâğıt Makasları\n5.3. Giyotinle Tabaka Kâğıt Kesimi – 5.3.1. Giyotin Makinelerinin Temel Bölümleri ve Görevleri\n5.3. Giyotinle Tabaka Kâğıt Kesimi – 5.3.2. Giyotin Makinelerinde Kesim Prensibi\n5.3. Giyotinle Tabaka Kâğıt Kesimi – 5.3.3. Giyotin Çeşitleri – 5.3.3.1. Yarı Otomatik Giyotinler\n5.3. Giyotinle Tabaka Kâğıt Kesimi – 5.3.3. Giyotin Çeşitleri – 5.3.3.2. Tam Otomatik Giyotinler\n5.3. Giyotinle Tabaka Kâğıt Kesimi – 5.3.4. Giyotin Makinelerinde Alınması Gereken Güvenlik Önlemleri\n5.3. Giyotinle Tabaka Kâğıt Kesimi – 5.3.5. Giyotinde Tabaka Kâğıt Kesim İşlemi – 5.3.5.1. Kesim Planının Hazırlanması\n5.3. Giyotinle Tabaka Kâğıt Kesimi – 5.3.5. Giyotinde Tabaka Kâğıt Kesim İşlemi – 5.3.5.2. Ölçü Ayarlarının Yapılması\n5.3. Giyotinle Tabaka Kâğıt Kesimi – 5.3.5. Giyotinde Tabaka Kâğıt Kesim İşlemi – 5.3.5.3. Kâğıtların Hazırlanması\n5.3. Giyotinle Tabaka Kâğıt Kesimi – 5.3.5. Giyotinde Tabaka Kâğıt Kesim İşlemi – 5.3.5.4. Kâğıtların Hizalanması\n5.3. Giyotinle Tabaka Kâğıt Kesimi – 5.3.5. Giyotinde Tabaka Kâğıt Kesim İşlemi – 5.3.5.5. Kesim Öncesi Kontrol\n5.3. Giyotinle Tabaka Kâğıt Kesimi – 5.3.5. Giyotinde Tabaka Kâğıt Kesim İşlemi – 5.3.5.6. Kesim Hattının Kontrolü\n5.3. Giyotinle Tabaka Kâğıt Kesimi – 5.3.5. Giyotinde Tabaka Kâğıt Kesim İşlemi – 5.3.5.7. Kesim İşleminin Yapılması\n5.3. Giyotinle Tabaka Kâğıt Kesimi – 5.3.5. Giyotinde Tabaka Kâğıt Kesim İşlemi – 5.3.5.8. Kesim Kontrolü\n5.3. Giyotinle Tabaka Kâğıt Kesimi – 5.3.6. Kesim Hataları",
           "steps": "Kâğıdı tekniğine uygun şekilde havalandırmak Kâğıdı poza ve makas yönüne göre toplamak Farklı gramajlardaki kâğıtlara uygun katlama (kırım) işlemleri yapmak İşin niteliğine uygun harman çekme işlemini yapmak Oluşturulan kâğıt bloklarını düzenli şekilde istiflemek",
           "literacy": "OB4",
-          "weights": "1,1,3,1,1,1,2,4,1,1,1,1,1,2,2,2,2,1,1,1,1,1"
+          "weights": "10,10,30,10,10,10,10,40,10,10,5,5,10,20,2,2,2,2,3,3,3,30"
         },
         {
           "theme": "Ofset Baskı Hazırlığı",
@@ -55,7 +55,7 @@
           "steps": "Kâğıt kesim işlemlerinde uyulması gereken iş sağlığı ve güvenliği kurallarını gösteren bir pano oluşturmak Kâğıt kesim işlemlerinde uyulması gereken iş güvenliği kurallarını gösteren bir pano hazırlamak El aletleri kullanarak kâğıdı ölçüsüne uygun şekilde kesmek Giyotin makinesi ile tabaka kâğıtları istenen ölçülerde kesmek",
           "values": "D13.4, D16.3",
           "literacy": "OB4",
-          "weights": "2,1,1,1,2,4,1,1,2,2,2,2,2,1,1,1,2,1,3,1,1,1"
+          "weights": "5,5,5,5,20,40,10,10,20,5,5,5,5,10,10,10,10,10,30,10,15,15"
         },
         {
           "theme": "Ofset Baskı Tekniğiyle Tek Renk Bloknot Baskısı",
@@ -64,7 +64,7 @@
           "E": "7.1. Ofset Baskı Sisteminde Kâğıt Akış Ayarı – 7.1.1. İstif Asansörü\n7.1. Ofset Baskı Sisteminde Kâğıt Akış Ayarı – 7.1.2. Kâğıt Giriş Sistemi\n7.1. Ofset Baskı Sisteminde Kâğıt Akış Ayarı – 7.1.3. Kâğıt Giriş Ayarları – 7.1.3.1. Kâğıdın Ortalanması / 7.1.3.2. Yan Destek Demirlerinin Ayarlanması\n7.1. Ofset Baskı Sisteminde Kâğıt Akış Ayarı – 7.1.3. Kâğıt Giriş Ayarları – 7.1.3.3. İstif Yüksekliğinin Kontrolü\n7.1. Ofset Baskı Sisteminde Kâğıt Akış Ayarı – 7.1.3. Kâğıt Giriş Ayarları – 7.1.3.4. Altlık Kullanımı / 7.1.4. Emici, Üfleyici ve Taşıyıcı Ayarları – 7.1.4.1. Emici Başlıkların Ayarlanması\n7.1. Ofset Baskı Sisteminde Kâğıt Akış Ayarı – 7.1.4. Emici, Üfleyici ve Taşıyıcı Ayarları – 7.1.4.2. Üfleyicilerin Ayarlanması\n7.1. Ofset Baskı Sisteminde Kâğıt Akış Ayarı – 7.1.4. Emici, Üfleyici ve Taşıyıcı Ayarları – 7.1.4.3. Taşıyıcıların Ayarlanması\n7.1. Ofset Baskı Sisteminde Kâğıt Akış Ayarı – 7.1.5. Kâğıt Besleme Problemleri / 7.1.6. Kâğıt Çıkış Ünitesi\n7.1. Ofset Baskı Sisteminde Kâğıt Akış Ayarı – 7.1.7. Kâğıt Çıkış Ayarları – 7.1.7.1. İstif Düzeninin Kontrolü\n7.1. Ofset Baskı Sisteminde Kâğıt Akış Ayarı – 7.1.7. Kâğıt Çıkış Ayarları – 7.1.7.2. Yan ve Arka Dayamaların Ayarlanması / 7.1.7.3. Çıkış Asansörünün Kontrolü\n7.2. Ofset Baskı Sisteminde Kalıp Takma – 7.2.1. Kalıp Takma Yöntemleri\n7.2. Ofset Baskı Sisteminde Kalıp Takma – 7.2.2. Kalıp Takmada Kullanılan Temel Bölümler / 7.2.3. Kalıp Takma Öncesi Hazırlıklar\n7.2. Ofset Baskı Sisteminde Kalıp Takma – 7.2.4. Kalıbın Kalıp Kazanına Takılması\n7.2. Ofset Baskı Sisteminde Kalıp Takma – 7.2.5. Kalıp Gerginlik ve Poza Kontrolü\n7.3. Ofset Baskı Sisteminde Su ve Mürekkep Dengesi – 7.3.1. Yağ ve Suyun Birbirini İtme Prensibi / 7.3.2. Ofset Baskı Mürekkepleri\n7.3. Ofset Baskı Sisteminde Su ve Mürekkep Dengesi – 7.3.3. Mürekkepleme Sistemi\n7.3. Ofset Baskı Sisteminde Su ve Mürekkep Dengesi – 7.3.4. Nemlendirme Sistemi / 7.3.6. Mürekkebin Hazırlanması ve Hazneye Yüklenmesi\n7.3. Ofset Baskı Sisteminde Su ve Mürekkep Dengesi – 7.3.7. Hazne Suyu ve Nemlendirme Çözeltisi\n7.3. Ofset Baskı Sisteminde Su ve Mürekkep Dengesi – 7.3.8. Nemlendirme ve Mürekkepleme Sistemlerinin Kontrolü\n7.3. Ofset Baskı Sisteminde Su ve Mürekkep Dengesi – 7.3.9. Kalıba Mürekkep Verilmesi / 7.4. Tek Renk Bloknot Baskısı – 7.4.1. Baskı Öncesi Hazırlıklar\n7.4. Tek Renk Bloknot Baskısı – 7.4.2. Tek Renk Baskıda Temel Baskı Ayarları\n7.4. Tek Renk Bloknot Baskısı – 7.4.3. Ayar Baskısının Alınması / 7.4.4. Ayar Baskısında Kontrol Edilen Özellikler\n7.4. Tek Renk Bloknot Baskısı – 7.4.5. Tiraj Baskısının Yapılması\n7.4. Tek Renk Bloknot Baskısı – 7.4.6. Baskının Tamamlanması ve Ürünlerin İstiflenmesi / 7.4.7. Baskıda Karşılaşılan Temel Sorunlar ve Çözüm Yolları",
           "steps": "Ofset baskıya uygun bir orijinal hazırlamak Hazırlanan orijinali kullanarak kalıp pozlama işlemini yapmak Pozlanan kalıp üzerinde banyo işlemini uygulamak Kalıp üzerinde gerekli rötuş işlemlerini yapmak ve zamklama işlemini uygulamak",
           "literacy": "OB4",
-          "weights": "2,3,1,1,1,1,1,4,4,3,1,3,3,4,2,1,4,4,1,7,2,3,1,1"
+          "weights": "15,15,10,5,5,10,20,20,15,15,10,30,20,20,20,10,40,5,5,70,20,30,10,40"
         },
         {
           "theme": "Bloknot Hazırlama",
@@ -73,7 +73,7 @@
           "E": "8.1. İç Blok Hazırlık Çalışmaları – 8.1.1. İç Blok Hazırlığında Kullanılan Malzemeler\n8.1. İç Blok Hazırlık Çalışmaları – 8.1.2. Bloknot Yapımında Kullanılan Araç Gereç ve Makineler\n8.1. İç Blok Hazırlık Çalışmaları – 8.1.3. İç Blok Hazırlık Süreci\n8.2. Tutkallama ile Bloknot Hazırlama – 8.2.1. Tutkalla Birleştirme\n8.2. Tutkallama ile Bloknot Hazırlama – 8.2.2. Tutkalla Birleştirmede Dikkat Edilmesi Gereken Noktalar\n8.2. Tutkallama ile Bloknot Hazırlama – 8.2.3. Tutkal Sürme Yöntemleri\n8.2. Tutkallama ile Bloknot Hazırlama – 8.2.4. Tutkallı Bloknot Çeşitleri – 8.2.4.1. Sırt Tutkallı Bloknot\n8.2. Tutkallama ile Bloknot Hazırlama – 8.2.4. Tutkallı Bloknot Çeşitleri – 8.2.4.2. Kapaklı Bloknot\n8.3. Spiralle Bloknot Hazırlama – 8.3.1. Plastik Spiral Ciltleme\n8.3. Spiralle Bloknot Hazırlama – 8.3.2. Tel Spiral Ciltleme\n8.3. Spiralle Bloknot Hazırlama – 8.3.3. Yay Spiral Ciltleme\n8.4. Tel Dikişle Bloknot Hazırlama – 8.4.1. Tel Dikiş Makineleri\n8.4. Tel Dikişle Bloknot Hazırlama – 8.4.2. Tel Dikiş Yöntemleri\n8.4. Tel Dikişle Bloknot Hazırlama – 8.4.3. Tel Dikiş Makinelerinde Güvenli Çalışma\n8.4. Tel Dikişle Bloknot Hazırlama – 8.4.4. Bloknot Hazırlama Yöntemleri Karşılaştırma",
           "steps": "Ofset baskı makinesinde kâğıt giriş ve çıkış ünitesi ayarlarını yaparak kâğıt akışını sağlamak Tek renk baskı için hazırlanmış ofset baskı kalıbını makineye doğru poza ve uygun gerginlikte takmak Tek renk baskı için mürekkebi uygun kıvamda hazırlayarak mürekkep haznesine yüklemek ve nemlendirme suyu ayarını yapmak Ayar baskısı alarak poza, su-mürekkep dengesi ve baskı kalitesini kontrol etmek Gerekli ayarları yaptıktan sonra belirlenen tirajda tek renk bloknot baskısı yapmak ve baskı sonrası ürünleri uygun şekilde istiflemek",
           "literacy": "OB4",
-          "weights": "1,2,3,1,1,1,1,2,2,1,2,1,2,2,2"
+          "weights": "10,20,30,10,10,10,10,20,20,10,20,10,20,15,15"
         }
       ],
       "hash": "0c5b7a0c893b9aabf8f06d94aa2ffa7ef91dcd67c31fe390c421762c76589abf",

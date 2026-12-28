@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 4,
+  "version": 5,
   "area": "Laboratuvar Hizmetleri",
   "courses": [
     {
@@ -17,7 +17,7 @@
           "skills": "SDB2.2",
           "values": "D16.3, D20.2",
           "literacy": "OB1",
-          "weights": "1,7,4,4,10,3,1,2,8,8,8,8"
+          "weights": "10,70,40,50,50,30,10,20,80,40,40,140"
         },
         {
           "theme": "Laboratuvarda Temizlik",
@@ -28,7 +28,7 @@
           "skills": "SDB2.2",
           "values": "D16.3",
           "literacy": "OB7",
-          "weights": "2,2"
+          "weights": "20,70"
         },
         {
           "theme": "Analiz Öncesi ve Sonrası İşlemler",
@@ -39,7 +39,7 @@
           "skills": "SDB2.2",
           "values": "D18.2",
           "literacy": "OB1",
-          "weights": "4,1,4,5,1,8,1,1"
+          "weights": "40,10,40,50,10,80,10,110"
         },
         {
           "theme": "Laboratuvarda Kalite Yönetimi",
@@ -50,7 +50,7 @@
           "skills": "SDB2.1",
           "values": "D3.2, D16.3",
           "literacy": "OB1, OB2, OB4",
-          "weights": "1,1,1,7,8,1,2,7,2,2"
+          "weights": "10,10,10,70,80,10,20,70,20,110"
         },
         {
           "theme": "Çevre Sağlığı",
@@ -61,7 +61,7 @@
           "skills": "SDB2.3",
           "values": "D5.2",
           "literacy": "OB1",
-          "weights": "2,4,2,5,1,2,2"
+          "weights": "20,20,20,50,10,20,100"
         },
         {
           "theme": "Çözelti Hazırlama",
@@ -72,7 +72,7 @@
           "skills": "SDB1.2",
           "values": "D3.2, D16.3",
           "literacy": "OB1, OB7",
-          "weights": "4,5,15,2,10,8,1,6,9,6,7,7"
+          "weights": "40,50,150,20,100,80,10,60,90,60,70,120"
         },
         {
           "theme": "Laboratuvar Cihazları",
@@ -83,7 +83,7 @@
           "skills": "SDB1.2",
           "values": "D3.4, D16.3",
           "literacy": "OB1",
-          "weights": "2,1,1,5,1,6,2,6,1,6,1,1"
+          "weights": "20,10,10,50,10,60,20,60,10,60,10,10"
         }
       ],
       "hash": "3f5d1ea237a1970b425dfc5561bce17f0d650c1508a2d3bd92509684200aa675",
@@ -146,7 +146,7 @@
           "skills": "SDB1.2",
           "values": "D16.3, D17.2",
           "literacy": "OB7",
-          "weights": "2,7,3,1,2,4,3,2,3,3"
+          "weights": "20,70,30,10,20,40,30,20,30,10"
         }
       ],
       "hash": "44e0a6817d4dae7bbf62be2ae0cc63827fa01b892170f4ba90c160d993a6b6b1",

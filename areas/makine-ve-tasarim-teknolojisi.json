@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 4,
+  "version": 5,
   "area": "Makine ve Tasarım Teknolojisi",
   "courses": [
     {
@@ -17,7 +17,7 @@
           "skills": "SDB3.1, SDB3.3",
           "values": "D3.2, D17.2",
           "literacy": "OB1, OB4",
-          "weights": "3,5,4,5,5"
+          "weights": "30,50,40,50,60"
         },
         {
           "theme": "Geometrik Çizimler",
@@ -28,7 +28,7 @@
           "skills": "SDB3.3",
           "values": "D3.1",
           "literacy": "OB4",
-          "weights": "13,13"
+          "weights": "130,200"
         },
         {
           "theme": "Görünüş Çıkarma ve Kesit Görünüşler",
@@ -39,7 +39,7 @@
           "skills": "SDB3.3",
           "values": "D3.1",
           "literacy": "OB4",
-          "weights": "1,2,26,30,1,13,13"
+          "weights": "10,20,200,200,10,130,200"
         },
         {
           "theme": "Ölçülendirme, Yüzey İşlemleri ve Tolerans",
@@ -1343,21 +1343,21 @@
           "hours": "75",
           "E": "1.1. Kılavuz Plakalı Kalıp Alt Grup Elemanları İmalatı – 1.1.1. Kalıp Alt Grup Elemanlarını Ölçü ve Gönyesine Getirme\n1.2. Kılavuz Plakalı Kalıp Üst Grup Elemanları İmalatı – 1.2.1. Zımba Tutucu Plakanın İşlenmesi\n1.2. Kılavuz Plakalı Kalıp Üst Grup Elemanları İmalatı – 1.2.2. Pres Bağlama Plakasının İşlenmesi\n1.2. Kılavuz Plakalı Kalıp Üst Grup Elemanları İmalatı – 1.2.3. Sap ve Kolonların İşlenmesi\n1.2. Kılavuz Plakalı Kalıp Üst Grup Elemanları İmalatı – 1.2.4. Kalıp Montajını Yapma",
           "D": "Kalıp alt grup elemanlarının imalatını yapar.\nKalıp alt grup plakalarının ölçü ve gönyeye getirilmesi sağlanmalıdır.\nKalıp alt grup montajı bilgisi verilir.\nKalıp alt grup montajı yapılmış plakalar işlenir. (Zımba yerleri, şerit kanalı, dayama yeri, vb.)\nKalıp üst grup plakalarından zımba tutucu plaka, kılavuz plakaya göre markalanır ve işlenmesi sağlanır.",
-          "weights": "6,3,1,13,13"
+          "weights": "60,30,10,130,70"
         },
         {
           "theme": "Kalıp montajı",
           "hours": "10",
           "E": "2.1. Sac Metal Kalıp Alıştırmaları – 2.1.1. Kılavuz Plakanın Kesme Zımbası ile Alıştırılması\n2.1. Sac Metal Kalıp Alıştırmaları – 2.1.2. Dişi Plakanın Zımbaya Alıştırılması\n2.2. Sac Metal Kalıp Montajı – 2.2.1. Dişi Plaka ve Zımbaların Isıl İşlem ile Sertleştirilmesi\n2.2. Sac Metal Kalıp Montajı – 2.2.2. Zımbalar ve Dişi Plakanın Taşlanması\n2.2. Sac Metal Kalıp Montajı – 2.2.3. Sac Metal Kalıplarını Montaj İşlemiyle Üretime Hazır Duruma Getirme – 2.2.3.1. Alt Grup Montajını Yapma\n2.2. Sac Metal Kalıp Montajı – 2.2.3. Sac Metal Kalıplarını Montaj İşlemiyle Üretime Hazır Duruma Getirme – 2.2.3.2. Üst Grup Montajını Yapma",
           "D": "Sac metal kalıp alıştırmalarını yapar.\nKalıp alt plakası (Dişi ve Kılavuz plakalar), zımba ile alıştırılmasının önemi anlatılır.\nSac metal kalıp montajını yapar.\nAlıştırması biten parçaların (Dişi plaka ve zımbalar) ısıl işlem ile sertleştirilmesi gerektiği bilgisi verilmelidir.\nIsıl işlemi yapılan zımbalar ve dişi plakanın taşlanmasının önemi anlatılır.\nSon montaj işlemi yapılarak, üretime hazır duruma getirilir.",
-          "weights": "1,1,1,1,1,1"
+          "weights": "10,2,2,2,2,10"
         },
         {
           "theme": "Kalıpları test etme",
           "hours": "10",
           "E": "3.1. Eksantrik ve Hidrolik Presler – 3.1.1. Eksantrik Presler – 3.1.1.1. Pres Çeşitleri\n3.1. Eksantrik ve Hidrolik Presler – 3.1.1. Eksantrik Presler – 3.1.1.2. Eksantrik Presin Kısımları\n3.1. Eksantrik ve Hidrolik Presler – 3.1.2. Hidrolik Presler – 3.1.2.1. Hidrolik Presin Kısımları\n3.2. Kalıpları Prese Bağlama – 3.2.1. Kalıbı Prese Emniyetli Şekilde Bağlamak İçin Alınacak Güvenlik Tedbirleri / 3.2.2. Pres Tonajını Hesaplama (Basınç Ayarı Yapma)\n3.2. Kalıpları Prese Bağlama – 3.2.3. Pres Kurs Değerini Belirleme\n3.2. Kalıpları Prese Bağlama – 3.2.4. Pres Kurs Ayarını Yapma\n3.2. Kalıpları Prese Bağlama – 3.2.5. Pres Başlığını Alt Ölü Noktaya Alma / 3.2.6. Kalıp Pres Bağlantı Sistemleri ve Elemanları\n3.2. Kalıpları Prese Bağlama – 3.2.7. Kalıp Üst Grubunu Pres Koçbaşlığına Bağlama\n3.2. Kalıpları Prese Bağlama – 3.2.8. Kalıp Alt Grubunu Pres Tablasına Bağlama\n3.2. Kalıpları Prese Bağlama – 3.2.9. Pres Volanına Bir Tur Yaptırılarak Kurs Kontrolü Yapma / 3.3. Kalıpları Test Etme – 3.3.1. Presi Çalıştırma, Parça Üretme ve Muhtemel Hataları Giderme",
           "D": "Eksantrik ve hidrolik presleri tanır.\nEksantrik ve hidrolik presleri tanır.\nÜretime hazır duruma getirilen kalıpların, güvenlik tedbiri alınarak prese bağlanması anlatılır.\nÜretime hazır duruma getirilen kalıpların, güvenlik tedbiri alınarak prese bağlanması anlatılır.\nKalıbı prese emniyetli şekilde bağlar.\nGüvenlik tedbiri alınarak kalıbın preslere bağlanılmasının önemi anlatılır.\nGüvenlik tedbiri alınarak kalıbın preslere bağlanılmasının önemi anlatılır.\nPerse bağlanan kalıpları test eder.\nPerse bağlanan kalıpları test eder.\nPrese bağlanan kalıbın, test aşamaları anlatılır.",
-          "weights": "2,3,3,3,3,3,1,1,1,1"
+          "weights": "15,15,15,15,3,3,3,13,13,13"
         },
         {
           "theme": "Yan çakılı delme kesme kalıpları imalatı",
@@ -1501,21 +1501,21 @@
           "hours": "2",
           "E": "1.1.1. İş Kalıplarının Sınıflandırılması\n1.1.2. İş Kalıplarının, Kalıpçılıktaki Yeri ve Önemi",
           "D": "İş kalıplarını tanır.\nİş kalıplarını kullanıldığı alanlara göre sınıflandırabilir.",
-          "weights": "2,2"
+          "weights": "25,25"
         },
         {
           "theme": "Delme İş Kalıpları İmalatı",
           "hours": "34",
           "E": "2.1.1. Delme İş Kalıbı Çeşitleri\n2.1.2. Delme Yüksüğü Ölçülerini Belirleme\n2.1.3. Seri Bağlama Elemanlarının Belirlenmesi\n2.2. Delme İş Kalıbı Tasarımı ve Montajı – 2.2.1. CAD/CAM Programında İki Boyutlu Çizim Yapma\n2.2. Delme İş Kalıbı Tasarımı ve Montajı – 2.2.2. CAD/CAM Programında Üç Boyutlu Çizim Yapma\n2.2. Delme İş Kalıbı Tasarımı ve Montajı – 2.2.3. CAD/CAM Programında Montaj Yapma",
           "D": "Delme iş kalıplarını tanımlar, standart kalıp elemanlarını seçer, kullanır.\nİş parçasının kalıba kolay yerleştirilip alınma şeklini belirler.\nSeri bağlama elemanlarını seçmesi sağlanır.\nDelme iş kalıp elemanlarını çizer ve montajını yapar.\nCAD/CAM programlarında standart elemanlarını seçme işlemi anlatılır.\nDelme iş kalıp elemanlarının imalatını ve montajını yapar.",
-          "weights": "6,1,5,3,3,3"
+          "weights": "60,10,50,30,90,90"
         },
         {
           "theme": "Bağlama İş Kalıpları İmalatı",
           "hours": "36",
           "E": "3.1.1. Cıvata ve Somunlar\n3.1.2. V Yatakları C Rondela ve Kancalar\n3.1.3. Kamlar ve Çevirme Kolları\n3.1.4. Kilitler",
           "D": "Bağlama iş kalıplarını tanımlar, standart kalıp elemanlarını seçer, kullanır.\nBağlama iş kalıp elemanlarını çizer ve montajını yapar.\nKalıp montajı, programda yaptırılır ve numaralandırılır.\nBağlama iş kalıp alt grup - üst grup elemanları imalatı yaptırılır.",
-          "weights": "10,2,3,3"
+          "weights": "100,20,30,200"
         }
       ],
       "hash": "faf735c2d72ea884758b6c32b5894b23e75e52b400807451352b51c28312d5f3",
@@ -1543,28 +1543,28 @@
           "hours": "6",
           "E": "1.1. Ağır Metaller – 1.1.1. Bakır ve Alaşımları\n1.1. Ağır Metaller – 1.1.2. Nikel ve Alaşımları\n1.1. Ağır Metaller – 1.1.3. Çinko ve Alaşımları / 1.1.4. Kurşun ve Alaşımları\n1.1. Ağır Metaller – 1.1.5. Kalay ve Alaşımları\n1.2. Hafif Metaller – 1.2.1. Alüminyum ve Alaşımları\n1.2. Hafif Metaller – 1.2.2. Magnezyum ve Alaşımları / 1.2.3. Titanyum ve Alaşımları",
           "D": "Ham demir üretimini açıklar.\nDemirin tanımı yapılır.\nDemir filizleri açıklanır.\nDökme demir üretimini açıklar.\nDökme demir tanımlanır.\nDökme demir çeşitleri sınıflandırılır.",
-          "weights": "2,2,1,1,1,1"
+          "weights": "20,5,5,5,5,20"
         },
         {
           "theme": "Çelik Üretimi",
           "hours": "8",
           "E": "1.1. Oksijenli Konvertör Yöntemiyle (Bazik Oksijen Fırın (BOF)) Çelik Üretimi\n1.2. Elektrikli Ark Ocağında (EAF) Çelik Üretimi\n1.3. İndüksiyon Ocağında (İO) Çelik Üretimi\n1.4. Çeliğin Haddelenmesi",
           "D": "Çelik üretim yöntemlerini açıklar.\nÇelik üretim yöntemleri sınıflandırılır.\nÇeliklerin sınıflandırılması yapılır.\naçıklanır.",
-          "weights": "1,1,1,1"
+          "weights": "10,5,5,10"
         },
         {
           "theme": "Çeliklerin Isıl İşlemleri",
           "hours": "12",
           "E": "1.1. Tavlama Yöntemleri – 1.1.1. Yumuşatma (Küreleştirme) Tavlaması\n1.1. Tavlama Yöntemleri – 1.1.2. Normalleştirme Tavlaması\n1.1. Tavlama Yöntemleri – 1.1.3. Gerilme Giderme Tavlaması\n1.1. Tavlama Yöntemleri – 1.1.4. Yeniden Kristalleştirme Tavlaması\n1.2. Sertleştirme Yöntemleri – 1.2.1. Su Vererek Sertleştirme\n1.2. Sertleştirme Yöntemleri – 1.2.2. Menevişleme\n1.2. Sertleştirme Yöntemleri – 1.2.3. Martemperleme\n1.2. Sertleştirme Yöntemleri – 1.2.4. Ostemperleme",
           "D": "Isıl işlemin amaçlarını açıklar.\nIsıl işlem tanımlanır.\nÇeliklere uygulanan ısıl işlemler açıklanır.\nTavlama çeşitleri açıklanır.\nÇeliğin sertleştirilmesinin nedeni açıklanır.\nYüzey sertleştirme yöntemlerini açıklar.\nYüzey sertleştirme yöntemleri açıklanır.\nAlevle yüzey sertleştirme yöntemi açıklanır.",
-          "weights": "2,1,1,1,2,2,2,2"
+          "weights": "5,5,7,7,7,3,3,3"
         },
         {
           "theme": "Korozyon",
           "hours": "6",
           "E": "1.2. Korozyonun Çeşitleri – 1.2.1. Üniform (Homojen) Korozyon / 1.2.2. Galvanik Korozyon\n1.2. Korozyonun Çeşitleri – 1.2.3. Aralık (Çatlak) Korozyonu / 1.2.4. Oyuklanma (Çukur) Korozyonu\n1.2. Korozyonun Çeşitleri – 1.2.5. Filiform (Kabuk Altı) Korozyonu / 1.2.6. Seçimli Korozyon / 1.2.7. Erozyon Korozyonu\n1.2. Korozyonun Çeşitleri – 1.2.8. Kavitasyon Korozyonu / 1.2.9. Fretaj (Aşınma) Korozyonu\n1.2. Korozyonun Çeşitleri – 1.2.10. Taneler Arası Korozyon / 1.2.11. Gerilmeli Korozyon\n1.2. Korozyonun Çeşitleri – 1.2.12. Yorulma Korozyonu / 1.2.13. Hidrojen Kırılganlığı / 1.2.14. Mikrobiyolojik Korozyon",
           "D": "Korozyon çeşitlerini açıklar.\nKorozyon tanımlanır.\nKorozyon çeşitleri açıklanır.\nKorozyondan korunma yöntemlerini açıklar.\nKorozyona etki eden faktörler açıklanır.\nKorozyondan korunma yöntemleri açıklanır",
-          "weights": "2,2,1,1,1,1"
+          "weights": "3,3,3,5,5,10"
         },
         {
           "theme": "Demir Dışı Malzemeler",
@@ -1577,14 +1577,14 @@
           "hours": "12",
           "E": "1.1. Kıvılcım Deneyi\n1.2. Çekme Deneyi\n1.3. Basma Deneyi\n1.4. Bükme Deneyi\n1.5. Burulma Deneyi\n1.6. Kesme Deneyi\n1.7. Kopma Deneyi",
           "D": "Tahrip ederek yapılan malzeme muayene\nMalzeme muayenenin amacı ve önemi açıklanır.\nMalzeme muayene safhaları açıklanır.\nÇekme deneyi ile muayene yöntemi açıklanır.\nBükme deneyi ile muayene yöntemi açıklanır.\nKesme deneyi ile muayene yöntemi açıklanır\nTahrip etmeden yapılan malzeme muayene",
-          "weights": "1,1,1,1,1,1,1"
+          "weights": "10,10,10,5,5,5,5"
         },
         {
           "theme": "Toz Metalürjisi",
           "hours": "8",
           "E": "1.1. Toz Metalürjisi ile Üretim Aşamaları – 1.1.1. Karıştırma (Harmanlama)\n1.1. Toz Metalürjisi ile Üretim Aşamaları – 1.1.2. Sıkıştırma\n1.1. Toz Metalürjisi ile Üretim Aşamaları – 1.1.3. Sinterleme\n1.1. Toz Metalürjisi ile Üretim Aşamaları – 1.1.4. İkincil İşlemler",
           "D": "Toz üretim yöntemlerini açıklar.\nToz metalürjisinin fayda ve zararları açıklanır.\nToz hazırlama yöntemleri açıklanır.\nPresleme yöntemi açıklanır.",
-          "weights": "2,1,1,1"
+          "weights": "5,5,20,20"
         }
       ],
       "hash": "1b8b3dce7605100c711764ebbea86b3fbdf0bcd56f75330bb769dfdb6ee2f960",
@@ -1612,7 +1612,7 @@
           "hours": "60",
           "E": "2.2. Torna Tezgâhında Üçgen Vida Açma – 2.2.1. Üçgen Vida Özellikleri ve Sınıflandırılması\n2.2. Torna Tezgâhında Üçgen Vida Açma – 2.2.2. Üçgen Vidanın Elemanları ve Hesaplamaları\n2.2. Torna Tezgâhında Üçgen Vida Açma – 2.2.3. Üçgen Vida Kalemlerinin Açıları ve Bilenmesi\n2.2. Torna Tezgâhında Üçgen Vida Açma – 2.2.4. Üçgen Vidanın Torna Tezgâhında Açılma İşlem Sırası\n2.3. Torna Tezgâhında Kare Vida Açma – 2.3.1. Kare Vida Özellikleri ve Sınıflandırılması\n2.3. Torna Tezgâhında Kare Vida Açma – 2.3.2. Kare Vidanın Elemanları ve Hesaplamaları\n2.3. Torna Tezgâhında Kare Vida Açma – 2.3.3. Kare Vida Kalemlerinin Açıları ve Bilenmesi\n2.3. Torna Tezgâhında Kare Vida Açma – 2.3.4. Kare Vidanın Torna Tezgâhında Açılma İşlem Sırası\n2.4. Torna Tezgâhında Trapez Vida Açma – 2.4.1. Trapez Vida Özellikleri ve Sınıflandırılması\n2.4. Torna Tezgâhında Trapez Vida Açma – 2.4.2. Trapez Vidanın Elemanları ve Hesaplanması\n2.4. Torna Tezgâhında Trapez Vida Açma – 2.4.3. Trapez Vida Kalemlerinin Açıları ve Bilenmesi\n2.4. Torna Tezgâhında Trapez Vida Açma – 2.2.4. Trapez Vidanın Torna Tezgâhında Açılma İşlem sırası",
           "D": "Tornada iş sağlığı ve güvenliği tedbirlerini alarak üçgen vida ve somunu açma işlemleri yapar.\nTornada iş sağlığı ve güvenliği tedbirlerini alarak üçgen vida ve somunu açma işlemleri yapar.\nÜçgen vida torna tezgâhında açılması sağlanır.\nÜçgen vida torna tezgâhında açılması sağlanır.\nYapılan vida ve somun iki parça beraber çalıştırılmalı\nYapılan vida ve somun iki parça beraber çalıştırılmalı\nTorna tezgâhında kare vida açar.\nKare vida açılması sağlanır.\nKare vida açılması sağlanır.\nİmalat resmine uygun trapez vida açma işlemlerini yapar.\nİmalat resmine uygun trapez vida açma işlemlerini yapar.\nİşlem sırasına uygun trapez vida açması sağlanır.",
-          "weights": "1,3,1,6,6,2,2,2,2,4,1,1"
+          "weights": "10,30,10,60,10,10,20,13,13,13,10,80"
         },
         {
           "theme": "Frezede delik delme ve kama kanalı açma",
@@ -1631,7 +1631,7 @@
           "hours": "48",
           "E": "5.1. Zımpara Taşlarını Dengelemek ve Tezgâha – 5.1.1. Zımpara Taşlarının Özellikleri\n5.1. Zımpara Taşlarını Dengelemek ve Tezgâha – 5.1.2. Zımpara Taşlarının Seçimi / 5.1.3. Kullanım Alanlarına Göre Zımpara Taşı Çeşitleri\n5.1. Zımpara Taşlarını Dengelemek ve Tezgâha – 5.1.4. Taşlama Alet ve Makine Çeşitleri / 5.1.5. Zımpara Taşlarının Dengelenmesi\n5.1. Zımpara Taşlarını Dengelemek ve Tezgâha – 5.1.6. Zımpara Taşlarının Tezgâha Bağlanması / 5.1.7. Zımpara Taşlarının Bilenmesi\n5.1. Zımpara Taşlarını Dengelemek ve Tezgâha – 5.1.8. Taşlama İşlemlerinde Soğutma\n5.2. Düzlem Yüzey Taşlama – 5.2.1. Düzlem Yüzey Taşlama Tezgâhları İş Bağlama Şekilleri / 5.2.2. Düzlem Yüzey Taşlamada Zımpara Taşının Kesme Hızı\n5.2. Düzlem Yüzey Taşlama – 5.2.3. Düzlem Yüzey Taşlamada İlerleme ve Talaş Derinliği / 5.2.4. Düzlem Yüzey Taşlamada Yan İlerleme\n5.2. Düzlem Yüzey Taşlama – 5.2.5. Düzlem Yüzey Taşlamada Kurs Boyu / 5.2.6. Düzlem Yüzey Taşlamada İşlem Sırası\n5.2. Düzlem Yüzey Taşlama – 5.2.7. Yüzey Pürüzlülüğü ve Yüzey İşleme İşaretleri\n5.3. Silindirik Taşlama – 5.3.1. Taşlanacak İş Parçasını Tezgâha Bağlama Çeşitleri / 5.3.2. Silindirik Yüzey Taşlama Çeşitleri\n5.3. Silindirik Taşlama – 5.3.3. Silindirik Taşlamada Zımpara Taşının Kesme Hızı / 5.3.4. Silindirik Taşlamada İlerleme ve Talaş Derinliği\n5.3. Silindirik Taşlama – 5.3.5. Silindirik Yüzey Taşlamada İşlem Sırası / 5.3.6. Delik ve Mil Geçme Sistemleri",
           "D": "Zımpara Taşlarını Dengeleyerek Tezgâha Bağlar\nZımpara Taşlarını Dengeleyerek Tezgâha Bağlar\nTaş dengeleme sehbasını kullanma ve balans ayarı yaptırılarak uygulama yaptırılmasına fırsat verilir.\nTaş dengeleme sehbasını kullanma ve balans ayarı yaptırılarak uygulama yaptırılmasına fırsat verilir.\nDüzlem yüzey taşlama işlemleri yapar.\nDüzlem yüzey taşlama işlemleri yapar.\nYüzey pürüzlülüğü ve yüzey işleme işaretleri hakkında hakkında bilgi toplaması istenir\nYüzey pürüzlülüğü ve yüzey işleme işaretleri hakkında hakkında bilgi toplaması istenir\nSilindirik Taşlama işlemleri yapar.\nSilindirik Taşlama işlemleri yapar.\nDelik ve Mil geçme sistemleri hakkında bilgi toplaması istenir.\nDelik ve Mil geçme sistemleri hakkında bilgi toplaması istenir.",
-          "weights": "2,9,7,1,1,2,1,2,2,2,2,2"
+          "weights": "20,90,70,10,10,10,10,20,20,20,20,50"
         },
         {
           "theme": "Elektrik Arkı İle Dikiş Çekme",
@@ -1665,35 +1665,35 @@
           "hours": "32",
           "E": "1.1. Vida Dişleri Çizimleri – 1.1.1. Vidanın Tanımı\n1.1. Vida Dişleri Çizimleri – 1.1.2. Vidanın Kısımları\n1.1. Vida Dişleri Çizimleri – 1.1.3. Vida Standart Tabloları\n1.1. Vida Dişleri Çizimleri – 1.1.4. Vidaların Standart Yazılımı Gösterimi\n1.1. Vida Dişleri Çizimleri – 1.1.5. Vidaların Teknik Resimde Görünüşleri, Çizgi Tipleri ve Kalınlıkları\n1.1. Vida Dişleri Çizimleri – 1.1.6. Vidaların Sınıflandırılması\n1.2. Cıvata Resmi Çizimleri – 1.2.1. Cıvatanın Tanımı ve Kısımları\n1.2. Cıvata Resmi Çizimleri – 1.2.2. Cıvataların Standart Gösterimi\n1.2. Cıvata Resmi Çizimleri – 1.2.3. Cıvataların Sınıflandırılması\n1.3. Somun Resmi Çizimleri – 1.3.1. Somunun Tanımı\n1.3. Somun Resmi Çizimleri – 1.3.2. Somunların Standart Gösterimi\n1.3. Somun Resmi Çizimleri – 1.3.3. Somunların Sınıflandırılması / 1.4. Vidalı Birleştirme Çizimleri – 1.4.1. Vidalı Birleştirmeler",
           "D": "Standart çizelgelerden yararlanarak vida ölçülerini bulur ve vida dişi resmi çizer.\nVidalarla ilgili araştırma yapması istenir.\nÖğrenciye vida ile cıvata arasındaki fark açıklanır.\nDiş dibi ve diş üstü çapı kavramları üzerinde durulur.\nÇizgi kalınlıklarına dikkat etmeleri sağlanır.\nStandart tablolardan ölçü alma işlemi açıklanır.\nStandart çizelgelerden yararlanarak cıvata ölçülerini bularak resimlerini çizer.\nCıvatalarla ilgili araştırma yapması istenir.\nCıvata başı ve cıvata boyu kavramları açıklanır.\nCıvata hesaplamalarına göre çizim yapılır.\nÇizim sırasında işlem sırasına dikkat etmeleri sağlanır.\nTablolardan standart cıvata ölçülerini tespit etmesi sağlanır.",
-          "weights": "1,2,1,1,3,30,30,1,25,25,1,1"
+          "weights": "10,20,10,15,15,200,5,5,200,5,5,200"
         },
         {
           "theme": "Emniyetli bağlama elemanları Çizimi",
           "hours": "24",
           "E": "2.1. Rondela Çizimi – 2.1.1. Rondelanın Tanımı\n2.1. Rondela Çizimi – 2.1.2. Rondelaların Standart Gösterimi / 2.1.3. Rondelaların Sınıflandırılması\n2.2. Emniyet Sacı Resmi Çizimi – 2.2.1. Emniyet Sacının Tanımı\n2.2. Emniyet Sacı Resmi Çizimi – 2.2.2. Emniyet Sacının Standart Gösterimi / 2.2.3. Emniyet Saclarının Sınıflandırılması\n2.3. Ayar Bileziği Resmi Çizimi – 2.3.1. Ayar Bileziğinin Tanımı\n2.3. Ayar Bileziği Resmi Çizimi – 2.3.2. Ayar Bileziğinin Standart Gösterimi / 2.3.3. Ayar Bileziğinin Sınıflandırılması\n2.4. Gupilya Resmi Çizimi – 2.4.1. Gupilyanın Tanımı\n2.4. Gupilya Resmi Çizimi – 2.4.2. Gupilyanın Standart Gösterimi / 2.4.3. Gupilyanın Sınıflandırılması\n2.5. Emniyet Segmanı Resmi Çizimi – 2.5.1. Emniyet Segmanının Tanımı\n2.5. Emniyet Segmanı Resmi Çizimi – 2.5.2. Emniyet Segmanının Standart Gösterimi / 2.5.3. Emniyet Segmanının Sınıflandırılması\n2.6. Mil Tespit Plakası Resmi Çizimi – 2.6.1. Mil Tespit Plakasının Tanımı\n2.6. Mil Tespit Plakası Resmi Çizimi – 2.6.2. Mil Tespit Plakası Standart Gösterimi / 2.6.3. Mil Tespit Plakası Sınıflandırılması",
           "D": "Standart çizelgelerden rondela ölçülerini belirleyerek rondela resmi çizer.\nRondelaların üretimi ile ilgili araştırma yapması istenir.\nTablolardan standart rondela ölçülerini doğru tespit etmesi sağlanır.\nRondelalarla ilgili araştırma yapması istenir.\nÇizimler ve çizimler üzerindeki düzenlemeler önce çizilerek gösterilir sonra öğrencilerin yapması sağlanır.\nRondelaların ön görünüşünün kesit olarak çizilmesi sağlanır.\nStandart ölçülerini dikkate alarak Emniyet sacı resmi çizer\nEmniyet sacının birleştirmede önemi ile ilgili araştırma yapması istenir.\nEmniyet sacı birleştirme çizimlerinde çizimden önce birleştirme örnekleri görsel olarak anlatılır..\nÇizim sırasında kolaylık sağlaması için parçaların imalatı sırasındaki işlem basamakları açıklanır.\nÖğrencinin çizdiği her örnek bir port folyo dosyasına kaydedilir.\nAyar bileziği resmi çizer",
-          "weights": "2,11,11,16,16,4,4,10,10,10,10,10"
+          "weights": "55,55,80,80,20,20,50,50,50,50,35,35"
         },
         {
           "theme": "Birleştirme resimleri Çizimi",
           "hours": "32",
           "E": "3.1. Perno Resmi Çizimi – 3.1.1. Pernonun Tanımı\n3.1. Perno Resmi Çizimi – 3.1.2. Pernonun Standart Gösterimi / 3.1.3. Pernoların Sınıflandırılması\n3.2. Pim Resmi Çizimi – 3.2.1. Pimin Tanımı / 3.2.2. Pimin Standart Gösterimi\n3.2. Pim Resmi Çizimi – 3.2.3. Pimlerin Sınıflandırılması\n3.3. Kama Resmi Çizimi – 3.3.1. Kama ve Kamalı Birleştirmenin Tanımı / 3.3.2. Kamanın Standart Gösterimi\n3.3. Kama Resmi Çizimi – 3.3.3. Kamaların Sınıflandırılması / 3.4. Yay Resmi Çizimi – 3.4.1. Yay Tanımı\n3.4. Yay Resmi Çizimi – 3.4.2. Yayın Standart Gösterimi\n3.4. Yay Resmi Çizimi – 3.4.3. Yayların Sınıflandırılması / 3.5. Perçin Resmi Çizimleri – 3.5.1. Perçin ve Perçinli Birleştirme Tanımı\n3.5. Perçin Resmi Çizimleri – 3.5.2. Perçinin Standart Gösterimi / 3.5.3. Perçinlerin Sınıflandırılması\n3.6. Kaynaklı Birleştirme Resmi Çizimleri – 3.6.1. Kaynak ve Kaynaklı Birleştirme Tanımı\n3.6. Kaynaklı Birleştirme Resmi Çizimleri – 3.6.2. Kaynakların Sınıflandırılması ve Çeşitleri / 3.6.3. Kaynakların Birleştirme Çeşitleri, Dikiş ve Sembolleri\n3.6. Kaynaklı Birleştirme Resmi Çizimleri – 3.6.4. Kaynak Sembolü Gösterimi / 3.6.5. Kaynaklı Birleştirme Çizimleri",
           "D": "Standart çizelgelerden yararlanarak perno resmi çizer\nPernolarla ilgili araştırma yapması istenir.\nTablolardan standart perno ölçülerini doğru tespit etmesi sağlanır.\nPernolarla ilgili araştırma yapması istenir.\nÇizimler ve çizimler üzerindeki düzenlemeler önce çizilerek gösterilir sonra öğrencilerin yapması sağlanır.\nÖğrencinin çizdiği her örnek bir port folyo dosyasına kaydedilir ve bir örneğini öğretmen alır\nTablolardan standart pim ölçülerini doğru tespit etmesi sağlanır.\nPimlerle ilgili araştırma yapması istenir.\nÇizimler ve çizimler üzerindeki düzenlemeler önce çizilerek gösterilir sonra öğrencilerin yapması sağlanır.\nÖğrencinin çizdiği her örnek bir port folyo dosyasına kaydedilir ve bir örneğini öğretmen alır\nStandart çizelgelerden yararlanarak kama resmi çizer\nKamalarla ilgili araştırma yapması istenir.",
-          "weights": "2,9,9,10,1,13,1,13,14,14,4,4"
+          "weights": "45,45,50,50,10,130,10,130,140,20,20,130"
         },
         {
           "theme": "Makine elemanları resmi Çizimi",
           "hours": "32",
           "E": "4.1. Kasnak Çizimi – 4.1.1. Kasnak ve Kayışın Tanımı\n4.1. Kasnak Çizimi – 4.1.2. Kasnakların Standart Gösterimi\n4.1. Kasnak Çizimi – 4.1.4. Kasnakların Sınıflandırılması\n4.2. Kayma Dirençli Yatak Çizimi – 4.2.1. Kayma Dirençli Yatakların Tanımı ve Çeşitleri\n4.2. Kayma Dirençli Yatak Çizimi – 4.2.2. Yatak Burçlarının Tanımı ve Görevi\n4.2. Kayma Dirençli Yatak Çizimi – 4.2.3. Kayma Dirençli Yatakların Sınıflandırılması\n4.3. Yuvarlanma Dirençli Yatak Çizimi – 4.3.1. Yuvarlanma Dirençli Yatağın Tanımı ve Kısımları\n4.3. Yuvarlanma Dirençli Yatak Çizimi – 4.3.2. Rulmanlı Yatakların Standart Gösterimi\n4.3. Yuvarlanma Dirençli Yatak Çizimi – 4.3.3. Yuvarlanmalı Dirençli Yatakların Sınıflandırılması",
           "D": "Ölçülerini dikkate alarak kasnak resimleri çizer.\nKasnaklar hakkında araştırma yapması istenir.\nKasnakların hesaplar yardımıyla çizilmesi sağlanır.\nÇizim sırasındaki ilk işlem kasnak cinsinin seçimi ve kasnak çapının hesaplanması olmalıdır.\nKasnağın ön görünüşü kesit olarak çizilmesi gerektiği açıklanır..\nÇizimler ve çizimler üzerindeki düzenlemeler önce çizilerek gösterilir sonra öğrencilerin yapması sağlanır.\n.\nÖlçülerini dikkate alarak kayma dirençli yatak yapım resimleri çizer.\nMuylu kavramı örneklerle açıklanır.",
-          "weights": "1,2,16,16,1,15,15,3,3"
+          "weights": "10,20,160,5,5,150,15,15,140"
         },
         {
           "theme": "Komple resim Çizimi",
           "hours": "24",
           "E": "5.1. Komple Resimler – 5.1.1. Komple, Montaj ve Detay Resmi Tanımı\n5.1. Komple Resimler – 5.1.2. İşlem Sırasına Göre Komple Resimlerin Çizim Kuralları\n5.1. Komple Resimler – 5.1.3. Kılavuz Çizgileri\n5.1. Komple Resimler – 5.1.4. Komple ve Montaj Resminin Numaralandırılması\n5.1. Komple Resimler – 5.1.5. Komple, Montaj ve Detay Resmi Antetti\n5.1. Komple Resimler – 5.1.6. Resim Numarası Verme\n5.2. Grup Komple Resim Çizimi – 5.2.1. Grup Komple Resim Tanımı\n5.3. Organ Montaj Resmi Çizimi – 5.3.1. Organ Montaj Resmi Tanımı",
           "D": "İşlem sırasına göre komple montaj resimler çizer.\nResimlerde komple resmin yapımı için gerekli tüm bilgiler eksiksiz olarak yazılmalıdır.\nMontaj resimleri önce çizilerek gösterilir sonra öğrencilerin çizmesi sağlanır\nKomple montaj resimlerinden grup montaj resimlerini çizer.\nKomple resim incelenerek grup montaj resmi çizilmesi sağlanır.\nMontaj resimlerinden grup resimlerinin çizilmesi önce gösterilir sonra öğrencilerin çizmesi sağlanır.\nOrgan montaj resimleri grup montaj resimlerinin ayrı ayrı çizilmiş parçaları olduğu açıklanır.\nGrup montaj resmi incelenerek organ resmi çizilmesi sağlanır.",
-          "weights": "1,1,1,1,4,28,6,6"
+          "weights": "10,10,10,10,40,200,60,10"
         }
       ],
       "hash": "6422a2d67a6498b66cc9736fff4aefe69af777bcc549d0eb1c9671ca7db7f0dd",
@@ -1797,35 +1797,35 @@
           "hours": "72",
           "E": "1.1. Hidrolik Devre Elemanlarının Seçimi – 1.1.1. Hidrolikte Kullanılan Birimler ve Dönüştürülmesi / 1.1.2. Hidrostatik Prensipler ve Hesaplamaları\n1.1. Hidrolik Devre Elemanlarının Seçimi – 1.1.3. Hidrodinamik Prensipler ve Hesaplamaları\n1.2. Hidrolik Devre Çizimleri – 1.2.2. Hidrolik Devre Elemanları Çizim Çeşitleri / 1.2.3. Hidrolik Devreler ve Kumanda Bilgisi\n1.2. Hidrolik Devre Çizimleri – 1.2.4. Hidrolik Devre Çizim Uygulamaları / 1.3. Hidrolik Boru ve Hortum Montajı – 1.3.1. Hidrolik Akışkanların Akış Çeşitleri / 1.3. Hidrolik Boru ve Hortum Montajı – 1.3.2. Hidrolik Boru Seçimi\n1.3. Hidrolik Boru ve Hortum Montajı – 1.3.3. Hidrolik Boru ve Hortumlarla İlgili Hesaplamalar / 1.3.4. Hidrolik Bağlantı Elemanları ve Çeşitleri\n1.3. Hidrolik Boru ve Hortum Montajı – 1.3.5. Hidrolik Boru Vidalı Bağlantı Sistemleri / 1.3.6. Kompansatörler ve Bağlantıları / 1.3.7. Çabuk Bağlantılı (Kaplinli, Jaklı) Boru Bağlantıları\n1.3. Hidrolik Boru ve Hortum Montajı – 1.3.8. Hidrolik Boru Bağlantı Yöntemleri / 1.3.9. Boruların Bükülmesi, Kelepçeler ve Bağlantı Payları\n1.3. Hidrolik Boru ve Hortum Montajı – 1.3.10. Hidrolik Boru Montajlarının Yapılması / 1.3.11. Hidrolik Hortum Çeşitleri, Hortum Seçimi ve Montajı / 1.3.12. Hidrolik Boru Montajı Uygulamaları\n1.4. Hidrolik Devre Elemanları Montajı – 1.4.1. Genel Montaj İşlemi Belirleme Etkenleri / 1.4.2. Genel Montaj İşlemi Uygulama Aşamaları\n1.4. Hidrolik Devre Elemanları Montajı – 1.4.3. Genel Montaj İşlemi Geliştirme Aşamaları / 1.4.4. Hidrolik Devre Elemanları Montaj Çeşitleri / 1.4.5. Hidrolik Montaj Yapmada Dikkat Edilecek Hususlar\n1.4. Hidrolik Devre Elemanları Montajı – 1.4.6. Hidrolik Devre Elemanları Montaj Uygulamaları / 1.5. Hidrolik Akışkan Seçimi – 1.5.1. Hidrolik Yağların Görevleri\n1.5. Hidrolik Akışkan Seçimi – 1.5.2. Hidrolik Yağların Özellikleri / 1.5.3. Hidrolik Yağların Karakteristik Özellikleri / 1.5.4. Hidrolik Yağların Katalog Seçimi",
           "D": "Hidrolik devre elemanları seçimi yapar.\nHidrolik sistemin yapısı ve çalışma kuralları açıklanır.\nHidrolik Sistemin üstün ve zayıf yönlerini sıralanır.\nHidrolik elemanların görev ve sembolleri hakkında bilgi toplaması istenir..\nHidrolik kurallar açıklanır, sistem hesaplamalarını yaparak uygulama yapmasına fırsat verilir.\nHidrolik devre çizimleri yapar.\nŞematik grafikler hazırlattırılır\nHidrolik sembollerle devreler çizimi yaptırılarak uygulama yapmasına fırsat verilir\nHidrolik devre elemanları montajı yapar.\nMontaj yapmanın önemini açıklanır\nMontaj yapmada dikkat edilecek hususları örneklerle açıklanır\nGüvenli tesisat yapma izah edilir",
-          "weights": "8,30,21,10,6,5,7,15,1,3,4,4"
+          "weights": "80,200,200,100,60,50,70,150,10,30,40,50"
         },
         {
           "theme": "Hidrolik Devrelerde Bakım Planı",
           "hours": "30",
           "E": "2.1. Hidrolik Sistem Bakım Planı Hazırlama – 2.1.1. Hidrolik Devre Bakım Planı ve Onarım Dosyası\n2.2. Hidrolik Sistemlerde Aksaklık (arıza) Arama – 2.2.1. Aksaklık Arama Çizelgeleri Hazırlama Aşamaları ve Yöntemleri\n2.2. Hidrolik Sistemlerde Aksaklık (arıza) Arama – 2.2.2. Hidrolik Aksaklık Arama Alet ve Göstergelerinin Bakımı\n2.2. Hidrolik Sistemlerde Aksaklık (arıza) Arama – 2.2.3. Hidrolik Devrelerde Aksaklık Arama Uygulamaları\n2.2. Hidrolik Sistemlerde Aksaklık (arıza) Arama – 2.2.4. Aksaklık Olan Tesisatları Sökerek Bakım Yapma Uygulamaları",
           "D": "Bakım planı ve tamirat dosyasını hazırlar.\nBakımı planı hazırlama. açıklanır.\nTamirat planı yapması istenerek uygulama yapmasına fırsat verilir.\nArıza arama çizelgeleri hazırlama yöntemleri açıklanır.\nHidrolik arıza aramalarında kullanılan aletler ve göstergelerin bakımını yapması istenir",
-          "weights": "25,3,3,5,5"
+          "weights": "200,30,25,25,60"
         },
         {
           "theme": "Hidrolik Devre Elemanları Bakım ve Onarımı",
           "hours": "36",
           "E": "3.1. Hidrolik Valflerde Aksaklık Arama\n3.2. Hidrolik Silindirlerde Aksaklık Arama\n3.3. Hidrolik Pompa ve Motorlarda Aksaklık Arama",
           "D": "Hidrolik valflerde arıza arar.\nHidrolik silindirlerde arıza arar.\nHidrolik pompa ve motorlarda arıza arar.",
-          "weights": "11,11,11"
+          "weights": "110,110,120"
         },
         {
           "theme": "Pnömatik Devre Elemanları",
           "hours": "48",
           "E": "4.1. Pnömatik Devre Elemanlarının Seçimi – 4.1.1. Pnömatik Devreler ve Özellikleri\n4.1. Pnömatik Devre Elemanlarının Seçimi – 4.1.1. Pnömatikte Kullanılan Birimler ve Dönüştürülmesi\n4.1. Pnömatik Devre Elemanlarının Seçimi – 4.1.2. Pnömatik Prensipler ve Hesaplamaları\n4.1. Pnömatik Devre Elemanlarının Seçimi – 4.1.3. Pnömatik Devreler ve Devre Elemanları\n4.1. Pnömatik Devre Elemanlarının Seçimi – 4.1.4. Pnömatik Devreler ve Pnömatik Devre Elemanları\n4.2. Pnömatik Devre Çizimi – 4.2.1. Pnömatik Devreler ve Çizim Kuralları / 4.2.2. Pnömatik Devre Elemanları Çizim Çeşitleri\n4.2. Pnömatik Devre Çizimi – 4.2.3. Pnömatik Devreler ve Kumanda Bilgisi\n4.2. Pnömatik Devre Çizimi – 4.2.4. Pnömatik Devre Çizim Uygulamaları\n4.4. Pnömatik-hidrolik Sistemler Kurulumu – 4.4.1. Hidro-pnömatik Dönüştürücüler\n4.4. Pnömatik-hidrolik Sistemler Kurulumu – 4.4.2. Hidro-pnömatik Kriko Tarzı Basınç Yükselticiler\n4.4. Pnömatik-hidrolik Sistemler Kurulumu – 4.4.3. Hidro-Pnömatik Tandem Basınç Yükselticiler\n4.4. Pnömatik-hidrolik Sistemler Kurulumu – 4.4.4. Pnömatik-Hidrolik Basınç Yükseltici Çalışma Sistemi / 4.4.5. Hidro-Pnömatik Devre Çizimleri",
           "D": "Pnömatik devre elemanları seçimi yapar.\nPnömatik sistemin yapısı ve çalışma kuralları açıklanır.\nPnömatik sistemin üstün ve zayıf yönlerini sıralanır.\nPnömatik elemanların görev ve sembolleri açıklanır.\nPnömatik kuralları açıklanarak, sistem hesaplamalarını yapması sağlanır.\nPnömatik devre çizimi yapar.\nGrafiklerin şematiğin özelliklerini örneklerle izah edilir.\nSembollerle devre çizmesi sağlanarak uygulama yapmasına fırsat verilir.\nPnömatik devre elemanları montajını yapar.\nMontaj yapılacak devre elemanlarının hazırlanması açıklanır.\nBoru montajı yapabilmek için, gereken elemanların hazırlanması izah edilir.\nTüp-tipi boru montajı yapması sağlanarak uygulama yapmasına fırsat verilir.",
-          "weights": "2,2,4,4,10,10,17,16,16,2,2,2"
+          "weights": "20,20,20,50,50,85,85,160,10,10,20,30"
         },
         {
           "theme": "Pnömatik Devrelerde Bakım Planı",
           "hours": "30",
           "E": "5.1. Pnömatik Sistem Bakım Planı Hazırlama – 5.1.1. Pnömatik Sistem Bakım Planı\n5.1. Pnömatik Sistem Bakım Planı Hazırlama – 5.1.2. Bakım ve Onarım Dosyası Hazırlama\n5.1. Pnömatik Sistem Bakım Planı Hazırlama – 5.1.3. Kompresör ve Sistem Bakım Onarım Uygulamaları\n5.2. Pnömatik Sistemlerde Aksaklık Arama – 5.2.1. Aksaklık Arama Çizelgeleri Hazırlama Aşamaları ve Yöntemleri\n5.2. Pnömatik Sistemlerde Aksaklık Arama – 5.2.3. Pnömatik Aksaklık Arama Alet ve Göstergelerinin Bakımı\n5.2. Pnömatik Sistemlerde Aksaklık Arama – 5.2.4. Aksaklık Olan Tesisatları Sökerek Bakım Yapma Uygulamaları",
           "D": "Pnömatik sistem bakım planı hazırlar.\nSistem bakım planı hazırlamada dikkat edilecek hususlar açıklanır.\nBakım dosyası ve tamirat planı hazırlama tekniği açıklanır.\nPnömatik sistemlerde arıza arar.\nSistemlerde arıza arama tekniklerini izah edilir\nArıza arama çizelgeleri tutmayı izah edilir",
-          "weights": "1,1,9,3,1,1"
+          "weights": "10,10,90,30,10,50"
         }
       ],
       "hash": "2c6017292d3ece5f68746f1fb58446cebd529b7592443a57ed05489ed6d428d4",
@@ -1911,7 +1911,7 @@
           "hours": "30",
           "E": "1.1. Vidalı Birleştirme Çizimleri – 1.1.1. Vidalar\n1.1. Vidalı Birleştirme Çizimleri – 1.1.2. Cıvatalar / 1.1.3. Somunlar\n1.1. Vidalı Birleştirme Çizimleri – 1.1.4. Saplamalar\n1.1. Vidalı Birleştirme Çizimleri – 1.1.5. Rondelalar / 1.1.6. Cıvata, Somun ve Rondelalı Birleştirmeler\n1.2. Pimli ve Pernolu Birleştirmeler Çizimleri – 1.2.1. Pimler\n1.2. Pimli ve Pernolu Birleştirmeler Çizimleri – 1.2.2. Pernolar / 1.3. Kamalı Birleştirme Çizimleri – 1.3.1. Kamaların Çizilmesi\n1.3. Kamalı Birleştirme Çizimleri – 1.3.2. Kama Tablolarının Okunması\n1.4. Perçinli Birleştirme Çizimleri – 1.4.1. Perçin Tablolarının Okunması / 1.4.2. Perçinlerin Çizilmesi\n1.4. Perçinli Birleştirme Çizimleri – 1.4.4. Perçinli Birleştirme Çizimlerinde Dikkat Edilecek Hususlar\n1.5. Kaynaklı Birleştirme Çizimleri – 1.5.1. Kaynak ile İlgili Genel Tanımlar / 1.5.2. Kaynakların Sınıflandırılması ve Çeşitleri\n1.5. Kaynaklı Birleştirme Çizimleri – 1.5.3. Kaynakların Birleştirme Çeşitleri, Dikiş ve Sembolleri\n2.1. Uygulama – 2.2.1. Yuvarlanma Dirençli Yatakların Çeşitleri ve Sınıflandırılması / 2.2.3. Rulmanlı Yatakların Standart Tabloları ve Çizim Teknikleri",
           "D": "Temrin kağıdına vida dişleri çizer.\nVidalarla ilgili araştırma yapması istenir.\nÖğrenciye vida ile cıvata arasındaki fark açıklanır.\nDiş dibi ve diş üstü çapı kavramları anlatılır.\nCıvata başı ve cıvata boyu kavramları açıklanır.\nCıvata hesaplamalarına göre çizim yapılır.\nAnahtar ağzı kavramı açıklanır.\nSomun elemanlarını çizmeye başlarken hesaplamalara göre çizim yapmaları sağlanır\nÇizgi kalınlıklarına dikkat etmeleri sağlanır.\nDiş diplerini gösterirken çizgi kalınlıklarına uymaları sağlanır.\nStandart tablolardan ölçü alma işlemi açıklanır.\nTemrin kağıdına vidalı birleştirme resmi çizer.",
-          "weights": "4,5,1,7,2,6,6,2,4,1,15,15"
+          "weights": "40,50,10,70,20,60,60,20,40,10,150,10"
         },
         {
           "theme": "Yataklar",
@@ -1924,14 +1924,14 @@
           "hours": "33",
           "E": "3.1. Düz Dişli Çizimi – 3.1.1. Kullanıldığı Yerler\n3.1. Düz Dişli Çizimi – 3.1.2. Modül Kavramı / 3.1.3. Silindirik Düz Dişli Çarkın Elemanları\n3.1. Düz Dişli Çizimi – 3.1.4. Düz Dişli Çarkların Yapım Resimleri / 3.1.5. Yuvarlanma Dairesi\n3.1. Düz Dişli Çizimi – 3.1.6. Dişli Çiftlerinin Montaj Resimleri / 3.2. Kremayer Dişli Çarkın Çizimi – 3.2.2. Kremayer Çeşitleri\n3.2. Kremayer Dişli Çarkın Çizimi – 3.2.3. Kremayer Dişli Çarkların Elemanları / 3.2.4. Kremayer Dişli Yapım Resmi Çizimi\n3.6. Zincir Dişli Çizimi – 3.3.2. Çeşitleri / 3.4.2. Kesişme Açılarına Göre Konik Dişli Çarklar\n3.6. Zincir Dişli Çizimi – 3.4.3. Konik Dişli Çarkların Elemanları\n3.6. Zincir Dişli Çizimi – 3.4.4. Konik Dişli Yapım Resmi / 3.5.3. Avantajları\n3.6. Zincir Dişli Çizimi – 3.5.4. Dezavantajları / 3.5.5. Mekanizma Elemanları\n3.6. Zincir Dişli Çizimi – 3.5.6. Yapım Resmi / 3.6. Zincir Dişli Çarklar ve Çizimi – 3.6.1. Zincir Mekanizmalarının Avantajları\n3.6. Zincir Dişli Çarklar ve Çizimi – 3.6.2. Zincir Mekanizmalarının Dezavantajları / 3.6.3. Zincir Türleri\n3.6. Zincir Dişli Çarklar ve Çizimi – 3.6.4. Zincir Çarkın Elemanları / 3.6.5. Zincir Çarkın Yapım Resmi",
           "D": "Temrin kağıdına düz dişli resmi çizer.\nDüz dişli çarklar hakkında araştırma yapması istenir.\nDüz dişlilerin hesaplamalara göre çizilmesi sağlanır.\nÖn görüşün kesit alınması sağlanmalıdır.\nResmin altına dişli tablosu çizilir.\nÇizimler ve çizimler üzerindeki düzenlemeler önce çizilerek gösterilir sonra öğrencilerin yapması sağlanır.\nTemrin kağıdına kremayer dişli resmi çizer.\nKremayer dişli çarklar hakkında araştırma yapması istenir.\nKremayer dişlilerin hesaplamalara göre çizilmesi sağlanır.\nHelis kremayer dişlilerin açısı ve yönü birbirine paralel 3 çizgi ile ifade edilir.\nÇizimler ve çizimler üzerindeki düzenlemeler önce çizilerek gösterilir sonra öğrencilerin yapması sağlanır.\nDişli tablosunun çizilerek doldurulması sağlanır.",
-          "weights": "2,5,3,5,7,10,5,5,5,4,1,1"
+          "weights": "25,25,30,50,70,100,50,50,50,40,10,10"
         },
         {
           "theme": "Ara Kesitler ve Açınımlar",
           "hours": "9",
           "E": "4.1.1. Paralel Doğrular Yardımı ile Açınım Çizimi\n4.2. ARA KESİT ALMAK 4.1.2. Bir Noktada Kesişen Doğru (Merkezi) Açınım Çizimi – 4.1.3. Üçgenleme Yöntemi ile Açınım Çizimi\n4.2. ARA KESİT ALMAK 4.1.2. Bir Noktada Kesişen Doğru (Merkezi) Açınım Çizimi – 4.2.1. Yardımcı İzdüşüm Metodu\n4.2. ARA KESİT ALMAK 4.1.2. Bir Noktada Kesişen Doğru (Merkezi) Açınım Çizimi – 4.2.3. Kesme Düzlemleri Metodu\n4.2. ARA KESİT ALMAK 4.1.2. Bir Noktada Kesişen Doğru (Merkezi) Açınım Çizimi – 4.2.4. Küre Metodu",
           "D": "Temrin kağıdına kapalı yüzey ve şekillerin açınımlarını çizer.\nBir noktada kesişen doğru (merkezi) açınımlarını öğrencilerin yapması sağlanır.\nTemrin kağıdına birbiri ile kesişen parçaların ara kesitlerini çizer.\nParalel düzlemler yöntemi öğrencilerin yapması sağlanır.\nKüreler yöntemi öğrencilerin yapması sağlanır.",
-          "weights": "5,3,3,1,1"
+          "weights": "50,30,30,10,10"
         },
         {
           "theme": "Detay ve Komple Resimler",
@@ -2067,56 +2067,56 @@
           "hours": "25",
           "E": "1.1. CNC Torna Tezgâhları – 1.1.1. CNC Torna Tezgâhlarının Kısımları\n1.2. CNC Torna Tezgâhlarının Çalıştırılması ve Kullanımı – 1.2.1. CNC Torna Tezgâhlarında Güvenli Çalışma Kuralları / 1.2.2. CNC Torna Tezgâhı Kontrol Paneli ve Kullanımı\n1.2. CNC Torna Tezgâhlarının Çalıştırılması ve Kullanımı – 1.2.3. Çalışma Modları / 1.2.4. CNC Torna Tezgâhının Çalıştırılması\n1.2. CNC Torna Tezgâhlarının Çalıştırılması ve Kullanımı – 1.2.5. CNC Torna Tezgâhlarında İş Parçasının Ayna İle Bağlanması / 1.2.6. İş Milinin Döndürülmesi\n1.2. CNC Torna Tezgâhlarının Çalıştırılması ve Kullanımı – 1.2.7. Aktif Referans Noktası (Offset) Seçimi / 1.2.8. Ölçü Biriminin Değiştirilmesi\n1.2. CNC Torna Tezgâhlarının Çalıştırılması ve Kullanımı – 1.2.9. Istenen Takımın Çağrılması / 1.2.10. Manuel Olarak Eksenlerin Hareketi\n1.2. CNC Torna Tezgâhlarının Çalıştırılması ve Kullanımı – 1.2.11. Hafızada Bulunan Programın Yüklenmesi ve Çalıştırılması\n1.3. CNC Torna Tezgâhlarında Kullanılan Kesici Takımlar – 1.3.1. Malzeme Grupları / 1.3.2. İç ve Dış Çap Katerleri\n1.3. CNC Torna Tezgâhlarında Kullanılan Kesici Takımlar – 1.3.3. CNC Torna Tezgâhlarında Kullanılan Takım Tutucular / 1.3.4. CNC Torna Tezgâhlarında Kesici Takımların Bağlanması\n1.3. CNC Torna Tezgâhlarında Kullanılan Kesici Takımlar – 1.3.5. Takım Listesine Yeni Takım Ekleme / 1.3.6. Takımların Referans Noktasının Belirlenmesi\n1.3. CNC Torna Tezgâhlarında Kullanılan Kesici Takımlar – 1.3.7. Takım Referans Noktası Kontrolü / 1.3.8. İş Parçası Referans Noktasının Belirlenmesi\n1.3. CNC Torna Tezgâhlarında Kullanılan Kesici Takımlar – 1.3.9. Probe İle Çalışma / 1.3.10. Gezer Punta İle Çalışma",
           "D": "CNC torna tezgâhlarını tanır.\nCNC terimi açıklanır.\nÜniversal tezgâhlara göre CNC tezgâhların avantajlarını anlamaları sağlanır.\nCNC tezgâhların dezavantajlarını açıklanır.\nCNC torna tezgâhlarını üretime hazırlar.\nCNC torna tezgâhında güvenli çalışma kurallarını açıklanır\nCNC torna tezgâhlarının çalıştırılmasını açıklanır.\nİş parçası üzerinden elle talaş kaldırma işlemi açıklanır.\nCNC torna tezgâhı kontrol panelini kullanır.\nKontrol panelinin kısımları açıklanır.\nKontrol panelinde kullanılan tuşların görevlerini açıklanır.\nMonitör üzerindeki terimlerin anlamları açıklanır.",
-          "weights": "5,6,6,2,2,1,2,2,2,2,1,1"
+          "weights": "50,60,10,10,5,5,20,20,20,20,10,50"
         },
         {
           "theme": "CNC tornada programlama",
           "hours": "25",
           "E": "2.5. CNC Torna Tezgâhlarında Kullanılan Komutlar – 2.5.1. Komut Tipleri (Modal ve Modal Olmayan Komutlar)\n2.5. CNC Torna Tezgâhlarında Kullanılan Komutlar – 2.5.2. Program İsmi – O / 2.5.3. Satır Numaraları – N\n2.5. CNC Torna Tezgâhlarında Kullanılan Komutlar – 2.5.4. Devir Sayısı, Kesme Hızı – S\n2.5. CNC Torna Tezgâhlarında Kullanılan Komutlar – 2.5.5. İlerleme Hızı – F / 2.5.6. Takım Çağırma – T\n2.5. CNC Torna Tezgâhlarında Kullanılan Komutlar – 2.5.7. Referans Noktaları – G54, G55, G56, G57, G58, G59\n2.5. CNC Torna Tezgâhlarında Kullanılan Komutlar – 2.5.8. Mutlak ve Artışlı Programlama – G90, G91 / 2.5.9. Kartezyen ve Polar Koordinat Sistemi – G15, G16\n2.5. CNC Torna Tezgâhlarında Kullanılan Komutlar – 2.5.10. Çalışma Düzlemi Seçimi – G17, G18, G19\n2.5. CNC Torna Tezgâhlarında Kullanılan Komutlar – 2.5.11. Ölçü Sistemi – G20, G21 / 2.5.12. Tareti Tezgâh Referans Noktasına Gönderme – G28\n2.5. CNC Torna Tezgâhlarında Kullanılan Komutlar – 2.5.13. Soğutma Sıvısını Açma / Kapatma – M08, M09\n2.5. CNC Torna Tezgâhlarında Kullanılan Komutlar – 2.5.14. Program Durdurma ve Program Sonlandırma – M00, M01, M02, M30 / 2.5.15. Kesici Takımın Hızlı Doğrusal Hareketi – G0 (G00)\n2.5. CNC Torna Tezgâhlarında Kullanılan Komutlar – 2.5.16. Kesici Takımın İlerleme Hızında Doğrusal Hareketi – G1 (G01)\n2.5. CNC Torna Tezgâhlarında Kullanılan Komutlar – 2.5.17. Kesici Takımın İlerleme Hızında Dairesel Hareketi – G2, G3 (G02, G03) / 2.5.18. Bekleme – G4 (G04)",
           "D": "Koordinat sistemlerini açıklar ve koordinat bulma işlemlerini yapar.\nProgramlama sırasında kullanılacak eksenler açıklanır.\nKoordinat sistemi kavramı açıklanır.\nKesici hareketine uygun G hazırlık fonksiyonlarını açıklanır.\nProgramlama sırasında kullanılacak M yardımcı fonksiyonlarını açıklanır.\nProgramında yapılan işleme uygun devir sayısının hesaplanması sağlanır.\nCNC torna tezgâhında G ve M kodlarını kullanarak mutlak programlama yapar.\nG ve M kodları örneklerle açıklanır.\nMutlak programlamada kesicinin gideceği noktanın koordinatlarını iş parçası sıfır noktasına göre alınması sağlanır.\nMutlak programlama mantığı ile G ve M kodlarını kullanarak alın tornalama işlemi yapılması sağlanır.\nMutlak programlama mantığı ile G ve M kodlarını kullanarak boyuna tornalama işlemi yapılması sağlanır.\nMutlak programlama mantığı ile G ve M kodlarını kullanarak konik tornalama işlemi yapılması sağlanır.",
-          "weights": "2,1,1,1,1,1,1,1,1,1,2,2"
+          "weights": "5,5,5,5,10,5,5,3,3,3,20,60"
         },
         {
           "theme": "CNC tornalama işlemleri",
           "hours": "25",
           "E": "3.1. CNC Tornada Kesici Takım Uç Telafileri – G40, G41, G42\n3.2. CNC Tornada Delik Delme ve Raybalama\n3.3. CNC Tornada Delik Büyütme İşlemleri\n3.4. CNC Tornada Kanal Açma ve Kesme İşlemleri\n3.5. Hazırlanan Programın Tezgâha Aktarılması\n3.6. Hazırlanan Programın Simülasyon İle Kontrolü",
           "D": "CNC tornada delik delme ve raybalama işlemleri için program yazar.\nCNC tornada deliğe raybalama programını yazmaları sağlanır.\nCNC tornada delik büyütme işlemleri için program yazar.\nProgramı tezgâh hafızasına aktarılması yada yazdırılması sağlanır.\nCNC tornada kanal açma ve kesme işlemleri için program yazar.\nKesme işlemi için gerekli programı yazması sağlanır.",
-          "weights": "2,2,1,1,1,1"
+          "weights": "20,20,10,10,10,10"
         },
         {
           "theme": "CNC tornalama çevrimleri",
           "hours": "25",
           "E": "4.1. Tornalama Çevrimleri – 4.1.1. Finiş Tornalama Çevrimi – G70\n4.1. Tornalama Çevrimleri – 4.1.2. Boyuna Tornalama Çevrimi – G71\n4.1. Tornalama Çevrimleri – 4.1.3. Alın Tornalama Çevrimi – G72\n4.1. Tornalama Çevrimleri – 4.1.4. Profil Tornalama Çevrimi – G73\n4.2. Delik Delme Çevrimleri – 4.2.1. Delik Delme Çevrimi – G74\n4.2. Delik Delme Çevrimleri – 4.2.2. Derin Delik Delme Çevrimi – G83",
           "D": "CNC tornada silindirik tornalama çevrimlerini kullanır.\nCNC tornada kullanılan çevrim çeşitleri açıklanır.\nG71,G72 ve G73 çevrimlerini yazarken dikkat edilmesi gereken hususlar açıklanır.\nÇevrimlerde kullanılan parametrelerin doğru olarak yazılması sağlanır.\nCNC tornada delik delme ve kanal açma çevrimlerini kullanır.\nDerin delik kavramı tanımlanır.",
-          "weights": "1,1,1,1,2,2"
+          "weights": "10,10,10,10,20,150"
         },
         {
           "theme": "CNC tornada alt programlama",
           "hours": "10",
           "E": "5.2. CNC Torna Tezgâhlarında Karşılaşılan Hata Kodları – 5.2.1. Program Yazımından Kaynaklanan Hatalar\n5.2. CNC Torna Tezgâhlarında Karşılaşılan Hata Kodları – 5.2.2. Tezgâhtan Kaynaklanan Alarm Mesajları",
           "D": "CNC torna tezgâhında alt programlama işlemleri yapar.\nBasit CNC tezgâh alarm mesajlarına anlar göre sorunu giderir.",
-          "weights": "1,1"
+          "weights": "10,10"
         },
         {
           "theme": "CNC Freze Tezgâhını Üretime Hazırlama",
           "hours": "30",
           "E": "6.1. CNC Freze Tezgâhları – 6.1.1. CNC Freze Tezgâhlarının Kısımları\n6.1. CNC Freze Tezgâhları – 6.1.2. CNC Freze Tezgâhlarında Güvenli Çalışma Kuralları / 6.1.3. CNC Freze Tezgâhlarının Bakımı\n6.2. CNC Freze Tezgâhlarının Çalıştırılması ve Kullanımı – 6.2.1. CNC Freze Tezgâhının Açılması / 6.2.2. Eksenlerin Referansa Gönderilmesi\n6.2. CNC Freze Tezgâhlarının Çalıştırılması ve Kullanımı – 6.2.3. Manuel Olarak Eksenlerin Hareketi / 6.2.4. Kontrol Paneline Elle Komut Girişi\n6.2. CNC Freze Tezgâhlarının Çalıştırılması ve Kullanımı – 6.2.5. Istenen Takımın Çağrılması / 6.2.6. İş Milinin Döndürülmesi\n6.2. CNC Freze Tezgâhlarının Çalıştırılması ve Kullanımı – 6.2.7. Aktif Referans Noktası (Offset) Seçimi / 6.2.8. Ölçü Biriminin Değiştirilmesi\n6.2. CNC Freze Tezgâhlarının Çalıştırılması ve Kullanımı – 6.2.9. Takım Kesme Ekseninin Değiştirilmesi / 6.2.10. İş Parçası Referans Noktasının Belirlenmesi\n6.2. CNC Freze Tezgâhlarının Çalıştırılması ve Kullanımı – 6.2.11. Takım Listesine Yeni Takım Ekleme / 6.2.12. Kesici Takım Boy Telafilerinin Belirlenmesi\n6.2. CNC Freze Tezgâhlarının Çalıştırılması ve Kullanımı – 6.2.13. Takım Referans Noktası Kontrolü / 6.2.14. Hazırlanmış Programların Hafızaya Yüklenmesi\n6.2. CNC Freze Tezgâhlarının Çalıştırılması ve Kullanımı – 6.2.15. Programların Tezgâhta Test Edilmesi ve Çalıştırılması / 6.2.16. Programların Haricî Bilgisayardan Aktarılarak Çalıştırılması\n6.2. CNC Freze Tezgâhlarının Çalıştırılması ve Kullanımı – 6.2.17. CNC Freze Tezgâhlarında Kullanılan Bağlama Aparatları ve Yöntemleri / 6.2.18. CNC Freze Tezgâhlarında Kullanılan Kesici Takımlar\n6.2. CNC Freze Tezgâhlarının Çalıştırılması ve Kullanımı – 6.2.19. CNC Freze Tezgâhlarında Kullanılan Takım Tutucular / 6.2.20. CNC Freze Tezgâhlarında Kesici Takımların Bağlanması",
           "D": "CNC freze tezgâhlarını tanır.\nCNC freze tezgâhında güvenli çalışma kuralları açıklanır.\nCNC freze tezgâhının kısımları açıklanır.\nCNC freze tezgahlarını çalıştırır.\nCNC freze tezgâhın çalıştırılması açıklanır.\nKesiciyi referans noktasına gönderme işlemi açıklanır.\nCNC freze tezgâhının kontrol panelini kullanır.\nKontrol paneli tuşları ve görevleri açıklanır.\nKontrol paneli kullanılarak elle komut girişi yaptırılır.\nHafızada kayıtlı olan programları açması sağlanır.\nAçılan programlar üzerinde gerekli düzenlemeleri yapmaları sağlanır.\nCNC Freze tezgâhı için kesici takım seçimi yapar.",
-          "weights": "4,2,2,2,2,2,2,2,1,1,2,2"
+          "weights": "40,20,7,7,7,10,10,20,10,10,20,10"
         },
         {
           "theme": "CNC Frezede Programlama",
           "hours": "30",
           "E": "7.4. CNC Freze Tezgâhlarında Kullanılan Komutlar – 7.4.1. Komut Tipleri (Modal Olan ve Olmayan Komutlar)\n7.4. CNC Freze Tezgâhlarında Kullanılan Komutlar – 7.4.2. Program İsmi – O / 7.4.3. Satır Numaraları – N\n7.4. CNC Freze Tezgâhlarında Kullanılan Komutlar – 7.4.4. Devir Sayısı, Kesme Hızı – S\n7.4. CNC Freze Tezgâhlarında Kullanılan Komutlar – 7.4.5. İlerleme Hızı – F / 7.4.6. Takım Çağırma – T\n7.4. CNC Freze Tezgâhlarında Kullanılan Komutlar – 7.4.7. Referans Noktaları – G54, G55, G56, G57, G58, G59\n7.4. CNC Freze Tezgâhlarında Kullanılan Komutlar – 7.4.8. Mutlak ve Artışlı Programlama – G90, G91 / 7.4.9. Kartezyen ve Polar Koordinat Sistemi – G15, G16\n7.4. CNC Freze Tezgâhlarında Kullanılan Komutlar – 7.4.10. Çalışma Düzlemi Seçimi – G17, G18, G19 / 7.4.11. Ölçü Sistemi – G20, G21\n7.4. CNC Freze Tezgâhlarında Kullanılan Komutlar – 7.4.12. Tezgâh Referans Noktasına Dönüş – G28\n7.4. CNC Freze Tezgâhlarında Kullanılan Komutlar – 7.4.13. Soğutma Sıvısını Açma / Kapatma – M08, M09 / 7.4.14. Program Durdurma ve Program Sonlandırma – M00, M01, M02, M30\n7.4. CNC Freze Tezgâhlarında Kullanılan Komutlar – 7.4.15. Takım Boy Telafisi – G43\n7.4. CNC Freze Tezgâhlarında Kullanılan Komutlar – 7.4.16. Kesici Takımın Hızlı Doğrusal Hareketi – G0 (G00) / 7.4.17. Kesici Takımın İlerleme Hızında Doğrusal Hareketi – G1 (G01)\n7.4. CNC Freze Tezgâhlarında Kullanılan Komutlar – 7.4.18. Kesici Takımın İlerleme Hızında Dairesel Hareketi – G2, G3 (G02, G03) / 7.4.19. Bekleme – G4 (G04)",
           "D": "CNC freze tezgâhında G ve M kodlarını ile mutlak programlama yapar.\nMutlak programlama mantığı açıklanır.\nMutlak programlamada kesicinin gideceği noktanın koordinatlarını iş parçası sıfır noktasına göre alması sağlanır.\nMutlak programlama mantığı ile G ve M kodlarını kullanarak çevresel frezeleme işlemleri yapması sağlanır.\nMutlak programlama mantığı ile G ve M kodlarını kullanarak yüzey frezeleme işlemleri yapması sağlanır.\nMutlak programlama mantığı ile G ve M kodlarını kullanarak eğrisel (kavis) frezeleme işlemleri yapması sağlanır.\nMutlak programlama mantığı ile ilgili çeşitli frezeleme uygulamaları yaptırılır.\nCNC freze tezgâhında G ve M kodlarını ile artışlı programlama yapar.\nArtışlı programlama mantığını açıklanır.\nArtışlı programlamada kesicinin gideceği noktanın koordinatlarının kesicinin bulunduğu son noktaya göre yapması sağlanır.\nArtışlı programlama mantığı ile G ve M kodlarını kullanarak çevresel frezeleme işlemleri yapması sağlanır.\nArtışlı programlama mantığı ile G ve M kodlarını kullanarak yüzey frezeleme işlemleri yapması sağlanır.",
-          "weights": "2,1,1,1,1,1,1,1,1,1,3,3"
+          "weights": "5,5,5,5,5,5,3,3,3,15,15,50"
         },
         {
           "theme": "CNC Frezeleme İşlemleri",
           "hours": "25",
           "E": "8.1. Kesici Takım Yarıçap Telafisi – G40, G41, G42\n8.2. CNC Freze Tezgâhında Cep Frezeleme\n8.3. Hazırlanan Programın Tezgâha Aktarılması\n8.4. Hazırlanan Programın Simülasyon İle Kontrolü",
           "D": "CNC frezede kesici takım çap telafilerini kullanarak program yazar.\nFrezeleme işlemi sırasında kesici takım iş parçasının sağından parçaya yaklaşacaksa G42 kodu seçtirilir.\nCNC reze tezgâhında cep boşaltma işlemleri için programı yazar.\nMutlak programlama kullanarak cep boşaltma işlemleri yapması sağlanır.",
-          "weights": "2,2,1,1"
+          "weights": "20,20,10,20"
         },
         {
           "theme": "CNC Frezeleme Çevrimleri",
@@ -2135,21 +2135,21 @@
           "hours": "45",
           "E": "11.1. CAD Programına Giriş ve Hazırlık Ayarları – 11.1.1. Program Ayarları\n11.1. CAD Programına Giriş ve Hazırlık Ayarları – 11.1.2. Araç Çubukları\n11.1. CAD Programına Giriş ve Hazırlık Ayarları – 11.1.3. Görünüm Ayarları\n11.1. CAD Programına Giriş ve Hazırlık Ayarları – 11.1.4. Proje ve Dosya Yönetimi\n11.2. İki Boyutlu Çizim – 11.2.1. Çizim Nesnelerini İlişkilendirme\n11.2. İki Boyutlu Çizim – 11.2.2. Çizim Nesnelerinin Ölçülendirilmesi\n11.2. İki Boyutlu Çizim – 11.2.3. İki Boyutlu Çizim Oluşturma Komutları\n11.2. İki Boyutlu Çizim – 11.2.4. Çizim Düzenleme Komutları\n11.3. Yüzey Modelleme – 11.3.1. Yüzey Oluşturma Komutları\n11.3. Yüzey Modelleme – 11.3.2. Yüzey Düzenleme Komutları\n11.4. Katı Modelleme – 11.4.1. Katı Model Oluşturma Komutları\n11.4. Katı Modelleme – 11.4.2. Katı Model Düzenleme Komutları",
           "D": "CAM programında çizim için hazırlık yapar\nProgramda gerekli ekran ayarlarını yapması sağlanır\nProgramda gerekli görüntü ayarlarını yapması sağlanır.\nMenüler ve araç çubuklarını düzenlemesi sağlanır.\nCAM programında iki boyutlu çizimler yapar.\nGeometrik şekiller çizmesi sağlanır.\nÇizilen geometrik şekilleri ölçülendirmesi sağlanır.\nCAM programında İki boyutlu çizimleri düzenler.\nÇizim düzenleme komutları açıklanır.\nÇizim düzenleme komutları ile geometrik şekilleri düzenlemesi sağlanır.\nGeometrik şekilleri analiz ederek doğruluklarını tespit etmesi sağlanır.\nYanlış çizimleri düzenleme komutlarını kullanarak düzeltmesi sağlanır.",
-          "weights": "2,1,1,2,2,1,1,5,1,4,1,1"
+          "weights": "5,5,10,10,5,5,10,50,10,40,10,70"
         },
         {
           "theme": "CAM ProgramIarı İle Tornalama",
           "hours": "30",
           "E": "12.2. CAM Tornalama Parametreleri – 12.2.1. Kesici Takım Seçimi\n12.2. CAM Tornalama Parametreleri – 12.2.2. İşlenecek Geometrinin Tanımlanması\n12.2. CAM Tornalama Parametreleri – 12.2.3. Güvenli Çalışma Düzlemi\n12.2. CAM Tornalama Parametreleri – 12.2.4. Tornalama Parametreleri / 12.2.5. Takımyolu Geçişleri\n12.3. CAM Tornalama Operasyonları – 12.3.1. Alın Tornalama\n12.3. CAM Tornalama Operasyonları – 12.3.2. Kaba Tornalama\n12.3. CAM Tornalama Operasyonları – 12.3.3. İnce (Finiş) Tornalama\n12.3. CAM Tornalama Operasyonları – 12.3.4. Kanal Tornalama / 12.3.5. Vida Açma\n12.3. CAM Tornalama Operasyonları – 12.3.6. Pah Kırma\n12.3. CAM Tornalama Operasyonları – 12.3.7. İş Parçasını Kesme\n12.3. CAM Tornalama Operasyonları – 12.3.8. C Eksen CAM Tornalama\n12.3. CAM Tornalama Operasyonları – 12.3.9. CAM Torna Simülasyonu İle Takım Yollarının Kontrolü / 12.3.10. G ve M Kodlarının Çıkartılması",
           "D": "CAM programında torna tezgâhı için kütük ve parça ayarları yapar.\nStok (kütük) malzeme kavramı açıklanır.\nİş parçası sıfır noktası tanımlanır.\nHam malzeme sınırlarının ayarlanması anlatılır.\nCAM programında İki eksende tornalama işlemleri yapar.\nTakım yolu parametreleri tanımlanır.\nTakım yollarını CNC kodlarına dönüştürme işlemleri açıklanır.\nTakım yollarını simülasyonla kontrol etmenin önemi açıklanır.\nCNC kod çıkarma işlemleri açıklanır.\nTakım yolu çıkarma işlemleri önce öğrencilere gösterilir, sonra öğrencilerin yapması istenir.\nCAM programında iki eksende tornalama yöntemlerini kullanır.\nKaba işleme takım yolları açıklanır.",
-          "weights": "2,2,1,1,1,1,1,2,2,1,1,1"
+          "weights": "20,5,5,10,5,5,10,10,5,5,200,200"
         },
         {
           "theme": "CAM ProgramIarı İle Frezeleme",
           "hours": "45",
           "E": "13.2. CAM Frezeleme Parametreleri – 13.2.1. Kesici Takım Seçimi / 13.2.2. İşlenecek Geometrinin Tanımlanması\n13.2. CAM Frezeleme Parametreleri – 13.2.3. Çalışma Düzlemi / 13.2.4. Frezeleme Parametreleri / 13.2.5. Takımyolu Geçişleri\n13.3. 2 ½ Eksen CAM Frezeleme Operasyonları – 13.3.1. “2D Adaptive Clearing” Operasyonu / 13.3.2. “2D Pocket” Operasyonu / 13.3.3. “Face” Operasyonu\n13.3. 2 ½ Eksen CAM Frezeleme Operasyonları – 13.3.4. “2D Contour” Operasyonu / 13.3.5. “Drilling” Operayonu / 13.3.6. “Slot” Operasyonu\n13.3. 2 ½ Eksen CAM Frezeleme Operasyonları – 13.3.7. “Trace” Operasyonu / 13.3.8. “Thread” Opeasyonu\n13.3. 2 ½ Eksen CAM Frezeleme Operasyonları – 13.3.9. “Bore” ve “Circular” Operasyonları / 13.3.10. “Engrave” Operasyonu / 13.3.11. “2D Chamfer” Operasyonu\n13.4. 3 Eksen CAM Frezeleme Operasyonları – 13.4.1. “Adaptive Clearing” Operasyonu / 13.4.2. “Pocket Clearing” Operasyonu / 13.4.3. “Steep and Shallow” Operasyonu\n13.4. 3 Eksen CAM Frezeleme Operasyonları – 13.4.4. “Parallel” Operasyonu / 13.4.5. “Scallop” Operasyonu / 13.4.6. “Contour” Operasyonu\n13.4. 3 Eksen CAM Frezeleme Operasyonları – 13.4.7. “Ramp” Operasyonu / 13.4.8. “Pencil” Operasyonu\n13.4. 3 Eksen CAM Frezeleme Operasyonları – 13.4.9. “Horizontal” Operasyonu / 13.4.10. “Spiral” Operasyonu / 13.4.11. “Radial” Operasyonu\n13.4. 3 Eksen CAM Frezeleme Operasyonları – 13.4.12. “Morphed Spiral” Operasyonu / 13.4.13. “Project” Operasyonu / 13.4.14. “Morph” Operasyonu\n13.4. 3 Eksen CAM Frezeleme Operasyonları – 13.4.15. “Flow” Operasyonu / 13.4.16. CAM Torna Simülasyonu İle Takımyollarının Kontrolü / 13.4.17. G ve M Kodlarının Çıkartılması",
           "D": "CAM programında 2 ½ eksende frezeleme işlemleri yapar.\n2 ½ eksende kavramı açıklanır\nİş parçasının şeklinin çizilmesi yada başka programlardan aktarılması işlemi açıklanır.\n2 ½ eksende İşlenecek parçanın sınırları tanımlanır.\n2 ½ eksen takım yolu parametreleri açıklanır.\nTakım yollarının simülasyon ile kontrol edilmesi sağlanır.\nCAM programında 2½ eksende frezeleme yöntemlerini kullanır.\nİşlenecek parçanın şekline uygun işlem sırası tanımlanır.\nÇevresel ve yüzey işleme takım yolları açıklanır.\nCep boşaltma takım yolları açıklanır.\nDelik delme ve kılavuz çekme takım yolları açıklanır.\nTakım yollarının simülasyon ile kontrol edilmesi sağlanır.",
-          "weights": "2,2,2,1,1,2,1,2,1,1,2,2"
+          "weights": "20,20,20,10,10,20,10,20,10,10,20,10"
         }
       ],
       "hash": "9fe74e88e0303b873d696d0d715f1ebcf195ef128c68f19918b716febff990d7",
@@ -2403,21 +2403,21 @@
           "hours": "52",
           "E": "2.1.13. Torus (Halka)\n2.1.14. Coil (Yay/Spiral)\n2.1.15. Pipe (Boru)\n2.1.16. Pattern (Çoğaltarak Modelleme)\n2.1.17. Mirror (Aynalama)\n2.1.18. Press Pull (Kalınlık Verme) / 2.1.19. Fillet (Kavis Verme)\n2.1.20. Chamfer (Pah Kırma)\n2.1.21. Shell (İç Boşaltma)\n2.1.22. Draft (Eğim Verme)\n2.2. Üç Boyutlu Yüzey Modelleme – 2.2.1. Extrude (Yükselterek Yüzey Oluşturma)\n2.2. Üç Boyutlu Yüzey Modelleme – 2.2.2. Revolve (Döndürerek Yüzey Oluşturma)\n2.2. Üç Boyutlu Yüzey Modelleme – 2.2.3. Sweep (Süpürerek Yüzey Oluşturma) / 2.2.4. Patch (Sınırla Yüzey Oluşturma)",
           "D": "Katı model çizimi yapar.\nİki boyutlu çizimleri katı modele dönüştürme mantığı açıklanır.\nYardımcı düzlem atama işlemi açıklanır.\nKatı model oluşturmada kullanılacak komutlar açıklanır.\nKatı model çizimi yapması sağlanır.\nKatı model düzenlemesi yapar.\nKatı model düzenlemesi yapması sağlanır.\nKatı model hesaplamaları yapar.\nAğırlık, hacim ve kütle kavramları açıklanır.\nHesaplama komutları açıklanır.\nKatı model hesaplamaları yapması sağlanır.\nYüzey modelleme yapar.",
-          "weights": "1,2,2,3,2,3,2,1,3,2,1,1"
+          "weights": "10,20,20,30,20,30,20,10,30,20,10,10"
         },
         {
           "theme": "Katı Modellerin Montajı",
           "hours": "26",
           "E": "4.1. Bilgisayar Destekli Tasarım Programlarında Montaj – 4.1.1. New Component (Montaj Bileşeni) Komutu\n4.1. Bilgisayar Destekli Tasarım Programlarında Montaj – 4.1.2. Joint (Montaj İlişkisi) Komutu\n4.1. Bilgisayar Destekli Tasarım Programlarında Montaj – 4.1.3. As-built Joint (Alt Montaj İlişkisi) Komutu\n4.1. Bilgisayar Destekli Tasarım Programlarında Montaj – 4.1.4. Joint Origins (Montaj İlişki Merkezleri)\n4.1. Bilgisayar Destekli Tasarım Programlarında Montaj – 4.1.5. Rigid Group (Tümleşik Objeler)\n4.1. Bilgisayar Destekli Tasarım Programlarında Montaj – 4.1.6. Drive Joints (Eklem Taşıma)\n4.1. Bilgisayar Destekli Tasarım Programlarında Montaj – 4.1.7. Edit Joint Limits (Montaj Limitlerini Belirleme)\n4.2. Bilgisayar Destekli Tasarım Programlarında – 4.2.1. Motion Link (Montaj İlişkilerini Bağlama)\n4.2. Bilgisayar Destekli Tasarım Programlarında – 4.2.2. Montaja Akıllı Bağlantı Elemanı Ekleme\n4.2. Bilgisayar Destekli Tasarım Programlarında – 4.2.3. Enable Contact Set (Temas Seti Oluşturmak)\n4.2. Bilgisayar Destekli Tasarım Programlarında – 4.2.4. Motion Study (Hareket Etüdü)",
           "D": "Montaja parça ekler.\nMontaj sayfasını açma işlemi açıklanır.\nMontaj sayfasına parça ekleme işlemi açıklanır.\nStandart ilişkileri açıklanır.\nMekanik ilişkiler açıklanır.\nMontajlara alt montaj ekleme işlemi açıklanır.\nMontajlara akıllı bağlantı elemanı ekleme işlemi açıklanır.\nMontaj sayfasına montaj unsuru ekleme işlemi açıklanır.\nMontaja hareket verir.\nMontajlara temel hareketler ekleme açıklanır.\nBileşenler arasına motor hareketi ekleme açıklanır.",
-          "weights": "1,10,10,1,1,1,6,2,5,1,1"
+          "weights": "10,100,5,5,20,20,20,20,50,10,10"
         },
         {
           "theme": "Katı Modellerin Teknik Resmini Alma",
           "hours": "40",
           "E": "5.2. Kesit Görünüşler – 5.2.1. Tam Kesit Alma\n5.2. Kesit Görünüşler – 5.2.2. Yarım Kesit Alma\n5.2. Kesit Görünüşler – 5.2.3. Kademeli Kesit Alma / 5.2.4. Yardımcı Görünüş\n5.2. Kesit Görünüşler – 5.2.5. Döndürülmüş Kesit Görünüşü\n5.2. Kesit Görünüşler – 5.2.6. Detay Görünüş\n5.3. Görünüşlere Detay Ekleme – 5.3.1. Geometry (Geometri Ekleme) / 5.3.2. Dimensions (Ölçülendirme)\n5.3. Görünüşlere Detay Ekleme – 5.3.3. Text (Yazı)\n5.3. Görünüşlere Detay Ekleme – 5.3.4. Symbols (Semboller)\n5.3. Görünüşlere Detay Ekleme – 5.3.5. Tables (Tablolar) / 5.4. Antet ve Parça Listesi – 5.4.1. Tittle Block (Antet)\n5.4. Antet ve Parça Listesi – 5.4.2. Parts List (Parça Listesi)\n5.5. Çıktı Alma – 5.5.1. Print\n5.5. Çıktı Alma – 5.5.2. Capture Image (Ekran Görüntüsü Yakalama) / 5.5.3. Export",
           "D": "Katı modelden görünüşler oluşturur.\nTeknik resim sayfası açma işlemi açıklanır.\nÇizim levhası ayarları açıklanır.\nGörünüşlerin kâğıda yerleştirilmesi ile ilgili kurallar açıklanır.\nStandart görünüş çıkarma işlemi açıklanır.\nKesit görünüş alma işlemi açıklanır.\nTamamlayıcı görünüşler çıkarma işlemi açıklanır.\nKatı modelden görünüş çıkarması sağlanır.\nKatı modelden kesitler oluşturur.\nKesit almanın önemi açıklanır.\nKesit alma işlem sırası açıklanır.\nKesit görünüş çeşitleri açıklanır.",
-          "weights": "1,1,2,1,9,7,4,2,4,4,4,4"
+          "weights": "10,10,20,10,90,70,40,20,40,40,5,5"
         }
       ],
       "hash": "9a0e1decf66763ec21edbbd18b4a69168660ae4deddd3326ab7f7efc7acb8677",
@@ -2439,70 +2439,70 @@
           "hours": "14",
           "E": "1.1. Tasarımda Malzeme Seçimi ve Önemi – 1.1.1. Malzeme Seçiminde Dikkat Edilecek Hususlar\n1.2. Metal Malzeme – 1.2.1. Metal Malzeme Çeşitleri\n1.2. Metal Malzeme – 1.2.2. Metal Malzeme Özellikleri\n1.3. Metal Olmayan Malzeme – 1.3.1. Metal Olmayan Malzeme Çeşitleri\n1.3. Metal Olmayan Malzeme – 1.3.2. Metal Olmayan Malzeme Özellikleri\n1.3. Metal Olmayan Malzeme – 1.3.3. Plastik, Seramik, Ahşap ve Camın Elde Edilişi",
           "D": "Tasarıma uygun metal malzeme seçer.\nMetal malzeme açıklanır.\nMetal malzemeleri fiziksel, kimyasal ve mekanik özellikleri açıklanır.\nTasarıma uygun metal malzeme seçimi yapması sağlanır.\nMetal olmayan malzemeler açıklanır.\nMetal olmayan malzemeleri fiziksel, kimyasal ve mekanik özellikleri açıklanır.",
-          "weights": "1,5,2,3,2,2"
+          "weights": "10,50,20,30,20,20"
         },
         {
           "theme": "Talaşsız Üretim",
           "hours": "21",
           "E": "2.1.1. Basit Modelleme Çeşitleri\n2.1.2. Basit Modelleri Kalıplama Yöntemleri\n2.2. Döküm – 2.2.1. Döküm Çeşitleri\n2.3. Büküm – 2.3.1. Büküm Yöntemleri",
           "D": "Basit modelleme yöntemleri ile modele uygun kalıplama işlemleri yapar.\nBasit kalıplama çeşitleri açıklanır.\nDöküm işlemi açıklanır.\nBasit kalıplama yöntemi ile döküm işlemi yapması sağlanır.",
-          "weights": "3,2,3,3"
+          "weights": "30,20,30,60"
         },
         {
           "theme": "Sökülebilir Birleştirme",
           "hours": "21",
           "E": "3.1. Vidalı Birleştirme – 3.1.1. Vida Türleri\n3.1. Vidalı Birleştirme – 3.1.2. Cıvata ve Somun Türleri\n3.1. Vidalı Birleştirme – 3.1.3. Cıvata ve Somun Ölçüleri\n3.1. Vidalı Birleştirme – 3.1.4. Anahtar Çeşitleri\n3.1. Vidalı Birleştirme – 3.2.1. Kama Çeşitleri\n3.1. Vidalı Birleştirme – 3.2.2. Mil Ve Muylular\n3.1. Vidalı Birleştirme – 3.2.3. Kamalı Birleştirmeler\n3.3. Pim ve Pernolu Birleştirme – 3.3.1. Perno ve Pim Çeşitleri",
           "D": "Uygun araç gereçler ile standartlara uygun vidalı, cıvatalı ve somunlu birleştirmeler yapar.\nVidalı birleştirmeler açıklanır.\nCıvata ve somun türleri açıklanır.\nSomun çeşitleri açıklanır.\nYapılan işle ilgili doğabilecek kazaları ve korunma yolları açıklanır.\nCıvatalı birleştirme yapması sağlanır.\nKamalar açıklanır.\nMil ve muylular açıklanır.",
-          "weights": "3,1,1,1,1,1,1,1"
+          "weights": "30,10,10,10,10,10,10,50"
         },
         {
           "theme": "Sökülemeyen Birleştirme",
           "hours": "21",
           "E": "4.1. Kaynaklı Birleştirme – 4.1.1. Kaynak Türleri\n4.1. Kaynaklı Birleştirme – 4.1.2. Kaynak Makineleri\n4.1. Kaynaklı Birleştirme – 4.1.3. Elektrot Çeşitleri\n4.2. Perçinli Birleştirme – 4.2.1. Perçin Türleri\n4.2. Perçinli Birleştirme – 4.2.2. Perçin Malzemeleri\n4.2. Perçinli Birleştirme – 4.2.3. Perçinleme Yöntemleri",
           "D": "Uygun kaynak yöntemi ile kaynaklı birleştirmeler yapar.\nKaynak türleri açıklanır.\nElektrot çeşitleri sıralanır.\nKaynaklı birleştirme yapması sağlanır.\nPerçin açıklanır.\nPerçinleme yöntemleri açıklanır.",
-          "weights": "3,2,1,1,1,1"
+          "weights": "30,20,10,10,10,40"
         },
         {
           "theme": "Ahşap Model",
           "hours": "28",
           "E": "5.1. Ahşap Malzeme Seçimi – 5.1.1. Ahşap Malzeme Türleri\n5.1. Ahşap Malzeme Seçimi – 5.1.2. Ahşap Malzeme Kullanım Yerleri\n5.1. Ahşap Malzeme Seçimi – 5.1.3. Modele Uygun Ahşap Malzeme Seçimi\n5.2. Ahşap Model Markalama – 5.2.1. Markalama Aletleri\n5.2. Ahşap Model Markalama – 5.2.2. Ölçme Aletleri\n5.2. Ahşap Model Markalama – 5.2.3. Modelin Ahşap Üzerine Markalanması\n5.3. Ahşap Modeli Yapma – 5.3.1. Ahşap Modeli İşleme Yöntemleri\n5.3. Ahşap Modeli Yapma – 5.3.2. Ahşap Şekillendirme Aletleri\n5.3. Ahşap Modeli Yapma – 5.3.3. Ahşap İşleme Makineleri\n5.3. Ahşap Modeli Yapma – 5.3.4. Ahşap Üst Yüzey İşlemleri",
           "D": "Modele uygun ahşap malzemeyi seçer.\nAhşap malzemeler açıklanır.\nAhşap malzeme türleri açıklanır.\nYapılan işle ilgili doğabilecek kazaları ve korunma yolları açıklanır.\nModele uygun ahşap malzeme seçmesi sağlanır.\nMarkalama açıklanır.\nMarkalama aletleri açıklanır.\nÖlçme aletleri açıklanır.\nModelin ahşap üzerine markalanması sağlanır.\nModeli işler.",
-          "weights": "1,1,1,1,1,1,1,1,2,2"
+          "weights": "10,10,10,10,10,10,10,10,20,30"
         },
         {
           "theme": "Kâğıt Model",
           "hours": "28",
           "E": "6.1. Kâğıt Malzeme Hazırlama – 6.1.1. Kâğıt Malzeme Türleri\n6.1. Kâğıt Malzeme Hazırlama – 6.1.2. Modele Uygun Kâğıt Malzeme Seçimi\n6.2. Kâğıt Model Markalama – 6.2.1. Açınım ve Arakesit\n6.2. Kâğıt Model Markalama – 6.2.2. Modelin Kâğıt Üzerine Markalanması\n6.3. Kâğıt Model Yapma – 6.3.1. Yapıştırıcılar ve Çeşitleri\n6.3. Kâğıt Model Yapma – 6.3.2. Yapıştırıcı Kullanırken Dikkat Edilmesi Gerekenler",
           "D": "Uygun kâğıt malzeme seçip kaba ölçüde hazırlar.\nModel yapımında kullanılan kâğıt ve karton malzemeler açıklanır.\nUygun kağıt malzeme seçip kaba ölçülerde hazırlaması sağlanır.\nKâğıt üzerine markalama yapımı açıklanır.\nYapılan işle ilgili doğabilecek kazaları ve korunma yolları açıklanır.\nİşlem sırasına dikkat edip modeli yapar.",
-          "weights": "1,1,1,1,1,1"
+          "weights": "10,10,10,10,10,40"
         },
         {
           "theme": "Plastik Model",
           "hours": "21",
           "E": "7.1. Plastik Malzeme Seçimi – 7.1.1. Plastik Malzeme Türleri\n7.1. Plastik Malzeme Seçimi – 7.1.2. Plastik Malzeme Şekillendirme Yöntemleri\n7.1. Plastik Malzeme Seçimi – 7.1.3. Termofor Malzeme\n7.3. Termoform Model Yapımı – 7.3.1. Termoform Malzemeler ve Özellikleri\n7.3. Termoform Model Yapımı – 7.3.2. Termoform Modelleme Yöntemleri\n7.3. Termoform Model Yapımı – 7.3.3. Üst Yüzey İşlemleri",
           "D": "Modele uygun plastik malzemeyi seçer.\nPlastik malzeme türleri açıklanır.\nTermofor malzemeler açıklanır.\nİşleme yöntemini belirleyerek ölçüsüne uygun köpük model yapar.\nStraforların özellikleri açıklanır.\nStrafor üzerine markalama, ölçme ve yapıştırma işlemleri açıklanır.",
-          "weights": "2,2,1,1,1,1"
+          "weights": "20,20,10,10,10,40"
         },
         {
           "theme": "Kompozit Model",
           "hours": "28",
           "E": "8.1. Kompozit Malzeme Seçimi – 8.1.1. Kompozit Malzemelerin Özellikleri\n8.1. Kompozit Malzeme Seçimi – 8.1.2. Kompozit Malzeme Çeşitleri\n8.2. Model Üst Yüzey İşlemleri – 8.2.1. Blok Kompozit Malzemelerin Özellikleri\n8.2. Model Üst Yüzey İşlemleri – 8.2.2. Blok Kompozit Malzemeleri İşleme Yöntemleri\n8.3. Kabuk Model – 8.3.1. Kompozit Reçineler ve Özellikleri\n8.3. Kabuk Model – 8.3.2. Elyaf Çeşitleri\n8.3. Kabuk Model – 8.3.3. Kalıp Ayırıcıları, Hızlandırıcılar Ve Sertleştiriciler\n8.3. Kabuk Model – 8.3.4. Üst Yüzey İşlemleri\n8.4. Döküm Kompozit Model – 8.4.1. Dolgu Maddeleri\n8.4. Döküm Kompozit Model – 8.4.2. Jelkotlar",
           "D": "Modele uygun kompozit malzeme seçer.\nKompozit malzemeler açıklanır.\nKompozit malzemelerin özellikleri açıklanır.\nYapılan işle ilgili doğabilecek kazaları ve korunma yolları açıklanır.\nModele uygun kompozit malzeme seçimi yapması sağlanır.\nBlok kompozit malzemeler açıklanır.\nBlok kompozit malzemelerin özellikleri açıklanır.\nBlok kompozit malzemeleri işleme yöntemleri açıklanır.\nKompozit malzemeyi işleyip üst yüzey işlemlerini uygulaması sağlanır.\nİşlem sırasına göre kabuk model yapar.",
-          "weights": "1,1,1,2,1,1,1,1,1,1"
+          "weights": "10,10,10,10,10,5,5,5,5,50"
         },
         {
           "theme": "Hızlı Prototipleme",
           "hours": "42",
           "E": "9.1. Tezgâh Ayarları – 9.1.1. Kalibrasyon Ayarları\n9.1. Tezgâh Ayarları – 9.1.2. Kullanılan Ham Maddelerin Özellikleri\n9.2. Modeli İşleme – 9.2.1. Tezgâh Yazılımının Özellikleri\n9.2. Modeli İşleme – 9.2.2. Tezgâh Parametreleri\n9.3. Üst Yüzey İşlemleri – 9.3.1. Ardıl İşlemlerde Kullanılan Araç Gereçler",
           "D": "Tezgâhı talimatlara uygun şekilde çalışmaya hazırlar.\nKullanılan ham maddelerin özellikleri açıklanır.\nTezgahı çalışmaya hazırlaması sağlanır.\nTezgâh yazılımının özellikleri açıklanır.\nModeli prototip tezgahında işlemesi sağlanır.",
-          "weights": "2,4,1,1,1"
+          "weights": "20,20,10,10,50"
         },
         {
           "theme": "Üst Yüzey İşlemler",
           "hours": "28",
           "E": "10.1. Macun Uygulama – 10.1.1. Macun Çeşitleri\n10.1. Macun Uygulama – 10.1.2. Macun Uygulama Araçları\n10.1. Macun Uygulama – 10.1.3. Temizleyiciler\n10.2. Zımparalama – 10.2.1. Zımpara Çeşitleri\n10.2. Zımparalama – 10.2.2. Zımparalama Yöntemleri\n10.3. Boyama – 10.3.1. Boya Türleri\n10.3. Boyama – 10.3.2. Boyama Araçları\n10.3. Boyama – 10.3.3. Boya Katkı Maddeleri",
           "D": "Yüzeye macun uygulayıp kullanılan araç gereçleri temizler.\nMacun açıklanır.\nMacun uygulama araçları açıklanır.\nYapılan işle ilgili doğabilecek kazaları ve korunma yolları açıklanır.\nMacun uygulanan yüzeye el ve makine ile zımparalama işlemi yapar.\nZımpara açıklanır.\nZımparalama yöntemleri açıklanır.\nYapılan işle ilgili doğabilecek kazaları ve korunma yolları açıklanır.",
-          "weights": "1,1,1,2,1,2,1,1"
+          "weights": "10,10,10,20,10,20,10,50"
         }
       ],
       "hash": "dcaae132050740be9e6b26d30e80fc5177edf5f60d067abe59839e3a08d46edc",
@@ -2647,14 +2647,14 @@
           "hours": "16",
           "E": "1.1. Mutfak Gereçleri İhtiyaç Tespiti – 1.1.1. Ürün İhtiyaç Tespiti\n1.1. Mutfak Gereçleri İhtiyaç Tespiti – 1.1.2. Tespit Edilen Kullanıcı İhtiyaçlarının Raporlanması\n1.2. Ürün-tüketici İlişkisi – 1.2.1. Yaşanan Çevrenin Ekonomik ve Coğrafi Özellikleri\n1.2. Ürün-tüketici İlişkisi – 1.2.2. Pazar Araştırmasında Kullanılan Teknikler\n1.2. Ürün-tüketici İlişkisi – 1.2.3. Maliyet Hesaplama\n1.2. Ürün-tüketici İlişkisi – 1.2.4. Ürün Tüketici İlişkisini Tespit Etme\n1.3. Ürün Çözümleri – 1.3.1. Ürün Kullanımında Karşılaşılan Sorunlar\n1.3. Ürün Çözümleri – 1.3.2. Ürün Sorunlarının Çözümüne İlişkin Yapılması Gereken İşlemler\n1.3. Ürün Çözümleri – 1.3.3. Ürün Çözümlerini Yapma",
           "D": "Mutfak Gereçleri İhtiyaç Tespitini Yapar.\nÜrün ihtiyaçlarının tespiti açıklanır.\nTespit edilen kullanıcı ihtiyaçlarının raporlanması sağlanır.\nYaşadığı çevrenin ekonomik ve coğrafi özellikleri açıklanır.\nPazar araştırmasında kullanılan teknikleri açıklanır.\nMaliyet hesaplama yöntemleri açıklanır.\nÜrün Çözümlerini Yapar.\nÜrün kullanımında karşılaşılan sorunlar açıklanır.\nÜrün sorunlarının çözümüne ilişkin yapılması gereken işlemler açıklanır.",
-          "weights": "2,4,1,2,3,5,1,2,2"
+          "weights": "20,20,10,20,30,50,10,20,90"
         },
         {
           "theme": "Ürün Çizimleri",
           "hours": "48",
           "E": "2.1.1. Eskiz Çizme\n2.1.2. Serbest El Çizimi Yapma Kuralları\n2.1.3. Mutfak Gereci Eskiz Çizimi Yapma\n2.2. Ürünün Üç Boyutlu Çizimi – 2.2.1. Bilgisayar Destekli Çizim Programı ile Taslak Çizme Komutları\n2.2. Ürünün Üç Boyutlu Çizimi – 2.2.2. Üç Boyutlu Katı Model Çizme Komutları\n2.2. Ürünün Üç Boyutlu Çizimi – 2.2.3. Bilgisayarda Çizilen Parçalara Renk, Doku ve Malzeme Atama / 2.2.4. Montaj ve Animasyon Komutları\n2.2. Ürünün Üç Boyutlu Çizimi – 2.2.5. Farklı Dosya Formatında Kayıt Yapma\n2.2. Ürünün Üç Boyutlu Çizimi – 2.2.6. Üç Boyutlu Çizim Yapma\n2.3. Ürün İmalat Çizimleri – 2.3.1. Bilgisayar Destekli Çizim Programı ile Teknik Resim Elde Etme\n2.3. Ürün İmalat Çizimleri – 2.3.2. Ölçülendirme ve Çizim Komutları\n2.3. Ürün İmalat Çizimleri – 2.3.3. Numaralandırma Komutları (Balonlama)\n2.3. Ürün İmalat Çizimleri – 2.3.4. Parça Listesi (BOM ) Oluşturma / 2.3.5. İmalat Çizimlerinin Gerçekleştirilmesi",
           "D": "Ürün Eskiz Çizimini Yapar.\nEskiz çizme kuralları açıklanır.\nSerbest el ile çizim yapma kuralları açıklanır.\nEskiz çizimi yapması sağlanır.\nÜrün Üç Boyutlu Çizimini Yapar.\nBilgisayar destekli çizim programı ile taslak çizme komutları açıklanır.\nBilgisayarda çizilen parçalara renk, doku ve malzeme atama komutları açıklanır.\nMontaj ve animasyon komutları açıklanır.\nFarklı dosya formatında kayıt yapma komutları açıklanır.\nÜç boyutlu çizim yapması sağlanır.\nÜrün İmalat Çizimlerini Yapar.\nBilgisayar destekli çizim programı ile teknik resim elde etme komutları açıklanır.",
-          "weights": "1,1,3,1,2,2,2,3,1,1,1,1"
+          "weights": "10,10,30,10,20,20,15,15,10,5,5,40"
         },
         {
           "theme": "Ürünün Modeli ve Prototip Yapma",
@@ -2667,7 +2667,7 @@
           "hours": "16",
           "E": "4.1. Çıktıların Alınması – 4.1.1. Yazıcı Çeşitleri\n4.1. Çıktıların Alınması – 4.1.2. Kâğıt Türleri ve Boyutları\n4.1. Çıktıların Alınması – 4.1.3. Kâğıt Katlama Yöntemleri\n4.2. Görsellerin Sergilenmesi – 4.2.1. Sergileme Yöntemleri\n4.2. Görsellerin Sergilenmesi – 4.2.2. Sunum Teknikleri\n4.2. Görsellerin Sergilenmesi – 4.2.3. Ürün Sunumu Yaparken Doğabilecek Kazalar ve Korunma Yolları\n4.2. Görsellerin Sergilenmesi – 4.2.4. Görselleri Sergileme",
           "D": "Çıktıları Alır.\nYazıcı çeşitleri açıklanır.\nKâğıt türleri ve boyutları açıklanır.\nÇıktıları alması sağlanır.\nGörselleri Sergiler.\nSunum Teknikleri açıklanır.\nYapılan İşle İlgili Doğabilecek Kazalar ve Korunma Yolları açıklanır.",
-          "weights": "2,1,3,1,1,1,1"
+          "weights": "20,10,30,10,10,15,15"
         }
       ],
       "hash": "91ae50e7f4c851a23d837c052a5f9664b2f29fb4a7957a17432045209eceba9d",
@@ -2689,14 +2689,14 @@
           "hours": "40",
           "E": "1.5. Web Tasarım Editörü Temel İşlemler Yapma – 1.5.1. Web Tasarım Editörü Ara Yüzü / 1.5.2. Web Sayfası Dosyasını Kaydetme\n1.5. Web Tasarım Editörü Temel İşlemler Yapma – 1.5.3. Web Sayfası Dosyasını Açma / 1.5.4. Web Sayfası Ön İzleme\n1.5. Web Tasarım Editörü Temel İşlemler Yapma – 1.5.5. HTML Temelleri / 1.5.6. HTML Web Sayfasının Yapısı\n1.5. Web Tasarım Editörü Temel İşlemler Yapma – 1.5.7. HTML Temel Etiketler / 1.9. Listeler – 1.9.1. Sıralı Liste Oluşturma\n1.9. Listeler – 1.9.2. Sırasız Liste Oluşturma / 1.9.3. İç İçe Liste Oluşturma\n1.10. Tablo Düzenleme – 1.10.1. Tablo Ekleme / 1.10.2. Tablo Hücresine İçerik Ekleme\n1.10. Tablo Düzenleme – 1.10.3. Tablo Hücrelerini Seçme / 1.10.4. Tablo Hücrelerini Taşıma\n1.10. Tablo Düzenleme – 1.10.5. Tablo Hücrelerini Kopyalama / 1.10.6. Tablo Hücrelerini Silme\n1.10. Tablo Düzenleme – 1.10.7. Tabloya Hücre Ekleme / 1.10.8. Tablo Özellikleri\n1.10. Tablo Düzenleme – 1.10.9. Tablo Hücrelerini Birleştirme ve Bölme / 1.12. Resimlerle Çalışma – 1.12.1. Resim Ekleme\n1.12. Resimlerle Çalışma – 1.12.2. Resim Özellikleri / 1.12.3. Arka Plana Resim Ekleme\n1.12. Resimlerle Çalışma – 1.12.4. Rollover Görüntüsü Oluşturma / 1.14. Metinlere Bağlantı Ekleme – 1.14.1. Metinlere Hyperlink Komutuyla Bağlantı Ekleme / 1.14. Metinlere Bağlantı Ekleme – 1.14.2. Özellikler Paneliyle Metinlere Bağlantı Ekleme",
           "D": "IP (İnternet Protocol)numarası kavramını açıklar.\nIP (İnternet Protocol)numarası kavramını açıklar.\nAlan adı (Domain) kavramını açıklar.\nHosting (Barındırma) kavramını açıklar.\nWeb sayfası tasarım editörünü tanır.\nWeb tasarım editöründe temel işlemler yapar.\nEditör arayüz yapısını tanır.\nÇalışma ekranlarını tanır.\nSite tanımlaması yapar.\nÖn izlemede kullanılacak web tarayıcıyı seçer.\nPaneller ve araç çubuklarını tanır.\nWeb sayfası oluşturur ve kaydeder.",
-          "weights": "4,3,1,9,4,4,1,2,2,6,2,2"
+          "weights": "40,30,10,90,40,40,10,20,20,60,20,200"
         },
         {
           "theme": "HAZIR BLOG VE WEB SİTESİ ŞABLONU",
           "hours": "68",
           "E": "2.3. Hazır Blog/web Sitesi Yönetim Paneli ve Ayarları – 2.3.1. Ayarlar\n2.3. Hazır Blog/web Sitesi Yönetim Paneli ve Ayarları – 2.3.2. Kullanıcılar\n2.5. Kategori ve Etiket Oluşturma – 2.5.1. Kategoriler / 2.5.2. Etiketler\n2.6. Tema Ayarları ve Düzenleme – 2.6.1. Site Üst Kısım (Banner)\n2.6. Tema Ayarları ve Düzenleme – 2.6.2. Slider / 2.6.3. Site Alt Kısım (Footer)\n2.6. Tema Ayarları ve Düzenleme – 2.6.4. Menüler\n2.6. Tema Ayarları ve Düzenleme – 2.6.5. Bileşenler\n2.7. Sayfa ve Yazı Oluşturma – 2.7.1. Durum ve Görünürlük / 2.7.2. Şablon\n2.7. Sayfa ve Yazı Oluşturma – 2.7.3. Kalıcı Bağlantı\n2.7. Sayfa ve Yazı Oluşturma – 2.7.4. Öne Çıkan Görsel / 2.7.5. Tartışma\n2.7. Sayfa ve Yazı Oluşturma – 2.7.6. Sayfa Özellikleri\n2.12. Blog/web Sitesi Yedekleme – 2.12.1. Eklenti Yardımıyla Yedekleme / 2.12.2. Ftp Bağlantısı İle Yedekleme",
           "D": "Metin türleri ve özellikleri anlatılır.\nMetin türleri ve özellikleri anlatılır.\nMetin girişi işlemleri yapar.\nTemel metin düzenleme işlemleri yapar.\nSatır ve paragraf işlemleri yapar.\nSatır ve paragraf işlemleri yapar.\nKarakter biçimlendirme işlemleri yapar.\nYazı tipini değiştirir.\nMetin hizalar ve girinti verir.\nMetin hizalar ve girinti verir.\nListeler oluşturur.\nİç içe liste oluşturur.",
-          "weights": "8,7,5,2,5,4,5,2,1,1,14,14"
+          "weights": "80,70,50,20,50,40,50,20,10,10,140,190"
         }
       ],
       "hash": "cba59bac5b898c52f2aec725a91f11649f564b01ba98bc6a0bc85bae068191a8",
@@ -2718,28 +2718,28 @@
           "hours": "54",
           "E": "1.1. Vida Dişleri Çizimi – 1.1.1. Vidanın Elemanları\n1.1. Vida Dişleri Çizimi – 1.1.2. Vidalırın Çeşitleri ve Sınıflandırılması / 1.1.3. Vida Tablolarının Okunması\n1.1. Vida Dişleri Çizimi – 1.1.4. Vidaların Çizilmesi / 1.2. Civata Çizimi – 1.2.1. Cıvataların Çeşitleri ve Çizimleri\n1.2. Civata Çizimi – 1.2.2. Cıvata Tablolarının Okunması / 1.3. Somun Çizimleri – 1.3.1. Somun Çeşitleri\n1.6. Perno Çizimleri – 1.6.1. Perno Tablolarının Okunması / 1.6.2. Pernoların Çizilmesi\n1.6. Perno Çizimleri – 1.6.3. Pernolu Birleştirme Çizimleri / 1.7. Pim Çizimleri – 1.7.1. Pimin sınıflandırılması\n1.7. Pim Çizimleri – 1.7.2. Pimlerin Çeşitleri ve Ölçülendirilmeleri\n1.7. Pim Çizimleri – 1.7.3. Pimlerin Standart Gösterilişi / 1.7.4. Pim Tablolarının Okunması\n1.7. Pim Çizimleri – 1.7.5. Pimlerin Çizilmesi / 1.8. Kamalı Birleştirme Çizimleri – 1.8.1. Kamaların Sınıflandırılması, Çeşitleri ve Ölçülendirilmesi\n1.8. Kamalı Birleştirme Çizimleri – 1.8.2. Kama Tablolarının Okunması / 1.8.3. Kamaların Çizilmesi\n1.9. Yay Çizimleri – 1.9.1. Yayların Çeşitleri / 1.9.2. Yayların Tablolarının Okunması\n1.9. Yay Çizimleri – 1.9.3. Yayların Elemanları ve Hesabı / 1.9.4. Yayların Çizimi",
           "D": "Bilgisayarda veya temrin kağıdına vida dişlerini çizer.\nVidalarla ilgili araştırma yapması istenir.\nÖğrenciye vida ile cıvata arasındaki fark açıklanır.\nDiş dibi ve diş üstü çapı kavramları üzerinde durulur.\nÇizgi kalınlıklarına dikkat etmeleri sağlanır.\nStandart tablolardan ölçü alma işlemi açıklanır.\nBilgisayarda veya temrin kağıdına cıvata resmi çizer.\nCıvatalarla ilgili araştırma yapması istenir.\nCıvata başı ve cıvata boyu kavramları açıklanır.\nCıvata hesaplamalarına göre çizim yapılır.\nÇizim sırasında işlem sırasına dikkat etmeleri sağlanır.\nTablolardan standart cıvata ölçülerini tespit etmesi sağlanır.",
-          "weights": "1,2,2,17,17,2,1,1,5,4,1,1"
+          "weights": "10,20,20,170,10,10,10,25,25,40,10,60"
         },
         {
           "theme": "Emniyetli Bağlama Elemanları",
           "hours": "12",
           "E": "2.1. Halka Resmi Çizimi – 2.1.1. Halka Çeşitleri\n2.1. Halka Resmi Çizimi – 2.1.2. Halkaların Standart Çizelgeleri\n2.1. Halka Resmi Çizimi – 2.1.3. Halkanın Standart Gösterimi / 2.1.4. Halkanın Montajda Gösterimi\n2.2. Emniyet Sacı Çizimi – 2.2.2. Emniyet Saclarının Standart Çizelgeleri\n2.3. Ayar Bileziği Çizimi 2.6. Mil Tespit Plakası Çizimi – 2.2.4. Emniyet Saclarının Montajda Gösterimi\n2.3. Ayar Bileziği Çizimi 2.6. Mil Tespit Plakası Çizimi – 2.3.2. Ayar Bileziği Standart Gösterimi / 2.4.1. Gupilyanın Sınıflandırılması\n2.3. Ayar Bileziği Çizimi 2.6. Mil Tespit Plakası Çizimi – 2.4.2. Gupilyanın Standart Çizelgeleri\n2.3. Ayar Bileziği Çizimi 2.6. Mil Tespit Plakası Çizimi – 2.4.3. Gupilyanın Standart Gösterimi\n2.5. Emniyet Segmanı Çizimi – 2.5.1. Emniyet Segmanı Standart Çizelgeleri / 2.5.2. Emniyet Segmanının Standart Gösterimi\n2.5. Emniyet Segmanı Çizimi – 2.5.3. Emniyet Segmanının Montaj Ortamında Gösterimi\n2.6. Mil Tespit Plakası Çizimi – 2.6.1. Mil Tespit Plakasının Standart Çizelgeleri\n2.6. Mil Tespit Plakası Çizimi – 2.6.2. Mil Tespit Plakasının Standart Gösterimi / 2.6.3. Mil Tespit Plakasının Montaj Resimde Gösterimi",
           "D": "Bilgisayarda veya temrin kağıdına halka resmi çizer.\nHalkalarla ilgili araştırma yapması istenir.\nTablolardan halka ölçülerini doğru tespit etmesi sağlanır.\nHalka ile rondela arasındaki farkı izah edilir.\nÇizimler ve çizimler üzerindeki düzenlemeler önce çizilerek gösterilir sonra öğrencilerin yapması sağlanır.\nHalka resmini yan görünüşünün kesit olarak çizilmesi sağlanır.\nBilgisayarda veya temrin kağıdına emniyet sacı resmi çizer.\nEmniyet sacları ile ilgili araştırma yapması istenir.\nTablolardan emniyet sacı ölçülerini doğru tespit etmesi sağlanır.\nÇizimler ve çizimler üzerindeki düzenlemeler önce çizilerek gösterilir sonra öğrencilerin yapması sağlanır.\nEmniyet sacının ön görünüşünün kesit olarak çizilmesi ile ilgili örnekler verilir.\nÖğrencinin çizdiği her örnek bir port folyo dosyasına kaydedilir ve bir örneğini öğretmen alır.",
-          "weights": "1,1,2,1,2,2,2,1,1,1,1,1"
+          "weights": "10,10,10,10,20,20,5,5,10,10,10,10"
         },
         {
           "theme": "Sökülemeyen Birleştirmeler",
           "hours": "18",
           "E": "3.2. Kaynaklı Birleştirme Çizimleri – 3.1.3. Perçin Tablolarının Okunması\n3.2. Kaynaklı Birleştirmeler – 3.2.1. Kaynakların Sınıflandırılması ve Çeşitleri\n3.2. Kaynaklı Birleştirmeler – 3.2.2. Kaynakların Birleştirme Çeşitleri, Dikiş ve Sembolleri",
           "D": "Bilgisayarda veya temrin kağıdına perçinli birleştirme resmi çizer.\nDelik çapı ile perçin çapı farklı olduğu halde çizimlerde aynı ölçüde çizilmesi gerektiği açıklanır.\nKaynaklı birleştirmeler ile ilgili araştırma yapması istenir.",
-          "weights": "6,1,1"
+          "weights": "60,10,10"
         },
         {
           "theme": "Kamlar ve Kasnaklar",
           "hours": "20",
           "E": "4.1. Kam Çizimleri – 4.1.1. Kullanıldığı Yerler\n4.1. Uygulama – 4.2.2. Kasnağın Özellikleri\n4.1. Uygulama – 4.2.4. Kasnağın Çeşitleri\n4.1. Uygulama – 4.2.5. Kasnak Hesapları\n4.1. Uygulama – 4.2.6. Kasnak Yapım Resimlerinin Çizilmesi",
           "D": "Bilgisayarda veya temrin kağıdına kam resmi çizer.\nKam diyagramlarının çiziminde eşit açılar için eşit mesafeler verilir.\nKam yapım resmi çizimlerinde kam diyagramları çizilmez. Kam hareketleri açısal olarak ifade edilir.\nÇizimler ve çizimler üzerindeki düzenlemeler önce çizilerek gösterilir sonra öğrencilerin yapması sağlanır.\nBilgisayarda veya temrin kağıdına kasnak resmi çizer.",
-          "weights": "14,14,1,1,1"
+          "weights": "140,5,5,10,10"
         },
         {
           "theme": "Dişliler",
@@ -2764,7 +2764,7 @@
           "hours": "48",
           "E": "8.1.1. Komple Resimlerin Numaralandırılması\n8.2. Grup Montaj Resimlerini Çizme – 8.2.1. Grup Montaj Resim Antedinin Doldurulması\n8.2. Grup Montaj Resimlerini Çizme – 8.3.1. Organ Montaj Resim Antedinin Doldurulması",
           "D": "Bilgisayarda veya temrin kağıdına komple montaj resmi çizer.\nBilgisayarda veya temrin kağıdına komple montaj resimlerinden grup montaj resimlerini çizer.\nBilgisayarda veya temrin kağıdına grup montaj resimlerinden organ montaj resimleri çizer.",
-          "weights": "2,1,1"
+          "weights": "20,10,10"
         }
       ],
       "hash": "a416b6010e8ce02931b068fcb7a4a9bb120bcd7b23ba0004b2370abeaf2ac6d5",
@@ -2786,14 +2786,14 @@
           "hours": "36",
           "E": "1.1. Noktanın İzdüşümleri 19 1.1.1. İzdüşümün Tanımı ve Çeşitleri – 1.1.2. Koordinat Sistemleri – 1.1.2.1. Temel İzdüşüm Düzlemlerinin Tanımı ve Çizimi\n1.1. Noktanın İzdüşümleri 19 1.1.1. İzdüşümün Tanımı ve Çeşitleri – 1.1.3. Diedri\n1.1. Noktanın İzdüşümleri 19 1.1.1. İzdüşümün Tanımı ve Çeşitleri – 1.1.4. Epür\n1.1. Noktanın İzdüşümleri 19 1.1.1. İzdüşümün Tanımı ve Çeşitleri – 1.1.5. Noktanın Tanımı – 1.1.5.1. Katlama Çizgileri\n1.1. Noktanın İzdüşümleri 19 1.1.1. İzdüşümün Tanımı ve Çeşitleri – 1.1.6. Noktanın İzdüşümlerinin Bulunması\n1.1. Noktanın İzdüşümleri 19 1.1.1. İzdüşümün Tanımı ve Çeşitleri – 1.1.7. Noktanın Özel Durumları – 1.1.7.1. Alın İzdüşüm Düzlemi Üzerindeki Nokta\n1.1. Noktanın İzdüşümleri 19 1.1.1. İzdüşümün Tanımı ve Çeşitleri – 1.1.7. Noktanın Özel Durumları – 1.1.7.2. Profil İzdüşüm Düzlemi Üzerindeki Nokta\n1.1. Noktanın İzdüşümleri 19 1.1.1. İzdüşümün Tanımı ve Çeşitleri – 1.1.7. Noktanın Özel Durumları – 1.1.7.3. Yatay İzdüşüm Düzlemi Üzerindeki Nokta\n1.2. Doğrunun İzdüşümleri – 1.2.1. Doğrunun Tanımı\n1.2. Doğrunun İzdüşümleri – 1.2.2. Paralellik ve Diklik Kavramları\n1.2. Doğrunun İzdüşümleri – 1.2.3. Özel Konumlu Doğrular – 1.2.3.1. Temel İzdüşüm Düzlemlerine Dik Konumlu Doğrular\n1.2. Doğrunun İzdüşümleri – 1.2.4. Gelişigüzel Konumlu Doğrular – 1.2.4.1. Tam Boy\n1.2. Doğrunun İzdüşümleri – 1.2.5. Doğruların Birbirlerine Göre Konumları – 1.2.5.1. Birbirlerine Paralel Doğrular\n1.2. Doğrunun İzdüşümleri – 1.2.5. Doğruların Birbirlerine Göre Konumları – 1.2.5.2. Birbirlerine Dik Doğrular\n1.2. Doğrunun İzdüşümleri – 1.2.5. Doğruların Birbirlerine Göre Konumları – 1.2.5.3. Kesişen Doğrular\n1.2. Doğrunun İzdüşümleri – 1.2.5. Doğruların Birbirlerine Göre Konumları – 1.2.5.4. Aykırı Doğrular\n1.2. Doğrunun İzdüşümleri – 1.2.6. Doğru Üzerindeki Noktalar\n1.2. Doğrunun İzdüşümleri – 1.2.7. Görünürlük",
           "D": "Temrin kâğıdına noktanın izdüşümlerini çizer.\nTemrin kâğıdına noktanın izdüşümlerini çizer.\nEpür ve diedr kavramları açıklanır.\nKoordinat sistemi açıklanır.\nAlın, profil ve yatay düzlemler tanımlanır.\nAlın, profil ve yatay düzlemler tanımlanır.\nNoktanın izdüşümünü bulma işlemi önce örneklerle anlatılır sonra öğrencilerin yapmaları istenir.\nTemrin kâğıdına doğrunun izdüşümlerini çizer.\nParalellik ve diklik kavramları açıklanır.\nTam boy kavramı açıklanır.\nTam boy kavramı açıklanır.\nGörünürlük kavramı açıklanır.\nDoğrunun izdüşümünü bulma işlemi önce örneklerle anlatılır sonra öğrencilerin yapmaları istenir.\nTemrin kâğıdına düzlemlerin izdüşümlerini çizer.\nTemrin kâğıdına düzlemlerin izdüşümlerini çizer.\nDüzlemleri konumlarına göre sınıflandırma işlemi açıklanır.\nGerçek büyüklük kavramı açıklanır.\nÇizgi görüntüsü kavramı açıklanır",
-          "weights": "2,1,2,1,3,1,1,15,1,1,4,5,5,21,21,1,1,1"
+          "weights": "20,10,20,10,30,10,75,75,10,20,20,50,5,5,5,5,10,70"
         },
         {
           "theme": "Düzlemlerin Ara Kesitleri",
           "hours": "18",
           "E": "2.1. Düzlemle Doğrunun Ara Kesiti – 2.1.1. Delme Noktasının Tanımı\n2.3. Düzlemle Cismin Ara Kesiti • Kesme Düzlemi 2.1.4. Yardımcı İzdüşüm Metodu ile Delme Noktasının Bulunması – 2.1.6. Düzlem Geçirme Metodunun Epürde Uygulanması\n2.2. Düzlemle Düzlemin Ara Kesiti – 2.2.1. Ara Kesitin Tanımı\n2.2. Düzlemle Düzlemin Ara Kesiti – 2.2.2. Yardımcı İzdüşüm Metodu ile Ara Kesitin Bulunması\n2.2. Düzlemle Düzlemin Ara Kesiti – 2.2.3. Kesme Düzlemleri Metodu ile Ara Kesitin Bulunması\n2.2. Düzlemle Düzlemin Ara Kesiti – 2.2.4. Düzlem Geçirme Metodu ile Ara Kesitin Bulunması\n2.3. Düzlemle Cismin Ara Kesiti – 2.3.1. Düzlemle Cismin Uzaydaki Konumları\n2.3. Düzlemle Cismin Ara Kesiti – 2.3.2. Düzlem Yüzeyli Cisimlerin Düzlemler Tarafından Kesilmesiyle Ortaya Çıkan Ara Kesitler – 2.3.2.1. Yardımcı İzdüşüm Metoduyla Düzlemle Cismin Ara Kesitinin Bulunması\n2.3. Düzlemle Cismin Ara Kesiti – 2.3.2. Düzlem Yüzeyli Cisimlerin Düzlemler Tarafından Kesilmesiyle Ortaya Çıkan Ara Kesitler – 2.3.2.2. Düzlem Geçirme Metodu ile Düzlemle Cismin Ara Kesitinin Bulunması\n2.3. Düzlemle Cismin Ara Kesiti – 2.3.3. Dönel Yüzeyli Cisimlerin Düzlemler Tarafından Kesilmesiyle Ortaya Çıkan Ara – 2.3.3.1. Kesme Düzlemleri Metoduyla Düzlemle Cismin Ara Kesitinin Bulunması",
           "D": "Temrin kâğıdına düzlem ile doğrunun arakesitini çizer.\nAra kesit tanımlanır.\nDelme noktasını tanımlanır.\nDüzlem geçirme metodu açıklanır.\nDüzlem ile doğrunun ara kesitini bulma işlemi önce örneklerle anlatılır sonra öğrencilerin yapmaları istenir\nKesme düzlemleri metodu açıklanır.\nDüzlem ile düzlemin ara kesitini bulma işlemi önce örneklerle anlatılır sonra öğrencilerin yapmaları istenir\nTemrin kâğıdına düzlemle cismin arakesitini çizer.\nDüzlem yüzeyli cisimlerin düzlemler tarafından kesilmesiyle ortaya çıkan arakesitler tanımlanır.\nDönel yüzeyli cisimlerin düzlemler tarafından kesilmesiyle ortaya çıkan arakesitler tanımlanır.",
-          "weights": "7,14,1,2,3,14,1,2,2,2"
+          "weights": "70,140,10,20,30,140,10,20,20,180"
         },
         {
           "theme": "Cisimlerin Ara Kesitleri",
@@ -3552,14 +3552,14 @@
           "hours": "40",
           "E": "1.1.1. CNC Torna Tezgâhlarının Kısımları\n1.1.2. CNC Torna Tezgâhlarında Güvenli Çalışma Kuralları / 1.2. Cnc Torna Tezgâhı Kontrol Paneli ve Kullanımı 24 Öğrenme – 1.2.1. Çalışma Modları 28 BİRİMİ\n1.2. Cnc Torna Tezgâhı Kontrol Paneli ve Kullanımı 24 Öğrenme – 1.2.2. CNC Torna Tezgâhının Çalıştırılması / 1.2.3. CNC Torna Tezgâhlarında İş Parçasının Ayna ile Bağlanması\n1.2. Cnc Torna Tezgâhı Kontrol Paneli ve Kullanımı 24 Öğrenme – 1.2.4. İş Milinin Döndürülmesi\n1.2. Cnc Torna Tezgâhı Kontrol Paneli ve Kullanımı 24 Öğrenme – 1.2.5. Aktif Referans Noktası (Offset) Seçimi / 1.2.6. Ölçü Biriminin Değiştirilmesi\n1.2. Cnc Torna Tezgâhı Kontrol Paneli ve Kullanımı 24 Öğrenme – 1.2.7. Manuel Olarak Eksenlerin Hareketi / 1.2.8. İstenen Takımın Çağrılması\n1.2. Cnc Torna Tezgâhı Kontrol Paneli ve Kullanımı 24 Öğrenme – 1.2.9. Hafızada Bulunan Programlara Erişim\n1.3. Cnc Torna Tezgâhlarında Kullanılan Kesici Takımlar – 1.3.1. Malzeme Grupları / 1.3.2. İç ve Dış Çap Katerleri\n1.3. Cnc Torna Tezgâhlarında Kullanılan Kesici Takımlar – 1.3.3. CNC Torna Tezgâhlarında Kullanılan Takım Tutucular / 1.4. Cnc Torna Tezgâhlarında Kesici Takımların Bağlanması – 1.4.1. Takım Listesine Yeni Takım Ekleme\n1.4. Cnc Torna Tezgâhlarında Kesici Takımların Bağlanması – 1.4.2. İş Parçası Referans Noktasının Belirlenmesi\n1.4. Cnc Torna Tezgâhlarında Kesici Takımların Bağlanması – 1.4.3. Takımların Referans Noktasının Belirlenmesi / 1.4.4. Takım Referans Noktası Kontrolü\n1.4. Cnc Torna Tezgâhlarında Kesici Takımların Bağlanması – 1.4.5. Probe ile Çalışma / 1.4.6. Gezer Punta ile Çalışma",
           "D": "1-CNC torna tezgâhlarını tanır\nCNC terimini tanımlar.\nCNC tezgâhların önemini açıklar.\nCNC tezgâhların avantajlarını açıklar.\nCNC tezgâhların dezavantajlarını açıklar.\nCNC torna tezgâhını tanımlar.\nCNC torna tezgâhında güvenli çalışma kurallarını açıklar.\nİş parçasının ayna ayaklarına bağlanmasını açıklar\nCNC torna tezgâhlarının çalıştırılmasını açıklar.\nİş parçası üzerinden elle talaş kaldırmayı açıklar.\nCNC torna tezgâhını açtırır.\nKontrol tuşlarını kullanarak CNC torna tezgâhını çalıştırır.",
-          "weights": "5,6,2,2,2,2,3,2,3,1,1,1"
+          "weights": "50,60,20,7,7,7,30,20,30,10,10,50"
         },
         {
           "theme": "Tıbbi Cihaz Üretimi İçin CNC Torna Tezgâhını Programlama",
           "hours": "42",
           "E": "2.5. Cnc Torna Tezgâhlarında Kullanılan Komutlar – 2.5.1. Komut Tipleri (Modal ve Modal Olmayan Komutlar) / 2.5.2. Program İsmi – O\n2.5. Cnc Torna Tezgâhlarında Kullanılan Komutlar – 2.5.3. Satır Numaraları – N / 2.5.4. Devir Sayısı, Kesme Hızı – S\n2.5. Cnc Torna Tezgâhlarında Kullanılan Komutlar – 2.5.5. İlerleme Hızı – F / 2.5.6. Takım Çağırma – T / 2.5.7. Referans Noktaları – G54, G55, G56, G57, G58, G59\n2.5. Cnc Torna Tezgâhlarında Kullanılan Komutlar – 2.5.8. Mutlak ve Artışlı Programlama – G90, G91 / 2.5.9. Kartezyen ve Polar Koordinat Sistemi – G15, G16\n2.5. Cnc Torna Tezgâhlarında Kullanılan Komutlar – 2.5.10. Çalışma Düzlemi Seçimi – G17, G18, G19 / 2.5.11. Ölçü Sistemi – G20, G21 / 2.5.12. Tareti Tezgâh Referans Noktasına Gönderme – G28\n2.5. Cnc Torna Tezgâhlarında Kullanılan Komutlar – 2.5.13. Soğutma Sıvısını Açma / Kapatma – M08, M09 / 2.5.14. Program Durdurma ve Program Sonlandırma – M00, M01, M02, M30\n2.5. Cnc Torna Tezgâhlarında Kullanılan Komutlar – 2.5.15. Kesici Takımın Hızlı Doğrusal Hareketi – G0 (G00) / 2.5.16. Kesici Takımın İlerleme Hızında Doğrusal Hareketi – G1 (G01)\n2.5. Cnc Torna Tezgâhlarında Kullanılan Komutlar – 2.5.17. Kesici Takımın İlerleme Hızında Dairesel Hareketi – G2, G3 (G02, G03) / 2.5.18. Bekleme – G4 (G04) / 2.5.8. Mutlak ve Artışlı Programlama – G90, G91 60 5.2.4. Kontrol Paneline Elle Komut Girişi\n2.5. Cnc Torna Tezgâhlarında Kullanılan Komutlar – 2.5.9. Kartezyen ve Polar Koordinat Sistemi – G15, G16 60 5.2.5. İstenen Takımın Çağrılması / 2.5.10. Çalışma Düzlemi Seçimi – G17, G18, G19 60 5.2.6. İş Milinin Döndürülmesi\n2.5. Cnc Torna Tezgâhlarında Kullanılan Komutlar – 2.5.11. Ölçü Sistemi – G20, G21 61 5.2.7. Aktif Referans Noktası (Offset) Seçimi\n2.5. Cnc Torna Tezgâhlarında Kullanılan Komutlar – 2.5.14. Program Durdurma ve Program Sonlandırma – M00, M01, M02, M30 61 5.2.10. İş Parçası Referans Noktasının Belirlenmesi\n2.5. Cnc Torna Tezgâhlarında Kullanılan Komutlar – 2.5.16. Kesici Takımın İlerleme Hızında Doğrusal Hareketi – G1 (G01) 62 5.2.12. Kesici Takım Boy Telafilerinin Belirlenmesi",
           "D": "1-CNC torna tezgâhı için programlama yapar.\nProgramlamada kullanılacak eksenlerin seçimini açıklar.\nKoordinat sistemlerini tanımlar\nProgramlamada kullanılacak terimler ve anlamlarını açıklar.\nProgramın satır yapısını izah eder.\nProgramlamada sırasında kullanılacak eksenleri belirler.\nTakım numarasını yazar.\nProgramlama sırasında kullanılacak M yardımcı fonksiyonlarını seçer.\nKesici hareketine uygun G hazırlık fonksiyonlarını seçer.\nProgramın baş kısmına uygun devir sayısını yazar.\nUygun ilerleme miktarını tayin eder.\n2-CNC torna tezgâhı için mutlak programlama yapar.",
-          "weights": "2,1,2,2,1,1,2,30,2,2,3,3"
+          "weights": "5,5,20,5,5,10,20,200,20,15,15,10"
         },
         {
           "theme": "Tıbbi Cihaz Üretimi İçin CNC Tornalama İşlemleri",
@@ -3572,14 +3572,14 @@
           "hours": "42",
           "E": "4.1. Tornalama Çevrimleri – 4.1.1. Finiş Tornalama Çevrimi – G70\n4.1. Tornalama Çevrimleri – 4.1.2. Boyuna Tornalama Çevrimi – G71\n4.2. Delik Delme Çevrimleri – 4.2.1. Delik Delme Çevrimi – G74\n4.2. Delik Delme Çevrimleri – 4.2.2. Derin Delik Delme Çevrimi – G83",
           "D": "1-Silindirik tornalama çevrimlerini kullanır.\nSilindirik tornalama çevrimlerini açıklar\nTıbbi cihaz üretiminde çevrimleri kullanarak uygulamalar yaptırır.\nDerin delik kavramını açıklar.",
-          "weights": "1,4,2,2"
+          "weights": "10,40,20,190"
         },
         {
           "theme": "CNC Freze Tezgâhları",
           "hours": "44",
           "E": "5.1.1. CNC Freze Tezgâhlarının Kısımları\n5.2. Cnc Freze Tezgâhlarının Çalıştırılması ve Kullanımı – 5.2.1. CNC Freze Tezgâhının Açılması\n5.2. Cnc Freze Tezgâhlarının Çalıştırılması ve Kullanımı – 5.2.2. Eksenlerin Referansa Gönderilmesi\n5.2. Cnc Freze Tezgâhlarının Çalıştırılması ve Kullanımı – 5.2.3. Manuel Olarak Eksenlerin Hareketi\n5.2. Cnc Freze Tezgâhlarının Çalıştırılması ve Kullanımı – 5.1.2. CNC Freze Tezgâhlarında Güvenli Çalışma Kuralları\n5.2. Cnc Freze Tezgâhlarının Çalıştırılması ve Kullanımı – 5.1.3. CNC Freze Tezgâhlarının Bakımı",
           "D": "1-CNC freze tezgâhını tanır.\nCNC freze tezgâhının kısımlarını listeler.\nCNC freze tezgâhının kısımlarını yazar.\nKontrol tuşlarını kullanarak CNC freze tezgâhını çalıştırtır.\nTezgâhı kapatır.\nKontrol ünitesinin görevini açıklar.",
-          "weights": "6,6,6,6,1,1"
+          "weights": "60,14,14,14,14,14"
         },
         {
           "theme": "Tıbbi Cihaz Üretimi İçin CNC Freze Tezgâhını Programlama",
@@ -3592,7 +3592,7 @@
           "hours": "30",
           "E": "4.1. TORNALAMA ÇEVRİMLERİ 86 6.4.1. Komut Tipleri (Modal ve Modal Olmayan Komutlar) 139 BİRİMİ – 4.1.1. Finiş Tornalama Çevrimi – G70 86 6.4.2. Program İsmi – O\n4.1. TORNALAMA ÇEVRİMLERİ 86 6.4.1. Komut Tipleri (Modal ve Modal Olmayan Komutlar) 139 BİRİMİ – 4.1.2. Boyuna Tornalama Çevrimi – G71 87 6.4.3. Satır Numaraları – N / 4.1.3. Alın Tornalama Çevrimi – G72 88 6.4.4. Devir Sayısı, Kesme Hızı – S\n4.1. TORNALAMA ÇEVRİMLERİ 86 6.4.1. Komut Tipleri (Modal ve Modal Olmayan Komutlar) 139 BİRİMİ – 4.1.4. Profil Tornalama Çevrimi – G73 90 6.4.5. İlerleme Hızı – F\n4.2. DELİK DELME ÇEVRİMLERİ 91 6.4.6. Takım Çağırma – T – 4.2.2. Derin Delik Delme Çevrimi – G83 93 6.4.8. Mutlak ve Artışlı Programlama – G90, G91\n4.4. VİDA AÇMA ÇEVRİMİ – G76 96 6.4.10. Çalışma Düzlemi Seçimi – G17, G18, G19 – 6.4.14. Program Durdurma ve Program Sonlandırma – M00, M01, M02, M30 / 6.4.15. Takım Boy Telafisi – G43\n4.4. VİDA AÇMA ÇEVRİMİ – G76 96 6.4.10. Çalışma Düzlemi Seçimi – G17, G18, G19 – 6.4.16. Kesici Takımın Hızlı Doğrusal Hareketi – G0 (G00) / 6.4.17. Kesici Takımın İlerleme Hızında Doğrusal Hareketi – G1 (G01)\n4.4. VİDA AÇMA ÇEVRİMİ – G76 96 6.4.10. Çalışma Düzlemi Seçimi – G17, G18, G19 – 6.4.18. Kesici Takımın İlerleme Hızında Dairesel Hareketi – G2, G3 (G02, G03)\n4.4. VİDA AÇMA ÇEVRİMİ – G76 96 6.4.10. Çalışma Düzlemi Seçimi – G17, G18, G19 – 6.4.19. Bekleme – G4 (G04) / 8.1. Cnc Frezede Delik Delme Çevrimleri – 8.1.1. Çevrimde Başlangıç ve Bitiş Noktası Tanımlama (G98-G99)\n8.1. Cnc Frezede Delik Delme Çevrimleri – 8.1.2. Gagalamasız Delik Delme Çevrimi – G81 / 8.1.3. Delik Sonunda Beklemeli Delik Delme Çevrimi – G82\n8.1. Cnc Frezede Delik Delme Çevrimleri – 8.1.4. Talaş Boşaltmalı Delik Delme Çevrimi – G83 / 8.3. Cnc Frezde Delik Büyütme Çevrimleri – 8.3.1. Baralama Yöntemi ile Delik Büyültme Çevrimi – G86\n8.3. Cnc Frezde Delik Büyütme Çevrimleri – 8.3.2. Alttan Baralama Yöntemi ile Delik Büyültme Çevrimi – G87 / 8.3.3. Baralama Yöntemi ile Delik Büyültme Çevrimi (Manuel Uzaklaşarak) – G88\n8.4. Cnc Frezede Cep Boşaltma Çevrimleri – 8.4.1. Dikdörtgen Cep Boşaltma Çevrimi – G24 / 8.4.2. Dairesel Cep Boşaltma Çevrimi – G25",
           "D": "1-CNC frezede kesici takım çap telafilerini kullanır.\nCNC frezede kesici takım çap telafisini tanımlar.\nKesici takım çap telafisi kullanmanın gereğini açıklar.\nKesici takım çap telafilerini sınıflandırır.\nProgramı çap telafisi kodlarını kullanmasını açıklar\nKesici takımın kesme ağzının yerine göre telafi yönünü hesaplatır.\n2-CNC frezede kesici takım boy telafilerini kullanır.\nCNC frezede kesici takım boy telafisini tanımlar.\nKesici takım boy telafisi kullanmanın gereğini açıklar.\nKesici takım boy telafisi ile ilgili çeşitli uygulamalar yaptırır.\n3-CNC freze cep boşaltma programı yapar.\nCNC frezede cep kavramını tanımlar.",
-          "weights": "2,1,1,2,2,3,3,17,3,3,2,2"
+          "weights": "5,5,10,20,15,15,30,170,30,30,20,10"
         },
         {
           "theme": "Tıbbi Cihaz Üretimi İçin CNC’de Frezeleme Çevrimleri",
@@ -4028,21 +4028,21 @@
           "hours": "24",
           "E": "1.2.1. Kablo Soyma Aletleri Kullanımı\n1.2.2. Kablo Özellikleri\n1.3. İletkenleri Bükme – 1.3.1. Kablo Çeşitleri ve Özellikleri\n2.1. Tekli Düz Ek Yapma – 2.1.1. İletkenleri Birbirine Ekleme Yöntemi\n2.1. Tekli Düz Ek Yapma – 2.1.2. Tekli Düz Ek\n2.2. Çiftli Düz Ek Yapma – 2.2.1. Çiftli Düz Ek\n2.2. Çiftli Düz Ek Yapma – 2.2.2. “T” Ek",
           "D": "Elektriği ve elektrikte kullanılan birimleri tanımlar.\nİletkenlerin özelliklerini açıklar.\nKesilecek farklı kalınlıktaki iletken kabloları ve el takımlarını hazırlar.\nYalıtkanların görevlerini sıralar.\nYalıtkan gereçleri sıralar.\nİletkenlerin üzerindeki yalıtkanların soyulmasında dikkat edilecek hususları açıklar.\nSoyulacak iletkenleri farklı takımlarla istenilen ölçüde soyar.",
-          "weights": "2,1,5,5,1,1,1"
+          "weights": "5,5,50,5,5,10,40"
         },
         {
           "theme": "İletkenlerin Bağlanması",
           "hours": "24",
           "E": "2.3. Klemens ile Bağlantı Yapma – 2.3.1. Klemens\n2.3. Klemens ile Bağlantı Yapma – 2.3.2. Klemens Bağlantısı\n2.3. Klemens ile Bağlantı Yapma – 2.3.3. Farklı Tip Klemensler\n2.4. İletkenlerin Terminale Bağlantısını Yapma – 2.4.2. Terminale Bağlantı İçin Kablo Uçlarının Hazırlanması\n2.4. İletkenlerin Terminale Bağlantısını Yapma – 2.4.2. Terminale Bağlantı Yapma Yöntemleri\n2.5. Topraklı Fiş ve Prize Kablo Bağlantısı Yapmak – 2.5.1. Topraklama\n2.5. Topraklı Fiş ve Prize Kablo Bağlantısı Yapmak – 2.5.2. Topraklama Çeşitleri",
           "D": "İletkenlerin birbiri ile ek yapılmasında kullanılan aletleri sıralar.\nİletkenleri birbirine ekleme metotlarını sıralar.\nÇok telli iletkenlerle tekli düz ek yapımını açıklar.\nTekli düz ek yapılacak iletkenleri keser.\nTekli düz ek yapılacak iletkenleri soyar.\nÇok telli iletkenlere tekli düz ek yapar.\nTekli düz ek yerlerine yalıtım yapar.",
-          "weights": "2,1,3,1,5,5,5"
+          "weights": "5,5,30,10,50,10,10"
         },
         {
           "theme": "Elektrik Devreleri",
           "hours": "24",
           "E": "2.5.4. Toprak Hattı Kontrolü\n2.5.5. Sıfırlama\n2.5.6. Topraklı Fiş ve Priz Bağlantıları\n3.1. Basit Elektrik Devresi Kurma ve Çalıştırma – 3.1.1. Elektrik Devresi\n3.1. Basit Elektrik Devresi Kurma ve Çalıştırma – 3.1.2. Elektrik Akım Çeşitleri\n3.2. Basit Faz (enerji) Kontrol Yapma – 3.2.1. Enerji Kontrol ve Ölçü aletleri\n3.3. Basit Müdahale ile Motor Devir Yönünü Değiştirmek – 3.3.1. Elektrik Motorları",
           "D": "Elektrik devre elemanlarını sıralar.\nElektrik devresi çeşitlerini açıklar.\nAçık devre uygulaması yapar.\nKısa devre uygulaması yapar.\nDevre bağlantılarını söker.\nAkım, gerilim, direnç birimlerini açıklar.\nEnerji kontrol yöntemlerini açıklar.",
-          "weights": "2,1,7,2,3,9,9"
+          "weights": "20,10,70,20,30,90,10"
         }
       ],
       "hash": "f6b948830e0f40d55b7ec41c9cf656864c825f8ff2bec5b0cfd6c7232c0b43ee",
@@ -4150,14 +4150,14 @@
           "hours": "42",
           "E": "1.1.1. Ölçmenin Tanımı ve Önemi\n1.1.2. Ölçme ve Kontrolü Etkileyen Etkenler\n1.1.3. Ölçme Aletleri\n1.2. Zaman Hesaplamaları – 1.2.1. Standartlara Uygun Zaman Hesaplamaları\n1.2. Zaman Hesaplamaları – 1.2.2. Zaman Kavramı ve Önemi\n1.2. Zaman Hesaplamaları – 1.2.3. Zamanı Ölçmede Kullanılan Standartlar ve Birimler\n1.2. Zaman Hesaplamaları – 1.2.4. Zamanı Gösterme Yöntemleri\n1.3. Ölçme ve Kontrol Yapma – 1.3.1. Standartlara Uygun Ölçme ve Kontrol Aletleri İle Kontrol",
           "D": "Ölçme, kontrol ve hesaplama yapar.\nÖlçme, kontrol ve hesaplama yapar.\nÖlçme, kontrol ve hesaplama yapar.\nStandartlara uygun zaman hesaplamaları yapar.\nStandartlara uygun zaman hesaplamaları yapar.\nStandartlara uygun zaman hesaplamaları yapar.\nStandartlara uygun ölçme ve kontrol aletleri ile kontrol yapar.\nStandartlara uygun ölçme ve kontrol aletleri ile kontrol yapar.",
-          "weights": "1,1,13,4,3,1,1,1"
+          "weights": "10,65,65,40,30,10,10,110"
         },
         {
           "theme": "Saatçi Ekipmanları",
           "hours": "66",
           "E": "2.1. Saatçi Ekipmanlarının Kullanımı – 2.1.1. Saat Tamir Ustası\n2.2. Saat Bileşenleri – 2.2.1. Saat Bileşenleri ve Malzemelerinin Seçimi\n2.3. Saat Tamir Araç Gereci – 2.3.1. Saat Tamir Araç ve Gerecinin Kullanımı\n2.4. Saat Test ve Kontrol Ekipmanları – 2.4.1. Saat Test ve Kontrol Ekipmanlarının Kullanımı",
           "D": "Saatçi ekipmanlarını kullanır.\nSaat bileşenlerin malzeme seçimini yapar.\nSaat tamir araç ve gereçlerini kullanır.\nSaat test ve kontrol ekipmanlarını kullanır.",
-          "weights": "2,5,9,9"
+          "weights": "25,25,90,30"
         }
       ],
       "hash": "62b215d85bdbc2e4e8b97e64da0f49b67d1bfd5238e377cc94e073ebf093babe",
@@ -4235,35 +4235,35 @@
           "hours": "33",
           "E": "1.1. Sistem Kurma – 1.1.1. 3D Tarama Teknolojileri\n1.1. Sistem Kurma – 1.1.2. Temaslı Tarama Yapan Cihazlar\n1.1. Sistem Kurma – 1.1.3. Temassız Tarama Yapan Cihazlar\n1.1. Sistem Kurma – 1.1.4. Taşınabilirlik Durumuna Göre 3D Tarama Cihazları\n1.1. Sistem Kurma – 1.1.5. 3D Tarama Cihazının Kısımları\n1.1. Sistem Kurma – 1.1.6. 3D Optik Tarama Sistemlerinde Lens Seçimi / 1.2. Kalibrasyon İşlemleri – 1.2.1. 3D Tarama Cihazının Hazırlanması\n1.2. Kalibrasyon İşlemleri – 1.2.2. 3D Tarayıcılarda Kalibrasyon İşlemi\n1.2. Kalibrasyon İşlemleri – 1.2.3. 3D Tarama İşlemi\n1.2. Kalibrasyon İşlemleri – 1.2.4. 3D Tarama İşleminin Yapılması\n1.3. Tarama ve Revize İşlemleri – 1.3.1. 3D Tarama Verilerinin Birleştirilmesi\n1.3. Tarama ve Revize İşlemleri – 1.3.2. Koordinat, Yüzey ve Düzlem Kavramları\n1.3. Tarama ve Revize İşlemleri – 1.3.3. Taranan Yüzeylerin Revize Edilmesi / 1.3.4. Yüzey ve Katılara Yeni Formlar Verme",
           "D": "Seyyar tarama cihazları ile tarama işlemleri yapar.\nSeyyar tarama cihazları ile tarama işlemleri yapar.\n…..\n…..\nKonumlandırılmış tarama üniteleri ile tarama işlemleri yapar.\nKonumlandırılmış tarama üniteleri ile tarama işlemleri yapar.\n…..\n…..\nTaranmış veriler üzerinde revizyon işlemleri yapar.\nTaranmış veriler üzerinde revizyon işlemleri yapar.\n……\n……",
-          "weights": "1,1,4,1,2,5,2,2,4,1,1,1"
+          "weights": "10,20,20,10,20,50,20,20,40,10,30,30"
         },
         {
           "theme": "3B Yazdırma İşlemleri",
           "hours": "22",
           "E": "2.1.3. Boyutlu Yazıcıları Üretime Hazırlama\n2.1.1. Katmanlı İmalat Teknolojileri\n2.1.2. 3D Yazdırma İşlemlerinde Kullanılan Malzeme Türleri\n2.1.3. Modelin Hazırlanması ve Veri Dönüşümü\n2.1.4. Dilimleme Yazılımı Kullanımı\n2.1.5. 3D Model Dosyasının Aktarılması ve Yerleştirilmesi / 2.1.6. 3D Yazıcıları Yönetme\n2.2.3. Boyutlu Yazıcılar ile Üretim İşlemleri\n2.2.1. Tabla Kalibrasyonu\n2.2.2. Filamentin Takılması ve Değiştirilmesi\n2.2.3. Filamentlerin Saklanması ve Çevresel Faktörler\n2.2.4. Veri Dosyasını 3D Yazıcılara Gönderme ve Çalıştırma\n2.2.5. Baskı Sonrası İşlemler / 2.2.6. 3D Yazıcı Kalibrasyonu",
           "D": "Veri dosyası hazırlama ve veri dönüşüm işlemleri yapar.\nVeri dosyası hazırlama ve veri dönüşüm işlemleri yapar.\nVeri dosyası hazırlama ve veri dönüşüm işlemleri yapar.\n….\n….\n….\n3B yazıcıda üretim işlemleri yapar.\n3B yazıcıda üretim işlemleri yapar.\n3B yazıcıda üretim işlemleri yapar.\n…..\n…..\n…..",
-          "weights": "1,10,5,1,1,13,13,1,2,1,1,1"
+          "weights": "10,100,50,10,10,130,5,5,20,10,10,50"
         },
         {
           "theme": "CMM Cihazları İle Ölçüm",
           "hours": "22",
           "E": "3.1. Cmm Cihazlarının Tanımı ve Kısımları – 3.1.1. CMM Cihazı Çeşitleri\n3.1. Cmm Cihazlarının Tanımı ve Kısımları – 3.1.2. CMM Cihazının Çalışma Şekli / 3.1.3. CMM Cihazının Kumanda Paneli\n3.1. Cmm Cihazlarının Tanımı ve Kısımları – 3.1.4. CMM Cihazlarında Kullanılan Problar\n3.1. Cmm Cihazlarının Tanımı ve Kısımları – 3.1.5. CMM Cihazına İş Parçasını Sabitleme Yöntemleri / 3.1.6. CMM Cihazlarında Güvenli Çalışma\n3.2. Cmm Cihazlarının Çalışma Mantığı – 3.2.1. CMM Cihazlarında Ölçüm Yapma İşlem Basamakları\n3.2. Cmm Cihazlarının Çalışma Mantığı – 3.2.2. CMM Cihazına İş Parçasının Sabitlenmesi / 3.2.3. CMM Cihazının Açılması ve Kapatılması\n3.2. Cmm Cihazlarının Çalışma Mantığı – 3.2.4. CMM Uygulamasının Açılması ve Yeni Çalışma Sayfası / 3.2.5. Prob Seçimi ve Yapılandırma\n3.2. Cmm Cihazlarının Çalışma Mantığı – 3.2.6. Ölçümü Yapılacak Parçanın Uygulamaya Yüklenmesi\n3.2. Cmm Cihazlarının Çalışma Mantığı – 3.2.7. Parça Üzerindeki Noktaların Tanımlanması / 3.2.8. Parça Orijini Atama ve Hizalama\n3.2. Cmm Cihazlarının Çalışma Mantığı – 3.2.9. DCC Modunda Hassas ve Otomatik Hizalama\n3.2. Cmm Cihazlarının Çalışma Mantığı – 3.2.10. Otomatik Ölçüm Stratejisi / 3.2.11. Geometrik Ölçülendirme ve Toleranslandırma\n3.2. Cmm Cihazlarının Çalışma Mantığı – 3.2.12. Ölçüm Sonuçlarının Raporlanması / 3.2.13. CMM Cihazlarında Kalibrasyon Yapma",
           "D": "CMM cihazlarında el ile ölçüm yapar.\nCMM cihazlarında el ile ölçüm yapar.\nCMM cihazlarında el ile ölçüm yapar.\n…….\n…….\n…….\nCMM cihaz programları ile ölçüm yapar.\nCMM cihaz programları ile ölçüm yapar.\nCMM cihaz programları ile ölçüm yapar.\n…….\n…….\n…….",
-          "weights": "3,1,3,5,1,2,2,1,2,1,5,5"
+          "weights": "30,10,30,50,10,20,20,10,20,10,50,60"
         },
         {
           "theme": "Aşındırma Yöntemleri İle İmalat",
           "hours": "44",
           "E": "4.1. Tel Erozyon Tezgâhları – 4.1.1. Tel Erozyon Tezgâhlarının Kullanım Alanları / 4.1.2. Tel Erozyon Tezgâhlarının Yapısı\n4.1. Tel Erozyon Tezgâhları – 4.1.3. Tel Erozyon Tezgâhlarının Çalışma Prensibi / 4.1.4. Tel Erozyon Tezgâhlarında Dielektrik Sıvısının Kullanım Amaçları\n4.1. Tel Erozyon Tezgâhları – 4.1.5. İş Parçasının Tel Erozyon Tezgâhına Bağlanma Şekilleri / 4.1.6. Tel Erozyon Tezgâhının Performansını Etkileyen Faktörler\n4.2. Dalma Erozyon Tezgâhları – 4.2.1. Dalma Erozyon Tezgâhlarının Kullanım Alanları / 4.2.2. Dalma Erozyon Tezgâhlarının Çalışma Prensibi\n4.2. Dalma Erozyon Tezgâhları – 4.2.3. İş Parçasının Dalma Erozyon Tezgâhına Sabitlenmesi / 4.2.4. Dalma Erozyon Elektrotlarının Hazırlanması\n4.2. Dalma Erozyon Tezgâhları – 4.2.5. Dalma Erozyon Tezgâhlarında Dielektrik Sıvısı Kullanma Amaçları / 4.2.6. Dalma Erozyon Tezgâhlarında İş Güvenliği\n4.2. Dalma Erozyon Tezgâhları – 4.2.7. Dalma Erozyon Tezgâhlarında İşlem Basamakları / 4.3. Su Jetleri – 4.3.1. Su Jeti Tezgâhlarının Çalışma Prensibi\n4.3. Su Jetleri – 4.3.2. Su Jeti Tezgâhlarının Kısımları / 4.3.3. Su Jetiyle Kesilebilen Malzemeler\n4.3. Su Jetleri – 4.3.4. Su Jeti Tezgâhlarında İş Parçasının Bağlanması / 4.3.5. Su Jeti Tezgâhlarında Kontrol Panelinin Kullanımı ve Çalıştırılması\n4.3. Su Jetleri – 4.3.6. Su Jeti Tezgâhı Çalıştırma İşlem Basamakları / 4.4. Kumlama Tezgâhları – 4.4.1. Kumlama Tezgâhı Türleri ve Çalışma Prensibi\n4.4. Kumlama Tezgâhları – 4.4.2. Kumlama Tezgâhlarında Kullanılan Aşındırıcı Sarf Malzemeleri / 4.4.3. Kumlama Tezgâhında İşlenecek Parçanın Hazırlanması\n4.4. Kumlama Tezgâhları – 4.4.4. Kumlama Tezgâhında İş Parçalarının Konumlandırılması / 4.4.5. Kumlama Tezgâhlarında İş Güvenliği / 4.4.6. Kumlama İşleminin Yapılması",
           "D": "Tel erozyon tezgâhında aşındırma işlemleri yapar.\nTel erozyon tezgâhında aşındırma işlemleri yapar.\n….\nDalma erozyon tezgâhında aşındırma işlemleri yapar.\nDalma erozyon tezgâhında aşındırma işlemleri yapar.\n….\nSu jeti ile kesme ve aşındırma işlemleri yapar.\nSu jeti ile kesme ve aşındırma işlemleri yapar.\n….\nKumlama tezgâhında aşındırma işlemleri yapar.\nKumlama tezgâhında aşındırma işlemleri yapar.\n….",
-          "weights": "4,2,3,3,4,2,3,3,3,5,3,3"
+          "weights": "40,20,30,30,40,20,30,30,30,50,30,60"
         },
         {
           "theme": "Lazer Kesim ve Markalama İşlemleri",
           "hours": "23",
           "E": "5.1. Metal Lazer Kesim Tezgâhları – 5.1.1. CNC Lazer Kesim Tezgâhlarının Çalışma Prensibi\n5.1. Metal Lazer Kesim Tezgâhları – 5.1.2. CNC Lazer Kesim Tezgâhlarının Endüstriyel Kullanım Alanları ve Avantajları\n5.1. Metal Lazer Kesim Tezgâhları – 5.1.3. CNC Lazer Kesim Tezgâhı Türleri\n5.1. Metal Lazer Kesim Tezgâhları – 5.1.4. CNC Lazer Tezgâhlarında Kullanılan Kesme Uçları\n5.1. Metal Lazer Kesim Tezgâhları – 5.1.5. CNC Lazer Tezgâhlarında Kesme Parametreleri\n5.1. Metal Lazer Kesim Tezgâhları – 5.1.6. CNC Lazer Kesim Tezgâhlarında Güvenli Çalışma\n5.1. Metal Lazer Kesim Tezgâhları – 5.1.7. CNC Lazer Kesim Tezgâhlarında Periyodik Bakımlar\n5.2. Lazer Markalama Makineleri – 5.2.1. Lazer Markalama Makineleri Çalışma Prensibi\n5.2. Lazer Markalama Makineleri – 5.2.2. Lazer Markalama Makinesi Türleri\n5.2. Lazer Markalama Makineleri – 5.2.3. Lazer Markalama Makinelerinde Kullanılan Lens Türleri\n5.2. Lazer Markalama Makineleri – 5.2.4. Lazer Markalama Makinelerinde Güvenli Çalışma ve İş Güvenliği\n5.2. Lazer Markalama Makineleri – 5.2.5. Lazer Markalama Makinesinde Markalama İşlemleri / 5.2.6. Lazer Markalama Makinelerinde Periyodik Bakımlar",
           "D": "Metal lazer kesme tezgâhında programlama ve kesme işlemleri yapar.\nMetal lazer kesme tezgâhında programlama ve kesme işlemleri yapar.\nMetal lazer kesme tezgâhında programlama ve kesme işlemleri yapar.\n…..\n…..\n…..\nLazer markalama makinesinde markalama ve kazıma işlemleri yapar.\nLazer markalama makinesinde markalama ve kazıma işlemleri yapar.\nLazer markalama makinesinde markalama ve kazıma işlemleri yapar.\n......\n......\n......",
-          "weights": "1,1,1,2,2,3,4,1,3,1,3,3"
+          "weights": "10,10,10,20,20,30,40,10,30,10,30,40"
         }
       ],
       "hash": "1fdf0696a690cfb762b6ad0442efa6df65d26921f1d1ed6e135407ac3764bf50",
@@ -4426,28 +4426,28 @@
           "hours": "12",
           "E": "1.1. 3b Yazıcıda Hazırlık İşlemleri – 1.1.1. Katmanlı İmalat Yöntemleri – 1.1.1.1. Katmanlı İmalatın Avantaj ve Dezavantajları / 1.1.1.2. Katmanlı İmalatın Kullanım Alanları\n1.1. 3b Yazıcıda Hazırlık İşlemleri – 1.1.1. Katmanlı İmalat Yöntemleri – 1.1.1.3. 3B Baskı Teknolojisi / 1.1.2. 3B Yazıcılarda İmalat İçin Kullanılan Filament ve Reçineler – 1.1.2.1. Polimerler\n1.1. 3b Yazıcıda Hazırlık İşlemleri – 1.1.2. 3B Yazıcılarda İmalat İçin Kullanılan Filament ve Reçineler – 1.1.2.2. Tozlar / 1.1.2.3. Reçineler\n1.1. 3b Yazıcıda Hazırlık İşlemleri – 1.1.2. 3B Yazıcılarda İmalat İçin Kullanılan Filament ve Reçineler – 1.1.2.4. Metaller / 1.1.2.5. Karbon Fiber\n1.1. 3b Yazıcıda Hazırlık İşlemleri – 1.1.2. 3B Yazıcılarda İmalat İçin Kullanılan Filament ve Reçineler – 1.1.2.6. Grafit ve Grafen / 1.1.2.7. Nitinol\n1.1. 3b Yazıcıda Hazırlık İşlemleri – 1.1.2. 3B Yazıcılarda İmalat İçin Kullanılan Filament ve Reçineler – 1.1.2.8. Kâğıt / 1.1.3. 3B Model Dosyasını 3B Yazıcı İçin Uygun Formata Hazırlama ve Dönüşüm – 1.1.3.1. Tarama\n1.1. 3b Yazıcıda Hazırlık İşlemleri – 1.1.3. 3B Model Dosyasını 3B Yazıcı İçin Uygun Formata Hazırlama ve Dönüşüm – 1.1.3.2. Modelleme / 1.1.3.3. Dilimleme\n1.1. 3b Yazıcıda Hazırlık İşlemleri – 1.1.4. 3B Yazıcı Kalibrasyonu – 1.1.4.1. Vidaların Sıkıştırılması / 1.1.4.2. Tabla Ayarı\n1.1. 3b Yazıcıda Hazırlık İşlemleri – 1.1.4. 3B Yazıcı Kalibrasyonu – 1.1.4.3. Ekstrüderin Kalibre Edilmesi / 1.1.4.4. X, Y ve Z Motorları Kalibre Etme\n1.1. 3b Yazıcıda Hazırlık İşlemleri – 1.1.5. Parça Yerleşimi Ve Konumlandırma / 1.2. 3b Yazıcıda Parça İmalatı – 1.2.1. Veri Dosyasını 3B Yazıcılara Gönderme ve Çalıştırma – 1.2.1.1. 3B Yazıcınıza Hafıza Kartı Takma\n1.2. 3b Yazıcıda Parça İmalatı – 1.2.1. Veri Dosyasını 3B Yazıcılara Gönderme ve Çalıştırma – 1.2.1.2. Bilgisayara USB Kablosu Takma / 1.2.1.3. Kablosuz Bağlantı Yoluyla\n1.2. 3b Yazıcıda Parça İmalatı – 1.2.2. Ürünün Tabladan Çıkartılması Ve Temizlik İşlem Adımları – 1.2.2.1. Parça Çıkarma / 1.2.2.2. Kaba Temizleme ve Parça Hazırlama",
           "D": "3B yazıcıyı imalat için hazırlar.\n3B yazıcıyı imalat için hazırlar.\nKatmanlı imalat yöntemleri açıklanır.\n3b yazıcılarda imalat için kullanılan filament ve reçineler açıklanır.\nDaha önceden oluşturulmuş 3b model dosyasının 3B yazıcı için uygun formata hazırlama ve dönüşüm işlemleri açıklanır.\n3B yazıcı kalibrasyon işlemleri açıklanır.\nParça yerleşimi ve konumlandırma işlemleri açıklanır.\n3B yazıcı imalata hazırlama işlemleri yapılarak gösterilir ve öğrencilerin yapması istenir.\n3B yazıcıda parça imalatı yapar.\nHazırlanan veri dosyasını 3B yazıcılara gönderme ve çalıştırma işlemi açıklanır.\nTamamlanan ürünün tabladan çıkartılması ve temizlik işlem adımları açıklanır.\n3B yazıcıda parça imalat işlemleri öğrencilere gösterilir ve öğrencilerin yapması istenir.",
-          "weights": "2,9,1,1,1,4,4,2,1,3,3,3"
+          "weights": "20,90,10,10,20,20,40,20,10,30,65,65"
         },
         {
           "theme": "Erozyon Yöntemleri ile İmalat",
           "hours": "24",
           "E": "2.1. Tel Erozyon ile Üretim – 2.1.1. Tel Erozyon Tezgâhlarının Çalışma Prensibi – 2.1.1.1. Tel Erozyon Tezgâhının Kısımları\n2.1. Tel Erozyon ile Üretim – 2.1.2. Tel Erozyon Tezgâhında Dielektrik Sıvısı Kullanma Amaçları\n2.1. Tel Erozyon ile Üretim – 2.1.3. İş Parçasının Tel Erozyon Tezgâhına Bağlanma Şekilleri\n2.1. Tel Erozyon ile Üretim – 2.1.4. Tel Erozyon Tezgâhının Performansını Etkileyen Faktörler – 2.1.4.1. Tel Erozyon Tezgâhının Avantaj ve Dezavantajları\n2.1. Tel Erozyon ile Üretim – 2.1.4. Tel Erozyon Tezgâhının Performansını Etkileyen Faktörler – 2.1.4.2. Tel Erozyon Tezgâhında İmalat Yöntemi Uygulama Alanları\n2.2. Dalma Erozyon ile Üretim – 2.2.1. Dalma Erozyon Tezgâhlarının Çalışma Prensibi – 2.2.1.1. Dalma Erozyon Tezgâhında Güvenlik Tedbirleri\n2.2. Dalma Erozyon ile Üretim – 2.2.2. Dalma Erozyon Yöntemleri – 2.2.2.1. Oyma Yöntemi\n2.2. Dalma Erozyon ile Üretim – 2.2.2. Dalma Erozyon Yöntemleri – 2.2.2.2. Delik Delme Yöntemi\n2.2. Dalma Erozyon ile Üretim – 2.2.2. Dalma Erozyon Yöntemleri – 2.2.2.3. Kesme Yöntemi\n2.2. Dalma Erozyon ile Üretim – 2.2.2. Dalma Erozyon Yöntemleri – 2.2.2.4. Taşlama Yöntemi\n2.2. Dalma Erozyon ile Üretim – 2.2.3. İş Parçalarının Dalma Erozyon Tezgâhına Bağlanma Şekilleri\n2.2. Dalma Erozyon ile Üretim – 2.2.4. Dalma Erozyon Tezgâhında Dielektrik Sıvısı Kullanmanın Amaçları\n2.2. Dalma Erozyon ile Üretim – 2.2.5. Dalma Erozyon Elektrotlarını (Ecu) Biçimlendirme Yöntemleri – 2.2.5.1. Sıcak Presleme ile Elektrolitik Bakırın (Ecu) Biçimlendirilmesi\n2.2. Dalma Erozyon ile Üretim – 2.2.5. Dalma Erozyon Elektrotlarını (Ecu) Biçimlendirme Yöntemleri – 2.2.5.2. Soğuk Presleme ile Elektrolitik Bakırın (Ecu) Biçimlendirilmesi\n2.2. Dalma Erozyon ile Üretim – 2.2.5. Dalma Erozyon Elektrotlarını (Ecu) Biçimlendirme Yöntemleri – 2.2.5.3. Geleneksel İşleme Metotlarıyla Elektrot İmalatı\n2.2. Dalma Erozyon ile Üretim – 2.2.5. Dalma Erozyon Elektrotlarını (Ecu) Biçimlendirme Yöntemleri – 2.2.5.4. Ekstrüzyon (Püskürtme) veya Çekme Metoduyla Elektrot İmalatı\n2.2. Dalma Erozyon ile Üretim – 2.2.5. Dalma Erozyon Elektrotlarını (Ecu) Biçimlendirme Yöntemleri – 2.2.5.5. Metal Kaplamayla Elektrot İmalatı\n2.2. Dalma Erozyon ile Üretim – 2.2.5. Dalma Erozyon Elektrotlarını (Ecu) Biçimlendirme Yöntemleri – 2.2.5.6. Elektro Kaplama Tekniğiyle Elektrot İmalatı",
           "D": "Tel erozyon tezgâhında imalat yapar.\nTel erozyon tezgâhında imalat yapar.\nTel erozyon tezgâhlarının çalışma mantığı açıklanır.\nTel erozyon tezgâhlarının çalışma mantığı açıklanır.\nTel erozyon tezgâhında dielektrik sıvısı kullanma amaçları açıklar.\nİş parçasının tel erozyon tezgahına bağlanma şekilleri açıklanır.\nİş parçasının tel erozyon tezgahına bağlanma şekilleri açıklanır.\nTel erozyon tezgâhının performansını etkileyen faktörler açıklar.\nTel erozyon tezgâhının performansını etkileyen faktörler açıklar.\nDalma erozyon tezgâhında imalat yapar.\nDalma erozyon tezgâhlarının çalışma mantığı açıklanır.\nDalma erozyon tezgâhlarının çalışma mantığı açıklanır.\nDalma erozyon yöntemlerini sıralanır.\nDalma erozyon yöntemlerini sıralanır.\nİş parçalarının dalma erozyon tezgâhına bağlanma şekilleri açıklanır.\nDalma erozyon tezgâhında dielektrik sıvısı kullanmanın amaçları açıklanır.\nDalma erozyon tezgâhında dielektrik sıvısı kullanmanın amaçları açıklanır.\nDalma erozyon elektrotlarını (Ecu) biçimlendirme yöntemleri açıklanır.",
-          "weights": "2,1,1,1,1,1,1,1,1,1,1,2,2,2,2,2,2,2"
+          "weights": "20,10,10,10,10,10,2,2,2,2,10,10,8,8,8,8,8,8"
         },
         {
           "theme": "Lazer Uygulamaları",
           "hours": "18",
           "E": "3.1. Cnc Lazer ile Kesim – 3.1.1. CNC Lazer Kesim Tezgâhının Çalışma Mantığı\n3.1. Cnc Lazer ile Kesim – 3.1.2. CNC Lazer Tezgâhında Kullanılacak Kesme Uçları\n3.1. Cnc Lazer ile Kesim – 3.1.3. Cnc Lazer Tezgâhında Kesme Parametreleri\n3.1. Cnc Lazer ile Kesim – 3.1.4. Cnc Lazer Tezgâhında Güvenli Çalışma Kuralları\n3.2. Lazer Markalama – 3.2.1. Lazer Markalama Makinesinin Çalışma Mantığı – 3.2.1.1. Lazer Markalama Makinesi Çeşitleri ve Özellikleri\n3.2. Lazer Markalama – 3.2.1. Lazer Markalama Makinesinin Çalışma Mantığı – 3.2.1.2. Lazer Markalamanın Önemi\n3.2. Lazer Markalama – 3.2.1. Lazer Markalama Makinesinin Çalışma Mantığı – 3.2.1.3. Lazer Markalamanın Faydaları\n3.2. Lazer Markalama – 3.2.1. Lazer Markalama Makinesinin Çalışma Mantığı – 3.2.1.4. Lazer Markalamanın Zararları\n3.2. Lazer Markalama – 3.2.2. Lens Tipleri – 3.2.2.1. Düz-Dışbükey (Plano-konveks) Lens\n3.2. Lazer Markalama – 3.2.2. Lens Tipleri – 3.2.2.2. Çift-Dışbükey Lens\n3.2. Lazer Markalama – 3.2.2. Lens Tipleri – 3.2.2.3. İçbükey-Dışbükey Lens\n3.2. Lazer Markalama – 3.2.2. Lens Tipleri – 3.2.2.4. Asferik Lens\n3.2. Lazer Markalama – 3.2.2. Lens Tipleri – 3.2.2.5. Lazer Lens Malzemeleri\n3.2. Lazer Markalama – 3.2.2. Lens Tipleri – 3.2.2.6. Lazerle Hangi Malzemeler Markalanır\n3.2. Lazer Markalama – 3.2.3. Markalanacak Malzemeye Uygun Hız Ve Güç Ayarları – 3.2.3.1. Malzeme Türü\n3.2. Lazer Markalama – 3.2.3. Markalanacak Malzemeye Uygun Hız Ve Güç Ayarları – 3.2.3.2. Markalama Yöntemi\n3.2. Lazer Markalama – 3.2.3. Markalanacak Malzemeye Uygun Hız Ve Güç Ayarları – 3.2.3.3. Lazer Gücü ve Hızı\n3.2. Lazer Markalama – 3.2.3. Markalanacak Malzemeye Uygun Hız Ve Güç Ayarları – 3.2.3.4. Diğer Parametreler / 3.2.3.5. Genel Hesaplama Yaklaşımları",
           "D": "CNC lazer kesim tezgâhında parça imalatı yapar.\nCNC lazer kesim tezgâhında parça imalatı yapar.\nCNC lazer kesim tezgâhının çalışma mantığı açıklanır.\nCNC lazer kesim tezgâhının çalışma mantığı açıklanır.\nCNC lazer tezgâhında kullanılacak kesme uçları açıklanır.\nCNC lazer tezgâhında kullanılacak kesme uçları açıklanır.\nCNC lazer tezgâhında kesme parametreleri açıklanır.\nCNC lazer tezgâhında kesme parametreleri açıklanır.\nCNC lazer tezgâhında güvenli çalışma kuralları açıklanır.\nCNC lazer tezgâhında güvenli çalışma kuralları açıklanır.\nCNC lazer markalama tezgâhında parça imalatı yapar.\nCNC lazer markalama tezgâhında parça imalatı yapar.\nLazer markalama makinesinin çalışma mantığı açıklanır.\nLazer markalama makinesinin çalışma mantığı açıklanır.\nLens tipleri açıklanır.\nLens tipleri açıklanır.\nMarkalanacak malzemeye uygun hız ve güç ayarları açıklanır.\nMarkalanacak malzemeye uygun hız ve güç ayarları açıklanır.",
-          "weights": "1,1,2,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1"
+          "weights": "10,10,20,10,10,5,5,10,2,2,2,2,2,10,5,5,25,25"
         },
         {
           "theme": "Diğer Yöntemler ile İmalat Yapma",
           "hours": "18",
           "E": "4.1. Su Jeti ile Kesim – 4.1.1. Su Jeti İle Kesim Tezgâhının Çalışma Prensibi – 4.1.1.1. Saf Su Jeti İle Kesim Tezgâhının Çalışma Prensibi\n4.1. Su Jeti ile Kesim – 4.1.1. Su Jeti İle Kesim Tezgâhının Çalışma Prensibi – 4.1.1.2. Aşındırıcılı Su Jeti İle Kesim Tezgâhının Çalışma Prensibi\n4.1. Su Jeti ile Kesim – 4.1.1. Su Jeti İle Kesim Tezgâhının Çalışma Prensibi – 4.1.1.3. Su Jeti Makinesinin Kısımları\n4.1. Su Jeti ile Kesim – 4.1.1. Su Jeti İle Kesim Tezgâhının Çalışma Prensibi – 4.1.1.4. Su Jeti İle Kesme İşleminin Avantaj ve Dezavantajları\n4.1. Su Jeti ile Kesim – 4.1.1. Su Jeti İle Kesim Tezgâhının Çalışma Prensibi – 4.1.1.5. Su Jeti ile Kesilebilen Malzemeler\n4.1. Su Jeti ile Kesim – 4.1.1. Su Jeti İle Kesim Tezgâhının Çalışma Prensibi – 4.1.1.6. Su Jeti Tezgâhının Uygulama Alanları / 4.1.2. Kesilecek Geometriyi Konumlandırma\n4.1. Su Jeti ile Kesim – 4.1.3. Kesilecek Malzemeye Ait Verilerin Tezgâha Aktarılması\n4.1. Su Jeti ile Kesim – 4.1.4. Su Jeti Tezgâhında Güvenli Çalışma Kuralları\n4.2. Ultrasonik Yöntemlerle İmalat – 4.2.1. Ultrasonik İşlem Tezgâhının Kısımları ve Çalışma Prensibi – 4.2.1.1. Ultrasonik İşlem Tezgâhının Kısımları\n4.2. Ultrasonik Yöntemlerle İmalat – 4.2.1. Ultrasonik İşlem Tezgâhının Kısımları ve Çalışma Prensibi – 4.2.1.2. Ultrasonik İşlem Tezgâhının Çalışma Prensibi\n4.2. Ultrasonik Yöntemlerle İmalat – 4.2.1. Ultrasonik İşlem Tezgâhının Kısımları ve Çalışma Prensibi – 4.2.1.3. Ultrasonik Yöntemlerle İmalat Çeşitleri\n4.2. Ultrasonik Yöntemlerle İmalat – 4.2.2. Ultrasonik İşlem Tezgâhında Üretimde İşlem Basamakları – 4.2.2.1. Ultrasonik İşleme Uygulama Alanları / 4.2.2.2. Ultrasonik Yöntemlerle İmalatın Avantaj ve Dezavantajları\n4.2. Ultrasonik Yöntemlerle İmalat – 4.2.3. Ultrasonik İşlem Tezgâhında Güvenli Çalışma Kuralları\n4.3. Kimyasal Aşındırma Yöntemleri ile İmalat – 4.3.1. Kimyasal Aşındırmayla Yapılan İmalatta Kullanılan Maddeler ve Kimyasal – 4.3.1.1. Kimyasal Aşındırmayla Yapılan İmalatta Kullanılan Maddeler\n4.3. Kimyasal Aşındırma Yöntemleri ile İmalat – 4.3.1. Kimyasal Aşındırmayla Yapılan İmalatta Kullanılan Maddeler ve Kimyasal – 4.3.1.2. Kimyasal Aşındırma Yöntemi\n4.3. Kimyasal Aşındırma Yöntemleri ile İmalat – 4.3.1. Kimyasal Aşındırmayla Yapılan İmalatta Kullanılan Maddeler ve Kimyasal – 4.3.1.3. Kimyasal Aşındırma Yönteminin Çalışma Prensibi\n4.3. Kimyasal Aşındırma Yöntemleri ile İmalat – 4.3.1. Kimyasal Aşındırmayla Yapılan İmalatta Kullanılan Maddeler ve Kimyasal – 4.3.1.4. Kimyasal Aşındırma Yöntemleri ile İmalatın Avantaj ve Dezavantajları\n4.3. Kimyasal Aşındırma Yöntemleri ile İmalat – 4.3.1. Kimyasal Aşındırmayla Yapılan İmalatta Kullanılan Maddeler ve Kimyasal – 4.3.1.5. Kimyasal Aşındırma Uygulama Alanları / 4.3.2. Kimyasal Aşındırma İşleminde Güvenli Çalışma Kuralları",
           "D": "Su jeti kesim tezgâhında parça imalatı yapar.\nSu jeti kesim tezgâhında parça imalatı yapar.\nSu jeti tezgâhının çalışma prensibi açıklanır.\nKesilecek geometriyi konumlandırma işlemleri açıklanır.\nKesilecek geometriyi konumlandırma işlemleri açıklanır.\nKesilecek malzemeye ait verilerin tezgâha aktarılması işlemi açıklanır.\nSu jeti tezgâhında güvenli çalışma kuralları açıklanır.\nSu jeti tezgâhında güvenli çalışma kuralları açıklanır.\nUltrasonik işlem tezgâhında imalat yapar.\nUltrasonik işlem tezgâhının kısımları ve çalışma prensibi açıklanır.\nUltrasonik işlem tezgâhının kısımları ve çalışma prensibi açıklanır.\nUltrasonik işlem tezgâhında üretimde işlem basamakları açıklanır.\nUltrasonik işlem tezgâhında güvenli çalışma kuralları açıklanır.\nUltrasonik işlem tezgâhında güvenli çalışma kuralları açıklanır.\nKimyasal aşındırma yöntemlerini kullanarak parça imalatı yapar.\nİmalatta kimyasal aşındırmada kullanılan kimyasal maddeler ve kimyasal aşındırma yöntemi açıklanır.\nİmalatta kimyasal aşındırmada kullanılan kimyasal maddeler ve kimyasal aşındırma yöntemi açıklanır.\nKimyasal aşındırma işleminde güvenli çalışma kuralları açıklanır.",
-          "weights": "1,1,1,1,1,3,1,2,2,1,1,1,3,3,1,3,3,3"
+          "weights": "10,10,10,10,10,30,10,20,20,10,10,10,30,5,5,30,5,5"
         }
       ],
       "hash": "fff49ca83d6d84f9d474592cbc45932d49308183fabb7870d9ffee7b55ad25d5",
@@ -4531,7 +4531,7 @@
           "hours": "16",
           "E": "2.1. Hidrolik Yağ Deposu Seçimi ve Kısımları – 2.1.1. Hidrolik Depo Seçimi\n2.1. Hidrolik Yağ Deposu Seçimi ve Kısımları – 2.1.2. Hidrolik Depo Üzerinde Bulunması Gereken Ekipmanlar / 2.2. Hidrolik Pompalar – 2.2.1. Hidrolik Pompalarda Debi ve Hesaplamalar\n2.2. Hidrolik Pompalar – 2.2.2. Hidrolik Pompalarda Verim Hesabı / 2.3. Hidrolik Motorlar – 2.3.1. Hidrolik Motorların Görevleri\n2.3. Hidrolik Motorlar – 2.3.2. Hidrolik Motorların Çeşitleri\n2.3. Hidrolik Motorlar – 2.4.1. Yön Kontrol Valfleri Seçimi ve Çizimi / 2.4.2. Basınç Kontrol Valfleri Seçimi ve Çizimi\n2.3. Hidrolik Motorlar – 2.4.3. Akış Kontrol Valfleri Seçimi ve Çizimi / 2.5.1. Hidrolik Silindirlerin Görevleri ve Çeşitleri\n2.3. Hidrolik Motorlar – 2.5.2. Hidrolik Silindir ile İlgili Hesaplamalar\n2.3. Hidrolik Motorlar – 2.5.3. Hidrolik Silindir Seçimi / 2.6. Hidrolik Boru, Hortum ve Bağlantı Elemanları – 2.6.1. Hidrolik Akış Türleri\n2.6. Hidrolik Boru, Hortum ve Bağlantı Elemanları – 2.6.2. Hidrolik Boru ve Hortum Seçimi / 2.6.3. Hidrolikte Sızdırmazlık Elemanları ve Manometreler\n2.6. Hidrolik Boru, Hortum ve Bağlantı Elemanları – 2.6.4. Hidrolik Bağlantı Elemanları ve Çeşitleri\n2.6. Hidrolik Boru, Hortum ve Bağlantı Elemanları – 2.6.5. Hidrolik Borular ile İlgili Hesaplamalar / 2.7. Hidrolik Devre Çizimleri – 2.7.1. Hidrolik Devre Elemanlarının Simgeleri\n2.7. Hidrolik Devre Çizimleri – 2.7.2. Hidrolik Devreler ve Çizim Kuralları / 2.7.3. Hidrolik Devre Çeşitleri",
           "D": "Kütle, kuvvet ve basınç ile ilgili hesapları yapar.\nHidrolik ile ilgili temel terimleri açıklanır.\nHidroliğin tanımı, endüstrideki yeri ve önemi açıklanır.\nHidrolik sistemlerin üstünlükleri ve olumsuz yönleri açıklanır.\nHidrolikte kullanılan birimleri dönüştürmesi sağlanır.\nHidrostatik ile ilgili hesaplamaları yapar.\nPascal kanunu ile ilgili hesapları yapması sağlanır.\nHidrodinamik ile ilgili hesaplamaları yapar.\nHidrodinamik prensipleri açıklanır.\nBernoulli prensibi ile ilgili hesapları yapması sağlanır.\nSüreklilik denklemi ile ilgili hesapları yapması sağlanır.\nHidrolik sistemlerde uygun hidrolik yağ seçimi yapar.",
-          "weights": "2,12,3,3,4,4,2,2,6,1,8,8"
+          "weights": "20,120,30,30,40,40,20,20,60,10,80,200"
         },
         {
           "theme": "Hidrolik Sistemler",
@@ -4544,7 +4544,7 @@
           "hours": "20",
           "E": "3.1. Pnömatiğin Prensipleri – 3.1.1. Pnömatik Kullanım Alanları / 3.1.2. Pnömatik Sistemlerin Üstünlükleri ve Olumsuz Yönleri\n3.1. Pnömatiğin Prensipleri – 3.1.3. Hidrolik ve Pnömatik Sistemlerin Karşılaştırılması / 3.1.4. Basınç Kavramı\n3.1. Pnömatiğin Prensipleri – 3.1.5. Basınç Hesaplamaları / 3.2. Pnömatik Devre Elemanları – 3.2.1. Basınçlı Havanın Üretilmesi / 3.2. Pnömatik Devre Elemanları – 3.2.2. Havanın Depolanması\n3.2. Pnömatik Devre Elemanları – 3.2.3. Basınçlı Havanın Hazırlanması / 3.2.4. Havanın Dağıtılması (Dağıtım Hattı)\n3.2. Pnömatik Devre Elemanları – 3.2.5. Basınçlı Havanın Şartlandırılması / 3.2.6. Basınçölçer (Manometreler) / 3.2.7. Susturucu\n3.2. Pnömatik Devre Elemanları – 3.2.8. Anahtarlar ve Algılayıcılar / 3.2.9. Hortum ve Bağlantı Elemanları\n3.3. Pnömatik Silindirler – 3.3.1. Pnömatik Silindir Çeşitleri / 3.3.2. Silindirlerde Yastıklama İşlemi\n3.3. Pnömatik Silindirler – 3.3.3. Silindirlerin Kuvvet Hesapları / 3.4. Pnömatik Motorlar – 3.4.1. Pnömatik Motor Çeşitleri / 3.5. Pnömatik Valfler – 3.5.1. Akış Kontrol Valfleri\n3.5. Pnömatik Valfler – 3.5.2. Yön Kontrol Valfleri / 3.6. Pnömatik Devre Çizimleri – 3.6.1. Pnömatik Devre Elemanlarının Sembolleri\n3.6. Pnömatik Devre Çizimleri – 3.6.2. Pnömatik Devreler ve Çizim Kuralları / 3.6.3. Pnömatik Devre Tasarımı / 3.6.4. Pnömatik Devrelerde Sinyal Çakışması\n3.6. Pnömatik Devre Çizimleri – 3.6.5. Hareket Kontrol Diyagramı / 3.7. Hidro-pnömatik Devreler ve Çizimleri – 3.7.1. Hidro-pnömatik Dönüştürücüler\n3.7. Hidro-pnömatik Devreler ve Çizimleri – 3.7.2. Hidro-pnömatik Kriko Tarzı Basınç Yükselticiler / 3.7.3. Hidro-Pnömatik Tandem Basınç Yükselticiler / 3.7.4. Hidro-Pnömatik Devre Çizimleri",
           "D": "Havanın hazırlanmasında kullanılan devre elemanlarının kontrol ve hesaplarını yapar.\nPnömatiğin tanımı ve temel prensipleri açıklanır.\nPnömatik sistemlerin üstün ve olumsuz yönleri sıralanır.\nHidrolik ve pnömatik sistemlerini karşılaştırması sağlanır.\nPnömatik devrelerin ana kısımlarını ve havanın hazırlanması açıklanır.\nBoyle – Mariotte kanunu ile ilgili hesaplamaların yapılması sağlanır.\nHavanın nem miktarını hesaplaması sağlanır.\nPnömatik silindirlerin seçimini ve ilgili hesaplamaları yapar.\nPnömatik silindirlerin görevleri, çeşitleri ve simgesi açıklanır.\nPnömatik silindirlerde kuvvet iletiminin hesaplanması açıklanır.\nPnömatik silindirlerde oluşan kuvvetlerin hesaplaması sağlanır.\nPnömatik motorların seçimini ve ilgili hesaplamaları yapar.",
-          "weights": "1,1,10,3,3,5,5,6,14,16,8,8"
+          "weights": "10,10,100,30,30,50,50,60,140,160,80,70"
         }
       ],
       "hash": "caa4a039f1061769d0302beb833d6aa707c4035ec391fa9dd5ecd88d92dda404",

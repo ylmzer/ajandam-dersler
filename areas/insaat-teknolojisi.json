@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 4,
+  "version": 5,
   "area": "İnşaat Teknolojisi",
   "courses": [
     {
@@ -17,7 +17,7 @@
           "skills": "SDB3.1, SDB3.3",
           "values": "D3.2, D17.2",
           "literacy": "OB1, OB4",
-          "weights": "3,5,4,5,5"
+          "weights": "30,50,40,50,60"
         },
         {
           "theme": "Geometrik Çizimler",
@@ -28,7 +28,7 @@
           "skills": "SDB3.3",
           "values": "D3.1",
           "literacy": "OB4",
-          "weights": "13,13"
+          "weights": "130,200"
         },
         {
           "theme": "Görünüş Çıkarma ve Kesit Görünüşler",
@@ -39,7 +39,7 @@
           "skills": "SDB3.3",
           "values": "D3.1",
           "literacy": "OB4",
-          "weights": "1,2,26,30,1,13,13"
+          "weights": "10,20,200,200,10,130,200"
         },
         {
           "theme": "Ölçülendirme, Yüzey İşlemleri ve Tolerans",
@@ -446,14 +446,14 @@
           "hours": "24",
           "E": "2.1. Düzgün Geometrik Şekillerin Boyut Hesapları – 2.1.1. Geometrik Şekiller\n2.1. Düzgün Geometrik Şekillerin Boyut Hesapları – 2.1.2. Geometrik Şekil Çeşitleri – 2.1.2.1. Üçgen\n2.1. Düzgün Geometrik Şekillerin Boyut Hesapları – 2.1.2. Geometrik Şekil Çeşitleri – 2.1.2.2. Kare\n2.1. Düzgün Geometrik Şekillerin Boyut Hesapları – 2.1.2. Geometrik Şekil Çeşitleri – 2.1.2.3. Dikdörtgen / 2.1.2.4. Paralelkenar\n2.1. Düzgün Geometrik Şekillerin Boyut Hesapları – 2.1.2. Geometrik Şekil Çeşitleri – 2.1.2.5. Yamuk\n2.1. Düzgün Geometrik Şekillerin Boyut Hesapları – 2.1.2. Geometrik Şekil Çeşitleri – 2.1.2.6. Çember\n2.1. Düzgün Geometrik Şekillerin Boyut Hesapları – 2.1.2. Geometrik Şekil Çeşitleri – 2.1.2.7. Daire / 2.1.3. Geometrik Şekillerin Çevre Hesapları – 2.1.3.1. Üçgenin Çevre Hesabı\n2.1. Düzgün Geometrik Şekillerin Boyut Hesapları – 2.1.3. Geometrik Şekillerin Çevre Hesapları – 2.1.3.2. Karenin Çevre Hesabı\n2.1. Düzgün Geometrik Şekillerin Boyut Hesapları – 2.1.3. Geometrik Şekillerin Çevre Hesapları – 2.1.3.3. Dikdörtgenin Çevre Hesabı\n2.1. Düzgün Geometrik Şekillerin Boyut Hesapları – 2.1.3. Geometrik Şekillerin Çevre Hesapları – 2.1.3.4. Paralelkenarın Çevre Hesabı\n2.1. Düzgün Geometrik Şekillerin Boyut Hesapları – 2.1.3. Geometrik Şekillerin Çevre Hesapları – 2.1.3.5. Yamuğun Çevre Hesabı / 2.1.3.6. Çemberin Çevre Hesabı\n2.1. Düzgün Geometrik Şekillerin Boyut Hesapları – 2.1.4. Geometrik Şekillerin Alan Hesabı – 2.1.4.1. Üçgenin Alan Hesabı\n2.1. Düzgün Geometrik Şekillerin Boyut Hesapları – 2.1.4. Geometrik Şekillerin Alan Hesabı – 2.1.4.2. Karenin Alan Hesabı\n2.1. Düzgün Geometrik Şekillerin Boyut Hesapları – 2.1.4. Geometrik Şekillerin Alan Hesabı – 2.1.4.3. Dikdörtgenin Alan Hesabı / 2.1.4.4. Paralelkenarın Alan Hesabı\n2.1. Düzgün Geometrik Şekillerin Boyut Hesapları – 2.1.4. Geometrik Şekillerin Alan Hesabı – 2.1.4.5. Yamuğun Alan Hesabı\n2.1. Düzgün Geometrik Şekillerin Boyut Hesapları – 2.1.4. Geometrik Şekillerin Alan Hesabı – 2.1.4.6. Dairenin Alan Hesabı\n2.2. Düzgün Olmayan Geometrik Şekillerin Boyut Hesapları – 2.2.1. Düzgün Olmayan Geometrik Şekiller\n2.2. Düzgün Olmayan Geometrik Şekillerin Boyut Hesapları – 2.2.2. Geometrik Olmayan Şekillerin Çevre Hesapları / 2.2.3. Geometrik Olmayan Şekillerin Alan Hesapları\n2.3. Cisimlerin Boyut Hesapları – 2.3.1. Hacim Hesapları – 2.3.1.1. Küpün Hacmi\n2.3. Cisimlerin Boyut Hesapları – 2.3.1. Hacim Hesapları – 2.3.1.2. Prizmanın Hacmi\n2.3. Cisimlerin Boyut Hesapları – 2.3.1. Hacim Hesapları – 2.3.1.3. Silindirin Hacmi / 2.3.1.4. Piramidin Hacmi\n2.3. Cisimlerin Boyut Hesapları – 2.3.1. Hacim Hesapları – 2.3.1.5. Koninin Hacmi\n2.3. Cisimlerin Boyut Hesapları – 2.3.1. Hacim Hesapları – 2.3.1.6. Kürenin Hacmi\n2.3. Cisimlerin Boyut Hesapları – 2.3.2. Hacim Hesabı Uygulamaları / 2.3.3. Birleşik Geometrik Cisimlerin Hacim Hesapları",
           "D": "Matematiksel işlem kurallarına uygun olarak düzgün geometrik şekillerin boyut hesaplarını yapar.\nMatematiksel işlem kurallarına uygun olarak düzgün geometrik şekillerin boyut hesaplarını yapar.\nMatematiksel işlem kurallarına uygun olarak düzgün geometrik şekillerin boyut hesaplarını yapar.\nMatematiksel işlem kurallarına uygun olarak düzgün geometrik şekillerin boyut hesaplarını yapar.\nMatematiksel işlem kurallarına uygun olarak düzgün geometrik şekillerin boyut hesaplarını yapar.\nMatematiksel işlem kurallarına uygun olarak düzgün geometrik şekillerin boyut hesaplarını yapar.\nMatematiksel işlem kurallarına uygun olarak düzgün geometrik şekillerin boyut hesaplarını yapar.\nMatematiksel işlem kurallarına uygun olarak düzgün olmayan geometrik şekillerin boyut hesaplarını yapar.\nMatematiksel işlem kurallarına uygun olarak düzgün olmayan geometrik şekillerin boyut hesaplarını yapar.\nMatematiksel işlem kurallarına uygun olarak düzgün olmayan geometrik şekillerin boyut hesaplarını yapar.\nMatematiksel işlem kurallarına uygun olarak düzgün olmayan geometrik şekillerin boyut hesaplarını yapar.\nMatematiksel işlem kurallarına uygun olarak düzgün olmayan geometrik şekillerin boyut hesaplarını yapar.\nMatematiksel işlem kurallarına uygun olarak düzgün olmayan geometrik şekillerin boyut hesaplarını yapar.\nMatematiksel işlem kurallarına uygun olarak düzgün olmayan geometrik şekillerin boyut hesaplarını yapar.\nMatematiksel işlem kurallarına uygun olarak cisimlerin boyut hesaplarını yapar.\nMatematiksel işlem kurallarına uygun olarak cisimlerin boyut hesaplarını yapar.\nMatematiksel işlem kurallarına uygun olarak cisimlerin boyut hesaplarını yapar.\nMatematiksel işlem kurallarına uygun olarak cisimlerin boyut hesaplarını yapar.\nMatematiksel işlem kurallarına uygun olarak cisimlerin boyut hesaplarını yapar.\nMatematiksel işlem kurallarına uygun olarak cisimlerin boyut hesaplarını yapar.\nMatematiksel işlem kurallarına uygun olarak cisimlerin boyut hesaplarını yapar.\nMatematiksel işlem kurallarına uygun olarak cisimlerin boyut hesaplarını yapar.\nMatematiksel işlem kurallarına uygun olarak cisimlerin boyut hesaplarını yapar.\nMatematiksel işlem kurallarına uygun olarak cisimlerin boyut hesaplarını yapar.",
-          "weights": "2,1,1,1,1,1,2,2,1,1,1,1,1,2,2,4,4,5,1,1,1,1,1,1"
+          "weights": "5,5,3,3,3,10,10,5,5,5,5,10,10,10,20,20,25,25,10,5,5,10,5,5"
         },
         {
           "theme": "Yapılarda Boyut Hesapları",
           "hours": "24",
           "E": "3.1. Yapı Elemanları Kesit ve Yüzey Alan Hesapları – 3.1.1. Temeller\n3.1. Yapı Elemanları Kesit ve Yüzey Alan Hesapları – 3.1.2. Kolonlar\n3.1. Yapı Elemanları Kesit ve Yüzey Alan Hesapları – 3.1.3. Kirişler\n3.1. Yapı Elemanları Kesit ve Yüzey Alan Hesapları – 3.1.4. Döşemeler\n3.1. Yapı Elemanları Kesit ve Yüzey Alan Hesapları – 3.1.5. Duvarlar\n3.2. Yapı Elemanları Hacim Hesapları – 3.2.1. Yapı Elemanlarında Hacim Hesaplamaları Yapmanın Önemi\n3.2. Yapı Elemanları Hacim Hesapları – 3.2.2. Yapı Elemanlarında Hacim Hesabı Yapmak İçin İşlem Basamakları\n3.2. Yapı Elemanları Hacim Hesapları – 3.2.3. Temellerde Hacim Hesapları\n3.2. Yapı Elemanları Hacim Hesapları – 3.2.4. Kolonlarda Hacim Hesaplamaları\n3.2. Yapı Elemanları Hacim Hesapları – 3.2.5. Kirişlerde Hacim Hesapları\n3.2. Yapı Elemanları Hacim Hesapları – 3.2.6. Döşemelerde Hacim Hesapları",
           "D": "Matematiksel işlem kurallarına uygun olarak yapı elemanları kesit ve yüzey alanı hesaplarını yapar.\nMatematiksel işlem kurallarına uygun olarak yapı elemanları kesit ve yüzey alanı hesaplarını yapar.\nMatematiksel işlem kurallarına uygun olarak yapı elemanları kesit ve yüzey alanı hesaplarını yapar.\nMatematiksel işlem kurallarına uygun olarak yapı elemanları kesit ve yüzey alanı hesaplarını yapar.\nMatematiksel işlem kurallarına uygun olarak yapı elemanları kesit ve yüzey alanı hesaplarını yapar.\nMatematiksel işlem kurallarına uygun olarak yapı elemanları kesit ve yüzey alanı hesaplarını yapar.\nMatematiksel işlem kurallarına uygun olarak yapı elemanları kesit ve yüzey alanı hesaplarını yapar.\nMatematiksel işlem kurallarına uygun olarak yapı elamanlarının hacim hesaplarını yapar.\nMatematiksel işlem kurallarına uygun olarak yapı elamanlarının hacim hesaplarını yapar.\nMatematiksel işlem kurallarına uygun olarak yapı elamanlarının hacim hesaplarını yapar.\nMatematiksel işlem kurallarına uygun olarak yapı elamanlarının hacim hesaplarını yapar.",
-          "weights": "14,5,9,9,8,8,1,7,3,3,3"
+          "weights": "140,50,90,90,80,5,5,70,30,30,10"
         }
       ],
       "hash": "9ac6a89c271cda89edade0ff51eb9112e9cdfe15fcac68d8d2f51e6814e00200",
@@ -544,28 +544,28 @@
           "hours": "28",
           "E": "1.1. Yapı Taban ve Kat Alanı Hesapları – 1.1.1. Arsa ve Yapı Alan Hesapları\n1.1. Yapı Taban ve Kat Alanı Hesapları – 1.1.2. Yapı Arsa Taslak Kroki Çizimleri\n1.2. Ergonomik Mekân Alanları Tasarımı – 1.2.1. Konut Mahal Listesi\n1.2. Ergonomik Mekân Alanları Tasarımı – 1.2.2. Mekân Alanları Ergonomik Boyutları\n1.2. Ergonomik Mekân Alanları Tasarımı – 1.2.3. Mahal Krokileri\n1.3. Yapı Mahal Tasarımı – 1.3.1. Konut Krokisi ve Tasarımı\n1.3. Yapı Mahal Tasarımı – 1.3.2. Konut Mahalleri\n1.3. Yapı Mahal Tasarımı – 1.3.3. Konut Mahal Tasarımları\n1.4. Yapı Mahal Tefrişleri – 1.4.1. Tefriş Elemanları\n1.4. Yapı Mahal Tefrişleri – 1.4.2. Tefriş Elemanlarının Listelenmesi\n1.4. Yapı Mahal Tefrişleri – 1.4.3. Islak Hacim Tefrişleri\n1.4. Yapı Mahal Tefrişleri – 1.4.4. Yaşam Alanı Tefrişleri / 1.4.5. Yatma Alanı Tefrişleri",
           "D": "Matematik ve taslak çizim kurallarına uygun olarak yapı taban ve kat alanı hesaplamalarını yaparak krokilerini çizer.\nMatematik ve taslak çizim kurallarına uygun olarak yapı taban ve kat alanı hesaplamalarını yaparak krokilerini çizer.\nMatematik ve taslak çizim kurallarına uygun olarak yapı taban ve kat alanı hesaplamalarını yaparak krokilerini çizer.\nMatematik ve taslak çizim kurallarına uygun olarak yapı taban ve kat alanı hesaplamalarını yaparak krokilerini çizer.\nMatematik ve taslak çizim kurallarına uygun olarak yapı taban ve kat alanı hesaplamalarını yaparak krokilerini çizer.\nMatematik ve taslak çizim kurallarına uygun olarak yapı taban ve kat alanı hesaplamalarını yaparak krokilerini çizer.\nMatematik ve taslak çizim kurallarına uygun olarak yapı taban ve kat alanı hesaplamalarını yaparak krokilerini çizer.\nMatematik ve taslak çizim kurallarına uygun olarak yapı taban ve kat alanı hesaplamalarını yaparak krokilerini çizer.\nMatematik ve taslak çizim kurallarına uygun olarak yapı taban ve kat alanı hesaplamalarını yaparak krokilerini çizer.\nMatematik ve taslak çizim kurallarına uygun olarak yapı taban ve kat alanı hesaplamalarını yaparak krokilerini çizer.\nMatematik ve taslak çizim kurallarına uygun olarak yapı taban ve kat alanı hesaplamalarını yaparak krokilerini çizer.\nMatematik ve taslak çizim kurallarına uygun olarak yapı taban ve kat alanı hesaplamalarını yaparak krokilerini çizer.",
-          "weights": "6,9,9,2,5,9,1,12,5,5,5,5"
+          "weights": "60,90,10,10,50,90,10,120,50,25,25,120"
         },
         {
           "theme": "Merdiven Dengelendirme ve Hesapları",
           "hours": "20",
           "E": "2.1. Merdiven Çeşitleri ve Merdiven Elemanları Özellikleri – 2.1.1. Merdiven Çeşitleri\n2.1. Merdiven Çeşitleri ve Merdiven Elemanları Özellikleri – 2.1.2. Merdiveni Oluşturan Elemanlar ve Özellikleri\n2.1. Merdiven Çeşitleri ve Merdiven Elemanları Özellikleri – 2.1.3. Merdiven Hesaplarında Kullanılan Tanımlar\n2.2. Tek Kollu Merdiven Dengelendirme ve Hesapları – 2.2.1. Tek Kollu Merdiven Dengelendirme Kuralları / 2.2.2. Tek Kollu Merdiven Hesapları\n2.2. Tek Kollu Merdiven Dengelendirme ve Hesapları – 2.2.3. Tek Kollu Merdiven Taslak Dengelendirme Çizimi\n2.3. İki Kollu Sahanlıklı Merdiven Dengelendirme ve Hesapları – 2.3.1. İki Kollu Sahanlıklı Merdiven Dengelendirme Kuralları\n2.3. İki Kollu Sahanlıklı Merdiven Dengelendirme ve Hesapları – 2.3.2. İki Kollu Sahanlıklı Merdiven Hesapları\n2.3. İki Kollu Sahanlıklı Merdiven Dengelendirme ve Hesapları – 2.3.3. İki Kollu Sahanlıklı Merdiven Taslak Dengelendirme Çizimi / 2.4. Çeyrek Döner Merdiven Dengelendirme ve Hesapları – 2.4.1. Çeyrek Döner Merdiven Dengelendirme Kuralları\n2.4. Çeyrek Döner Merdiven Dengelendirme ve Hesapları – 2.4.2. Çeyrek Döner Merdiven Hesapları\n2.4. Çeyrek Döner Merdiven Dengelendirme ve Hesapları – 2.4.3. Çeyrek Döner Merdiven Taslak Dengelendirme Çizimi\n2.5. Yarım Döner Merdiven Dengelendirme ve Hesapları – 2.5.1. Yarım Döner Merdiven Dengelendirme Kuralları\n2.5. Yarım Döner Merdiven Dengelendirme ve Hesapları – 2.5.2. Yarım Döner Merdiven Hesapları / 2.5.3. Yarım Döner Merdiven Taslak Dengelendirme Çizimi",
           "D": "Matematik, teknik resim, taslak çizim kurallarına uygun olarak tek kollu merdiven dengelendirme ve hesaplarını yapar.\nMatematik, teknik resim, taslak çizim kurallarına uygun olarak tek kollu merdiven dengelendirme ve hesaplarını yapar.\nMatematik, teknik resim, taslak çizim kurallarına uygun olarak tek kollu merdiven dengelendirme ve hesaplarını yapar.\nMatematik, teknik resim, taslak çizim kurallarına uygun olarak tek kollu merdiven dengelendirme ve hesaplarını yapar.\nMatematik, teknik resim, taslak çizim kurallarına uygun olarak tek kollu merdiven dengelendirme ve hesaplarını yapar.\nMatematik, teknik resim, taslak çizim kurallarına uygun olarak tek kollu merdiven dengelendirme ve hesaplarını yapar.\nMatematik ve teknik resim taslak çizim kurallarına uygun olarak iki kollu sahanlıklı\nMatematik ve teknik resim taslak çizim kurallarına uygun olarak iki kollu sahanlıklı\nMatematik ve teknik resim taslak çizim kurallarına uygun olarak iki kollu sahanlıklı\nMatematik ve teknik resim taslak çizim kurallarına uygun olarak iki kollu sahanlıklı\nMatematik ve teknik resim taslak çizim kurallarına uygun olarak iki kollu sahanlıklı\nMatematik ve teknik resim taslak çizim kurallarına uygun olarak iki kollu sahanlıklı",
-          "weights": "2,1,1,3,7,7,2,9,2,10,1,1"
+          "weights": "20,10,10,30,70,10,10,90,20,100,10,180"
         },
         {
           "theme": "Çatı Tanzimi",
           "hours": "14",
           "E": "3.1. Beşik Çatı – 3.1.1. Beşik Çatı Tanzimi\n3.1. Beşik Çatı – 3.1.2. Beşik Çatı Görünüş Çizimi\n3.2. Kırma Çatı – 3.2.1. Kırma Çatı Tanzimi\n3.2. Kırma Çatı – 3.2.2. Kırma Çatı Görünüş Çizimi\n3.3. Karışık Kırma (Mürekkep) Çatı – 3.3.1. Karışık Kırma (Mürekkep) Çatı Tanzimi\n3.3. Karışık Kırma (Mürekkep) Çatı – 3.3.2. Karışık Kırma (Mürekkep) Çatı Görünüş Çizimi\n3.3. Karışık Kırma (Mürekkep) Çatı – 3.3.3. Bitişik Nizam Yapılarda Karışık Kırma (Mürekkep) Çatı Tanzimi",
           "D": "Çatı tanzim kurallarına uygun olarak beşik çatı tanzimi yapar.\nÇatı tanzim kurallarına uygun olarak beşik çatı tanzimi yapar.\nÇatı tanzim kurallarına uygun olarak beşik çatı tanzimi yapar.\nÇatı tanzim kurallarına uygun olarak beşik çatı tanzimi yapar.\nÇatı tanzim kurallarına uygun olarak kırma çatı tanzimi yapar.\nÇatı tanzim kurallarına uygun olarak kırma çatı tanzimi yapar.\nÇatı tanzim kurallarına uygun olarak kırma çatı tanzimi yapar.",
-          "weights": "1,6,1,6,4,8,8"
+          "weights": "10,60,10,60,40,80,120"
         },
         {
           "theme": "Kapı ve Pencere Doğrama Taslak Detayları",
           "hours": "10",
           "E": "4.1. Kapı Doğramaları – 4.1.1. Kapıyı Oluşturan Kısımlar\n4.1. Kapı Doğramaları – 4.1.2. Kapılarda Boyutlandırma Kuralları\n4.1. Kapı Doğramaları – 4.1.3. Kapı Çeşitleri\n4.1. Kapı Doğramaları – 4.1.4. Kapı Plan ve Detay Çizimleri\n4.2. Pencere Doğramaları – 4.2.1. Pencereleri Oluşturan Elemanlar / 4.2.2. Pencere Boyutlandırma Kuralları\n4.2. Pencere Doğramaları – 4.2.3. Pencere Çeşitleri\n4.2. Pencere Doğramaları – 4.2.4. Pencere Camları\n4.2. Pencere Doğramaları – 4.2.5. Pencere Plan ve Detay Çizimleri\n4.3. Panjur ve Kepenk Doğrama – 4.3.1. Panjur Sistemleri\n4.3. Panjur ve Kepenk Doğrama – 4.3.2. Kepenk Sistemleri / 4.3.3. Panjur ve Kepenk Çizimleri",
           "D": "Taslak çizim kurallarına uygun olarak kapı ve doğrama detaylarını hazırlar.\nTaslak çizim kurallarına uygun olarak kapı ve doğrama detaylarını hazırlar.\nTaslak çizim kurallarına uygun olarak kapı ve doğrama detaylarını hazırlar.\nTaslak çizim kurallarına uygun olarak kapı ve doğrama detaylarını hazırlar.\nTaslak çizim kurallarına uygun olarak pencere ve doğrama detaylarını hazırlar.\nTaslak çizim kurallarına uygun olarak pencere ve doğrama detaylarını hazırlar.\nTaslak çizim kurallarına uygun olarak pencere ve doğrama detaylarını hazırlar.\nTaslak çizim kurallarına uygun olarak panjur ve kepenk doğrama detaylarını hazırlar.\nTaslak çizim kurallarına uygun olarak panjur ve kepenk doğrama detaylarını hazırlar.\nTaslak çizim kurallarına uygun olarak panjur ve kepenk doğrama detaylarını hazırlar.",
-          "weights": "2,2,4,11,5,4,1,17,1,1"
+          "weights": "10,10,40,110,50,40,10,170,10,10"
         }
       ],
       "hash": "c51d6081930264ef3316afc049060c4feb4df87ddacd8624b70dc6a5c98ad3f1",
@@ -593,7 +593,7 @@
           "hours": "10",
           "E": "2.1. Temel Aplikasyon Planı Taslak Çizimleri – 2.1.1. Temel Aplikasyonu (İp İskelesi) Yapım Kuralları / 2.1.2. İp İskelesi Malzemeleri\n2.1. Temel Aplikasyon Planı Taslak Çizimleri – 2.1.3. İp İskelesi Yapma Araçları / 2.1.4. İp İskelesinde Aksları Zemine İşaretleme Kuralları / 2.1.5. Aksların Zemine İşaretlenmesi\n2.2. Temel Aplikasyonu Taslak Krokisi Oluşturulması – 2.2.1. İp İskelesi Kurulumu ve Taslak Krokileri / 2.3. Uygulama: Temel Aplikasyonu Taslak Kroki Çizimleri Oluşturma – 2.3.1. Yığma Bina Temeli Aplikasyon Taslak Krokisi Oluşturma İşlem Basamakları\n2.3. Uygulama: Temel Aplikasyonu Taslak Kroki Çizimleri Oluşturma – 2.4.1. Betonarme Bina Tekil Temel Aplikasyon Taslak Krokisi Oluşturma İşlem Basamakları\n2.5. Tahkimat Taslak Çizimleri – 2.5.2. Tahkimat\n2.5. Tahkimat Taslak Çizimleri – 2.5.3. Malzeme Türüne Göre İksaların Taslak Çizim Krokilerini Oluşturma – 2.5.3.3. Geniş Yapı Çukurlarında İksa / 2.6. Fore Kazık Taslak Çizimleri – 2.6.1. Fore Kazık Yapım Aşamaları\n2.6. Fore Kazık Taslak Çizimleri – 2.6.3. Malzeme Türüne ve Yapım Yöntemine Göre Kazıklar\n2.7. Malzeme Türüne Göre Palplanş Taslak Çizimleri – 2.7.3. Betonarme Palplanşlar ve Taslak Kesit Çizimleri / 2.7.4. Palplanşların Kullanım Alanları\n2.8. Malzeme Türüne Göre Batardolar ve Taslak Kesit Çizimleri – 2.8.1. Ahşap Batardolar ve Kesit Krokisi Çizimi / 2.8.2. Toprak Batardolar ve Kesit Krokisi Çizimi / 2.8.3. Çelik Batardolar ve Kesit Krokisi Çizimi\n2.8. Malzeme Türüne Göre Batardolar ve Taslak Kesit Çizimleri – 2.8.4. Beton Batardolar ve Kroki Çizimi",
           "D": "Taslak kroki oluşturma esaslarına uygun olarak temel aplikasyon planı taslak çizimleri projelendirir.\nTaslak kroki oluşturma esaslarına uygun olarak temel aplikasyon planı taslak çizimleri projelendirir.\nTaslak kroki oluşturma esaslarına uygun olarak temel aplikasyon planı taslak çizimleri projelendirir.\nTaslak kroki oluşturma esaslarına uygun olarak temel aplikasyon planı taslak çizimleri projelendirir.\nTaslak kroki oluşturma esaslarına uygun olarak temel aplikasyon planı taslak çizimleri projelendirir.\nTaslak kroki oluşturma esaslarına uygun olarak tahkimat taslak çizimleri projelendirir.\nTaslak kroki oluşturma esaslarına uygun olarak tahkimat taslak çizimleri projelendirir.\nTaslak kroki oluşturma esaslarına uygun olarak tahkimat taslak çizimleri projelendirir.\nTaslak kroki oluşturma esaslarına uygun olarak tahkimat taslak çizimleri projelendirir.\nTaslak kroki oluşturma esaslarına uygun olarak tahkimat taslak çizimleri projelendirir.",
-          "weights": "1,4,7,3,4,4,4,1,1,1"
+          "weights": "10,40,70,30,40,40,40,10,10,60"
         },
         {
           "theme": "Demir Donatı Açılımları ve Hesapları",
@@ -606,28 +606,28 @@
           "hours": "8",
           "E": "4.1. Çimento, Agrega, Karışım Suyu ve Beton Katkıları Karışım Oranları – 4.1.1. Çimento Karışım Oranları\n4.1. Çimento, Agrega, Karışım Suyu ve Beton Katkıları Karışım Oranları – 4.1.2. Betonda Çimento Karışım Oranı Hesaplama İlkeleri – 4.1.2.1. Betonda Çimento Karışım Oranı Hesaplama\n4.3. Beton Karışım Suyu Karışım Oranları – 4.3.1. Betonda Karışım Suyu Karışım Oranı Hesaplama İlkeleri / 4.5. Uygulama: Beton Karışım Oranı Hesapları – 4.5.1. Beton Karışım Oranı Hesapları Uygulaması İşlem Basamakları\n4.6. Beton Karışımı, Yerleştirilmesi, Kür Edilmesi, Korunması ve Anormal Hava – 4.6.1. Beton Karışımı / 4.6.2. Beton Karışımı Teknikleri – 4.6.2.1. El ile Beton Harcı Hazırlama\n4.6. Beton Karışımı, Yerleştirilmesi, Kür Edilmesi, Korunması ve Anormal Hava – 4.6.2. Beton Karışımı Teknikleri – 4.6.2.2. Betoniyer ile Beton Harcı Hazırlama\n4.6. Beton Karışımı, Yerleştirilmesi, Kür Edilmesi, Korunması ve Anormal Hava – 4.6.2. Beton Karışımı Teknikleri – 4.6.2.3. Hazır Beton Tesislerinde Beton Harcı Hazırlama / 4.6.3. Beton Taşıma\n4.6. Beton Karışımı, Yerleştirilmesi, Kür Edilmesi, Korunması ve Anormal Hava – 4.6.4. Beton Yerleştirme ve Sıkıştırma / 4.6.5. Beton Bakım ve Kür Aşaması\n4.6. Beton Karışımı, Yerleştirilmesi, Kür Edilmesi, Korunması ve Anormal Hava – 4.6.6. Sıcak Havada Beton Dökümü / 4.6.7. Soğuk Havada Beton Dökümü",
           "D": "Matematiksel işlemlere uygun olarak çimento miktarını hesaplar.\nMatematiksel işlemlere uygun olarak çimento miktarını hesaplar.\nMatematiksel işlemlere uygun olarak agrega miktarını hesaplar.\nMatematiksel işlemlere uygun olarak agrega miktarını hesaplar.\nMatematiksel işlemlere uygun olarak karışım suyu miktarını hesaplar.\nMatematiksel işlemlere uygun olarak karışım suyu miktarını hesaplar.\nMatematiksel işlemlere uygun olarak katkı madde miktarını hesaplar.\nMatematiksel işlemlere uygun olarak katkı madde miktarını hesaplar.",
-          "weights": "3,4,7,1,1,1,1,1"
+          "weights": "30,40,70,10,5,5,10,10"
         },
         {
           "theme": "Sıva Karışım Hesapları",
           "hours": "4",
           "E": "5.1. İnce ve Kaba Sıva Karışım Oranları – 5.1.1. İnce ve Kaba Sıva Karışım Oranları ve Miktar Hesaplama İlkeleri\n5.2. Uygulama: İnce ve Kaba Sıva Karışım Oranı Hesapları – 5.2.1. İnce ve Kaba Sıva Karışım Oranı Hesapları İşlem Basamakları",
           "D": "Matematiksel işlemlere uygun olarak ince sıva karışım oranlarını tespit eder.\nMatematiksel işlemlere uygun olarak kaba sıva karışım oranlarını tespit eder.",
-          "weights": "1,1"
+          "weights": "10,60"
         },
         {
           "theme": "Boya Karışım Hesapları",
           "hours": "6",
           "E": "6.1. Su Bazlı Boya Karışım Oranları – 6.1.1. Su Bazlı Boya Çeşitleri\n6.1. Su Bazlı Boya Karışım Oranları – 6.1.2. Su Bazlı Boyaların Özellikleri / 6.1.3. Su Bazlı Boyaların Hazırlığı\n6.1. Su Bazlı Boya Karışım Oranları – 6.1.4. Su Bazlı Boya Karışım Oranları Hesaplama İlkeleri\n6.2. Uygulama: Su Bazlı Boya Karışım Oranı Hesapları – 6.2.1. Su Bazlı Boya Karışım Oranı Hesapları İşlem Basamakları / 6.4. Solvent Bazlı Boya Karışım Oranları – 6.4.1. Solvent Bazlı Boya Karışım Hesaplama İlkeleri\n6.5. Uygulama: Solvent Bazlı Boya Karışım Oranı Hesapları – 6.5.1. Solvent Bazlı Boya Karışım Oranı Hesapları İşlem Basamakları\n6.7. Vernik ve Parlatıcı Karışım Oranları – 6.7.1. Vernik ve Parlatıcı Karışım Oranları Hesaplama İlkeleri / 6.8. Uygulama: Vernik ve Parlatıcı Karışım Oranı Hesapları – 6.8.1. Vernik ve Parlatıcı Karışım Oranı Hesapları İşlem Basamakları",
           "D": "Matematiksel işlemlere uygun olarak su bazlı boya karışım oranlarını hesaplar.\nMatematiksel işlemlere uygun olarak su bazlı boya karışım oranlarını hesaplar.\nMatematiksel işlemlere uygun olarak solvent bazlı boya karışım oranlarını hesaplar.\nMatematiksel işlemlere uygun olarak solvent bazlı boya karışım oranlarını hesaplar.\nMatematiksel işlemlere uygun olarak vernik ve parlatıcı karışım oranlarını hesaplar.\nMatematiksel işlemlere uygun olarak vernik ve parlatıcı karışım oranlarını hesaplar.",
-          "weights": "1,1,2,8,6,6"
+          "weights": "10,10,20,80,60,60"
         },
         {
           "theme": "Yalıtım Malzeme Miktarları",
           "hours": "10",
           "E": "7.1. Su Yalıtım Malzeme Miktar ve Türleri Tespiti – 7.1.1. Sürme Tip Su Yalıtım Malzemeleri\n7.1. Su Yalıtım Malzeme Miktar ve Türleri Tespiti – 7.1.2. Serme Tip Su Yalıtım Malzemeleri\n7.2. Uygulama: Sürme Esaslı Su Yalıtım Malzemesi Miktarı Hesaplama – 7.2.1. Sürme Esaslı Su Yalıtım Malzemesi Miktarı Hesaplama İşlem Basamakları\n7.4. Uygulama: Serme Esaslı Su Yalıtım Malzemesi Miktarı Hesaplama – 7.4.1. Serme Esaslı Su Yalıtım Malzemesi Miktarı Hesaplama İşlem Basamakları\n7.5. Isı, Ses, Yangın ve Tesisat Yalıtım Malzeme Miktar ve Türleri Tespiti – 7.5.1. Isı Yalıtım Malzemeleri Miktar ve Türleri Tespiti – 7.5.1.1. Isı Yalıtım Malzemeleri\n7.5. Isı, Ses, Yangın ve Tesisat Yalıtım Malzeme Miktar ve Türleri Tespiti – 7.5.2. Ses Yalıtım Malzemeleri Miktar ve Türleri Tespiti – 7.5.2.1. Ses Yalıtım Malzemeleri\n7.5. Isı, Ses, Yangın ve Tesisat Yalıtım Malzeme Miktar ve Türleri Tespiti – 7.5.3. Yangın ve Tesisat Yalıtım Malzemeleri Miktar ve Türleri Tespiti – 7.5.3.1. Yangın Yalıtımı Malzemeleri\n7.5. Isı, Ses, Yangın ve Tesisat Yalıtım Malzeme Miktar ve Türleri Tespiti – 7.5.3. Yangın ve Tesisat Yalıtım Malzemeleri Miktar ve Türleri Tespiti – 7.5.3.2. Tesisat Yalıtımı\n7.5. Isı, Ses, Yangın ve Tesisat Yalıtım Malzeme Miktar ve Türleri Tespiti – 7.5.3. Yangın ve Tesisat Yalıtım Malzemeleri Miktar ve Türleri Tespiti – 7.5.3.3. Tesisat Yalıtımında Kullanılan Malzemeler\n7.6. Uygulama: Isı, Ses ve Yangın Yalıtım Malzemesi Miktarı Hesaplama – 7.6.1. Isı, Ses ve Yangın Yalıtım Malzemesi Miktarı Hesaplama İşlem Basamakları",
           "D": "Matematiksel işlemlere uygun olarak su yalıtım malzeme miktar ve türlerini tespit eder.\nMatematiksel işlemlere uygun olarak su yalıtım malzeme miktar ve türlerini tespit eder.\nMatematiksel işlemlere uygun olarak su yalıtım malzeme miktar ve türlerini tespit eder.\nMatematiksel işlemlere uygun olarak ısı yalıtım malzeme miktar ve türlerini tespit eder.\nMatematiksel işlemlere uygun olarak ısı yalıtım malzeme miktar ve türlerini tespit eder.\nMatematiksel işlemlere uygun olarak ses yalıtım malzeme miktar ve türlerini tespit eder.\nMatematiksel işlemlere uygun olarak ses yalıtım malzeme miktar ve türlerini tespit eder.\nMatematiksel işlemlere uygun olarak ses yalıtım malzeme miktar ve türlerini tespit eder.\nMatematiksel işlemlere uygun olarak yangın ve tesisat yalıtım malzeme miktar ve türlerini tespit eder.\nMatematiksel işlemlere uygun olarak yangın ve tesisat yalıtım malzeme miktar ve türlerini tespit eder.",
-          "weights": "4,2,3,4,4,2,2,1,2,2"
+          "weights": "40,20,30,40,40,20,5,5,20,10"
         }
       ],
       "hash": "c4a5864d3c39006ab4c7fd4a56537acfe196e8ddf6f6c22c03ec7b3919e45f33",
@@ -649,63 +649,63 @@
           "hours": "20",
           "E": "1.1. Yüzey Kaplama Atölyesinde İş Sağlığı ve Güvenliği Tedbirleri – 1.1.1. Yüzey Kaplama Atölyesinde Oluşabilecek Tehlikeler ve Bu Tehlikelere Karşı Alınabilecek Tedbirler\n1.1. Yüzey Kaplama Atölyesinde İş Sağlığı ve Güvenliği Tedbirleri – 1.1.2. Yüzey Kaplama Atölyesi Makine, Araç Gereç ve Çalışma Alanlarında İş Sağlığı ve Güvenliği Tedbirleri\n1.2. Uygulama: Yüzey Kaplama Atölyesinde İş Sağlığı ve Güvenliği Tedbirleri – 1.2.1. Elektrikli Makinelerle Çalışırken Uyulması Gereken Kurallar ve İşlem Basamakları\n1.3. Mimari Proje Detayları – 1.3.1. Kat Planları\n1.3. Mimari Proje Detayları – 1.3.2. Uygulama Projesinde Normal Kat Planları İçin Belirtilen Esaslar\n1.3. Mimari Proje Detayları – 1.3.3. Örnek Proje Uygulaması\n1.3. Mimari Proje Detayları – 1.3.4. Plan üzerinden Metraj Hesabı\n1.5. Seramik Karo Kaplama İşlerinde Kullanılan Temel Aletler ve Fonksiyonları – 1.5.1. Malzemelerin Depolanması, Seramik Karo Yapıştırma Harçlarının Depolanması\n1.5. Seramik Karo Kaplama İşlerinde Kullanılan Temel Aletler ve Fonksiyonları – 1.5.2. Seramik Karoların Depolanması\n1.6. Seramik Karo Kaplama Yüzeyinin Bakımı ve Onarımı – 1.6.1. Seramik Karo Kaplama İçin Duvar Yüzeyinin Bakım ve Onarımı – 1.6.1.1. Çimento Esaslı Boyalar\n1.6. Seramik Karo Kaplama Yüzeyinin Bakımı ve Onarımı – 1.6.2. Seramik Kaplaması Yapılacak Sıvalar İçin Genel Uyarılar – 1.6.2.1. Çimento Esaslı Sıvalarda Durum Tespiti ve Islahı\n1.6. Seramik Karo Kaplama Yüzeyinin Bakımı ve Onarımı – 1.6.2. Seramik Kaplaması Yapılacak Sıvalar İçin Genel Uyarılar – 1.6.2.2. Şap Çatlaklarının Onarımının Yapılması\n1.9. Duvar Yüzeylerde Kot Alma ve Taşıma – 1.9.1. Mastar ve Su Terazisi İle Kot Alma ve Kot Taşıma\n1.9. Duvar Yüzeylerde Kot Alma ve Taşıma – 1.9.2. Hortum Su Terazisi İle Kot Alma ve Kot Taşıma\n1.9. Duvar Yüzeylerde Kot Alma ve Taşıma – 1.9.3. Lazer Terazisi İle Kot Alma ve Kot Taşıma",
           "D": "Yapı yüzey kaplama atölyesinde iş sağlığı ve güvenliği yönergesi doğrultusunda tedbirleri alır.\nYapı yüzey kaplama atölyesinde iş sağlığı ve güvenliği yönergesi doğrultusunda tedbirleri alır.\nYapı yüzey kaplama atölyesinde iş sağlığı ve güvenliği yönergesi doğrultusunda tedbirleri alır.\nYapı yüzey kaplama atölyesinde iş sağlığı ve güvenliği yönergesi doğrultusunda tedbirleri alır.\nYapı yüzey kaplama atölyesinde iş sağlığı ve güvenliği yönergesi doğrultusunda tedbirleri alır.\nYapı yüzey kaplama atölyesinde iş sağlığı ve güvenliği yönergesi doğrultusunda tedbirleri alır.\nYapı yüzey kaplama atölyesinde iş sağlığı ve güvenliği yönergesi doğrultusunda tedbirleri alır.\nYapı yüzey kaplama atölyesinde iş sağlığı ve güvenliği yönergesi doğrultusunda tedbirleri alır.\nTeknik resim esaslarına göre mimari proje detaylarını dikkatlice okur.\nTeknik resim esaslarına göre mimari proje detaylarını dikkatlice okur.\nTeknik resim esaslarına göre mimari proje detaylarını dikkatlice okur.\nTeknik resim esaslarına göre mimari proje detaylarını dikkatlice okur.\nTeknik resim esaslarına göre mimari proje detaylarını dikkatlice okur.\nTeknik resim esaslarına göre mimari proje detaylarını dikkatlice okur.\nTeknik resim esaslarına göre mimari proje detaylarını dikkatlice okur.",
-          "weights": "1,6,4,1,1,3,7,1,1,3,4,8,2,2,2"
+          "weights": "10,60,40,10,10,30,70,10,10,30,40,80,20,20,10"
         },
         {
           "theme": "Duvar Yüzeyine Seramik Karo (Fayans) Kaplama",
           "hours": "35",
           "E": "2.1. Mastar Bağlama – 2.1.1. Mastar Yüksekliğinin Hesaplanması\n2.2. Uygulama: Mastar Bağlama – 2.2.1. Mastar Kelepçesi ile Mastar Bağlama / 2.2.2. Mastar Ayaklığı ile Mastar Bağlama\n2.2. Uygulama: Mastar Bağlama – 2.2.3. Akıllı Takoz ile Mastar Bağlama / 2.2.4. Tuğla ile Mastar Bağlama\n2.3. Seramik Karoların Kaplamaya Hazır Hale Getirilmesi – 2.3.1. Barkot Etiketlerinin Kontrolü / 2.3.2. Seramik Duvar Karolarının Nemlendirilmesi\n2.4. Yapıştırma Harçlarının Hazırlanması – 2.4.1. Çimento Esaslı Yapıştırıcının Hazırlanması\n2.4. Yapıştırma Harçlarının Hazırlanması – 2.4.2. Reaksiyon Reçine Esaslı Yapıştırıcıların Hazırlanması / 2.5. Duvar ve Zemin Kaplamalarında Kullanılan Profiller – 2.5.1. Kenar Koruyucu Profil\n2.5. Duvar ve Zemin Kaplamalarında Kullanılan Profiller – 2.5.2. Çeyrek Daire Seramik Profil / 2.5.3. Üçgen Seramik Profil\n2.5. Duvar ve Zemin Kaplamalarında Kullanılan Profiller – 2.5.4. Dekoratif Profil / 2.5.5. Köşe Koruyucu Profil\n2.5. Duvar ve Zemin Kaplamalarında Kullanılan Profiller – 2.5.6. Merdiven Profilleri\n2.5. Duvar ve Zemin Kaplamalarında Kullanılan Profiller – 2.5.7. Bağlantı Profilleri / 2.5.8. Genleşme (Hareket) Profilleri\n2.6. Kaplama Planlaması – 2.6.1. Parça Seramik Karolar / 2.6.2. Kaplama Planlamasında Bazı Prensip Detaylar\n2.7. Duvara Seramik Karo Kaplama – 2.7.1. Temel İşlem Basamakları / 2.7.2. Yapıştırma Yöntemleri",
           "D": "İş sağlığı ve güvenliği tedbirlerini alarak gönyesinde ve terazisinde kaplama yapılacak duvara mastar bağlar.\nİş sağlığı ve güvenliği tedbirlerini alarak gönyesinde ve terazisinde kaplama yapılacak duvara mastar bağlar.\nİş sağlığı ve güvenliği tedbirlerini alarak gönyesinde ve terazisinde kaplama yapılacak duvara mastar bağlar.\nİş sağlığı ve güvenliği tedbirlerini alarak gönyesinde ve terazisinde kaplama yapılacak duvara mastar bağlar.\nİş sağlığı ve güvenliği tedbirlerini alarak teknik kurallar çerçevesinde köşe profillerini ve yapıştırma harcını hazırlar.\nİş sağlığı ve güvenliği tedbirlerini alarak teknik kurallar çerçevesinde köşe profillerini ve yapıştırma harcını hazırlar.\nİş sağlığı ve güvenliği tedbirlerini alarak teknik kurallar çerçevesinde köşe profillerini ve yapıştırma harcını hazırlar.\nİş sağlığı ve güvenliği tedbirlerini alarak teknik kurallar çerçevesinde köşe profillerini ve yapıştırma harcını hazırlar.\nİş sağlığı ve güvenliği tedbirlerini alarak belirlenen kaplama şekline göre duvara seramik karo kaplar.\nİş sağlığı ve güvenliği tedbirlerini alarak belirlenen kaplama şekline göre duvara seramik karo kaplar.\nİş sağlığı ve güvenliği tedbirlerini alarak belirlenen kaplama şekline göre duvara seramik karo kaplar.\nİş sağlığı ve güvenliği tedbirlerini alarak belirlenen kaplama şekline göre duvara seramik karo kaplar.",
-          "weights": "2,2,3,2,1,2,2,1,1,2,5,5"
+          "weights": "20,20,30,20,10,20,5,5,10,10,50,10"
         },
         {
           "theme": "Zemine Seramik Karo Kaplama",
           "hours": "30",
           "E": "3.1. Yapıştırma Harcı ile Zemine Seramik Karo Kaplama – 3.1.1. Seramik Karo Kaplama Öncesi Hazırlıklar\n3.1. Yapıştırma Harcı ile Zemine Seramik Karo Kaplama – 3.1.2. Zemine Seramik Karo Kaplama İçin Yüzey Hazırlığı\n3.1. Yapıştırma Harcı ile Zemine Seramik Karo Kaplama – 3.1.3. Seramik Karo Döşeme Planlaması\n3.1. Yapıştırma Harcı ile Zemine Seramik Karo Kaplama – 3.1.4. Seramik Karo Kaplama İşlem Basamakları – 3.1.4.1. Seramik Karo Kaplama İşlemlerinde Dikkat Edilecek Hususlar\n3.3. Zemin ve Duvar Kaplamasına Derz Dolgu Yapımı – 3.3.1. Renkli Derz Dolgu Uygulaması\n3.3. Zemin ve Duvar Kaplamasına Derz Dolgu Yapımı – 3.3.2. Derz Dolgu Uygulamalarında Çeşitli Uyarılar ve Olası Hatalar",
           "D": "İş sağlığı ve güvenliği tedbirlerini alarak kaplamaya hazırlanmış zemine kotunda ve mastarında kılavuz seramik karoları uygulama esaslarına göre uygular.\nİş sağlığı ve güvenliği tedbirlerini alarak kaplamaya hazırlanmış zemine kotunda ve mastarında kılavuz seramik karoları uygulama esaslarına göre uygular.\nİş sağlığı ve güvenliği tedbirlerini alarak kaplamaya hazırlanmış zemine kotunda ve mastarında kılavuz seramik karoları uygulama esaslarına göre uygular.\nİş sağlığı ve güvenliği tedbirlerini alarak model ve teknik kurallar çerçevesinde\nİş sağlığı ve güvenliği tedbirlerini alarak model ve teknik kurallar çerçevesinde\nİş sağlığı ve güvenliği tedbirlerini alarak model ve teknik kurallar çerçevesinde",
-          "weights": "2,2,2,7,1,1"
+          "weights": "7,7,7,70,10,10"
         },
         {
           "theme": "Farklı Malzeme ile Yapılan Yüzeylere Seramik Karo Kaplama",
           "hours": "50",
           "E": "4.1. Beton ve Alçı Panel Yüzeylere Seramik Karo Kaplama – 4.1.1. Alçı Panel Duvarlar – 4.1.1.1. Alçı Panel Bölme Duvar\n4.1. Beton ve Alçı Panel Yüzeylere Seramik Karo Kaplama – 4.1.1. Alçı Panel Duvarlar – 4.1.1.2. Üzerine Seramik Karo Kaplaması Yapılacak Alçı Panel Bölme Duvarın Taşıması Gereken Nitelikler\n4.1. Beton ve Alçı Panel Yüzeylere Seramik Karo Kaplama – 4.1.1. Alçı Panel Duvarlar – 4.1.1.3. Alçı Panel Giydirme Duvar\n4.1. Beton ve Alçı Panel Yüzeylere Seramik Karo Kaplama – 4.1.1. Alçı Panel Duvarlar – 4.1.1.4. Üzerine Seramik Karo Kaplaması Yapılacak Alçı Panel Giydirme Duvarın Taşıması Gereken Nitelikler\n4.2. Yüzeyleri Seramik Karo Kaplamaya Hazırlama Kuralları – 4.2.1. Alçı Panel Yüzeylerin Kaplamaya Hazırlanması\n4.2. Yüzeyleri Seramik Karo Kaplamaya Hazırlama Kuralları – 4.2.2. Beton Yüzeylerin Kaplamaya Hazırlanması\n4.5. Uygulama: Seramik, Mermer ve Cam Mozaik Yüzeylere Seramik Karo Kaplama Öncesi Yüzey Hazırlığı – 4.5.1. Kaplama İçin Temel Koşulları – 4.5.1.1. Sağlamlık\n4.5. Uygulama: Seramik, Mermer ve Cam Mozaik Yüzeylere Seramik Karo Kaplama Öncesi Yüzey Hazırlığı – 4.5.1. Kaplama İçin Temel Koşulları – 4.5.1.2. Düzgünlük (Düzlemsellik)\n4.5. Uygulama: Seramik, Mermer ve Cam Mozaik Yüzeylere Seramik Karo Kaplama Öncesi Yüzey Hazırlığı – 4.5.1. Kaplama İçin Temel Koşulları – 4.5.1.3. Derzli Döşeme\n4.5. Uygulama: Seramik, Mermer ve Cam Mozaik Yüzeylere Seramik Karo Kaplama Öncesi Yüzey Hazırlığı – 4.5.2. Yüzey Hazırlama – 4.5.2.1. Dolgulu Astar Uygulaması\n4.5. Uygulama: Seramik, Mermer ve Cam Mozaik Yüzeylere Seramik Karo Kaplama Öncesi Yüzey Hazırlığı – 4.5.2. Yüzey Hazırlama – 4.5.2.2. Pürüzlü Yüzey Elde Etmek\n4.8. Onarımı Yapılacak Yüzeyi Hazırlama ve Kaplama – 4.8.1. Seramik Karolarda Oluşan Hasarlar\n4.8. Onarımı Yapılacak Yüzeyi Hazırlama ve Kaplama – 4.8.2. Seramik Karolarda Deformasyonlar – 4.8.2.1. Kabarma-Kalkma-Dökülme",
           "D": "İş sağlığı ve güvenliği tedbirlerini alarak seramik karo kaplama esaslarına göre yüzeyleri kaplamaya hazırlar.\nİş sağlığı ve güvenliği tedbirlerini alarak seramik karo kaplama esaslarına göre yüzeyleri kaplamaya hazırlar.\nİş sağlığı ve güvenliği tedbirlerini alarak seramik karo kaplama esaslarına göre yüzeyleri kaplamaya hazırlar.\nİş sağlığı ve güvenliği tedbirlerini alarak seramik karo kaplama esaslarına göre yüzeyleri kaplamaya hazırlar.\nİş sağlığı ve güvenliği tedbirlerini alarak seramik karo kaplama esaslarına göre yüzeyleri kaplamaya hazırlar.\nİş sağlığı ve güvenliği tedbirlerini alarak seramik karo kaplama esaslarına göre yüzeyleri kaplamaya hazırlar.\nİş sağlığı ve güvenliği tedbirlerini alarak seramik karo kaplama esaslarına göre yüzeyleri kaplamaya hazırlar.\nİş sağlığı ve güvenliği tedbirleri doğrultusunda beton ve alçı panel yüzeylere seramik karo kaplar.\nİş sağlığı ve güvenliği tedbirleri doğrultusunda beton ve alçı panel yüzeylere seramik karo kaplar.\nİş sağlığı ve güvenliği tedbirleri doğrultusunda beton ve alçı panel yüzeylere seramik karo kaplar.\nİş sağlığı ve güvenliği tedbirleri doğrultusunda beton ve alçı panel yüzeylere seramik karo kaplar.\nİş sağlığı ve güvenliği tedbirleri doğrultusunda beton ve alçı panel yüzeylere seramik karo kaplar.\nİş sağlığı ve güvenliği tedbirleri doğrultusunda beton ve alçı panel yüzeylere seramik karo kaplar.",
-          "weights": "2,1,1,1,2,9,1,1,1,1,6,1,1"
+          "weights": "5,5,10,10,20,90,10,10,10,30,30,10,10"
         },
         {
           "theme": "Duvara, Zemine Doğal ve Yapay Taş Kaplama",
           "hours": "25",
           "E": "5.1. Duvara, Zemine Doğal ve Yapay Taş Kaplama için Yüzey Hazırlığı – 5.1.1. Doğal ve Yapay Taşların Özellikleri\n5.4. Duvara Doğal ve Yapay Taş Kaplama – 5.4.1. Düz Duvar Yüzeyine Doğal Taş Kaplama",
           "D": "İş sağlığı ve güvenliği tedbirlerini alarak uygulanacak yüzeye göre doğal ve yapay taş kaplanacak zemin yüzeyini\nİş sağlığı ve güvenliği tedbirlerini alarak uygulanacak yüzeye göre doğal ve yapay taş kaplanacak zemin yüzeyini",
-          "weights": "6,6"
+          "weights": "60,10"
         },
         {
           "theme": "Duvara ve Zemine Mermer Kaplama",
           "hours": "20",
           "E": "6.1. Mermer Kaplama Yapılacak Yüzeyi Hazırlama – 6.1.1. Duvara ve Zemine Mermer Kaplama İçin Yüzey Hazırlığı – 6.1.1.1. Duvara ve Zemine Mermer Kaplama Hazırlığı\n6.1. Mermer Kaplama Yapılacak Yüzeyi Hazırlama – 6.1.1. Duvara ve Zemine Mermer Kaplama İçin Yüzey Hazırlığı – 6.1.1.2. Duvara ve Zemine Mermer Kaplamada Kullanılacak Mermer Hazırlığı\n6.1. Mermer Kaplama Yapılacak Yüzeyi Hazırlama – 6.1.1. Duvara ve Zemine Mermer Kaplama İçin Yüzey Hazırlığı – 6.1.1.3. Mermerin Kullanım Alanları\n6.1. Mermer Kaplama Yapılacak Yüzeyi Hazırlama – 6.1.1. Duvara ve Zemine Mermer Kaplama İçin Yüzey Hazırlığı – 6.1.1.4. Mermer Çeşitleri\n6.1. Mermer Kaplama Yapılacak Yüzeyi Hazırlama – 6.1.1. Duvara ve Zemine Mermer Kaplama İçin Yüzey Hazırlığı – 6.1.1.5. Mermerlerin Özellikleri\n6.1. Mermer Kaplama Yapılacak Yüzeyi Hazırlama – 6.1.2. Mermer Kaplama Yapımında Kullanılan Araç ve Makineler\n6.4. Uygulama: Uygulama: Düz Zemin Yüzeyine Mermer Kaplama ve Yüzey İşlemleri – 6.4.1. Düz Zemin Yüzeyine Geleneksel Yöntem ile Mermer Kaplama – 6.4.1.1. Düz Zeminde Yüzeyine Islak Çimento Harcı Üzerine Mermer Kaplama",
           "D": "İş sağlığı ve güvenliği tedbirlerini alarak uygulanacak yüzeye göre mermer kaplama yapılacak yüzeyi hazırlar.\nİş sağlığı ve güvenliği tedbirlerini alarak uygulanacak yüzeye göre mermer kaplama yapılacak yüzeyi hazırlar.\nİş sağlığı ve güvenliği tedbirlerini alarak uygulama esaslarına göre duvara mermer kaplama yapar.\nİş sağlığı ve güvenliği tedbirlerini alarak uygulama esaslarına göre duvara mermer kaplama yapar.\nİş sağlığı ve güvenliği tedbirlerini alarak uygulama esaslarına göre zemine mermer kaplama yapar.\nİş sağlığı ve güvenliği tedbirlerini alarak uygulama esaslarına göre zemine mermer kaplama yapar.\nİş sağlığı ve güvenliği tedbirlerini alarak uygulama sonrası mermer yüzey işlemlerini yapar.",
-          "weights": "2,1,1,1,1,10,10"
+          "weights": "5,5,5,5,10,100,10"
         },
         {
           "theme": "İş İskelesi",
           "hours": "10",
           "E": "7.1. İş İskelesi Çeşitleri ve İş İskele Elemanlarını Birleştirme – 7.1.1. İş İskelesi Çeşitleri\n7.1. İş İskelesi Çeşitleri ve İş İskele Elemanlarını Birleştirme – 7.1.2. Ahşap İş İskelesi Çeşitleri – 7.1.2.1. Ahşap Sehpa İskeleler / 7.1.2.2. Ahşap Merdiven İskeleler\n7.1. İş İskelesi Çeşitleri ve İş İskele Elemanlarını Birleştirme – 7.1.2. Ahşap İş İskelesi Çeşitleri – 7.1.2.3. Ahşap Seren İskeleler\n7.1. İş İskelesi Çeşitleri ve İş İskele Elemanlarını Birleştirme – 7.1.2. Ahşap İş İskelesi Çeşitleri – 7.1.2.4. Ahşap Takma İskeleler / 7.1.2.5. Ahşap Çıkma İskeleler\n7.1. İş İskelesi Çeşitleri ve İş İskele Elemanlarını Birleştirme – 7.1.3. Metal İş İskelesi Çeşitleri – 7.1.3.1. Metal Çerçeve (H Tipi) İskeleler / 7.1.3.2. Metal Flanşlı Tip İskeleler\n7.1. İş İskelesi Çeşitleri ve İş İskele Elemanlarını Birleştirme – 7.1.3. Metal İş İskelesi Çeşitleri – 7.1.3.3. Metal Fincanlı Tip İskeleler\n7.1. İş İskelesi Çeşitleri ve İş İskele Elemanlarını Birleştirme – 7.1.3. Metal İş İskelesi Çeşitleri – 7.1.3.4. Metal Boru Kelepçe Tip İskeleler / 7.1.4. Metal İskele Bağlantı Elemanları\n7.1. İş İskelesi Çeşitleri ve İş İskele Elemanlarını Birleştirme – 7.1.5. Yapıda Bağlantı Yerlerinin Tespiti\n7.2. İş İskelelerinde İş Sağlığı ve Güvenliği Tedbirleri – 7.2.1. Ahşap İskelelerde Güvenlik Tedbirleri / 7.2.2. Çelik Boru İskelelerde Güvenlik Tedbirleri\n7.2. İş İskelelerinde İş Sağlığı ve Güvenliği Tedbirleri – 7.2.3. Sıpa İskelelerde Güvenlik Tedbirleri / 7.2.4. Asma İskelelerde Güvenlik Tedbirleri",
           "D": "İç mekân ve dekorasyon atölyesinde iş sağlığı ve güvenliği yönergesi doğrultusunda tedbirleri alır.\nİç mekân ve dekorasyon atölyesinde iş sağlığı ve güvenliği yönergesi doğrultusunda tedbirleri alır.\nİç mekân ve dekorasyon atölyesinde iş sağlığı ve güvenliği yönergesi doğrultusunda tedbirleri alır.\nİş sağlığı ve güvenliği tedbirlerini alarak bina iç ve dış cephelerinde iş iskelesi elemanlarını bağlantı ve güvenlik tedbirleri doğrultusunda birleştirir.\nİş sağlığı ve güvenliği tedbirlerini alarak bina iç ve dış cephelerinde iş iskelesi elemanlarını bağlantı ve güvenlik tedbirleri doğrultusunda birleştirir.\nİş sağlığı ve güvenliği tedbirlerini alarak bina iç ve dış cephelerinde iş iskelesini güvenli olacak şekilde kurup dengeler.\nİş sağlığı ve güvenliği tedbirlerini alarak bina iç ve dış cephelerinde iş iskelesini güvenli olacak şekilde kurup dengeler.\nİş sağlığı ve güvenliği tedbirlerini alarak bina iç ve dış cephelerinde iş iskelesini güvenli olacak şekilde kurup dengeler.\nİş sağlığı ve güvenliği tedbirlerini alarak bina iç ve dış cephelerinde iş iskelesi elemanlarını güvenlik ve söküm kuralları doğrultusunda söküp istifler.\nİş sağlığı ve güvenliği tedbirlerini alarak bina iç ve dış cephelerinde iş iskelesi elemanlarını güvenlik ve söküm kuralları doğrultusunda söküp istifler.",
-          "weights": "1,1,1,1,1,1,2,2,1,1"
+          "weights": "10,10,10,10,10,10,10,20,10,10"
         },
         {
           "theme": "Tesviye Betonu ve Şap",
           "hours": "15",
           "E": "8.1. Tesviye Betonu ve Şap Hazırlama – 8.1.1. Tesviye Betonu ve Şap Kuru Karışımı Hazırlama – 8.1.1.1. Çimento Esaslı Şaplar\n8.1. Tesviye Betonu ve Şap Hazırlama – 8.1.2. Şaplar ile İlgili Dikkat Edilecek Bazı Hususlar\n8.1. Tesviye Betonu ve Şap Hazırlama – 8.1.3. Şaplarda Kür ve Ortam Şartları\n8.1. Tesviye Betonu ve Şap Hazırlama – 8.1.4. Yüzer (Yüzen) Şaplar\n8.1. Tesviye Betonu ve Şap Hazırlama – 8.1.5. Alttan (Zeminden) Isıtmalı Şaplar\n8.1. Tesviye Betonu ve Şap Hazırlama – 8.1.6. Şap Harçlarında Karışım Hesapları (Randıman-Verim)",
           "D": "İş sağlığı ve güvenliği tedbirlerini alarak tesviye betonu harcı hazırlayıp kot alımını kurallara uygun şekilde yapar.\nİş sağlığı ve güvenliği tedbirlerini alarak tesviye betonu harcı hazırlayıp kot alımını kurallara uygun şekilde yapar.\nİş sağlığı ve güvenliği tedbirlerini alarak tesviye betonunu mastar kullanıp düzgün yüzey elde edecek şekilde yerine yerleştirir.\nİş sağlığı ve güvenliği tedbirlerini alarak tesviye betonunu mastar kullanıp düzgün yüzey elde edecek şekilde yerine yerleştirir.\nİş sağlığı ve güvenliği tedbirlerini alarak şap betonunu düzgün yüzey elde edecek şekilde yerine yerleştirir.\nİş sağlığı ve güvenliği tedbirlerini alarak şap betonunu düzgün yüzey elde edecek şekilde yerine yerleştirir.",
-          "weights": "2,2,3,2,1,1"
+          "weights": "20,20,30,20,10,10"
         },
         {
           "theme": "Yalıtıma Hazırlık",
           "hours": "10",
           "E": "9.1. Yalıtım Araç Gereç Hazırlığı – 9.1.1. Isı Yalıtım Araç Gereç Hazırlığı\n9.1. Yalıtım Araç Gereç Hazırlığı – 9.1.2. Su Yalıtım Araç Gereç Hazırlığı\n9.1. Yalıtım Araç Gereç Hazırlığı – 9.1.3. Ses Yalıtım Araç Gereç Hazırlığı\n9.1. Yalıtım Araç Gereç Hazırlığı – 9.1.4. Yangın Yalıtım Araç Gereç Hazırlığı\n9.1. Yalıtım Araç Gereç Hazırlığı – 9.1.5. Tesisat Yalıtım Araç Gereç Hazırlığı\n9.2. Uygulama: Yalıtım Projesi Detayları Okuma – 9.2.1. Yalıtım Proje Detaylarında Kullanılan Semboller\n9.3. Yalıtım Yapılacak Yüzey Hazırlama – 9.3.1. Isı Yalıtımı İçin Yüzey Hazırlığı\n9.3. Yalıtım Yapılacak Yüzey Hazırlama – 9.3.2. Su Yalıtımı İçin Yüzey Hazırlığı\n9.3. Yalıtım Yapılacak Yüzey Hazırlama – 9.3.3. Yangın ve Tesisat Yalıtımı İçin Yüzey Hazırlığı\n9.3. Yalıtım Yapılacak Yüzey Hazırlama – 9.3.4. Yalıtım Araç Gereç Bakım ve Onarım",
           "D": "İş sağlığı ve güvenliği tedbirlerini alarak yalıtım araç gereçlerinin hazırlanmasını kurallara uygun şekilde yapar.\nİş sağlığı ve güvenliği tedbirlerini alarak yalıtım araç gereçlerinin hazırlanmasını kurallara uygun şekilde yapar.\nİş sağlığı ve güvenliği tedbirlerini alarak yalıtım araç gereçlerinin hazırlanmasını kurallara uygun şekilde yapar.\nİş sağlığı ve güvenliği tedbirlerini alarak yalıtım proje detaylarını mimari proje ve yalıtım proje okuma kurallarına uygun şekilde okur.\nİş sağlığı ve güvenliği tedbirlerini alarak yalıtım proje detaylarını mimari proje ve yalıtım proje okuma kurallarına uygun şekilde okur.\nİş sağlığı ve güvenliği tedbirlerini alarak yalıtım yapılacak yüzeyi temiz ve uygulama yapmaya uygun bir şekilde titizlikle hazırlar.\nİş sağlığı ve güvenliği tedbirlerini alarak yalıtım yapılacak yüzeyi temiz ve uygulama yapmaya uygun bir şekilde titizlikle hazırlar.\nİş sağlığı ve güvenliği tedbirlerini alarak yalıtım yapılacak yüzeyi temiz ve uygulama yapmaya uygun bir şekilde titizlikle hazırlar.\nİş sağlığı ve güvenliği tedbirlerini alarak yalıtım araç gereç ve makinelerin bakım ve onarımlarını titiz ve dikkatli bir şekilde yapar.\nİş sağlığı ve güvenliği tedbirlerini alarak yalıtım araç gereç ve makinelerin bakım ve onarımlarını titiz ve dikkatli bir şekilde yapar.",
-          "weights": "5,3,2,2,1,2,2,2,2,2"
+          "weights": "50,30,20,5,5,20,2,2,2,2"
         },
         {
           "theme": "Döşeme, Duvar ve Çatılarda Isı Yalıtımı",
@@ -757,14 +757,14 @@
           "hours": "30",
           "E": "2.1. Agrega Deney Numuneleri – 2.1.1. Araç Gereç ve Ekipmanlar\n2.1. Agrega Deney Numuneleri – 2.1.2. Numune Alma – 2.1.2.1. Doğal Agrega Ocağından Numune Alma\n2.1. Agrega Deney Numuneleri – 2.1.2. Numune Alma – 2.1.2.2. Depolardan (Stok Yığınından) Numune Alma\n2.1. Agrega Deney Numuneleri – 2.1.2. Numune Alma – 2.1.2.3. Sabit Taşıyıcı Banttan Numune Alma\n2.1. Agrega Deney Numuneleri – 2.1.2. Numune Alma – 2.1.2.4. Bant ve Oluklu Boşaltma Noktalarından Numune Alma\n2.1. Agrega Deney Numuneleri – 2.1.2. Numune Alma – 2.1.2.5. Ambalajlanmış Agregalardan Numune Alma\n2.1. Agrega Deney Numuneleri – 2.1.3. Deneylerde Kullanılacak Numune Miktarları\n2.1. Agrega Deney Numuneleri – 2.1.4. Numunenin Hazırlanması\n2.1. Agrega Deney Numuneleri – 2.1.5. Deney Numunesi Azaltma Yöntemleri – 2.1.5.1. Çeyrekleme ile Azaltma Yöntemi\n2.1. Agrega Deney Numuneleri – 2.1.5. Deney Numunesi Azaltma Yöntemleri – 2.1.5.2. Bölgeç Aygıtı Kullanarak Azaltma Yöntemi\n2.1. Agrega Deney Numuneleri – 2.1.6. Deney Numunesini Koruyucu Önlem Alarak Koruma\n2.1. Agrega Deney Numuneleri – 2.1.7. Numune Tutanağının ve Deney Raporunun Hazırlanması\n2.2. Agrega Dane Büyüklüğü Deneyi (ts En 933-1, Ts 3530) – 2.2.1. Deney Araç Gereç ve Ekipmanları\n2.2. Agrega Dane Büyüklüğü Deneyi (ts En 933-1, Ts 3530) – 2.2.2. Deney İçin Gerekli Numune Miktarları\n2.2. Agrega Dane Büyüklüğü Deneyi (ts En 933-1, Ts 3530) – 2.2.3. Deney Numunesinin Hazırlanması\n2.2. Agrega Dane Büyüklüğü Deneyi (ts En 933-1, Ts 3530) – 2.2.4. Deneyin Yapılışı – 2.2.4.1. El ile Eleme Yöntemi\n2.2. Agrega Dane Büyüklüğü Deneyi (ts En 933-1, Ts 3530) – 2.2.4. Deneyin Yapılışı – 2.2.4.2. Sarsma Makinesi ile Eleme Yöntemi\n2.2. Agrega Dane Büyüklüğü Deneyi (ts En 933-1, Ts 3530) – 2.2.4. Deneyin Yapılışı – 2.2.4.3. Deney Sonuçlarının Hesaplanması ve İşlenmesi\n2.2. Agrega Dane Büyüklüğü Deneyi (ts En 933-1, Ts 3530) – 2.2.5. Deney Raporu Hazırlama\n2.3. Agregada Birim Ağırlık Deneyi (ts En 1097-3) – 2.3.5. Deney Sonuçlarının Hesaplanması",
           "D": "Agrega deney numunelerini standartlara uygun olarak alır.\nAgrega deney numunelerini standartlara uygun olarak alır.\nAgrega deney numunelerini standartlara uygun olarak alır.\nAgrega deney numunelerini standartlara uygun olarak alır.\nAgrega deney numunelerini standartlara uygun olarak alır.\nAgrega deney numunelerini standartlara uygun olarak alır.\nAgrega deney numunelerini standartlara uygun olarak alır.\nAgrega deney numunelerini standartlara uygun olarak alır.\nAgrega deney numunelerini standartlara uygun olarak alır.\nAgrega deney numunelerini standartlara uygun olarak alır.\nAgrega deney numunelerini standartlara uygun olarak alır.\nAgrega deney numunelerini standartlara uygun olarak alır.\nAgrega deney numunelerini standartlara uygun olarak alır.\nAgrega deney numunelerini standartlara uygun olarak alır.\nAgrega deney numunelerini standartlara uygun olarak alır.\nAgrega deney numunelerini standartlara uygun olarak alır.\nAgrega deney numunelerini standartlara uygun olarak alır.\nAgrega deney numunelerini standartlara uygun olarak alır.\nAgrega deney numunelerini standartlara uygun olarak alır.\nAgrega deney numunelerini standartlara uygun olarak alır.",
-          "weights": "2,1,1,1,1,1,1,1,2,2,1,2,1,1,1,1,1,3,5,5"
+          "weights": "20,10,2,2,2,2,7,7,7,5,5,20,10,5,5,5,5,30,50,50"
         },
         {
           "theme": "Agregada Özgül Ağırlık ve İnce Madde Miktarı Tayini",
           "hours": "20",
           "E": "3.1. Agregalarda Özgül Ağırlık ve Su Emme Tayini Deneyi – 3.1.1. İnce Agregada Özgül Ağırlık ve Su Emme Tayini Deneyi – 3.1.1.1. Deney Araç Gereç ve Ekipmanları\n3.1. Agregalarda Özgül Ağırlık ve Su Emme Tayini Deneyi – 3.1.1. İnce Agregada Özgül Ağırlık ve Su Emme Tayini Deneyi – 3.1.1.2. Deney İçin Gerekli Numune Miktarları\n3.1. Agregalarda Özgül Ağırlık ve Su Emme Tayini Deneyi – 3.1.1. İnce Agregada Özgül Ağırlık ve Su Emme Tayini Deneyi – 3.1.1.3. Deney Numunesinin Hazırlanması\n3.1. Agregalarda Özgül Ağırlık ve Su Emme Tayini Deneyi – 3.1.1. İnce Agregada Özgül Ağırlık ve Su Emme Tayini Deneyi – 3.1.1.4. Deneyin Yapılışı\n3.1. Agregalarda Özgül Ağırlık ve Su Emme Tayini Deneyi – 3.1.1. İnce Agregada Özgül Ağırlık ve Su Emme Tayini Deneyi – 3.1.1.5. Deney Sonuçlarının Hesaplanması ve İşlenmesi\n3.1. Agregalarda Özgül Ağırlık ve Su Emme Tayini Deneyi – 3.1.2. İri Agregada Özgül Ağırlık ve Su Emme Tayini Deneyi (Tel Sepet Yöntemi)\n3.2. Agregada İnce Madde Miktarı Deneyi – 3.2.2. Yıkama Yöntemi ile İnce Madde Miktarı Deneyi\n3.2. Agregada İnce Madde Miktarı Deneyi – 3.2.3. Deney Raporu Hazırlama\n3.2. Agregada İnce Madde Miktarı Deneyi – 3.2.4. Agregada İnce Tanelerin Tayini-Metilen Mavisi Deneyi (TS EN 933-9+A1) – 3.2.4.4. Metilen Mavisi Çözeltisinin Hazırlanması",
           "D": "Agregalarda özgül ağırlık ve su emme tayini deneyini standartlara uygun şekilde yapar.\nAgregalarda özgül ağırlık ve su emme tayini deneyini standartlara uygun şekilde yapar.\nAgregalarda özgül ağırlık ve su emme tayini deneyini standartlara uygun şekilde yapar.\nAgregalarda özgül ağırlık ve su emme tayini deneyini standartlara uygun şekilde yapar.\nAgregalarda özgül ağırlık ve su emme tayini deneyini standartlara uygun şekilde yapar.\nAgregada ince madde miktarı deneyini standartlara uygun şekilde yapar.\nAgregada ince madde miktarı deneyini standartlara uygun şekilde yapar.\nAgregada ince madde miktarı deneyini standartlara uygun şekilde yapar.\nAgregada ince madde miktarı deneyini standartlara uygun şekilde yapar.",
-          "weights": "2,2,1,1,1,9,3,5,5"
+          "weights": "20,5,5,10,10,90,30,50,50"
         },
         {
           "theme": "Agregada Dona Dayanıklılık Deneyleri",
@@ -777,7 +777,7 @@
           "hours": "10",
           "E": "5.1. Asfalt (bitümlü Bağlayıcılar) ve Kaynaklarının İncelenmesi – 5.1.1. Bitümlü Bağlayıcılar (Malzemeler) ve Sınıflandırılması\n5.1. Asfalt (bitümlü Bağlayıcılar) ve Kaynaklarının İncelenmesi – 5.1.2. Bitümlü Karışım (Asfalt) İskelet Malzemesi Agregalar\n5.2. Bitümlü Kaplamalar ve Sınıflarının Tespiti – 5.2.1. Yol Üstyapısı – 5.2.1.1. Rijit (Sert) Üstyapı\n5.2. Bitümlü Kaplamalar ve Sınıflarının Tespiti – 5.2.1. Yol Üstyapısı – 5.2.1.2. Yarı (Semi) Rijit Üstyapı\n5.2. Bitümlü Kaplamalar ve Sınıflarının Tespiti – 5.2.1. Yol Üstyapısı – 5.2.1.3. Esnek Üstyapı\n5.2. Bitümlü Kaplamalar ve Sınıflarının Tespiti – 5.2.2. Bitümlü (Asfalt) Kaplama Tabakasının Sınıflandırılması – 5.2.2.1. Trafik Yüküne Göre Bitümlü Kaplamalar\n5.2. Bitümlü Kaplamalar ve Sınıflarının Tespiti – 5.2.2. Bitümlü (Asfalt) Kaplama Tabakasının Sınıflandırılması – 5.2.2.2. Üretim Çeşidine Göre Bitümlü Kaplamalar\n5.2. Bitümlü Kaplamalar ve Sınıflarının Tespiti – 5.2.2. Bitümlü (Asfalt) Kaplama Tabakasının Sınıflandırılması – 5.2.2.3. Kullanım Amacına Göre Bitümlü Kaplamalar\n5.3. Bitüm Emülsiyonlarının İncelenmesi – 5.3.1. Bitüm Emülsiyonlarının Kullanım Yerleri\n5.3. Bitüm Emülsiyonlarının İncelenmesi – 5.3.2. Emülgatör Cinsine (Elektrik Yüklerine) Göre Bitüm Emülsiyonları – 5.3.2.1. Anyonik Bitüm Emülsiyonları / 5.3.2.2. Katyonik (C) Bitüm Emülsiyonları",
           "D": "Asfalt ve kaynakları ilgili temel kavramları açıklar.\nAsfalt ve kaynakları ilgili temel kavramları açıklar.\nAsfalt ve kaynakları ilgili temel kavramları açıklar.\nAsfalt ve kaynakları ilgili temel kavramları açıklar.\nBitümlü malzemeler ve sınıflarını tespit eder.\nBitümlü malzemeler ve sınıflarını tespit eder.\nBitümlü malzemeler ve sınıflarını tespit eder.\nBitüm emülsiyonları ile ilgili temel kavramları açıklar.\nBitüm emülsiyonları ile ilgili temel kavramları açıklar.\nBitüm emülsiyonları ile ilgili temel kavramları açıklar.",
-          "weights": "2,1,1,1,2,2,2,1,2,2"
+          "weights": "20,10,7,7,7,10,10,10,20,10"
         },
         {
           "theme": "Asfalt Fiziksel Özellik Deneyleri",
@@ -790,14 +790,14 @@
           "hours": "20",
           "E": "7.1. Bitümlü Tabaka Karışım Dizaynı – 7.1.1. Deney Araç Gereç ve Ekipmanları\n7.1. Bitümlü Tabaka Karışım Dizaynı – 7.1.2. Deney İçin Gerekli Numune Miktarları\n7.1. Bitümlü Tabaka Karışım Dizaynı – 7.1.3. Deney Numunesinin Hazırlanması\n7.1. Bitümlü Tabaka Karışım Dizaynı – 7.1.4. Deneyin Yapılışı – 7.1.4.1. Marshall Briket Numunelerinin Hazırlanması\n7.1. Bitümlü Tabaka Karışım Dizaynı – 7.1.4. Deneyin Yapılışı – 7.1.4.2. Marshall Briket Numunelerinin Özgül Ağırlıklarının Bulunması\n7.1. Bitümlü Tabaka Karışım Dizaynı – 7.1.4. Deneyin Yapılışı – 7.1.4.3. Marshall Akma ve Stabilite Değerlerinin Bulunması\n7.1. Bitümlü Tabaka Karışım Dizaynı – 7.1.4. Deneyin Yapılışı – 7.1.4.4. Deney Sonuçlarının Hesaplanması ve Grafiklere İşlenmesi\n7.1. Bitümlü Tabaka Karışım Dizaynı – 7.1.5. Deney Raporu Hazırlama\n7.2. Bitüm Temel Dizaynı – 7.2.1. Bitümlü Temel Tabakası\n7.2. Bitüm Temel Dizaynı – 7.2.2. Bitümlü Temel Tasarım Dizayn Ölçütlerinin Listelenmesi\n7.3. Binder Tabakası Dizaynı – 7.3.1. Binder Tabakası\n7.3. Binder Tabakası Dizaynı – 7.3.2. Bitümlü Karışım Binder Tabakası Dizayn Ölçütlerinin Listelenmesi\n7.4. Aşınma Tabakası Dizaynı – 7.4.1. Aşınma Tabakası\n7.4. Aşınma Tabakası Dizaynı – 7.4.2. Bitümlü Karışım Aşınma Tabakası Dizayn Ölçütlerinin Listelenmesi",
           "D": "Bitümlü tabaka karışım dizaynı yapar.\nBitümlü tabaka karışım dizaynı yapar.\nBitümlü tabaka karışım dizaynı yapar.\nBitümlü tabaka karışım dizaynı yapar.\nBitümlü temel dizaynı yapar.\nBitümlü temel dizaynı yapar.\nBitümlü temel dizaynı yapar.\nBinder tabakası dizaynı yapar.\nBinder tabakası dizaynı yapar.\nBinder tabakası dizaynı yapar.\nBinder tabakası dizaynı yapar.\nAşınma tabakası dizaynı yapar.\nAşınma tabakası dizaynı yapar.\nAşınma tabakası dizaynı yapar.",
-          "weights": "1,1,1,1,1,1,3,4,4,4,4,2,2,2"
+          "weights": "10,10,5,5,5,5,30,40,20,20,10,10,20,20"
         },
         {
           "theme": "Tabakalarda Deneyler",
           "hours": "40",
           "E": "8.1. Tabakalarda Özgül Ağırlık Deneyi (astm D-2726, Aashto T166) – 8.1.1. Deney Araç Gereç ve Ekipmanları\n8.1. Tabakalarda Özgül Ağırlık Deneyi (astm D-2726, Aashto T166) – 8.1.2. Deney Numunesinin Hazırlanması\n8.1. Tabakalarda Özgül Ağırlık Deneyi (astm D-2726, Aashto T166) – 8.1.3. Deneyin Yapılışı\n8.1. Tabakalarda Özgül Ağırlık Deneyi (astm D-2726, Aashto T166) – 8.1.4. Deney Sonuçlarının Hesaplanması\n8.2. Laboratuvar Yoğunluğu – 8.2.1. Laboratuvarda Yoğunluk Değeri Yöntemleri ve Uygulama Kuralları\n8.2. Laboratuvar Yoğunluğu – 8.2.2. Laboratuvarda Yoğunluk Değeri Bulma-Maksimum Teorik Yoğunluk Deneyi – 8.2.2.2. Deney İçin Gerekli Numune Miktarları\n8.2. Laboratuvar Yoğunluğu – 8.2.2. Laboratuvarda Yoğunluk Değeri Bulma-Maksimum Teorik Yoğunluk Deneyi – 8.2.2.4. Deney Sonuçlarının Hesaplanması ve Deney Raporu Hazırlama\n8.3. Tabakalarda Boşluk Miktarı – 8.3.1. Tabakalarda Boşluk Miktarı Bulunmasının Yöntem ve Kuralları\n8.4. Ekstraksiyon Deneyi – 8.4.1. Santrifüjlü Ekstraksiyon Deneyi – 8.4.1.2. Deney İçin Gerekli Numune Miktarları ve Numunenin Hazırlanması\n8.4. Ekstraksiyon Deneyi – 8.4.2. Refluks Ekstraktör Deneyi\n8.6. İş Yeri Karışımı – 8.6.1. İş Yeri Karışım Numunesi Alma\n8.6. İş Yeri Karışımı – 8.6.2. İş Yeri Karışım Numunesinin Saklanması\n8.7. Bitümlü Sıcak Karışım (asfalt) Plentlerinin Ayarlanması – 8.7.1. Plentlerin Özellikleri – 8.7.1.1. Drummix Tipi/Eleksiz Plentlerin Özellikleri\n8.7. Bitümlü Sıcak Karışım (asfalt) Plentlerinin Ayarlanması – 8.7.1. Plentlerin Özellikleri – 8.7.1.2. Batch Tipi/Elekli Plentlerin Özellikleri\n8.7. Bitümlü Sıcak Karışım (asfalt) Plentlerinin Ayarlanması – 8.7.2. Plent Ayarlarının Yapılması – 8.7.2.1. Drummix Tipi Plent Ayarlarının Yapılması\n8.7. Bitümlü Sıcak Karışım (asfalt) Plentlerinin Ayarlanması – 8.7.2. Plent Ayarlarının Yapılması – 8.7.2.2. Batch Tipi Plent Ayarlarının Yapılması",
           "D": "Tabakaların özgül ağırlığı tekniğine uygun olarak bulunur.\nTabakaların özgül ağırlığı tekniğine uygun olarak bulunur.\nTabakaların özgül ağırlığı tekniğine uygun olarak bulunur.\nTabakaların özgül ağırlığı tekniğine uygun olarak bulunur.\nTabakaların özgül ağırlığı tekniğine uygun olarak bulunur.\nTabakaların özgül ağırlığı tekniğine uygun olarak bulunur.\nLaboratuvar yoğunluk değeri bulunur.\nLaboratuvar yoğunluk değeri bulunur.\nLaboratuvar yoğunluk değeri bulunur.\nLaboratuvar yoğunluk değeri bulunur.\nLaboratuvar yoğunluk değeri bulunur.\nTabakalarda boşluk miktarı bulunur.\nTabakalarda boşluk miktarı bulunur.\nTabakalarda boşluk miktarı bulunur.\nTabakalarda boşluk miktarı bulunur.\nTabakalarda boşluk miktarı bulunur.",
-          "weights": "1,1,1,3,2,1,4,2,1,11,11,2,1,1,3,3"
+          "weights": "10,10,10,10,20,10,40,20,10,110,10,10,10,15,15,10"
         },
         {
           "theme": "Yol Güzergâhına Asfalt Serme ve Kontrolü",
@@ -810,7 +810,7 @@
           "hours": "10",
           "E": "10.1. Çimento Numunesi Almak için Araç Gereç Hazırlığı – 10.1.2. Numune Ölçü Araçları\n10.1. Çimento Numunesi Almak için Araç Gereç Hazırlığı – 10.1.3. Çimento Katkı Maddeleri – 10.1.3.1. Çimentoların Üretim Prosesi\n10.1. Çimento Numunesi Almak için Araç Gereç Hazırlığı – 10.1.3. Çimento Katkı Maddeleri – 10.1.3.2. Çimento Ana Tipleri / 10.1.3.3. Çimento Bileşenleri\n10.1. Çimento Numunesi Almak için Araç Gereç Hazırlığı – 10.1.3. Çimento Katkı Maddeleri – 10.1.3.4. Özel Çimentolar\n10.1. Çimento Numunesi Almak için Araç Gereç Hazırlığı – 10.1.3. Çimento Katkı Maddeleri – 10.1.3.5. Çimento Standart İşaretlemesi / 10.2. Çimentodan Deney Numunesi Alımı – 10.2.1. Çimento Numunesi Alma – 10.2.1.1. Numune Almada Dikkat Edilecek Hususlar\n10.2. Çimentodan Deney Numunesi Alımı – 10.2.1. Çimento Numunesi Alma – 10.2.1.2. Ambalajlanmış Çimentolardan Numune Alma\n10.2. Çimentodan Deney Numunesi Alımı – 10.2.1. Çimento Numunesi Alma – 10.2.1.3. Dökme Çimentodan Numune Alma\n10.2. Çimentodan Deney Numunesi Alımı – 10.2.1. Çimento Numunesi Alma – 10.2.1.4. Çimento Silolarından Numune Alma / 10.2.2. Numune Alma Tutanağı – 10.2.2.1. Tutanakta Bulunması Gereken Mecburi (Zorunlu) Bilgiler\n10.2. Çimentodan Deney Numunesi Alımı – 10.2.2. Numune Alma Tutanağı – 10.2.2.2. Tutanakta Bulunması Gereken İhtiyari (İsteğe Bağlı) Bilgiler\n10.2. Çimentodan Deney Numunesi Alımı – 10.2.3. Numunelerin Korunması / 10.2.4. Numunenin Sevk Edilmesi",
           "D": "Çimento numunesi almak için araç-gereçleri hazırlar.\nÇimento numunesi almak için araç-gereçleri hazırlar.\nÇimento numunesi almak için araç-gereçleri hazırlar.\nÇimento numunesi almak için araç-gereçleri hazırlar.\nÇimento numunesi almak için araç-gereçleri hazırlar.\nÇimentodan deney numunesi alır.\nÇimentodan deney numunesi alır.\nÇimentodan deney numunesi alır.\nÇimentodan deney numunesi alır.\nÇimentodan deney numunesi alır.",
-          "weights": "1,1,2,1,2,2,1,1,1,1"
+          "weights": "10,10,20,10,20,5,5,10,15,15"
         },
         {
           "theme": "Şantiyede Çimento Deneyleri",
@@ -835,7 +835,7 @@
           "hours": "20",
           "E": "14.1. Laboratuvarda Çimento Hacim Sabitliği Deneyi (ts En 196-3) – 14.1.1. Deney Araç Gereci\n14.1. Laboratuvarda Çimento Hacim Sabitliği Deneyi (ts En 196-3) – 14.1.2. Çimento Hamurunun Hazırlanması\n14.1. Laboratuvarda Çimento Hacim Sabitliği Deneyi (ts En 196-3) – 14.1.3. Hacim Sabitliği Deneyinin Yapılması\n14.1. Laboratuvarda Çimento Hacim Sabitliği Deneyi (ts En 196-3) – 14.1.4. Deney Raporu Hazırlama\n14.2. Özgül Yüzey Tayini Deneyi (ts En 196-6) – 14.2.2. Deneyin Yapılışı\n15.1. Çimentolarda Özgül Ağırlık Tayini Deneyi – 15.1.1. Deney Araç Gereç ve Ekipmanları\n15.1. Çimentolarda Özgül Ağırlık Tayini Deneyi – 15.1.2. Deneyin Yapılışı\n15.1. Çimentolarda Özgül Ağırlık Tayini Deneyi – 15.1.3. Deney Raporu Hazırlama\n15.2. Çimentolarda Tane Büyüklüğü Tayini – 15.2.2. Deneyin Yapılışı (Elle Eleme Yöntemiyle)\n15.2. Çimentolarda Tane Büyüklüğü Tayini – 15.2.3. Deneyin Yapılışı (Elek Sarsma Makinesiyle Eleme Yöntemi)",
           "D": "Laboratuvarda çimentodaki hacim sabitliği deneyi yapar.\nLaboratuvarda çimentodaki hacim sabitliği deneyi yapar.\nLaboratuvarda çimentodaki hacim sabitliği deneyi yapar.\nLaboratuvarda çimentodaki hacim sabitliği deneyi yapar.\nLaboratuvarda çimentodaki hacim sabitliği deneyi yapar.\nLaboratuvarda çimentodaki hacim sabitliği deneyi yapar.\nLaboratuvarda çimentodaki hacim sabitliği deneyi yapar.\nLaboratuvarda çimentodaki hacim sabitliği deneyi yapar.\nLaboratuvarda çimentodaki hacim sabitliği deneyi yapar.\nLaboratuvarda çimentodaki hacim sabitliği deneyi yapar.",
-          "weights": "1,1,1,5,9,9,3,4,1,1"
+          "weights": "10,5,5,50,90,15,15,40,10,170"
         },
         {
           "theme": "Çimento Özgül Ağırlık ve Tane Büyüklüğü Tayini",
@@ -1103,7 +1103,7 @@
           "hours": "5",
           "E": "10.1. Bilgisayarla Çizici Yönetim ve Görüntü Ayarları – 10.1.1. Çıktı Alma (Plot) İletişim Penceresi Açılması\n10.1. Bilgisayarla Çizici Yönetim ve Görüntü Ayarları – 10.1.2. Plot İletişim Penceresinde Yazdırma Ayarlarının Yapımı\n10.2. Bilgisayarla Çizim Çıktısı – 10.2.1. Proje Çeşidine Uygun Ölçek Çeşitleri\n10.2. Bilgisayarla Çizim Çıktısı – 10.2.2. İstenilen Ölçekte Proje Çıktısı Alma",
           "D": "Bilgisayarla çizici yönetim ve görüntü ayarları yapar.\nBilgisayarla çizici yönetim ve görüntü ayarları yapar.\nBilgisayarla çizici yönetim ve görüntü ayarları yapar.\nBilgisayarla çizici yönetim ve görüntü ayarları yapar.",
-          "weights": "1,6,1,1"
+          "weights": "10,60,10,10"
         }
       ],
       "hash": "4efebd915f7e715e91f6fb66edabe8985f22c3ee3943ffd71572f169e773fe79",
@@ -1143,7 +1143,7 @@
           "hours": "5",
           "E": "4.1.1. Fotoğraf İşleme Programı\n4.1.2. Araç Çubukları\n4.2. Render Görüntü Rötuşu – 4.2.1. Render Görüntüsünü Fotoğraf Düzenleme Programında Açma / 4.2.2. Rötuş İşlemleri\n4.2. Render Görüntü Rötuşu – 4.2.3. Basic Menüsü Komutları\n4.2. Render Görüntü Rötuşu – 4.2.4. HSL Adjustment Menüsü Komutları / 4.2.5. Effect Menüsü Komutları",
           "D": "Fotoğraf işleme programı kullanır.\nFotoğraf işleme programı kullanır.\nFotoğraf işleme programı kullanır.\nRender rötuşu yapar.\nRender rötuşu yapar.",
-          "weights": "2,1,1,1,1"
+          "weights": "5,5,10,5,5"
         }
       ],
       "hash": "eccc29136c3bc2cea28a88f336baffff198db181e552a4c548b643ee97bc5edf",
@@ -1171,35 +1171,35 @@
           "hours": "20",
           "E": "2.1. Bilgisayarla Zemin Kat Planı Elemanları\n2.2. Bilgisayarla Zemin Kat Planının İç ve Dış Ölçülendirmesi\n2.3. Bilgisayarla Zemin Kat Eleman ve Mahal Yazıları\n2.4. Bilgisayarla Zemin Kat Planı Tefriş ve Taramaları\n2.5. Bilgisayarla Zemin Kat Mahal Listesi ve Antet",
           "D": "Zemin kat planını CAD programında komutlarla çizer.\nZemin kat planını CAD programında komutlarla çizer.\nZemin kat planı ölçülendirme ve yazı ayarlarını CAD programındaki ilgili komutlarla yapar.\nCAD programında ilgili komutlarla zemin kat planına iç ve dış ölçülendirme yapar.\nZemin kat planı eleman ve mahal isimlerini oluşturduğu yazı stilleri",
-          "weights": "13,26,6,12,12"
+          "weights": "130,200,60,120,10"
         },
         {
           "theme": "Bilgisayarla Çok Katlı Konut Binası Normal Kat Planı Çizimi",
           "hours": "10",
           "E": "3.1. Bilgisayarla Normal Kat Planı Elemanları\n3.2. Bilgisayarla Normal Kat Planının İç ve Dış Ölçülendirmesi\n3.3. Bilgisayarla Normal Kat Eleman ve Mahal Yazıları\n3.4. Bilgisayarla Normal Kat Planı Tefriş ve Taramaları\n3.5. Bilgisayarla Normal Kat Mahal Listesi ve Antet",
           "D": "Normal kat planını CAD programında komutlarla çizer.\nCAD programında ilgili komutlarla normal kat planına iç ve dış ölçülendirme yapar.\nNormal kat planı eleman ve mahal isimlerini oluşturduğu yazı stilleri ile CAD programında yazar.\nNormal kat planı tefriş ve taramalarını CAD programında yapar.\nNormal kat planı mahal listesi ve antedini CAD programında çeşitli komutlarla yapar.",
-          "weights": "12,9,6,9,9"
+          "weights": "120,90,60,90,10"
         },
         {
           "theme": "Bilgisayarla Çok Katlı Konut Binası Bodrum Kat Planı Çizimi",
           "hours": "10",
           "E": "4.1. Bilgisayarla Bodrum Kat Planı Elemanları\n4.2. Bilgisayarla Bodrum Kat Planının İç ve Dış Ölçülendirmesi\n4.3. Bilgisayarla Bodrum Kat Eleman ve Mahal Yazıları\n4.4. Bilgisayarla Bodrum Kat Planı Tefriş ve Taramalar\n4.5. Bilgisayarla Bodrum Kat Mahal Listesi ve Antet",
           "D": "Bodrum kat planını CAD programında komutlarla çizer.\nBodrum kat planını CAD programında komutlarla çizer.\nBodrum kat planını CAD programında komutlarla çizer.\nCAD programında ilgili komutlarla bodrum kat planına iç ve dış ölçülendirme yapar.\nCAD programında ilgili komutlarla bodrum kat planına iç ve dış ölçülendirme yapar.",
-          "weights": "11,8,6,9,9"
+          "weights": "110,80,60,90,10"
         },
         {
           "theme": "Bilgisayarla Çok Katlı Konut Binası Çatı Plan ve Kesit Çizimleri",
           "hours": "30",
           "E": "5.1. BiLGiSAYARLA KIRMA ÇATI TANZiMi\n5.2. BiLGiSAYARLA KIRMA ÇATI PLANI\n5.3. BiLGiSAYARLA KIRMA ÇATI KESiTLERi\n5.4. BiLGiSAYARLA ÇATI PLANININ YAZI VE ÖLÇÜLENDiRMESi\n5.5. BiLGiSAYARLA ÇATI MAKAS VE DETAYLARI\n5.6. BiLGiSAYARLA ÇATI PLANI TARAMALARI VE ANTET",
           "D": "CAD programında kırma çatı tanzimini yapar.\nCAD programında kırma çatı plan çizimini yapar.\nCAD programında kırma çatı kesit çizimini yapar.\nCAD programında kırma çatı planının yazı ve ölçülendirmesini yapar.\nCAD programında çatı makası ve detay çizimlerini yapar.\nCAD programında çatı planının taramalarını ve antedi yapar.",
-          "weights": "6,5,4,1,5,5"
+          "weights": "60,50,40,10,50,10"
         },
         {
           "theme": "Bilgisayarla Çok Katlı Konut Binası Görünüş Çizimleri",
           "hours": "20",
           "E": "6.1. BiLGiSAYARLA BiNA ÖN CEPHE GÖRÜNÜŞÜ\n6.2. BiLGiSAYARLA BiNA ARKA CEPHE GÖRÜNÜŞÜ\n6.3. Bilgisayarla Bina Sağ Yan Cephe Görünüşü\n6.4. BiLGiSAYARLA BiNA SOL YAN CEPHE GÖRÜNÜŞÜ",
           "D": "CAD programında bina ön cephe çizimini yapar.\nCAD programında bina arka cephe çizimini yapar.\nCAD programında bina sağ yan cephe çizimini yapar.\nCAD programında bina sol yan cephe çizimini yapar.",
-          "weights": "10,8,10,10"
+          "weights": "100,80,100,10"
         },
         {
           "theme": "Bilgisayarla Çok Katlı Konut Binası Kesit Çizimleri",
@@ -1212,7 +1212,7 @@
           "hours": "10",
           "E": "8.1. Vaziyet Planı\n8.2. Vaziyet Planında Bina Kesitleri\n8.3. Ölçülendirme ve Pafta Bilgileri\n8.4. Pafta, Tefriş ve Donatım\n8.5. Çizici (plotter) Ayarları ve Çıktı",
           "D": "CAD programında vaziyet planı çizimini yapar.\nCAD programında vaziyet planına bina kesitlerinin çizimini yapar.\nCAD programında vaziyet planının ölçülendirme ve yazılarını yazar.\nCAD programında vaziyet planı tefriş ve donatımını yapar.\nÇıktı (Plotter) ayarlarını yapar.",
-          "weights": "5,2,8,2,2"
+          "weights": "50,20,80,20,10"
         },
         {
           "theme": "İkamet Amaçlı Olmayan Bina Etüdü",
@@ -1231,7 +1231,7 @@
           "hours": "20",
           "E": "13.1. BiLGiSAYARLA KIRMA ÇATI TANZiMi\n13.2. BiLGiSAYARLA KIRMA ÇATI PLANI\n13.3. BiLGiSAYARLA KIRMA ÇATI KESiTLERi\n13.4. BiLGiSAYARLA ÇATI PLANININ YAZI VE ÖLÇÜLENDiRMESi\n13.5. BiLGiSAYARLA ÇATI MAKAS VE DETAYLARI\n13.6. BiLGiSAYARLA ÇATI PLANI TARAMALARI VE ANTET",
           "D": "Normal kat planını CAD programında komutlarla çizer.\nNormal kat planını CAD programında komutlarla çizer.\nCAD programında ilgili komutlarla normal kat planına iç ve dış ölçülendirme yapar.\nNormal kat planı eleman ve mahal isimlerini oluşturduğu yazı stilleri ile CAD programında yazar.\nNormal kat planı tefriş ve taramalarını CAD programında yapar.\nNormal kat planı mahal listesi ve antedini CAD programında çeşitli komutlarla yapar.",
-          "weights": "5,6,4,2,5,5"
+          "weights": "50,60,40,20,50,10"
         },
         {
           "theme": "Bilgisayarla İkamet Amaçlı Olmayan Bina Bodrum Kat Planı Çizimi",
@@ -1262,7 +1262,7 @@
           "hours": "20",
           "E": "16.1. Vaziyet Planı Çizimi\n16.2. Vaziyet Planında Bina Kesitleri\n16.3. Ölçülendirme ve Pafta Bilgileri\n16.4. Pafta, Tefriş ve Donatım\n16.5. Çizici (plotter) Ayarları ve Çıktı",
           "D": "CAD programında vaziyet planı çizimini yapar.\nCAD programında vaziyet planına bina kesitlerinin çizimini yapar.\nCAD programında vaziyet planının ölçülendirme ve yazılarını yazar.\nCAD programında vaziyet planı tefriş ve donatımını yapar.\nÇıktı (Plotter) ayarlarını yapar.",
-          "weights": "5,2,7,2,2"
+          "weights": "50,20,70,20,10"
         }
       ],
       "hash": "a68b7d5cee1c08eea61db54f6d77e55fea162a63a3e86bc7e8062ac48d112d4d",
@@ -1353,21 +1353,21 @@
           "hours": "30",
           "E": "2.1. Bilgisayarla Üç Boyutlu Çizim ve Model Oluşturma – 2.1.1. Mimari Projeye Uygun Taşıyıcı Sistem Elemanlarının İki Boyutlu Çizimi\n2.1. Bilgisayarla Üç Boyutlu Çizim ve Model Oluşturma – 2.1.2. İki Boyutlu Çizimden Üç Boyutlu Model Oluşturma\n2.2. Bilgisayarla Üç Boyutlu Modelleri Düzenleme – 2.2.1. Üç Boyutlu Modeli Düzenleme Araçları\n2.2. Bilgisayarla Üç Boyutlu Modelleri Düzenleme – 2.2.2. Düzenleme Komutları Kullanılarak Oluşturulan Modelin Düzenlenmesi\n2.3. Bilgisayarla Oluşturulan Modeli Resme (render) Dönüştürme – 2.3.1. Modeli Resme (Render Alma) Dönüştürme Komut ve Ayarları\n2.3. Bilgisayarla Oluşturulan Modeli Resme (render) Dönüştürme – 2.3.2. Render Alma ve Sonuç Analizi",
           "D": "Yapısal tasarım ve analiz programını kullanarak iki boyutlu çizim ve model oluşturur.\nYapısal tasarım ve analiz programını kullanarak iki boyutlu çizim ve model oluşturur.\nYapısal tasarım ve analiz programını kullanarak üç boyutlu modelleri düzenler.\nYapısal tasarım ve analiz programını kullanarak üç boyutlu modelleri düzenler.\nYapısal tasarım ve analiz programında oluşturduğu modeli resme (render) dönüştürür.\nYapısal tasarım ve analiz programında oluşturduğu modeli resme (render) dönüştürür.",
-          "weights": "5,8,2,3,5,5"
+          "weights": "50,80,20,30,50,100"
         },
         {
           "theme": "Bilgisayarla Statik Yapı Elemanları Donatı Detay Modellemeleri",
           "hours": "50",
           "E": "3.1. Bilgisayarla Kolon, Perde Duvar Donatının Açılımı ve Detay Modellemeleri – 3.1.1. Betonarme Yapının Taşıyıcı Elemanlarından Kolon ve Perde Duvar – 3.1.1.1. Kolon\n3.1. Bilgisayarla Kolon, Perde Duvar Donatının Açılımı ve Detay Modellemeleri – 3.1.1. Betonarme Yapının Taşıyıcı Elemanlarından Kolon ve Perde Duvar – 3.1.1.2. Perde Duvar\n3.1. Bilgisayarla Kolon, Perde Duvar Donatının Açılımı ve Detay Modellemeleri – 3.1.2. Kolon ve Perde Duvar Donatısı ve Donatı Açılımı Modelleme – 3.1.2.1. Kolon Donatısı ve Donatı Açılımı Modelleme\n3.1. Bilgisayarla Kolon, Perde Duvar Donatının Açılımı ve Detay Modellemeleri – 3.1.2. Kolon ve Perde Duvar Donatısı ve Donatı Açılımı Modelleme – 3.1.2.2. Perde Duvar Donatısı ve Donatı Açılımı Modelleme\n3.2. Bilgisayarla Plak, Asmolen Döşeme Donatının Açılımı ve Detay Modellemeleri – 3.2.1. Betonarme Yapının Taşıyıcı Elemanlarından Döşeme ve Çeşitleri – 3.2.1.1. Kirişli Plak Döşemeler (Geleneksel Döşemeler)\n3.2. Bilgisayarla Plak, Asmolen Döşeme Donatının Açılımı ve Detay Modellemeleri – 3.2.1. Betonarme Yapının Taşıyıcı Elemanlarından Döşeme ve Çeşitleri – 3.2.1.2. Kirişsiz Plak Döşemeler (Mantar Döşemeler)\n3.2. Bilgisayarla Plak, Asmolen Döşeme Donatının Açılımı ve Detay Modellemeleri – 3.2.1. Betonarme Yapının Taşıyıcı Elemanlarından Döşeme ve Çeşitleri – 3.2.1.3. Dişli Döşemeler (Nervürlü ve Asmolen Döşemeler)\n3.2. Bilgisayarla Plak, Asmolen Döşeme Donatının Açılımı ve Detay Modellemeleri – 3.2.2. Plak ve Asmolen Döşeme Donatısı ve Donatı Açılımının Modellemesi – 3.2.2.1. Plak Döşeme\n3.2. Bilgisayarla Plak, Asmolen Döşeme Donatının Açılımı ve Detay Modellemeleri – 3.2.2. Plak ve Asmolen Döşeme Donatısı ve Donatı Açılımının Modellemesi – 3.2.2.2. Asmolen Döşeme\n3.3. Bilgisayarla Kiriş Donatı Açılım ve Detay Modellemeleri – 3.3.1. Betonarme Yapının Taşıyıcı Elemanlarından Kiriş – 3.3.1.1. Kiriş Çeşitleri\n3.3. Bilgisayarla Kiriş Donatı Açılım ve Detay Modellemeleri – 3.3.1. Betonarme Yapının Taşıyıcı Elemanlarından Kiriş – 3.3.1.2. Mesnetlenme (Destek) Koşullarına Göre Kirişler\n3.3. Bilgisayarla Kiriş Donatı Açılım ve Detay Modellemeleri – 3.3.1. Betonarme Yapının Taşıyıcı Elemanlarından Kiriş – 3.3.1.3. Kesit Şekillerine Göre Kirişler\n3.3. Bilgisayarla Kiriş Donatı Açılım ve Detay Modellemeleri – 3.3.1. Betonarme Yapının Taşıyıcı Elemanlarından Kiriş – 3.3.1.4. Konum ve Görevlerine Göre Kirişler\n3.3. Bilgisayarla Kiriş Donatı Açılım ve Detay Modellemeleri – 3.3.1. Betonarme Yapının Taşıyıcı Elemanlarından Kiriş – 3.3.1.5. Betonarme Kiriş Elemanları\n3.3. Bilgisayarla Kiriş Donatı Açılım ve Detay Modellemeleri – 3.3.2. Kiriş Donatısı ve Donatı Açılımı Modelleme\n3.4. Bilgisayarla Yüzeysel, Derin Temel Donatı Açılım ve Detay Modellemeleri – 3.4.1. Betonarme Yapının Taşıyıcı Elemanlarından Temel – 3.4.1.1. Yüzeysel (Sığ) Temel\n3.4. Bilgisayarla Yüzeysel, Derin Temel Donatı Açılım ve Detay Modellemeleri – 3.4.1. Betonarme Yapının Taşıyıcı Elemanlarından Temel – 3.4.1.2. Derin Temel\n3.4. Bilgisayarla Yüzeysel, Derin Temel Donatı Açılım ve Detay Modellemeleri – 3.4.2. Yüzeysel ve Derin Temel Donatısı ve Donatı Açılımı Modelleme – 3.4.2.1. Yüzeysel Temel Donatısı ve Donatı Açılımı Modelleme\n3.4. Bilgisayarla Yüzeysel, Derin Temel Donatı Açılım ve Detay Modellemeleri – 3.4.2. Yüzeysel ve Derin Temel Donatısı ve Donatı Açılımı Modelleme – 3.4.2.2. Derin Temel Donatısı ve Donatı Açılımı Modellemesi\n3.5. Bilgisayarla İstinat Duvarı Donatı Açılım ve Detay Modellemeleri – 3.5.1. İstinat Duvarı ve Çeşitleri – 3.5.1.1. Ağırlık Tipi (Masif) İstinat Duvarı\n3.5. Bilgisayarla İstinat Duvarı Donatı Açılım ve Detay Modellemeleri – 3.5.1. İstinat Duvarı ve Çeşitleri – 3.5.1.2. Betonarme İstinat Duvarı\n3.5. Bilgisayarla İstinat Duvarı Donatı Açılım ve Detay Modellemeleri – 3.5.1. İstinat Duvarı ve Çeşitleri – 3.5.1.3. Özel (Esnek veya Destekli) İstinat Duvarları\n3.5. Bilgisayarla İstinat Duvarı Donatı Açılım ve Detay Modellemeleri – 3.5.2. İstinat Duvarının Donatısı ve Donatı Açılımının Modellemesi",
           "D": "Yapısal tasarım ve analiz programını kullanarak kolon, perde duvar donatı açılım ve detay modellemeleri yapar.\nYapısal tasarım ve analiz programını kullanarak kolon, perde duvar donatı açılım ve detay modellemeleri yapar.\nYapısal tasarım ve analiz programını kullanarak kolon, perde duvar donatı açılım ve detay modellemeleri yapar.\nYapısal tasarım ve analiz programını kullanarak kolon, perde duvar donatı açılım ve detay modellemeleri yapar.\nYapısal tasarım ve analiz programını kullanarak kolon, perde duvar donatı açılım ve detay modellemeleri yapar.\nYapısal tasarım ve analiz programını kullanarak kolon, perde duvar donatı açılım ve detay modellemeleri yapar.\nYapısal tasarım ve analiz programını kullanarak kolon, perde duvar donatı açılım ve detay modellemeleri yapar.\nYapısal tasarım ve analiz programını kullanarak kolon, perde duvar donatı açılım ve detay modellemeleri yapar.\nYapısal tasarım ve analiz programını kullanarak plak, asmolen döşeme donatı açılım ve detay modellemeleri yapar.\nYapısal tasarım ve analiz programını kullanarak plak, asmolen döşeme donatı açılım ve detay modellemeleri yapar.\nYapısal tasarım ve analiz programını kullanarak plak, asmolen döşeme donatı açılım ve detay modellemeleri yapar.\nYapısal tasarım ve analiz programını kullanarak plak, asmolen döşeme donatı açılım ve detay modellemeleri yapar.\nYapısal tasarım ve analiz programını kullanarak plak, asmolen döşeme donatı açılım ve detay modellemeleri yapar.\nYapısal tasarım ve analiz programını kullanarak plak, asmolen döşeme donatı açılım ve detay modellemeleri yapar.\nYapısal tasarım ve analiz programını kullanarak plak, asmolen döşeme donatı açılım ve detay modellemeleri yapar.\nYapısal tasarım ve analiz programını kullanarak plak, asmolen döşeme donatı açılım ve detay modellemeleri yapar.\nYapısal tasarım ve analiz programını kullanarak kiriş donatı\nYapısal tasarım ve analiz programını kullanarak kiriş donatı\nYapısal tasarım ve analiz programını kullanarak kiriş donatı\nYapısal tasarım ve analiz programını kullanarak kiriş donatı\nYapısal tasarım ve analiz programını kullanarak kiriş donatı\nYapısal tasarım ve analiz programını kullanarak kiriş donatı\nYapısal tasarım ve analiz programını kullanarak kiriş donatı",
-          "weights": "2,1,7,3,3,3,2,4,6,6,1,1,1,1,5,1,1,5,3,3,3,1,1"
+          "weights": "20,10,70,30,7,7,7,40,60,5,5,3,3,3,50,10,10,50,30,3,3,3,200"
         },
         {
           "theme": "Bilgisayarla Çelik Yapı Elemanları Birleşim Detay Modellemeleri",
           "hours": "45",
           "E": "4.1. Bilgisayarla Çelik Kolon-kiriş Birleşim Detay Modellemeleri – 4.1.1. Detay Oluşturma ve Düzenleme Araçları\n4.1. Bilgisayarla Çelik Kolon-kiriş Birleşim Detay Modellemeleri – 4.1.2. Kolon, Kiriş Birleşimleri ve Yöntemleri\n4.1. Bilgisayarla Çelik Kolon-kiriş Birleşim Detay Modellemeleri – 4.1.3. Farklı Düğüm Noktalarına Ait Kolon, Kiriş Birleşim Modellemeleri\n4.2. Bilgisayarla Çelik Kolon-temel Birleşim Detay Modellemeleri – 4.2.1. Kolon Temel Birleşimleri ve Yöntemleri\n4.2. Bilgisayarla Çelik Kolon-temel Birleşim Detay Modellemeleri – 4.2.2. Farklı Düğüm Noktalarına Ait Kolon-Temel Birleşim Modellemelerin Yapılması\n4.3. Bilgisayarla Çelik Kiriş-döşeme Birleşim Detay Modellemeleri – 4.3.1. Çelik Kiriş Döşeme Birleşimleri ve Yöntemleri\n4.3. Bilgisayarla Çelik Kiriş-döşeme Birleşim Detay Modellemeleri – 4.3.2. Farklı Düğüm Noktalarına Ait Kiriş Döşeme Birleşim Modellerinin Yapılması\n4.4. Bilgisayarla Çelik, Tek Kollu, Ara Sahanlıklı Merdiven Modellemeleri – 4.4.1. Çelik Merdiven Yapım Malzemeleri ve Teknikleri\n4.4. Bilgisayarla Çelik, Tek Kollu, Ara Sahanlıklı Merdiven Modellemeleri – 4.4.2. Çelik, Tek Kollu, Ara Sahanlıklı Merdiven Modellemesi\n4.5. Bilgisayarla Çelik Çatı Makası Modellemeleri – 4.5.1. Çelik Çatı Makası Çeşitleri ve Özellikleri\n4.5. Bilgisayarla Çelik Çatı Makası Modellemeleri – 4.5.2. Çelik Çatı Makası Modellemesi\n4.6. Bilgisayarla Çelik Çatı Makasının İmalat Resimlerini (skeçleri) Oluşturma ve – 4.6.1. Modellemesi Yapılan Elemanların, İmalat Resimleri Paftasının Oluşturulması ve Çıktı Alınması",
           "D": "Yapısal tasarım ve analiz programını kullanarak çelik kolon- kiriş birleşim detay modellemeleri yapar.\nYapısal tasarım ve analiz programını kullanarak çelik kolon- kiriş birleşim detay modellemeleri yapar.\nYapısal tasarım ve analiz programını kullanarak çelik kolon- kiriş birleşim detay modellemeleri yapar.\nYapısal tasarım ve analiz programını kullanarak çelik kolon- temel birleşim detay modellemeleri yapar.\nYapısal tasarım ve analiz programını kullanarak çelik kolon- temel birleşim detay modellemeleri yapar.\nYapısal tasarım ve analiz programını kullanarak çelik kiriş döşeme birleşim detay modellemeleri yapar.\nYapısal tasarım ve analiz programını kullanarak çelik kiriş döşeme birleşim detay modellemeleri yapar.\nYapısal tasarım ve analiz programını kullanarak çelik kiriş döşeme birleşim detay modellemeleri yapar.\nYapısal tasarım ve analiz programını kullanarak çelik tek kollu ara sahanlıklı merdiven modellemeleri yapar.\nYapısal tasarım ve analiz programını kullanarak çelik tek kollu ara sahanlıklı merdiven modellemeleri yapar.\nYapısal tasarım ve analiz programını kullanarak çelik çatı makası modellemeleri yapar.\nYapısal tasarım ve analiz programını kullanarak çelik çatı makası modellemeleri yapar.",
-          "weights": "4,4,2,1,2,2,2,2,2,1,2,2"
+          "weights": "40,10,10,10,20,10,10,10,10,10,20,180"
         },
         {
           "theme": "Bilgisayarla Çelik Uzay Kafes Sistem ve Detay Modellemeleri",
@@ -1467,7 +1467,7 @@
           "hours": "10",
           "E": "16.1. Kırmızı Hat Çiziminden Sonra Oluşabilecek Düşey Açık ve Düşey Kapalı Kurp – 16.1.1. Görüş Mesafeleri\n16.1. Kırmızı Hat Çiziminden Sonra Oluşabilecek Düşey Açık ve Düşey Kapalı Kurp – 16.1.2. Düşey Kurpta, Kurp Uzunluğunun Hesabı\n16.1. Kırmızı Hat Çiziminden Sonra Oluşabilecek Düşey Açık ve Düşey Kapalı Kurp – 16.1.3. Düşey Kurp Elemanlarının Hesabı\n16.3. Kırmızı Hat Çiziminden Sonra Oluşabilecek Yatay Kurp Hesapları – 16.3.1. Minumum Kurp Yarıçapının Hesabı\n16.3. Kırmızı Hat Çiziminden Sonra Oluşabilecek Yatay Kurp Hesapları – 16.3.2. Yatay Kurpta Dever Hesabı\n16.3. Kırmızı Hat Çiziminden Sonra Oluşabilecek Yatay Kurp Hesapları – 16.3.3. Yatay Kurp Elemanlarının Hesabı",
           "D": "Bilgisayarla belirlenen güzergâhın profilini alarak yapılabilirliğini tespit eder.\nBilgisayarla belirlenen güzergâhı topoğrafik harita üzerinde belirtir.\nBilgisayarla tespit edilen koridordan etüt alarak yol plan profilini geçirir.\nBilgisayarla sıfır poligonunu/poligonlarını çizer.\nBilgisayarla çizilen sıfır poligonlarında etüt yaparak en uygun poligon/poligonların seçimini yapar.\nBilgisayarla belirlenen sıfır poligonlarını dikkate alarak proje esaslarına göre kesin güzergâhı, some noktaları ve aliymanlarını çizer.",
-          "weights": "1,2,5,1,1,1"
+          "weights": "10,20,50,10,10,50"
         },
         {
           "theme": "Bilgisayarla Yol Projelerinde En Kesit Çizimleri",
@@ -1588,42 +1588,42 @@
           "hours": "10",
           "E": "1.1. Çizim Temel Bilgileri ve Paket Program – 1.1.1. CAD Programı Menüleri\n1.1. Çizim Temel Bilgileri ve Paket Program – 1.1.2. CAD Programında Koordinat Sistemi\n1.2. Çizim Ayarları – 1.2.1. Çizim Sınırları\n1.2. Çizim Ayarları – 1.2.2. Çizim Sınır Ayarları / 1.3. Ekran Kontrolü – 1.3.1. Araç Çubukları ve Düzenlenmesi\n1.3. Ekran Kontrolü – 1.3.2. Çizim Programında Komut Seçimi\n1.3. Ekran Kontrolü – 1.3.3. Ekran Kontrol Komutları\n1.4. İki Boyutlu Çizim Komutları – 1.4.1. Nokta Yakalama Komutları (Osnap) / 1.4.2. Katman Ayarları\n1.4. İki Boyutlu Çizim Komutları – 1.4.3. İki Boyutlu Çizim Komutlarıyla Basit Geometrik Şekiller\n1.5. Bilgisayarla Dosyalama – 1.5.1. Yeni Çalışma Sayfası\n1.5. Bilgisayarla Dosyalama – 1.5.2. İki Boyutlu Çizim Komutlarıyla Geometrik Şekiller / 1.5.3. Çalışma Sayfasına İsim Verme ve Kaydetme / Farklı Kaydetme",
           "D": "Çizim programında temel bilgilerle paket programı çalıştırır.\nÇizim programında temel bilgilerle paket programı çalıştırır.\nCAD programında çizim ayarlarını yapar.\nCAD programında çizim ayarlarını yapar.\nCAD programında ekran kontrolünü yapar.\nCAD programında ekran kontrolünü yapar.\nCAD programında iki boyutlu çizim komutları ile çalışır.\nCAD programında iki boyutlu çizim komutları ile çalışır.\nCAD programında çizdiği planı dosyalar.\nCAD programında çizdiği planı dosyalar.",
-          "weights": "2,2,2,4,1,2,3,3,1,1"
+          "weights": "20,13,13,13,10,20,30,30,10,50"
         },
         {
           "theme": "Bilgisayarla Kapı ve Pencere Çizimi",
           "hours": "20",
           "E": "2.1. Katman Ayarları\n2.2. Bilgisayarla Geometrik Şekiller\n2.3. Bilgisayarla Kapı Çizimi\n2.4. Bilgisayarla Pencere Çizimi\n2.5. Bilgisayarla Topal Kapı Çizimleri\n2.6. Kapı ve Pencere Blokları Oluşturma",
           "D": "CAD programında katman ayarlarını yapar.\nCAD programında geometrik şekilleri iki boyutlu çizim komutları ile çizer.\nKapıları iki boyutlu çizim komutları ile CAD programında çizer.\nPencereleri iki boyutlu çizim komutları ile CAD programında çizer.\nTopal kasayı iki boyutlu çizim komutları ile CAD programında çizer.\nCAD programında kapı ve pencere bloğu oluşturur.",
-          "weights": "2,2,9,6,5,5"
+          "weights": "10,10,90,60,50,40"
         },
         {
           "theme": "Bilgisayarla Alçı Kartonpiyer Model Çizimi",
           "hours": "20",
           "E": "3.1. Bilgisayarla Kartonpiyer Kesit, Görünüş ve Detay Resimleri Çizimi – 3.1.1. CAD Programında Kartonpiyer Kesitinin Boyutlandırılarak Çizimi\n3.1. Bilgisayarla Kartonpiyer Kesit, Görünüş ve Detay Resimleri Çizimi – 3.1.2. CAD Programında Kartonpiyer Görünüş ve Detay Resimleri Çizimi\n3.2. Bilgisayarla Dökme Tavan Kesit, Görünüş ve Detay Resimlerinin Çizimi – 3.2.1. Çizim Programında Dökme Tavan Kesit ve Görünüş Çizimi\n3.2. Bilgisayarla Dökme Tavan Kesit, Görünüş ve Detay Resimlerinin Çizimi – 3.2.2. Çizim Programında Dökme Tavan Detay Resimleri Çizimi\n3.3. Bilgisayarla Dökme Desen Kesit, Görünüş ve Detay Resimlerinin Çizimi – 3.3.1. Çizim Programında Dökme Desen Kesit ve Görünüş Çizimi\n3.3. Bilgisayarla Dökme Desen Kesit, Görünüş ve Detay Resimlerinin Çizimi – 3.3.2. Çizim Programında Dökme Desen Detay Çizimi",
           "D": "Bilgisayarla kartonpiyer kesit, görünüş ve detay resimlerini çizer.\nBilgisayarla kartonpiyer kesit, görünüş ve detay resimlerini çizer.\nBilgisayarla kartonpiyer kesit, görünüş ve detay resimlerini çizer.\nÇizim programında bilgisayarla dökme tavan kesit görünüş ve detay resimlerini çizer.\nÇizim programında bilgisayarla dökme tavan kesit görünüş ve detay resimlerini çizer.\nÇizim programında bilgisayarla dökme tavan kesit görünüş ve detay resimlerini çizer.",
-          "weights": "3,3,4,2,5,5"
+          "weights": "30,30,40,20,50,30"
         },
         {
           "theme": "Bilgisayarla Alçı Levha Kaplama Çizimi",
           "hours": "20",
           "E": "4.1. Bilgisayarla Alçı Levha ile Asma Tavan Kesit, Görünüş ve Detay Çizimi – 4.1.1. Çizim Programında Alçı Levhayla Asma Tavan Kesit ve Görünüş Çizimi\n4.1. Bilgisayarla Alçı Levha ile Asma Tavan Kesit, Görünüş ve Detay Çizimi – 4.1.2. Çizim Programında Alçı Levhayla Asma Tavan Detay Çizimi\n4.2. Bilgisayarla Alçı Levha ile Duvar Giydirme Kesit, Görünüş ve Detay Çizimi – 4.2.1. Çizim Programında Alçı Levhayla Duvar Giydirme Kesit ve Görünüş Çizimi\n4.2. Bilgisayarla Alçı Levha ile Duvar Giydirme Kesit, Görünüş ve Detay Çizimi – 4.2.2. Çizim Programında Alçı Levhayla Duvar Giydirme Detayları Çizimi\n4.3. Bilgisayarla Alçı Levha ile Yer Döşeme Kesit, Görünüş ve Detay Çizimi – 4.3.1. Çizim Programında Alçı Levhayla Yer Döşeme Kesit ve Görünüş Çizimi\n4.3. Bilgisayarla Alçı Levha ile Yer Döşeme Kesit, Görünüş ve Detay Çizimi – 4.3.2. Çizim Programında Alçı Levhayla Yer Döşeme Detayları Çizimi",
           "D": "Bilgisayarla alçı levha ile asma tavan kesit görünüş ve detay çizer.\nBilgisayarla alçı levha ile asma tavan kesit görünüş ve detay çizer.\nBilgisayarla alçı levha ile duvar giydirme kesit görünüş ve detay çizer.\nBilgisayarla alçı levha ile duvar giydirme kesit görünüş ve detay çizer.\nBilgisayarla alçı levha ile yer döşeme kesit görünüş ve detay çizer.\nBilgisayarla alçı levha ile yer döşeme kesit görünüş ve detay çizer.",
-          "weights": "4,3,3,2,4,4"
+          "weights": "40,30,30,20,40,30"
         },
         {
           "theme": "Bilgisayarla Alçı Levha Duvar Çizimleri",
           "hours": "15",
           "E": "5.1. Bilgisayarla Alçı Levha ile Bölme Duvar Kesit, Görünüş ve Detayları – 5.1.1. Çizim Programında Alçı Levhayla Bölme Duvar Görünüş Çizimi\n5.1. Bilgisayarla Alçı Levha ile Bölme Duvar Kesit, Görünüş ve Detayları – 5.1.2. Çizim Programında Alçı Levhayla Bölme Duvar Kesiti Çizimi\n5.1. Bilgisayarla Alçı Levha ile Bölme Duvar Kesit, Görünüş ve Detayları – 5.1.3. Çizim Programında Alçı Levhayla Bölme Duvar Detayları Çizimi\n5.2. Bilgisayarla Alçı Levha ile Şaft Duvar Kaplama Kesit, Görünüş ve Detayları – 5.2.1. Çizim Programında Alçı Levhayla Şaft Duvar Görünüş Çizimi\n5.2. Bilgisayarla Alçı Levha ile Şaft Duvar Kaplama Kesit, Görünüş ve Detayları – 5.2.2. Çizim Programında Alçı Levhayla Şaft Duvar Kesiti Çizimi\n5.2. Bilgisayarla Alçı Levha ile Şaft Duvar Kaplama Kesit, Görünüş ve Detayları – 5.2.3. Çizim Programında Alçı Levhayla Şaft Duvar Detayları Çizimi",
           "D": "Bilgisayarla alçı levha ile bölme duvar kesit, görünüş ve detaylarını çizer.\nBilgisayarla alçı levha ile bölme duvar kesit, görünüş ve detaylarını çizer.\nBilgisayarla alçı levha ile bölme duvar kesit, görünüş ve detaylarını çizer.\nBilgisayarla alçı levha ile şaft duvar kaplama kesit, görünüş ve detaylarını çizer.\nBilgisayarla alçı levha ile şaft duvar kaplama kesit, görünüş ve detaylarını çizer.\nBilgisayarla alçı levha ile şaft duvar kaplama kesit, görünüş ve detaylarını çizer.",
-          "weights": "5,1,5,2,2,2"
+          "weights": "50,10,50,20,20,10"
         },
         {
           "theme": "Bilgisayarla Çelik Yapı Elemanlarına Alçı Levha Kaplama Çizimi",
           "hours": "15",
           "E": "6.1. Bilgisayarla Alçı Levha ile Çelik Kolon-kiriş Kaplama Kesit ve Görünüşlerinin – 6.1.1. Çizim Programında Alçı Levhayla Çelik Kolon-Kiriş Kaplama Görünüş Çizimi\n6.1. Bilgisayarla Alçı Levha ile Çelik Kolon-kiriş Kaplama Kesit ve Görünüşlerinin – 6.1.2. Çizim Programında Alçı Levhayla Çelik Kolon-Kiriş Kaplama Kesit Çizimi\n6.2. Bilgisayarla Alçı Levha ile Çelik Kolon-kiriş Kaplama Detaylarını Çizimi – 6.2.1. Çizim Programında Alçı Levhayla Çelik Kolon-Kiriş Kaplama Detayları Çizim Prensipleri\n6.2. Bilgisayarla Alçı Levha ile Çelik Kolon-kiriş Kaplama Detaylarını Çizimi – 6.2.2. Çizim Programında Alçı Levhayla Çelik Kolon-Kiriş Kaplama Detayları Çizimi",
           "D": "Bilgisayarla alçı levha ile çelik kolon-kiriş kaplama kesit ve görünüşlerini çizer.\nBilgisayarla alçı levha ile çelik kolon-kiriş kaplama kesit ve görünüşlerini çizer.\nBilgisayarla alçı levha ile çelik kolon-kiriş kaplama kesit ve görünüşlerini çizer.\nBilgisayarla alçı levha ile çelik kolon-kiriş kaplama kesit ve görünüşlerini çizer.",
-          "weights": "4,1,1,1"
+          "weights": "40,10,20,20"
         },
         {
           "theme": "Bilgisayarla Çatı Yalıtım Detayları Çizimi",
@@ -1636,7 +1636,7 @@
           "hours": "15",
           "E": "8.1. Bilgisayarda İç Cephe Yüzey Yalıtım Detay Çizimi\n8.2. Bilgisayarda Dış Cephe Yüzey Yalıtım Detay Çizimi",
           "D": "Bilgisayarla iç cephe yüzey yalıtım detaylarını çizer.\nBilgisayarla dış cephe yüzey yalıtım detaylarını çizer.",
-          "weights": "4,4"
+          "weights": "40,10"
         },
         {
           "theme": "Bilgisayarla Döşeme ve Temel Yalıtım Detayları Çizimi",
@@ -1649,14 +1649,14 @@
           "hours": "25",
           "E": "10.1. Bilgisayarla Zemine Seramik Karo Uygulama Hatlarının ve – 10.1.1. Bilgisayarla Zemine Seramik Karo Uygulama Hatlarının ve Kaplama Yüzeyinin Çizilmesi\n10.2. Bilgisayarla Duvara Seramik Karo Kaplama Yüzeyinin Çizimi – 10.2.1. Bilgisayarla Duvara Seramik Karo Kaplama Çizimi\n10.3. Bilgisayarla Zemine Seramik Karo ve Doğal-yapay Taş Kaplama Görünüş ve – 10.3.1. İnşaatlarda Kullanılan Doğal Taşlar\n10.3. Bilgisayarla Zemine Seramik Karo ve Doğal-yapay Taş Kaplama Görünüş ve – 10.3.2. İnşaatlarda Kullanılan Yapay Taşlar\n10.3. Bilgisayarla Zemine Seramik Karo ve Doğal-yapay Taş Kaplama Görünüş ve – 10.3.3. Bilgisayarla Zemine Doğal Taş Kaplama Çizimi\n10.4. Bilgisayarla Duvara Seramik Karo ve Doğal-yapay Taş Kaplama Görünüş ve – 10.4.1. Duvara Doğal ve Yapay Taş Kaplama Kuralları – 10.4.1.1. Kaplama Malzemesi Genel Teknik Şartnamesi\n10.4. Bilgisayarla Duvara Seramik Karo ve Doğal-yapay Taş Kaplama Görünüş ve – 10.4.1. Duvara Doğal ve Yapay Taş Kaplama Kuralları – 10.4.1.2. Duvarlara Mermer Kaplanırken Uyulması Gereken Kurallar\n10.4. Bilgisayarla Duvara Seramik Karo ve Doğal-yapay Taş Kaplama Görünüş ve – 10.4.2. Duvara Doğal ve Yapay Taş Kaplama Metotları – 10.4.2.1. Çimento Harcıyla Yapılan Doğal Taş Kaplama\n10.4. Bilgisayarla Duvara Seramik Karo ve Doğal-yapay Taş Kaplama Görünüş ve – 10.4.2. Duvara Doğal ve Yapay Taş Kaplama Metotları – 10.4.2.2. Yapıştırma Harcıyla Yapılan Doğal Taş Kaplama\n10.4. Bilgisayarla Duvara Seramik Karo ve Doğal-yapay Taş Kaplama Görünüş ve – 10.4.2. Duvara Doğal ve Yapay Taş Kaplama Metotları – 10.4.2.3. Mekanik veya Yapıştırma Harcıyla Yapılan Yapay Taş Kaplama\n10.4. Bilgisayarla Duvara Seramik Karo ve Doğal-yapay Taş Kaplama Görünüş ve – 10.4.3. Bilgisayarla Duvara Taş Kaplama Görünüş ve Kesit Çizimi\n10.5. Bilgisayarla Cam Mozaik Kaplama Çizimi – 10.5.1. Cam Mozaik Kaplama",
           "D": "Zemin yüzeyi seramik karo uygulama hatlarını ve kaplama yüzeyini bilgisayarla çizer.\nZemin yüzeyi seramik karo uygulama hatlarını ve kaplama yüzeyini bilgisayarla çizer.\nZemin yüzeyi seramik karo uygulama hatlarını ve kaplama yüzeyini bilgisayarla çizer.\nZemin yüzeyi seramik karo uygulama hatlarını ve kaplama yüzeyini bilgisayarla çizer.\nDuvar yüzeyi seramik karo kaplama yüzeyini bilgisayarla çizer.\nDuvar yüzeyi seramik karo kaplama yüzeyini bilgisayarla çizer.\nDuvar yüzeyi seramik karo kaplama yüzeyini bilgisayarla çizer.\nDuvar yüzeyi seramik karo kaplama yüzeyini bilgisayarla çizer.\nZemin yüzeyi seramik karo ve doğal-yapay taş kaplama görünüş ve kesitlerini bilgisayarla çizer.\nZemin yüzeyi seramik karo ve doğal-yapay taş kaplama görünüş ve kesitlerini bilgisayarla çizer.\nZemin yüzeyi seramik karo ve doğal-yapay taş kaplama görünüş ve kesitlerini bilgisayarla çizer.\nZemin yüzeyi seramik karo ve doğal-yapay taş kaplama görünüş ve kesitlerini bilgisayarla çizer.",
-          "weights": "7,6,6,1,5,5,5,1,1,1,4,4"
+          "weights": "70,60,5,5,50,3,3,3,13,13,13,10"
         },
         {
           "theme": "Bilgisayarla Denizlik ve Söve Çizimi",
           "hours": "10",
           "E": "11.1.1. Bilgisayarla Denizlik ve Söve Görünüş Çizimleri\n11.1.2. Bilgisayarla Denizlik ve Söve Kesit Çizimleri\n11.2. Bilgisayarla Parapet ve Harpuşta Çizimi – 11.2.1. Parapet ve Harpuşta",
           "D": "Bilgisayarla denizlik ve parapet resimlerini çizer.\nBilgisayarla denizlik ve parapet resimlerini çizer.\nBilgisayarla söve ve harpuşta resimlerini çizer.",
-          "weights": "2,13,13"
+          "weights": "20,130,10"
         }
       ],
       "hash": "d4f29730283128420dae98d80ec027c465d50dbdb14e333d1946269b4e06865b",
@@ -1678,28 +1678,28 @@
           "hours": "10",
           "E": "1.1. Temel Çizim Bilgileri ve Paket Program – 1.1.1. CAD Programı Menüleri\n1.1. Temel Çizim Bilgileri ve Paket Program – 1.1.2. CAD Programında Koordinat Sistemi\n1.2. Çizim Ayarları – 1.2.1. Çizim Sınırları\n1.3. Ekran Kontrolü – 1.3.1. Araç Çubukları ve Çubukların Düzenlenmesi\n1.3. Ekran Kontrolü – 1.3.2. Çizim Programında Komut Seçimi / 1.3.3. Ekran Kontrol Komutları\n1.4. İki Boyutlu Çizim Komutları – 1.4.1. Nokta Yakalama Komutları (Osnap)\n1.4. İki Boyutlu Çizim Komutları – 1.4.2. Katman Ayarları (Layer)\n1.4. İki Boyutlu Çizim Komutları – 1.4.3. İki Boyutlu Çizim Komutlarıyla Basit Geometrik Şekillerin Çizimi\n1.5. Bilgisayarla Dosyalama – 1.5.1. Yeni Çalışma Sayfası\n1.5. Bilgisayarla Dosyalama – 1.5.2. İki Boyutlu Çizim Komutlarıyla Geometrik Şekillerin Çizimi / 1.5.3. Çalışma Sayfasına İsim Verme ve Çalışma Sayfasını Farklı İsimle Kaydetme",
           "D": "Çizim programında temel bilgilerle paket programı çalıştırır.\nÇizim programında temel bilgilerle paket programı çalıştırır.\nCAD programında çizim ayarlarını yapar.\nCAD programında çizim ayarlarını yapar.\nCAD programında ekran kontrolünü yapar.\nCAD programında ekran kontrolünü yapar.\nCAD programında iki boyutlu çizim komutları ile çalışır.\nCAD programında iki boyutlu çizim komutları ile çalışır.\nCAD programında çizdiği planı dosyalar.\nCAD programında çizdiği planı dosyalar.",
-          "weights": "2,2,1,3,3,2,1,4,4,4"
+          "weights": "20,5,5,30,30,20,10,40,40,40"
         },
         {
           "theme": "Bilgisayarla Kapı ve Pencere Çizimi",
           "hours": "20",
           "E": "2.1. Katman Ayarları\n2.2. Bilgisayarla Geometrik Şekil Çizimi\n2.3. Bilgisayarla Kapı Çizimi\n2.4. Bilgisayarla Pencere Çizimi\n2.5. Bilgisayarla Topal Kapı Çizimi\n2.6. Kapı ve Pencere Blokları Oluşturma\n2.1. Uygulama",
           "D": "CAD programında katman ayarlarını yapar.\nCAD programında katman ayarlarını yapar.\nCAD programında geometrik şekilleri iki boyutlu çizim komutları ile çizer.\nKapıları iki boyutlu çizim komutları ile CAD programında çizer.\nPencereleri iki boyutlu çizim komutları ile CAD programında çizer.\nTopal kasayı iki boyutlu çizim komutları ile CAD programında çizer.\nCAD programında kapı ve pencere bloğu oluşturur.",
-          "weights": "2,2,9,5,4,6,6"
+          "weights": "10,10,90,50,40,60,110"
         },
         {
           "theme": "Bilgisayarla Ahşap Yapı Projesi Çizimi",
           "hours": "35",
           "E": "3.1. Bilgisayarla Ahşap Yapıların Temel Planı Çizimi – 3.1.1. Ahşap Yapılarda Temel\n3.1. Bilgisayarla Ahşap Yapıların Temel Planı Çizimi – 3.1.3. Bilgisayarda Yığma Yapıların Temel Çizimi\n3.2. Bilgisayarla Ahşap Yapıların Kat Planı Çizimi – 3.2.1. Bilgisayarla Ahşap Yapıların Zemin Kat Planı Çizimi\n3.2. Bilgisayarla Ahşap Yapıların Kat Planı Çizimi – 3.2.2. Bilgisayarla Ahşap Yapıların Normal Kat Planı Çizimi\n3.3. Bilgisayarla Ahşap Yapıların Kesit Çizimi – 3.3.1. Bilgisayarla Ahşap Yapıların Yatay (A-A) Kesit Çizimi\n3.3. Bilgisayarla Ahşap Yapıların Kesit Çizimi – 3.3.2. Bilgisayarla Ahşap Yapıların Dikey (B-B) Kesit Çizimi / 3.4. Bilgisayarla Ahşap Yapıların Görünüş Çizimi – 3.4.1. Bilgisayarla Ahşap Yapıların Ön Görünüş Çizimi\n3.4. Bilgisayarla Ahşap Yapıların Görünüş Çizimi – 3.4.2. Bilgisayarla Ahşap Yapıların Sol Yan Görünüş Çizimi\n3.4. Bilgisayarla Ahşap Yapıların Görünüş Çizimi – 3.4.3. Bilgisayarla Ahşap Yapıların Sağ Yan Görünüş Çizimi\n3.4. Bilgisayarla Ahşap Yapıların Görünüş Çizimi – 3.4.4. Bilgisayarla Ahşap Yapıların Arka Görünüş Çizimi\n3.5. Bilgisayarla Ahşap Yapıların Çatı Planı Çizimi – 3.5.2. Bilgisayarda Ahşap Yapıların Çatı Görünüş Çizimi\n3.7. Bilgisayarla Ahşap Yapıların Detay Çizimi – 3.7.1. Ahşap Yapılarda Zemine Oturan Döşeme Detay Çizimi\n3.7. Bilgisayarla Ahşap Yapıların Detay Çizimi – 3.7.2. Ahşap Yapılarda Döşeme Detay Çizimi / 3.7.3. Ahşap Yapılarda Duvar Detay Çizimi",
           "D": "Bilgisayarla ahşap yapı temel planını proje çizim esaslarına uygun olarak çizer.\nBilgisayarla ahşap yapı temel planını proje çizim esaslarına uygun olarak çizer.\nBilgisayarla ahşap yapı temel planını proje çizim esaslarına uygun olarak çizer.\nBilgisayarla ahşap yapı temel planını proje çizim esaslarına uygun olarak çizer.\nBilgisayarla ahşap yapı kat planlarını proje çizim esaslarına uygun olarak çizer.\nBilgisayarla ahşap yapı kat planlarını proje çizim esaslarına uygun olarak çizer.\nBilgisayarla ahşap yapı kat planlarını proje çizim esaslarına uygun olarak çizer.\nBilgisayarla ahşap yapı kat planlarını proje çizim esaslarına uygun olarak çizer.\nBilgisayarla ahşap yapı kesitini proje çizim esaslarına uygun olarak çizer.\nBilgisayarla ahşap yapı kesitini proje çizim esaslarına uygun olarak çizer.\nBilgisayarla ahşap yapı kesitini proje çizim esaslarına uygun olarak çizer.\nBilgisayarla ahşap yapı kesitini proje çizim esaslarına uygun olarak çizer.",
-          "weights": "1,6,12,3,7,8,1,1,4,6,1,1"
+          "weights": "10,60,120,30,70,80,10,10,40,60,10,30"
         },
         {
           "theme": "Bilgisayarla Kâgir Yapı Proje Çizimi",
           "hours": "35",
           "E": "5.1. Bilgisayarla Betonarme Yapıların Temel Planı Çizimi – 5.1.1. Betonarme Yapılarda Temel\n5.1. Bilgisayarla Betonarme Yapıların Temel Planı Çizimi – 5.1.2. Bilgisayarla RadyeTemelin Çizimi\n5.2. Bilgisayarla Betonarme Yapıların Kat Planı Çizimi – 5.2.1. Bilgisayarla Betonarme Yapıların Zemin Kat Planı Çizimi / 5.2.2. Bilgisayarla Betonarme Yapıların Normal Kat Planı Çizimi\n5.3. Bilgisayarla Betonarme Yapıların Kesit Çizimi – 5.3.1. Bilgisayarla Betonarme Yapıların Yatay (A-A) Kesit Çizimi\n5.3. Bilgisayarla Betonarme Yapıların Kesit Çizimi – 5.3.2. Bilgisayarla Betonarme Yapıların Dikey (B-B) Kesit Çizimi\n5.4. Bilgisayarla Betonarme Yapıların Görünüş Çizimi – 5.4.1. Bilgisayarla Betonarme Yapıların Ön Görünüş Çizimi / 5.4.2. Bilgisayarla Betonarme Yapıların Sol Yan Görünüş Çizimi\n5.4. Bilgisayarla Betonarme Yapıların Görünüş Çizimi – 5.4.3. Bilgisayarla Betonarme Yapıların Sağ Yan Görünüş Çizimi\n5.4. Bilgisayarla Betonarme Yapıların Görünüş Çizimi – 5.4.4. Bilgisayarla Betonarme Yapıların Arka Görünüş Çizimi\n5.5. Bilgisayarla Betonarme Yapıların Çatı Planı Çizimi – 5.5.1. Bilgisayarla Betonarme Yapı Çatı Planı Çizimii / 5.5.2. Bilgisayarda Betonarme Yapı Çatı Görünüş Çizimi\n5.7. Bilgisayarla Betonarme Yapıların Detay Çizimi – 5.7.1. Bilgisayarla Radye Temelin Detay Çizimi\n5.7. Bilgisayarla Betonarme Yapıların Detay Çizimi – 5.7.2. Bilgisayarla Zemine Oturan Döşemenin Detay Çizimi\n5.7. Bilgisayarla Betonarme Yapıların Detay Çizimi – 5.7.3. Betonarme Yapıların Döşeme Detay Çizimi / 5.7.4. Betonarme Yapıların Çatı Detay Çizimi",
           "D": "Bilgisayarla kâgir yapı temel planını proje çizim esaslarına uygun olarak çizer.\nBilgisayarla kâgir yapı temel planını proje çizim esaslarına uygun olarak çizer.\nBilgisayarla kâgir yapı temel planını proje çizim esaslarına uygun olarak çizer.\nBilgisayarla kâgir yapı kat planlarını proje çizim esaslarına uygun olarak çizer.\nBilgisayarla kâgir yapı kat planlarını proje çizim esaslarına uygun olarak çizer.\nBilgisayarla kâgir yapı kesitini proje çizim esaslarına uygun olarak çizer.\nBilgisayarla kâgir yapı kesitini proje çizim esaslarına uygun olarak çizer.\nBilgisayarla kâgir yapı kesitini proje çizim esaslarına uygun olarak çizer.\nBilgisayarla kâgir yapı görünüşlerini proje çizim esaslarına uygun olarak çizer.\nBilgisayarla kâgir yapı görünüşlerini proje çizim esaslarına uygun olarak çizer.\nBilgisayarla kâgir yapı çatı planı proje çizim esaslarına uygun olarak çizer.\nBilgisayarla kâgir yapı çatı planı proje çizim esaslarına uygun olarak çizer.",
-          "weights": "1,5,13,8,2,7,1,1,10,1,1,1"
+          "weights": "10,50,130,80,20,70,10,10,100,10,10,30"
         },
         {
           "theme": "Bilgisayarla Betonarme Yapı Mimari Projesi",
@@ -1712,7 +1712,7 @@
           "hours": "40",
           "E": "6.1. Bilgisayarla Çelik Yapıların Temel Planı Çizimi – 6.1.1. Çelik Yapılarda Temel\n6.1. Bilgisayarla Çelik Yapıların Temel Planı Çizimi – 6.1.2. Çelik Tekil Temel Planı Çizim Kuralları\n6.2. Bilgisayarla Çelik Yapıların Kat Planı Çizimi – 6.2.1. Bilgisayarla Çelik Yapıların Zemin Kat Planı Çizimi\n6.2. Bilgisayarla Çelik Yapıların Kat Planı Çizimi – 6.2.2. Bilgisayarla Çelik Yapıların Normal Kat Planı Çizimi\n6.3. Bilgisayarla Çelik Yapıların Kesit Çizimi – 6.3.1. Bilgisayarla Çelik Yapıların Yatay (A-A) Kesit Çizimi\n6.3. Bilgisayarla Çelik Yapıların Kesit Çizimi – 6.3.2. Bilgisayarla Çelik Yapıların Dikey (B-B) Kesit Çizimi\n6.4. Bilgisayarla Çelik Yapıların Görünüş Çizimi – 6.4.1. Bilgisayarla Çelik Yapıların Ön Görünüş Çizimi\n6.4. Bilgisayarla Çelik Yapıların Görünüş Çizimi – 6.4.2. Bilgisayarla Çelik Yapıların Sol Yan Görünüş Çizimi\n6.4. Bilgisayarla Çelik Yapıların Görünüş Çizimi – 6.4.3. Bilgisayarla Çelik Yapıların Sağ Yan Görünüş Çizimi\n6.4. Bilgisayarla Çelik Yapıların Görünüş Çizimi – 6.4.4. Bilgisayarla Çelik Yapıların Arka Görünüş Çizimi\n6.5. Bilgisayarla Çelik Yapıların Çatı Planı Çizimi – 6.5.2. Bilgisayarla Çelik Yapıların Çatı Görünüş Çizimi",
           "D": "Bilgisayarla çelik yapı temel planını proje çizim esaslarına uygun olarak çizer.\nBilgisayarla çelik yapı temel planını proje çizim esaslarına uygun olarak çizer.\nBilgisayarla çelik yapı kat planlarını proje çizim esaslarına uygun olarak çizer.\nBilgisayarla çelik yapı kat planlarını proje çizim esaslarına uygun olarak çizer.\nBilgisayarla çelik yapı kesitlerini proje çizim esaslarına uygun olarak çizer.\nBilgisayarla çelik yapı görünüşlerini proje çizim esaslarına uygun olarak çizer.\nBilgisayarla çelik yapı görünüşlerini proje çizim esaslarına uygun olarak çizer.\nBilgisayarla çelik yapı çatı planını proje çizim esaslarına uygun olarak çizer.\nBilgisayarla çelik yapı detaylarını proje çizim esaslarına uygun olarak çizer.\nBilgisayarla çelik yapı detaylarını proje çizim esaslarına uygun olarak çizer.\nBilgisayarla çelik yapı detaylarını proje çizim esaslarına uygun olarak çizer.",
-          "weights": "1,5,10,3,7,3,5,1,1,4,4"
+          "weights": "10,50,100,30,70,30,50,10,10,40,70"
         }
       ],
       "hash": "f4fd19057377c5c1e4f31e46dc4b7db0837a6b2b1f45eee58867ea238a38a42d",
@@ -3091,7 +3091,7 @@
           "hours": "5",
           "E": "1.1. Atölyede İş Sağlığı ve Güvenliği\n1.2. Ahşap Doğrama Araç Gerecini Hazırlama\n1.3. Proje Detaylarını Okuma\n1.4. Ahşap Doğrama Araç Gereç ve Makinelerinin Bakımı",
           "D": "İş sağlığı güvenliği tedbirleri ve emniyetli makine kullanım kurallarına göre ahşap doğrama makinelerini kullanarak ahşap doğrama elemanlarını ölçüsüne getirir.\nİş sağlığı güvenliği tedbirleri ve emniyetli makine kullanım kurallarına göre ahşap doğrama makinelerini kullanarak ahşap doğrama elemanlarını ölçüsüne getirir.\nİş sağlığı güvenliği tedbirleri ve emniyetli makine kullanım kurallarına göre net ölçüsüne getirilen ahşap doğrama elemanı üzerine işlem yapar.\nİş sağlığı güvenliği tedbirleri ve emniyetli makine kullanım kurallarına göre net ölçüsüne getirilen ahşap doğrama elemanı üzerine işlem yapar.",
-          "weights": "5,4,11,11"
+          "weights": "50,40,110,170"
         },
         {
           "theme": "Ahşap Doğrama Elemanları",
@@ -3104,14 +3104,14 @@
           "hours": "25",
           "E": "3.1. Ahşap Kapı Kasası\n3.2. Ahşap Kapı Kanadı\n3.3. Ahşap Kapı Kanatlarının Dolgusu\n3.4. Ahşap Pencere Kasası\n3.5. Ahşap Pencere Kanatları",
           "D": "Ahşap kapı yapım kurallarına göre ahşap kapı kasa ve kanat aksesuarları montajını yapar.\nAhşap kapı yapım kurallarına göre ahşap kapı kasa ve kanat aksesuarları montajını yapar.\nAhşap kapı yapım kurallarına göre ahşap kapı kasa ve kanat montajını yapar.\nAhşap kapı yapım kurallarına göre ahşap kapı kasa ve kanat montajını yapar.\nAhşap kapı yapım kurallarına göre ahşap pencere kasa ve kanat aksesuarları montajını yapar.",
-          "weights": "7,11,4,8,8"
+          "weights": "70,110,40,80,90"
         },
         {
           "theme": "Ahşap Kapı ve Pencere Montajı",
           "hours": "10",
           "E": "4.1. Ahşap Kapı Kasa ve Kanat Aksesuarlarının Montajı\n4.2. Ahşap Kapı Kasa ve Kanat Montajı\n4.3. Ahşap Pencere Kasa ve Kanat Aksesuarlarının Montajı\n4.4. Ahşap Pencere Kasa ve Kanat Montajı",
           "D": "İş sağlığı güvenliği tedbirleri, emniyetli makine kullanım kurallarına ve projesine uygun olarak ahşap kepenk-panjur kasası yapar.\nİş sağlığı güvenliği tedbirleri, emniyetli makine kullanım kurallarına ve projesine uygun olarak ahşap kepenk-panjur kasası yapar.\nİş sağlığı güvenliği tedbirleri, emniyetli makine kullanım kurallarına ve projesine uygun olarak ahşap kepenk-panjur kanadı yapar.\nİş sağlığı güvenliği tedbirleri, emniyetli makine kullanım kurallarına ve projesine uygun olarak ahşap kepenk-panjur kanadı yapar.",
-          "weights": "11,6,5,5"
+          "weights": "110,60,50,30"
         },
         {
           "theme": "Ahşap Kepenk ve Panjur Yapım",
@@ -3124,7 +3124,7 @@
           "hours": "15",
           "E": "6.1. Ahşap Sineklik Kasası ve Kanadının Yapımı\n6.2. Ahşap Sineklik Kasa ve Kanat Aksesuarlarının Montajı\n6.3. Ahşap Seperatör Kasası\n6.4. Ahşap Seperatör Dolgusu\n6.5. Ahşap Seperatör Montajı",
           "D": "Proje okuma esasları doğrultusunda ahşap ev projeleri çizimlerini okur.\nProje okuma esasları doğrultusunda ahşap ev projeleri çizimlerini okur.\nProje okuma esasları doğrultusunda ahşap ev projeleri çizimlerini okur.\nİnşaat metraj çıkarma esaslarına\nİnşaat metraj çıkarma esaslarına",
-          "weights": "13,4,4,8,8"
+          "weights": "130,40,40,80,40"
         },
         {
           "theme": "Ahşap Ev İmalat Hazırlığı",
@@ -3137,14 +3137,14 @@
           "hours": "30",
           "E": "8.1. Ahşap Ev Sütun Elemanlarını Hazırlama\n8.2. Subasman Üzerine Ahşap Ev Sütun Aplikasyonu\n8.3. Ahşap Ev Sütun Pabuçlarının Montajı\n8.4. Ahşap Ev Sütunlarının Montajı\n8.5. Ahşap Ev Taban ve Başlık Kirişlerini Hazırlama\n8.6. Ahşap Ev Taban ve Başlık Kirişlerinin Montajı",
           "D": "İş sağlığı güvenliği tedbirleri, emniyetli makine kullanım kurallarına ve projesine uygun olarak ahşap ev ara kiriş ve payanda hazırlar.\nİş sağlığı güvenliği tedbirleri, emniyetli makine kullanım kurallarına ve projesine uygun olarak ahşap ev ara kiriş ve payanda hazırlar.\nİş sağlığı güvenliği tedbirleri, emniyetli makine kullanım kurallarına ve projesine uygun olarak ahşap ev ara kiriş ve payanda hazırlar.\nİş sağlığı güvenliği tedbirleri, emniyetli makine kullanım kurallarına ve projesine uygun olarak ahşap ara kiriş montajlarını yapar.\nİş sağlığı güvenliği tedbirleri, emniyetli makine kullanım kurallarına ve projesine uygun olarak ahşap ara kiriş montajlarını yapar.\nİş sağlığı güvenliği tedbirleri, emniyetli makine kullanım kurallarına ve projesine uygun",
-          "weights": "9,3,4,1,3,3"
+          "weights": "90,30,40,10,30,50"
         },
         {
           "theme": "Ahşap Ev Ara Kiriş ve Payanda Montajı",
           "hours": "10",
           "E": "9.1. Ahşap Ev Ara Kiriş ve Payandalarını Hazırlama\n9.2. Ahşap Ev Ara Kirişlerinin Montajı\n9.3. Ahşap Ev Payandalarının Montajı",
           "D": "İş sağlığı güvenliği tedbirleri, emniyetli makine kullanım kurallarına ve projesine uygun olarak ahşap ev döşeme kiriş montajlarını yapar.\nİş sağlığı güvenliği tedbirleri, emniyetli makine kullanım kurallarına ve projesine uygun olarak ahşap ev balkon döşeme kiriş montajlarını yapar.\nİş sağlığı güvenliği tedbirleri, emniyetli makine kullanım kurallarına ve projesine uygun olarak ahşap ev döşeme taban kaplaması yapar.",
-          "weights": "7,3,3"
+          "weights": "70,30,30"
         },
         {
           "theme": "Ahşap Ev Döşeme-Kiriş Montajı",
@@ -3157,21 +3157,21 @@
           "hours": "25",
           "E": "11.1. Ahşap Ev Duvar Kasası Yapma\n11.2. Ahşap Ev Duvar Dolgusu ve Montajı\n11.3. Ahşap Ev Silme, Pervaz ve Süpürgelik Yapma\n11.4. Ahşap Ev Merdiven Elemanlarını Hazırlama\n11.5. Ahşap Ev Merdiven İskeletini Oluşturma\n11.6. Ahşap Ev Merdiven Montajı",
           "D": "İş sağlığı güvenliği tedbirlerini alarak parke döşenecek yüzeyi hazırlar.\nİş sağlığı güvenliği tedbirlerini alarak parke döşenecek yüzeyi hazırlar.\nİş sağlığı güvenliği tedbirlerini alarak parke döşenecek yüzeyi hazırlar.\nİş sağlığı güvenliği tedbirlerini alarak parke döşenecek yüzeyi hazırlar.\nİş sağlığı güvenliği tedbirlerini alarak parke döşenecek yüzeyi hazırlar.\nİş sağlığı güvenliği tedbirlerini alarak parke döşenecek yüzeyi hazırlar.",
-          "weights": "7,4,4,1,1,1"
+          "weights": "70,40,40,10,15,15"
         },
         {
           "theme": "Ahşap Parke ve Lambri Montajı",
           "hours": "20",
           "E": "12.1. Ahşap Parke Döşenecek Yüzeyi Hazırlama\n12.2. Ahşap Parkeyi Döşeme\n12.3. Ahşap Parke Yüzeyine Sistire ve Zımpara Yapma\n12.4. Ahşap Parke Yüzeyine Cila Yapma\n12.5. Ahşap Lambriyi ve Döşenecek Yüzeyi Hazırlama\n12.6. Ahşap Lambriyi Döşeme\n12.7. Ahşap Lambri Yüzeyine Cila Yapma",
           "D": "İş sağlığı güvenliği tedbirleri tedbirlerini alarak laminat parke döşenecek yüzeyi hazırlar.\nİş sağlığı güvenliği tedbirleri tedbirlerini alarak laminat parke döşenecek yüzeyi hazırlar.\nİş sağlığı güvenliği tedbirleri tedbirlerini alarak laminat parke döşenecek yüzeyi hazırlar.\nİş sağlığı güvenliği tedbirleri, emniyetli makine kullanım kurallarına ve projesine uygun olarak ahşap laminat parkeyi zemine döşer.\nİş sağlığı güvenliği tedbirleri, emniyetli makine kullanım kurallarına ve projesine uygun olarak ahşap laminat parkeyi zemine döşer.\nİş sağlığı güvenliği tedbirleri, emniyetli makine kullanım kurallarına ve projesine uygun olarak ahşap laminat parkeyi zemine döşer.\nİş sağlığı güvenliği tedbirleri, emniyetli makine kullanım kurallarına ve projesine uygun olarak ahşap laminat parkeyi zemine döşer.",
-          "weights": "4,7,7,3,7,4,4"
+          "weights": "40,70,15,15,70,40,40"
         },
         {
           "theme": "Ahşap Laminat Parke Montajı",
           "hours": "10",
           "E": "13.1. Ahşap Laminant Parke Döşenecek Yüzeyi Hazırlama\n13.2. Ahşap Laminant Parkeyi Döşeme",
           "D": "İş sağlığı ve güvenliği yönergesine uygun olarak PVC doğramada kullanılacak araç gereç ve malzemeleri hazırlar.\nİş sağlığı ve güvenliği ve metraj çıkarma yönergesine uygun olarak PVC doğrama metraj ve keşfini hazırlar.",
-          "weights": "5,5"
+          "weights": "50,100"
         },
         {
           "theme": "PVC Doğramaya Hazırlık",
@@ -3184,7 +3184,7 @@
           "hours": "15",
           "E": "15.1. Pvc Profillerini Kesme\n15.2. Destek Saclarını Kesme ve Takma\n15.3. Su Tahliye Kanallarını Açma\n15.4. Pvc Doğrama Kilit ve Kol Yerlerini Açma",
           "D": "İş sağlığı güvenliği tedbirleri, emniyetli makine kullanım kurallarına ve projesine uygun olarak PVC doğramada kaynaklı birleşim yapar.\nİş sağlığı güvenliği tedbirleri, emniyetli makine kullanım kurallarına ve projesine uygun olarak PVC doğramada kaynaklı birleşim yapar.\nİş sağlığı güvenliği tedbirleri, emniyetli makine kullanım kurallarına ve projesine uygun olarak PVC doğramada köşe ve yüzey temizleme yapar.\nİş sağlığı güvenliği tedbirleri, emniyetli makine kullanım kurallarına ve projesine uygun olarak PVC doğramada orta kayıt birleşimi yapar.",
-          "weights": "8,5,4,4"
+          "weights": "80,50,40,40"
         },
         {
           "theme": "PVC Profilleri Birleştirme Ve Yüzey Temizliği",
@@ -3197,7 +3197,7 @@
           "hours": "30",
           "E": "17.1. Pvc Pencere Hesapları\n17.2. Pvc Pencere Kasası Yapma\n17.3. Pvc Pencere Kanatlarını Hazırlama\n17.4. Pvc Cam Çıtası Hazırlama\n17.5. Pvc Doğrama Açılım Sistemleri\n17.6. Pvc Kapı Kasalarını Yapma\n17.7. Pvc Kapı Kanatlarını Hazırlama\n17.8. Pvc Bölme Yapma",
           "D": "İş sağlığı güvenliği tedbirleri, emniyetli makine kullanım kurallarına ve projesine uygun olarak PVC kaplama yapılacak yüzeyi hazırlar.\nİş sağlığı güvenliği tedbirleri, emniyetli makine kullanım kurallarına ve projesine uygun olarak PVC kaplama yapılacak yüzeyi hazırlar.\nİş sağlığı güvenliği tedbirleri, emniyetli makine kullanım kurallarına ve projesine uygun olarak PVC kaplama yapılacak yüzeyi hazırlar.\nİş sağlığı güvenliği tedbirleri, emniyetli makine kullanım kurallarına ve projesine uygun olarak PVC kaplama yapılacak yüzeyi hazırlar.\nİş sağlığı güvenliği tedbirleri, emniyetli makine kullanım kurallarına ve projesine uygun olarak PVC kaplama yapılacak yüzeyi hazırlar.\nİş sağlığı güvenliği tedbirleri, emniyetli makine kullanım kurallarına ve projesine uygun olarak PVC kaplama yapılacak yüzeyi hazırlar.\nİş sağlığı güvenliği tedbirleri, emniyetli makine kullanım kurallarına ve projesine uygun olarak PVC kaplama elemanlarını hazırlar ve monte eder.\nİş sağlığı güvenliği tedbirleri, emniyetli makine kullanım kurallarına ve projesine uygun olarak PVC kaplama elemanlarını hazırlar ve monte eder.",
-          "weights": "1,8,5,3,7,6,5,5"
+          "weights": "10,80,50,30,70,60,50,60"
         },
         {
           "theme": "PVC Kaplama Yapımı",
@@ -3210,14 +3210,14 @@
           "hours": "25",
           "E": "19.1. Pvc Panjur Dikmelerini Hazırlama\n19.2. Pvc Panjur Dikmelerinin Montajı\n19.3. Pvc Panjur Panosunu Hazırlama\n19.4. Pvc Panjur Panosunun Montajı\n19.5. Pvc Sineklik\n19.6. Pvc Kepenk Dikmesi\n19.7. Pvc Kepenk Dikmesinin Montajı\n19.8. Pvc Kepenk Panosu\n19.9. Pvc Kepenk Panosunun Montajı",
           "D": "İş sağlığı güvenliği tedbirleri, emniyetli makine kullanım kurallarına ve projesine uygun olarak PVC montaj yerlerini hazırlar.\nİş sağlığı güvenliği tedbirleri, emniyetli makine kullanım kurallarına ve projesine uygun olarak PVC montaj yerlerini hazırlar.\nİş sağlığı güvenliği tedbirleri, emniyetli makine kullanım kurallarına ve projesine uygun olarak PVC montaj yerlerini hazırlar.\nİş sağlığı güvenliği tedbirleri, emniyetli makine kullanım kurallarına ve projesine uygun olarak PVC montaj yerlerini hazırlar.\nİş sağlığı güvenliği tedbirleri, emniyetli makine kullanım kurallarına ve projesine uygun olarak PVC montaj yerlerini hazırlar.\nİş sağlığı güvenliği tedbirleri,\nİş sağlığı güvenliği tedbirleri,\nİş sağlığı güvenliği tedbirleri,\nİş sağlığı güvenliği tedbirleri,",
-          "weights": "6,3,2,4,9,5,2,4,4"
+          "weights": "60,30,20,40,90,50,20,40,20"
         },
         {
           "theme": "PVC Doğrama Montajı",
           "hours": "15",
           "E": "20.1. Pvc Montaj Yerlerini Hazırlama\n20.2. Pvc Pencere Montajı\n20.3. Pvc Kapı Montajı\n20.4. Pvc Doğrama Cam ve Cam Çıtası Takma",
           "D": "İş sağlığı güvenliği tedbirleri, emniyetli makine kullanım kurallarına ve projesine uygun olarak kot alma araç ve gereçlerini hazırlar.\nİş sağlığı güvenliği tedbirleri, emniyetli makine kullanım kurallarına ve projesine uygun olarak kot alma araç ve gereçlerini hazırlar.\nİş sağlığı güvenliği tedbirleri, emniyetli makine kullanım kurallarına ve projesine uygun olarak kot alır.\nİş sağlığı güvenliği tedbirleri, emniyetli makine kullanım kurallarına ve projesine uygun olarak kot alır.",
-          "weights": "5,7,3,3"
+          "weights": "50,70,30,80"
         },
         {
           "theme": "Bina Cephelerinde Kot Alma",

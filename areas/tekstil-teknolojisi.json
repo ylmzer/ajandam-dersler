@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 4,
+  "version": 5,
   "area": "Tekstil Teknolojisi",
   "courses": [
     {
@@ -15,7 +15,7 @@
           "E": "1.1. Kontrol ve Vida Sıkma Aletleri\n1.2. Uzunluk Ölçümü\n1.3. Çap Ölçümü\n1.4. Bakım Anahtarları\n1.5. Diğer Ekipman",
           "steps": "Düz ve yıldız tornavida kullanarak farklı vida türlerinde sökme - takma işlemi yapmak Şerit ve katlanabilir metre ile verilen nesnelerin uzunluklarını ölçmek Aynı nesne üzerinde yapılan ölçümleri karşılaştırıp tablo hazırlamak Kumpas kullanarak farklı materyallerin çap ölçümlerini yapmak El aletlerini kullanım amaçlarına göre sınıflandırmak",
           "values": "D3.2, D18.2",
-          "weights": "4,2,1,3,3"
+          "weights": "40,20,10,30,30"
         },
         {
           "theme": "İplikçilik",
@@ -24,7 +24,7 @@
           "E": "2.1. İplikçiliğin Temel Kavramları – 2.1.1. Lif, Elyaf ve İplik\n2.1. İplikçiliğin Temel Kavramları – 2.1.2. İplikçilik ve Çeşitleri\n2.1. İplikçiliğin Temel Kavramları – 2.1.3. İplik Bükümü ve Yönleri\n2.2. İplik Makineleri – 2.2.1. Harman Hallaç Makinesinin Amacı ve Görevleri\n2.2. İplik Makineleri – 2.2.2. Tarak Makinesinin Görevleri\n2.2. İplik Makineleri – 2.2.3. Cer Makinesinin Görevleri\n2.2. İplik Makineleri – 2.2.4. Fitil Makinesinin Görevleri\n2.2. İplik Makineleri – 2.2.5. Ring İplik Makinesinin Görevleri\n2.2. İplik Makineleri – 2.2.6. Açık Uç Makinesinin Görevleri\n2.2. İplik Makineleri – 2.2.7. Bobin Makinesinin Görevleri",
           "steps": "Doğal, yapay ve geri dönüşüm liflerini özelliklerine göre sınıflandırmak Lif-iplik türlerini eşleştirme ve sınıflandırma tablosu yapmak İplik üretiminde kullanılan temel makinelerin işleyişini sınıfa sunmak",
           "skills": "SDB2.1, SDB2.2",
-          "weights": "2,8,2,2,2,2,1,1,2,2"
+          "weights": "40,40,20,20,10,10,10,10,20,10"
         },
         {
           "theme": "İplik Numaralandırma Sistemleri",
@@ -33,7 +33,7 @@
           "E": "3.1. İplik Numaralandırma Ölçü Birimleri – 3.1.1. Uzunluk ve Ağırlık Ölçü Birimleri\n3.1. İplik Numaralandırma Ölçü Birimleri – 3.1.2. İplik Numaralandırmada Kullanılan Ölçü Aletleri\n3.2. İplik Uzunluk Numaralandırma Sistemleri – 3.2.1. Numara Metrik Sistem\n3.2. İplik Uzunluk Numaralandırma Sistemleri – 3.2.2. Numara İngiliz Sistemi\n3.3. İplik Ağırlık Numaralandırma Sistemleri – 3.3.1. Denye Numaralandırma Sistemi\n3.3. İplik Ağırlık Numaralandırma Sistemleri – 3.3.2. Tex Numaralandırma Sistemi\n3.4. Şerit, Fitil ve İplik Numara Tespiti – 3.4.1. Şerit, Fitil ve İplik Numunesi Alma İşlemi\n3.4. Şerit, Fitil ve İplik Numara Tespiti – 3.4.2. Numaralandırma Sistemlerinde Şerit, Fitil ve İplik Numara Hesapları",
           "steps": "Numara metrik ve numara İngiliz sistemlerinde iplik numarası tespiti yapmak Teks ve denye sistemlerinde iplik numarası tespiti yapmak",
           "skills": "SDB2.2",
-          "weights": "6,2,2,3,1,5,2,2"
+          "weights": "60,20,20,30,10,50,20,70"
         },
         {
           "theme": "Ana Örgü Çeşitleri",
@@ -43,7 +43,7 @@
           "steps": "Bezayağı, dimi ve saten örgülerinin çizim adımlarını izleyerek örgü çizimlerini yapmak Bezayağı, dimi ve saten örgülerine ait tahar ve armür planlarını çizmek Bezayağı, dimi ve saten örgülerinin atkı ve çözgü kesitlerini oluşturmak Bezayağı, dimi ve saten örgülerini teknik özellikleri açısından karşılaştırmak",
           "values": "D3.2",
           "literacy": "OB1",
-          "weights": "1,3,3,2,1,3,5,8,2,6,7,7"
+          "weights": "10,30,10,10,10,30,50,80,20,60,70,70"
         },
         {
           "theme": "Numune Kumaş Dokuma",
@@ -54,7 +54,7 @@
           "skills": "SDB2.1, SDB2.2",
           "values": "D3.2, D16.3, D18.2",
           "literacy": "OB1",
-          "weights": "4,6,3,1,2,1,3,3"
+          "weights": "40,60,30,10,20,10,30,100"
         },
         {
           "theme": "Temel Örme Sistemlerine Göre Örme Kumaşlar",
@@ -63,7 +63,7 @@
           "E": "6.1. Örme Sistemleri – 6.1.1. Örme Sistemlerinin Sınıflandırılması\n6.1. Örme Sistemleri – 6.1.2. Makine İnceliği\n6.1. Örme Sistemleri – 6.1.3. Makine Genişliği\n6.2. Örücü Elemanlar – 6.2.1. Örücü Elemanlar ve Görevleri\n6.2. Örücü Elemanlar – 6.2.2. Temel Örgü Elemanları\n6.3. Örme Kumaşın Özellikleri – 6.3.1. Örme ve Dokuma Kumaşların Özellikleri ile Doku Farkları\n6.3. Örme Kumaşın Özellikleri – 6.3.2. Düz Örme Kumaşların Genel Özellikleri ve Kullanım Alanları\n6.3. Örme Kumaşın Özellikleri – 6.3.3. Yuvarlak Örme Kumaşların Genel Özellikleri ve Kullanım Alanları",
           "steps": "Örme makinelerinde makine inceliğini teknik özellikleri açısından karşılaştırmak Örme makinelerinde kullanılan örücü elemanları (iğne, platin vb.) ayırt etmek Örmecilikteki temel örgü hareketlerini ayırt etmek Düz ve yuvarlak örme kumaşları karşılaştırmak",
           "skills": "SDB2.1",
-          "weights": "1,1,2,4,4,4,1,1"
+          "weights": "10,10,20,40,40,5,5,40"
         },
         {
           "theme": "El Örme",
@@ -73,7 +73,7 @@
           "steps": "Düz el örme makinelerinde üretilen temel örgü yapılarını ayırt etmek Düz el örme makinesinin kısımlarını ve görevlerini ayırt etmek Düz el örme makinesinde kumaş üretimi yapmak Yuvarlak el örme makinesinin kısımlarını ve görevlerini ayırt etmek Yuvarlak el örme makinesinde kumaş üretimi yapmak",
           "skills": "SDB2.1, SDB2.2",
           "values": "D16.3, D18.2",
-          "weights": "1,4,3,2,4,2,1,1,1,1,1,1"
+          "weights": "10,40,30,20,40,20,10,10,10,10,10,30"
         },
         {
           "theme": "Dokusuz Yüzeyler",
@@ -84,7 +84,7 @@
           "skills": "SDB2.1",
           "values": "D18.3",
           "literacy": "OB1",
-          "weights": "3,5,5,5"
+          "weights": "30,50,50,30"
         },
         {
           "theme": "Boyama Laboratuvarı Araç Gereci",
@@ -93,7 +93,7 @@
           "E": "9.1. Kütle Ölçümü – 9.1.1. Tartım İçin Gerekli Malzemeler\n9.1. Kütle Ölçümü – 9.1.2. Gerekli Miktarlardaki Kimyasal Maddelerin Tartımı\n9.1. Kütle Ölçümü – 9.1.3. Tartım Araç Gerecinin Temizliği\n9.2. Hacim Ölçümü – 9.2.1. Hacim Ölçümü Araç Gereci\n9.2. Hacim Ölçümü – 9.2.2. Pipetlemenin Amacı ve Pipet Çeşitleri\n9.2. Hacim Ölçümü – 9.2.3. Pipetleme İşlemi\n9.2. Hacim Ölçümü – 9.2.4. Pipet Temizliği\n9.3. Kütle Hesabı – 9.3.1. Katıların Kütle Hesabı\n9.3. Kütle Hesabı – 9.3.2. Katıların Kütle Hesabı Uygulanması\n9.4. Hacim Hesabı – 9.4.1. Sıvıların Hacim Hesabı\n9.4. Hacim Hesabı – 9.4.2. Sıvıların Hacim Hesabı Uygulaması",
           "steps": "Hassas ve elektronik terazilerle belirlenen miktarlardaki kimyasal maddeleri tartmak Manuel pipetleme işlemini uygulamak Otomatik pipet kullanarak uygulama yapmak Katı maddelerin kütle hesaplamalarını yapmak Sıvı maddelerin hacim hesaplamalarını yapmak Ölçüm işlemleri sonrasında kullanılan araç ve gereci uygun şekilde temizlemek",
           "values": "D3.2, D16.3, D18.2",
-          "weights": "2,3,2,4,2,1,3,3,2,2,2"
+          "weights": "15,15,20,40,20,10,30,10,10,10,10"
         },
         {
           "theme": "Temel Boyama",
@@ -103,7 +103,7 @@
           "steps": "Ön terbiye işlemlerini lif türlerine göre sınıflandırmak Selüloz esaslı mamule ağartma işlemi yapmak Verilen mamul ağırlığına göre boyama reçetesi bileşenlerini hesaplamak Pamuklu mamulün boyama işlemini adım adım gerçekleştirmek Pamuklu kumaş üzerine batik boyama uygulaması yapmak Yapılan boyama ve batik ürünlerini sergilemek",
           "skills": "SDB2.1",
           "values": "D3.2, D16.3",
-          "weights": "1,1,7,7"
+          "weights": "10,10,70,40"
         },
         {
           "theme": "Temel Baskı",
@@ -114,7 +114,7 @@
           "skills": "SDB2.1",
           "values": "D16.3, D18.2",
           "literacy": "OB1",
-          "weights": "2,3,6,4,2,2,2,2"
+          "weights": "20,30,60,40,20,10,10,30"
         },
         {
           "theme": "Temel Bitim İşlemleri",
@@ -123,7 +123,7 @@
           "E": "12.1. Mekanik Apre İşlemleri\n12.2. Kimyasal Apre İşlemleri",
           "steps": "Selüloz esaslı kumaşlarda mekanik apre uygulamasını (örn. sanforize) yapmak Selüloz esaslı kumaşlar üzerinde kimyasal apre uygulamasını (örn. yumuşaklık apre) yapmak",
           "values": "D3.4, D16.3, D18.2",
-          "weights": "7,7"
+          "weights": "70,100"
         }
       ],
       "hash": "766c76a15d264b958857a00a3ab5eda317951024dd4805b757f132f9ea164969",
@@ -148,7 +148,7 @@
           "steps": "Mikroskop testi ile lif yapısını incelemek Yakma testi uygulayarak lifin alev davranışını, kokusunu ve kül yapısını gözlemlemek Kuru destilasyon testi uygulamak Bitkisel ve hayvansal liflerin özelliklerini Venn şeması veya T-tablosu kullanarak karşılaştırmak Yapılan uygulama ve gözlemleri ürün dosyası hâlinde düzenlemek",
           "values": "D3.2, D18.2",
           "literacy": "OB4",
-          "weights": "5,1,3,3,4,2,1,1,2,3,2,3,4,3,2,2,2,3,4,2,4,1,2,2"
+          "weights": "50,10,30,30,40,20,10,10,20,30,20,30,40,30,20,20,20,30,40,20,40,10,20,30"
         },
         {
           "theme": "Yapay Lifler",
@@ -158,7 +158,7 @@
           "steps": "Yapay lifleri elde edilme yöntemlerine göre sınıflandırmak Mikroskop ile yapay liflerin yapısını incelemek Yakma testi uygulayarak lifin alev davranışını, kokusunu ve kalıntısını gözlemlemek Kuru destilasyon testi uygulamak Yapılan uygulama ve gözlemleri ürün dosyası hâlinde düzenlemek",
           "skills": "SDB2.1, SDB2.2",
           "literacy": "OB8",
-          "weights": "1,3,1,2,3,1,2,1,2,2,2,2,2,1,1,1,1,1,5,2,2"
+          "weights": "10,30,10,20,30,10,20,10,20,20,20,20,5,5,3,3,3,25,25,20,30"
         },
         {
           "theme": "Geri Dönüşüm Lifleri",
@@ -169,7 +169,7 @@
           "skills": "SDB2.1",
           "values": "D18.2",
           "literacy": "OB8",
-          "weights": "2,2,7,16,2,2,3,2,2"
+          "weights": "20,35,35,160,20,20,30,20,10"
         }
       ],
       "hash": "7676c92795cf39690b8d6f8061a6574926d1ed4d625bc7316bda0b57e4c3cdb4",
@@ -191,21 +191,21 @@
           "hours": "18",
           "E": "1.1. Harman Karışım Yüzdelerini Hesaplamak – 1.1.1. Elyaf Kalite Standartları\n1.1. Harman Karışım Yüzdelerini Hesaplamak – 1.1.2. Harman\n1.1. Harman Karışım Yüzdelerini Hesaplamak – 1.1.3. Harman Çeşitleri\n1.1. Harman Karışım Yüzdelerini Hesaplamak – 1.1.4. Harman Miktarı Hesabı\n1.1. Harman Karışım Yüzdelerini Hesaplamak – 1.1.5. Harman Karışım Miktarı Hesabı\n1.1. Harman Karışım Yüzdelerini Hesaplamak – 1.1.6. Harman Karışım Yüzdesi Hesabı\n1.2. Ham Maddedeki Rutubeti Hesaplamak – 1.2.1. Elyafta Rutubet ve Önemi\n1.2. Ham Maddedeki Rutubeti Hesaplamak – 1.2.2. Ham Madde Rutubeti Ölçme İşlemi\n1.2. Ham Maddedeki Rutubeti Hesaplamak – 1.2.3. Ham Maddedeki Ticari Rutubet Hesabı\n1.2. Ham Maddedeki Rutubeti Hesaplamak – 1.2.4. Ham Maddedeki Ticari Ağırlık Hesabı\n1.3. Döküntü Yüzdesini Hesaplamak – 1.3.1. Harmandan Bobine Kadar Döküntü Yüzdesi Hesabı\n1.3. Döküntü Yüzdesini Hesaplamak – 1.3.2. Döküntü Yüzdesi Göz Önünde Bulundurularak Harman Miktarı Hesabı",
           "D": "Harman karışım yüzdelerini hesaplar\nElyaf kalite standartları açıklanır.\nHarman anlatılır.\nHarman çeşitleri açıklanır.\nHarman miktarı hesaplattırılır.\nHarman karışım miktarı hesaplattırılır.\nHarman karışım yüzdesi hesabı yaptırılır.\nHam maddedeki rutubeti hesaplar\nElyafta rutubet ve önemi açıklanır.\nDoğal ve yapay elyafta ticari rutubet değeri açıklanır.\nHammadde rutubeti ölçtürülür.\nHammaddedeki ticari rutubet hesabı yaptırılır.",
-          "weights": "3,3,3,6,6,5,5,2,3,6,6,6"
+          "weights": "30,20,20,20,60,50,10,10,30,60,60,90"
         },
         {
           "theme": "İplik Numaralandırma Sistemleri Hesapları yapmak",
           "hours": "30",
           "E": "2.1. Numaralandırma Sistemlerinde Kullanılan Uzunluk ve Ağırlık – 2.1.1. Uzunluk Birimleri\n2.1. Numaralandırma Sistemlerinde Kullanılan Uzunluk ve Ağırlık – 2.1.2. Ağırlık Birimleri / 2.1.3. Uzunluk ve Ağırlık Birimlerinin Dönüşümü\n2.1. Numaralandırma Sistemlerinde Kullanılan Uzunluk ve Ağırlık – 2.1.4. Uzunluk Numaralandırma Sistemi Numara Metrik (Nm)\n2.1. Numaralandırma Sistemlerinde Kullanılan Uzunluk ve Ağırlık – 2.1.5. Uzunluk Numaralandırma Sistemi Numara İngiliz (Ne) / 2.1.6. Uzunluk Numaralandırma Sistemi Numara Fransız (Nf)\n2.2. Uzunluk Numaralandırma Sistemleri Hesaplarını Yapmak – 2.2.1. İpliklerin Numara Metrik (Nm) Hesabı\n2.2. Uzunluk Numaralandırma Sistemleri Hesaplarını Yapmak – 2.2.2. İpliklerin Numara İngiliz (Ne) Hesabı / 2.2.3. İpliklerin Numara Fransız (Nf) Hesabı\n2.2. Uzunluk Numaralandırma Sistemleri Hesaplarını Yapmak – 2.2.4. Numaraların Birbirine Dönüştürülmesi / 2.2.5. Ne, Nf ve Nm Birbirine Dönüşüm Hesabı\n2.3. Ağırlık Numaralandırma Sistemleri Hesaplarını Yapmak – 2.3.1. İpliklerin Tex (Ttex) Numara Hesabı\n2.3. Ağırlık Numaralandırma Sistemleri Hesaplarını Yapmak – 2.3.2. İpliklerin Denye (Td) Numara Hesabı / 2.3.3. Tex ve Denye Birbirine Dönüşüm Hesabı\n2.3. Ağırlık Numaralandırma Sistemleri Hesaplarını Yapmak – 2.3.4. Ne, Nm, Tex ve Denye Birbirine Dönüşüm Hesabı\n2.4. Katlı (flatör) İpliklerin Numarasını Hesaplamak – 2.4.1. Katlı İplik Yapmanın Amacı / 2.4.2. Uzunluk Numaralama Sisteminde Katlı (Flatör) İplik Numara Hesabı\n2.4. Katlı (flatör) İpliklerin Numarasını Hesaplamak – 2.4.3. Ağırlık Numaralandırma Sisteminde Katlı (Flatör) İplik Numara Hesabı / 2.4.4. Katlı (Flatör) İplikte % Kısalma Oranına Göre Numara Hesabı",
           "D": "Numaralandırma sistemlerinde kullanılan uzunluk ve ağırlık birimlerini tanıtmak\nUzunluk birimleri anlatılır.\nAğırlık birimleri anlatılır.\nUzunluk ve ağırlık birimlerinin dönüşümü açıklanır.\nUzunluk numaralandırma sistemi Nm anlatılır.\nUzunluk numaralandırma sistemi Ne anlatılır.\nUzunluk numaralandırma sistemleri hesaplarını yapar.\nİpliklerin Numara metrik Nm hesabı yaptırılır.\nİpliklerin Numara İngiliz Ne hesabı yaptırılır\nİpliklerin Numara İngiliz Nf hesabı yaptırılır\nNumaraların birbirine dönüştürülmesi yaptırılır.\nNe ve Nm birbirine dönüşüm hesabı yaptırılır",
-          "weights": "4,3,1,2,3,7,5,4,7,8,7,7"
+          "weights": "40,30,10,20,30,70,50,40,70,80,70,120"
         },
         {
           "theme": "İplikte Çekim Hesapları",
           "hours": "24",
           "E": "3.1. Uzunluk Numaralandırma Sistemine Göre Çekim Hesabını Yapmak – 3.1.1. İngiliz Numaralandırma (Ne) Sistemine Göre Çekim Hesabı\n3.1. Uzunluk Numaralandırma Sistemine Göre Çekim Hesabını Yapmak – 3.1.2. Numara Metrik (Nm) Sistemine Göre Çekim Hesabı\n3.2. Ağırlık Numaralandırma Sistemine Göre Çekim Hesabını Yapmak – 3.2.1. Tex Numaralandırma Sistemine Göre Çekim Hesabı\n3.2. Ağırlık Numaralandırma Sistemine Göre Çekim Hesabını Yapmak – 3.2.2. Denye Numaralandırma Sistemine Göre Çekim Hesabı\n3.3. Kinematik Şema Tablosundan Çekim Hesabını Yapmak – 3.3.1. Basit Kinematik Şema Üzerinden Silindirlerin Devir Hesabı\n3.3. Kinematik Şema Tablosundan Çekim Hesabını Yapmak – 3.3.2. Basit Kinematik Şema Üzerinden Silindirlerin Çevresel Hız Hesabı\n3.3. Kinematik Şema Tablosundan Çekim Hesabını Yapmak – 3.3.3. Çekim Konstantı Hesabı\n3.3. Kinematik Şema Tablosundan Çekim Hesabını Yapmak – 3.3.4. Çevresel Hızdan Çekim Hesabı",
           "D": "İplikte Çekim Hesapları\nİplikte Çekim Hesapları\nİplikte Çekim Hesapları\nİplikte Çekim Hesapları\nİplikte Çekim Hesapları\nİplikte Çekim Hesapları\nİplikte Çekim Hesapları\nİplikte Çekim Hesapları",
-          "weights": "5,3,4,3,6,3,5,5"
+          "weights": "50,30,40,30,60,30,50,10"
         }
       ],
       "hash": "f4958e8797b46a7a57aa5060cc2a9b41b5926b1b7435c5b55ce4222689b3e152",
@@ -227,28 +227,28 @@
           "hours": "24",
           "E": "1.1. Laboratuvarda Kişisel Hazırlıklar – 1.1.1. Hijyen ve Sanitasyon\n1.1. Laboratuvarda Kişisel Hazırlıklar – 1.1.2. Kişisel Temizlik Kuralları\n1.1. Laboratuvarda Kişisel Hazırlıklar – 1.1.3. Laboratuvar Çalışma Kuralları\n1.1. Laboratuvarda Kişisel Hazırlıklar – 1.1.4. Kişisel Koruyucu Donanımların Kullanımı ve Bakımı\n1.2. Laboratuvar Koşullarının Değerlendirilmesi – 1.2.1. Laboratuvarın Tanımı ve Önemi\n1.2. Laboratuvar Koşullarının Değerlendirilmesi – 1.2.2. Laboratuvarın Fiziksel Yapısı – 1.2.2.1. Laboratuvar Zemini ve Tezgâhları\n1.2. Laboratuvar Koşullarının Değerlendirilmesi – 1.2.2. Laboratuvarın Fiziksel Yapısı – 1.2.2.2. Laboratuvar Gaz ve Su Tesisatı\n1.2. Laboratuvar Koşullarının Değerlendirilmesi – 1.2.2. Laboratuvarın Fiziksel Yapısı – 1.2.2.3. Laboratuvar Malzeme Dolapları\n1.2. Laboratuvar Koşullarının Değerlendirilmesi – 1.2.2. Laboratuvarın Fiziksel Yapısı – 1.2.2.4. Laboratuvarın Havalandırma Sistemi\n1.2. Laboratuvar Koşullarının Değerlendirilmesi – 1.2.2. Laboratuvarın Fiziksel Yapısı – 1.2.2.5. Çeker Ocaklar\n1.2. Laboratuvar Koşullarının Değerlendirilmesi – 1.2.2. Laboratuvarın Fiziksel Yapısı – 1.2.2.6. Laboratuvar Aydınlatması\n1.2. Laboratuvar Koşullarının Değerlendirilmesi – 1.2.2. Laboratuvarın Fiziksel Yapısı – 1.2.2.7. Laboratuvar Atıklarının Muhafaza Edilmesi\n1.3. Laboratuvarda Güvenlik Önlemleri – 1.3.1. Laboratuvarda Genel Güvenlik Önlemleri\n1.3. Laboratuvarda Güvenlik Önlemleri – 1.3.2. Kimyasal Maddelerin Sınıflandırılması ve Kimyasal Maddelerle Çalışma Güvenliği\n1.3. Laboratuvarda Güvenlik Önlemleri – 1.3.3. Kimyasal Maddelerin Etiketlenmesi\n1.3. Laboratuvarda Güvenlik Önlemleri – 1.3.4. Kimyasal Maddelerin Depolanması\n1.3. Laboratuvarda Güvenlik Önlemleri – 1.3.5. Kimyasal Maddelerle Güvenli Çalışma Kuralları\n1.4. Laboratuvar Kazalarında İlk Yardım – 1.4.1. İlk Yardım ve İlk Yardımın Önemi\n1.4. Laboratuvar Kazalarında İlk Yardım – 1.4.2. İlk Yardım Malzemeleri\n1.4. Laboratuvar Kazalarında İlk Yardım – 1.4.3. Kesik ve Yaralanmalarda İlk Yardım\n1.4. Laboratuvar Kazalarında İlk Yardım – 1.4.4. Yanıklarda İlk Yardım",
           "D": "Laboratuvarda kişisel hazırlıklar yapar.\nHijyen ve sanitasyonu açıklar\nLaboratuvar Çalışma kurallarını açıklar.\nKişisel temizlik ve bakım yapar\nİş kıyafeti ve koruyucu malzemelerin bakım ve temizliğini yapar.\nLaboratuvar koşullarını değerlendirir.\nLaboratuvarın fiziki yapısını açıklar.\nGaz ve su tesisatını kontrol eder.\nMalzeme dolaplarının kontrolünü yapar.\nÇeker ocakların kullanıma hazır olup olmadığını kontrol eder.\nIşıklandırma kontrolü yapar.\nYönetmelik ve mevzuata uygun olarak laboratuvarda güvenlik önlemlerini alır.\nGenel güvenlik önlemlerini açıklar.\nKimyasal maddelerin etiketlenmesini açıklar.\nKimyasal maddelerle güvenli çalışma kurallarını açılar.\nGenel güvenlik kontrollerini yapar.\nKimyasal maddelerin etiketleme işlemini yapar.\nLaboratuvar kazalarında ilk yardım yapar.\nİlkyardım malzemelerini açıklar.\nLaboratuvarda oluşabilecek kesik ve yaralanmalarda ilk yardımı açıklar.\nİlkyardım malzemelerini tanır.",
-          "weights": "2,2,2,3,1,1,1,1,1,1,1,2,3,3,3,2,1,1,1,2,2"
+          "weights": "10,10,15,15,10,10,5,5,5,5,10,10,30,30,10,10,10,5,5,20,40"
         },
         {
           "theme": "Kütle Ölçümü",
           "hours": "14",
           "E": "2.1. Hassas Terazide Tartım – 2.1.1. Kütle ve Ağırlık\n2.1. Hassas Terazide Tartım – 2.1.2. Kütle Birimleri, Birim Dönüşümleri ve Uluslararası Kütle Birim Sistemi\n2.1. Hassas Terazide Tartım – 2.1.3. Tartım İle İlgili Bilgiler\n2.1. Hassas Terazide Tartım – 2.1.4. Tartım Kapları\n2.1. Hassas Terazide Tartım – 2.1.5. Tartım Cihazları\n2.1. Hassas Terazide Tartım – 2.1.6. Hassas Terazide Tartma İşleminin İşlem Basamakları\n2.1. Hassas Terazide Tartım – 2.1.7. Terazinin Denge Ayarı ve Kalibrasyon Doğrulaması\n2.1. Hassas Terazide Tartım – 2.1.8. Kütle Birimlerinde Dönüşüm Hesaplamaları\n2.2. Brüt Kütle, Dara ve Net Kütle – 2.2.1. Brüt Kütle, Dara ve Net Kütle Miktarı Hesabı",
           "D": "Tekniğine uygun olarak hassas terazide tartım yapar.\nTekniğine uygun olarak hassas terazide tartım yapar.\nKütleyi ve ağırlığı açıklar.\nKütle birimlerini açıklar.\nKütle birimlerini birbirine dönüştürür.\nUluslararası birim sistemlerini açıklar.\nTartım ile ilgili bilgileri açıklar.\nTartım kaplarının özelliklerini sıralar.\nTartım cihazlarını açıklar.",
-          "weights": "2,1,1,1,1,1,1,4,4"
+          "weights": "5,5,5,5,5,5,20,20,20"
         },
         {
           "theme": "Hacim Ölçümü",
           "hours": "14",
           "E": "3.1. Sıvılarda Hacım Ölçümü – 3.1.1. Uluslararası Hacim Birimleri\n3.1. Sıvılarda Hacım Ölçümü – 3.1.2. Hacim Birimleri ve Dönüştürülmesi\n3.1. Sıvılarda Hacım Ölçümü – 3.1.3. Pipet Çeşitleri ve Pipetle Hacim Ölçümü\n3.1. Sıvılarda Hacım Ölçümü – 3.1.4. Mezür\n3.1. Sıvılarda Hacım Ölçümü – 3.1.5. Büret\n3.1. Sıvılarda Hacım Ölçümü – 3.1.6. Dispenser\n3.2. Katılarda Hacim Ölçümü – 3.2.1. Belirli Bir Geometrik Şekli Olan Katılarda Hacim Ölçümü\n3.2. Katılarda Hacim Ölçümü – 3.2.2. Belirli Bir Geometrik Şekli Olmayan Katılarda Hacim Ölçümü\n3.2. Katılarda Hacim Ölçümü – 3.2.3. Küp, Dikdörtgen Prizma, Silindir, Küre vb. Cisimlerin Boyutları",
           "D": "Tekniğine uygun olarak sıvılarda hacim ölçümü yapar.\nUluslar arası hacim birimlerini birbirine dönüştürmeyi açıklar.\nPipet ile hacim ölçmeyi açıklar.\nBüret ile hacim ölçmeyi açıklar.\nDispenser ile hacim ölçmeyi açıklar.\nBüret ile hacim ölçümü yapar.\nÖlçüm yaparken sıvının oluşturacağı iç bükeyin alt ve üst noktasını gözlemler.\nTekniğine uygun olarak katılarda hacim ölçümü yapar.\nBelirli bir geometrik şekli olmayan katıların hacim hesaplamalarını açıklar.",
-          "weights": "1,1,1,1,1,3,1,1,1"
+          "weights": "10,10,10,5,5,30,10,10,40"
         },
         {
           "theme": "Tekstilde Yoğunluk ve Viskozite Ölçümü",
           "hours": "20",
           "E": "4.1. Tekstilde Yoğunluk Ölçümü – 4.1.1. Yoğunluk (Özkütle)\n4.1. Tekstilde Yoğunluk Ölçümü – 4.1.2. Sıvılarda Yoğunluk Ölçümü – 4.1.2.1. Areometreler İle Yoğunluk Ölçümü\n4.1. Tekstilde Yoğunluk Ölçümü – 4.1.2. Sıvılarda Yoğunluk Ölçümü – 4.1.2.2. Dansimetre İle Yoğunluk Ölçümü\n4.1. Tekstilde Yoğunluk Ölçümü – 4.1.2. Sıvılarda Yoğunluk Ölçümü – 4.1.2.3. Dansimetre İle Sıvıların Yoğunluğunu Ölçme / 4.1.2.4. Bomemetre İle Bome Derecesi Ölçümü\n4.1. Tekstilde Yoğunluk Ölçümü – 4.1.2. Sıvılarda Yoğunluk Ölçümü – 4.1.2.5. Bomemetre İle Sıvılarda Bome Derecesini Ölçme\n4.1. Tekstilde Yoğunluk Ölçümü – 4.1.2. Sıvılarda Yoğunluk Ölçümü – 4.1.2.6. Alkolmetre İle Yoğunluk Ölçümü\n4.1. Tekstilde Yoğunluk Ölçümü – 4.1.2. Sıvılarda Yoğunluk Ölçümü – 4.1.2.7. Alkolmetre İle Sıvıların Yoğunluğunu Ölçme / 4.1.2.8. Piknometre İle Yoğunluk Ölçümü\n4.1. Tekstilde Yoğunluk Ölçümü – 4.1.2. Sıvılarda Yoğunluk Ölçümü – 4.1.2.9. Piknometre İle Sıvıların Yoğunluğunu Ölçme\n4.1. Tekstilde Yoğunluk Ölçümü – 4.1.2. Sıvılarda Yoğunluk Ölçümü – 4.1.2.10. Piknometre İle Hacim Ölçümü ve Hacim Hesaplamaları\n4.2. Sıvılarda Yüzey Gerilimi – 4.2.1. Sıvılarda Yüzey Gerilimi Değişimi / 4.2.2. Çözeltilerde Yüzey Gerilimi\n4.2. Sıvılarda Yüzey Gerilimi – 4.2.3. Yüzey Gerilimi Ölçüm Metotları – 4.2.3.1. Kapiler Yükselme Metodu\n4.2. Sıvılarda Yüzey Gerilimi – 4.2.3. Yüzey Gerilimi Ölçüm Metotları – 4.2.3.2. Damla Ağırlığı Metodu\n4.3. Sıvılarda Viskozite – 4.3.1. Viskozite – 4.3.1.1. Akıcılık ve Akışkan\n4.3. Sıvılarda Viskozite – 4.3.2. Viskozitenin Birimleri / 4.3.3. Viskoziteye Etki Eden Faktörler – 4.3.3.1. Sıcaklık\n4.3. Sıvılarda Viskozite – 4.3.3. Viskoziteye Etki Eden Faktörler – 4.3.3.2. Basınç\n4.3. Sıvılarda Viskozite – 4.3.3. Viskoziteye Etki Eden Faktörler – 4.3.3.3. Sıvının Molekül Kütlesi\n4.3. Sıvılarda Viskozite – 4.3.3. Viskoziteye Etki Eden Faktörler – 4.3.3.4. Moleküllerin Geometrik Şekli / 4.3.3.5. Moleküller Arası Çekim Kuvveti\n4.3. Sıvılarda Viskozite – 4.3.3. Viskoziteye Etki Eden Faktörler – 4.3.3.6. Kolloit Sıvının Bileşimi\n4.3. Sıvılarda Viskozite – 4.3.4. Stokes (Stokes) Yasası\n4.3. Sıvılarda Viskozite – 4.3.5. Kapiler Akma Yöntemi – 4.3.5.1. Ostwald Viskozimetresi / 4.3.6. Viskozite Ölçümü ve Hesaplamalar",
           "D": "Tekstilde kullanılan sıvıların yoğunluğunu ölçer.\nDansimetre ile yoğunluk ölçmeyi açıklar.\nBomemetre ile bome derecesini ölçmeyi açıklar.\nAlkolimetre ile ölçmeyi açıklar.\nPiknometre ile sıvıların yoğunluğunu ölçmeyi açıklar.\nPiknometre ile yoğunluk ölçer.\nÖlçümlerle ilgili hesaplamaları yapar.\nYüzey gerilimi kuvvetlerini açıklar.\nÇözeltilerin yüzey gerilimini açıklar.\nYüzde çözelti kavramlarını açıklar.\nDamla ağırlığı metodunu açıklar.\nReferans numunesini stalagmometreden damlayan birim zamandaki damla sayısını kaydeder.\nTekstilde kullanılan sıvıların viskozitesini ölçer.\nViskozitenin birimini açıklar.\nStokes yasasını açıklar.\nViskozimetrelerin çalışma prensiplerini açıklar.\nViskozimetreyi dik olarak spora sabitler.\nReferans sıvısı A seviyesinden geçerken kronometreyi çalıştırır.\nAkış süresini kaydeder.\nHesaplamaları yapar.",
-          "weights": "1,1,1,2,2,2,2,1,6,1,1,4,1,3,3,3,3,3,2,2"
+          "weights": "10,10,10,10,7,7,7,10,60,10,10,40,10,30,2,2,2,2,2,2"
         }
       ],
       "hash": "7e10ab92bd02685fc5d099a59a58486d9c5a28e170cb4a5afd99873eacf1a027",
@@ -624,21 +624,21 @@
           "hours": "42",
           "E": "1.1. Konik Çözgü Makinesi – 1.1.1. Konik Çözgü Makinesinin Ana Elemanları\n1.1. Konik Çözgü Makinesi – 1.1.2. Konik Çözgü Makinesinde Çözgü Hazırlama\n1.1. Konik Çözgü Makinesi – 1.1.3. Konik Çözgü Makinesinin Bakımı ve Ayarları\n1.2. Seri Çözgü Makinesi – 1.2.1. Seri Çözgü Makinesinin Ana Elemanları\n1.2. Seri Çözgü Makinesi – 1.2.2. Seri Çözgü Makinesinde Çözgü Hazırlama\n1.2. Seri Çözgü Makinesi – 1.2.3. Seri Çözgü Makinesinin Bakımı ve Ayarları",
           "D": "Çözgü hazırlama işleminde kullanılacak malzemeleri seçerek konik çözgü makinesinin periyodik bakımını yapar.\nKonik çözgü makinesinin tambur kısmı tanıtılır.\nBakım çeşitleri için gerekli araç gereçleri listeler.\nKonik çözgü makinesinde çözgü hazırlar.\nKonik çözgü makinesinin tambur kısmının görevi açıklatılır.\nÇözgü hazırlama iş emrini tanıtılır.",
-          "weights": "8,14,10,2,11,11"
+          "weights": "80,140,100,20,110,30"
         },
         {
           "theme": "Haşıllama",
           "hours": "16",
           "E": "2.1. Haşıl Makinesinin Ana Elemanları – 2.1.1. Haşıl Sehpası\n2.1. Haşıl Makinesinin Ana Elemanları – 2.1.2. Haşıl Teknesi\n2.1. Haşıl Makinesinin Ana Elemanları – 2.1.3. Kurutma Kısmı\n2.1. Haşıl Makinesinin Ana Elemanları – 2.1.5. Levent Birleştirme İşlemi\n2.2. Haşıl Makinesini Kullanarak Haşıllama Yapma – 2.2.1. Haşıllamada Kullanılan Maddeler\n2.2. Haşıl Makinesini Kullanarak Haşıllama Yapma – 2.2.2. Haşıllama İşlem Basamakları\n2.3. Haşıl Makinelerinin Bakımı ve Ayarları – 2.3.1. Haşıl Kazanının Bakımı ve Ayarları\n2.3. Haşıl Makinelerinin Bakımı ve Ayarları – 2.3.2. Haşıl Sehpasının Bakımı ve Ayarları\n2.3. Haşıl Makinelerinin Bakımı ve Ayarları – 2.3.3. Haşıl Teknesi Bakımı ve Ayarları\n2.3. Haşıl Makinelerinin Bakımı ve Ayarları – 2.3.4. Kurutma Kısmı Bakımı ve Ayarları\n2.3. Haşıl Makinelerinin Bakımı ve Ayarları – 2.3.5. Levende Alma Kısmı Bakımı ve Ayarları",
           "D": "Haşıl makinesinin periyodik bakımı için kullanılacak malzemeleri seçerek haşıl makinesinin periyodik bakımını yapar.\nHaşıl makinesinin levent sehpası kısmı tanıtılır.\nHaşıl makinesinin haşıl teknesi kısmı tanıtılır.\nHaşıl makinesinin levent sarma kısmı tanıtılır.\nHaşıl makinesinin periyodik bakımında kullanılacak araç-gereçleri listeler.\nİş talimatına ve iş sağlığı ve güvenliği kurallarına uygun olarak haşıl makinesinin genel ayarlarını yapar.\nHaşıl makinesinın iş talimatı açıklatılır.\nHaşıl makinesi ayarları için kullanılan araç-gereçleri sıralar.\nHaşıl makinesinde haşıl teknesi kısmında uygulanacak ayar çeşitlerini listeler.\nHaşıl makinesinde levent sarma kısmında uygulanacak ayar çeşitlerini listeler.\nHaşıl makinesini kullanarak haşıllama işlemini yapar.",
-          "weights": "1,1,5,2,5,12,12,1,1,1,1"
+          "weights": "10,10,50,20,50,120,5,5,7,7,7"
         },
         {
           "theme": "Tahar",
           "hours": "14",
           "E": "3.1. Elle Tahar – 3.1.1. Elle Yapılan Tahar İşleminde Kullanılacak Malzemeler\n3.1. Elle Tahar – 3.1.2. Tahar Raporu Çıkartma\n3.1. Elle Tahar – 3.1.3. Tahar Yapma\n3.2. Makine ile Tahar Yapma – 3.2.1. Makine ile Yapılan Tahar İşleminde Kullanılacak Malzemeler\n3.2. Makine ile Tahar Yapma – 3.2.2. Tahar Makinesinin Ana Elemanları ve Çalışma Prensibi\n3.2. Makine ile Tahar Yapma – 3.2.3. Tahar Makinesinin Bakımı ve Ayarları",
           "D": "Tahar işleminde kullanılacak malzemeleri seçerek el ile tahar yapar.\nTahar tanıtılır.\nEl ile yapılan tahar için kullanılan malzemeleri listeler.\nTahar işleminde kullanılacak malzemeleri seçerek makine ile tahar yapar.\nTahar makinesi tanıtılır.\nMakine ile yapılan tahar için kullanılan malzemeleri listeler.",
-          "weights": "1,4,2,2,8,8"
+          "weights": "10,40,20,40,40,10"
         }
       ],
       "hash": "a6aa8d76a0f4474e64d1bda7f3bd377018c9d2f3d2458fd310ee8e7c6e660a29",
@@ -697,28 +697,28 @@
           "hours": "18",
           "E": "1.1. Dokuma Makinesinde Tip Değişimi Yapma – 1.1.1. Tip Değişimi\n1.1. Dokuma Makinesinde Tip Değişimi Yapma – 1.1.2. Dokuma Makinesinde Tip Değişimi Uygulamaları\n1.1. Dokuma Makinesinde Tip Değişimi Yapma – 1.1.3. Tip Değişimi Sırasında Dikkat Edilecek Hususlar\n1.2. Dokuma Makinesine İş Bağ Makinesi (ulama) ile İş Bağlama – 1.2.1. Düğüm Sehpası\n1.2. Dokuma Makinesine İş Bağ Makinesi (ulama) ile İş Bağlama – 1.2.2. Düğüm Makinesi Kullanarak İş Bağlama Yapma\n1.2. Dokuma Makinesine İş Bağ Makinesi (ulama) ile İş Bağlama – 1.2.3. Düğümleme Sırasında Dikkat Edilecek Hususlar",
           "D": "İş ve bakım talimatına uygun olarak dokuma makinesinde tip değişimi (yeni iş bağlama) yapar.\nTip değişimi tanımlatılır.\nTip değişimi sırasında dikkat edilecek hususları açıklatılır.\nDüğüm sehpası tanımlatılır.\nDüğüm sehpasının parçaları sıralattırılır.\nDüğüm makinesinin çalışma prensibi açıklatılır.",
-          "weights": "2,5,2,2,6,6"
+          "weights": "25,25,20,30,30,30"
         },
         {
           "theme": "Düz Kumaş Dokuma",
           "hours": "72",
           "E": "2.1. Eksantrikli Dokuma Makinesinde Kumaş Dokuma – 2.1.1. Eksantrikli Dokuma Makinelerinin Tanımı\n2.1. Eksantrikli Dokuma Makinesinde Kumaş Dokuma – 2.1.2. Eksantrikli Dokuma Makinelerinin Kullanım Alanları\n2.1. Eksantrikli Dokuma Makinesinde Kumaş Dokuma – 2.1.3. Eksantrikli Dokuma Makinelerinin Çalışma Prensibi\n2.1. Eksantrikli Dokuma Makinesinde Kumaş Dokuma – 2.1.4. Dokunacak Örgüye Göre Eksantrik Plakalarının Hazırlanması / 2.1.5. Dokuma Sırasında Dokunan Kumaşın Kontrolünü Yapmanın Önemi\n2.1. Eksantrikli Dokuma Makinesinde Kumaş Dokuma – 2.1.6. Dokuma Makinesinden Kumaş Alma İşlemi\n2.2. Armürlü Dokuma Makinesinde Kumaş Dokuma – 2.2.1. Armürlü Dokuma Makinelerinin Tanımı\n2.2. Armürlü Dokuma Makinesinde Kumaş Dokuma – 2.2.2. Armürlü Dokuma Makinelerinin Kullanım Alanları\n2.2. Armürlü Dokuma Makinesinde Kumaş Dokuma – 2.2.3. Armürlü Dokuma Makinelerinin Çalışma Prensibi / 2.2.4. Armürlü Kumaş Dokuma\n2.3. Jakarlı Dokuma Makinesinde Kumaş Dokuma – 2.3.1. Jakarlı Dokuma Makinesi Tanımı\n2.3. Jakarlı Dokuma Makinesinde Kumaş Dokuma – 2.3.2. Jakarlı Dokuma Makinesinin Kullanım Alanları\n2.3. Jakarlı Dokuma Makinesinde Kumaş Dokuma – 2.3.3. Jakarlı Dokuma Makinesinin Çalışma Prensibi\n2.4. Jakarlı Dokuma Makinesinde Tahar – 2.4.1. Jakar Hesapları / 2.4.2. Jakar Dizimleri",
           "D": "İş talimatına uygun olarak eksantrikli dokuma makinesinde kumaş dokur.\nEksantrikli dokuma makineleri tanımlatılır.\nEksantrikli dokuma makinelerinin kullanım alanları açıklatılır.\nEksantrikli dokuma makinelerinin çalışma prensibi kavratılır.\nDokunacak örgüye göre eksantrik plakalarının hazırlanmasının gerekliliği kavratılır.\nEksantrikli dokuma makinelerinde kumaş dokumak için gerekli ayarlar açıklatılır.\nDokuma makinesinden kumaş alma işlemi açıklatılır.\nİş talimatına uygun olarak armürlü dokuma makinesinde kumaş dokur.\nArmürlü dokuma makineleri tanımlatılır.\nArmürlü dokuma makinelerinin kullanım alanları açıklatılır.\nArmürlü dokuma makinelerinin çalışma prensibi kavratılır.\nArmürlü dokuma makinelerinde kumaş dokumak için gerekli ayarlar açıklatılır.",
-          "weights": "1,1,2,4,3,1,1,9,1,1,9,9"
+          "weights": "10,10,10,40,30,10,45,45,10,45,45,80"
         },
         {
           "theme": "Kumaş Hatalarının Tespiti",
           "hours": "9",
           "E": "3.1. İplikten Kaynaklanan Hatalar – 3.1.1. İnce ve Kalın Atkı / 3.1.2. İnce–Kalın Çözgü Hatası / 3.1.3. Nope Hatası\n3.1. İplikten Kaynaklanan Hatalar – 3.1.4. Uçuntu Hatası / 3.1.7. Kıvırcık İp\n3.1. İplikten Kaynaklanan Hatalar – 3.1.8. Balık Hatası / 3.1.9. Punta İzi / 3.1.10. Yağlı Çözgü Hatası\n3.2. Dokuma Hazırlıktan Kaynaklanan Hatalar – 3.2.1. Gergin-Gevşek Çözgü / 3.2.4. Tarak Taharı Hatası 8\n3.2. Dokuma Hazırlıktan Kaynaklanan Hatalar – 3.2.5. Atkı İlmeği (Boncuk) Hatası 8 / 3.2.6. Kalın Kenar Hatası 8 / 3.2.7. Bozuk Kenar Hatası 8\n3.2. Dokuma Hazırlıktan Kaynaklanan Hatalar – 3.2.8. Gevşek Kenar Hatası 8 / 3.3. Dokumadan Kaynaklanan Hatalar 8 – 3.3.1. Çift Atkı Hatası 8\n3.3. Dokumadan Kaynaklanan Hatalar 8 – 3.3.2. Kafes (Sepet) Hatası 8 / 3.3.3. Başlama Hatası (Duruş İzi) 8 / 3.3.4. Cımbar izi 8\n3.3. Dokumadan Kaynaklanan Hatalar 8 – 3.3.5. Tarak İzi 8 / 3.3.8. Taraz Hatası 8\n3.3. Dokumadan Kaynaklanan Hatalar 8 – 3.3.9. Tahar Hatası 8 / 3.3.12. Kopuk İzi Hatası 8",
           "D": "İplikten kaynaklanan hataları kumaş üzerinde ayırt eder.\nİnce-kalın atkı hatası kavratılır.\nUçuntu hatası kavratılır.\nFarklı büküm hatası kavratılır.\nKıvırcık ip hatası kavratılır.\nBalık hatası kavratılır.\nDokuma hazırlıktan kaynaklanan hataları kumaş üzerinde ayırt eder.\nGergin-gevşek çözgü açıklatılır.\nTahar hatası açıklatılır.",
-          "weights": "1,2,2,2,1,3,1,1,1"
+          "weights": "10,20,20,2,2,2,2,2,2"
         },
         {
           "theme": "Üretim Hesapları",
           "hours": "9",
           "E": "4.1. Makinede Ham Madde Miktarının Hesaplanması 9 – 4.1.1. Çözgü Ağırlığının Hesaplanması 9\n4.1. Makinede Ham Madde Miktarının Hesaplanması 9 – 4.1.2. Atkı Ağırlığının Hesaplanması 9\n4.1. Makinede Ham Madde Miktarının Hesaplanması 9 – 4.1.3. Ham Kumaş Ağırlığının Hesaplanması 9\n4.2. Makinede Üretim Hesabı Yapma 9 – 4.2.1. Makine Devri 9\n4.2. Makinede Üretim Hesabı Yapma 9 – 4.2.2. Makine Randımanı 9\n4.2. Makinede Üretim Hesabı Yapma 9 – 4.2.3. Atkı Sayısı 9\n4.2. Makinede Üretim Hesabı Yapma 9 – 4.2.4. Üretim Miktarı Hesabı Yapma 9",
           "D": "Formülleri kullanarak numune kumaşa göre hammadde miktarını hesaplar.\nÇözgü ağırlığının hesaplanması kavratılır.\nAtkı ağırlığının hesaplaması kavratılır.\nHam kumaş ağırlığının hesaplaması kavratılır.\nTahar makinesi tanımlatılır.\nTahar makinesinin çalışma prensibi açıklatılır.\nMakine ile yapılan tahar için kullanılan malzemeleri listeler.",
-          "weights": "2,2,2,2,1,1,1"
+          "weights": "20,10,10,5,5,200,200"
         },
         {
           "theme": "Havlu Kumaş Dokuma",
@@ -731,7 +731,7 @@
           "hours": "9",
           "E": "6.1. Atkı Kadife Kumaş Dokuma – 6.1.1. Kadife Dokuma Makineleri\n6.1. Atkı Kadife Kumaş Dokuma – 6.1.2. Atkı Kadife Elde Etme Teknikleri\n6.1. Atkı Kadife Kumaş Dokuma – 6.1.3. Atkı Kadife Kumaş Dokuma Makinelerinde Kumaş Dokuma\n6.2. Çözgü Kadife Kumaş Dokuma – 6.2.1. Tek Katlı Şişli Kadife Kumaş Dokuma\n6.2. Çözgü Kadife Kumaş Dokuma – 6.2.2. Çift Katlı Çözgü Kadife Kumaş Dokuma\n6.2. Çözgü Kadife Kumaş Dokuma – 6.2.3. Hav ve Zemin Çözgülerin Ayrı Leventlere Sarılmasının Önemi\n6.2. Çözgü Kadife Kumaş Dokuma – 6.2.4. Hav Yüksekliğinin Belirlenmesi\n6.2. Çözgü Kadife Kumaş Dokuma – 6.2.5. Hav ve Zemin Çözgü İpliklerinin Taharlanması\n6.2. Çözgü Kadife Kumaş Dokuma – 6.2.6. Çözgü Kadife Kumaş Dokuma Makinelerinde Kumaş Dokuma",
           "D": "Kadife Kumaş Dokuma\nKadife Kumaş Dokuma\nKadife Kumaş Dokuma\nKadife Kumaş Dokuma\nKadife Kumaş Dokuma\nKadife Kumaş Dokuma\nKadife Kumaş Dokuma\nKadife Kumaş Dokuma\nKadife Kumaş Dokuma",
-          "weights": "1,1,3,1,2,2,1,1,1"
+          "weights": "10,10,30,10,20,5,5,10,50"
         },
         {
           "theme": "Makinede Halı Dokuma",
@@ -744,21 +744,21 @@
           "hours": "9",
           "E": "8.1. Yuvarlak (hortum) Dokuma Makinesini İşe Hazırlama – 8.1.1. Yuvarlak (Hortum) Dokuma Makinesi\n8.1. Yuvarlak (hortum) Dokuma Makinesini İşe Hazırlama – 8.1.2. Yuvarlak Dokuma Makinesinin Özellikleri\n8.1. Yuvarlak (hortum) Dokuma Makinesini İşe Hazırlama – 8.1.3. Yuvarlak Dokuma Makinesinin Kullanım Alanları\n8.1. Yuvarlak (hortum) Dokuma Makinesini İşe Hazırlama – 8.1.4. Yuvarlak Dokuma Makinesinin Kısımları\n8.1. Yuvarlak (hortum) Dokuma Makinesini İşe Hazırlama – 8.1.5. Yuvarlak Dokuma Makinesinde Üretim Hesapları\n8.1. Yuvarlak (hortum) Dokuma Makinesini İşe Hazırlama – 8.1.6. Yuvarlak Dokuma Makinesinde Çözgü Hazırlama\n8.1. Yuvarlak (hortum) Dokuma Makinesini İşe Hazırlama – 8.1.7. Yuvarlak Dokuma Makinesinde Çözgü Taharını Yapma\n8.1. Yuvarlak (hortum) Dokuma Makinesini İşe Hazırlama – 8.1.8. Çözgü Hazırlama ve Tahar Yapma Sırasında Dikkat Edilecek Hususlar\n8.2. Yuvarlak (hortum) Dokuma Makinesinde Kumaş Dokuma – 8.2.1. Yuvarlak Dokuma Makinelerinin Çalışma Prensibi",
           "D": "Yuvarlak (Hortum) Dokuma\nYuvarlak (Hortum) Dokuma\nYuvarlak (Hortum) Dokuma\nYuvarlak (Hortum) Dokuma\nYuvarlak (Hortum) Dokuma\nYuvarlak (Hortum) Dokuma\nYuvarlak (Hortum) Dokuma\nYuvarlak (Hortum) Dokuma\nYuvarlak (Hortum) Dokuma",
-          "weights": "2,1,1,2,1,1,1,1,1"
+          "weights": "5,5,10,10,10,10,10,45,45"
         },
         {
           "theme": "Dar Dokuma",
           "hours": "18",
           "E": "9.1. Dar Dokuma Makinesini İşe Hazırlama – 9.1.1. Dar Dokuma Makinesi\n9.1. Dar Dokuma Makinesini İşe Hazırlama – 9.1.2. Dar Dokuma Çeşitleri\n9.1. Dar Dokuma Makinesini İşe Hazırlama – 9.1.3. Dar Dokuma Makinesinin Kullanım Alanları\n9.1. Dar Dokuma Makinesini İşe Hazırlama – 9.1.4. Dar Dokuma Çözgü Hesapları\n9.1. Dar Dokuma Makinesini İşe Hazırlama – 9.1.5. Dar Dokuma Makinesinde Çözgü Hazırlama\n9.2. Dar Dokuma Makinesinde Kumaş Dokuma – 9.2.1. Dar Dokuma Makinelerinin Çalışma Prensibi",
           "D": "Dar Dokuma\nDar Dokuma\nDar Dokuma\nDar Dokuma\nDar Dokuma\nDar Dokuma",
-          "weights": "2,1,1,2,5,5"
+          "weights": "5,5,10,10,50,70"
         },
         {
           "theme": "Leno (Çapraz) Dokuma",
           "hours": "9",
           "E": "10.1. Leno (çapraz) Dokuma Makinesini İşe Hazırlama – 10.1.1. Leno (Çapraz) Dokuma Makinesi\n10.1. Leno (çapraz) Dokuma Makinesini İşe Hazırlama – 10.1.2. Leno (Çapraz) Dokuma Çeşitleri\n10.1. Leno (çapraz) Dokuma Makinesini İşe Hazırlama – 10.1.3. Leno (Çapraz) Dokumanın Kullanım Alanları\n10.1. Leno (çapraz) Dokuma Makinesini İşe Hazırlama – 10.1.4. Leno (Çapraz) Dokuma Çözgü Hesapları\n10.1. Leno (çapraz) Dokuma Makinesini İşe Hazırlama – 10.1.5. Leno (Çapraz) Dokuma İçin Çözgü Hazırlama\n10.2. Leno (çapraz) Dokuma Makinesinde Kumaş Dokuma – 10.2.1. Leno (Çapraz) Dokuma Makinelerinin Ana Sistemleri\n10.2. Leno (çapraz) Dokuma Makinesinde Kumaş Dokuma – 10.2.2. Leno (Çapraz) Dokuma Makinelerinin Çalışma Prensibi",
           "D": "Leno (Çapraz) Dokuma\nLeno (Çapraz) Dokuma\nLeno (Çapraz) Dokuma\nLeno (Çapraz) Dokuma\nLeno (Çapraz) Dokuma\nLeno (Çapraz) Dokuma\nLeno (Çapraz) Dokuma",
-          "weights": "1,1,4,4,3,3,3"
+          "weights": "10,10,40,15,15,45,45"
         },
         {
           "theme": "Eksantrikli Ağızlık Açma Sisteminin Bakım ve Ayarları",
@@ -771,49 +771,49 @@
           "hours": "36",
           "E": "12.1. Armür Mekanizmasının Periyodik Bakımını Yapma – 12.1.1. Temizlik\n12.1. Armür Mekanizmasının Periyodik Bakımını Yapma – 12.1.2. Yağlama\n12.2. Armür Mekanizmasının Genel Ayarları – 12.2.1. Armürün Zamanlama Ayarı\n12.2. Armür Mekanizmasının Genel Ayarları – 12.2.2. Armürün Tefeleme Açısı Ayarı\n12.2. Armür Mekanizmasının Genel Ayarları – 12.2.3. Armürün Atkı Transfer Açısı Ayarı\n12.2. Armür Mekanizmasının Genel Ayarları – 12.2.4. Armürün Ağızlık Kapanma Ayarı\n12.2. Armür Mekanizmasının Genel Ayarları – 12.2.5. Armürün Ağız Yükseklik Ayarı\n12.2. Armür Mekanizmasının Genel Ayarları – 12.2.6. Gücü Çerçevelerinin Yükseklik Ayarı\n12.2. Armür Mekanizmasının Genel Ayarları – 12.2.7. Makinenin Elektronik Panelini Kullanarak Yapılan Ayarlar",
           "D": "Armürlü Ağızlık Açma Sisteminin Bakım ve Ayarları\nArmürlü Ağızlık Açma Sisteminin Bakım ve Ayarları\nArmürlü Ağızlık Açma Sisteminin Bakım ve Ayarları\nArmürlü Ağızlık Açma Sisteminin Bakım ve Ayarları\nArmürlü Ağızlık Açma Sisteminin Bakım ve Ayarları\nArmürlü Ağızlık Açma Sisteminin Bakım ve Ayarları\nArmürlü Ağızlık Açma Sisteminin Bakım ve Ayarları\nArmürlü Ağızlık Açma Sisteminin Bakım ve Ayarları\nArmürlü Ağızlık Açma Sisteminin Bakım ve Ayarları",
-          "weights": "2,4,1,1,1,1,1,1,1"
+          "weights": "20,20,10,3,3,3,5,5,30"
         },
         {
           "theme": "Jakarlı Ağızlık Açma Sisteminin Bakım ve Ayarları",
           "hours": "18",
           "E": "13.1. Jakar Mekanizmasının Periyodik Bakımını Yapma – 13.1.1. Temizlik\n13.1. Jakar Mekanizmasının Periyodik Bakımını Yapma – 13.1.2. Yağlama\n13.1. Jakar Mekanizmasının Periyodik Bakımını Yapma – 13.1.3. Arızalar\n13.2. Jakar Mekanizmasının Genel Ayarları – 13.2.1. Jakar Makinesi ile Dokuma Makinesinin Senkronizasyonu\n13.2. Jakar Mekanizmasının Genel Ayarları – 13.2.2. Ağızlık Ayarı\n13.2. Jakar Mekanizmasının Genel Ayarları – 13.2.3. Kenar Örgüsü Ayarları\n13.2. Jakar Mekanizmasının Genel Ayarları – 13.2.4. Dizimin Ayarlanması",
           "D": "Jakarlı Ağızlık Açma Sisteminin Bakım ve Ayarları\nJakarlı Ağızlık Açma Sisteminin Bakım ve Ayarları\nJakarlı Ağızlık Açma Sisteminin Bakım ve Ayarları\nJakarlı Ağızlık Açma Sisteminin Bakım ve Ayarları\nJakarlı Ağızlık Açma Sisteminin Bakım ve Ayarları\nJakarlı Ağızlık Açma Sisteminin Bakım ve Ayarları\nJakarlı Ağızlık Açma Sisteminin Bakım ve Ayarları",
-          "weights": "1,1,2,2,2,1,1"
+          "weights": "10,10,10,3,3,3,30"
         },
         {
           "theme": "Mekikli Atkı Atma Sisteminin Bakım ve Ayarları",
           "hours": "9",
           "E": "14.1. Mekikli Atkı Atma Sistemlerinin Periyodik Bakımını Yapma – 14.1.1. Temizlik\n14.1. Mekikli Atkı Atma Sistemlerinin Periyodik Bakımını Yapma – 14.1.2. Yağlama\n14.2. Mekikli Atkı Atma Sistemlerinin Genel Ayarları – 14.2.1. Tefe Hareket ve Vuruş Sistemi\n14.2. Mekikli Atkı Atma Sistemlerinin Genel Ayarları – 14.2.2. Dokuma Makinelerinde Emniyet Sistemleri\n14.2. Mekikli Atkı Atma Sistemlerinin Genel Ayarları – 14.2.3. Dokuma Makinelerinde Kontrol Sistemleri\n14.2. Mekikli Atkı Atma Sistemlerinin Genel Ayarları – 14.2.4. Atkı Değiştirme Sistemleri\n14.2. Mekikli Atkı Atma Sistemlerinin Genel Ayarları – 14.2.5. Cımbarların Çekme Ayarı",
           "D": "Mekikli Atkı Atma Sisteminin Bakım ve Ayarları\nMekikli Atkı Atma Sisteminin Bakım ve Ayarları\nMekikli Atkı Atma Sisteminin Bakım ve Ayarları\nMekikli Atkı Atma Sisteminin Bakım ve Ayarları\nMekikli Atkı Atma Sisteminin Bakım ve Ayarları\nMekikli Atkı Atma Sisteminin Bakım ve Ayarları\nMekikli Atkı Atma Sisteminin Bakım ve Ayarları",
-          "weights": "1,1,1,1,1,1,1"
+          "weights": "10,5,5,5,5,15,15"
         },
         {
           "theme": "Mekikcikli Atkı Atma Sisteminin Bakım ve Ayarları",
           "hours": "9",
           "E": "15.1. Mekikçikli Atkı Atma Sistemlerinin Periyodik Bakımını Yapma – 15.1.1. Temizlik\n15.1. Mekikçikli Atkı Atma Sistemlerinin Periyodik Bakımını Yapma – 15.1.2. Yağlama\n15.2. Projektilli Atkı Atma Sistemlerinin Genel Ayarları – 15.2.1. Atkı Fren Sisteminin Ayarlanması\n15.2. Projektilli Atkı Atma Sistemlerinin Genel Ayarları – 15.2.2. Atkı Tansiyon (Gerginlik) Ayarı\n15.2. Projektilli Atkı Atma Sistemlerinin Genel Ayarları – 15.2.3. Kilitleme Diskinin Ayarlanması\n15.2. Projektilli Atkı Atma Sistemlerinin Genel Ayarları – 15.2.4. Projektilin Değiştirilmesi",
           "D": "Mekikcikli Atkı Atma Sisteminin Bakım ve Ayarları\nMekikcikli Atkı Atma Sisteminin Bakım ve Ayarları\nMekikcikli Atkı Atma Sisteminin Bakım ve Ayarları\nMekikcikli Atkı Atma Sisteminin Bakım ve Ayarları\nMekikcikli Atkı Atma Sisteminin Bakım ve Ayarları\nMekikcikli Atkı Atma Sisteminin Bakım ve Ayarları",
-          "weights": "2,2,1,1,1,1"
+          "weights": "10,10,10,10,15,15"
         },
         {
           "theme": "Kancalı Atkı Atma Sisteminin Bakım ve Ayarları",
           "hours": "36",
           "E": "16.1. Kancalı Atkı Atma Sistemlerinin Periyodik Bakımını Yapma – 16.1.1. Temizlik\n16.1. Kancalı Atkı Atma Sistemlerinin Periyodik Bakımını Yapma – 16.1.2. Yağlama\n16.2. Kancalı Atkı Atma Sistemlerinin Genel Ayarları – 16.2.1. Bant Kılavuzu Kancalarının Aşınma Kontrolü\n16.2. Kancalı Atkı Atma Sistemlerinin Genel Ayarları – 16.2.2. Esnek Bandın Çıkarılması\n16.2. Kancalı Atkı Atma Sistemlerinin Genel Ayarları – 16.2.3. Esnek Bandın Makine Üzerine Montajı\n16.2. Kancalı Atkı Atma Sistemlerinin Genel Ayarları – 16.2.4. Ağızlık Ortasında Kancaların Konum Ayarı",
           "D": "Kancalı Atkı Atma Sisteminin Bakım ve Ayarları\nKancalı Atkı Atma Sisteminin Bakım ve Ayarları\nKancalı Atkı Atma Sisteminin Bakım ve Ayarları\nKancalı Atkı Atma Sisteminin Bakım ve Ayarları\nKancalı Atkı Atma Sisteminin Bakım ve Ayarları\nKancalı Atkı Atma Sisteminin Bakım ve Ayarları",
-          "weights": "2,2,1,1,1,1"
+          "weights": "10,10,10,5,5,30"
         },
         {
           "theme": "Hava Jetli Atkı Atma Sisteminin Bakım ve Ayarları",
           "hours": "9",
           "E": "17.1. Hava Jetli Atkı Atma Sistemlerinin Periyodik Bakımını Yapma – 17.1.1. Temizlik\n17.1. Hava Jetli Atkı Atma Sistemlerinin Periyodik Bakımını Yapma – 17.1.2. Yağlama\n17.2. Hava Jetli Atkı Atma Sistemlerinin Genel Ayarları – 17.2.1. Tarak Sabitlenmesi\n17.2. Hava Jetli Atkı Atma Sistemlerinin Genel Ayarları – 17.2.2. Yardımcı Düzelerin Konumlandırılması\n17.2. Hava Jetli Atkı Atma Sistemlerinin Genel Ayarları – 17.2.3. Cımbarların Çekme Ayarı\n17.2. Hava Jetli Atkı Atma Sistemlerinin Genel Ayarları – 17.2.4. Düzelerin Konumlandırılması\n17.2. Hava Jetli Atkı Atma Sistemlerinin Genel Ayarları – 17.2.5. Fotoseller\n17.2. Hava Jetli Atkı Atma Sistemlerinin Genel Ayarları – 17.2.6. Otomatik Atkı Onarma Sistemi\n17.2. Hava Jetli Atkı Atma Sistemlerinin Genel Ayarları – 17.2.7. Hava Basınç (Pnömatik) Ayarlar",
           "D": "Hava Jetli Atkı Atma Sisteminin Bakım ve Ayarları\nHava Jetli Atkı Atma Sisteminin Bakım ve Ayarları\nHava Jetli Atkı Atma Sisteminin Bakım ve Ayarları\nHava Jetli Atkı Atma Sisteminin Bakım ve Ayarları\nHava Jetli Atkı Atma Sisteminin Bakım ve Ayarları\nHava Jetli Atkı Atma Sisteminin Bakım ve Ayarları\nHava Jetli Atkı Atma Sisteminin Bakım ve Ayarları\nHava Jetli Atkı Atma Sisteminin Bakım ve Ayarları\nHava Jetli Atkı Atma Sisteminin Bakım ve Ayarları",
-          "weights": "2,1,1,1,1,1,1,1,1"
+          "weights": "5,5,10,5,5,5,5,10,40"
         },
         {
           "theme": "Su Jetli Atkı Atma Sisteminin Bakım ve Ayarları",
           "hours": "9",
           "E": "18.1. Su Jetli Atkı Atma Sistemlerinin Periyodik Bakımını Yapma – 18.1.1. Temizlik\n18.1. Su Jetli Atkı Atma Sistemlerinin Periyodik Bakımını Yapma – 18.1.2. Yağlama\n18.2. Su Jetli Atkı Atma Sistemlerinin Genel Ayarları – 18.2.1. Atkı Frenleme Sistemi\n18.2. Su Jetli Atkı Atma Sistemlerinin Genel Ayarları – 18.2.2. Su Miktarı ve Pompa Ayarı\n18.2. Su Jetli Atkı Atma Sistemlerinin Genel Ayarları – 18.2.3. Su Basıncı Ayarı",
           "D": "Su Jetli Atkı Atma Sisteminin Bakım ve Ayarları\nSu Jetli Atkı Atma Sisteminin Bakım ve Ayarları\nSu Jetli Atkı Atma Sisteminin Bakım ve Ayarları\nSu Jetli Atkı Atma Sisteminin Bakım ve Ayarları\nSu Jetli Atkı Atma Sisteminin Bakım ve Ayarları",
-          "weights": "1,1,1,1,1"
+          "weights": "10,2,2,2,2"
         }
       ],
       "hash": "39c3e52a400dbe3b186dd428aa1d07b4e755682f20f052a4e30484d2e1756a9e",
@@ -898,28 +898,28 @@
           "hours": "12",
           "E": "1.1. Elyaf Boyama Makineleri – 1.1.1. Elyaf Boyama\n1.1. Elyaf Boyama Makineleri – 1.1.2. Elyaf Boyama Makineleri ve Kısımları / 1.1.3. Elyaf Boyama İşlemi\n1.1. Elyaf Boyama Makineleri – 1.1.4. Elyaf Boyama Ard İşlemleri / 1.1.5. Elyaf Boyama Makinelerinin Temizliği ve Bakımı\n1.1. Elyaf Boyama Makineleri – 1.1.6. Elyaf Boyamanın Kullanıldığı Yerler / 1.2. Tops ve Tow Boyama Makineleri – 1.2.1. Tops ve Tow Boyama\n1.2. Tops ve Tow Boyama Makineleri – 1.2.2. Tops ve Tow Boyama Makineleri ve Kısımları / 1.2.3. Tops ve Tow Boyama İşlemi\n1.2. Tops ve Tow Boyama Makineleri – 1.2.4. Tops ve Tow Boyama Ard İşlemleri / 1.2.5. Tops ve Tow Boyama Makinelerinin Temizliği ve Bakımı\n1.2. Tops ve Tow Boyama Makineleri – 1.2.6. Tops ve Tow Boyamanın Kullanıldığı Yerler / 1.3. İplik Boyama Makineleri – 1.3.1. Bobin Boyama\n1.3. İplik Boyama Makineleri – 1.3.2. Bobin Boyama Makineleri ve Kısımları / 1.3.3. Bobin Boyama İşlemi\n1.3. İplik Boyama Makineleri – 1.3.4. Bobin Boyama Ard İşlemleri / 1.3.5. Bobin Boyama Makinelerinin Temizliği ve Bakımı\n1.3. İplik Boyama Makineleri – 1.3.6. Bobin Boyamanın Kullanıldığı Yerler / 1.3.7. Çile Boyama\n1.3. İplik Boyama Makineleri – 1.3.8. Çile Boyama Makineleri ve Kısımları / 1.3.9. Çile Boyama Ard İşlemleri\n1.3. İplik Boyama Makineleri – 1.3.10. Çile Boyama Makinelerinin Temizliği ve Bakımı / 1.3.11. Çile Boyamanın Kullanıldığı Yerler",
           "D": "Elyaf boyama makinelerini açıklar.\nElyaf boyama makinelerini açıklar.\nElyaf boyama makinelerini açıklar.\nElyaf boyama makinelerini açıklar.\nTops ve Tow boyama makinelerini açıklar.\nTops ve Tow boyama makinelerini açıklar.\nTops ve Tow boyama makinelerini açıklar.\nTops ve Tow boyama makinelerini açıklar.\nİplik boyama makinelerini açıklar.\nİplik boyama makinelerini açıklar.\nİplik boyama makinelerini açıklar.\nİplik boyama makinelerini açıklar.",
-          "weights": "2,6,6,4,1,1,4,4,1,2,2,2"
+          "weights": "30,30,20,20,10,20,20,40,10,20,20,30"
         },
         {
           "theme": "Çektirme Yöntemine Göre Kumaş Boyama Makineleri",
           "hours": "24",
           "E": "2.1. Jet Boyama Makinesinde Boyama – 2.1.1. Jet Boyama Makinesinin Çalışma Prensibi / 2.1.2. Jet Boyama Makinesinin Kısımları\n2.1. Jet Boyama Makinesinde Boyama – 2.1.3. Jet Boyama Makinesinin Programlanması / 2.1.4. Jet Boyama Makinesinin Çalıştırılması / 2.1.5. Jet Boyama Makinesinin İşlem Sonrası Bakım ve Temizliği\n2.2. Over-flow Boyama Makinesinde Boyama – 2.2.1. Over-Flow Boyama Makinesinin Çalışma Prensibi / 2.2.2. Over-Flow Boyama Makinesinin Kısımları / 2.2.3. Over-Flow Boyama Makinesinin Programlanması\n2.2. Over-flow Boyama Makinesinde Boyama – 2.2.4. Over-Flow Boyama Makinesinin Çalıştırılması\n2.3. Ht Haspel Boyama Makinesinde Boyama – 2.3.2. HT Haspel Boyama Makinesinin Kısımları / 2.3.3. HT Haspel Boyama Makinesinin Programlanması / 2.3.4. HT Haspel Boyama Makinesinin Çalıştırılması\n2.3. Ht Haspel Boyama Makinesinde Boyama – 2.3.5. HT Haspel Boyama Makinesinin İşlem Sonrası Bakım ve Temizliği\n2.4. Ht Jigger Boyama Makinesinde Boyama – 2.4.3. HT Jigger Boyama Makinesinin Programlanması / 2.4.4. HT Jigger Boyama Makinesinin Çalıştırılması / 2.4.5. HT Jigger Boyama Makinesinin İşlem Sonrası Bakım ve Temizliği\n2.5. Levent Boyama Makinesinde Boyama – 2.5.1. Levent Boyama Makinesinin Çalışma Prensibi / 2.5.2. Levent Boyama Makinesinin Kısımları / 2.5.3. Levent Boyama Makinesinin Programlanması\n2.5. Levent Boyama Makinesinde Boyama – 2.5.4. Levent Boyama Makinesinin Çalıştırılması\n2.6. Aır-flow Boyama Makinesinde Boyama – 2.6.2. Air-Flow Boyama Makinesinin Kısımları / 2.6.3. Air-Flow Boyama Makinesinin Programlanması / 2.6.4. Air-Flow Boyama Makinesinin Çalıştırılması\n2.6. Aır-flow Boyama Makinesinde Boyama – 2.6.5. Air-Flow Boyama Makinesinin İşlem Sonrası Bakım ve Temizliği\n2.7. Blow-dye Boyama Makinesinde Tüp Kumaş Boyama – 2.7.3. Blow-Dye Boyama Makinesinin Programlanması / 2.7.4. Blow-Dye Boyama Makinesinin Çalıştırılması / 2.7.5. Blow-Dye Boyama Makinesinin İşlem Sonrası Bakım ve Temizliği",
           "D": "Jet boyama makinesinde boyama yapmayı açıklar.\nJet boyama makinesinde boyama yapmayı açıklar.\nJet boyama makinesinde boyama yapmayı açıklar.\nOver-Flow boyama makinesinde boyama yapmayı açıklar.\nOver-Flow boyama makinesinde boyama yapmayı açıklar.\nOver-Flow boyama makinesinde boyama yapmayı açıklar.\nFlow boyama makinesinin çalışma prensibini açıklar.\nFlow boyama makinesinin çalışma prensibini açıklar.\nFlow boyama makinesinin çalışma prensibini açıklar.\nHT Haspel boyama makinesinde boyama yapmayı açıklar.\nHT Haspel boyama makinesinde boyama yapmayı açıklar.\nHT Haspel boyama makinesinde boyama yapmayı açıklar.",
-          "weights": "4,4,4,4,3,8,6,3,6,3,3,3"
+          "weights": "40,40,40,40,30,80,60,30,60,30,30,30"
         },
         {
           "theme": "Emdirme Yöntemine Göre Kumaş Boyama Makineleri",
           "hours": "24",
           "E": "3.1. Pad-batch Yöntemi ile Boyama – 3.1.1. Pad-Batch Yönteminin Tercih Edilme Sebepleri / 3.1.2. Pad-Batch Yöntemine Uygun Boyar Madde Seçimi / 3.1.3. Boya Banyosunda Kullanılan Kimyasal Maddeler ve Görevleri\n3.1. Pad-batch Yöntemi ile Boyama – 3.1.4. Fulard Sıcaklığı ve Önemi / 3.1.5. Fulard Hızı ve Önemi / 3.1.6. Pad-Batch Yöntemine Göre Boyama\n3.1. Pad-batch Yöntemi ile Boyama – 3.1.7. Sıkma % (Yüzde)’si Hesabı / 3.1.8. Sıkma Silindirlerinin Basınç Ayarı / 3.1.9. Dakikadaki İlave Miktarının Ayarı (Debi Ayarı)\n3.1. Pad-batch Yöntemi ile Boyama – 3.1.10. Fulard Makinesindeki Çalışma Ayarı / 3.1.11. Folyoya Sarma ve Döndürme / 3.1.12. Son İşlemler\n3.2. Pad-roll Yöntemi ile Boyama – 3.2.1. Pad-Roll Yönteminin Tercih Edilme Sebepleri / 3.2.2. Pad-Roll Yöntemine Uygun Boyar Madde Seçimi / 3.2.5. Fulard Hızının Önemi\n3.2. Pad-roll Yöntemi ile Boyama – 3.2.7. Pad-Roll Yöntemine Göre Boyama / 3.2. Pad-roll Yöntemi ile Boyama – 3.2.11. Roliğe Sarma ve Döndürme İşlemi (Termo Bekletme) / 3.3. Pad-jig Yöntemi ile Boyama – 3.3.1. Pad-Jig Yönteminin Tercih Edilme Sebepleri\n3.3. Pad-jig Yöntemi ile Boyama – 3.3.2. Pad-Jig Yöntemine Uygun Boyar Madde Seçimi / 3.3.7. Pad-Jig Yöntemine Göre Boyama / 3.3.11. Boyar Maddenin Fiksajı\n3.4. Pad-steam Yöntemi ile Boyama – 3.4.1. Pad-Steam Yönteminin Tercih Edilme Sebepleri / 3.4.2. Pad-Steam Yöntemine Uygun Boyar Madde Seçimi / 3.4.7. Pad-Steam Yöntemine Göre Boyama\n3.4. Pad-steam Yöntemi ile Boyama – 3.4.9. Dakikada İlave Miktarının Ayarı (Debi Ayarı) / 3.4.11. Buhar Kamarasının Sıcaklığı ve Buharlama / 3.4.12. Boyama Sonrası Yapılan Yıkama İşlemi\n3.5. Pad-dry Yöntemi ile Boyama – 3.5.1. Pad-Dry Yönteminin Tercih Edilme Sebepleri / 3.5.2. Pad-Dry Yöntemine Uygun Boyar Madde Seçimi / 3.5.7. Pad-Dry Yöntemine Göre Boyama\n3.5. Pad-dry Yöntemi ile Boyama – 3.5.11. Kurutma ve Fiksaj İşlemi / 3.5. Pad-dry Yöntemi ile Boyama – 3.5.12. Kullanılan Boyar Maddeye Göre Son İşlemler / 3.6. Pad-thermosol Yöntemi ile Boyama – 3.6.1. Pad-Thermosol Yönteminin Tercih Edilme Sebepleri\n3.6. Pad-thermosol Yöntemi ile Boyama – 3.6.2. Pad-Thermosol Yöntemine Uygun Boyar Madde Seçimi / 3.6.12. Thermosolleme",
           "D": "Pad-batch boyama yöntemi ile boyama yapmayı açıklar.\nPad-batch boyama yöntemi ile boyama yapmayı açıklar.\nPad-batch boyama yöntemi ile boyama yapmayı açıklar.\nPad-batch boyama yöntemi ile boyama yapmayı açıklar.\nPad-batch boyama yöntemi ile boyama yapmayı açıklar.\nPad-batch boyama yöntemi ile boyama yapmayı açıklar.\nPad- roll boyama yöntemi ile boyama yapmayı açıklar.\nPad- roll boyama yöntemi ile boyama yapmayı açıklar.\nPad- roll boyama yöntemi ile boyama yapmayı açıklar.\nPad- roll boyama yöntemi ile boyama yapmayı açıklar.\nPad- roll boyama yöntemi ile boyama yapmayı açıklar.\nPad- roll boyama yöntemi ile boyama yapmayı açıklar.",
-          "weights": "1,3,6,6,2,4,5,3,3,2,3,3"
+          "weights": "10,30,60,60,20,40,50,30,30,20,30,60"
         },
         {
           "theme": "Parça Boyama",
           "hours": "12",
           "E": "4.1. Paket Boyama Makinesi ile Boyama – 4.1.1. Paket Boyama Makinesi ve Çeşitleri\n4.1. Paket Boyama Makinesi ile Boyama – 4.1.2. Paket Boyama Makinesinin Kısımları\n4.1. Paket Boyama Makinesi ile Boyama – 4.1.3. Paket Boyama Makinesinin Çalışma Prensibi\n4.1. Paket Boyama Makinesi ile Boyama – 4.1.4. Paket Boyama Makinesinin İşlem Sonrası Bakım ve Temizliği\n4.2. Çekmeceli Tip Çorap Boyama Aparatı ile Boyama – 4.2.1. Çekmeceli Tip Çorap Boyama Makinesi ve Kısımları\n4.2. Çekmeceli Tip Çorap Boyama Aparatı ile Boyama – 4.2.2. Çekmeceli Tip Çorap Boyama Makinesinin Çalışma Prensibi\n4.2. Çekmeceli Tip Çorap Boyama Aparatı ile Boyama – 4.2.3. Çekmeceli Tip Çorap Boyama Makinesinin İşlem Sonrası Bakım ve Temizliği\n4.3. Kalıplı Çorap Boyama Aparatı ile Boyama – 4.3.1. Kalıplı Çorap Boyama Aparatı\n4.3. Kalıplı Çorap Boyama Aparatı ile Boyama – 4.3.2. Kalıplı Çorap Boyama Makinesinin Kısımları ve Çalışma Prensibi\n4.3. Kalıplı Çorap Boyama Aparatı ile Boyama – 4.3.3. Kalıplı Çorap Boyama Makinesinin İşlem Sonrası Bakım ve Temizliği",
           "D": "Paket boyama makinesi ile boyama işlemini açıklar.\nPaket boyama makinesi ile boyama işlemini açıklar.\nPaket boyama makinesi ile boyama işlemini açıklar.\nPaket boyama makinesi ile boyama işlemini açıklar.\nÇekmeceli Tip Çorap Boyama Aparatı ile boyama yapmayı açıklar.\nÇekmeceli Tip Çorap Boyama Aparatı ile boyama yapmayı açıklar.\nÇekmeceli Tip Çorap Boyama Aparatı ile boyama yapmayı açıklar.\nKalıplı Çorap Boyama Aparatı ile boyama yapmayı açıklar.\nKalıplı Çorap Boyama Aparatı ile boyama yapmayı açıklar.\nKalıplı Çorap Boyama Aparatı ile boyama yapmayı açıklar.",
-          "weights": "2,4,4,3,2,1,2,2,1,1"
+          "weights": "20,20,15,15,20,10,20,5,5,10"
         }
       ],
       "hash": "650c15c59c18a519f0e54305897d20cc5968c01d5bc38989bab20ea99e7f58ed",
@@ -941,14 +941,14 @@
           "hours": "70",
           "E": "1.1. Jakarlı Örme Makinelerinin Diğer Makinelerden Farklılıkları – 1.1.1. Jakarlı Desenlendirme Donanımı\n1.1. Jakarlı Örme Makinelerinin Diğer Makinelerden Farklılıkları – 1.1.2. İplik Besleme Sistemi\n1.1. Jakarlı Örme Makinelerinin Diğer Makinelerden Farklılıkları – 1.1.3. İğne Dil Açıcılar\n1.1. Jakarlı Örme Makinelerinin Diğer Makinelerden Farklılıkları – 1.1.4. Veri Giriş Ünitesi",
           "D": "Jakarlı örme makinelerinin diğer makinelerinden farklılıklarını açıklar\nJakarlı örme makinelerinin örücü elemanlarının diğer makinelerinin elemanlarından farklı olan özellikleri açıklanır. Bu elemanlar tanıtılır. Öğrencinin doğru örücü elemanları seçmeleri sağlanır.\nJakarlı örme makinelerini üretime hazırlar\nJakarlı örme makinelerinde yardımcı elemanları kullanır.",
-          "weights": "2,1,1,1"
+          "weights": "20,10,40,40"
         },
         {
           "theme": "Örme makinelerinde üretim yapma",
           "hours": "63",
           "E": "2.1. Örgü Türüne Göre Makine Elemanlarının Seçerek Değiştirilmesi – 2.1.1. Örgü Türüne Göre İğne, Platin Dizimi Yapılması\n2.2. Makine Örücü Elemanlarının (iğne, Platin, Çelik), Bozulma Nedenleri ve – 2.2.1. İğnelerin Bozulma Nedenleri ve Kumaşa Etkileri\n2.2. Makine Örücü Elemanlarının (iğne, Platin, Çelik), Bozulma Nedenleri ve – 2.2.2. Çeliklerin Bozulma Nedenleri ve Kumaşa Etkileri\n2.2. Makine Örücü Elemanlarının (iğne, Platin, Çelik), Bozulma Nedenleri ve – 2.2.3. Platinlerin Bozulma Nedenleri ve Kumaşa Etkileri\n2.3. Bozuk Makine Elemanlarını Sağlamları ile Değiştirme – 2.3.1. Örücü İğnelerin Kontrolü ve Değiştirilmesi\n2.3. Bozuk Makine Elemanlarını Sağlamları ile Değiştirme – 2.3.2. Platinlerin Kontrolü ve Değiştirilmesi\n2.3. Bozuk Makine Elemanlarını Sağlamları ile Değiştirme – 2.3.3. Çeliklerin Kontrolü ve Değiştirilmesi",
           "D": "Örgü türüne göre makine elemanlarını seçerek değiştirir.\nÖrgü türüne göre gerekli iğne, platin dizimi yaptırılır.\nMakine örücü elemanları (iğne, platin, çelik) bozulma nedenlerini ve kumaşa etkisini açıklar.\nKumaş hatalarının nelerden kaynaklı olduğu ve giderilme çareleri açıklanır.\nBozuk makine elemanlarını sağlamları ile değiştirir.\nÖrme makinelerinde örgüleri ürüne dönüştürür\nMakineye desenin nasıl yüklendiği ve makinenin nasıl çalıştırılması gösterilir.",
-          "weights": "3,5,5,1,1,1,1"
+          "weights": "30,50,5,5,10,50,50"
         },
         {
           "theme": "Jakarlı örmede desen çizimi",
@@ -982,28 +982,28 @@
           "hours": "40",
           "E": "1.2. Analiz İşlem Basamakları – 1.2.1. Makine Türünün Belirlenmesi\n1.2. Analiz İşlem Basamakları – 1.2.2. İlmek Yoğunluğunun Belirlenmesi\n1.2. Analiz İşlem Basamakları – 1.2.3. Makine İnceliğinin Belirlenmesi\n1.2. Analiz İşlem Basamakları – 1.2.4. İplik Özelliklerinin Belirlenmesi\n1.2. Analiz İşlem Basamakları – 1.2.5. Kumaş Deseninin Belirlenmesi\n1.3. Temel Örme Hareketleri – 1.3.1. İlmek\n1.3. Temel Örme Hareketleri – 1.3.2. Askı\n1.3. Temel Örme Hareketleri – 1.3.3. Atlama",
           "D": "Kumaş analizini tanımlar.\nKumaş analizini tanımlar.\nAnaliz işlem basamaklarını sıralar.\nTemel örme hareketlerini açıklar.\nÖnde ilmek, arkada ilmek ve önde-arkada ilmek hareketlerini teknik ilmek çizimi olarak çizdirilir ve açıklanır.\nÖnde ilmek, arkada ilmek ve önde-arkada ilmek hareketlerini teknik ilmek çizimi olarak çizdirilir ve açıklanır.\nÖnde askı, arkada askı ve önde-arkada askı hareketleri teknik ilmek çizimi olarak çizdirilir.\nAtlama hareketini teknik ilmek çizimi olarak çizdirilir.",
-          "weights": "1,1,1,1,1,2,1,1"
+          "weights": "10,10,10,5,5,20,10,30"
         },
         {
           "theme": "Tek plaka örgülerin analiz ve deseni",
           "hours": "140",
           "E": "2.1. Tek Plaka Örgüleri – 2.1.1. Önde Tek Plaka Örgüsü\n2.1. Tek Plaka Örgüleri – 2.1.2. Arkada Tek Plaka Örgüsü\n2.1. Tek Plaka Örgüleri – 2.1.3. İlmek, Askı ve Atlamayla Oluşan İğne Oyunlu Örgüler\n2.1. Tek Plaka Örgüleri – 2.2.1. Enine ve Boyuna Tekrar Eden Örgülerin Raporunu Çıkarmak\n2.1. Tek Plaka Örgüleri – 2.3.1. Önde Tek Plaka Örgüsünün Bilgisayarda Desen Çizimi\n2.1. Tek Plaka Örgüleri – 2.3.2. Arkada Tek Plaka Örgüsünün Bilgisayarda Desen Çizimi\n2.1. Tek Plaka Örgüleri – 2.3.3. İlmek, Askı ve Atlamayla Oluşan Örgülerin Bilgisayarda Desen Çizimi\n2.1. Tek Plaka Örgüleri – 2.4.1. Tek Plaka Örgüde Arttırma\n2.1. Tek Plaka Örgüleri – 2.4.2. Tek Plaka Örgüde Eksiltme\n2.1. Tek Plaka Örgüleri – 2.4.3. Tek Plaka Örgüde Bilgisayarda Kalıp Programı Hazırlama\n2.1. Tek Plaka Örgüleri – 2.4.4. Tek Plaka Örgüde Kâğıt Üzerinde Kalıp Hazırlama",
           "D": "Tek plaka örgüleri tanır.\nÖnde tek plaka örgüsünü açıklanır\nArkada tek plaka örgüsünü açıklanır.\nİlmek, askı ve nopen hareketiyle oluşturulan tek plaka örgüleri açıklanır.\nTek plaka örgülerin örgü raporunu çıkartır.\nEnine ve boyuna tekrar eden örgülerin raporu çıkartılarak gösterilir.\nÖnde tek plaka örgüsünün teknik ilmek çizimi yaptırılır ve programı bilgisayarda çizdirilir.\nArkada tek plaka örgüsünün teknik ilmek çizimi yaptırılır ve programı bilgisayarda çizdirilir.\nİlmek, askı ve nopen hareketiyle oluşturulan tek plaka örgüsünün teknik ilmek çizimi yaptırılır ve programı bilgisayarda çizdirilir.\nTek plaka örgüde yapılan ürünün kalıbını hazırlar.\nBilgisayarda yapacağı ürünün özelliğine uygun kalıp ölçüleri programda çizdirilir.",
-          "weights": "2,2,5,4,9,1,2,1,1,6,6"
+          "weights": "20,20,50,40,90,10,20,10,10,60,100"
         },
         {
           "theme": "Çift plaka örgülerin analiz ve deseni",
           "hours": "90",
           "E": "3.1. Çift Plaka Örgüleri – 3.1.1. 1x1 Lastik Örgü / 3.1.2. 2x1 Lastik Örgü / 3.1.3. 2x2 Lastik Örgü\n3.1. Çift Plaka Örgüleri – 3.1.4. Torba Lastik Örgü / 3.1.7. Çelik Örgü\n3.1. Çift Plaka Örgüleri – 3.1.8. Fitilli Örgü / 3.1.11. Ajur Örgü\n3.1. Çift Plaka Örgüleri – 3.1.12. Yürütme Örgü / 3.2. Çift Plaka Örgülerin Örgü Raporu – 3.2.1. 1x1 Lastik Örgü Raporu\n3.2. Çift Plaka Örgülerin Örgü Raporu – 3.2.2. 2x1 Lastik Örgü Raporu / 3.2.5. Dolu İğne Örgü Raporu\n3.2. Çift Plaka Örgülerin Örgü Raporu – 3.2.6. Selanik Örgü Raporu / 3.2.9. Ottoman Örgü Raporu\n3.2. Çift Plaka Örgülerin Örgü Raporu – 3.2.10. Links (Haroşa) Örgü Raporu / 3.2.11. Ajur Örgü Raporu / 3.2.12. Yürütme Örgü Raporu\n3.2. Çift Plaka Örgülerin Örgü Raporu – 3.2.13. Saç Örgü Raporu / 3.3. Çift Plaka Örgülerin Bilgisayarda Desen Çizimi – 3.3.2. 2x1 Lastik Örgüsünün Bilgisayarda Desen Çizimi\n3.3. Çift Plaka Örgülerin Bilgisayarda Desen Çizimi – 3.3.3. 2x2 Lastik Örgüsünün Bilgisayarda Desen Çizimi / 3.3.6. Selanik Örgünün Bilgisayarda Desen Çizimi\n3.3. Çift Plaka Örgülerin Bilgisayarda Desen Çizimi – 3.3.7. Çelik Örgünün Bilgisayarda Desen Çizimi / 3.3.10. Links (Haroşa) Örgünün Bilgisayarda Desen Çizimi\n3.3. Çift Plaka Örgülerin Bilgisayarda Desen Çizimi – 3.3.11. Ajur Örgünün Bilgisayarda Desen Çizimi / 3.3.14. İlmek, Askı ve Atlama Hareketleriyle Oluşturulan\n3.4. Çift Plaka Örgüde Yapılan Ürünün Kalıbı – 3.4.1. Çift Plaka Örgüde Arttırma / 3.4.4. Çift Plaka Örgüde Kâğıt Üzerinde Kalıp Hazırlama",
           "D": "Çift plaka örgüleri tanır.\n1x1, 2x1,2x2 ve torba lastik örgülerini tanır.\nDolu iğne, selanik örgü, çelik örgü ve fitilli örgüleri tanır.\nAjur, yürütme ve saç örgüleri tanır.\nİlmek, askı ve nopen hareketiyle oluşturulan çift plaka örgüleri tanır.\nÇift plaka örgülerin örgü raporunu çıkartır.\nÇift plaka örgülerin desenini bilgisayarda çizer.\n1x1, 2x1,2x2 ve torba lastik örgülerinin teknik ilmek çizimi yaptırılır ve programı bilgisayarda çizdirilir.\nDolu iğne, selanik örgü, çelik örgü ve fitilli örgülerin teknik ilmek çizimi yaptırılır ve programı bilgisayarda çizdirilir.\nAjur, yürütme ve saç örgülerinin teknik ilmek çizimi yaptırılır ve programı bilgisayarda çizdirilir.\nİlmek, askı ve nopen hareketiyle oluşturulan çift plaka örgüsünün teknik ilmek çizimi yaptırılır ve programı bilgisayarda çizdirilir.\nÇift plaka örgüde yapılan ürünün kalıbını hazırlar.",
-          "weights": "2,2,3,5,3,2,3,8,6,5,9,9"
+          "weights": "20,20,30,50,30,20,30,80,60,50,90,170"
         },
         {
           "theme": "Jakarlı örgülerin analiz ve deseni",
           "hours": "90",
           "E": "4.1. Jakar Örgüler – 4.1.1. Atlama Jakar Örgüler\n4.1. Jakar Örgüler – 4.1.2. Dolu Jakar Örgüler / 4.1.3. Pike Jakar Örgüler\n4.1. Jakar Örgüler – 4.1.4. Torba Jakar Örgüler\n4.1. Jakar Örgüler – 4.1.5. File Jakar Örgüler / 4.2. Jakar Örgülerin Raporu – 4.2.1. Atlama Jakar Örgülerin Raporu\n4.2. Jakar Örgülerin Raporu – 4.2.2. Dolu Jakar Örgülerin Raporu\n4.2. Jakar Örgülerin Raporu – 4.2.3. Pike Jakar Örgülerin Raporu / 4.2.4. Torba Jakar Örgülerin Raporu\n4.2. Jakar Örgülerin Raporu – 4.2.5. File Jakar Örgülerin Raporu / 4.3. Jakar Örgülerin Bilgisayarda Desen Çizimi – 4.3.1. Atlama Jakar Örgüsünün Bilgisayarda Desen Çizimi\n4.3. Jakar Örgülerin Bilgisayarda Desen Çizimi – 4.3.2. Dolu Jakar Örgüsünün Bilgisayarda Desen Çizimi\n4.3. Jakar Örgülerin Bilgisayarda Desen Çizimi – 4.3.3. Pike Jakar Örgüsünün Bilgisayarda Desen Çizimi / 4.3.4. Torba Jakar Örgüsünün Bilgisayarda Desen Çizimi\n4.3. Jakar Örgülerin Bilgisayarda Desen Çizimi – 4.3.5. File Jakar Örgüsünün Bilgisayarda Desen Çizimi\n4.4. Jakar Örgüde Yapılan Ürünün Kalıbı – 4.4.1. Jakar Örgüde Arttırma / 4.4.2. Jakar Örgüde Eksiltme\n4.4. Jakar Örgüde Yapılan Ürünün Kalıbı – 4.4.3. Jakar Örgüde Bilgisayarda Kalıp Programı Hazırlama / 4.4.4. Jakar Örgüde Kâğıt Üzerinde Kalıp Hazırlama",
           "D": "Jakar örgüleri tanır.\nJakar örgülerin örgü raporunu çıkartır.\nEnine ve boyuna tekrar eden örgülerin raporu çıkartılarak açıklanır.\nJakar örgülerin desenini bilgisayarda çizer.\nAtlama jakar örgüsünün teknik ilmek çizimi yaptırılarak bilgisayarda örgünün programı oluşturulur.\nDolu jakar örgüsünün teknik ilmek çizimini yaptırılarak bilgisayarda örgünün programı oluşturulur.\nPike jakar örgüsünün teknik ilmek çizimi yaptırılarak bilgisayarda örgünün programı oluşturulur.\nFile jakar örgüsünün teknik ilmek çizimi yaptırılarak bilgisayarda örgünün programı oluşturulur.\nTorba jakar örgüsünün teknik ilmek çizimi yaptırılarak bilgisayarda örgünün programı oluşturulur.\nJakar örgüde yapılan ürünün kalıbını hazırlar.\nBilgisayarda yapacağı ürünün özelliğine uygun kalıp ölçüleri programda çizdirilir.\nYapacağı ürünün özelliğine göre kalıp ölçüleri kağıda ve kalıp kartonuna çizdirilir.",
-          "weights": "1,2,1,3,1,2,5,2,4,4,4,4"
+          "weights": "10,20,10,30,10,20,50,20,40,40,40,10"
         }
       ],
       "hash": "7d8f910f7472c27ac92d7338d0287f8d9134362a03418557e6f5d6701f20bd1a",
@@ -1139,14 +1139,14 @@
           "hours": "50",
           "E": "1.1. Laboratuvar Koşullarını Sağlama – 1.1.1. Kalite Kontrol / 1.1.2. Tekstilde Kalite Kontrolün Önemi ve Amacı\n1.1. Laboratuvar Koşullarını Sağlama – 1.1.3. Kalite Kontrolü Etkileyen Faktörler / 1.1.4. Kalite Kontrol Yöntemleri\n1.1. Laboratuvar Koşullarını Sağlama – 1.1.5. Kalite Standartları / 1.1.6. Kalite Kontrol Laboratuvarının Özellikleri / 1.1.7. Kalite Kontrol Laboratuvarı Iklim Şartları\n1.1. Laboratuvar Koşullarını Sağlama – 1.1.8. Numune Alma Işlemi / 1.1.9. Kondisyonlama Işlemi\n1.2. Uzunluk Tespıtı – 1.2.1. Uzunluk Tespitinin Amacı / 1.2.2. Lif Testleri Için Numune Alma\n1.2. Uzunluk Tespıtı – 1.2.3. Test Cihazının Kalibrasyonu / 1.2. Uzunluk Tespıtı – 1.2.4. Lif Uzunluğunu Tespit Etmek / 1.3. Incelık Tespıtı – 1.3.1. Incelik Tespitinin Amacı\n1.3. Incelık Tespıtı – 1.3.2. Incelik Test Cihazlarının Kalibrasyonu / 1.3.3. Liflerde Incelik Tespiti\n1.4. Mukavemet, Elastıkıyet ve Kopma Uzunluğunun Tespıtı – 1.4.1. Lif Mukavemet Testinin Amacı / 1.4.2. Liflerin Mukavemet, Elastikiyet ve Kopma Uzunluğunun Tespit\n1.5. Yabancı Madde Tespıtı – 1.5.1. Yabancı Madde Tespitinin Amacı / 1.5. Yabancı Madde Tespıtı – 1.5.2. Yabancı Madde Miktarının Tespiti / 1.6. Elyafta Olgunluk Tespıtı – 1.6.1. Lif Olgunluk Tespitinin Amacı\n1.6. Elyafta Olgunluk Tespıtı – 1.6.2. Lif Olgunluk Derecesi / 1.6.3. Liflerde Olgunluğun Tespiti\n1.7. Rutubet (nem) Tespıtı – 1.7.1. Rutubet Tespitinin Amacı / 1.7.2. Tekstil Işletmelerinde Nemin Önemi\n1.7. Rutubet (nem) Tespıtı – 1.7.3. Etüv Cihazıyla Rutubet Tespiti / 1.7. Rutubet (nem) Tespıtı – 1.7.4. Pamuk Nem Ölçme (Moisturemeter) Rutubet Tespiti / 1.8. Yün Elyafında Kıvrımlılık Tespıtı – 1.8.1. Yün Liflerinde Kıvrım Tespiti",
           "D": "Laboratuvar koşullarını sağlar\nKalite kontrol tanımlanır.\nTekstilde kalite kontrolün önemi ve amacı açıklanır.\nKalite kontrolü etkileyen faktörler açıklanır.\nKalite kontrol yöntemleri anlatılır.\nKalite standartları anlatılır.\nLaboratuvar atmosfer şartları anlatılır\nNumune alma teknikleri gösterilir.\nKondisyonlama işlemi anlatılır.\nLaboratuvar atmosfer şartları sağlanır\nYarı mamulden test için numune aldırılır.\nNumune aldırılır.",
-          "weights": "2,15,2,2,1,7,9,4,6,4,2,2"
+          "weights": "20,150,20,20,10,70,90,40,60,40,20,30"
         },
         {
           "theme": "Bant Kontrolleri",
           "hours": "45",
           "E": "2.1. Tarak Tülbendınde Yabancı Madde Mıktarı Kontrolü – 2.1.1. Tarak Tülbendinde Yabancı Madde Miktarı Kontrolünün Amacı / 2.1.2. Tarak Tülbendinde Yabancı Madde Miktarı Belirleme\n2.1. Tarak Tülbendınde Yabancı Madde Mıktarı Kontrolü – 2.1.3. Yabancı Madde Sayısını Standartlarla Karşılaştırma Işlemi / 2.1.4. Tarak Tülbendinde Yabancı Madde Miktarı Tespiti Yapma / 2.1.5. Yabancı Madde Sayısını Standartlarla Karşılaştırma Yapma\n2.2. Tarak Tülbendınde Neps Kontrolü – 2.2.1. Tarak Tülbendinde Neps Kontrolü Yapmanın Amacı / 2.2.2. Tarak Tülbendinden Numune Alma / 2.2.3. Tarak Tülbendinde Neps Sayımı\n2.2. Tarak Tülbendınde Neps Kontrolü – 2.2.4. Tarak Tülbendindeki Neps Sayısını Standartlarla Karşılaştırma / 2.2.5. Tarak Tülbendinden Neps Kontrolü için Numune Alma / 2.2.6. Tarak Tülbendinde Neps Sayımı Yapma\n2.3. Tarak Yün Tülbendınde Nope Kontrolü – 2.3.1. Tarak Tülbendinde Nope Kontrolü Yapmanın Amacı / 2.3.2. Tarak Tülbendinden Numune Alma Işlemi / 2.3.3. Tarak Tülbendinde Nope Sayımı\n2.3. Tarak Yün Tülbendınde Nope Kontrolü – 2.3.4. Tarak Tülbendindeki Nope Sayısının Standartlarla Karşılaştırılması\n2.4. Kemlıng Kontrolü Yapma – 2.4.3. Kemling Kontrolü Yapma Işlemi / 2.4.4. Kemling Ölçüm Sonuçlarını Standartlarla Karşılaştırma / 2.4.5. Kemling Kontrolü için Numune Alma Işlemi Yapma\n2.4. Kemlıng Kontrolü Yapma – 2.4.7. Kemling Ölçüm Sonuçlarını Standartlarla Karşılaştırma Yapma / 2.5. Bantta Numara Kontrolü – 2.5.1. Bantta Numara Kontrolünün Yapmanın Amacı / 2.5. Bantta Numara Kontrolü – 2.5.2. Numara Kontrolü Için Numune Alma\n2.5. Bantta Numara Kontrolü – 2.5.3. Bant Çıkrığı / 2.5.4. Hassas Terazi / 2.5.5. Uzunluk Numaralandırma Sistemleri\n2.5. Bantta Numara Kontrolü – 2.5.6. Ağırlık Numaralandırma Sistemi / 2.5.7. Numara Düzgünsüzlük Hesabı / 2.5.8. Numara Ölçüm Sonuçlarını Standartlarla Karşılaştırma\n2.6. Bantta Düzgünsüzlük Sapmaları Tespıtı – 2.6.1. Bantta Düzgünsüzlük Kontrolünün Yapmanın Amacı / 2.6.2. Bantta Düzgünsüzlük Kontrolü Için Numune Alma / 2.6.3. Düzgünsüzlük Tespit Cihazı ile Düzgünsüzlük Tespiti\n2.6. Bantta Düzgünsüzlük Sapmaları Tespıtı – 2.6.4. Düzgünsüzlük Test Cihazında Ekran ve Yazıcıdan Alınan Numerik Değerler",
           "D": "Tarak tülbentinde yabancı madde miktarı kontrolü yapar\nTarak tülbendinde yabancı madde miktarı kontrolünün amacı açıklanır.\nTarak tülbendinde yabancı madde miktarı belirleme açıklanır.\nYabancı madde sayısını standartlarla karşılaştırma işlemi anlatılır.\nTarak tülbendinde yabancı madde miktarı tespiti yaptırılır\nYabancı madde sayısı standartlarla karşılaştırma yaptırılır.\nTarak tülbendindeki neps kontrolü yapmanın amacı anlatılır.\nTarak tülbendinden numune alma açıklanır.\nTarak tülbendinde neps sayımı açıklanır.\nTarak tülbendindeki neps sayısını standartlarla karşılaştırma anlatılır.\nTarak tülbendinden neps kontolü için numune aldırılır.\nTarak tülbendinde neps sayımı yaptırılır.",
-          "weights": "1,4,3,12,2,3,3,4,1,7,2,2"
+          "weights": "10,40,30,120,20,30,30,40,10,70,20,30"
         },
         {
           "theme": "İplik Kalite Kontrolleri",
@@ -1159,7 +1159,7 @@
           "hours": "25",
           "E": "4.1. Iplık Sondajı (1.000 Iğ/saat) – 4.1.1. Iplik Sondaj Işleminin Tanımı\n4.1. Iplık Sondajı (1.000 Iğ/saat) – 4.1.2. Iplik Sondaj Işleminin Amacı / 4.1.3. Sondaj Formunun Doldurulması Işlemi\n4.1. Iplık Sondajı (1.000 Iğ/saat) – 4.1.4. Makineyi Sondaja Hazırlamada Dikkat Edilecek Hususlar / 4.1.5. Iplik Sondaj Kontrolü ile Elde Ölçüm Sonuçlarının Standartlarla Karşılaştırma\n4.1. Iplık Sondajı (1.000 Iğ/saat) – 4.1.6. Iplikte Sondaj Işlemi Yapma\n4.1. Iplık Sondajı (1.000 Iğ/saat) – 4.1.7. Makinede Kopuşlar Takip Ederek Sondaj Formunu Doldurma Işi Yapma / 4.1.8. Iplik Sondaj Test Sonuçlarının Değerlendirilmesi Işlemi\n4.2. Iğ Devrı ve Çıkış Hızı Kontrolü – 4.2.1. Iğ Devri ve Çıkış Hızı Kontrolünün Amacı / 4.2.2. Devir Ölçüm Cihazı Çalışma Prensibi\n4.2. Iğ Devrı ve Çıkış Hızı Kontrolü – 4.2.3. Çalışan Makinede Iğ Devri Ölçme Işlemi\n4.2. Iğ Devrı ve Çıkış Hızı Kontrolü – 4.2.4. Çıkış Hızı Ölçme Işlemi / 4.3. Kops Kontrol – 4.3.1. Kops Kontrolünü Yapmanın Amacı\n4.3. Kops Kontrol – 4.3.2. Iplik Makinesinden Kops Numunesi Alma / 4.3.3. Kops Sarım Hatalarının Nedenleri\n4.3. Kops Kontrol – 4.3.4. Masura Üzerindeki Iplik Miktarını Belirleme\n4.4. Bobın Çap ve Ağırlık Kontrolü – 4.4.1. Bobin Numunesi Alma Işleminin Amacı / 4.4.2. Bobin Çap Kontrolü\n4.4. Bobın Çap ve Ağırlık Kontrolü – 4.4.3. Bobin Ağırlığını Tespit Etme / 4.4.4. Bobin Çap ve Ağırlık Kontrolü ile Elde Edilen Ölçüm Sonuçlarını",
           "D": "İplik Sondajı (1000 İğ / Saat) yapar\nİplik sondaj işlemin tanımlanır.\nİplik sondaj işleminin amacı açıklanır.\nSondaj formunun doldurulması işi yaptırılır.\nMakineyi sondaja hazırlamada dikkat edilecek hususlar açıklanır.\nİplik sondaj kontrolü ile elde ölçüm sonuçlarının standartlarla karşılaştırma işi yaptırılır.\nMakinede kopuşlar takip ettirilerek sondaj formunu doldurma işi yaptırılır.\nİplik sondaj test sonuçlarının değerlendirmesi işlemi yaptırılır.\nİğ devri ve çıkış hızı kontrolü yapar\nİğ Devri ve Çıkış Hızı Kontrolünün amacı açıklanır.\nDevir ölçüm cihazı çalışma prensibi tanımlanır.\nÇalışan makinede iğ devri ölçme işlemi açıklanır.",
-          "weights": "2,4,1,2,8,1,1,4,1,6,1,1"
+          "weights": "20,20,10,20,80,10,20,20,10,60,10,10"
         }
       ],
       "hash": "a8589afdc554319f1e5555138d8e645ccff8b3ca56afcde003bdfa01c22915e4",
@@ -1181,42 +1181,42 @@
           "hours": "28",
           "E": "1.1. Koza Pişirme İşlemi – 1.1.1. İpek İpliği Üretimi\n1.1. Koza Pişirme İşlemi – 1.1.2. İpek Kozası Üretimi\n1.1. Koza Pişirme İşlemi – 1.1.3. Koza Hasadı / 1.1.4. Kozaların Tasnif Edilmesi (Sınıflandırılması)\n1.1. Koza Pişirme İşlemi – 1.1.5. Böcek (Krizalit-Pupa) Boğma İşlemi\n1.1. Koza Pişirme İşlemi – 1.1.6. Koza Kurutma İşlemi\n1.2. Kozadan İpek Filamentini Çekme İşlemi – 1.2.1. İpek Çekim Sistemleri / 1.2.2. Uç Bulma İşlemi\n1.2. Kozadan İpek Filamentini Çekme İşlemi – 1.2.3. İpek Çekim İşlemi\n1.2. Kozadan İpek Filamentini Çekme İşlemi – 1.2.4. Çekim İşlemi İçin Kullanılan Makineler\n1.3. İpek İplik Terbiyesi – 1.3.1. İpekte Serisin (Zamk) Çıkarma İşlemi / 1.3.2. İpekte Serisin (Zamk) Uzaklaştırma İşleminin Amacı\n1.3. İpek İplik Terbiyesi – 1.3.3. İpekte Serisin Uzaklaştırma İşleminin Yapılışı\n1.3. İpek İplik Terbiyesi – 1.3.4. İpek Ağırlaştırma (Şarj) İşlemi\n1.3. İpek İplik Terbiyesi – 1.3.5. İpekte Avivaj İşlemi / 1.3.6. İplik Çeşitleri",
           "D": "Koza pişirme işlemini yapar\nİpek iplik elde etme işlemi açıklattırılır.\nKozaların tasnifi yaptırılır.\nKoza pişirme işleminin amacı açıklattırılır.\nMakinenin düşük sıcaklık kısmında kozaları soğutma işleminin önemi açıklattırılır.\nMakinenin buharlama kısmında kozaları doymuş buharla muamele işlemi açıklattırılır.\nKozaları soğutma işlemi, Kozaları doymuş buharla muamele etme işlemi, Koza pişirme makinesinde sıcaklık ve süre kontrolü yaptırılır.\nKozadan ipek filamentini çekme işlemini yapar\nİpek çekim sistemleri, İpek çekim işlemi, İpek çekim makineleri açıklattırılır.\nKozadan uç bulma ve İpek ipliği çıkrığa sarma işlemleri yaptırılır.\nİpek iplik terbiyesini yapar\nİpekte serisin uzaklaştırma işleminin amacı açıklattırılır.",
-          "weights": "2,2,3,3,5,3,3,5,1,2,2,2"
+          "weights": "20,15,15,30,50,30,25,25,10,20,45,45"
         },
         {
           "theme": "Keten iplik üretimi",
           "hours": "24",
           "E": "2.1. Keten Lifinde Ön Hazırlık İşlemi – 2.1.1. Keten Bitkisinden Lif Elde Edilmesi\n2.1. Keten Lifinde Ön Hazırlık İşlemi – 2.1.2. Keten Hasadı\n2.1. Keten Lifinde Ön Hazırlık İşlemi – 2.1.3. Çürütme İşlemi\n2.1. Keten Lifinde Ön Hazırlık İşlemi – 2.1.4. Keten Liflerinin Kotonize Olması\n2.1. Keten Lifinde Ön Hazırlık İşlemi – 2.1.5. Dövme İşlemi\n2.2. Keten Tarama İşlemleri – 2.2.1. Tarama İşleminin Amacı\n2.2. Keten Tarama İşlemleri – 2.2.2. Tarak Makinesinin Görevleri\n2.2. Keten Tarama İşlemleri – 2.2.3. Keten Tarak Makineleri ve Tarama İşlemi\n2.2. Keten Tarama İşlemleri – 2.2.4. Kontrol Panosunu Kullanma\n2.3. Keten İplik Makinesinde Üretim Yapma – 2.3.1. Keten İplik Makinesine Fitil Sevki ve İplik\n2.3. Keten İplik Makinesinde Üretim Yapma – 2.3.2. Kopan İplikleri Bağlama\n2.3. Keten İplik Makinesinde Üretim Yapma – 2.3.3. İplik Masuralarını Değiştirme",
           "D": "Keten lifinde ön hazırlık işlemini yapar\nKetenden lif elde etme, ketenin toplanması, demetlenmesi işlemleri açıklattırılır.\nKeten kurutma, çürütme, dövme, kotonize işlemleri açıklattırılır.\nKeten elyafının hazırlık, ketende Kurutma, ketende çürütme, ketende dövme işlemleri yaptırılır.\nTarak işlemlerini yapar\nKeten taramanın amacını, keten tarak makinesinin görevlerini, tarak makinesinin çalışma prensibi açıklattırılır.\nKeten tarama işlemi yaptırılır.\nKontrol panosuna çalışma bilgileri girdirilir.\nKeten iplik makinesinin görevleri, keten iplik makinesinin çalışma prensibi, keten iplik makinesinde iplik üretim işlemleri açıklattırılır.\nKeten iplik makinesinde üretim yapar\nKeten iplik makinesine fitil sevki, keten iplik makinesinde sarım işlemleri yaptırılır.\nKopan iplik bağlama işlemi yaptırılır.",
-          "weights": "2,2,1,3,2,2,1,6,1,2,1,1"
+          "weights": "10,10,10,30,20,5,5,60,10,20,10,10"
         },
         {
           "theme": "Friksiyon iplik üretimi",
           "hours": "20",
           "E": "3.1. Friksiyon Makinesini Üretime Hazırlama – 3.1.1. Friksiyon Makinesinin Görevleri\n3.1. Friksiyon Makinesini Üretime Hazırlama – 3.1.2. Friksiyon İplik Makinesinin Çalışma Prensibi\n3.1. Friksiyon Makinesini Üretime Hazırlama – 3.1.3. Friksiyon İplik Makineleri\n3.1. Friksiyon Makinesini Üretime Hazırlama – 3.1.4. Friksiyon Makinesinde Ayar Yapma\n3.2. Friksiyon İplik Makinesinde Üretim Yapma – 3.2.1. Besleme İşlemi",
           "D": "Friksiyon makinesini üretime hazırlama işlemini yapar\nMakine ayarlarının önemini, tarak çeşitlerini, makinenin görevleri açıklattırılır.\nMakine ayarları yaptırılır.\nFriksiyon makinesinde üretim yapar\nFriksiyon makinesine besleme yapma, friksiyon makinesinde üretim yapma işlemleri açıklattırılır.",
-          "weights": "2,1,1,2,2"
+          "weights": "5,5,10,20,30"
         },
         {
           "theme": "Örtülü iplik üretimi",
           "hours": "20",
           "E": "4.1. Örtülü İplik Makinesini Üretime Hazırlama – 4.1.1. Örtülü İplik Sistemleri\n4.1. Örtülü İplik Makinesini Üretime Hazırlama – 4.1.2. Örtülü İplik Yapısı\n4.1. Örtülü İplik Makinesini Üretime Hazırlama – 4.1.3. Örtülü Eğirme Sisteminde Uygun Ham Madde Seçimi\n4.1. Örtülü İplik Makinesini Üretime Hazırlama – 4.1.4. Örtülü İplik Açma, Büküm Verme, Ham Madde Besleme İşlemi\n4.2. Örtülü İplik Makinesinde Üretim Yapma – 4.2.1. Örtülü İplik Makinesinde İplik Oluşumu\n4.2. Örtülü İplik Makinesinde Üretim Yapma – 4.2.2. Örtülü İplik Makinesinin Görevleri ve Parafinli Fantezi İplik Makinesi\n4.2. Örtülü İplik Makinesinde Üretim Yapma – 4.2.3. Örtülü Fantezi İplik Makinesinin Kontrol Panosu\n4.2. Örtülü İplik Makinesinde Üretim Yapma – 4.2.4. Örtülü Fantezi İplik Makinesinde Üretim Yapma",
           "D": "Örtülü iplik makinesini üretime hazırlar\nÖrtülü iplikçilik sistemini, örtülü iplikte açma işlemini, örtülü iplikte büküm verme işlemleri açıklattırılır.\nÖrtülü iplik yapısını açıklattırılır.\nÖrtülü eğirme sistemine uygun hammadde seçtirilir.\nÖrtülü iplik makinesinde üretim yapar\nÖrtülü iplik eğirme sisteminde iplik oluşumu açıklattırılır.\nMakinenin görevleri, parafil iplik makinesi açıklattırılır.\nKontrol panosuna çalışma bilgileri girdirilir.",
-          "weights": "4,1,3,6,1,2,4,4"
+          "weights": "40,10,30,60,10,20,40,20"
         },
         {
           "theme": "Dikiş iplik üretimi",
           "hours": "28",
           "E": "5.1. Dikiş İpliklerini Sınıflandırma – 5.1.1. Ham Maddeye Göre Dikiş İpliği Çeşitleri\n5.1. Dikiş İpliklerini Sınıflandırma – 5.1.2. Kullanım Alanlarına Göre Dikiş İpliği Çeşitleri\n5.1. Dikiş İpliklerini Sınıflandırma – 5.1.3. Kumaşa Uygun Dikiş İpliği / 5.1.4. Kumaş ve İğneye Uygun Dikiş İpliği Numarası\n5.1. Dikiş İpliklerini Sınıflandırma – 5.1.5. Kumaşa Uygun Dikiş İpliği Rengi\n5.2. Dikiş İpliği Üretimi – 5.2.1. Dikiş İpliği Üretiminde Kullanılacak Ham Maddeler\n5.2. Dikiş İpliği Üretimi – 5.2.2. Dikiş İpliklerinin Üretim Aşamaları / 5.2.3. Dikiş İpliklerinin Yapısı\n5.2. Dikiş İpliği Üretimi – 5.2.3. Dikiş İpliklerinin Özellikleri\n5.2. Dikiş İpliği Üretimi – 5.2.4. Dikiş, Nakış ve Dantel İpliklerini Ambalajlama İşlemi\n5.3. Dikiş İpliğini Gazeleme – 5.3.1. İplik Gazeleme İşlemi ve Amacı / 5.3.2. Yakma İşlemi Çeşitleri ve Yapılışı\n5.4. Dikiş İpliği Kontrolleri – 5.4.1. Sürtünme Katsayısı Kontrolü\n5.4. Dikiş İpliği Kontrolleri – 5.4.2. Yağ Miktarı Kontrolü\n5.4. Dikiş İpliği Kontrolleri – 5.4.3. Dikiş Mukavemeti / 5.4.4. Dikiş Kayması Kontrolü",
           "D": "Dikiş ipliklerini sınıflandırır\nHammaddeye göre dikiş iplik çeşitleri sınıflandırması yaptırılır.\nKullanım alanlarına göre dikiş ipliği çeşitlerini açıklattırılır.\nKumaşa uygun dikiş ipliği çeşitleri, Kumaş ve iğneye uygun dikiş ipliği numarası, Kumaşa uygun dikiş ipliği rengi seçtirilir.\nDikiş iplik makinesinde üretim yapar\nDikiş ipliği üretiminde kullanılacak hammadde, Dikiş ipliklerinin üretimi, Dikiş ipliklerinin yapısı, Dikiş ipliğinin özellikleri, Dikiş, nakış ve dantel ipliklerinin ambalajlama işlemi açıklattırılır.\nDikiş iplik üretimi yaptırılır.\nDikiş, nakış ve dantel ipliklerinin ambalajlaması yaptırılır.\nDikiş ipliğini gazeleme işlemini yapar\nİplik gazeleme işleminin amacı, İplik gazeleme (yakma) işlemi, Yakma işlemi çeşitleri, Yakma işleminin yapılışı açıklattırılır.\nİplik gazeleme (yakma) işlemi yaptırılır.\nKontrol panosuna çalışma bilgileri girdirilir.",
-          "weights": "2,1,1,1,1,6,6,4,3,1,2,2"
+          "weights": "20,10,10,10,30,30,20,20,30,10,20,40"
         },
         {
           "theme": "Hava jetli iplik üretimi",
           "hours": "24",
           "E": "6.1. Hava Jetli İplik Makinesini Üretime Hazırlama – 6.1.1. Makinenin Görevleri ve Çalışma Prensibi\n6.1. Hava Jetli İplik Makinesini Üretime Hazırlama – 6.1.2. Makinenin Kısımları\n6.1. Hava Jetli İplik Makinesini Üretime Hazırlama – 6.1.3. Makinede Çekim İşlemi\n6.2. Hava Jetli İplik Makinesinde Ayarlar – 6.2.1. Makinede Çekim, Yağ, Basınç ve Büküm Ayarı\n6.3. Hava Jetli İplik Makinesinde Üretim – 6.3.1. Makinede Üretim Yapma\n6.3. Hava Jetli İplik Makinesinde Üretim – 6.3.2. Üretimdeki Kontroller, Hatalar ve Makineden Çıkan Telefler\n6.3. Hava Jetli İplik Makinesinde Üretim – 6.3.3. Hava Jetli İplik Sistemi Çeşitleri ve Karşılaştırılması",
           "D": "Hava jetli iplik makinesini üretime hazırlar\nÜretimde kullanılan araç gereçlerin listeleme işlemi yaptırılır.\nMakineye şerit besleme yaptırılır.\nHava jetli iplik makinesinde ayar yapar\nMakinede çekim ayarı, Makinede yağ ayarı, Makinede hava basınç ayarı, Makinede büküm ayarı, Makinede sarım ayarları yaptırılır.\nMakinenin kontrol ve ikaz elemanları, Kopuk bağlama işlemi, Makinede üretim yapma, Üretimdeki kontroller, Makinede çıkan telefler, Üretimdeki hatalar, Hava jetli iplik makinesi çeşitleri ve karşılaştırılması açıklattırılır.\nDolan bobinlerin değiştirme işlemi yaptırılır.",
-          "weights": "1,2,3,3,3,3,3"
+          "weights": "10,20,30,30,3,3,3"
         }
       ],
       "hash": "5deb5c1b0c50c2065f012e72c97c0c7285f6712ea70a679aad99777857ad5b5a",

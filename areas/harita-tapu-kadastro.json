@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 4,
+  "version": 5,
   "area": "Harita-Tapu-Kadastro",
   "courses": [
     {
@@ -17,7 +17,7 @@
           "skills": "SDB2.2, SDB2.3",
           "values": "D1.1",
           "literacy": "OB1, OB4",
-          "weights": "1,1,1,1,1,4,2,2,1,1,1,1,1,6,1,3,1,2,1,1,1,1,1,1"
+          "weights": "10,5,5,10,10,40,20,5,5,5,5,10,10,60,10,30,10,20,10,10,10,5,5,20"
         },
         {
           "theme": "Medeni Usul Hukuku",
@@ -28,7 +28,7 @@
           "skills": "SDB2.2, SDB2.3",
           "values": "D1.1, D6.1",
           "literacy": "OB1, OB2",
-          "weights": "1,4,4,2,1,4,2,2"
+          "weights": "10,40,10,10,10,40,20,20"
         },
         {
           "theme": "İcra ve İflas Hukuku",
@@ -39,7 +39,7 @@
           "skills": "SDB2.1",
           "values": "D14.1",
           "literacy": "OB1, OB2",
-          "weights": "1,2,2,5,4,2,1,1,2,2,2,1,1,1"
+          "weights": "10,20,25,25,40,20,10,10,10,3,3,3,10,20"
         },
         {
           "theme": "İdare Hukuku",
@@ -50,7 +50,7 @@
           "skills": "SDB2.2",
           "values": "D20.1",
           "literacy": "OB1, OB2, OB4",
-          "weights": "1,1,1,5,2,4,1,2,7,7,3,1,1,1,1"
+          "weights": "10,5,5,50,20,40,10,20,70,15,15,10,10,15,15"
         }
       ],
       "hash": "20d388290c5fd2a7551f2b43127b1ca135af4b4534e1d54c35d193a067d5dc5a",
@@ -75,7 +75,7 @@
           "steps": "Haritacılık tarihini kronolojik sıralamak Kadastro terimlerinin görselini hazırlamak Tapu Kadastro Genel Müdürlüğü teşkilat yapısını şematik olarak çizmek",
           "values": "D3.3",
           "literacy": "OB7",
-          "weights": "8,5,4,1,1,4,4,2,3,3,1,1"
+          "weights": "80,50,40,10,20,20,10,10,30,5,5,30"
         },
         {
           "theme": "Tapu Sicil Kütükleri",
@@ -84,7 +84,7 @@
           "E": "2.1. Tapu Kütüğü – 2.1.1. Zabıt (Kayıt) Kütüğü\n2.1. Tapu Kütüğü – 2.1.2. Mal Sahipleri Sicili / 2.1.3. Kanıtlayıcı Belgeler\n2.2. Kat Mülkiyeti Kütüğü – 2.2.1. Kat İrtifakı ve Kat Mülkiyetinin Sona Ermesi\n2.2. Kat Mülkiyeti Kütüğü – 2.2.2. Kat Mülkiyeti Kütüğüne Kayıt / 2.3. Yevmiye Defteri – 2.3.1. Yevmiye Defteri Düzenlenmesi\n2.4. Kamu Ortak Malları Sicil Defteri – 2.4.1. Kamu Ortak Malları Tespit, Tahdit ve Tahsisi\n2.4. Kamu Ortak Malları Sicil Defteri – 2.4.2. Kamu Ortak Malları Tescili (Kayıt) / 2.5. Aziller Sicili – 2.5.1. Aziller Siciline Kayıt İşlemi\n2.5. Aziller Sicili – 2.5.2. Tapu Müdürlüğünde Aziller Sicili Kontrol İşlemleri / 2.6. Düzeltmeler Sicili – 2.6.1. Düzeltme İşlemi\n2.6. Düzeltmeler Sicili – 2.6.2. Düzeltmeler Siciline Kayıt İşlemi\n2.7. Tapu Siciline Hâkim İlkeler – 2.7.1. Tescil İlkesi / 2.7.2. Açıklık (Aleniyet) İlkesi\n2.7. Tapu Siciline Hâkim İlkeler – 2.7.3. Devletin Sorumluluğu İlkesi\n2.7. Tapu Siciline Hâkim İlkeler – 2.7.4. Aynilik İlkesi / 2.7.5. Sebebe Bağlılık (İlliyet) İlkesi\n2.7. Tapu Siciline Hâkim İlkeler – 2.7.6. Talep (İstem) İlkesi / 2.7.7. Güven İlkesi",
           "steps": "Ana ve yardımcı siciller kavram haritası hazırlamak Kat mülkiyeti kütüğü örneğini sınıfta sunmak Kamu ortak malları panosu hazırlamak Yevmiye defteri örnekleri tutmak Aziller sicilinin yanlış tutulmasını araştırmak Tapu siciline hâkim ilkeler ile ilgili sunum yapmak Tapu siciline kayıtlı kütükleri araştırmak",
           "literacy": "OB2, OB4, OB7",
-          "weights": "1,2,1,15,15,10,2,3,3,3,3,3"
+          "weights": "10,20,10,150,50,50,20,30,12,12,12,12"
         },
         {
           "theme": "Tapu Müdürlüklerine Başvuru İşlemleri",
@@ -94,7 +94,7 @@
           "steps": "Tapu müdürlükleri tarafından yapılan işlemleri sunmak Örnek senaryoda (vekaletle satış gibi) tasarruf yetkisini kontrol etmek Yazılı bir isteme cevap olarak resmî yazı hazırlamak Tapu müdürlüklerine yapılan başvurularda izlenen işlem basamaklarını sunmak",
           "skills": "SDB3.3",
           "values": "D3.3, D8.2",
-          "weights": "2,1,2,2,3,3,2,2,2"
+          "weights": "5,5,20,20,30,10,10,25,25"
         },
         {
           "theme": "Harita Çizim Hazırlığı",
@@ -105,7 +105,7 @@
           "skills": "SDB1.1",
           "values": "D3.2",
           "literacy": "OB4, OB2",
-          "weights": "5,6,4,2,5,5"
+          "weights": "50,60,40,20,50,50"
         },
         {
           "theme": "Kroki Çizimi",
@@ -115,14 +115,14 @@
           "steps": "Okul binasını çelik şerit metre ile ölçmek Elektronik aleti kurmak Elektronik aletle yatay açı düşey açı ve uzunluk ölçmek",
           "skills": "SDB2.2",
           "literacy": "OB2",
-          "weights": "7,7"
+          "weights": "70,60"
         },
         {
           "theme": "Arazide Uzunluk ve Açı Ölçümü",
           "hours": "45",
           "D": "Arazide uzunluk ve açı ölçme yapabilme\nArazide uzunluk ve açı ölçme yapabilme\nArazide uzunluk ve açı ölçme yapabilme",
           "E": "6.1. Basit Aletlerle Uzunluk ve Yükseklik Ölçme – 6.1.1. Çelik Şerit Metreyle Uzunluk Ölçümünde Dikkat Edilecek Hususlar\n6.2. Elektronik Aletle Uzunluk ve Açı Ölçme – 6.2.1. Elektronik Alet Parçaları\n6.2. Elektronik Aletle Uzunluk ve Açı Ölçme – 6.2.2. Elektronik Aletin Ölçüm İçin Hazırlanması ve Ayarlanması",
-          "weights": "3,5,5"
+          "weights": "30,50,40"
         }
       ],
       "hash": "16ad504dfedd33803684e4d01a568b9cc40fc8816ad53438b8321e21fde3ebea",
@@ -267,14 +267,14 @@
           "hours": "18",
           "E": "1.1. Resmî Senet – 1.1.1. Resmî Senet Düzenlemeyi Gerektiren (Akitli) İşlemler\n1.1. Resmî Senet – 1.1.2. Resmî Senedin Düzenlenmesi\n1.1. Resmî Senet – 1.1.3. Resmî Senet Düzenlenirken Dikkat Edilmesi Gereken Kurallar\n1.2. Tescil İstem Belgesi – 1.2.1. Tescil İstem Belgesi Düzenlemeyi Gerektiren (Akitsiz) İşlemler\n1.2. Tescil İstem Belgesi – 1.2.2. Tescil İstem Belgesinin Düzenlenmesi / 1.3. Arşiv – 1.3.1. Tapu Müdürlüğü Arşiv İşlemleri – 1.3.1.1. Belgelerin Dosyalanması\n1.3. Arşiv – 1.3.1. Tapu Müdürlüğü Arşiv İşlemleri – 1.3.1.2. Belgelerin Fiziki ve Elektronik Ortamda Saklanması\n1.3. Arşiv – 1.3.1. Tapu Müdürlüğü Arşiv İşlemleri – 1.3.1.3. Belgelerin Taranması, Elektronik İmza İle İmzalanması ve Kontrolü\n1.3. Arşiv – 1.3.1. Tapu Müdürlüğü Arşiv İşlemleri – 1.3.1.4. Dosyaların Arşive Gönderilmesi\n1.3. Arşiv – 1.3.1. Tapu Müdürlüğü Arşiv İşlemleri – 1.3.1.5. Elektronik Belgenin Görüntülenmesi / 1.3.1.6. Arşivden Belge İstenmesi\n1.3. Arşiv – 1.3.1. Tapu Müdürlüğü Arşiv İşlemleri – 1.3.1.7. Sorumluluk\n1.3. Arşiv – 1.3.1. Tapu Müdürlüğü Arşiv İşlemleri – 1.3.1.8. Kadastro Müdürlüğünden Gönderilen Belgeler\n1.3. Arşiv – 1.3.1. Tapu Müdürlüğü Arşiv İşlemleri – 1.3.1.9. Belgelerin Korunması\n1.3. Arşiv – 1.3.1. Tapu Müdürlüğü Arşiv İşlemleri – 1.3.1.10. Belgelerin Gizliliği ve Gizliliğin Kaldırılması\n1.3. Arşiv – 1.3.1. Tapu Müdürlüğü Arşiv İşlemleri – 1.3.1.11. Arşivlerden Yararlanma / 1.3.2. Birim Arşivi İşlemleri – 1.3.2.1. Birim Arşivine Verilecek Malzemenin Ayrımı ve Hazırlanması\n1.3. Arşiv – 1.3.2. Birim Arşivi İşlemleri – 1.3.2.2. Uygunluk Kontrolü\n1.3. Arşiv – 1.3.2. Birim Arşivi İşlemleri – 1.3.2.3. Malzemenin Birim Arşivine Devri\n1.3. Arşiv – 1.3.2. Birim Arşivi İşlemleri – 1.3.2.4. Birim Arşivinden Yararlanma\n1.3. Arşiv – 1.3.2. Birim Arşivi İşlemleri – 1.3.2.5. Birim Arşivinde Ayıklama ve İmha / 1.3.2.6. Kurum Arşivine Devretme",
           "D": "Tapu Sicil Mevzuatı doğrultusunda resmi senet hazırlar.\nTapu Sicil Mevzuatı doğrultusunda resmi senet hazırlar.\nTapu Sicil Mevzuatı doğrultusunda resmi senet hazırlar.\nTapu Sicil Mevzuatı doğrultusunda resmi senet hazırlar.\nTapu Sicil Mevzuatı doğrultusunda resmi senet hazırlar.\nTapu Sicil Mevzuatı doğrultusunda resmi senet hazırlar.\nTapu Sicil Mevzuatı doğrultusunda tescil istem belgesi hazırlar.\nTapu Sicil Mevzuatı doğrultusunda tescil istem belgesi hazırlar.\nTapu Sicil Mevzuatı doğrultusunda tescil istem belgesi hazırlar.\nTapu Sicil Mevzuatı doğrultusunda tescil istem belgesi hazırlar.\nTapu Sicil Mevzuatı doğrultusunda tescil istem belgesi hazırlar.\nTapu Sicil Mevzuatı doğrultusunda tescil istem belgesi hazırlar.\nTapu Sicil Mevzuatı doğrultusunda arşiv oluşturmayı açıklar.\nTapu Sicil Mevzuatı doğrultusunda arşiv oluşturmayı açıklar.\nTapu Sicil Mevzuatı doğrultusunda arşiv oluşturmayı açıklar.\nTapu Sicil Mevzuatı doğrultusunda arşiv oluşturmayı açıklar.\nTapu Sicil Mevzuatı doğrultusunda arşiv oluşturmayı açıklar.\nTapu Sicil Mevzuatı doğrultusunda arşiv oluşturmayı açıklar.",
-          "weights": "3,1,5,1,4,1,1,1,1,1,1,1,1,1,1,1,1,1"
+          "weights": "30,10,50,10,40,10,2,2,2,2,2,3,3,3,5,5,5,5"
         },
         {
           "theme": "Rehin ve Terkin",
           "hours": "46",
           "E": "2.1. İpotek – 2.1.1. İpotek Çeşitleri\n2.1. İpotek – 2.1.2. Kanuni İpotek\n2.1. İpotek – 2.1.3. İpotek Tesisi ve İpotek Tesisinde Sözleşmede Bulunması Gereken Unsurlar – 2.1.3.1. İpoteğin Miktarı ve Para Birimi\n2.1. İpotek – 2.1.3. İpotek Tesisi ve İpotek Tesisinde Sözleşmede Bulunması Gereken Unsurlar – 2.1.3.2. Faiz Oranı ve Değişkenliği\n2.1. İpotek – 2.1.3. İpotek Tesisi ve İpotek Tesisinde Sözleşmede Bulunması Gereken Unsurlar – 2.1.3.3. Derece\n2.1. İpotek – 2.1.3. İpotek Tesisi ve İpotek Tesisinde Sözleşmede Bulunması Gereken Unsurlar – 2.1.3.4. Müddet\n2.1. İpotek – 2.1.4. Birden Fazla Taşınmaz Üzerinde İpotek Tesisi\n2.1. İpotek – 2.1.5. İpotek Alacağının Devri (Temliki)\n2.1. İpotek – 2.1.6. İpotekli Taşınmazın Devri\n2.2. Ticari İşletme Rehni – 2.2.1. Ticari İşletme Rehninin Kapsamı\n2.2. Ticari İşletme Rehni – 2.2.2. Ticari İşletme Rehninin Tescilinde Gerekli Evraklar\n2.3. İpotek Terkini – 2.3.1. Lehtarın Talebiyle İpotek Terkini\n2.3. İpotek Terkini – 2.3.2. Gerçek ve Özel Hukuk Tüzel Kişilerinin İpotek Terkini\n2.3. İpotek Terkini – 2.3.3. Banka ve Finans Kurumlarının İpotek Terkini\n2.3. İpotek Terkini – 2.3.4. Kamu Kurumlarının İpotek Terkini\n2.3. İpotek Terkini – 2.3.5. İpotekli Taşınmazın Tamamen Yok Olması\n2.3. İpotek Terkini – 2.3.6. Kamulaştırma\n2.3. İpotek Terkini – 2.3.7. Taşınmazın Cebri İcra Yolu İle Satışı\n2.3. İpotek Terkini – 2.3.8. Sürenin Dolması\n2.3. İpotek Terkini – 2.3.9. İpotek Terkinin Şekli",
           "D": "Tapu Sicil Mevzuatı doğrultusunda ipotek işlemi yapar\nTapu Sicil Mevzuatı doğrultusunda ipotek işlemi yapar\nTapu Sicil Mevzuatı doğrultusunda ipotek işlemi yapar\nTapu Sicil Mevzuatı doğrultusunda ipotek işlemi yapar\nTapu Sicil Mevzuatı doğrultusunda ipotek işlemi yapar\nTapu Sicil Mevzuatı doğrultusunda ticari işletme rehini işlemi yapar\nTapu Sicil Mevzuatı doğrultusunda ticari işletme rehini işlemi yapar\nTapu Sicil Mevzuatı doğrultusunda ticari işletme rehini işlemi yapar\nTapu Sicil Mevzuatı doğrultusunda ticari işletme rehini işlemi yapar\nTapu Sicil Mevzuatı doğrultusunda ticari işletme rehini işlemi yapar\nTapu Sicil Mevzuatı doğrultusunda ipotek terkini işlemi yapar\nTapu Sicil Mevzuatı doğrultusunda ipotek terkini işlemi yapar\nTapu Sicil Mevzuatı doğrultusunda ipotek terkini işlemi yapar\nTapu Sicil Mevzuatı doğrultusunda ipotek terkini işlemi yapar\nTapu Sicil Mevzuatı doğrultusunda ipotek terkini işlemi yapar\nTapu Sicil Mevzuatı doğrultusunda intifa terkini işlemi yapar\nTapu Sicil Mevzuatı doğrultusunda intifa terkini işlemi yapar\nTapu Sicil Mevzuatı doğrultusunda intifa terkini işlemi yapar\nTapu Sicil Mevzuatı doğrultusunda intifa terkini işlemi yapar\nTapu Sicil Mevzuatı doğrultusunda intifa terkini işlemi yapar",
-          "weights": "2,2,2,1,1,1,3,1,3,3,1,1,1,1,1,1,1,1,1,1"
+          "weights": "10,10,5,5,5,5,30,10,30,5,5,2,2,2,2,2,35,35,35,35"
         },
         {
           "theme": "Teknik Nitelikli Tapu İşlemleri",
@@ -287,14 +287,14 @@
           "hours": "26",
           "E": "4.1. Satış İşlemi – 4.1.1. Satış İşlemi Çeşitleri\n4.1. Satış İşlemi – 4.1.2. Satış İşleminde Resmî Senedin Yazımı\n4.1. Satış İşlemi – 4.1.3. Satış İşleminin Tapuya Tescili\n4.2. Bağış İşlemi – 4.2.1. Bağış İşlemi Çeşitleri\n4.2. Bağış İşlemi – 4.2.2. Bağış İşleminde Resmî Senedin Yazımı\n4.2. Bağış İşlemi – 4.2.3. Bağış İşleminin Tapuya Tescili\n4.3. Trampa İşlemi – 4.3.1. Trampa İşleminde Resmî Senedin Yazımı\n4.3. Trampa İşlemi – 4.3.2. Trampa İşleminin Tapuya Tescili\n4.4. Taksim (paylaşma) İşlemi – 4.4.1. Taksim İşleminde Resmî Senedin Yazımı\n4.4. Taksim (paylaşma) İşlemi – 4.4.2. Taksim İşleminin Tapuya Tescili",
           "D": "Tapu Sicil Mevzuatı doğrultusunda tapu kütüğüne satış işleminin kaydını yapar\nTapu Sicil Mevzuatı doğrultusunda tapu kütüğüne satış işleminin kaydını yapar\nTapu Sicil Mevzuatı doğrultusunda tapu kütüğüne satış işleminin kaydını yapar\nTapu Sicil Mevzuatı doğrultusunda tapu kütüğüne bağış işleminin kaydını yapar\nTapu Sicil Mevzuatı doğrultusunda tapu kütüğüne bağış işleminin kaydını yapar\nTapu Sicil Mevzuatı doğrultusunda tapu kütüğüne bağış işleminin kaydını yapar\nTapu Sicil Mevzuatı doğrultusunda tapu kütüğüne trampa (takas) işleminin kaydını yapar\nTapu Sicil Mevzuatı doğrultusunda tapu kütüğüne trampa (takas) işleminin kaydını yapar\nTapu Sicil Mevzuatı doğrultusunda tapu kütüğüne trampa (takas) işleminin kaydını yapar\nTapu Sicil Mevzuatı doğrultusunda tapu kütüğüne taksim (paylaşma) işleminin kaydını",
-          "weights": "2,1,4,4,1,4,1,3,1,1"
+          "weights": "20,10,40,5,5,40,10,30,10,40"
         },
         {
           "theme": "Akit ve Miras Yoluyla Mülkiyet Nakli",
           "hours": "36",
           "E": "5.1. Ölünceye Kadar Bakma Akdi İşlemi – 5.1.1. Ölünceye Kadar Bakma Akdi Resmî Senet Örneği\n5.1. Ölünceye Kadar Bakma Akdi İşlemi – 5.1.2. Ölünceye Kadar Bakma Akdinin Tapuya Tescili\n5.2. Ölünceye Kadar Gelir Sözleşmesi İşlemi – 5.2.1. Ölünceye Kadar Gelir Sözleşmesinin Tapuya Tescili\n5.3. Mirasın İntikali İşlemi – 5.3.1. Elbirliği Hâlinde Mirasın İntikali\n5.3. Mirasın İntikali İşlemi – 5.3.2. Paylı Mülkiyet Olarak Mirasın İntikali\n5.3. Mirasın İntikali İşlemi – 5.3.3. Mirastan Çıkarma\n5.4. Miras Payının Temliki İşlemi – 5.4.1. Miras Payının Temlikinin Tapuya Tescili\n5.5. Vasiyetin Tenfizi İşlemi – 5.5.1. Vasiyetin Tenfizi\n5.5. Vasiyetin Tenfizi İşlemi – 5.5.2. Vasiyetin Tenfizinin Tapuya Tescili\n5.6. Kat Karşılığı Temlik İşlemi – 5.6.1. Kat Karşılığı Temlik İşleminin Tapuya Tescili",
           "D": "Tapu Sicil Mevzuatı doğrultusunda tapu kütüğüne ölünceye kadar bakma akdi işleminin kaydını yapar\nTapu Sicil Mevzuatı doğrultusunda tapu kütüğüne ölünceye kadar bakma akdi işleminin kaydını yapar\nTapu Sicil Mevzuatı doğrultusunda tapu kütüğüne ölünceye kadar gelir sözleşmesi akdi işleminin kaydını yapar\nTapu Sicil Mevzuatı doğrultusunda tapu kütüğüne ölünceye kadar gelir sözleşmesi akdi işleminin kaydını yapar\nTapu Sicil Mevzuatı doğrultusunda mirasın intikali işlemini açıklar.\nTapu Sicil Mevzuatı doğrultusunda mirasın intikali işlemini açıklar.\nTapu Sicil Mevzuatı doğrultusunda tapu kütüğüne miras payının temliki işleminin kaydını yapar\nTapu Sicil Mevzuatı doğrultusunda tapu kütüğüne miras payının temliki işleminin kaydını yapar\nTapu Sicil Mevzuatı doğrultusunda tapu kütüğüne vasiyetin tenfizi işleminin kaydını yapar\nTapu Sicil Mevzuatı doğrultusunda tapu kütüğüne vasiyetin tenfizi işleminin kaydını yapar",
-          "weights": "1,5,5,1,2,4,3,1,3,3"
+          "weights": "10,50,5,5,20,40,30,10,30,40"
         },
         {
           "theme": "Paylaşım Yoluyla Mülkiyet Nakli",
@@ -319,7 +319,7 @@
           "hours": "54",
           "E": "9.1. Oturma (sükna) Hakkı – 9.1.1. Oturma Hakkının Kapsamı\n9.1. Oturma (sükna) Hakkı – 9.1.2. Oturma Hakkının Tapuya Tescili\n9.1. Oturma (sükna) Hakkı – 9.1.3. Oturma Hakkı ile Kira Arasındaki Farklar / 9.2. Geçit Hakkı – 9.2.1. Geçit Hakkının Tapuya Tescili\n9.3. Kaynak Hakkı – 9.3.1. Kaynak Hakkının Tapuya Tescili\n9.4. Üst (inşaat) Hakkı – 9.4.1. İrtifak Hakkı Olan Üst Hakkı / 9.4.2. Müstakil ve Daimî Hak Olan Üst Hakkı\n9.4. Üst (inşaat) Hakkı – 9.4.3. Üst Hakkının Tapuya Tescili\n9.4. Üst (inşaat) Hakkı – 9.4.4. Kanuni İpotek Kurulması\n9.4. Üst (inşaat) Hakkı – 9.4.5. Üst Hakkının Terkini / 9.4.6. Süre Bitiminden Önce Üst Hakkının Devri\n9.5. Diğer İrtifak Hakları – 9.5.1. Diğer İrtifak Haklarının Türleri\n9.5. Diğer İrtifak Hakları – 9.5.2. Diğer İrtifak Haklarının Tapuya Tescili / 9.6. Gayrimenkul Mükellefiyeti (taşınmaz Yükü) – 9.6.1. Gayrimenkul Mükellefiyetinin Tapuya Tescili\n9.7. İntifa Hakkı – 9.7.1. İntifa Hakkının Tapuya Tescili\n9.7. İntifa Hakkı – 9.7.2. İntifa Hakkında Süre ve Bedel / 9.7.3. İntifa Hakkı Kullanımının Devri",
           "D": "Tapu Sicil Mevzuatı doğrultusunda tapu kütüğüne oturma hakkı (sükna) işleminin kaydını yapar.\nTapu Sicil Mevzuatı doğrultusunda tapu kütüğüne oturma hakkı (sükna) işleminin kaydını yapar.\nTapu Sicil Mevzuatı doğrultusunda tapu kütüğüne oturma hakkı (sükna) işleminin kaydını yapar.\nTapu Sicil Mevzuatı doğrultusunda tapu kütüğüne oturma hakkı (sükna) işleminin kaydını yapar.\nTapu Sicil Mevzuatı doğrultusunda tapu kütüğüne oturma hakkı (sükna) işleminin kaydını yapar.\nTapu Sicil Mevzuatı doğrultusunda tapu kütüğüne oturma hakkı (sükna) işleminin kaydını yapar.\nTapu Sicil Mevzuatı doğrultusunda tapu kütüğüne oturma hakkı (sükna) işleminin kaydını yapar.\nTapu Sicil Mevzuatı doğrultusunda tapu kütüğüne oturma hakkı (sükna) işleminin kaydını yapar.\nTapu Sicil Mevzuatı doğrultusunda tapu kütüğüne oturma hakkı (sükna) işleminin kaydını yapar.\nTapu Sicil Mevzuatı doğrultusunda tapu kütüğüne oturma hakkı (sükna) işleminin kaydını yapar.\nTapu Sicil Mevzuatı doğrultusunda tapu kütüğüne oturma hakkı (sükna) işleminin kaydını yapar.\nTapu Sicil Mevzuatı doğrultusunda tapu kütüğüne oturma hakkı (sükna) işleminin kaydını yapar.",
-          "weights": "1,1,8,8,2,2,1,3,1,3,1,1"
+          "weights": "10,10,80,10,10,5,5,30,10,30,10,30"
         }
       ],
       "hash": "5cbde5d246336c98d4118194c91b5c6284d16ecf1362c3e3b719804095645d91",
@@ -644,14 +644,14 @@
           "hours": "48",
           "E": "2.1. Elektronik Tablolama Programı – 2.1.1. Çalışma Alanı / 2.1.2. Çalışma Kitabı İşlemleri / 2.1.3. Veri İşlemleri\n2.1. Elektronik Tablolama Programı – 2.1.4. Formül Girişi / 2.1.7. Mutlak Referans-Göreli Referans\n2.1. Elektronik Tablolama Programı – 2.1.8. Formül Kopyalama / 2.1. Elektronik Tablolama Programı – 2.1.9. Hata Denetimi / 2.2. Hücreler ve Çalışma Sayfalarının Biçimlendirilmesi – 2.2.1. Yazı Tipi Biçimlendirme\n2.2. Hücreler ve Çalışma Sayfalarının Biçimlendirilmesi – 2.2.2. Kenarlık Biçimlendirme / 2.2.5. Sayıları Biçimlendirme\n2.2. Hücreler ve Çalışma Sayfalarının Biçimlendirilmesi – 2.2.6. Hücre Stilleri ve Otomatik Tablo Biçimlendirme / 2.2.7. Koşullu Biçimlendirme / 2.2.8. Hücre İşlemleri\n2.2. Hücreler ve Çalışma Sayfalarının Biçimlendirilmesi – 2.2.9. Biçim Boyacısı ve Biçim Temizleme / 2.3. Fonksiyonlar – 2.3.1. Tarih ve Saat Fonksiyonları\n2.3. Fonksiyonlar – 2.3.2. Matematik Fonksiyonları / 2.3.3. İstatistiksel Fonksiyonlar / 2.3.4. Metin Fonksiyonları\n2.3. Fonksiyonlar – 2.3.5. Mantıksal Fonksiyonlar / 2.4. Çalışma Sayfaları ve Kitapları – 2.4.2. Çalışma Kitabı Bağlantı İşlemleri\n2.4. Çalışma Sayfaları ve Kitapları – 2.4.3. Dış Verilere Bağlanma / 2.4. Çalışma Sayfaları ve Kitapları – 2.4.4. Çalışma Kitaplarının Yan Yana Görüntülenmesi / 2.5. Veriler – 2.5.1. Sıralama\n2.5. Veriler – 2.5.2. Filtreleme / 2.6. Grafikler – 2.6.1. Grafik Oluşturma\n2.6. Grafikler – 2.6.2. Grafik Türleri / 2.6.3. Grafik Elemanları / 2.6.4. Grafik Boyutlandırma ve Taşıma\n2.6. Grafikler – 2.6.5. Veri Ekleme ve Düzenleme İşlemleri / 2.7. Yazdırma – 2.7.2. Yazdırma İşlemleri",
           "D": "Elektronik tablolama programını tanır.\nElektronik tablolama programını tanır.\nElektronik tablolama programını tanır.\nElektronik tablolama programını tanır.\nElektronik tablolama programını tanır.\nElektronik tablolama programını tanır.\nHücreleri Ve Çalışma Sayfalarını Biçimlendirme işlemlerini yapar.\nHücreleri Ve Çalışma Sayfalarını Biçimlendirme işlemlerini yapar.\nHücreleri Ve Çalışma Sayfalarını Biçimlendirme işlemlerini yapar.\nHücreleri Ve Çalışma Sayfalarını Biçimlendirme işlemlerini yapar.\nHücreleri Ve Çalışma Sayfalarını Biçimlendirme işlemlerini yapar.\nHücreleri Ve Çalışma Sayfalarını Biçimlendirme işlemlerini yapar.",
-          "weights": "7,5,5,3,2,10,7,7,4,8,3,3"
+          "weights": "70,50,50,30,20,100,70,70,40,80,30,130"
         },
         {
           "theme": "Sunu Hazırlama",
           "hours": "30",
           "E": "3.1. Sunu Hazırlama Programı – 3.1.1. Sunu Programını Çalıştırma / 3.1.2. Açılış Ekranı ile Çalışma / 3.1.3. Yeni Bir Sunu Açma\n3.1. Sunu Hazırlama Programı – 3.1.4. Çalışma Alanı / 3.1.5. Sunuyu Kaydetme / 3.1.6. Sunuyu Kapatma\n3.1. Sunu Hazırlama Programı – 3.1.7. Kayıtlı Bir Sunuyu Açma / 3.1.8. Sunuyu Farklı Kaydetme / 3.1.9. Programı Kapatma\n3.2. Slaytlarla Çalışma – 3.2.1. Yeni Slayt Ekleme / 3.2.2. Slayt Düzenini Değiştirme / 3.2.3. Slayt Çoğaltma\n3.2. Slaytlarla Çalışma – 3.2.4. Slayt Silme / 3.2.5. Slayt Gizleme veya Gösterme / 3.2.6. Fotoğraf Albümü Oluşturma\n3.2. Slaytlarla Çalışma – 3.2.7. Farklı Bir Sunudan Slayt Ekleme / 3.2. Slaytlarla Çalışma – 3.2.8. Asıl Slayt Oluşturma / 3.3. Slayt Tasarımı – 3.3.1. Temalar\n3.3. Slayt Tasarımı – 3.3.2. Slayt Boyutu Ayarları / 3.3.3. Arka Plan Ayarları / 3.3.4. Sunu Görünümleri\n3.4. Slayt Nesneleri – 3.4.1. Üst Bilgi ve Alt Bilgi / 3.4.2. Nesne ve Görsel / 3.4.3. Metin ve Metin Kutusu\n3.4. Slayt Nesneleri – 3.4.4. Resim, Çevrimiçi Resim ve 3B Model / 3.4.5. Ses ya da Ses Dosyası / 3.4.6. Video\n3.4. Slayt Nesneleri – 3.4.7. Bağlantı / 3.4. Slayt Nesneleri – 3.4.8. Ekran Kaydı / 3.5. Gösteri Ayarları – 3.5.1. Slayt Geçişleri\n3.5. Gösteri Ayarları – 3.5.2. Dönüşüm Geçişi / 3.5.3. Animasyonlar / 3.5.4. Tetikleyici ve Gecikme Süresi\n3.5. Gösteri Ayarları – 3.5.5. Slayt Gösterisi Sekmesi / 3.6. Yazdırma Işlemleri – 3.6.2. Bir Sunuyu Dışa Aktarma",
           "D": "Sunu Hazırlama programını tanır.\nSunu Hazırlama programını tanır.\nSunu Hazırlama programını tanır.\nSlaytlarla çalışır.\nSlaytlarla çalışır.\nSlaytlarla çalışır.\nSlayt tasarımı yapar.\nSlayt tasarımı yapar.\nSlayt tasarımı yapar.\nSlayt nesneleri ile çalışır.\nSlayt nesneleri ile çalışır.\nSlayt nesneleri ile çalışır.",
-          "weights": "2,2,3,2,3,6,11,2,3,8,4,4"
+          "weights": "20,20,30,20,30,60,110,20,30,80,40,80"
         }
       ],
       "hash": "37d9dd4032ab88d96d5816e1f5fed65a5b13df27125238c34a6c2e74a416bd99",

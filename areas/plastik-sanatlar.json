@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 4,
+  "version": 5,
   "area": "Plastik Sanatlar",
   "courses": [
     {
@@ -17,7 +17,7 @@
           "skills": "SDB2.1",
           "values": "D17.2",
           "literacy": "OB1, OB4",
-          "weights": "3,2,2,2,2,13,13"
+          "weights": "30,20,20,20,20,130,70"
         },
         {
           "theme": "Basit Geometrik Formlar",
@@ -28,7 +28,7 @@
           "skills": "SDB2.1",
           "values": "D17.2",
           "literacy": "OB4",
-          "weights": "6,6,2,1,2,2,1,1"
+          "weights": "60,60,20,10,20,5,5,80"
         },
         {
           "theme": "Cansız Modelden Çizimler",
@@ -39,7 +39,7 @@
           "skills": "SDB2.1",
           "values": "D3.1, D12.3",
           "literacy": "OB4",
-          "weights": "5,2,3,1,1,1,1"
+          "weights": "50,20,30,10,10,10,80"
         },
         {
           "theme": "Tors",
@@ -49,7 +49,7 @@
           "steps": "Torsu kompozisyon kurallarına göre kâğıda yerleştirmek Farklı bakış açılarından torsun geometrik yapısını eskiz çizgileriyle aks, ölçü-oran kurallarına uygun olarak çizmek Torsu ışığın yönü ve şiddetine göre etüt etmek Tors çizimini hacimlendirmek",
           "values": "D16.3, D17.2",
           "literacy": "OB4",
-          "weights": "1,6,2,1,1"
+          "weights": "10,60,20,10,100"
         }
       ],
       "hash": "0d27d171579264fa0485edb8d3aa1bf38a02df233114c9cdda953da1bfc6e5f6",
@@ -74,7 +74,7 @@
           "steps": "Nokta-çizginin bir arada kullanıldığı özgün yüzey düzenlemeleri yapmak",
           "values": "D16.1, D16.3, D18.2, D18.3",
           "literacy": "OB4.2, OB9.1",
-          "weights": "1,1,3,5,11,11"
+          "weights": "10,10,30,50,110,90"
         },
         {
           "theme": "Tasarı İlkeleri",
@@ -84,7 +84,7 @@
           "steps": "Oluşturulan biçimlerle tasarı ilkelerine uygun iki boyutlu yüzey düzenlemeleri yapmak Geometrik şekillerle tasarı ilkelerine uygun üç boyutlu formlar oluşturarak kaide üzerinde düzenleme yapmak",
           "skills": "SDB3.3",
           "values": "D7.1, D12.3",
-          "weights": "1,4,3,6,2,2"
+          "weights": "10,40,30,60,20,160"
         },
         {
           "theme": "Açık ve Koyu",
@@ -95,7 +95,7 @@
           "skills": "SDB1.2",
           "values": "D7.2",
           "literacy": "OB4.2",
-          "weights": "4,3,4,4,6,6"
+          "weights": "40,30,40,40,60,150"
         },
         {
           "theme": "Renk",
@@ -104,7 +104,7 @@
           "E": "4.1. Renk Bilgisi – 4.1.1. Renk Kullanımı ve Etkileri\n4.1. Renk Bilgisi – 4.1.2. Ana ve Ara Renkler\n4.1. Renk Bilgisi – 4.1.3. Nötr Renkler\n4.1. Renk Bilgisi – 4.1.4. Guaj Boya\n4.1. Renk Bilgisi – 4.1.5. Renk Skalası\n4.1. Renk Bilgisi – 4.1.6. Ton Çubuğu\n4.2. Renk Kontrastları – 4.2.1. Görsellerde Renk Kullanımının İncelenmesi\n4.2. Renk Kontrastları – 4.2.2. Renklerin Psikolojik Etkileri\n4.2. Renk Kontrastları – 4.2.3. Renk Analizi",
           "steps": "Renk kontrastları kullanarak soyut düzenlemelerler yapmak",
           "values": "D16.1, D16.3",
-          "weights": "4,4,2,2,2,6,3,4,4"
+          "weights": "40,10,10,20,20,60,30,40,10"
         },
         {
           "theme": "Doku ve Strüktür",
@@ -333,14 +333,14 @@
           "hours": "14",
           "E": "2.1. Ürün Taraması – 2.1.1. 3D Tarama Parametreleri (Değişkenleri)\n2.1. Ürün Taraması – 2.1.2. Matlaştırma Boyaları ve Spreyleri\n2.1. Ürün Taraması – 2.1.3. Işık ve Mesafe Ölçümleri\n2.2. Verileri Birleştirme – 2.2.1. Verileri Birleştirme Aşamaları\n2.2. Verileri Birleştirme – 2.2.2. Verileri Birleştirme Yöntemleri – 2.2.2.1. Delikleri Doldurma (Fill Holes) Yöntemi\n2.2. Verileri Birleştirme – 2.2.2. Verileri Birleştirme Yöntemleri – 2.2.2.2. Düzleme (Smooth) Yöntemi\n2.2. Verileri Birleştirme – 2.2.2. Verileri Birleştirme Yöntemleri – 2.2.2.3. Detay Azaltma (Decimate) Yöntemi\n2.2. Verileri Birleştirme – 2.2.2. Verileri Birleştirme Yöntemleri – 2.2.2.4. Hizalama (Aligment) Yöntemi",
           "D": "Ürün taramasını başlatır.\nÜrün taraması açıklanır.\nMatlaştırma boyaları ve spreyleri açıklanır.\nIşık ve mesafe ölçümleri açıklanır.\nPaket programlardaki menüleri kullanarak verileri birleştirir.\nFill holes yöntemi açıklanır.\nSmooth yöntemi açıklanır.\nAlligment yöntemi açıklanır.",
-          "weights": "1,1,4,1,1,1,1,1"
+          "weights": "10,20,20,10,10,10,10,40"
         },
         {
           "theme": "Tarama Cihazı ile Yüzey Oluşturma",
           "hours": "14",
           "E": "3.1. Yüzeylerin Kontrolü – 3.1.1. Koordinatları Tanımlama ve Kullanma\n3.1. Yüzeylerin Kontrolü – 3.1.2. Yüzeyleri ve Düzlemleri Tanımlama ve Kullanma\n3.1. Yüzeylerin Kontrolü – 3.1.3. Koordinat Sistemi ve Düzlemleri Kullanarak Yüzeylerin Kontrolü\n3.2. Yüzeylerin Düzenlenmesi – 3.2.1. Tasarım Programlarını Tanıtma\n3.2. Yüzeylerin Düzenlenmesi – 3.2.2. Programlardaki Menüleri Kullanarak Yüzeyleri Düzenleme\n3.2. Yüzeylerin Düzenlenmesi – 3.2.3. Programlardaki Komutları Kullanarak Yüzeyleri Düzenleme",
           "D": "Koordinat sistemine uygun şekilde koordinat düzlemleri oluşturup yüzeyleri kontrol eder.\nYüzeyler açıklanır.\nKoordinat sistemi kullanılarak ürün yüzeylerinin kontrolü sağlanır.\nYüzey düzenleme açıklanır.\nSketch komutu açıklanır.\nSweep komutu açıklanır.",
-          "weights": "1,1,5,1,1,1"
+          "weights": "10,10,50,10,10,80"
         },
         {
           "theme": "Katı Model Revizyonu",
@@ -353,7 +353,7 @@
           "hours": "16",
           "E": "5.1. Tezgâh Ayarları\n5.2. Modeli İşleme\n5.3. Modele Üst Yüzey İşlemleri Uygulama",
           "D": "Tezgâhı talimatlara uygun şekilde çalışmaya hazırlar.\nTezgâhı çalışmaya hazırlaması sağlanır.\nModeli prototip tezgahında işlemesi sağlanır.",
-          "weights": "3,6,6"
+          "weights": "30,60,30"
         }
       ],
       "hash": "8525ee805d569e7437c72d76e32448bd026ac98800dfed961e4d8525800a8a0d",

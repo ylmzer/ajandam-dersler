@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 4,
+  "version": 5,
   "area": "Gıda Teknolojisi",
   "courses": [
     {
@@ -17,7 +17,7 @@
           "skills": "SDB3.3",
           "values": "D13.4, D16.2",
           "literacy": "OB1",
-          "weights": "6,11,11"
+          "weights": "60,110,80"
         },
         {
           "theme": "Temizlik ve Dezenfeksiyon Malzemeleri",
@@ -36,7 +36,7 @@
           "steps": "Atıkları sınıflandırma ve atık yönetimi süreçlerine ilişkin bir sunum hazırlamak. Okul ve laboratuvarda haşere istilasına maruz kalabilecek alanları tespit etmek. Olası bir haşere istilasına karşı çözüm planı hazırlamak.",
           "values": "D16.3, D18.3",
           "literacy": "OB4",
-          "weights": "5,5"
+          "weights": "50,100"
         },
         {
           "theme": "Gıda İşletmelerinde Su ve Hava Hijyeni",
@@ -45,7 +45,7 @@
           "E": "4.1. Gıda İşletmelerinde Kullanılan Su – 4.1.1. Gıda İşletmelerinde Kullanılan Suyun Özellikleri\n4.2. Gıda İşletmelerinde Hava Hijyen İlişkisi – 4.2.1. Gıda İşletmelerinde Hava Hijyen İlişkisinin Önemi",
           "steps": "Su hijyeni için kullanılan test yöntemleri ile ilgili sunum hazırlamak. Basit su arıtma sistemlerinden birini hazırlamak. Hava hijyenini sağlamada kullanılan yöntemlerle ilgili sunum hazırlamak.",
           "literacy": "OB1, OB4, OB7",
-          "weights": "19,19"
+          "weights": "190,60"
         },
         {
           "theme": "Gıda Endüstrisinde Kalite Yönetim Sistemleri",
@@ -55,7 +55,7 @@
           "steps": "Kalite yönetim sistemlerinin gıda güvenliği ve tüketici güveni açısından önemini açıklayan kısa bir afiş veya sunum hazırlamak. Seçilen bir işletme uygulaması için doğru uygulama adımlarını içeren kısa bir uygulama yönergesi hazırlamak.",
           "values": "D16.2",
           "literacy": "OB6",
-          "weights": "10,1,1"
+          "weights": "100,10,30"
         }
       ],
       "hash": "ff26e06ec118a9d047ac41d02c317f3f6e9d240a648b8ffefb0c57714f2f966b",
@@ -90,7 +90,7 @@
           "skills": "SDB2.2",
           "values": "D13, D16.3",
           "literacy": "OB1",
-          "weights": "10,9,2,2,2,1,1,1,1,1,1,7,1,9,2,2,2,8,1,2,6,6,12,12"
+          "weights": "100,90,20,20,5,5,10,10,10,5,5,70,10,90,20,20,40,40,10,20,60,60,60,10"
         }
       ],
       "hash": "c1ab401f6bfbc17010aef78eb4fe1bd745f14320a1a9645b13c6a64619da5fe7",
@@ -464,14 +464,14 @@
           "hours": "24",
           "E": "2.1. Boyut Küçültme Makineleri – 2.1.1. Boyut Küçültme İşleminin Amaçları\n2.1. Boyut Küçültme Makineleri – 2.1.2. Katı Gıdalarda Boyut Küçültme Makineleri – 2.1.2.1. Kırıcılar\n2.1. Boyut Küçültme Makineleri – 2.1.2. Katı Gıdalarda Boyut Küçültme Makineleri – 2.1.2.2. Değirmenler (Öğütücüler)\n2.1. Boyut Küçültme Makineleri – 2.1.2. Katı Gıdalarda Boyut Küçültme Makineleri – 2.1.2.3. Kesici ve Doğrayıcılar\n2.1. Boyut Küçültme Makineleri – 2.1.3. Sıvı Gıdalarda Boyut Küçültme Makineleri – 2.1.3.1. Homojenizatörler\n2.2. Karıştırma Makineleri – 2.2.1. Karışım Çeşitleri\n2.2. Karıştırma Makineleri – 2.2.2. Düşük ve Orta Viskoziteli Sıvıların Karıştırılması – 2.2.2.1. Çarklı Karıştırıcılar\n2.2. Karıştırma Makineleri – 2.2.3. Yüksek Viskoziteli Sıvıların ve Macunların Karıştırılması – 2.2.3.1. Kanatlı Karıştırıcılar\n2.2. Karıştırma Makineleri – 2.2.3. Yüksek Viskoziteli Sıvıların ve Macunların Karıştırılması – 2.2.3.2. Planet Karıştırıcılar\n2.2. Karıştırma Makineleri – 2.2.3. Yüksek Viskoziteli Sıvıların ve Macunların Karıştırılması – 2.2.3.3. Yoğurma Makineleri\n2.2. Karıştırma Makineleri – 2.2.4. Kuru Partiküllü Katıların Karıştırılması – 2.2.4.1. Yatay Vidalı ve Şerit Karıştırıcılar\n2.2. Karıştırma Makineleri – 2.2.4. Kuru Partiküllü Katıların Karıştırılması – 2.2.4.2. Dikey Vidalı Karıştırıcılar\n2.2. Karıştırma Makineleri – 2.2.4. Kuru Partiküllü Katıların Karıştırılması – 2.2.4.3. Tamburlu Karıştırıcılar\n2.2. Karıştırma Makineleri – 2.2.5. Gazların ve Sıvıların Karıştırılması\n2.3. Isıl İşlem Makineleri – 2.3.1. Ceketli Kazanlar\n2.3. Isıl İşlem Makineleri – 2.3.2. Isıtma Bobinli Kazanlar\n2.3. Isıl İşlem Makineleri – 2.3.4. Isı Değiştiriciler (Eşanjörler)\n2.3. Isıl İşlem Makineleri – 2.3.5. Ohmik Isıtma Ekipmanı\n2.3. Isıl İşlem Makineleri – 2.3.6. Pişirme ve Kavurma Ekipmanı\n2.3. Isıl İşlem Makineleri – 2.3.7. Kızartma Ekipmanı\n2.3. Isıl İşlem Makineleri – 2.3.8. Isı Aktarım Uygulamaları – 2.3.8.1. Termal (Isısal) İşlemler\n2.3. Isıl İşlem Makineleri – 2.3.8. Isı Aktarım Uygulamaları – 2.3.8.2. Soğutma ve Dondurma İşlemleri",
           "D": "Kullanım talimatlarına uygun olarak boyut küçültme makinelerinin çalışma prensibini açıklar.\nKullanım talimatlarına uygun olarak boyut küçültme makinelerinin çalışma prensibini açıklar.\nKullanım talimatlarına uygun olarak boyut küçültme makinelerinin çalışma prensibini açıklar.\nKullanım talimatlarına uygun olarak boyut küçültme makinelerinin çalışma prensibini açıklar.\nBoyut küçültme makinalarının amaçlarını ve çalışma ilkelerinin açıklanması sağlanır.\nBoyut küçültme makinalarının amaçlarını ve çalışma ilkelerinin açıklanması sağlanır.\nBoyut küçültme makinalarının amaçlarını ve çalışma ilkelerinin açıklanması sağlanır.\nKullanım talimatlarına uygun olarak karıştırma makinelerinin çalışma prensibini açıklar.\nKullanım talimatlarına uygun olarak karıştırma makinelerinin çalışma prensibini açıklar.\nKullanım talimatlarına uygun olarak karıştırma makinelerinin çalışma prensibini açıklar.\nKarışım çeşitlerini sıralanması sağlanır.\nKarışım çeşitlerini sıralanması sağlanır.\nKarışım çeşitlerini sıralanması sağlanır.\nKarıştırma makinalarının çalışma ilkeleri ve özelliklerinin açıklanması sağlanır.\nKarıştırma makinalarının çalışma ilkeleri ve özelliklerinin açıklanması sağlanır.\nKarıştırma makinalarının çalışma ilkeleri ve özelliklerinin açıklanması sağlanır.\nKullanım talimatlarına uygun olarak ısıl işlem makinelerinin çalışma prensibini açıklar.\nKullanım talimatlarına uygun olarak ısıl işlem makinelerinin çalışma prensibini açıklar.\nKullanım talimatlarına uygun olarak ısıl işlem makinelerinin çalışma prensibini açıklar.\nGıda endüstrisinde ısı aktarımının kullanım yerlerini anlatılmasını ve ısı aktarım araçlarının sıralanması sağlanır.\nGıda endüstrisinde ısı aktarımının kullanım yerlerini anlatılmasını ve ısı aktarım araçlarının sıralanması sağlanır.\nGıda endüstrisinde ısı aktarımının kullanım yerlerini anlatılmasını ve ısı aktarım araçlarının sıralanması sağlanır.",
-          "weights": "2,1,3,2,5,2,3,3,3,1,1,1,1,6,6,1,5,1,1,1,2,2"
+          "weights": "20,10,30,20,50,20,30,3,3,3,10,20,20,20,5,5,50,10,10,10,10,10"
         },
         {
           "theme": "Gıda Dolum ve Ambalajlama Makineleri",
           "hours": "16",
           "E": "3.1. Gıda Endüstrisinde Ambalaj – 3.1.1. Gıda Endüstrisinde Ambalajın Önemi\n3.1. Gıda Endüstrisinde Ambalaj – 3.1.2. Gıda Endüstrisinde Kullanılan Ambalaj Çeşitleri – 3.1.2.1. Üretildiği Maddeye Göre Ambalajlar\n3.1. Gıda Endüstrisinde Ambalaj – 3.1.2. Gıda Endüstrisinde Kullanılan Ambalaj Çeşitleri – 3.1.2.2. Konumuna Göre Ambalajlar\n3.1. Gıda Endüstrisinde Ambalaj – 3.1.2. Gıda Endüstrisinde Kullanılan Ambalaj Çeşitleri – 3.1.2.3. Yapısına Göre Ambalajlar\n3.1. Gıda Endüstrisinde Ambalaj – 3.1.2. Gıda Endüstrisinde Kullanılan Ambalaj Çeşitleri – 3.1.2.4. Yeni Ambalaj Teknolojileri\n3.2. Dolum ve Kapama Makineleri – 3.2.1. Ambalaj Dolum Makineleri, Kapak Kapama Makineleri ve Etiketleme – 3.2.1.1. Sıvı Dolum Makineleri\n3.2. Dolum ve Kapama Makineleri – 3.2.1. Ambalaj Dolum Makineleri, Kapak Kapama Makineleri ve Etiketleme – 3.2.1.2. Kuru Ürün Dolum Makineleri\n3.2. Dolum ve Kapama Makineleri – 3.2.1. Ambalaj Dolum Makineleri, Kapak Kapama Makineleri ve Etiketleme – 3.2.1.3. Kapak Kapatma / Kapama Makineleri\n3.2. Dolum ve Kapama Makineleri – 3.2.1. Ambalaj Dolum Makineleri, Kapak Kapama Makineleri ve Etiketleme – 3.2.1.4. Karton Kutu Makineleri\n3.2. Dolum ve Kapama Makineleri – 3.2.1. Ambalaj Dolum Makineleri, Kapak Kapama Makineleri ve Etiketleme – 3.2.1.5. Kodlama ve Etiketleme Makineleri\n3.2. Dolum ve Kapama Makineleri – 3.2.1. Ambalaj Dolum Makineleri, Kapak Kapama Makineleri ve Etiketleme – 3.2.1.6. Ambalajları Gruplayan Shrink Makineleri ve Kolileme Makineleri\n3.2. Dolum ve Kapama Makineleri – 3.2.1. Ambalaj Dolum Makineleri, Kapak Kapama Makineleri ve Etiketleme – 3.2.1.7. Paletleme Makineleri\n3.3. Aseptik Ambalajlama Sistemleri – 3.3.1. Aseptik Ambalajlamanın Tanımı, Amacı ve Önemi\n3.3. Aseptik Ambalajlama Sistemleri – 3.3.2. Aseptik Ambalajlamada Kullanılan Ambalaj Çeşitleri ve Özellikleri – 3.3.2.1. Mikrobiyolojik Özellikler\n3.3. Aseptik Ambalajlama Sistemleri – 3.3.2. Aseptik Ambalajlamada Kullanılan Ambalaj Çeşitleri ve Özellikleri – 3.3.2.2. Fiziksel ve Kimyasal Özellikler\n3.3. Aseptik Ambalajlama Sistemleri – 3.3.3. Aseptik Ambalajlama Sistemlerinin Çalışma İlkesi ve Tipleri",
           "D": "Kullanım talimatlarına uygun olarak dolum ve kapama makinelerinin çalışma prensibini açıklar.\nKullanım talimatlarına uygun olarak dolum ve kapama makinelerinin çalışma prensibini açıklar.\nKullanım talimatlarına uygun olarak dolum ve kapama makinelerinin çalışma prensibini açıklar.\nGıda endüstrisinde ambalajın önemini ve kullanılan ambalaj çeşitlerinin açıklanması sağlanır.\nGıda endüstrisinde ambalajın önemini ve kullanılan ambalaj çeşitlerinin açıklanması sağlanır.\nAmbalaj dolum makinaları, kapak kapama makinaları ve etiketleme makinalarını sınıflanması ve özelliklerinin açıklanması sağlanır.\nAmbalaj dolum makinaları, kapak kapama makinaları ve etiketleme makinalarını sınıflanması ve özelliklerinin açıklanması sağlanır.\nKullanım talimatlarına uygun olarak aseptik ambalajlama sistemlerinin çalışma prensiplerini açıklar.\nKullanım talimatlarına uygun olarak aseptik ambalajlama sistemlerinin çalışma prensiplerini açıklar.\nKullanım talimatlarına uygun olarak aseptik ambalajlama sistemlerinin çalışma prensiplerini açıklar.\nAseptik ambalajlamanın tanımını, amacını ve öneminin açıklanması sağlanır.\nAseptik ambalajlamanın tanımını, amacını ve öneminin açıklanması sağlanır.\nAseptik ambalajlamada kullanılan ambalaj çeşitlerini sıralanması ve özelliklerinin açıklanması sağlanır.\nAseptik ambalajlamada kullanılan ambalaj çeşitlerini sıralanması ve özelliklerinin açıklanması sağlanır.\nAseptik ambalajlama sistemleri çalışma ilkesini ve tiplerinin açıklanması sağlanır.\nAseptik ambalajlama sistemleri çalışma ilkesini ve tiplerinin açıklanması sağlanır.",
-          "weights": "1,8,8,8,3,1,1,1,1,1,1,2,1,1,1,1"
+          "weights": "10,80,10,10,10,10,10,10,5,5,10,20,10,10,10,10"
         }
       ],
       "hash": "7f8b492b1dd50102e20fa6ea138930a8a539eea94a403dc4758d44fd68af00f3",

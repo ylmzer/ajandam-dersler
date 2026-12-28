@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 4,
+  "version": 5,
   "area": "Raylı Sistemler Teknolojisi",
   "courses": [
     {
@@ -17,7 +17,7 @@
           "skills": "SDB2.2",
           "values": "D16.1, D16.3",
           "literacy": "OB1, OB2, OB4",
-          "weights": "1,1,7,1,4,3,1,1"
+          "weights": "10,10,70,10,40,30,10,10"
         },
         {
           "theme": "Temel El İşlemleri",
@@ -26,7 +26,7 @@
           "E": "2.1. Malzeme Özellikleri – 2.1.1. Saf Metaller ve Alaşımlar\n2.1. Malzeme Özellikleri – 2.1.2. Metal Olmayan Malzemeler\n2.1. Malzeme Özellikleri – 2.1.3. Saf Metaller ve Alaşımların Karşılaştırılması / 2.1.4. Malzeme Standartları ve Katalog Kullanımı\n2.1. Malzeme Özellikleri – 2.1.5. Raylar\n2.2. Mekanik El Aletleri – 2.2.1. El Aletlerinin Kullanım Esasları / 2.3. Eğeleme İşlemi – 2.3.1. Mengenede Eğeleme İşlemleri\n2.4. Mekanik Ölçü Aletleri – 2.4.1. Ölçme ve Kontrolü Etkileyen Faktörler\n2.4. Mekanik Ölçü Aletleri – 2.4.2. Tesviyecilikte Kullanılan Ölçme ve Kontrol Yöntemleri\n2.5. Markalama İşlemi – 2.5.1. Markalama Araçları / 2.5.2. Markalama İşlem Basamakları\n2.5. Markalama İşlemi – 2.5.3. Markalamada Dikkat Edilecek Hususlar\n2.6. Elle Kesme İşlemi – 2.6.1. El Testeresi ile Kesme İşlemi / 2.6.2. Keski ile Kesme İşlemi\n2.6. Elle Kesme İşlemi – 2.6.3. El Makasıyla Kesme İşlemi\n2.6. Elle Kesme İşlemi – 2.6.4. Kol Makasıyla Kesme İşlemi / 2.6.5. İş Bitiminde Bakım, Temizlik, Atık Ayırma ve Atölye Düzeni",
           "steps": "Malzemeleri mekanik, fiziksel ve kimyasal özelliklerine göre ayırt etmek Malzemelerin doğaya ve çevreye etkilerini incelemek Malzeme seçerken çevreye duyarlı olmak Saf metaller ile alaşımları karşılaştırmak ve kullanım gerekçelerini rapor hâlinde sunmak Demir yolunda kullanılan rayları kimyasal ve mekanik özelliklerine göre tablo hâline getirmek Ray profillerini (UIC 54, UIC 60 vb.) karşılaştırmak İşe uygun el aletini seçmek Düz yüzey eğeleme yapmak Düzlem yüzey eğelemek ve ölçüye getirmek Eğik yüzey eğeleme yaparak (pah kırma) ölçü ve gönyesine getirme işlemlerini yapmak Ölçü aletlerinin kalibrasyonunu yapmak ve kontrolünü sağlamak",
           "values": "D3.2, D3.4, D16.1, D16.3, D18.3",
-          "weights": "1,1,1,5,19,19,10,1,2,2,1,1"
+          "weights": "10,5,5,50,190,50,50,10,20,20,10,10"
         },
         {
           "theme": "Delme ve Vida İşlemleri",
@@ -35,7 +35,7 @@
           "E": "3.1. Delik Açma – 3.1.1. Delik Açma İşlerinde Kullanılan Aparat ve Makineler\n3.1. Delik Açma – 3.1.2. Matkaplar\n3.1. Delik Açma – 3.1.3. Matkap Tezgâhları ve Delme Makineleri\n3.1. Delik Açma – 3.1.4. Matkap Uçları / 3.1.5. Delik Açma İşlemine Hazırlık\n3.1. Delik Açma – 3.1.6. Delik Merkezleme\n3.1. Delik Açma – 3.1.7. Matkapların Bağlanması\n3.1. Delik Açma – 3.1.8. Kesme Hızı ve Devir Sayısı\n3.1. Delik Açma – 3.1.9. Delme İşlemlerinde Bağlama / 3.1.10. Soğutma Sıvıları\n3.1. Delik Açma – 3.1.11. Delme İşlemi Sırasında Dikkat Edilecek Noktalar\n3.2. Elle Kılavuz Çekme – 3.2.1. Vida\n3.2. Elle Kılavuz Çekme – 3.2.2. Vida Çekme Araçları\n3.3. Elle Pafta Çekme – 3.3.1. Vida Tarağıyla Kontrol / 3.3.2. İş Bitiminde Alet Bakımı, Temizlik ve Yağlama",
           "skills": "SDB2.1",
           "literacy": "OB4",
-          "weights": "1,1,2,1,1,1,1,1,4,4,6,6"
+          "weights": "10,10,10,10,5,5,10,10,40,30,30,10"
         },
         {
           "theme": "Makine Elemanları ve Uygulamaları",
@@ -45,7 +45,7 @@
           "steps": "Devir sayısı hesaplamak Soğutma sıvısının çeşitlerini ve gerekliliğini değerlendirmek Delinecek malzemeyi sabitleyerek delme işlemi yapmak Parça üzerine kesme, delme ve eğeleme işlemi yapmak Matkap tezgâhında delme işlemi yapmak Havşa frezesi ile havşa açmak El ile kılavuz çekmek El ile pafta çekmek Havya altlığı yapmak Delme ve vidalama aletlerinin bakımlarını yapmak Delme ve vida işlemleri teknik raporu hazırlamak",
           "values": "D3.2, D16.3",
           "literacy": "OB2, OB4",
-          "weights": "2,3,1,5,4,3,7,3,7,2,2,2"
+          "weights": "20,30,10,50,40,30,70,30,70,20,20,10"
         },
         {
           "theme": "Temel Kaynak İşlemleri",
@@ -55,7 +55,7 @@
           "steps": "İki parça arasında cıvata ve somunla bağlantı yapmak Kör delikli-cıvatalı bağlantı yapmak Pernolu ve gupilyalı bağlantı yapmak Pimli ve kamalı bağlantılar yapmak İki parçayı silindirik pimle birleştirmek Parça üzerine markalama ve nokta vurma yapmak Perçin delik çapı hesaplamak Perçin boyu hesaplamak İki parçayı perçinleme (pop perçin) ile birleştirmek ve perçinlemenin sağlamlığını kontrol etmek Parça bağlantı arızalarına çözüm geliştirmek",
           "values": "D3.2",
           "literacy": "OB1, OB4",
-          "weights": "2,3,5,1,1,1"
+          "weights": "20,30,50,10,10,10"
         },
         {
           "theme": "İletken Bağlantıları",
@@ -66,7 +66,7 @@
           "skills": "SDB3.3",
           "values": "D5.2, D16.3",
           "literacy": "OB4",
-          "weights": "2,5,3,1,1"
+          "weights": "20,50,30,10,10"
         },
         {
           "theme": "Zayıf Akım Tesisat Devreleri",
@@ -76,7 +76,7 @@
           "steps": "İletkenlerin kesilmesi, soyulması ve yalıtımı işlemlerini yapmak Düz ek yapmak Çift düz ek yapmak T ek yapmak Çift T ek yapmak Klemens bağlantı uygulaması yapmak Uzatma kablosu yapmak Taşınabilir seyyar lamba yapmak Fiş ve jak bağlantısı yapmak Anten kablosuna F konnektör bağlantısı yapmak İnternet (ağ) kablosu yapmak Rj-11 telefon kablosu yapmak Süreklilik ve izolasyon testleri yapmak İletken bağlantılarında arıza giderme çalışması yapmak",
           "values": "D3.4, D16.1",
           "literacy": "OB1, OB4",
-          "weights": "2,2,2,1,2,3,2,1,9,1,1"
+          "weights": "20,10,10,10,20,30,20,10,90,10,10"
         },
         {
           "theme": "Kuvvetli Akım Tesisat Devreleri",
@@ -87,7 +87,7 @@
           "skills": "SDB2.1, SDB2.2, SDB3.3",
           "values": "D3.2, D12.3",
           "literacy": "OB1, OB4",
-          "weights": "2,1,4,1,2,1,1,1,15,15,1,1"
+          "weights": "20,10,40,10,20,10,10,10,150,5,5,10"
         },
         {
           "theme": "Elektriksel Büyüklükler",
@@ -98,7 +98,7 @@
           "skills": "SDB3.3",
           "values": "D3.2, D16.3",
           "literacy": "OB1, OB4",
-          "weights": "2,5,8,8,2,3,1,1,3,3,4,4"
+          "weights": "20,50,80,10,10,30,10,10,30,20,20,10"
         },
         {
           "theme": "Analog Devre Elemanları ve Bağlantıları",
@@ -108,7 +108,7 @@
           "steps": "Temel elektrik devresi kurmak AC ve DC akım çeşitlerini ayırt etmek Gerilim dönüşümlerini yapmak Akım birim dönüşümlerini yapmak Güç ve enerji hesaplaması yapmak Enerji birim dönüşümlerini yapmak Elektrik sayacı ile enerji ölçmek Frekans ve frekans bileşenlerini hesaplamak Basit elektrik devresi üzerinde lamba kontrolünü yapmak Ampermetre ile DC akım ölçmek Ampermetre ile AC akım ölçmek Pens ampermetre ile akım ölçmek Voltmetre ile DC gerilim ölçmek Voltmetre ile AC gerilim ölçmek Wattmetre ile güç ölçmek Frekansmetre ile frekans ölçmek Osiloskop ile gerilim ölçmek ve sonuçları değerlendirmek Osiloskop ile frekans ölçmek ve sonuçları değerlendirmek Periyot ölçerek frekans hesaplamak Elektrik devrelerinde elektriksel büyüklükleri ölçerek ölçümlerin sonuçlarını yorumlamak Elektriksel büyüklüklerde birim dönüşümü yapmak Enerji üretim ve dağıtım tesislerinde saha gözlemi yapmak",
           "values": "D3.2",
           "literacy": "OB1, OB2, OB4",
-          "weights": "3,2,8,2,4,1,4,2,5,4,2,2"
+          "weights": "30,20,80,20,40,10,40,20,50,40,20,10"
         },
         {
           "theme": "Lehimleme ve Baskı Devre",
@@ -118,7 +118,7 @@
           "steps": "Dirençlerin değerlerini renk kodlarına göre belirlemek SMD direnç değerlerini hesaplamak Direnç birim dönüşümlerini yapmak Seri bağlantılı eş değer direnç hesaplamaları yapmak Paralel bağlantılı eş değer direnç hesaplamaları yapmak Karışık bağlantılı eş değer direnç hesaplamaları yapmak Ohm kanunu kullanarak akım, gerilim ve direnç hesaplamaları yapmak",
           "values": "D3.3",
           "literacy": "OB4",
-          "weights": "1,1,1,2,2,3,1,5,5,5,1,1"
+          "weights": "10,10,10,20,20,30,10,50,50,50,10,10"
         }
       ],
       "hash": "267ad79bba81f24cf9e6f655914a1c2dcd3bee6fc8537451ac6102f71a0c0606",
@@ -144,7 +144,7 @@
           "skills": "SDB2.1, SDB2.2",
           "values": "D3.1, D3.3",
           "literacy": "OB1, OB2, OB4",
-          "weights": "3,2,5,3,5,5"
+          "weights": "30,20,50,30,50,70"
         },
         {
           "theme": "Raylı Sistem İşletmeciliği",
@@ -155,7 +155,7 @@
           "skills": "SDB2.1, SDB2.2",
           "values": "D3.2",
           "literacy": "OB1, OB4",
-          "weights": "3,4,11,2,4,3,2,6,2,1,1,1"
+          "weights": "30,40,110,20,40,30,20,60,20,10,10,30"
         },
         {
           "theme": "Raylı Sistem Araç Bilgisi",
@@ -166,7 +166,7 @@
           "skills": "SDB2.1, SDB2.2",
           "values": "D3.1, D3.4",
           "literacy": "OB1, OB2, OB4",
-          "weights": "2,1,2,5,1,1,6,12,8,8,8,8"
+          "weights": "5,5,20,50,10,10,60,120,80,80,30,30"
         },
         {
           "theme": "Raylı Sistem Yol Bilgisi",
@@ -177,7 +177,7 @@
           "skills": "SDB2.2",
           "values": "D3.3, D7.3, D17.2",
           "literacy": "OB1, OB4",
-          "weights": "5,4,2,12,2,3,3,4,4,3,2,2"
+          "weights": "50,40,20,120,20,30,30,40,40,30,20,50"
         },
         {
           "theme": "Raylı Sistem Elektrik-Elektronik Bilgisi",
@@ -187,7 +187,7 @@
           "steps": "Sinyalizasyon sisteminin tarihsel gelişimini içeren kronolojik bir zaman çizelgesi hazırlamak. Mekanik sinyallerin kullanım amaçlarını örneklerle açıklayan araştırma çalışması hazırlamak. Çevrede bulunan sinyalizasyon türlerini araştırmak ve sonuçlarını sınıfta sunmak. İzole cebireli ray devrelerinin nerelerde kullanıldığını araştırmak. Son teknolojik gelişmeler doğrultusunda işlevsel bir ray devresi sinyal sisteminin nasıl olması gerektiğini açıklamak. Makas kontrol sistemlerini çalışma şekillerine göre karşılaştırmak. Hemzemin geçitleri güvenlik yönünden sıralamak ve temel özelliklerini açıklamak. Anklaşman sistemi arızası durumunda ortaya çıkabilecek sonuçlar hakkında düşüncelerini paylaşmak. Blok üzerinde tren hareketi sırasında sinyal renk değişimlerini gözlemlemek ve blok-mesafe-hız ilişkisini açıklayan kısa bir rapor hazırlamak. Bloklarda hareket eden trenlere göre sinyal renklerini tespit etmek. Otomatik tren koruma sisteminin raylı sistem taşımacılığı ve yolcu güvenliği üzerindeki etkilerini açıklamak. Otomatik tren koruma sisteminin enerji verimliliği üzerindeki etkileri hakkında düşüncelerini paylaşmak. Dijitalleşme ve otomasyon sistemlerinin kumanda merkezlerinin işleyişine etkileri hakkındaki düşüncelerini paylaşmak. Hat boyu ekipmanlarını görsel üzerinde işaretlemek ve sinyalizasyon sisteminin önemini açıklamak. Bir tren seferinin güvenli işletilmesi sürecine yönelik süreç senaryosu tasarlamak ve bunu rapor hâlinde sınıfta sunmak. Dispeçer telefon sistemi, GSM-R ve telsiz haberleşmesi gibi sistemleri karşılaştırarak kullanım amaçlarını ayırt etmek, soruları cevaplamak ve ekipmanları görselleri ile eşleştirmek. Demiryolu haberleşmesinde kullanılan kabloları araştırmak ve sunum hazırlamak. Raylı sistem tren türleri ile uygun gerilim değerlerini eşleştirmek ve farklı gerilim değerlerinin neden kullanıldığını açıklamak. Konvansiyonel katener sistemi bileşenlerini tanımak ve görsel üzerinde göstermek. Rijit katener sistemi bileşenlerini tanımak ve görsel üzerinde göstermek. Üçüncü ray sistemi bileşenlerini tanımak ve görsel üzerinde göstermek. APS sistemi bileşenlerini gösteren basit bir çizim yapmak. Kent içi ve şehirler arası elektrifikasyon sistemlerini sınıflandırmak, hangi hatlarda tercih edildiğini gösteren poster hazırlamak.",
           "skills": "SDB2.1, SDB2.2",
           "literacy": "OB1, OB4",
-          "weights": "2,3,10,4,4,1,1,5,1,1,3,3"
+          "weights": "20,30,100,40,40,10,25,25,10,10,30,130"
         }
       ],
       "hash": "e24bb49f6e8a1ec689476b1ef52f7675e30be1edb5fc13d81f772149b022fd89",

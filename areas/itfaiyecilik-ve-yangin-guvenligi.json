@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 4,
+  "version": 5,
   "area": "İtfaiyecilik ve Yangın Güvenliği",
   "courses": [
     {
@@ -17,7 +17,7 @@
           "skills": "SDB3.1, SDB3.3",
           "values": "D3.2, D17.2",
           "literacy": "OB1, OB4",
-          "weights": "3,5,4,5,5"
+          "weights": "30,50,40,50,60"
         },
         {
           "theme": "Geometrik Çizimler",
@@ -28,7 +28,7 @@
           "skills": "SDB3.3",
           "values": "D3.1",
           "literacy": "OB4",
-          "weights": "13,13"
+          "weights": "130,200"
         },
         {
           "theme": "Görünüş Çıkarma ve Kesit Görünüşler",
@@ -39,7 +39,7 @@
           "skills": "SDB3.3",
           "values": "D3.1",
           "literacy": "OB4",
-          "weights": "1,2,26,30,1,13,13"
+          "weights": "10,20,200,200,10,130,200"
         },
         {
           "theme": "Ölçülendirme, Yüzey İşlemleri ve Tolerans",
@@ -81,21 +81,21 @@
           "hours": "24",
           "D": "İtfaiyecilik teşkilatı oluşturabilme\nİtfaiyecilik teşkilatı oluşturabilme\nİtfaiyecilik teşkilatı oluşturabilme\nİtfaiyecilik teşkilatı oluşturabilme\nİtfaiyecilik teşkilatı oluşturabilme\nİtfaiyecilik teşkilatı oluşturabilme\nİtfaiyecilik teşkilatı oluşturabilme",
           "E": "1.1. Itfaıyecılık Mesleğı – 1.1.1. İtfaiyeciliğin Gelişimi\n1.1. Itfaıyecılık Mesleğı – 1.1.2. Dünya Tarihinde Meydana Gelen Büyük Yangınlar\n1.1. Itfaıyecılık Mesleğı – 1.1.3. İtfaiye Teşkilatının Görev ve Sorumlulukları\n1.1. Itfaıyecılık Mesleğı – 1.1.4. İtfaiyeciliğin Çalışma Alanları\n1.2. Itfaıye Organızasyonu – 1.2.1. Belediye İtfaiye Teşkilatı Araçları\n1.2. Itfaıye Organızasyonu – 1.2.2. Belediye İtfaiye Teşkilatı Kadro ve Ünvanları\n1.2. Itfaıye Organızasyonu – 1.2.3. İtfaiye Ekip Organizasyonu",
-          "weights": "2,1,3,3,1,4,4"
+          "weights": "20,10,30,30,10,40,40"
         },
         {
           "theme": "Yanma ve Yangın",
           "hours": "48",
           "D": "Yanma ve yangın açıklayabilme\nYanma ve yangın açıklayabilme\nYanma ve yangın açıklayabilme\nYanma ve yangın açıklayabilme\nYanma ve yangın açıklayabilme\nYanma ve yangın açıklayabilme\nYanma ve yangın açıklayabilme\nYanma ve yangın açıklayabilme\nYanma ve yangın açıklayabilme\nYanma ve yangın açıklayabilme\nYanma ve yangın açıklayabilme\nYanma ve yangın açıklayabilme\nYanma ve yangın açıklayabilme\nYanma ve yangın açıklayabilme\nYanma ve yangın açıklayabilme\nYanma ve yangın açıklayabilme\nYanma ve yangın açıklayabilme\nYanma ve yangın açıklayabilme\nYanma ve yangın açıklayabilme\nYanma ve yangın açıklayabilme\nYanma ve yangın açıklayabilme\nYanma ve yangın açıklayabilme\nYanma ve yangın açıklayabilme\nYanma ve yangın açıklayabilme",
           "E": "2.1. Yanma Olayı – 2.1.1. Yanma Koşulları – 2.1.1.1. Yanıcı Maddeler / 2.1.1.2. Oksijen\n2.1. Yanma Olayı – 2.1.1. Yanma Koşulları – 2.1.1.3. Isı / 2.1.2. Yanma Çeşitleri – 2.1.2.1. Yavaş Yanma\n2.1. Yanma Olayı – 2.1.2. Yanma Çeşitleri – 2.1.2.2. Alevli Yanma / 2.1.2.3. Korlu Yanma\n2.1. Yanma Olayı – 2.1.2. Yanma Çeşitleri – 2.1.2.4. Ani Yanma / 2.1.2.5. Patlama Şeklinde Yanma\n2.1. Yanma Olayı – 2.1.2. Yanma Çeşitleri – 2.1.2.6. Kendi Kendine Yanma / 2.1.3. Yanma Sırasında Meydana Gelen Fiziksel ve Kimyasal Değişimler – 2.1.3.1. Yanma Sırasında Meydana Gelen Fiziksel Değişiklikler\n2.1. Yanma Olayı – 2.1.3. Yanma Sırasında Meydana Gelen Fiziksel ve Kimyasal Değişimler – 2.1.3.2. Yanma Sırasında Meydana Gelen Kimyasal Değişiklikler\n2.2. Yangın Sınıfları ve Yanıcı Madde Özellıklerı – 2.2.1. Yangın Sınıfları – 2.2.1.2. B Sınıfı Yangınlar–Yanıcı Sıvılar / 2.2.1.3. C Sınıfı Yangınlar– Yanıcı Gazlar\n2.2. Yangın Sınıfları ve Yanıcı Madde Özellıklerı – 2.2.1. Yangın Sınıfları – 2.2.1.4. D Sınıfı Yangınlar – Yanıcı Metaller / 2.2.1.5. F Sınıfı Yangınlar– Pişirme Yağları\n2.2. Yangın Sınıfları ve Yanıcı Madde Özellıklerı – 2.2.1. Yangın Sınıfları – 2.2.1.6. L Sınıfı Yangınlar – Lityum-İyon Bataryalar / 2.2.2. Yanma Ürünleri\n2.2. Yangın Sınıfları ve Yanıcı Madde Özellıklerı – 2.2.3. Yangın Çıkış Sebepleri / 2.2.4. Katı, Sıvı ve Gaz Yanıcı Maddeler\n2.2. Yangın Sınıfları ve Yanıcı Madde Özellıklerı – 2.2.5. Yangın Sınıflarına Göre Müdahale Yöntemleri – 2.2.5.2. Köpük / 2.2.5.3. Karbondioksit\n2.2. Yangın Sınıfları ve Yanıcı Madde Özellıklerı – 2.2.5. Yangın Sınıflarına Göre Müdahale Yöntemleri – 2.2.5.4. Kuru Kimyevi Tozlar / 2.2.5.5. Halojenlendirilmiş Hidrokarbonlar\n2.2. Yangın Sınıfları ve Yanıcı Madde Özellıklerı – 2.2.5. Yangın Sınıflarına Göre Müdahale Yöntemleri – 2.2.5.6. Islak Kimyasallar / 2.2.6. Söndürme Prensipleri\n2.2. Yangın Sınıfları ve Yanıcı Madde Özellıklerı – 2.2.7. Yangın Sınıfına Göre Yangına Müdahale Yöntemleri / 2.3. Isı ve Isı Transferı – 2.3.1. Isı Nedir?\n2.3. Isı ve Isı Transferı – 2.3.2. Sıcaklık Nedir? / 2.3.3. Isı ve Sıcaklık Arasındaki Fark\n2.3. Isı ve Isı Transferı – 2.3.4. Isı Transferi – 2.3.4.2. Taşınım / 2.3.4.3. Işıma\n2.3. Isı ve Isı Transferı – 2.3.5. Isı Transferinin Yangın Yayılımına Etkisi / 2.4. Yangın Ortamındakı Tehlıkeler – 2.4.1. Yangının Büyüme Hızı\n2.4. Yangın Ortamındakı Tehlıkeler – 2.4.2. Yüksek Sıcaklık Tehlikesi / 2.4.3. Zehirli Gazların Oluşturduğu Tehlikeler\n2.4. Yangın Ortamındakı Tehlıkeler – 2.4.4. Patlama Tehlikesi / 2.4.5. Çökme Tehlikesi\n2.4. Yangın Ortamındakı Tehlıkeler – 2.4.6. Elektrik Tehlikesi / 2.4.7. Kimyasal Tehlike\n2.5. Yangının Gelışım Sürecı ve Davranışı – 2.5.1. Yangının Gelişim Aşamaları / 2.5.2. Yangının Yayılma Yolları\n2.5. Yangının Gelışım Sürecı ve Davranışı – 2.5.3. Yangın Davranışını Etkileyen Unsurlar / 2.5.4. Kapalı Alan Yangın Davranışları\n2.5. Yangının Gelışım Sürecı ve Davranışı – 2.5.5. Yangın Gelişiminde Havalandırmanın Etkisi / 2.5.6. Duman ve Yangın Gazlarının Hareketleri\n2.6. Yangın Kaynaklı Rıskler – 2.6.1. Elektrik Kaynaklı Yangın Riskleri / 2.6.2. Lpg ve Doğal Gaz Kaynaklı Yangın Riskleri / 2.6.3. Yangın Güvenliği Açısından Alınabilecek Temel Önlemler",
-          "weights": "2,2,1,1,1,3,1,1,3,9,2,2,1,2,2,1,3,4,2,3,5,2,2,2"
+          "weights": "20,20,10,10,10,30,10,10,30,90,20,20,10,20,20,10,30,40,20,30,50,20,20,60"
         },
         {
           "theme": "Elektrik Güvenliği",
           "hours": "36",
           "D": "Yanma ve Yangın\nYanma ve Yangın\nYanma ve Yangın\nYanma ve Yangın\nYanma ve Yangın\nYanma ve Yangın\nYanma ve Yangın\nYanma ve Yangın\nYanma ve Yangın\nYanma ve Yangın\nYanma ve Yangın\nYanma ve Yangın",
           "E": "3.1. Temel Elektrık Kavramları – 3.1.1. Elektrik\n3.1. Temel Elektrık Kavramları – 3.1.2. Gerilim\n3.1. Temel Elektrık Kavramları – 3.1.3. Elektrik Akımı / 3.1.4. Direnç\n3.1. Temel Elektrık Kavramları – 3.1.5. Elektrik Çeşitleri\n3.1. Temel Elektrık Kavramları – 3.1.6. Elektrik Devresinin Temel Elemanları\n3.2. Elektrık Kaynaklı Tehlıkeler – 3.2.1. Ark Oluşumu / 3.2.2. Elektrik Çarpması\n3.2. Elektrık Kaynaklı Tehlıkeler – 3.2.3. Kısa Devre\n3.2. Elektrık Kaynaklı Tehlıkeler – 3.2.4. Aşırı Yüklenme\n3.2. Elektrık Kaynaklı Tehlıkeler – 3.2.5. Elektrik Yangınları / 3.3. Elektrık Güvenlık Ekıpmanları ve Koruma – 3.3.1. Elektrik Güvenlik Ekipmanları ve Koruma Yöntemleri\n3.3. Elektrık Güvenlık Ekıpmanları ve Koruma – 3.3.2. Sigorta ve Kaçak Akım Koruma Sistemleri\n3.3. Elektrık Güvenlık Ekıpmanları ve Koruma – 3.3.3. Topraklama Sistemi\n3.3. Elektrık Güvenlık Ekıpmanları ve Koruma – 3.3.4. Elektrik Panolarında Güvenlik Kuralları / 3.3.5. Enerji Kesme İşlemi",
-          "weights": "1,1,1,1,1,3,1,1,6,2,2,2"
+          "weights": "10,10,10,5,5,30,10,10,60,20,20,50"
         }
       ],
       "hash": "2afd7a3c28a64dcf562800e2a90682fbdcee65aacf1e2d2bdf5a3a2632a633cb",
@@ -117,42 +117,42 @@
           "hours": "24",
           "D": "İtfaiyecilikteiş sağlığıve güvenliği tedbirlerini uygulayabilme\nİtfaiyecilikteiş sağlığıve güvenliği tedbirlerini uygulayabilme\nİtfaiyecilikteiş sağlığıve güvenliği tedbirlerini uygulayabilme\nİtfaiyecilikteiş sağlığıve güvenliği tedbirlerini uygulayabilme\nİtfaiyecilikteiş sağlığıve güvenliği tedbirlerini uygulayabilme\nİtfaiyecilikteiş sağlığıve güvenliği tedbirlerini uygulayabilme\nİtfaiyecilikteiş sağlığıve güvenliği tedbirlerini uygulayabilme\nİtfaiyecilikteiş sağlığıve güvenliği tedbirlerini uygulayabilme\nİtfaiyecilikteiş sağlığıve güvenliği tedbirlerini uygulayabilme\nİtfaiyecilikteiş sağlığıve güvenliği tedbirlerini uygulayabilme\nİtfaiyecilikteiş sağlığıve güvenliği tedbirlerini uygulayabilme\nİtfaiyecilikteiş sağlığıve güvenliği tedbirlerini uygulayabilme",
           "E": "1.1. İş Sağlığı ve Güvenliği Kuralları – 1.1.1. İş Sağlığı ve Güvenliği Kavramları\n1.1. İş Sağlığı ve Güvenliği Kuralları – 1.1.2. İtfaiyecilikte Karşılaşılan Mesleki Riskler / 1.1.3. İş Kazalarına Karşı Alınabilecek Temel Önlemler\n1.1. İş Sağlığı ve Güvenliği Kuralları – 1.1.4. Olay Yeri Güvenlik Kuralları / 1.2. Kişisel Koruyucu Donanımlar – 1.2.1. Koruyucu Kıyafetler\n1.2. Kişisel Koruyucu Donanımlar – 1.2.2. İtfaiyeci Kaskı / 1.2.3. Kask Lambası\n1.2. Kişisel Koruyucu Donanımlar – 1.2.4. Isıya Dayanıklı Başlık / 1.2.5. Isıya Dayanıklı İtfaiyeci Eldiveni\n1.2. Kişisel Koruyucu Donanımlar – 1.2.6. İtfaiyeci Çizmesi / 1.2.7. Telsiz\n1.2. Kişisel Koruyucu Donanımlar – 1.2.8. Kişisel Alarmlı Güvenlik Ekipmanı\n1.2. Kişisel Koruyucu Donanımlar – 1.2.9. Solunum Sistemi Koruyucuları / 1.2.10. Koruyucu Donanımların Kullanım Amaçları\n1.3. Yüksekte ve Kapalı Alanda Çalışma – 1.3.1. Yüksekte Çalışma Riskleri / 1.3.2. Yüksekte Çalışmalarda Alınması Gereken Temel Güvenlik Önlemleri\n1.3. Yüksekte ve Kapalı Alanda Çalışma – 1.3.3. Kapalı Alanda Çalışma Riskleri / 1.3.4. Kapalı Alan Çalışmalarında Alınması Gereken Temel Güvenlik Önlemleri\n1.4. Meslek Hastalıkları ve Sağlık Riskleri – 1.4.1. İtfaiyecilerde Görülen Sağlık Sorunları / 1.4.2. Solunum Sistemi Riskleri\n1.4. Meslek Hastalıkları ve Sağlık Riskleri – 1.4.3. Kas ve İskelet Sistemi Riskleri / 1.4.4. Meslek Hastalıklarına Karşı Alınabilecek Temel Önlemler",
-          "weights": "3,2,9,1,1,2,2,10,3,10,1,1"
+          "weights": "30,20,90,10,10,20,20,100,30,100,10,80"
         },
         {
           "theme": "TeknikElAletleri",
           "hours": "24",
           "D": "Teknikel aletlerini kullanabilme\nTeknikel aletlerini kullanabilme\nTeknikel aletlerini kullanabilme\nTeknikel aletlerini kullanabilme\nTeknikel aletlerini kullanabilme\nTeknikel aletlerini kullanabilme\nTeknikel aletlerini kullanabilme\nTeknikel aletlerini kullanabilme\nTeknikel aletlerini kullanabilme\nTeknikel aletlerini kullanabilme\nTeknikel aletlerini kullanabilme\nTeknikel aletlerini kullanabilme",
           "E": "2.1. Kesme, Ayırma ve Şekillendirme Aletleri – 2.1.1. Temel El Aletleri / 2.1.2. Kesici El Aletleri\n2.1. Kesme, Ayırma ve Şekillendirme Aletleri – 2.1.3. Delici El Aletleri / 2.1.4. Ayırıcı ve Şekillendirici El Aletleri\n2.1. Kesme, Ayırma ve Şekillendirme Aletleri – 2.1.6. Güvenli Kesme ve Delme Teknikleri / 2.2. Sıkma, Sökme ve Bağlantı El Aletleri – 2.2.1. Anahtar Takımları\n2.2. Sıkma, Sökme ve Bağlantı El Aletleri – 2.2.2. Sıkma ve Sökme İşlemlerinde Kullanılan Aletler / 2.2.3. Bağlantı İşlemlerinde Kullanılan Temel Aletler\n2.3. Güç Motorlu Aletler – 2.3.1. Spiral Taşlama Makinesi / 2.3.2. Tilki Kuyruğu Testere\n2.3. Güç Motorlu Aletler – 2.3.3. Bataryalı Mini Kesici / 2.3.4. Taşınabilir Demir Kesme Makinesi\n2.3. Güç Motorlu Aletler – 2.3.5. Darbeli Matkap / 2.3.6. Beton Kırıcı\n2.3. Güç Motorlu Aletler – 2.3.7. Zincirli Testere / 2.3.4. Güç Motorlu Yardımcı El Aletlerinde Güvenli Kullanım\n2.4. Diğer Yardımcı Aletler – 2.4.1. Demir Kesme Makası / 2.4.2. Baltalar\n2.4. Diğer Yardımcı Aletler – 2.4.3. Zorla Açma Aletleri / 2.4.4. Cam Kesme Ekipmanı\n2.4. Diğer Yardımcı Aletler – 2.4.5. Yüzük Kesme Aparatı / 2.4.6. Hidrant Anahtarı\n2.4. Diğer Yardımcı Aletler – 2.4.7. Sızıntı Yama Setleri / 2.4.8. Kaçak Önleyici Ekipman",
-          "weights": "6,4,10,8,1,2,1,5,1,5,1,1"
+          "weights": "60,40,100,80,10,20,10,50,10,50,10,60"
         },
         {
           "theme": "YangınaMüdahaleEkipmanı",
           "hours": "36",
           "D": "Yangına müdahale ekipmanını kullanabilme\nYangına müdahale ekipmanını kullanabilme\nYangına müdahale ekipmanını kullanabilme\nYangına müdahale ekipmanını kullanabilme\nYangına müdahale ekipmanını kullanabilme\nYangına müdahale ekipmanını kullanabilme\nYangına müdahale ekipmanını kullanabilme\nYangına müdahale ekipmanını kullanabilme\nYangına müdahale ekipmanını kullanabilme\nYangına müdahale ekipmanını kullanabilme\nYangına müdahale ekipmanını kullanabilme\nYangına müdahale ekipmanını kullanabilme",
           "E": "3.1. Yangın Söndürme Ekipmanı – 3.1.1. Yangın Söndürme Sistemleri\n3.1. Yangın Söndürme Ekipmanı – 3.1.2. Yangına Müdahalede Kullanılan Temel Ekipman\n3.1. Yangın Söndürme Ekipmanı – 3.1.3. Yangına Müdahale Ekipmanının Kullanımı\n3.1. Yangın Söndürme Ekipmanı – 3.1.4. Ekipmanın Kontrolü ve Bakımı\n3.2. Su Aktarım Ekipmanı – 3.2.1. Su Temin Yöntemleri\n3.2. Su Aktarım Ekipmanı – 3.2.2. Su Aktarımında Kullanılan Ekipman / 3.3. Taşınabilir Söndürme Ekipmanı – 3.3.1. Taşınabilir Yangın Söndürücü Çeşitleri\n3.3. Taşınabilir Söndürme Ekipmanı – 3.3.2. Söndürücülerin Çalışma Prensipleri\n3.3. Taşınabilir Söndürme Ekipmanı – 3.3.4. Taşınabilir Yangın Söndürücülerin Kullanımı\n3.3. Taşınabilir Söndürme Ekipmanı – 3.3.5. Taşınabilir Yangın Söndürücülerin Kontrolü ve Bakımı\n3.4. Yangına Müdahale Destek Ekipmanı – 3.4.1. Aydınlatma Ekipmanı\n3.4. Yangına Müdahale Destek Ekipmanı – 3.4.2. Havalandırma Ekipmanı\n3.4. Yangına Müdahale Destek Ekipmanı – 3.4.3. Taşınabilir Güç Ekipmanı / 3.4.4. Destek Ekipmanının Güvenlik Kuralları",
-          "weights": "2,6,3,3,2,5,6,3,5,2,3,3"
+          "weights": "20,60,30,30,20,50,60,30,50,20,30,100"
         },
         {
           "theme": "KurtarmaEkipmanı",
           "hours": "36",
           "D": "Kurtarma Ekipmanını Kullanabilme\nKurtarma Ekipmanını Kullanabilme\nKurtarma Ekipmanını Kullanabilme\nKurtarma Ekipmanını Kullanabilme\nKurtarma Ekipmanını Kullanabilme",
           "E": "4.1. Arama ve Kurtarma Ekipmanı – 4.1.2. Arama Ekipmanı\n4.2. Kesme, Ayırma ve Kaldırma Ekipmanı – 4.2.1. Kesme Ekipmanı\n4.2. Kesme, Ayırma ve Kaldırma Ekipmanı – 4.2.2. Ayırma Ekipmanı\n4.2. Kesme, Ayırma ve Kaldırma Ekipmanı – 4.2.3. Kaldırma ve Destekleme Ekipmanı\n4.2. Kesme, Ayırma ve Kaldırma Ekipmanı – 4.2.4. Arama ve Kurtarma Ekipmanının Bakımı, Kontrolü ve Muhafazası",
-          "weights": "3,4,4,9,9"
+          "weights": "30,40,40,90,50"
         },
         {
           "theme": "İtfaiyeMüdahaleAraçları",
           "hours": "32",
           "D": "İtfaiye müdahale araçlarının kontrolünü yapabilme\nİtfaiye müdahale araçlarının kontrolünü yapabilme\nİtfaiye müdahale araçlarının kontrolünü yapabilme\nİtfaiye müdahale araçlarının kontrolünü yapabilme\nİtfaiye müdahale araçlarının kontrolünü yapabilme\nİtfaiye müdahale araçlarının kontrolünü yapabilme\nİtfaiye müdahale araçlarının kontrolünü yapabilme\nİtfaiye müdahale araçlarının kontrolünü yapabilme\nİtfaiye müdahale araçlarının kontrolünü yapabilme\nİtfaiye müdahale araçlarının kontrolünü yapabilme\nİtfaiye müdahale araçlarının kontrolünü yapabilme\nİtfaiye müdahale araçlarının kontrolünü yapabilme",
           "E": "5.1. İtfaiye Müdahale Araç Çeşitleri – 5.1.1. İtfaiye Müdahale ve Kurtarma Araç Çeşitleri\n5.1. İtfaiye Müdahale Araç Çeşitleri – 5.1.2. İtfaiye Müdahale ve Kurtarma Araçlarının Kullanım Amaçları\n5.1. İtfaiye Müdahale Araç Çeşitleri – 5.1.3. İtfaiye Müdahale Araçlarında Güvenlik Kuralları\n5.2. İtfaiye Müdahale Araç Sistemleri – 5.2.1. Araç Üstü Su Sistemleri\n5.2. İtfaiye Müdahale Araç Sistemleri – 5.2.2. Pompa Sistemleri\n5.2. İtfaiye Müdahale Araç Sistemleri – 5.2.3. Köpük Sistemleri\n5.2. İtfaiye Müdahale Araç Sistemleri – 5.2.4. Araç Üzerinde Ekipman Yerleşimi\n5.3. İtfaiye Müdahale Araçlarının Kontrolü – 5.3.1. Araç Kontrol Süreçleri\n5.3. İtfaiye Müdahale Araçlarının Kontrolü – 5.3.2. Araç Pompa Kontrolleri\n5.3. İtfaiye Müdahale Araçlarının Kontrolü – 5.3.3. Araç Üzerindeki Ekipman Kontrolleri\n5.3. İtfaiye Müdahale Araçlarının Kontrolü – 5.3.4. Araçlarda Kullanılan Sarf Malzemeleri\n5.3. İtfaiye Müdahale Araçlarının Kontrolü – 5.3.5. Araç Güvenlik Kontrolleri",
-          "weights": "3,1,3,1,1,1,3,2,1,1,3,3"
+          "weights": "30,10,30,10,5,5,30,20,10,15,15,50"
         },
         {
           "theme": "YangınAlgılamaveGüvenlikSistemleri",
           "hours": "28",
           "D": "Yangınalgılama vegüvenlik sistemlerini kullanabilme\nYangınalgılama vegüvenlik sistemlerini kullanabilme\nYangınalgılama vegüvenlik sistemlerini kullanabilme\nYangınalgılama vegüvenlik sistemlerini kullanabilme\nYangınalgılama vegüvenlik sistemlerini kullanabilme\nYangınalgılama vegüvenlik sistemlerini kullanabilme\nYangınalgılama vegüvenlik sistemlerini kullanabilme\nYangınalgılama vegüvenlik sistemlerini kullanabilme\nYangınalgılama vegüvenlik sistemlerini kullanabilme\nYangınalgılama vegüvenlik sistemlerini kullanabilme\nYangınalgılama vegüvenlik sistemlerini kullanabilme\nYangınalgılama vegüvenlik sistemlerini kullanabilme",
           "E": "6.1. Yangın Algılama ve Alarm Sistemleri – 6.1.2. Dedektör Çeşitleri\n6.1. Yangın Algılama ve Alarm Sistemleri – 6.1.3. Uyarı ve İhbar Sistemleri / 6.1.4. Yangın Algılama ve Alarm Sistemlerinin Çalışma Prensibi\n6.1. Yangın Algılama ve Alarm Sistemleri – 6.1.5. Yangın Algılama ve Alarm Sistemlerinde Temel Arıza Durumları\n6.2. Sabit Yangın Söndürme Sistemleri – 6.2.1. Yangın Dolabı / 6.2.2. Hidrant Sistemleri\n6.2. Sabit Yangın Söndürme Sistemleri – 6.2.3. Sprinkler Sistemleri\n6.2. Sabit Yangın Söndürme Sistemleri – 6.2.4. Sabit Köpüklü Söndürme Sistemleri / 6.2.5. Gazlı Söndürme Sistemleri\n6.2. Sabit Yangın Söndürme Sistemleri – 6.2.6. Yangın Pompaları ve Su Depoları / 6.2.7. Sabit Söndürme Sistemlerinin Çalışma Prensipleri\n6.3. Bina Yangın Güvenlik Sistemleri – 6.3.1. Acil Çıkış Sistemleri\n6.3. Bina Yangın Güvenlik Sistemleri – 6.3.2. Yangın Merdivenleri / 6.3.3. Acil Durum Aydınlatmaları\n6.3. Bina Yangın Güvenlik Sistemleri – 6.3.4. Acil Durum Yönlendirme Sistemleri\n6.3. Bina Yangın Güvenlik Sistemleri – 6.3.5. Yangın Güvenlik İşaretleri / 6.3.6. Duman Kontrol ve Tahliye Sistemleri\n6.3. Bina Yangın Güvenlik Sistemleri – 6.3.7. Basınçlandırma Sistemleri / 6.3.9. Yangın Güvenlik Sistem Arızalarında Güvenlik Önlemleri",
-          "weights": "6,9,7,5,3,3,4,2,3,2,2,2"
+          "weights": "60,90,70,50,30,30,40,20,30,20,20,10"
         }
       ],
       "hash": "4ece1406e4f56ad76e466faca33d369888935b3363de613a0e15a8e1111ae900",
@@ -408,7 +408,7 @@
           "hours": "18",
           "E": "4.2. Afet Öncesinde Yapılacak İşlemler – 4.3.1. Depremin Etkilerine Karşı Alınması Gereken Önlemler – 4.3.1.1. Mevcut Yapılar ve Yapıların Şekilleri\n4.2. Afet Öncesinde Yapılacak İşlemler – 4.3.1. Depremin Etkilerine Karşı Alınması Gereken Önlemler – 4.3.1.2. Depremle Birlikte Binalarda Gözlemlenebilecek Durumlar\n4.2. Afet Öncesinde Yapılacak İşlemler – 4.3.1. Depremin Etkilerine Karşı Alınması Gereken Önlemler – 4.3.1.3. Depreme Dayanıklı Yapılar",
           "D": "Afet öncesi deprem etkilerini açıklar.\nDeprem şiddeti ve büyüklüğü tanımlanarak arasındaki farklar açıklanır.\nDepremin etkilerine karşı alınması gereken önlemleri alır.",
-          "weights": "1,1,1"
+          "weights": "10,10,70"
         }
       ],
       "hash": "4865670702ace03f618426045e2b0bacb8f90766125b230a396f3a62163f5ab0",
@@ -430,14 +430,14 @@
           "hours": "15",
           "E": "1.1. Otomatik Söndürme Sistemleri ve Kullanım Alanları – 1.1.1. Otomatik Söndürme Sistemlerinin Kullanım Alanları\n1.1. Otomatik Söndürme Sistemleri ve Kullanım Alanları – 1.1.2. Otomatik Söndürme Sistemlerinin Kullanım Alanlarına Göre Seçimi",
           "D": "Otomatik söndürme sistemlerinin kullanım alanlarını açıklar.\nOtomatik söndürme sistemlerinin kullanım alanlarına göre doğru sistemin nasıl seçileceği açıklanır.",
-          "weights": "2,2"
+          "weights": "20,90"
         },
         {
           "theme": "Gazlı Otomatik Söndürme Sistemleri",
           "hours": "24",
           "E": "2.1. Gazlı Otomatik Söndürme Sistemi ve Çeşitleri – 2.1.1. Geçmişten Bugüne Söndürme Sistemlerinde Kullanılan Gazlar\n2.1. Gazlı Otomatik Söndürme Sistemi ve Çeşitleri – 2.1.2. Gazlı Otomatik Söndürme Sistemlerinin Avantaj ve Dezavantajları\n2.1. Gazlı Otomatik Söndürme Sistemi ve Çeşitleri – 2.1.3. Yangın Söndürme Gazları – 2.1.3.1. Kimyasal (Sentetik) Söndürme Gazları\n2.1. Gazlı Otomatik Söndürme Sistemi ve Çeşitleri – 2.1.3. Yangın Söndürme Gazları – 2.1.3.2. Asal (İnert) Söndürme Gazları\n2.2. Karbondioksit Gazlı Otomatik Söndürme Sistemleri – 2.2.1. Karbondioksit Gazlı Söndürme Sistemlerinin Tasarımı ve Çalışma Prensibi\n2.3. Fm-200 Gazlı Otomatik Söndürme Sistemleri – 2.3.1. FM-200 Gazının Genel Özellikleri\n2.3. Fm-200 Gazlı Otomatik Söndürme Sistemleri – 2.3.2. FM-200 Sistem Tasarımı ve Çalışma Prensibi\n2.7. Gazlı Otomatik Söndürme Sistemlerinin Kurulum ve Bakımı – 2.7.1. Sistemin Kurulumu – 2.7.1.2. Ekipman Seçimi ve Temini\n2.7. Gazlı Otomatik Söndürme Sistemlerinin Kurulum ve Bakımı – 2.7.1. Sistemin Kurulumu – 2.7.1.4. Test ve Devreye Alma\n2.7. Gazlı Otomatik Söndürme Sistemlerinin Kurulum ve Bakımı – 2.7.1. Sistemin Kurulumu – 2.7.1.5. Kullanıcı Eğitimi ve Belgelendirme\n2.7. Gazlı Otomatik Söndürme Sistemlerinin Kurulum ve Bakımı – 2.7.2. Planlama ve Projelendirme – 2.7.2.1. Mekanik Kontroller\n2.7. Gazlı Otomatik Söndürme Sistemlerinin Kurulum ve Bakımı – 2.7.2. Planlama ve Projelendirme – 2.7.2.2. Elektronik Kontroller\n2.7. Gazlı Otomatik Söndürme Sistemlerinin Kurulum ve Bakımı – 2.7.2. Planlama ve Projelendirme – 2.7.2.3. Sistemin Genel Testi\n2.7. Gazlı Otomatik Söndürme Sistemlerinin Kurulum ve Bakımı – 2.7.2. Planlama ve Projelendirme – 2.7.2.4. Dokümantasyon ve Raporlama\n2.7. Gazlı Otomatik Söndürme Sistemlerinin Kurulum ve Bakımı – 2.7.2. Sistemin Bakımı – 2.7.2.1. Mekanik Kontroller\n2.7. Gazlı Otomatik Söndürme Sistemlerinin Kurulum ve Bakımı – 2.7.2. Sistemin Bakımı – 2.7.2.2. Elektronik Kontroller\n2.7. Gazlı Otomatik Söndürme Sistemlerinin Kurulum ve Bakımı – 2.7.2. Sistemin Bakımı – 2.7.2.3. Sistemin Genel Testi\n2.7. Gazlı Otomatik Söndürme Sistemlerinin Kurulum ve Bakımı – 2.7.2. Sistemin Bakımı – 2.7.2.4. Dokümantasyon ve Raporlama",
           "D": "Gazlı otomatik söndürme sistemlerinin çeşitlerini açıklar.\nGazlı otomatik söndürme sistemlerinin çeşitlerini açıklar.\nGazlı otomatik söndürme sistemleri neden tercih edilmeli açıklanır.\nGazlı otomatik söndürme sistemlerinin avantaj ve dezavantajları açıklanır.\nKarbondioksitli otomatik yangın söndürme sistemlerini açıklar.\nKarbondioksitli otomatik yangın söndürme sistemleri neden tercih edilmeli açıklanır.\nKarbondioksitli otomatik yangın söndürme sistemleri nerelerde tercih edilmeli açıklanır.\nKarbondioksitli otomatik yangın söndürme sistemleri nerelerde tercih edilmeli açıklanır.\nFM-200 gazlı otomatik yangın söndürme sistemlerini açıklar.\nFM-200 gazlı otomatik yangın söndürme sistemleri neden tercih edilmeli açıklanır.\nFM-200 gazlı otomatik yangın söndürme sistemleri nerelerde tercih edilmeli açıklanır.\nNOVEC 1230 gazlı otomatik yangın söndürme sistemlerini açıklar.\nNOVEC 1230 gazlı otomatik yangın söndürme sistemleri neden tercih edilmeli açıklanır.\nNOVEC 1230 gazlı otomatik yangın söndürme sistemleri neden tercih edilmeli açıklanır.\nNOVEC 1230 gazlı otomatik yangın söndürme sistemleri nerelerde tercih edilmeli açıklanır.\nNitrojen gazlı otomatik yangın söndürme sistemlerini açıklar.\nNitrojen gazlı otomatik yangın söndürme sistemleri neden tercih edilmeli açıklanır.\nNitrojen gazlı otomatik yangın söndürme sistemleri nerelerde tercih edilmeli",
-          "weights": "1,2,2,3,1,1,2,1,1,1,1,1,1,1,1,1,1,1"
+          "weights": "10,20,15,15,10,10,20,10,10,5,5,5,5,8,8,8,8,8"
         },
         {
           "theme": "Sulu Otomatik Söndürme Sistemleri",
@@ -450,7 +450,7 @@
           "hours": "21",
           "E": "4.1. Köpüklü Otomatik Söndürme Sistemi ve Çeşitleri – 4.1.1. Atmosferik Köpük Tankları\n4.1. Köpüklü Otomatik Söndürme Sistemi ve Çeşitleri – 4.1.2. Bladder (Diyaframlı) Köpük Tankları\n4.1. Köpüklü Otomatik Söndürme Sistemi ve Çeşitleri – 4.1.3. Köpük Oranlayıcılar\n4.1. Köpüklü Otomatik Söndürme Sistemi ve Çeşitleri – 4.1.4. Köpük Pompaları\n4.1. Köpüklü Otomatik Söndürme Sistemi ve Çeşitleri – 4.1.5. Söndürme Kontrol Paneli\n4.5. Köpük Sprinkler Sistemleri – 4.5.1. Sistem Tasarımı ve Çalışma Prensibi\n4.6. Köpüklü Otomatik Söndürme Sistemlerinin Kurulum ve Bakımı – 4.6.1. Sistemin Kurulumu – 4.6.1.1. Risk Analizi ve Planlama\n4.6. Köpüklü Otomatik Söndürme Sistemlerinin Kurulum ve Bakımı – 4.6.1. Sistemin Kurulumu – 4.6.1.2. Tasarım ve Bileşen Seçimi\n4.6. Köpüklü Otomatik Söndürme Sistemlerinin Kurulum ve Bakımı – 4.6.1. Sistemin Kurulumu – 4.6.1.3. Montaj ve Ekipman Kurulumu\n4.6. Köpüklü Otomatik Söndürme Sistemlerinin Kurulum ve Bakımı – 4.6.2. Sistemin Bakımı",
           "D": "Köpüklü otomatik söndürme sistemlerinin çeşitlerini açıklar.\nKöpüklü otomatik söndürme sistemleri neden tercih edilmeli açıklanır.\nKöpük jeneratörleri otomatik yangın söndürme sistemlerini açıklar.\nKöpük jeneratörleri otomatik yangın söndürme sistemleri nerelerde tercih edilmeli açıklanır.\nKöpük jeneratörleri otomatik yangın söndürme sistemleri neden tercih edilmeli açıklanır.\nKöpük monitörleri otomatik yangın söndürme sistemlerini açıklar.\nKöpük monitörleri yangın söndürme sistemleri neden tercih edilmeli açıklanır.\nKöpük sprinkler yangın söndürme sistemlerini açıklar.\nKöpük sprinkler yangın söndürme sistemleri nerelerde tercih edilmeli açıklanır.\nKöpüklü otomatik söndürme sistemleri kurulum esaslarını açıklanır.",
-          "weights": "2,1,1,1,3,1,1,1,1,1"
+          "weights": "5,5,10,10,10,10,3,3,3,50"
         },
         {
           "theme": "Tozlu Otomatik Söndürme Sistemleri",
@@ -463,7 +463,7 @@
           "hours": "12",
           "E": "6.3. Davlumbaz Otomatik Söndürme Sisteminin Bakım ve Onarımı – 6.3.1. Davlumbaz Otomatik Söndürme Sisteminin Kurulum Esasları\n6.3. Davlumbaz Otomatik Söndürme Sisteminin Bakım ve Onarımı – 6.3.2. Davlumbaz Otomatik Söndürme Sistemine Yapılacak Bakımın Önemi\n6.3. Davlumbaz Otomatik Söndürme Sisteminin Bakım ve Onarımı – 6.3.3. Davlumbaz Otomatik Söndürme Sisteminin Bakım Esasları",
           "D": "Davlumbaz otomatik söndürme sistemleri çeşitlerini açıklar.\nDavlumbaz otomatik söndürme sistemlerinin çalışma prensipleri ve özelliklerini açıklar.\nDavlumbaz otomatik söndürme sistemlerinin bakım ve onarım işlemlerini açıklar.",
-          "weights": "2,1,1"
+          "weights": "5,5,50"
         }
       ],
       "hash": "25d22c29a1b13d70afff39909a6391a2ee11054f5902d3feeb0b0ac321ed075c",
@@ -503,7 +503,7 @@
           "hours": "24",
           "E": "4.1. Uçak İniş Takımları – 4.2.1. Pist Köpüklemedeki Operasyonel Problemler\n4.1. Uçak İniş Takımları – 4.2.2. Pist Köpükleme Teknikleri",
           "D": "İniş takımları açılmayan uçağa müdahale için pist köpükleme hazırlıkları yapar.\nİniş takımları açılmayan uçağa müdahale için hava şartlarını değerlendirip pisti köpükler.",
-          "weights": "1,1"
+          "weights": "10,20"
         },
         {
           "theme": "Hareket Kabiliyetini Kaybeden Uçaklara Müdahale Etme",

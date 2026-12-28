@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 4,
+  "version": 5,
   "area": "Ayakkabı ve Saraciye Teknolojisi",
   "courses": [
     {
@@ -17,7 +17,7 @@
           "skills": "SDB3.1, SDB3.3",
           "values": "D3.2, D17.2",
           "literacy": "OB1, OB4",
-          "weights": "3,5,4,5,5"
+          "weights": "30,50,40,50,60"
         },
         {
           "theme": "Geometrik Çizimler",
@@ -28,7 +28,7 @@
           "skills": "SDB3.3",
           "values": "D3.1",
           "literacy": "OB4",
-          "weights": "13,13"
+          "weights": "130,200"
         },
         {
           "theme": "Görünüş Çıkarma ve Kesit Görünüşler",
@@ -39,7 +39,7 @@
           "skills": "SDB3.3",
           "values": "D3.1",
           "literacy": "OB4",
-          "weights": "1,2,26,30,1,13,13"
+          "weights": "10,20,200,200,10,130,200"
         },
         {
           "theme": "Ölçülendirme, Yüzey İşlemleri ve Tolerans",
@@ -84,7 +84,7 @@
           "steps": "Ayakkabı veya saraciyenin tarihsel gelişimi ile ilgili tarih şeridi hazırlamak Ayakkabı çeşitleri ile ilgili dijital sunum hazırlamak Saraciye ürün çeşitleri ile ilgili dijital sunum hazırlamak",
           "values": "D17.2",
           "literacy": "OB2",
-          "weights": "9,3,5,1,1"
+          "weights": "90,30,50,10,10"
         },
         {
           "theme": "Ayakkabı ve Saraciye Ölçü Sistemleri",
@@ -94,7 +94,7 @@
           "steps": "Ayak üzerinden ölçü almak Aynı numara ayak ve kalıbın ölçülerini karşılaştırmak Saraciye ürünü üzerinden ölçü almak",
           "skills": "SDB2.2",
           "values": "D18.1",
-          "weights": "1,5,1,8,1,4,2,2"
+          "weights": "10,50,10,80,10,40,20,10"
         },
         {
           "theme": "Temel Kesim",
@@ -103,7 +103,7 @@
           "E": "3.1. Ayakkabı ve Saraciye Üretiminde Kullanılan Yüzlük ve Astarlık Malzemelerin Analizi – 3.1.1. Doğal Deri\n3.1. Ayakkabı ve Saraciye Üretiminde Kullanılan Yüzlük ve Astarlık Malzemelerin Analizi – 3.1.2. Suni Deri\n3.1. Ayakkabı ve Saraciye Üretiminde Kullanılan Yüzlük ve Astarlık Malzemelerin Analizi – 3.1.3. Tekstil\n3.2. Elde Kesim – 3.2.1. Elde Kesim Yönteminde Kullanılan Araç Gereç\n3.2. Elde Kesim – 3.2.2. Kesim Bıçaklarının Bilenmesi\n3.2. Elde Kesim – 3.2.3. Elde Kesim Alıştırmaları / 3.2.4. Elde Kesim İşlemleri\n3.3. Pres Makinesinde Kesim – 3.3.1. Pres Kesim Makinelerinin Avantajları\n3.3. Pres Makinesinde Kesim – 3.3.2. Pres Makinesinde Kesim Yapma\n3.4. Şerit Makinesinde Kesim – 3.4.1. Şerit Kesim Makinesinin Çalışma Prensibi\n3.4. Şerit Makinesinde Kesim – 3.4.2. Şerit Kesim Makinesinin Ayakkabı ve Saraciyede Kullanım Alanları\n3.4. Şerit Makinesinde Kesim – 3.4.3. Şerit Makinesinde Kesim Yapılırken Dikkat Edilecek Hususlar\n3.4. Şerit Makinesinde Kesim – 3.4.4. Bıçak ve Pul Ayarları / 3.4.5. Şerit Makinesinde Kesim Uygulaması",
           "steps": "Ayakkabı ve saraciye üretiminde kullanılan malzemeleri tanıma kartına işlemek En az fireyle elde kesim yapmak Şerit makinesinde şerit kesim yapmak",
           "values": "D17.2, D18.2",
-          "weights": "8,4,5,1,1,5,2,7,1,1,1,1"
+          "weights": "80,40,50,10,10,50,20,70,10,3,3,3"
         },
         {
           "theme": "Tezgâh İşlemleri",
@@ -113,7 +113,7 @@
           "steps": "Tezgâh işlemlerinde kullanılan araç gereci hazırlamak Yarma makinesinde istenen kalınlıkta yarma işlemi yapmak Deri tıraş işlemleri yapmak Tezgâh işlemlerinde kullanılan yapıştırıcıları seçmek Kenar temizleme işlemlerini yapmak",
           "values": "D18.2",
           "literacy": "OB4",
-          "weights": "1,4,1,6,1,1,1,2,2"
+          "weights": "10,40,10,60,10,5,5,20,10"
         },
         {
           "theme": "Temel Dikiş Makineleri",
@@ -123,7 +123,7 @@
           "steps": "Dikiş makinesine iplik ve masura takmak Dikiş makinesinde dikiş yapmak Dikiş makinesi için periyodik bakım kartı hazırlamak",
           "skills": "SDB2.2",
           "values": "D17.2",
-          "weights": "1,4,6,6"
+          "weights": "10,40,60,10"
         },
         {
           "theme": "Terlik Modeli",
@@ -134,7 +134,7 @@
           "skills": "SDB2.2",
           "values": "D17.2, D18.2",
           "literacy": "OB2",
-          "weights": "9,4,6,2,3,1,4,4,2,6,6,6"
+          "weights": "90,40,60,20,30,10,40,40,20,60,5,5"
         },
         {
           "theme": "Heybe Çanta",
@@ -143,7 +143,7 @@
           "E": "7.1. Heybe Çanta Kalıpları – 7.1.1. Heybe Çantanın Yüz ve Astar Kalıpları\n7.2. Heybe Çanta Üretimi – 7.2.1. Heybe Çantanın Dikime Hazırlanması\n7.2. Heybe Çanta Üretimi – 7.2.2. Heybe Çantayı Birleştirme\n7.2. Heybe Çanta Üretimi – 7.2.3. Ürüne Finisaj İşlemi Uygulama",
           "steps": "Heybe çanta kalıplarını hazırlamak Heybe çanta modelini dikmek Heybe çanta montajı yapmak",
           "values": "D17.2, D18.2",
-          "weights": "10,10,2,2"
+          "weights": "100,10,10,10"
         }
       ],
       "hash": "1c1101c3ffff3fa1e499fa4ef133b3ab25416fd5a5b6e09b7f00c675e84ec4b9",

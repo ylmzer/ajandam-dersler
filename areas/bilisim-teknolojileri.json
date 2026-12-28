@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 4,
+  "version": 5,
   "area": "Bilişim Teknolojileri",
   "courses": [
     {
@@ -161,7 +161,7 @@
           "steps": "Kullanıcı tercihlerini (tema, dil, ad) tutan iç içe geçmiş bir Profil Sözlüğü (dict) kurgulamak. Profil verilerini program kapandığında kaybolmaması için JSON dosyasına yazma ve okumak. YZ yardımıyla karmaşık veri setlerini JSON formatına dönüştürme ve .gitignore yapılandırmak.",
           "values": "D3.2, D16.3",
           "literacy": "OB7, OB2",
-          "weights": "1,1,7,4,1,1"
+          "weights": "10,35,35,40,10,60"
         },
         {
           "theme": "Dayanıklılık, Etik ve Sunum",
@@ -193,77 +193,77 @@
           "hours": "10",
           "E": "1.1. Ağ Sistemi Tasarımı – 1.1.1. Ağ İletişimi – 1.1.1.1. Veri İletiminde Seri İletişim\n1.1. Ağ Sistemi Tasarımı – 1.1.1. Ağ İletişimi – 1.1.1.2. Veri İletiminde Paralel İletişim\n1.1. Ağ Sistemi Tasarımı – 1.1.2. Ağ Çeşitleri – 1.1.2.2. WAN [Wide Area Network (Geniş Alan Ağı)]",
           "D": "Ağlara Giriş\nAğlara Giriş\nAğlara Giriş",
-          "weights": "2,3,3"
+          "weights": "15,15,10"
         },
         {
           "theme": "Yerel Ağ Sistemleri",
           "hours": "20",
           "E": "2.1. Ağ Kablosu Hazırlama – 2.1.1. Bakır Kablo Kullanılarak Ağ Kablosu Hazırlama – 2.1.1.1. Koaksiyel (Eş Eksenli) Kablo\n2.1. Ağ Kablosu Hazırlama – 2.1.1. Bakır Kablo Kullanılarak Ağ Kablosu Hazırlama – 2.1.1.2. Çift Bükümlü [TP (Twisted Pair)] Kablo\n2.1. Ağ Kablosu Hazırlama – 2.1.1. Bakır Kablo Kullanılarak Ağ Kablosu Hazırlama – 2.1.1.3. Ağ Kablosu İçin Gerekli Aletler\n2.1. Ağ Kablosu Hazırlama – 2.1.2. Kablo Test Cihazının Kullanılması\n2.1. Ağ Kablosu Hazırlama – 2.2.1. LAN Ağında Kullanılan Ağ Cihazları\n2.1. Ağ Kablosu Hazırlama – 2.2.2. LAN Cihazlarının Ağdaki Görevleri\n2.1. Ağ Kablosu Hazırlama – 2.2.3. Dağıtıcılar (Hub)\n2.1. Ağ Kablosu Hazırlama – 2.2.4. Anahtarlar (Switch)\n2.1. Ağ Kablosu Hazırlama – 2.2.5. Yönlendiriciler (Router)\n2.1. Ağ Kablosu Hazırlama – 2.2.6. Kablosuz Erişim Noktaları (Access Point)\n2.1. Ağ Kablosu Hazırlama – 2.2.7. Modem\n2.1. Ağ Kablosu Hazırlama – 2.2.8. Ağ Çeşidine Göre Ağ Cihazı Seçme",
           "D": "Yerel Ağ Sistemleri\nYerel Ağ Sistemleri\nYerel Ağ Sistemleri\nYerel Ağ Sistemleri\nYerel Ağ Sistemleri\nYerel Ağ Sistemleri\nYerel Ağ Sistemleri\nYerel Ağ Sistemleri\nYerel Ağ Sistemleri\nYerel Ağ Sistemleri\nYerel Ağ Sistemleri\nYerel Ağ Sistemleri",
-          "weights": "2,2,2,2,2,2,1,2,1,1,1,1"
+          "weights": "10,10,20,20,20,5,5,20,10,10,10,20"
         },
         {
           "theme": "Ağ Hizmetleri",
           "hours": "20",
           "E": "3.1. Ağ Hizmetlerinde İletim (taşıma) Katmanı ve Port Kullanımı – 3.1.1. İstemci / Sunucu İlişkisi\n3.1. Ağ Hizmetlerinde İletim (taşıma) Katmanı ve Port Kullanımı – 3.1.2. TCP Protokolü\n3.1. Ağ Hizmetlerinde İletim (taşıma) Katmanı ve Port Kullanımı – 3.1.3. UDP Protokolü\n3.1. Ağ Hizmetlerinde İletim (taşıma) Katmanı ve Port Kullanımı – 3.1.4. Taşıma Katmanında Kullanılan Port Numaraları\n3.1. Ağ Hizmetlerinde İletim (taşıma) Katmanı ve Port Kullanımı – 3.1.6. Komut İstemci Kullanarak Port İzleme\n3.1. Ağ Hizmetlerinde İletim (taşıma) Katmanı ve Port Kullanımı – 3.3.2. İletim Denetimi Protokolü / Internet Protokolü (TCP/IP) Modeli – 3.3.2.1. TCP/IP Katmanları ve Görevleri\n3.1. Ağ Hizmetlerinde İletim (taşıma) Katmanı ve Port Kullanımı – 3.3.3. Doğru Ağ Protokolünü Seçme ve Kullanma – 3.3.3.1. Katmanlara Göre Kullanılabilecek Ağ Protokolleri",
           "D": "Ağ Hizmetleri\nAğ Hizmetleri\nAğ Hizmetleri\nAğ Hizmetleri\nAğ Hizmetleri\nAğ Hizmetleri\nAğ Hizmetleri",
-          "weights": "2,1,1,1,16,1,1"
+          "weights": "5,5,10,10,160,10,10"
         },
         {
           "theme": "Ağ Adresleme",
           "hours": "30",
           "E": "4.1. Kullanıcı Sayısına Göre Tcp/ıp Adres Sınıfları – 4.1.1. IPv4 Adres Yapısı – 4.1.1.1. IPv4 Adres Sınıfları\n4.1. Kullanıcı Sayısına Göre Tcp/ıp Adres Sınıfları – 4.1.1. IPv4 Adres Yapısı – 4.1.1.2. Sınıfsız IPv4 Adresi (CIDR/ Classless Inter Domain Routing)\n4.1. Kullanıcı Sayısına Göre Tcp/ıp Adres Sınıfları – 4.1.1. IPv4 Adres Yapısı – 4.1.1.3. Özel IP Adresleri (Private IP Address)\n4.1. Kullanıcı Sayısına Göre Tcp/ıp Adres Sınıfları – 4.1.4. Alt Ağ Maskesi\n4.2. Ağ Cihazlarına Tcp/ıp Adresi Girişi – 4.2.1. IP Adresi Atama Türleri – 4.2.1.1. Elle (Manuel) IP Adresi Atama\n4.2. Ağ Cihazlarına Tcp/ıp Adresi Girişi – 4.2.1. IP Adresi Atama Türleri – 4.2.1.2. Dinamik Bilgisayar Konfigürasyon Protokolü (DHCP)\n4.2. Ağ Cihazlarına Tcp/ıp Adresi Girişi – 4.2.2. DHCP ile IP Adresi Atama\n4.2. Ağ Cihazlarına Tcp/ıp Adresi Girişi – 4.2.3. Atanmış IP Bilgilerini Öğrenme\n4.2. Ağ Cihazlarına Tcp/ıp Adresi Girişi – 4.2.4. IP Adresi Atama Türü Seçme\n4.2. Ağ Cihazlarına Tcp/ıp Adresi Girişi – 4.2.5. Cihazlara Elle IP Adresi Atama",
           "D": "Ağ Adresleme\nAğ Adresleme\nAğ Adresleme\nAğ Adresleme\nAğ Adresleme\nAğ Adresleme\nAğ Adresleme\nAğ Adresleme\nAğ Adresleme\nAğ Adresleme",
-          "weights": "2,1,5,1,1,1,2,1,1,1"
+          "weights": "20,10,50,10,10,10,10,10,10,20"
         },
         {
           "theme": "Alt Ağlar",
           "hours": "50",
           "E": "5.1. Alt Ağ Maskesi Hesaplama İşlemleri – 5.1.1. Alt Ağ\n5.1. Alt Ağ Maskesi Hesaplama İşlemleri – 5.1.2. Alt Ağ Oluşturma\n5.1. Alt Ağ Maskesi Hesaplama İşlemleri – 5.1.3. Alt Ağ Maskesi Hesaplama\n5.1. Alt Ağ Maskesi Hesaplama İşlemleri – 5.1.4. Değişken Uzunluklu Alt Ağ Maskesi [VLSM (Variable Lenght Subnet Mask)]",
           "D": "Alt Ağlar\nAlt Ağlar\nAlt Ağlar\nAlt Ağlar",
-          "weights": "1,2,2,2"
+          "weights": "10,20,20,100"
         },
         {
           "theme": "Anahtarlar",
           "hours": "40",
           "E": "6.1. Anahtarların Fiziksel Kurulumu – 6.1.1. Anahtarlar – 6.1.1.1. Aktarım Yöntemleri\n6.1. Anahtarların Fiziksel Kurulumu – 6.1.2. Anahtarların Kablo Bağlantıları\n6.1. Anahtarların Fiziksel Kurulumu – 6.1.3. Ethernet Çerçeve Yapısı\n6.1. Anahtarların Fiziksel Kurulumu – 6.1.5. Anahtarların Kullanım Yerleri\n6.2. Komut Arayüzü Kullanarak Temel Anahtar Yapılandırması – 6.2.1. Anahtar İşletim Sistemi\n6.2. Komut Arayüzü Kullanarak Temel Anahtar Yapılandırması – 6.2.2. Anahtar Arayüz Yapılandırma\n6.2. Komut Arayüzü Kullanarak Temel Anahtar Yapılandırması – 6.2.3. Switch Virtual Interface (SVI) Yapılandırması\n6.2. Komut Arayüzü Kullanarak Temel Anahtar Yapılandırması – 6.2.4. Telnet, SSH ve Console Yapılandırma – 6.2.4.1. Console (Konsol) Yapılandırma\n6.2. Komut Arayüzü Kullanarak Temel Anahtar Yapılandırması – 6.2.4. Telnet, SSH ve Console Yapılandırma – 6.2.4.2. Telnet Yapılandırma\n6.2. Komut Arayüzü Kullanarak Temel Anahtar Yapılandırması – 6.2.4. Telnet, SSH ve Console Yapılandırma – 6.2.4.3. SSH Yapılandırma\n6.2. Komut Arayüzü Kullanarak Temel Anahtar Yapılandırması – 6.2.5. Port Hızı ve Duplexmodu Yapılandırma\n6.2. Komut Arayüzü Kullanarak Temel Anahtar Yapılandırması – 6.2.6. DHCP Yapılandırma\n6.2. Komut Arayüzü Kullanarak Temel Anahtar Yapılandırması – 6.2.7. Yapılandırmayı Kaydetme ve Geri Yükleme – 6.2.7.1. Yapılandırmanın Kaydedilmesi\n6.2. Komut Arayüzü Kullanarak Temel Anahtar Yapılandırması – 6.2.7. Yapılandırmayı Kaydetme ve Geri Yükleme – 6.2.7.2. Geri Yükleme",
           "D": "Anahtarlar\nAnahtarlar\nAnahtarlar\nAnahtarlar\nAnahtarlar\nAnahtarlar\nAnahtarlar\nAnahtarlar\nAnahtarlar\nAnahtarlar\nAnahtarlar\nAnahtarlar\nAnahtarlar\nAnahtarlar",
-          "weights": "1,1,4,4,5,7,1,1,2,2,1,2,1,1"
+          "weights": "10,10,40,40,50,70,10,10,10,20,10,20,10,10"
         },
         {
           "theme": "Sanal Yerel Alan Ağları (VLAN)",
           "hours": "50",
           "E": "7.1. Vlan Oluşturma – 7.1.1. VLAN (Virtual Local Area Network – Sanal Yerel Alan Ağı)\n7.1. Vlan Oluşturma – 7.1.2. VLAN Avantajları\n7.1. Vlan Oluşturma – 7.1.3. VLAN Türleri\n7.1. Vlan Oluşturma – 7.1.4. Anahtarlama Cihazı Arayüz (PORT) VLAN Durumları – 7.1.4.2. Trunk Modu\n7.1. Vlan Oluşturma – 7.1.8. Anahtar Cihazlarda Arayüz Dinamik Durum Güncellemesi\n7.1. Vlan Oluşturma – 7.1.9. Yönetim VLAN’ları ve VLAN Arayüzleri\n7.1. Vlan Oluşturma – 7.1.10. VTP [VLAN Trunking Protocol (Sanal Yerel Ağ Aktarım Protokolü)]\n7.1. Vlan Oluşturma – 7.1.11. VLAN Veri Tabanını Silme\n7.2. Vlan’lar Arası Yönlendirme – 7.2.1. Yönlendirme\n7.2. Vlan’lar Arası Yönlendirme – 7.2.2. Yönlendirici Cihazda Farklı Fiziksel Arayüzler ile VLAN Yönlendirme\n7.2. Vlan’lar Arası Yönlendirme – 7.2.3. Trunk ile VLAN’lar Arası Yönlendirme",
           "D": "Sanal Yerel Alan Ağları (VLAN)\nSanal Yerel Alan Ağları (VLAN)\nSanal Yerel Alan Ağları (VLAN)\nSanal Yerel Alan Ağları (VLAN)\nSanal Yerel Alan Ağları (VLAN)\nSanal Yerel Alan Ağları (VLAN)\nSanal Yerel Alan Ağları (VLAN)\nSanal Yerel Alan Ağları (VLAN)\nSanal Yerel Alan Ağları (VLAN)\nSanal Yerel Alan Ağları (VLAN)\nSanal Yerel Alan Ağları (VLAN)",
-          "weights": "2,1,4,9,1,2,1,1,1,3,3"
+          "weights": "5,5,40,90,10,20,10,10,15,15,10"
         },
         {
           "theme": "LAN Yedekliliği",
           "hours": "40",
           "E": "8.1. Yedeklilik Tasarımlarının Yapılması – 8.1.1. Yedekleme Gereksinimleri\n8.1. Yedeklilik Tasarımlarının Yapılması – 8.1.2. Yedekleme Tasarımları\n8.1. Yedeklilik Tasarımlarının Yapılması – 8.1.3. Yedekleme Zafiyetleri – 8.1.3.1. MAC Tutarsızlığı Zafiyeti\n8.2. Stp-spannıngtree Protocol (kapsama Ağacı Protokolü) – 8.2.3. Farklı VLAN’lar İçin Temel Köprü Anahtarı Belirleme\n8.2. Stp-spannıngtree Protocol (kapsama Ağacı Protokolü) – 8.2.4. STP Sürecinde Arayüz Durumları – 8.2.4.1. Engelleme Durumu\n8.2. Stp-spannıngtree Protocol (kapsama Ağacı Protokolü) – 8.2.4. STP Sürecinde Arayüz Durumları – 8.2.4.2. Dinleme Durumu\n8.2. Stp-spannıngtree Protocol (kapsama Ağacı Protokolü) – 8.2.4. STP Sürecinde Arayüz Durumları – 8.2.4.3. Öğrenme Durumu\n8.2. Stp-spannıngtree Protocol (kapsama Ağacı Protokolü) – 8.2.4. STP Sürecinde Arayüz Durumları – 8.2.4.4. İletim Durumu\n8.2. Stp-spannıngtree Protocol (kapsama Ağacı Protokolü) – 8.2.5. STP Çalışan Topolojilerde Anahtar Arayüz Rolleri\n8.2. Stp-spannıngtree Protocol (kapsama Ağacı Protokolü) – 8.2.6. Anahtarlar Arası Çoklu Bağlantı STP Hesaplaması – 8.2.6.1. Arayüz Maliyet Değerine Göre Yol Seçimi\n8.2. Stp-spannıngtree Protocol (kapsama Ağacı Protokolü) – 8.2.6. Anahtarlar Arası Çoklu Bağlantı STP Hesaplaması – 8.2.6.2. Arayüz Numara Değerlerine Göre Yol Seçimi\n8.2. Stp-spannıngtree Protocol (kapsama Ağacı Protokolü) – 8.2.7. STP Türleri\n8.2. Stp-spannıngtree Protocol (kapsama Ağacı Protokolü) – 8.2.8. STP Güvenliği\n8.3. Port Kümeleme – 8.3.1. Kümelenmiş Yeni Mantıksal Arayüzler Oluşturmak\n8.3. Port Kümeleme – 8.3.2. Kümeleme Yöntemleri",
           "D": "LAN Yedekliliği\nLAN Yedekliliği\nLAN Yedekliliği\nLAN Yedekliliği\nLAN Yedekliliği\nLAN Yedekliliği\nLAN Yedekliliği\nLAN Yedekliliği\nLAN Yedekliliği\nLAN Yedekliliği\nLAN Yedekliliği\nLAN Yedekliliği\nLAN Yedekliliği\nLAN Yedekliliği\nLAN Yedekliliği",
-          "weights": "2,1,16,2,2,2,2,3,2,1,1,1,3,3,3"
+          "weights": "5,5,160,20,8,8,8,8,20,10,5,5,30,5,5"
         },
         {
           "theme": "Üçüncü Katman Anahtarlar",
           "hours": "40",
           "E": "9.1. Üçüncü Katman Anahtarların – 9.1.2. Üçüncü Katman Anahtarlama ve Yönlendirici Cihazı Farkları\n9.1. Üçüncü Katman Anahtarların – 9.1.3. Üçüncü Katman Anahtarlama Cihazlarının Kullanım Amaçları\n9.1. Üçüncü Katman Anahtarların – 9.2.1. Statik Rota ile Yönlendirme\n9.1. Üçüncü Katman Anahtarların – 9.2.2. Dinamik Rota ile Yönlendirme",
           "D": "Üçüncü Katman Anahtarlar\nÜçüncü Katman Anahtarlar\nÜçüncü Katman Anahtarlar\nÜçüncü Katman Anahtarlar",
-          "weights": "1,7,2,2"
+          "weights": "10,70,20,40"
         },
         {
           "theme": "Anahtar Güvenliği",
           "hours": "30",
           "E": "10.1. Anahtar Port Güvenliği Yapılandırması (swıtchport Securıty) – 10.1.1. Anahtar Güvenliği Port Yapılandırması Parametreleri\n10.1. Anahtar Port Güvenliği Yapılandırması (swıtchport Securıty) – 10.1.2. Anahtar Güvenliği Yapılandırması İhlalleri\n10.1. Anahtar Port Güvenliği Yapılandırması (swıtchport Securıty) – 10.1.3. DHCP Araya Girme (DHCP Snooping)\n10.1. Anahtar Port Güvenliği Yapılandırması (swıtchport Securıty) – 10.1.4. Dinamik ARP (Address Resolution Protocol) Denetlemesi\n10.1. Anahtar Port Güvenliği Yapılandırması (swıtchport Securıty) – 10.1.6. VLAN Atlama (VLAN Hoppıng)\n10.1. Anahtar Port Güvenliği Yapılandırması (swıtchport Securıty) – 10.2.2. Debug IP ICMP Events\n10.1. Anahtar Port Güvenliği Yapılandırması (swıtchport Securıty) – 10.2.3. Debug SW-VLAN Packet",
           "D": "Anahtar Güvenliği\nAnahtar Güvenliği\nAnahtar Güvenliği\nAnahtar Güvenliği\nAnahtar Güvenliği\nAnahtar Güvenliği\nAnahtar Güvenliği",
-          "weights": "1,4,2,4,4,4,4"
+          "weights": "10,40,20,40,40,5,5"
         },
         {
           "theme": "Geniş Alan Ağ Sistemleri",
           "hours": "30",
           "E": "11.1. Geniş Alan Ağ Teknolojileri (wan) – 11.2.1. ADSL Modem\n11.1. Geniş Alan Ağ Teknolojileri (wan) – 11.2.2. Yönlendiriciler",
           "D": "Geniş Alan Ağ Sistemleri\nGeniş Alan Ağ Sistemleri",
-          "weights": "1,1"
+          "weights": "10,10"
         }
       ],
       "hash": "f6c822a62292b61d522b7a8611429115483742359b2dec38356fafe9e546bf14",
@@ -369,35 +369,35 @@
           "hours": "16",
           "E": "1.1. Simülasyon Programı – 1.1.1. Simülasyon Programının Kurulumu\n1.1. Simülasyon Programı – 1.1.2. Kullanıcı Arayüzü\n1.1. Simülasyon Programı – 1.1.3. Simülasyon Ortamına Cihaz Yerleşimi\n1.1. Simülasyon Programı – 1.1.4. Cihaz Konfigürasyonu\n1.1. Simülasyon Programı – 1.1.5. Simülasyon Modu\n1.1. Simülasyon Programı – 1.1.6. Packet Tracer Dosya Türleri",
           "D": "Simülasyon programının temel özelliklerini açıklar.\nSimülasyon ortamına ağ cihazları yerleştirilir.\nCihazların bağlantıları yaptırılır.\nLAN cihazları yapılandırılır.\nBağlantı testi yaptırılır.\nWAN cihazlarının bağlantıları yaptırılır.",
-          "weights": "2,1,1,2,1,1"
+          "weights": "20,10,10,10,10,90"
         },
         {
           "theme": "Kablosuz Ağlar",
           "hours": "40",
           "E": "2.1. Kablosuz Ağ Standartları ve Bileşenleri – 2.1.1. Kablosuz Ağ Teknolojileri\n2.1. Kablosuz Ağ Standartları ve Bileşenleri – 2.1.2. Kablosuz Ağ Standartları\n2.1. Kablosuz Ağ Standartları ve Bileşenleri – 2.1.3. Kablosuz Ağ Bileşenleri\n2.1. Kablosuz Ağ Standartları ve Bileşenleri – 2.1.4. Kablosuz Ağa Bağlantı\n2.1. Kablosuz Ağ Standartları ve Bileşenleri – 2.1.5. Kablosuz Ağ Kanal Seçimi\n2.3. Kablosuz Ağ Yapılandırması – 2.3.1. Kablosuz Ağ\n2.3. Kablosuz Ağ Yapılandırması – 2.3.2. Kablosuz Ağ Çeşitleri\n2.3. Kablosuz Ağ Yapılandırması – 2.3.3. Kablosuz Ağ Yapıları\n2.3. Kablosuz Ağ Yapılandırması – 2.3.4. WLAN Avantaj ve Dezavantajları\n2.3. Kablosuz Ağ Yapılandırması – 2.3.6. Kablosuz Ağ Tehditleri\n2.3. Kablosuz Ağ Yapılandırması – 2.3.7. Kablosuz Ağ Güvenliği\n2.3. Kablosuz Ağ Yapılandırması – 2.3.8. Kablosuz Ağ Testi / 2.3.9. Kablosuz Ağ Simülasyonu",
           "D": "Ağdaki cihaz uyumluluğuna göre ağ standardını seçer.\nKablosuz ağ teknolojileri açıklanır.\nKablosuz ağ standartları listelenir.\nKablosuz ağ standartlarının özellikleri açıklanır.\nKablosuz ağ bileşenlerinin özellikleri açıklanır.\nCihazın kablosuz ağa nasıl bağlandığı açıklanır.\nDoğru çalışan kişisel alan ağ yapılandırmasını yapar.\nKişisel alan ağları listelenir.\nKişisel alan ağları açıklanır.\nDoğru çalışan kablosuz LAN yapılandırmasını yapar.\nKablosuz ağ cihazlarının yapılandırılması işlemi açıklanır.\nKablosuz ağı kullanacak cihazlar yapılandırılır.",
-          "weights": "3,2,1,4,4,1,1,2,4,1,3,3"
+          "weights": "30,20,10,40,40,10,10,10,40,10,30,80"
         },
         {
           "theme": "Yönlendiriciler",
           "hours": "64",
           "E": "3.1. Yönlendiricilerin Yapısı ve Bağlantıları – 3.1.1. Yönlendirici Bileşenleri\n3.1. Yönlendiricilerin Yapısı ve Bağlantıları – 3.1.2. Yönlendirici Arayüz Bağlantıları\n3.2. Komut Arayüzü Kullanarak Kullanıcı Girişi – 3.2.1. Yardım Komutları\n3.3. Temel Yönlendirici Tanımlamaları – 3.3.1. Yönlendirici Cihaza İsim Verme\n3.3. Temel Yönlendirici Tanımlamaları – 3.3.2. Yönlendirici Şifreleme\n3.3. Temel Yönlendirici Tanımlamaları – 3.3.3. Seri Arayüz Yapılandırma / 3.3.4. Ethernet Arayüz Yapılandırma\n3.3. Temel Yönlendirici Tanımlamaları – 3.3.5. Yapılandırma Değişikliklerini Kaydetme\n3.4. Arayüz Yapılandırma – 3.4.1. Arayüz Tanımlama\n3.4. Arayüz Yapılandırma – 3.4.2. Arayüz Bağlantı Mesajları\n3.4. Arayüz Yapılandırma – 3.4.3. Yönlendirici Açılış Mesajları\n3.4. Arayüz Yapılandırma – 3.4.4. Yönlendirici Host Tablosu\n3.4. Arayüz Yapılandırma – 3.4.5. Kullanıcı Seviyeleri Oluşturma / 3.4.6. Yapılandırma Dosyalarını Uzak Sunucuya Yedekleme",
           "D": "Ağ üzerinde uygun yere yönlendiricinin fiziksel kurulumunu yapar.\nYönlendiricinin ethernet, seri ve konsol bağlantıları yaptırılır.\nTerminal programı kullanılarak yönlendiriciye uzaktan bağlantı yaptırılır.\nYönlendirici komut arayüzünü kullanarak kullanıcı girişini yapar.\nTerminal programı kullanılarak yönlendiriciye bağlanılır.\nKullanıcı modları arasında geçiş yaptırılır.\nYönlendirici komutlarını kullanarak temel yönlendirici tanımlamalarını yapar.\nYönlendirici modları arasında geçiş yaptırılır.\nYönlendirici adını değiştirme anlatılır.\nYönlendirici açılış şifresini oluşturma anlatılır.\nSeri arayüzleri yapılandırma anlatılır.\nEthernet arayüzleri yapılandırma anlatılır.",
-          "weights": "1,8,1,1,3,2,1,2,1,1,3,3"
+          "weights": "10,80,10,15,15,20,10,20,10,15,15,50"
         },
         {
           "theme": "Yönlendirme Temelleri ve Statik Yönlendirme",
           "hours": "40",
           "E": "4.1. Yönlendirme İşlemleri – 4.1.1. Yönlendirme Tabloları\n4.1. Yönlendirme İşlemleri – 4.1.2. Yönlendirme Komutları\n4.2. Yol Tanımlama Protokolleri – 4.2.1. Doğrudan Bağlı Rotalar\n4.2. Yol Tanımlama Protokolleri – 4.2.2. Statik Rotalar\n4.2. Yol Tanımlama Protokolleri – 4.2.3. Dinamik Olarak Güncellenmiş Rotalar\n4.2. Yol Tanımlama Protokolleri – 4.2.4. Varsayılan Rotalar\n4.3. Statik Yönlendirme İşlemleri – 4.3.1. Statik Yönlendirme Uygulaması\n4.3. Statik Yönlendirme İşlemleri – 4.3.2. Varsayılan Yönlendirme Uygulaması\n4.3. Statik Yönlendirme İşlemleri – 4.3.3. NAT (Ağ Adresi Dönüştürme) Protokolü\n4.3. Statik Yönlendirme İşlemleri – 4.3.4. Dinamik NAT Uygulaması\n4.3. Statik Yönlendirme İşlemleri – 4.3.5. Statik NAT Uygulaması",
           "D": "Yönergelere göre yönlendirme protokollerini kullanır.\nYönergelere göre yönlendirme protokollerini kullanır.\nYönlendirme tabloları açıklanır.\nYönlendirme komutları açıklanır.\nYönlendirme komutları açıklanır.\nVerilen talimatlara göre yol tanımlama protokollerini kullanır.\nStatik yönlendirme işlemi yaptırılır.\nAğ adreslemesine göre statik yönlendirme yapar.\nAğ adreslemesine göre statik yönlendirme yapar.\n“iproute” komutu kullanılarak statik yönlendirme yapılması açıklanır.\nNAT yönlendirme işlemi yaptırılır.",
-          "weights": "1,1,1,1,1,30,30,3,8,3,3"
+          "weights": "10,10,5,5,195,195,2,2,2,2,2"
         },
         {
           "theme": "Dinamik Yönlendirme İşlemleri",
           "hours": "96",
           "E": "5.1. Dinamik Yönlendirme – 5.1.1. Dinamik Yönlendirme Parametreleri\n5.1. Dinamik Yönlendirme – 5.1.2. Dinamik Yönlendirme Tablolarının Oluşumu / 5.1.3. Dinamik Yönlendirme Protokolü Grupları\n5.2. Yönlendirme Bilgisi Protokolü (rıp) – 5.2.1. RIP Özellikleri / 5.2.2. RIP Yapılandırması\n5.2. Yönlendirme Bilgisi Protokolü (rıp) – 5.2.3. RIP ve RIPv2’nin Farklılıkları / 5.2.4. Yönlendirici Arayüzlerinde RIP Paketlerinin Gönderiminin\n5.3. Ospf Yönlendirme Protokolü – 5.3.1. OSPF Özellikleri / 5.3.2. OSPF Aşamaları\n5.3. Ospf Yönlendirme Protokolü – 5.3.3. OSPF Yönlendirici Çeşitleri / 5.3.4. OSPF Yapılandırması\n5.3. Ospf Yönlendirme Protokolü – 5.3.5. OSPF Rota Maliyet Hesaplama / 5.3.6. Yayın Ağlarında OSPF\n5.3. Ospf Yönlendirme Protokolü – 5.3.7. OSPF ile Kimlik Doğrulama / 5.3.8. Farklı OSPF Alanları ve Varsayılan Rota Dağıtımı\n5.4. Eıgrp Yönlendirme Protokolü – 5.4.1. EIGRP Özellikleri / 5.4.2. EIGRP Paket Türleri\n5.4. Eıgrp Yönlendirme Protokolü – 5.4.3. EIGRP Yapılandırması / 5.5. Sınır Ağ Geçidi Protokolü (bgp) – 5.5.1. BGP Özellikleri\n5.5. Sınır Ağ Geçidi Protokolü (bgp) – 5.5.2. BGP Mesajları / 5.5.3. BGP Komşuluk Türleri\n5.5. Sınır Ağ Geçidi Protokolü (bgp) – 5.5.4. BGP Komşuluğu Aşamaları / 5.5.5. BGP Yapılandırması",
           "D": "İletişim kurallarına göre dinamik yönlendirme yapar.\nDinamik yönlendirmelerin amacı ve neler yapılabileceği açıklanır.\nDinamik yönlendirme hesaplamalarında kullanılabilecek parametreler açıklanır.\nDinamik yönlendirme tablolarının nasıl oluştuğu kavratılır.\nİletişim kurallarına, işleyiş ve davranışlarına göre farklı dinamik yönlendirme protokolleri tanıtılır.\nİç Ağ Geçidi (IGP) ve Dış Ağ Geçidi (EGP) yönlendirme protokolleri açıklanır.\nİstenen yönergelere uygun RIP yönlendirmesini yapılandırır.\nRIP yönlendirme protokolü ve özellikleri açıklanır.\nRIP yönlendirmesinin yapılandırılması uygulatılır.\nRIP ve RIPv2 farklılıkları açıklanır.\nYönlendirici arayüzlerinde RIP paketlerinin gönderiminin engellenmesi uygulatılır.\nİstenen yönergelere uygun OSPF yönlendirmesini yapılandırır.",
-          "weights": "1,3,7,11,11,8,17,8,1,12,1,1"
+          "weights": "10,30,70,110,40,40,170,80,10,120,10,70"
         },
         {
           "theme": "WAN Konsepti",
@@ -410,7 +410,7 @@
           "hours": "16",
           "E": "7.1. Güvenlik Duvarı\n7.2. Ids Yapılandırma\n7.3. Ips Yapılandırma",
           "D": "IDS cihazlarını açıklar.\nIDS cihazları açıklanır.\nIPS cihazları açıklanır.",
-          "weights": "1,1,1"
+          "weights": "10,40,40"
         }
       ],
       "hash": "4c1eca51f18a7f0c8db2fba0db8a5af358b7d7ee6d055862486fe467c0cc3fdc",
@@ -432,35 +432,35 @@
           "hours": "32",
           "E": "1.1. Görüntü İşleme Programı – 1.1.1. Program Kurulumu / 1.1.2. Program Arayüzü\n1.2. Temel Komutlar – 1.2.1. Temel Menü Komutları / 1.2.2. Araçlar / 1.2.3. Seçim Araçları (Selection Tools)\n1.2. Temel Komutlar – 1.2.4. Kesme ve Dilimleme Araçları / 1.2.5. Yazı (Type) Araçları\n1.2. Temel Komutlar – 1.2.6. Çizim ve Boyama Araçları (Drawing and Painting Tools) / 1.2.7. Rötuş Araçları / 1.2.8. Gezinme ve Ölçme Araçları (Navigation)\n1.4. Seçili Alan Oluşturmak ve Renk Ayarı Yapmak – 1.4.1. Seçili Alan Oluşturmak – 1.4.1.1. Seçim / 1.4.1. Seçili Alan Oluşturmak – 1.4.1.2. Seçili Alanı Değiştirmek / 1.4.2. Renk Ayarı – 1.4.2.1. Ton ve Kontrast\n1.4. Seçili Alan Oluşturmak ve Renk Ayarı Yapmak – 1.4.2. Renk Ayarı – 1.4.2.2. Ton ve Kontrast Ayarları / 1.5. Katmanlar (layers) – 1.5.1. Katman Oluşturmak, Silmek, Çoğaltmak – 1.5.1.1. Katman Oluşturmak\n1.5. Katmanlar (layers) – 1.5.1. Katman Oluşturmak, Silmek, Çoğaltmak – 1.5.1.2. Katman Çoğaltmak / 1.5.1. Katman Oluşturmak, Silmek, Çoğaltmak – 1.5.1.3. Katman Silmek / 1.5.2. Katmanların Sırasını Değiştirmek\n1.5. Katmanlar (layers) – 1.5.3. Katmanları Bağlamak / 1.5.4. Katman Hizalamak (Align) ve Dağıtmak (Distribute) / 1.5.5. Katmanları Birleştirmek\n1.5. Katmanlar (layers) – 1.5.6. Katman Grupları – 1.5.6.1. Katman Grupları Oluşturmak / 1.5.6.2. Katman Gruplarını Silmek\n1.5. Katmanlar (layers) – 1.5.7. Katman Maskelemek (Layer Mask) / 1.5.8. Katman Opaklığı ve Katman Harmanlama Modları / 1.5.9. Katman Stilleri – 1.5.9.1. Katman Stillerini Çoğaltmak\n1.6. Filtreler (fılters) – 1.6.1. Neural Filters / 1.6.2. Filter Gallery\n1.6. Filtreler (fılters) – 1.6.3. Adaptive Wide Angle / 1.6.4. Camera Raw Filter / 1.6.5. Lens Correction\n1.6. Filtreler (fılters) – 1.6.6. Liqufy / 1.6.7. Vanishing Point / 1.6.8. 3D Filters\n1.6. Filtreler (fılters) – 1.6.9. Blur / 1.6.10. Blur Gallery\n1.6. Filtreler (fılters) – 1.6.11. Distort / 1.6.12. Noice / 1.6.13. Pixelate\n1.6. Filtreler (fılters) – 1.6.14. Render / 1.6.15. Sharpen / 1.6.16. Stylize\n1.6. Filtreler (fılters) – 1.6.17. Video / 1.6.18. Other\n1.7. Biçimli Yazılar Tasarlamak – 1.7.1. Yazı Araçları Özellikleri – 1.7.1.1. Karakter Ayarları / 1.7.1.2. Paragraf Ayarları / 1.7.1.3. Transform ve Free Transform\n1.7. Biçimli Yazılar Tasarlamak – 1.7.2. Yazılara Efekt Vermek / 1.7.3. Yol Boyunca Metin Eklemek\n1.7. Biçimli Yazılar Tasarlamak – 1.7.4. Metni Yola Dönüştürmek / 1.7.5. Metni Şekle Dönüştürmek / 1.7.6. Metni Maskelemek\n1.7. Biçimli Yazılar Tasarlamak – 1.7.7. 3D Yazı Oluşturmak / 1.7.8. Metinlere Stil Uygulamak / 1.7.9. Metne Filtre Uygulamak\n1.9. Web Arayüzü ve Bölümleri Hazırlamak – 1.9.1. Web Arayüzü İçin Yeni Belge Oluşturmak / 1.9.2. Artboards (Çalışma Yüzeyleri) – 1.9.2.1. Artboard Oluşturmak\n1.9. Web Arayüzü ve Bölümleri Hazırlamak – 1.9.2. Artboards (Çalışma Yüzeyleri) – 1.9.2.2. Artboards Boyutlandırmak / 1.9.2.3. Artboard Çoğaltmak / 1.9.2.4. Artboards Silmek\n1.9. Web Arayüzü ve Bölümleri Hazırlamak – 1.9.3. Düğmeler – 1.9.3.1. Düğme Oluşturmak / 1.9. Web Arayüzü ve Bölümleri Hazırlamak – 1.9.4. Web Arayüzü Bölümleri / 1.10. Web Arayüzüne Dilim Eklemek – 1.10.1. Web Sayfası Olarak Kaydetmek",
           "D": "Görüntü işleme programlarının kurulumunu yapar.\nGörüntü işleme programlarının kurulumunu yapar.\nProgram kurulumu yaptırılır.\nProgram kurulumu yaptırılır.\nProgram arayüzü açıklanır.\nProgram arayüzü açıklanır.\nTemel komutları gruplandırır.\nTemel komutlar listelenir.\nTemel komutlar listelenir.\nProgram araçları açıklanır.\nProgram araçları açıklanır.\nKesme dilimleme araçları gösterilir.\nYazı araçları gösterilir.\nYazı araçları gösterilir.\nRötuş araçları gösterilir.\nRötuş araçları gösterilir.\nBoyama araçları gösterilir.\nBoyama araçları gösterilir.\nBoyut ve çözünürlük ayarlarını yapar.\nTemel terimler anlatılır.\nTemel terimler anlatılır.\nBoyutlandırmada dikkat edilecek hususları anlatılır.\nBoyutlandırmada dikkat edilecek hususları anlatılır.\nDosya boyut orantısı ayarlanır.",
-          "weights": "3,6,1,8,2,3,2,3,1,9,1,1,1,1,1,1,5,4,2,4,7,4,4,4"
+          "weights": "30,60,10,80,20,30,20,30,10,90,10,10,5,5,10,10,50,40,20,40,70,40,40,130"
         },
         {
           "theme": "Görsel Efekt Yazılımında Temel Düzenlemeler",
           "hours": "20",
           "E": "2.2. Çalışma Sahnesi Ayarları – 2.2.1. Görsel Efekt Programında Açılış Ayarları\n2.2. Çalışma Sahnesi Ayarları – 2.2.2. Çalışma Alanı\n2.2. Çalışma Sahnesi Ayarları – 2.2.3. Paneller\n2.2. Çalışma Sahnesi Ayarları – 2.2.4. Çalışma Alanını Kişiselleştirmek\n2.2. Çalışma Sahnesi Ayarları – 2.2.5. Klavye Kısayolları\n2.3. Materyal Eklemek – 2.3.1. Dosya Aktarmak (Import)\n2.3. Materyal Eklemek – 2.3.2. Paneldeki Dosyaları Düzenlemek\n2.3. Materyal Eklemek – 2.3.3. Kompozisyon Oluşturmak\n2.3. Materyal Eklemek – 2.3.4. Araç Çubuğu (Toolbar)\n2.5. Çıktı (render) – 2.5.1. Görsel Efekt Programıyla Render İşlemi\n2.5. Çıktı (render) – 2.5.2. Media Encoder Programıyla Render İşlemi",
           "D": "Gerekli programların kurulumunu yapar.\nProgram kurulumu yaptırılır.\nGörsel efekt yazılımında açılış ayarlarını yapar.\nÇalışma alanı ve paneller üzerinde kişiselleştirme ayarları yaptırılır.\nGörsel efekt yazılımına materyal ekler.\nMateryal ekleme seçeneklerini gösterilir.\nGörsel efekt yazılımına fotoğraf, video,ses dosyalarını (import) ekleme gerçekleştirilir.\nProject bölümünde dosyalama ve düzenin önemi vurgulanır(her tür dosya kendi katmanında yer almalıdır.)\nShape (şekil) eklendiğinde iç dolgu ve çizgi renklerinin/kalınlığının ayarlanması gösterilir.\nDönüştürme işlemlerini (transform) uygular.\nMateryallerin dönüştürme (transform) özellikleri gösterilir.",
-          "weights": "2,1,3,1,2,2,1,3,14,2,2"
+          "weights": "5,5,30,10,20,20,10,30,140,20,30"
         },
         {
           "theme": "Hareketli Görüntüler",
           "hours": "44",
           "E": "3.2. Kompozisyon Ayarları – 3.2.1. Kompozisyona Nesne Eklemek\n3.2. Kompozisyon Ayarları – 3.2.2. Kompozisyona Şekil Eklemek\n3.2. Kompozisyon Ayarları – 3.2.3. Kompozisyona Dışarıdan Dosya Eklemek\n3.2. Kompozisyon Ayarları – 3.2.4. Kompozisyonda Nesneyi Doğru Konumlandırmak / 3.2.5. Kompozisyonda Nesnelerin Görünüm Sırası\n3.2. Kompozisyon Ayarları – 3.2.6. Kompozisyondaki Nesnenin Transform İşlemleri\n3.2. Kompozisyon Ayarları – 3.2.7. Kompozisyonun Ön İzlemesi\n3.2. Kompozisyon Ayarları – 3.2.8. Kompozisyona Anahtar Kare Eklemek\n3.2. Kompozisyon Ayarları – 3.2.9. Kompozisyondan Anahtar Kareleri Silmek / 3.2.10. Kompozisyonda Anahtar Kareleri Taşımak\n3.2. Kompozisyon Ayarları – 3.2.11. Kompozisyonda Grafik Editör Kullanmak\n3.3. Katmanlar – 3.3.1. Kompozisyona Layer Menüsünden Katman Eklemek\n3.3. Katmanlar – 3.3.2. Layer Menüsünden Katman Özelliklerini Değiştirmek – 3.3.2.1. Karışım Modları (Blending Modes)\n3.3. Katmanlar – 3.3.3. Katman Stilleri (Layer Styles) / 3.3.4. Pre-composition Oluşturmak\n3.4. Zaman Cetveli (tımelıne) – 3.4.1. Zaman Cetvelinin İşlevleri – 3.4.1.1. Katman Süresini Uzatmak veya Kısaltmak\n3.4. Zaman Cetveli (tımelıne) – 3.4.1. Zaman Cetvelinin İşlevleri – 3.4.1.2. Katman Süresini Kesmek\n3.5. Yazı Oluşturma – 3.5.1. Kompozisyona Yazı Katmanı Eklemek\n3.5. Yazı Oluşturma – 3.5.2. Yazı Katmanı ve Özellikleri / 3.5.3. Text Açılır Menüsü\n3.5. Yazı Oluşturma – 3.5.4. Transform Açılır Menüsü\n3.5. Yazı Oluşturma – 3.5.5. Yazı Katmanının Composition Ekranında Hizalanması\n3.6. Şekil Oluşturmak – 3.6.1. Temel Şekil Araçlarıyla Şekil Oluşturmak\n3.6. Şekil Oluşturmak – 3.6.2. Kalem Aracıyla Özel Şekiller Oluşturmak / 3.6.3. Çizilen Şeklin Köşelerini Eğimli Yüzeyler Hâline Dönüştürmek\n3.6. Şekil Oluşturmak – 3.6.4. Çizilen Şekle Yeni Köşeler Eklemek ve Köşeleri Silmek\n3.6. Şekil Oluşturmak – 3.6.5. Şekil Katmanına Eklenebilen Düzenleyiciler\n3.6. Şekil Oluşturmak – 3.6.6. Kukla Aracı (Puppet Pin Tool)\n3.7. Hareket Takibi – 3.7.1. Parent (Ebeveyn) Özelliğiyle Hareket Takibi / 3.7.2. Null Object Özelliğiyle Katmanları Birbirine Bağlamak",
           "D": "Materyallerin kompozisyon zaman çizelgesi panelinde dönüştürme işlemlerini yapar.\nMateryallerin kompozisyon zaman çizelgesi panelinde dönüştürme işlemlerini yapar.\nZaman çizelgesine nesne ekleme (shape,resim video,ses), sıraya dizme,kompozisyona uygun konumlandırma,dönüştürme işlemleri yapması sağlanır.\nZaman çizelgesine nesne ekleme (shape,resim video,ses), sıraya dizme,kompozisyona uygun konumlandırma,dönüştürme işlemleri yapması sağlanır.\nAnahtar karelerle dönüştürme ve hareketin hız ve zaman ayarlarını yapar.\nAnahtar karelerle dönüştürme ve hareketin hız ve zaman ayarlarını yapar.\nAnahtar karelerin eklenmesi, timeline üzerinde taşıma silme kopyalama yapıştırma işlemlerinin özellikleri açıklanır.\nGrafik editörü kullanarak hareketin hız ve zaman ayarlarını yapma sağlanır.\nGrafik editörü kullanarak hareketin hız ve zaman ayarlarını yapma sağlanır.\nBirden fazla materyali kullanarak katman düzenlemesi yapabilir.\nBirden fazla materyali kullanarak katman düzenlemesi yapabilir.\nKatmanların özelliklerini açıklama sağlanır.\nMateryallerin katman(layer)panelini kullanarak ayarlama sağlanır.\nMateryallerin katman(layer)panelini kullanarak ayarlama sağlanır.\nKatmanların renk karışımlarını belirleyerek farklı görüntüler oluşturabilir.\nKatmanların renk karışımlarını belirleyerek farklı görüntüler oluşturabilir.\nMateryallerin etiketlerini(label) kompozisyon süresine göre uzatır, kısaltır.\nMateryallerin etiketlerini(label) kompozisyon süresine göre uzatır, kısaltır.\nEtiketlerin(label)süresini katman paneline göre uzatıp kısaltma açıklanır.\nKompozisyona uygun hazırlanan yazıları dönüştürme işlemleriyle uygular.\nKompozisyona uygun hazırlanan yazıları dönüştürme işlemleriyle uygular.\nYazı karakter ve biçimsel özelliklerinin kullanılma sağlanır.\nYazı karakter ve biçimsel özelliklerinin kullanılma sağlanır.\nHazır yazı animasyonlarını kullanma açıklanır.",
-          "weights": "2,2,2,2,2,1,2,2,1,6,5,11,11,3,1,1,1,15,3,2,1,15,3,3"
+          "weights": "10,10,20,20,20,10,20,20,10,60,50,110,15,15,10,10,75,75,30,20,10,150,30,90"
         },
         {
           "theme": "Maskeleme Teknikleri",
           "hours": "28",
           "E": "4.1. Maskeleme (mask) – 4.1.1. Shape Nesnesi Kullanarak Maskelemek\n4.1. Maskeleme (mask) – 4.1.2. Pen Aracını Kullanarak Maskelemek\n4.1. Maskeleme (mask) – 4.1.3. Track Matte Yöntemiyle Maskelemek",
           "D": "Farklı katmanlarda oluşturulan maskeleme alanları birleştirerek görüntüler oluşturur.\nMaskenin path özellikleri kullanılarak maskeyi animasyonlarda kullanma açıklanır.\nRenk ayrıştırmayla yapılmış görüntülerle yeni görüntüler oluşturma sağlanır.",
-          "weights": "9,5,5"
+          "weights": "90,50,200"
         },
         {
           "theme": "Görüntü Efekti Oluşturma",
           "hours": "20",
           "E": "5.1. Efektler – 5.1.1. Efektlerin Nesnelere Eklenmesi\n5.1. Efektler – 5.1.2. Effect Control Paneli\n5.1. Efektler – 5.1.3. Adjusment Layer ve Efekt Kontrolü\n5.1. Efektler – 5.1.4. Plugin Eklemek",
           "D": "Belirlenen efektlerin oluşturulan alana göre sıralama ve ayarlarını yapar.\nEfektlerde komut satırları kullanma açıklanır.\nKamera çeşitleri ve kameranın lens özelliklerinin ayarlanması açıklanır.\nÇalışmaya uygun ışık tipini belirleyerek hareketlendirir.",
-          "weights": "1,1,2,2"
+          "weights": "10,10,20,200"
         }
       ],
       "hash": "d4a70d7b9d57ba3f0a97764dbc8366d4c08bd625fe42a873e1c4f99c17c46b0c",
@@ -488,7 +488,7 @@
           "hours": "20",
           "E": "3.2. Değişkenler – 3.2.1. Değişken Yapısı\n3.2. Değişkenler – 3.2.2. Değişken Tanımlama ve Atama\n3.3. Veri Tipleri – 3.3.1. İlkel (Temel) Veri Tipleri\n3.3. Veri Tipleri – 3.3.2. Referans Veri Tipleri\n3.6. Operatörler – 3.6.1. Aritmetik Operatörler\n3.6. Operatörler – 3.6.2. Atama Operatörleri\n3.6. Operatörler – 3.6.3. Karşılaştırma Operatörleri\n3.6. Operatörler – 3.6.4. Mantıksal Operatörler\n3.7. Hata Ayıklama – 3.7.1. Logcat\n3.7. Hata Ayıklama – 3.7.2. Durak Noktası\n3.7. Hata Ayıklama – 3.7.3. Değişken İzleme (Watch)",
           "D": "Veri tipi isimlendirme kurallarına ve ihtiyaca uygun veri tipleri ve sabitleri kullanır.\nİhtiyaca uygun yapıda veri tipi tanımını gösterir.\nİhtiyaca uygun yapıda sabit tanımını gösterir.\nVeri tipine uygun veri atama işleminin yaptırır.\nKlavyeden veri tipine değer atama işlemini uygulatır.\nKod bloklarına açıklama satırları ekletir.\nİşlem önceliğini dikkate alarak operatörleri kullanır.\nTekli operatörleri kullanarak aritmetiksel işlemleri yaptırır.\nİkili aritmetiksel operatörleri kullanarak aritmetiksel işlemleri yaptırır.\nAritmetiksel operatörleri kullanarak aritmetiksel işlemleri yaptırır.\nMantıksal operatörleri kullanarak koşul ifadeleri oluşturulmasını sağlar.",
-          "weights": "2,2,10,5,2,2,1,3,3,1,1"
+          "weights": "10,10,100,50,20,20,10,30,30,10,30"
         },
         {
           "theme": "Kontrol İfadeleri",
@@ -501,14 +501,14 @@
           "hours": "40",
           "E": "5.1. Metot – 5.1.1. Metot Yapısı\n5.1. Metot – 5.1.2. Değer Döndürmeyen Metotlar\n5.1. Metot – 5.1.3. Değer Döndüren Metotlar\n5.1. Metot – 5.1.4. Parametre Alan Metotlar / 5.1.5. Metotlarda Aşırı Yükleme\n5.2. Sınıf ve Nesne Kavramları – 5.2.1. Sınıf (Class)\n5.2. Sınıf ve Nesne Kavramları – 5.2.2. Nesne (Object) Oluşturma\n5.2. Sınıf ve Nesne Kavramları – 5.2.3. Sınıf Yapısı\n5.2. Sınıf ve Nesne Kavramları – 5.2.4. Erişim Belirleyiciler (Erişim Düzeyleri) / 5.2.5. Kurucu veya Yapıcı Metotlar (Constructors)\n5.3. Kapsülleme (encapsulatıon) – 5.3.1. Kapsülleme Yapısı\n5.3. Kapsülleme (encapsulatıon) – 5.3.2. Getter ve Setter Metotları\n5.5. Çokbiçimlilik (polymorphısm) – 5.5.1. Çokbiçimlilik Yapısı\n5.6. Diziler – 5.6.1. Diziye Değer Atama / 5.6.2. ArrayList",
           "D": "Algoritma yapısına ve kod okunabilirliğine uygun sınıflar ile çalışır.\nİstenen özelliklere göre sınıf tanımlama işleminin yaptırır.\nBelirtilen sınıftan yeni bir nesne oluşturulmasını sağlatır.\nSınıflarda kapsülleme, kalıtım, çok biçimlilik işlemlerini yaptırır.\nTekrarlanan kodları engellemek için metotlar ile çalışır.\nTekrarlayan kodlar için metot yapısı oluşturulmasını sağlar.\nOluşturulan metotları proje içinde kullandırır.\nParametreleri doğru girerek hazır metotları kullanır.\nYapılacak işe uygun metinsel metotları kullandırır.\nYapılacak işe uygun tarih metotlarını kullandırır.\nİhtiyaca uygun dizileri tanımlar ve kullanır.\nYapılacak işe uygun dizileri tanımlattırır.",
-          "weights": "2,3,1,10,10,1,4,7,1,12,5,5"
+          "weights": "15,15,10,100,5,5,40,70,10,120,50,150"
         },
         {
           "theme": "Uygulama Tasarımı",
           "hours": "25",
           "E": "6.1. Proje Yapılandırma Ayarları – 6.1.1. AndroidManifest.xml Dosya Yapısı\n6.1. Proje Yapılandırma Ayarları – 6.1.2. MainActivity\n6.1. Proje Yapılandırma Ayarları – 6.1.3. res\n6.1. Proje Yapılandırma Ayarları – 6.1.4. Gradle Scripts\n6.3. Actıvıty Yapısı – 6.3.1. Activity Yaşam Döngüleri (Activity Life Cycle)\n6.3. Actıvıty Yapısı – 6.3.2. Çoklu Aktiviteler\n6.6. Mobil Uygulamada İzinler ve İzin Yapısı – 6.6.1. İzin Tanımlamaları Yapısı\n6.6. Mobil Uygulamada İzinler ve İzin Yapısı – 6.6.2. İzin Onayları Almak",
           "D": "Yapılandırma bilgilerinin doğruluğuna dikkat ederek proje oluşturur.\nUygulama projesi hazırlatır.\nÖnceden oluşturulmuş projeyi geliştirme ortamına ekletir.\nProjenin sanal makine üzerinde çalışmasını sağlatır.\nGörsel elemanlarını kullanarak projeye uygun arayüz tasarımını yaptırır.\nLayout elemanlarını kullanarak projeye uygun arayüz tasarımını yaptırır.\nArayüz elemanlarının yapacağı iş ile ilgili kodlarını yazdırır.\nÇoklu Aktiviteler kullanarak uygulama tasarımını yaptırır.",
-          "weights": "2,2,5,13,5,30,1,1"
+          "weights": "20,20,50,130,50,200,10,90"
         },
         {
           "theme": "Gelişmiş Uygulama Tasarlama",
@@ -521,7 +521,7 @@
           "hours": "15",
           "E": "1.1. Temel Bileşenler – 1.1.1. Java Software Development Kit (JDK) Kurulumu\n1.1. Temel Bileşenler – 1.1.2. Android Studio ve Software Development Kit (SDK)\n1.3. Tasarım Yapıları (actıvıty Templates) – 1.3.1. Activity\n1.3. Tasarım Yapıları (actıvıty Templates) – 1.3.2. Activity Çeşitleri\n1.3. Tasarım Yapıları (actıvıty Templates) – 1.3.3. Activity Yaşam Döngüsü\n1.3. Tasarım Yapıları (actıvıty Templates) – 1.3.4. Activity Yaşam Döngüsü Metotları\n1.4. Proje Oluşturma – 1.4.1. Projenin Emülatörde Çalıştırılması\n1.4. Proje Oluşturma – 1.4.2. Android Studio Tasarım Ekranı\n1.4. Proje Oluşturma – 1.4.3. Ön İzleme Görünümünü Değiştirmek",
           "D": "Sensörleri kullanarak uygulama geliştirme işlemini yapar.\nSensörleri kullanarak uygulama geliştirme işlemini yapar.\nUygulama güvenliği prosedürlerini uygulatır.\nUygulama için manifesto dosyasını oluşturulmasını gösterir.\nUygulamayı paketleyerek dağıtım için hazırlatır.\nSensörleri yazılım ile uyumlu olarak çalıştırır.\nMarket üzerinde geliştirici hesabı tanımlatır.\nUygulamayı markete yükletir.\nMarket üzerindeki uygulamayı güncelleştirmeyi gösterir.",
-          "weights": "3,13,13,1,1,3,1,1,1"
+          "weights": "30,130,5,5,10,30,10,10,40"
         }
       ],
       "hash": "0b0699fea47f8c8d4524146fec935cf33c021f7d15fccd0cc2306029f8950129",
@@ -1218,7 +1218,7 @@
           "hours": "30",
           "E": "1.3. Net Framework – 1.3.1. C# ve .NET Framework İlişkisi\n1.3. Net Framework – 1.3.2. NET Framework Çalışma Mantığı\n1.4. Kod Editörü Arayüz Ekranı – 1.4.1. Form Ekranı\n1.4. Kod Editörü Arayüz Ekranı – 1.4.2. Araç Kutusu (Toolbox)\n1.5. İSİM UZAYLARI (Namespace) – 1.6.1. Temel Veri Türleri\n1.5. İSİM UZAYLARI (Namespace) – 1.6.2. Değişken Tanımlama\n1.5. İSİM UZAYLARI (Namespace) – 1.6.3. Değişkene Değer Atama\n1.5. İSİM UZAYLARI (Namespace) – 1.6.4. Değişken İsimlendirme Kuralları\n1.5. İSİM UZAYLARI (Namespace) – 1.6.5. Değişken Veri Türü Dönüştürme (Convert) İşlemleri",
           "D": "Temel kodlama ve kullanıcı etkileşim işlemlerini yapar.\nOyun uygulamasında temel kodlama yaptırır.\nKarakter ve çevre düzenlemelerini yapar.\nSenaryo oluşturma adımlarını yaptırır.\nÜç boyutlu modelleme adımlarını uygulatır.\nOyun programına aktarma adımlarını uygulatır.\nAnimasyon işlemlerini yaptırır.\nSimülasyon işlemlerini yaptırır.\nOluşturulan oyunu testinden sonra yayınlar.",
-          "weights": "1,1,1,11,1,1,1,1,1"
+          "weights": "10,10,10,110,10,10,5,5,70"
         }
       ],
       "hash": "234dc8ae3c3628519acb994b8eef51f09a78bb77bd254ebdfb3bb1917ccc54c4",

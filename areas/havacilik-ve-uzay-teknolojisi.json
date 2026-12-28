@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 4,
+  "version": 5,
   "area": "Havacılık ve Uzay Teknolojisi",
   "courses": [
     {
@@ -25,7 +25,7 @@
           "E": "2.1. Avometre ile Akım Ölçme – 2.1.1. Elektrik Akımı\n2.1. Avometre ile Akım Ölçme – 2.1.2. Akım Şiddeti, Birimleri ve Dönüşümleri / 2.1.3. Elektrik Akımı Çeşitleri\n2.1. Avometre ile Akım Ölçme – 2.1.4. Avometrelerde Akım Kademesi\n2.1. Avometre ile Akım Ölçme – 2.1.5. Akım Ölçme / 2.2. Avometre ile Gerilim Ölçme – 2.2.1. Temel Kavramlar\n2.2. Avometre ile Gerilim Ölçme – 2.2.2. Gerilim Birimleri ve Dönüşümleri\n2.2. Avometre ile Gerilim Ölçme – 2.2.3. Avometrelerde Gerilim Ölçüm Kademesi / 2.2.4. Gerilim ve EMK Ölçme\n2.3. Avometre ile Direnç Ölçme – 2.3.1. Direnç\n2.3. Avometre ile Direnç Ölçme – 2.3.2. Direnç Birimleri ve Dönüşümleri / 2.3.3. Avometrelerde Direnç Ölçüm Kademesi\n2.3. Avometre ile Direnç Ölçme – 2.3.4. Direnç Ölçme\n2.4. Avometreyle Akım-gerilim-direnç Ölçme – 2.4.1. Avometre Çeşitleri / 2.5. Güç ve İş Ölçümlerini Yapma – 2.5.1. Elektriksel İş ve Enerji\n2.5. Güç ve İş Ölçümlerini Yapma – 2.5.2. Elektriksel Güç\n2.5. Güç ve İş Ölçümlerini Yapma – 2.5.3. İş, Güç ve Enerji Hesaplamaları / 2.5.4. İş ve Güç Ölçme",
           "steps": "Avometreyi devreye bağlayarak akım ölçmek Avometreyi devreye bağlayarak gerilim ölçmek Direnç değerlerini avometre ile ölçmek Avometre ile akım-gerilim-direnç ölçmek İş, güç ve enerji ile ilgili hesaplama ve ölçümleri yapmak",
           "values": "D3.3",
-          "weights": "1,5,1,3,1,2,2,2,2,5,2,2"
+          "weights": "10,50,10,30,10,20,10,10,20,50,20,80"
         },
         {
           "theme": "Dirençli Devrelerde Elektrik Kanunları",
@@ -35,7 +35,7 @@
           "steps": "Renk kodu ile bulunan direnci, avometreyle de ölçerek karşılaştırmak Bağladığı dirençlerin avometre ile toplamını ölçerek hesap yoluyla bulduğu değer ile karşılaştırmak Potansiyometre ve reostadaki direnç değişimini sağlayarak akım-gerilimdeki değişikliği tespit etmek Wheatstone köprüsüne bilinmeyen direnci bağlayarak ölçme işlemini yapmak Ohm kanunu deneyini yapmak ve deney ölçümleri ile ohm kanunu hesaplamalarını karşılaştırmak Ohm ve Kirchhoff’un akım ve gerilim kanunlarına göre karışık bağlı devre kurmak, teorik hesaplamalar yapmak ve kurulan devrede akım ve gerilim ölçümleri gerçekleştirmek Deney sonuçları ile hesaplama sonuçlarını karşılaştırmak ve Ohm ile Kirchhoff kanunlarının doğruluğunu değerlendirmek",
           "values": "D3.4",
           "literacy": "OB2, OB4",
-          "weights": "1,4,3,2,2,2,2,1,2,1,2,2"
+          "weights": "10,40,30,20,10,10,5,5,20,10,20,30"
         },
         {
           "theme": "Kondansatörler",
@@ -106,7 +106,7 @@
           "skills": "SDB2.2",
           "values": "D3.3",
           "literacy": "OB2",
-          "weights": "1,1,1,3,1,1,3,1,1,2,1,2,2,1,2,1,2,2,2"
+          "weights": "10,10,15,15,10,10,30,10,10,10,10,20,5,5,20,10,20,20,90"
         },
         {
           "theme": "İleri (Gelişmiş) Malzemeler",
@@ -116,7 +116,7 @@
           "steps": "Havacılık ve uzay araçlarında kullanılan temel, ileri malzemelerin yapısal özellikleri ve teknolojisine sağladıkları katkıları gösteren poster hazırlamak. Havacılık ve uzay araçlarında kullanılan nano malzemelerin yapısal özellikleri ve teknolojisine sağladıkları katkıları gösteren poster hazırlamak.",
           "skills": "SDB2.2",
           "literacy": "OB2",
-          "weights": "3,2,10,1,2,2,2"
+          "weights": "30,20,100,10,20,55,55"
         },
         {
           "theme": "İmalat Yöntemleri",
@@ -126,7 +126,7 @@
           "steps": "Havacılık ve uzay teknolojilerinde malzeme seçim ölçütlerini listeleyip dijital sunum hazırlamak. Havacılık ve uzay teknolojilerinde kullanılan imalat ve fabrikasyon yöntemlerini kullanarak poster hazırlamak.",
           "values": "D3.3",
           "literacy": "OB2",
-          "weights": "1,1,1,2,1,1,1"
+          "weights": "10,10,10,10,10,10,30"
         },
         {
           "theme": "Malzemeye Bağlı Prosesler",
@@ -137,7 +137,7 @@
           "skills": "SDB2.1",
           "values": "D3.3",
           "literacy": "OB2",
-          "weights": "6,9,9"
+          "weights": "60,90,80"
         }
       ],
       "hash": "c613682da07bd4de824dbe15f92a5ef8c901ffedb2b184321df6bb7f2105e267",
@@ -163,7 +163,7 @@
           "skills": "SDB2.2",
           "values": "D3.4",
           "literacy": "OB4",
-          "weights": "2,2,14,1,1"
+          "weights": "20,20,140,10,60"
         },
         {
           "theme": "Sac Metal İşlemleri",
@@ -173,7 +173,7 @@
           "steps": "Sac metal işlemlerinde kullanılan el aletleri ile uygulama yapmak Sac metal parçalarının ölçü kontrolünü yapmak Sac metallerde kesme işlemini yapmak Sac metallerde eğeleme işlemini yapmak Sac metallerde markalama işlemini yapmak Sac metallerde delme işleminiyapmak Sac metallerde vidalama işlemini yapmak Sac metallerde eğme ve bükme işlemlerini yapmak Sac metal işlemlerini kontrol etmek",
           "values": "D3.4, D17.2",
           "literacy": "OB4",
-          "weights": "3,3,3,1,3,5,3,2,2,1,1,3,1,1,9,1,1,3,3,3,3,3,3,3"
+          "weights": "30,30,30,10,30,50,30,20,20,10,10,30,10,10,90,10,10,30,15,15,15,15,15,15"
         },
         {
           "theme": "Sökülebilir Bağlantı İşlemleri",
@@ -183,7 +183,7 @@
           "steps": "Vidaları standartları ve özelliklerine uygun olarak söküp kontrol etmek Cıvata ve somunları standartları ve özelliklerine uygun olarak söküp takmak Torkmetre kullanarak tork kontrolü yapmak Kilitleme tertibatı işlemini yapmak Kablonun konnektör bağlantılarını yapmak",
           "skills": "SDB2.2",
           "values": "D3.4, D17.2",
-          "weights": "1,2,5,2,1,1,2,3,3,1,1,1,1,1,1,1,3,1,1,1"
+          "weights": "10,20,50,20,10,10,10,30,5,5,10,5,5,10,10,15,15,10,10,10"
         },
         {
           "theme": "Sökülemeyen Bağlantı İşlemleri",
