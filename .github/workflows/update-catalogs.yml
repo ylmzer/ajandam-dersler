@@ -144,6 +144,8 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          ref: main
 
       - name: Set up Python 3.12
         uses: actions/setup-python@v5
@@ -162,6 +164,8 @@ jobs:
           INPUT_PRESERVE_MUHASEBE: ${{ inputs.preserve_muhasebe }}
           INPUT_SCHOOL_TYPE: ${{ inputs.school_type }}
         run: |
+          git fetch origin main
+          git pull --rebase origin main
           if [ -d "./incoming_shards/areas" ]; then
             mkdir -p areas
             cp -r ./incoming_shards/areas/* areas/
@@ -195,6 +199,24 @@ jobs:
             echo "No catalog changes to commit."
           else
             git commit -m "Update ${INPUT_SCHOOL_TYPE} MEB catalogs (v${INPUT_VERSION}) via GitHub Actions"
-            git pull --rebase origin main
-            git push origin HEAD:main
+            if ! git push origin HEAD:main; then
+              git fetch origin main
+              git reset --soft origin/main
+              if [ "$INPUT_SCHOOL_TYPE" = "MESEM" ]; then
+                git checkout origin/main -- index_mesem.json 2>/dev/null || true
+              else
+                git checkout origin/main -- index.json 2>/dev/null || true
+              fi
+              python tool/generate_area_catalogs.py --rebuild-index-only --school-type "$INPUT_SCHOOL_TYPE" --out .
+              if [ "$INPUT_SCHOOL_TYPE" = "MESEM" ]; then
+                git add index_mesem.json areas/mesem/ 2>/dev/null || true
+              else
+                git add index.json areas/
+                if [ "$INPUT_PRESERVE_MUHASEBE" != "true" ]; then
+                  git add muhasebe.json
+                fi
+              fi
+              git commit -m "Update ${INPUT_SCHOOL_TYPE} MEB catalogs (v${INPUT_VERSION}) via GitHub Actions"
+              git push origin HEAD:main
+            fi
           fi
