@@ -269,6 +269,40 @@ class GenerateAreaCatalogsTest(unittest.TestCase):
         self.assertIn("weights", u)
         self.assertEqual(len(u["weights"].split(",")), len(e_lines))
 
+    def test_toc_preserves_depth4_hierarchy(self) -> None:
+        toc_text = """
+        İÇİNDEKİLER
+        2. STOK TAKİBİ VE CARİ İŞLEMLER ................................ 35
+        2.1. STOK PROGRAMI .............................................. 36
+        2.1.1. Stok Kavramı ............................................. 39
+        2.1.6. Paket Programda Stok Kartı Açma İşlemleri ................ 40
+        2.1.6.1. Varyant Tanımlama ...................................... 41
+        2.1.6.2. Stok Kartı Açma ........................................ 41
+        2.1.6.3. Ürünlere Varyant Atama ................................. 42
+        """
+        toc_units = gen.parse_toc_structure(toc_text)
+        self.assertEqual(len(toc_units), 1)
+        course = {
+            "name": "PERAKENDE PAKET PROGRAMLARI 11",
+            "units": [
+                {
+                    "theme": "Stok Takibi ve Cari İşlemler",
+                    "hours": "20",
+                    "E": "Stok Programı",
+                    "D": "Stok kartı açar.",
+                }
+            ],
+        }
+        gen.enrich_course_with_book_toc(course, toc_units)
+        e_text = course["units"][0]["E"]
+        self.assertIn("2.1. Stok Programı – 2.1.1. Stok Kavramı", e_text)
+        self.assertIn(
+            "2.1. Stok Programı – 2.1.6. Paket Programda Stok Kartı Açma İşlemleri – 2.1.6.1. Varyant Tanımlama",
+            e_text,
+        )
+        self.assertIn("2.1.6.2. Stok Kartı Açma", e_text)
+        self.assertNotIn("41", e_text)
+
     def test_shard_and_rebuild_index_only(self) -> None:
         all_areas = sorted(gen.load_area_courses().keys())
         shards = [gen.apply_shard(all_areas, f"{i}/4") for i in range(4)]

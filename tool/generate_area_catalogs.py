@@ -1231,11 +1231,19 @@ def extract_book_toc_structure(pdf_path: Path) -> list[dict]:
 
 
 def _collapse_toc_items(items: list[dict], max_items: int) -> tuple[list[str], list[int]]:
-    """Select clean level-2/level-3 sub-headings with TOC numbers (no page numbers) and optional weights."""
+    """Select clean level-2/level-3/level-4 sub-headings with TOC numbers (no page numbers) and optional weights."""
     d2 = [it for it in items if it["depth"] == 2]
     d3 = [it for it in items if it["depth"] == 3]
+    d4_by_d3: dict[str, list[dict]] = {}
+    for it in items:
+        if it["depth"] == 4:
+            code = str(it.get("code", "")).strip()
+            if "." in code:
+                parent = code.rsplit(".", 1)[0]
+                d4_by_d3.setdefault(parent, []).append(it)
+
     candidates: list[tuple[str, int | None]] = []
-    if len(d3) >= 2:
+    if len(d3) >= 2 or d4_by_d3:
         current_d2_code = ""
         current_d2_title = ""
         for it in items:
@@ -1243,23 +1251,34 @@ def _collapse_toc_items(items: list[dict], max_items: int) -> tuple[list[str], l
                 current_d2_code = str(it.get("code", "")).strip()
                 current_d2_title = str(it.get("title", "")).strip()
             elif it["depth"] == 3:
-                # Skip duplicate/all-caps activity summaries like "STOK KARTI OLUŞTURMA ... UYGULAMASI"
-                if it["title"].upper().endswith("UYGULAMASI") and it["code"].endswith(".1"):
-                    if any(it["code"].rsplit(".", 1)[0] in c[0] for c in candidates):
-                        continue
                 child_code = str(it.get("code", "")).strip()
-                child_label = f"{child_code}. {it['title']}" if child_code else it["title"]
+                children4 = d4_by_d3.get(child_code, [])
+                # Skip duplicate/all-caps activity summaries like "STOK KARTI OLUŞTURMA ... UYGULAMASI"
+                if (
+                    not children4
+                    and it["title"].upper().endswith("UYGULAMASI")
+                    and child_code.endswith(".1")
+                ):
+                    if any(child_code.rsplit(".", 1)[0] in c[0] for c in candidates):
+                        continue
+                d3_head = f"{child_code}. {it['title']}" if child_code else it["title"]
                 d2_head = (
                     f"{current_d2_code}. {current_d2_title}"
                     if current_d2_code and current_d2_title
                     else current_d2_title
                 )
-                label = f"{d2_head} – {child_label}" if d2_head else child_label
-                candidates.append((label[:165].strip(), it.get("page")))
+                prefix = f"{d2_head} – {d3_head}" if d2_head else d3_head
+                if children4:
+                    for ch in children4:
+                        c4_code = str(ch.get("code", "")).strip()
+                        c4_label = f"{c4_code}. {ch['title']}" if c4_code else ch["title"]
+                        candidates.append((f"{prefix} – {c4_label}"[:260].strip(), ch.get("page")))
+                else:
+                    candidates.append((prefix[:260].strip(), it.get("page")))
     elif len(d2) >= 1:
         candidates = [
             (
-                (f"{it['code']}. {it['title']}" if it.get("code") else it["title"])[:165].strip(),
+                (f"{it['code']}. {it['title']}" if it.get("code") else it["title"])[:260].strip(),
                 it.get("page"),
             )
             for it in d2
@@ -1290,22 +1309,27 @@ def _collapse_toc_items(items: list[dict], max_items: int) -> tuple[list[str], l
             if len(chunk) == 1:
                 lbl = chunk[0][0]
             else:
-                a = chunk[0][0].split(" – ")[-1]
-                b = chunk[-1][0].split(" – ")[-1]
-                prefix = (
-                    chunk[0][0].split(" – ")[0]
-                    if " – " in chunk[0][0]
-                    and " – " in chunk[-1][0]
-                    and chunk[0][0].split(" – ")[0] == chunk[-1][0].split(" – ")[0]
-                    else ""
-                )
-                candidate_body = f"{a} / {b}"
+                split_parts = [c[0].split(" – ") for c in chunk]
+                common_len = 0
+                min_len = min(len(p) for p in split_parts)
+                while common_len < min_len - 1 and len({p[common_len] for p in split_parts}) == 1:
+                    common_len += 1
+                prefix = " – ".join(split_parts[0][:common_len])
+                tails = []
+                for p in split_parts:
+                    t = " – ".join(p[common_len:]).strip()
+                    if t and t not in tails:
+                        tails.append(t)
+                if len(tails) <= 3:
+                    candidate_body = " / ".join(tails)
+                else:
+                    candidate_body = f"{tails[0]} / {tails[-1]}"
                 full_with_prefix = f"{prefix} – {candidate_body}" if prefix else candidate_body
-                if len(full_with_prefix) <= 160:
+                if len(full_with_prefix) <= 255:
                     lbl = full_with_prefix
                 else:
-                    lbl = f"{prefix} – {a}" if prefix else a
-            grouped.append((lbl[:165].strip(), chunk[0][1]))
+                    lbl = f"{prefix} – {tails[0]}" if prefix else tails[0]
+            grouped.append((lbl[:260].strip(), chunk[0][1]))
         deduped = grouped
 
     labels = [lbl for lbl, _ in deduped]
@@ -1352,7 +1376,9 @@ def enrich_course_with_book_toc(course: dict, toc_units: list[dict], max_subtopi
             continue
         used_toc.add(best_i)
         hours = int(unit.get("hours", "1") or "1")
-        cap = max(1, min(hours, max_subtopics))
+        has_d4 = any(it.get("depth") == 4 for it in toc_units[best_i]["items"])
+        effective_max = max(max_subtopics, 24) if has_d4 else max_subtopics
+        cap = max(1, min(hours, effective_max))
         labels, weights = _collapse_toc_items(toc_units[best_i]["items"], cap)
         existing_topics = [t.strip() for t in unit.get("E", "").split("\n") if t.strip()]
         if len(labels) >= max(2, len(existing_topics)):
