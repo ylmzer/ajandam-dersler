@@ -5,8 +5,8 @@
   "area": "Muhasebe ve Finansman",
   "grade": "11-12",
   "schoolType": "MTAL",
-  "version": 1,
-  "updatedAt": "2026-12-29",
+  "version": 2,
+  "updatedAt": "2026-12-30",
   "sourceBook": "MEB BANKACILIK 11-12 (Muhasebe ve Finansman)",
   "units": [
     {
@@ -43,31 +43,31 @@
       "type": "openEnded",
       "difficulty": "easy",
       "points": 5,
-      "stem": "Takas (trampa) ekonomisinde ortaya çıkan 'ihtiyaçların çift tesadüfü' sorununu kısaca açıklayınız.",
+      "stem": "Takas (trampa) ekonomisindeki 'ihtiyaçların çift tesadüfü' sorunu nedir?",
       "options": [],
-      "answer": "Takas sisteminde alışveriş yapılabilmesi için her iki tarafın da tam olarak diğerinin sahip olduğu malı istemesi gerekir. Bu örtüşmenin sağlanamaması ticaretin yavaşlamasına ve zaman/maliyet kaybına yol açar; buna ihtiyaçların çift tesadüfü sorunu denir."
+      "answer": "Takas yapılabilmesi için alıcı ve satıcının her ikisinin de tam olarak diğerinin elindeki malı istemesi gerekir. Bu karşılıklı örtüşmenin sağlanamaması sorununa ihtiyaçların çift tesadüfü sorunu denir."
     },
     {
       "id": "bnk-u1-02",
       "unit": "Bankacılıkla İlgili Genel Bilgiler",
       "outcome": "Para ile ilgili genel bilgileri açıklar",
       "type": "openEnded",
-      "difficulty": "medium",
-      "points": 10,
-      "stem": "Paranın ekonomideki dört temel işlevini yazarak her birini birer cümleyle açıklayınız.",
+      "difficulty": "easy",
+      "points": 5,
+      "stem": "İyi bir parada bulunması gereken özelliklerden beşini yazınız.",
       "options": [],
-      "answer": "1) Değişim (mübadele) aracı: Mal ve hizmet alım satımında aracılık ederek takas zorluğunu ortadan kaldırır.\n2) Değer ölçüsü (hesap birimi): Tüm mal ve hizmetlerin fiyatlarının ortak bir birimde ifade edilmesini sağlar.\n3) Değer saklama aracı: Bugünkü satın alma gücünün geleceğe taşınmasına olanak verir.\n4) Ertelenmiş ödeme aracı: Borç, kredi ve vadeli satış sözleşmelerinin belirli bir para birimiyle düzenlenip gelecekte ödenmesini sağlar."
+      "answer": "Genel kabul görme, dayanıklılık, bölünebilirlik, taşınabilirlik, tek biçimlilik (homojenlik), taklit edilememe ve değerde istikrar (kıtlık)."
     },
     {
       "id": "bnk-u1-03",
       "unit": "Bankacılıkla İlgili Genel Bilgiler",
       "outcome": "Para ile ilgili genel bilgileri açıklar",
       "type": "openEnded",
-      "difficulty": "easy",
-      "points": 5,
-      "stem": "İyi bir parada bulunması gereken temel özelliklerden en az beşini yazınız.",
+      "difficulty": "medium",
+      "points": 10,
+      "stem": "Paranın dört temel işlevini maddeler hâlinde yazınız.",
       "options": [],
-      "answer": "Genel kabul görme, dayanıklılık, bölünebilirlik, taşınabilirlik, homojenlik (tek biçimlilik), taklit edilememe ve değerinde nispi istikrar (kıtlık) sağlaması temel özellikleridir."
+      "answer": "1) Değişim (mübadele) aracı olma\n2) Değer ölçüsü (hesap birimi) olma\n3) Değer saklama aracı olma\n4) Ertelenmiş ödeme aracı olma"
     },
     {
       "id": "bnk-u1-04",
@@ -76,31 +76,31 @@
       "type": "openEnded",
       "difficulty": "medium",
       "points": 10,
-      "stem": "Tarihsel para sistemlerinden mal para, madenî para ve altın standardını (sikke, külçe ve kambiyo) kısaca karşılaştırınız.",
+      "stem": "Mal para, madenî para, itibari (kâğıt) para, kaydi para ve elektronik para kavramlarını tanımlayınız.",
       "options": [],
-      "answer": "Mal parada buğday, tuz, hayvan postu gibi doğrudan kullanılabilen mallar değişim aracı olmuştur. Madenî parada dayanıklılık ve bölünebilirlik nedeniyle altın, gümüş ve bakır tercih edilmiştir. Altın standardında ise; altın sikke standardında altın paralar fiilen dolaşımdadır, altın külçe standardında dolaşımdaki kâğıt paralar belirli ağırlıktaki külçe altınla değiştirilebilir, altın kambiyo standardında ise ulusal para altına çevrilebilen yabancı bir paraya (dövize) sabitlenir."
+      "answer": "• Mal para: Buğday, tuz, hayvan postu gibi doğrudan kullanılabilen malların değişim aracı olmasıdır.\n• Madenî para: Altın, gümüş, bakır gibi metallerden basılan paradır.\n• İtibari (kâğıt) para: Arkasında madenî karşılık olmadan devlet güvencesiyle kabul gören paradır.\n• Kaydi para: Bankaların mevduat ve kredi işlemleriyle hesaplarda oluşturduğu fiziki olmayan paradır.\n• Elektronik para: Kart ve dijital cüzdan gibi elektronik ortamlarda saklanıp transfer edilen parasal değerdir."
     },
     {
       "id": "bnk-u1-05",
       "unit": "Bankacılıkla İlgili Genel Bilgiler",
       "outcome": "Para ile ilgili genel bilgileri açıklar",
       "type": "openEnded",
-      "difficulty": "medium",
-      "points": 10,
-      "stem": "Kaydi para, itibari (fiat) kâğıt para, elektronik para ve kripto para kavramlarını kısaca açıklayınız.",
+      "difficulty": "easy",
+      "points": 5,
+      "stem": "Bankacılıkta kaydi para nasıl oluşur?",
       "options": [],
-      "answer": "İtibari (fiat) kâğıt para, arkasında altın gibi fiziksel karşılık olmaksızın devlet otoritesinin güvencesiyle kabul gören paradır. Kaydi para, bankaların kredi kullandırması ve mevduat yaratması sonucunda hesaplarda oluşan ve fiziki olmayan paradır. Elektronik para, dijital ortamlarda (kart, mobil cüzdan vb.) saklanan ve transfer edilen parasal değerdir. Kripto para ise merkezi bir otoriteye bağlı olmadan blokzincir ve kriptografi teknolojisiyle çalışan dijital varlıktır."
+      "answer": "Bankaların topladıkları mevduatın zorunlu karşılık kısmını ayırdıktan sonra kalan bölümünü kredi olarak kullandırması ve bu kredinin tekrar mevduat hesaplarına dönmesi yoluyla kaydi para oluşur."
     },
     {
       "id": "bnk-u1-06",
       "unit": "Bankacılıkla İlgili Genel Bilgiler",
-      "outcome": "Para ile ilgili genel bilgileri açıklar",
+      "outcome": "Finansal sistem ve bankaları açıklar",
       "type": "openEnded",
       "difficulty": "easy",
       "points": 5,
-      "stem": "Senyöraj kavramını tanımlayarak para arzı ile ilişkisini belirtiniz.",
+      "stem": "Finansal sistemin beş temel unsurunu yazınız.",
       "options": [],
-      "answer": "Senyöraj, paranın nominal (üzerinde yazılı) değeri ile üretim maliyeti arasındaki farktan devletin veya merkez bankasının elde ettiği gelirdir. Merkez bankasının para basma yetkisi sayesinde kamu finansmanına katkı sağlayan bu gelir, kontrolsüz artırıldığında enflasyona yol açabilir."
+      "answer": "1) Fon arz edenler (tasarruf sahipleri)\n2) Fon talep edenler (yatırımcılar/tüketiciler)\n3) Finansal aracılar (bankalar ve diğer kurumlar)\n4) Finansal araçlar (kredi, tahvil, hisse senedi vb.)\n5) Finansal piyasalar ve yasal düzenleyici çerçeve"
     },
     {
       "id": "bnk-u1-07",
@@ -109,9 +109,9 @@
       "type": "openEnded",
       "difficulty": "easy",
       "points": 5,
-      "stem": "Bir finansal sistemi oluşturan beş temel unsuru yazınız.",
+      "stem": "Finansal aracı kurumların temel görevi nedir?",
       "options": [],
-      "answer": "1) Fon arz edenler (tasarruf sahipleri), 2) Fon talep edenler (yatırımcılar/tüketiciler), 3) Finansal aracılar (bankalar ve diğer kurumlar), 4) Finansal araçlar (menkul kıymetler, krediler vb.), 5) Finansal piyasalar ile yasal/düzenleyici çerçeve."
+      "answer": "Fon arz eden (tasarruf sahibi) kesimden topladıkları fonları, fon talep eden (yatırımcı/tüketici) kesime belirli koşullar altında aktararak vade, tutar ve risk dönüşümü sağlamaktır."
     },
     {
       "id": "bnk-u1-08",
@@ -120,9 +120,9 @@
       "type": "openEnded",
       "difficulty": "medium",
       "points": 10,
-      "stem": "Finansal araçlarda 'temel finansal araçlar' ile 'türev finansal araçlar' arasındaki farkı örneklerle açıklayınız.",
+      "stem": "Para piyasası ile sermaye piyasası arasındaki farkları vade ve kullanılan araçlar açısından yazınız.",
       "options": [],
-      "answer": "Temel finansal araçlar değerini doğrudan temsil ettiği varlık veya borç ilişkisinden alan araçlardır (hisse senedi, devlet tahvili, bono, mevduat sertifikası). Türev finansal araçlar ise değerini başka bir dayanak varlığın (döviz, faiz, emtia, hisse endeksi) fiyatına bağlı olarak türeten ve genellikle riskten korunma ya da spekülasyon amacıyla kullanılan sözleşmelerdir (forward, vadeli işlem/futures, opsiyon ve swap)."
+      "answer": "• Para piyasası: 1 yıla kadar vadeli kısa süreli fonların işlem gördüğü piyasadır. Araçları: Hazine bonosu, mevduat, repo, finansman bonosu.\n• Sermaye piyasası: 1 yıldan uzun vadeli fonların işlem gördüğü piyasadır. Araçları: Hisse senedi, devlet tahvili, özel sektör tahvili."
     },
     {
       "id": "bnk-u1-09",
@@ -131,9 +131,9 @@
       "type": "openEnded",
       "difficulty": "medium",
       "points": 10,
-      "stem": "Para piyasası ile sermaye piyasasını vade, kullanılan araçlar ve amaç bakımından karşılaştırınız.",
+      "stem": "Birincil piyasa–ikincil piyasa ile organize piyasa–tezgâhüstü (OTC) piyasa kavramlarını tanımlayınız.",
       "options": [],
-      "answer": "Para piyasası genellikle 1 yıla kadar vadeli kısa süreli fon arz ve talebinin karşılaştığı piyasadır; Hazine bonosu, mevduat, repo ve finansman bonosu gibi likit araçlar kullanılır ve işletmelerin nakit/çalışma sermayesi ihtiyacını giderir. Sermaye piyasası ise 1 yıldan uzun vadeli fonların işlem gördüğü piyasadır; hisse senedi ve tahvil gibi araçlarla uzun vadeli yatırım ve şirket finansmanı sağlanır."
+      "answer": "• Birincil piyasa: Menkul kıymetlerin ilk kez ihraç edilerek satıldığı piyasadır.\n• İkincil piyasa: Daha önce ihraç edilmiş menkul kıymetlerin yatırımcılar arasında el değiştirdiği piyasadır.\n• Organize piyasa: Belirli kurallar çerçevesinde işleyen borsalardır (ör. BIST).\n• Tezgâhüstü (OTC) piyasa: Borsa dışında alıcı ve satıcıların doğrudan veya aracılarla işlem yaptığı piyasadır."
     },
     {
       "id": "bnk-u1-10",
@@ -142,53 +142,53 @@
       "type": "openEnded",
       "difficulty": "medium",
       "points": 10,
-      "stem": "Birincil piyasa–ikincil piyasa ile organize piyasa–tezgâhüstü (OTC) piyasa kavramlarını açıklayınız.",
+      "stem": "TCMB'nin kullandığı üç temel para politikası aracını yazınız.",
       "options": [],
-      "answer": "Birincil piyasada menkul kıymetler ilk kez ihraç edilerek ihraççıya doğrudan fon sağlanır (ör. halka arz). İkincil piyasada ise daha önce ihraç edilmiş kıymetler yatırımcılar arasında el değiştirir ve likidite oluşturur. Organize piyasalar belirli kurallar ve fiziksel/elektronik düzen altında işleyen borsalardır (ör. BIST). Tezgâhüstü (OTC) piyasalar ise alıcı ve satıcıların doğrudan veya aracılar kanalıyla standart dışı şartlarda işlem yaptığı merkezî olmayan piyasalardır."
+      "answer": "1) Açık Piyasa İşlemleri (APİ): Repo, ters repo ve menkul kıymet alım-satımı ile piyasa likiditesini ayarlama.\n2) Zorunlu Karşılıklar: Bankaların mevduatın belirli oranını Merkez Bankasında tutma zorunluluğu.\n3) Reeskont / Politika Faizi: Bankalara verilen kısa vadeli fonların faiz oranı."
     },
     {
       "id": "bnk-u1-11",
       "unit": "Bankacılıkla İlgili Genel Bilgiler",
-      "outcome": "Finansal sistem ve bankaları açıklar",
+      "outcome": "Banka ile ilgili genel bilgileri açıklar",
       "type": "openEnded",
       "difficulty": "easy",
       "points": 5,
-      "stem": "Tasarrufların 'yastık altında' tutulmasının ülke ekonomisi üzerindeki sızıntı etkisini kısaca açıklayınız.",
+      "stem": "Bankaların ekonomideki temel işlevlerinden beşini yazınız.",
       "options": [],
-      "answer": "Yastık altında tutulan nakit ve altınlar finansal sisteme dâhil olmadığı için bankalar aracılığıyla yatırıma ve krediye dönüşemez. Bu durum ekonomide kaynak sızıntısına yol açarak üretim, istihdam ve büyüme kapasitesini olumsuz etkiler."
+      "answer": "1) Mevduat toplama ve kredi kullandırma (finansal aracılık)\n2) Kaydi para yaratma\n3) Ödeme ve para transfer sistemini yürütme\n4) Dış ticaret ve döviz işlemlerine aracılık etme\n5) Saklama (kiralık kasa), kart ve yatırım/danışmanlık hizmetleri sunma"
     },
     {
       "id": "bnk-u1-12",
       "unit": "Bankacılıkla İlgili Genel Bilgiler",
-      "outcome": "Finansal sistem ve bankaları açıklar",
+      "outcome": "Banka ile ilgili genel bilgileri açıklar",
       "type": "openEnded",
       "difficulty": "medium",
       "points": 10,
-      "stem": "Türkiye Cumhuriyet Merkez Bankasının (TCMB) fiyat istikrarı için kullandığı temel para politikası araçlarından üçünü yazıp kısaca açıklayınız.",
+      "stem": "Faaliyet alanlarına göre mevduat bankası, katılım bankası ile kalkınma ve yatırım bankası arasındaki farkları yazınız.",
       "options": [],
-      "answer": "1) Açık Piyasa İşlemleri (APİ): TCMB'nin repo, ters repo veya menkul kıymet alım-satımı yaparak piyasadaki likiditeyi ayarlamasıdır.\n2) Zorunlu Karşılıklar: Bankaların topladıkları mevduatın belirli bir oranını Merkez Bankasında tutma zorunluluğudur; oran değişimi kredi genişlemesini etkiler.\n3) Reeskont / Politika Faizi: Bankalara sağlanan kısa vadeli fonların faiz oranıdır; piyasa faizlerini ve enflasyon beklentilerini yönlendirir."
+      "answer": "• Mevduat bankası: Faiz esasına göre mevduat toplar ve kredi kullandırır.\n• Katılım bankası: Faizsiz bankacılık ve kâr-zarar ortaklığı esasına göre fon toplar ve kullandırır.\n• Kalkınma ve yatırım bankası: Mevduat toplama yetkisi yoktur; uzun vadeli yatırım/proje kredisi ve danışmanlık sağlar."
     },
     {
       "id": "bnk-u1-13",
       "unit": "Bankacılıkla İlgili Genel Bilgiler",
       "outcome": "Banka ile ilgili genel bilgileri açıklar",
       "type": "openEnded",
-      "difficulty": "easy",
-      "points": 5,
-      "stem": "Bankaların ekonomide üstlendiği temel işlevlerden beşini yazınız.",
+      "difficulty": "medium",
+      "points": 10,
+      "stem": "Türkiye'de bankacılık tarihindeki Ziraat Bankası, Türkiye İş Bankası, TCMB, TBB, SPK ve BDDK kurumlarının kuruluş yıllarını yazınız.",
       "options": [],
-      "answer": "1) Finansal aracılık (mevduat toplama ve kredi kullandırma), 2) Kaydi para yaratma, 3) Ödeme ve para transfer sistemini işletme, 4) Risk yönetimi ve vade dönüşümü sağlama, 5) Uluslararası ticaret ve döviz işlemlerine aracılık etme (ayrıca yatırım/danışmanlık hizmetleri ve güvenli saklama)."
+      "answer": "• Ziraat Bankası: 1888 (1863 Memleket Sandıkları temeli)\n• Türkiye İş Bankası: 1924\n• TCMB (Türkiye Cumhuriyet Merkez Bankası): 1930\n• TBB (Türkiye Bankalar Birliği): 1958\n• SPK (Sermaye Piyasası Kurulu): 1981\n• BDDK (Bankacılık Düzenleme ve Denetleme Kurumu): 1999"
     },
     {
       "id": "bnk-u1-14",
       "unit": "Bankacılıkla İlgili Genel Bilgiler",
       "outcome": "Banka ile ilgili genel bilgileri açıklar",
       "type": "openEnded",
-      "difficulty": "medium",
-      "points": 10,
-      "stem": "Faaliyet alanlarına göre mevduat bankası, katılım bankası, kalkınma ve yatırım bankası ile kıyı (offshore) bankacılığını kısaca açıklayınız.",
+      "difficulty": "easy",
+      "points": 5,
+      "stem": "Bankacılık Kanunu'na göre banka genel müdürü ve genel müdür yardımcısı için aranan asgari mesleki deneyim süreleri kaç yıldır?",
       "options": [],
-      "answer": "Mevduat bankaları faiz esasına göre mevduat toplayıp kredi kullandırır. Katılım bankaları faizsiz bankacılık ilkeleriyle kâr-zarar ortaklığı esasında fon toplar ve kullandırır. Kalkınma ve yatırım bankaları mevduat toplama yetkisine sahip olmayıp uzun vadeli yatırım finansmanı, proje kredisi ve danışmanlık sunar. Kıyı (offshore) bankaları ise ülke dışı yerleşiklere yönelik, daha esnek vergi ve denetim rejimine tabi finansal merkezlerde faaliyet gösteren bankalardır."
+      "answer": "Genel müdür için en az 10 yıl, genel müdür yardımcısı için en az 7 yıl bankacılık veya işletmecilik deneyimi şartı aranır."
     },
     {
       "id": "bnk-u1-15",
@@ -197,218 +197,130 @@
       "type": "openEnded",
       "difficulty": "easy",
       "points": 5,
-      "stem": "Dünyada bankacılık tarihinde ilk modern merkez bankası olarak kabul edilen kurum ve kurulduğu yıl ile ilk uluslararası para konferansı (Bretton Woods) hakkında kısa bilgi veriniz.",
+      "stem": "Türkiye'de bir bankanın faaliyete başlayabilmesi için BDDK'den hangi iki izni alması gerekir?",
       "options": [],
-      "answer": "İlk modern merkez bankası kabul edilen İngiltere Merkez Bankası (Bank of England) 1694 yılında kurulmuştur. 1944'te toplanan Bretton Woods Konferansı ise II. Dünya Savaşı sonrası uluslararası para sistemini düzenleyerek IMF ve Dünya Bankasının kurulmasını sağlamıştır."
+      "answer": "1) Kuruluş izni\n2) Faaliyet izni\nÖnce kuruluş izni alınır; sermaye ödemesi ve teknik/örgütlenme hazırlıkları tamamlandıktan sonra faaliyet izni verilir."
     },
     {
       "id": "bnk-u1-16",
       "unit": "Bankacılıkla İlgili Genel Bilgiler",
-      "outcome": "Banka ile ilgili genel bilgileri açıklar",
+      "outcome": "Bankacılıkta müşteri ilişkileri yönetimini açıklar.",
       "type": "openEnded",
-      "difficulty": "medium",
-      "points": 10,
-      "stem": "Türkiye'de bankacılık tarihindeki şu dönüm noktalarının tarihlerini ve önemini yazınız: Bank-ı Dersaadet, Memleket Sandıkları, Türkiye İş Bankası, TCMB ve BDDK.",
+      "difficulty": "easy",
+      "points": 5,
+      "stem": "Bankacılıkta Müşteri İlişkileri Yönetimi (MİY / CRM) nedir? İki temel amacını yazınız.",
       "options": [],
-      "answer": "• Bank-ı Dersaadet (1847): Osmanlı İmparatorluğu'nda kurulan ilk banka.\n• Memleket Sandıkları (1863): Mithat Paşa öncülüğünde tarımsal kredi için kurulan ve Ziraat Bankasının temelini oluşturan sandıklar.\n• Türkiye İş Bankası (1924): Cumhuriyet döneminin ilk ulusal sermayeli özel bankası.\n• TCMB (1930): Para basma ve para politikası yürütme yetkisine sahip ulusal merkez bankası.\n• BDDK (1999): Bankacılık sektörünü düzenleme ve denetleme yetkisine sahip bağımsız üst kurul."
+      "answer": "MİY (CRM), bankanın müşterilerini tanıyarak ihtiyaçlarına uygun ürün ve hizmet sunup uzun vadeli ilişkiler kurma yaklaşımıdır. Amaçları: müşteri memnuniyeti ve sadakatini artırmak, çapraz satışla verimliliği yükseltmek (ve yeni müşteri kazanım maliyetini düşürmek)."
     },
     {
       "id": "bnk-u1-17",
       "unit": "Bankacılıkla İlgili Genel Bilgiler",
-      "outcome": "Banka ile ilgili genel bilgileri açıklar",
+      "outcome": "Bankacılıkta müşteri ilişkileri yönetimini açıklar.",
       "type": "openEnded",
       "difficulty": "easy",
       "points": 5,
-      "stem": "Bankacılık Kanunu'na göre banka genel müdürü ve genel müdür yardımcısı olabilmek için aranan asgari mesleki deneyim süreleri kaç yıldır?",
+      "stem": "Dijital bankacılıkta MİY uygulamalarına üç örnek veriniz.",
       "options": [],
-      "answer": "Genel müdür için bankacılık veya işletmecilik alanında en az 10 yıl, genel müdür yardımcısı için ise en az 7 yıl mesleki deneyim (ve ilgili yükseköğrenim şartı) aranır."
+      "answer": "1) Mobil ve internet bankacılığı ile 7/24 kesintisiz erişim\n2) Müşteri işlem geçmişine göre kişiselleştirilmiş kampanya ve kredi teklifleri\n3) Yapay zekâ destekli sohbet robotları ve çok kanallı müşteri desteği"
     },
     {
       "id": "bnk-u1-18",
       "unit": "Bankacılıkla İlgili Genel Bilgiler",
-      "outcome": "Banka ile ilgili genel bilgileri açıklar",
+      "outcome": "Bankacılıkta müşteri ilişkileri yönetimini açıklar.",
       "type": "openEnded",
       "difficulty": "medium",
       "points": 10,
-      "stem": "Türkiye'de yeni bir bankanın kurulması ve faaliyete geçebilmesi için BDDK nezdinde izlenen iki temel izin aşamasını kısaca açıklayınız.",
+      "stem": "Ahlak ile etik arasındaki temel farkı yazınız ve banka çalışanının uyması gereken iş etiği ilkelerinden dördünü belirtiniz.",
       "options": [],
-      "answer": "İlk aşama 'kuruluş izni'dir; kurucuların mali gücü, itibar şartları, fizibilite raporu ve asgari sermaye taahhüdü incelenerek BDDK Kurulunun en az 5 üyesinin aynı yöndeki oyu ile izin verilir. İkinci aşama 'faaliyet izni'dir; kuruluş izninin ardından sermayenin nakit olarak ödenmesi, teknik/organizasyon altyapısının, iç kontrol-risk yönetimi birimlerinin kurulması ve üst yönetimin atanması tamamlandıktan sonra BDDK'den faaliyet izni alınır."
+      "answer": "Fark: Ahlak toplumun gelenek ve kültürel değerlerinden doğar ve toplumdan topluma değişebilir; etik ise evrensel ilkelere ve yazılı mesleki kurallara dayanır.\nİş etiği ilkeleri: Dürüstlük, tarafsızlık, güvenilirlik, gizlilik (sır saklama), şeffaflık ve çıkar çatışmasından kaçınma."
     },
     {
       "id": "bnk-u1-19",
       "unit": "Bankacılıkla İlgili Genel Bilgiler",
-      "outcome": "Bankacılıkta müşteri ilişkileri yönetimini açıklar.",
+      "outcome": "Bankacılıkta etik kuralları açıklar.",
       "type": "openEnded",
       "difficulty": "easy",
       "points": 5,
-      "stem": "Bankacılıkta Müşteri İlişkileri Yönetimi (MİY / CRM) kavramını tanımlayarak iki temel amacını yazınız.",
+      "stem": "Türkiye Bankalar Birliği (TBB) Bankacılık Etik İlkelerinden dördünü yazınız.",
       "options": [],
-      "answer": "MİY (CRM), bankanın mevcut ve potansiyel müşterilerini yakından tanıyıp ihtiyaçlarına uygun ürün ve hizmet sunarak uzun vadeli kârlı ilişkiler kurmasını sağlayan stratejik yaklaşımdır. Temel amaçları arasında müşteri memnuniyetini ve sadakatini artırmak, yeni müşteri kazanım maliyetini düşürmek ve çapraz satışla müşteri başına verimliliği yükseltmek yer alır."
+      "answer": "Dürüstlük, tarafsızlık, güvenilirlik, saydamlık (şeffaflık), toplumsal yararın gözetilmesi ve çevreye saygı, suç gelirlerinin aklanmasıyla mücadele ve bilgi suistimalinin önlenmesi."
     },
     {
       "id": "bnk-u1-20",
       "unit": "Bankacılıkla İlgili Genel Bilgiler",
-      "outcome": "Bankacılıkta müşteri ilişkileri yönetimini açıklar.",
+      "outcome": "Bankacılıkta etik kuralları açıklar.",
       "type": "openEnded",
-      "difficulty": "medium",
-      "points": 10,
-      "stem": "MİY'in tarihsel gelişimi içinde geleneksel ilişkilerden dijital MİY'e geçişte bankacılıkta öne çıkan üç özelliği açıklayınız.",
+      "difficulty": "easy",
+      "points": 5,
+      "stem": "Bankacılıkta 'müşteri sırrının saklanması' ve 'bilgi suistimali' ne demektir?",
       "options": [],
-      "answer": "1) 7/24 kesintisiz erişim: Mobil ve internet bankacılığı sayesinde şube saatlerine bağlı kalınmadan işlem yapılabilmesi.\n2) Veri analitiği ve kişiselleştirme: Müşterinin harcama, birikim ve işlem geçmişine göre özel kredi/kampanya tekliflerinin sunulması.\n3) Yapay zekâ ve sohbet robotları: Müşteri sorularının anlık yanıtlanması, şikâyetlerin hızla sınıflandırılması ve çok kanallı (omnichannel) bütünleşik destek verilmesi."
+      "answer": "• Müşteri sırrının saklanması: Müşterinin kimlik, hesap ve işlem bilgilerinin yasal zorunluluk dışında üçüncü kişilerle paylaşılmamasıdır.\n• Bilgi suistimali: Görev gereği öğrenilen gizli bilgilerin kişisel veya üçüncü kişi çıkarı için haksız kazanç amacıyla kullanılmasıdır."
     },
     {
       "id": "bnk-u1-21",
       "unit": "Bankacılıkla İlgili Genel Bilgiler",
-      "outcome": "Bankacılıkta müşteri ilişkileri yönetimini açıklar.",
+      "outcome": "Bankacılıkta etik kuralları açıklar.",
       "type": "openEnded",
       "difficulty": "medium",
       "points": 10,
-      "stem": "Ahlak ile etik kavramları arasındaki temel farkları üç madde hâlinde açıklayınız.",
+      "stem": "Suç gelirlerinin aklanması ve terörün finansmanıyla mücadelede bankaların aldığı üç temel önlemi yazınız.",
       "options": [],
-      "answer": "1) Kaynak: Ahlak toplumun gelenek, görenek ve kültürel değerlerinden beslenirken; etik felsefi düşünceye, evrensel ilkelere ve yazılı mesleki kurallara dayanır.\n2) Değişkenlik: Ahlak toplumdan topluma ve zamana göre değişebilir; etik ise evrensel ve nesnel ölçütler arar.\n3) Kapsam/Uygulama: Ahlak daha çok bireysel ve toplumsal davranış beklentilerini kapsar; etik ise belirli bir meslek ya da kurumda (ör. bankacılık etiği) uyulması gereken ilkeleri düzenler."
+      "answer": "1) Müşterini Tanı (KYC) ilkesi kapsamında kimlik tespiti ve doğrulama\n2) Olağan dışı işlemlerin izlenmesi ve MASAK'a şüpheli işlem bildirimi yapılması\n3) İşlem kayıt ve belgelerinin yasal süre boyunca saklanması"
     },
     {
       "id": "bnk-u1-22",
       "unit": "Bankacılıkla İlgili Genel Bilgiler",
-      "outcome": "Bankacılıkta müşteri ilişkileri yönetimini açıklar.",
+      "outcome": "Bankacılıkta etik kuralları açıklar.",
       "type": "openEnded",
-      "difficulty": "easy",
-      "points": 5,
-      "stem": "İş etiği kapsamında bir banka çalışanının uyması gereken temel ilkelerden dördünü yazınız.",
+      "difficulty": "medium",
+      "points": 10,
+      "stem": "Ulusal kuruluşlardan BDDK, TBB, SPK ile uluslararası kuruluşlardan Basel Komitesi ve FATF'nin temel görevlerini birer cümleyle yazınız.",
       "options": [],
-      "answer": "Dürüstlük, tarafsızlık/adil davranma, güvenilirlik ve sözünü tutma, sır saklama (gizlilik), yasalara uygunluk, şeffaflık, çıkar çatışmasından kaçınma ve müşteriye saygı ilkeleri sayılabilir."
+      "answer": "• BDDK: Bankacılık sektörünü düzenler ve denetler.\n• TBB: Mevduat ile kalkınma ve yatırım bankalarının mesleki birliğidir; etik ilkeleri belirler.\n• SPK: Sermaye piyasalarını düzenler ve yatırımcıyı korur.\n• Basel Komitesi (BIS): Sermaye yeterliliği, likidite ve risk yönetimi standartlarını belirler.\n• FATF: Kara para aklama ve terörün finansmanıyla mücadelede küresel standartlar oluşturur."
     },
     {
       "id": "bnk-u1-23",
       "unit": "Bankacılıkla İlgili Genel Bilgiler",
-      "outcome": "Bankacılıkta müşteri ilişkileri yönetimini açıklar.",
+      "outcome": "Bankacılıkta hizmet pazarlamayı açıklar.",
       "type": "openEnded",
       "difficulty": "medium",
       "points": 10,
-      "stem": "Ahilik kültürünün ticari ahlak anlayışı ile günümüz meslek etiği ilkeleri (ör. TÜRMOB / IESBA) arasındaki ortak noktaları kısaca açıklayınız.",
+      "stem": "Geleneksel pazarlama karması (4P) unsurlarını ve hizmet pazarlamasında eklenen 3 unsuru (7P) yazınız.",
       "options": [],
-      "answer": "Ahilikte doğruluk, dürüst tartı, kaliteye bağlılık, müşteriyi aldatmama, haksız rekabetten kaçınma ve toplumsal dayanışma esastır. Günümüzde TÜRMOB ve IESBA gibi kurumların belirlediği meslek etiği ilkeleri de dürüstlük, tarafsızlık, mesleki yeterlilik/özen, gizlilik ve mesleki davranış başlıklarıyla aynı güven ve şeffaflık temeline dayanmaktadır."
+      "answer": "4P: Ürün (Product), Fiyat (Price), Dağıtım/Yer (Place), Tutundurma (Promotion).\nHizmet pazarlamasıyla eklenen 3P: İnsan (People), Süreç (Process), Fiziksel Kanıt (Physical Evidence)."
     },
     {
       "id": "bnk-u1-24",
       "unit": "Bankacılıkla İlgili Genel Bilgiler",
-      "outcome": "Bankacılıkta etik kuralları açıklar.",
+      "outcome": "Bankacılıkta hizmet pazarlamayı açıklar.",
       "type": "openEnded",
       "difficulty": "easy",
       "points": 5,
-      "stem": "Türkiye Bankalar Birliği (TBB) Bankacılık Etik İlkelerinin temel genel ilkelerinden dördünü yazınız.",
+      "stem": "Bankacılık hizmetlerini fiziki ürünlerden ayıran dört temel özelliği yazınız.",
       "options": [],
-      "answer": "Dürüstlük, tarafsızlık, güvenilirlik, saydamlık (şeffaflık), toplumsal yararın gözetilmesi ve çevreye saygı, suçtan kaynaklanan malvarlığı değerlerinin aklanmasıyla mücadele ve bilgi suistimalinin önlenmesi temel ilkelerdendir."
+      "answer": "1) Soyutluk (dokunulamazlık)\n2) Stoklanamama (dayanıksızlık)\n3) Üretim ve tüketimin eş zamanlı olması (ayrılmazlık)\n4) Türdeş olmama (değişkenlik)"
     },
     {
       "id": "bnk-u1-25",
       "unit": "Bankacılıkla İlgili Genel Bilgiler",
-      "outcome": "Bankacılıkta etik kuralları açıklar.",
+      "outcome": "Bankacılıkta hizmet pazarlamayı açıklar.",
       "type": "openEnded",
-      "difficulty": "medium",
-      "points": 10,
-      "stem": "Bankacılıkta 'bilgi suistimali (insider trading)' ve 'müşteri sırrının saklanması' kavramlarını etik açıdan açıklayınız.",
+      "difficulty": "easy",
+      "points": 5,
+      "stem": "Banka hizmetlerini dört ana grupta sınıflandırarak birer örnek veriniz.",
       "options": [],
-      "answer": "Bilgi suistimali, çalışanın görevi nedeniyle eriştiği kamuya açıklanmamış gizli bilgileri kendisi veya başkaları lehine haksız kazanç sağlamak amacıyla kullanmasıdır. Müşteri sırrının saklanması ise müşterinin kimlik, hesap, varlık ve işlem bilgilerinin yasal zorunluluklar dışında üçüncü kişilerle kesinlikle paylaşılmamasıdır. Her iki ilke de bankacılık sektörüne duyulan güvenin korunması için zorunludur."
+      "answer": "1) Fon toplama hizmetleri (vadesiz/vadeli mevduat)\n2) Fon kullandırma (nakdi kredi) hizmetleri (tüketici/ticari kredi)\n3) Gayrinakdi kredi hizmetleri (teminat mektubu, akreditif)\n4) Aracılık ve danışmanlık hizmetleri (havale, EFT, kiralık kasa)"
     },
     {
       "id": "bnk-u1-26",
       "unit": "Bankacılıkla İlgili Genel Bilgiler",
-      "outcome": "Bankacılıkta etik kuralları açıklar.",
-      "type": "openEnded",
-      "difficulty": "medium",
-      "points": 10,
-      "stem": "Suç gelirlerinin aklanması ve terörün finansmanı ile mücadelede bankaların aldığı temel önlemlerden üçünü yazınız.",
-      "options": [],
-      "answer": "1) 'Müşterini Tanı' (KYC) ilkesi kapsamında kimlik tespiti ve doğrulama yapılması.\n2) Olağan dışı veya yüksek tutarlı işlemlerin sürekli izlenmesi ve şüpheli işlem bildirimi (MASAK'a) yapılması.\n3) İşlem kayıtlarının ve belgelerin yasal saklama süresi boyunca düzenli muhafaza edilmesi ile personel eğitimlerinin sürdürülmesi."
-    },
-    {
-      "id": "bnk-u1-27",
-      "unit": "Bankacılıkla İlgili Genel Bilgiler",
-      "outcome": "Bankacılıkta etik kuralları açıklar.",
-      "type": "openEnded",
-      "difficulty": "easy",
-      "points": 5,
-      "stem": "Türkiye'de bankacılık ve finans piyasalarında etik ile denetimde rol oynayan üç ulusal kuruluşun adını yazınız.",
-      "options": [],
-      "answer": "Bankacılık Düzenleme ve Denetleme Kurumu (BDDK), Türkiye Bankalar Birliği (TBB) ve Sermaye Piyasası Kurulu (SPK) başlıca ulusal kuruluşlardır (ayrıca TCMB ve MASAK da önemli görev üstlenir)."
-    },
-    {
-      "id": "bnk-u1-28",
-      "unit": "Bankacılıkla İlgili Genel Bilgiler",
-      "outcome": "Bankacılıkta etik kuralları açıklar.",
-      "type": "openEnded",
-      "difficulty": "medium",
-      "points": 10,
-      "stem": "Uluslararası alanda bankacılık etiği, düzenleme ve suç gelirleriyle mücadelede etkin olan OECD, Basel Bankacılık Denetim Komitesi (BIS) ve FATF kuruluşlarının görevlerini kısaca belirtiniz.",
-      "options": [],
-      "answer": "• OECD: Kurumsal yönetim ilkeleri, şeffaflık ve rüşvetle mücadele gibi alanlarda uluslararası standart ve rehberler yayımlar.\n• Basel Komitesi (BIS bünyesinde): Bankaların sermaye yeterliliği, likidite, risk yönetimi ve denetim standartlarını (Basel kriterleri) belirler.\n• FATF (Mali Eylem Görev Gücü): Kara para aklama ve terörün finansmanı ile mücadeleye yönelik küresel ilke ve uyum tavsiyeleri geliştirir."
-    },
-    {
-      "id": "bnk-u1-29",
-      "unit": "Bankacılıkla İlgili Genel Bilgiler",
       "outcome": "Bankacılıkta hizmet pazarlamayı açıklar.",
       "type": "openEnded",
       "difficulty": "easy",
       "points": 5,
-      "stem": "Tüketici davranışlarındaki 'kara kutu modeli' neyi ifade eder? Kısaca açıklayınız.",
+      "stem": "Bankacılıkta çapraz satış nedir? Bir örnek veriniz.",
       "options": [],
-      "answer": "Kara kutu modeli, pazarlama ve çevresel uyarıcıların (ürün, fiyat, kampanya, sosyal çevre) tüketicinin zihninde nasıl işlendiğini doğrudan gözlemleyemediğimizi; ancak bu içsel karar süreci sonunda ortaya çıkan satın alma tepkilerinin gözlemlenebildiğini ifade eder."
-    },
-    {
-      "id": "bnk-u1-30",
-      "unit": "Bankacılıkla İlgili Genel Bilgiler",
-      "outcome": "Bankacılıkta hizmet pazarlamayı açıklar.",
-      "type": "openEnded",
-      "difficulty": "medium",
-      "points": 10,
-      "stem": "Geleneksel pazarlama karması (4P) unsurlarını yazınız ve hizmet pazarlamasında eklenen 3 yeni unsurla (7P) her birini kısaca açıklayınız.",
-      "options": [],
-      "answer": "4P: Ürün (Product), Fiyat (Price), Dağıtım/Yer (Place), Tutundurma (Promotion).\nHizmet pazarlamasıyla eklenen 3P:\n• İnsan (People): Hizmeti sunan çalışanların bilgisi, tutumu ve müşteriyle etkileşimi.\n• Süreç (Process): İşlemin başvuru, onay ve teslim adımlarının hızı ve verimliliği.\n• Fiziksel Kanıt (Physical Evidence): Şube ortamı, kart tasarımı, mobil uygulama arayüzü, dekont ve broşür gibi hizmetin somut göstergeleri.\n(Günümüzde 9P kapsamında ortaklık/partnership ve kişiselleştirme/personalization da eklenebilmektedir.)"
-    },
-    {
-      "id": "bnk-u1-31",
-      "unit": "Bankacılıkla İlgili Genel Bilgiler",
-      "outcome": "Bankacılıkta hizmet pazarlamayı açıklar.",
-      "type": "openEnded",
-      "difficulty": "medium",
-      "points": 10,
-      "stem": "Bankacılık hizmetlerini fiziki ürünlerden (mallardan) ayıran dört temel özelliği açıklayınız.",
-      "options": [],
-      "answer": "1) Soyutluk (dokunulamazlık): Hizmet elle tutulup satın alma öncesinde fiziksel olarak denenemez.\n2) Stoklanamama (dayanıksızlık): Satılmayan gişe veya sistem kapasitesi depolanıp ertesi gün kullanılamaz.\n3) Eş zamanlı üretim ve tüketim (ayrılmazlık): Hizmet genellikle müşteriyle etkileşim anında üretilir ve tüketilir.\n4) Türdeş olmama (değişkenlik): Hizmet kalitesi sunan çalışana, zamana ve kanala göre farklılık gösterebilir."
-    },
-    {
-      "id": "bnk-u1-32",
-      "unit": "Bankacılıkla İlgili Genel Bilgiler",
-      "outcome": "Bankacılıkta hizmet pazarlamayı açıklar.",
-      "type": "openEnded",
-      "difficulty": "easy",
-      "points": 5,
-      "stem": "Banka hizmetlerini temel işlevlerine göre dört ana başlıkta gruplandırarak birer örnek veriniz.",
-      "options": [],
-      "answer": "1) Fon toplama hizmetleri (vadesiz/vadeli mevduat),\n2) Fon kullandırma (nakdi kredi) hizmetleri (ihtiyaç, konut, ticari kredi),\n3) Gayrinakdi kredi hizmetleri (teminat mektubu, akreditif),\n4) Aracılık ve danışmanlık hizmetleri (havale/EFT, yatırım danışmanlığı, kiralık kasa)."
-    },
-    {
-      "id": "bnk-u1-33",
-      "unit": "Bankacılıkla İlgili Genel Bilgiler",
-      "outcome": "Bankacılıkta hizmet pazarlamayı açıklar.",
-      "type": "openEnded",
-      "difficulty": "medium",
-      "points": 10,
-      "stem": "Hizmet pazarlamasını etkileyen 'iç faktörler' ile 'dış faktörlere' ikişer örnek vererek aralarındaki farkı belirtiniz.",
-      "options": [],
-      "answer": "İç faktörler bankanın kontrol edebildiği unsurlardır (ör. personel eğitimi, teknoloji altyapısı, ürün çeşitliliği, fiyatlandırma). Dış faktörler ise bankanın doğrudan kontrol edemediği, ancak uyum sağlaması gereken çevresel unsurlardır (ör. yasal düzenlemeler, faiz/enflasyon ortamı, rekabet, demografik ve kültürel değişimler)."
-    },
-    {
-      "id": "bnk-u1-34",
-      "unit": "Bankacılıkla İlgili Genel Bilgiler",
-      "outcome": "Bankacılıkta hizmet pazarlamayı açıklar.",
-      "type": "openEnded",
-      "difficulty": "easy",
-      "points": 5,
-      "stem": "Bankacılıkta 'çapraz satış' kavramını kısaca tanımlayıp bir örnek veriniz.",
-      "options": [],
-      "answer": "Çapraz satış, mevcut bir müşteriye kullandığı ana ürün veya hizmete ek olarak ilgili başka bir banka ürününün sunulmasıdır. Örneğin maaş hesabı açan bir müşteriye kredi kartı, otomatik fatura ödeme talimatı veya bireysel emeklilik/yatırım fonu önerilmesi çapraz satıştır."
+      "answer": "Mevcut müşteriye kullandığı ana ürüne ek olarak başka bir banka ürününün satılmasıdır. Örnek: Maaş hesabı açan müşteriye kredi kartı veya otomatik fatura ödeme talimatı sunulması."
     },
     {
       "id": "bnk-u2-01",
@@ -417,86 +329,86 @@
       "type": "openEnded",
       "difficulty": "easy",
       "points": 5,
-      "stem": "Mevduat ve mudi kavramlarını tanımlayarak vadesine göre mevduat türlerini yazınız.",
+      "stem": "Mevduat ve mudi kavramlarını tanımlayınız.",
       "options": [],
-      "answer": "Mevduat, gerçek veya tüzel kişilerin bankalara belirli bir süre veya istendiğinde çekilmek üzere yatırdığı paradır; bu parayı yatıran kişiye mudi denir. Vadesine göre mevduat; vadesiz mevduat, vadeli mevduat, ihbarlı mevduat ve birikimli mevduat olarak sınıflandırılır."
+      "answer": "Mevduat, gerçek veya tüzel kişilerin bankalara istendiğinde veya belirli bir vade sonunda çekilmek üzere yatırdığı paradır. Bankaya para yatıran kişiye ise mudi denir."
     },
     {
       "id": "bnk-u2-02",
       "unit": "Banka İşlemleri",
       "outcome": "Banka işlemleri ile ilgili temel kavramları açıklar.",
       "type": "openEnded",
-      "difficulty": "medium",
-      "points": 10,
-      "stem": "Müşterek mevduat hesaplarında 'teselsüllü hesap' ile 'teselsülsüz hesap' arasındaki farkı açıklayınız.",
+      "difficulty": "easy",
+      "points": 5,
+      "stem": "Vadesine göre mevduat türlerini yazınız.",
       "options": [],
-      "answer": "Teselsüllü müşterek hesapta hesap sahiplerinden her biri diğerlerinin onayı olmaksızın tek başına hesaptan para çekebilir ve işlem yapabilir. Teselsülsüz müşterek hesapta ise hesaptan para çekilebilmesi veya talimat verilebilmesi için tüm hesap sahiplerinin birlikte hareket etmesi (ortak imzası) gerekir."
+      "answer": "1) Vadesiz mevduat\n2) Vadeli mevduat\n3) İhbarlı mevduat\n4) Birikimli mevduat"
     },
     {
       "id": "bnk-u2-03",
       "unit": "Banka İşlemleri",
       "outcome": "Banka işlemleri ile ilgili temel kavramları açıklar.",
       "type": "openEnded",
-      "difficulty": "medium",
-      "points": 10,
-      "stem": "Geri ödeme şekillerine göre taksitli kredi, spot kredi, rotatif kredi ve kredili mevduat hesabı (KMH) türlerini kısaca açıklayınız.",
+      "difficulty": "easy",
+      "points": 5,
+      "stem": "Mudilerine (hesap sahiplerine) göre mevduat türlerini yazınız.",
       "options": [],
-      "answer": "• Taksitli kredi: Anapara ve faizin belirli aralıklarla eşit veya planlı taksitlerle ödendiği kredidir.\n• Spot kredi: Faiz oranı ve vadesi başlangıçta sabitlenen, anapara ve faizi vade sonunda tek seferde ödenen kredidir.\n• Rotatif kredi: Belirlenen limit dâhilinde istenildiği zaman kullanılıp geri ödenebilen, değişken faizli esnek ticari kredidir.\n• KMH (ek hesap): Vadesiz hesap bakiyesi yetersiz olduğunda tanımlı limit kadar nakit çekim ve ödeme imkânı sunan kısa vadeli kredidir."
+      "answer": "Tasarruf mevduatı, ticari kuruluşlar mevduatı, resmî kuruluşlar mevduatı, bankalararası mevduat ve diğer kuruluşlar mevduatı."
     },
     {
       "id": "bnk-u2-04",
       "unit": "Banka İşlemleri",
       "outcome": "Banka işlemleri ile ilgili temel kavramları açıklar.",
       "type": "openEnded",
-      "difficulty": "easy",
-      "points": 5,
-      "stem": "Nakdi kredi ile gayrinakdi kredi arasındaki temel farkı birer örnek vererek belirtiniz.",
+      "difficulty": "medium",
+      "points": 10,
+      "stem": "Müşterek hesaplarda 'teselsüllü hesap' ile 'teselsülsüz hesap' arasındaki fark nedir?",
       "options": [],
-      "answer": "Nakdi kredide banka müşteriye doğrudan para (nakit) kullandırır (ör. ihtiyaç, taşıt, ticari kredi). Gayrinakdi kredide ise banka doğrudan nakit ödemez, müşterinin bir taahhüdünü veya ödemesini garanti eder (ör. teminat mektubu, akreditif, aval)."
+      "answer": "• Teselsüllü hesap: Hesap sahiplerinden her biri tek başına para çekebilir ve işlem yapabilir.\n• Teselsülsüz hesap: İşlem yapılabilmesi ve para çekilebilmesi için tüm hesap sahiplerinin birlikte imza/onay vermesi gerekir."
     },
     {
       "id": "bnk-u2-05",
       "unit": "Banka İşlemleri",
       "outcome": "Banka işlemleri ile ilgili temel kavramları açıklar.",
       "type": "openEnded",
-      "difficulty": "medium",
-      "points": 10,
-      "stem": "Bankacılıkta kredilendirmenin dört temel ilkesini (güven, akışkanlık, verimlilik, uygunluk) kısaca açıklayınız.",
+      "difficulty": "easy",
+      "points": 5,
+      "stem": "Reşit olmayan (18 yaşından küçük) bireyler tek başına mevduat hesabı açabilir mi? Açıklayınız.",
       "options": [],
-      "answer": "1) Güven (emniyet): Kredinin anapara ve faiziyle birlikte zamanında geri ödenebilir olmasıdır.\n2) Akışkanlık (likidite): Kredilerin bankanın nakit dengesini bozmayacak vadelerde ve geri dönüş hızında verilmesidir.\n3) Verimlilik (kârlılık): Kullandırılan kredinin bankaya yeterli net gelir ve ekonomiye katma değer sağlamasıdır.\n4) Uygunluk: Kredinin müşterinin gerçek ihtiyacına, yasal mevzuata ve bankanın kredi politikasına uygun olmasıdır."
+      "answer": "Hayır. Reşit olmayan bireyler yasal temsilcileri (veli veya vasi) olmadan tek başına mevduat hesabı açamazlar."
     },
     {
       "id": "bnk-u2-06",
       "unit": "Banka İşlemleri",
       "outcome": "Banka işlemleri ile ilgili temel kavramları açıklar.",
       "type": "openEnded",
-      "difficulty": "medium",
-      "points": 10,
-      "stem": "Bir banka kredisinin başvurudan geri ödemeye kadar izlediği temel süreç aşamalarını sırasıyla yazınız.",
+      "difficulty": "easy",
+      "points": 5,
+      "stem": "Bankalardaki mevduat, emanet ve alacaklarda zaman aşımı süresi kaç yıldır? Süre dolunca hangi kuruma devredilir?",
       "options": [],
-      "answer": "1) Kredi başvurusu ve gerekli belgelerin toplanması,\n2) İstihbarat, mali analiz ve kredi notu/risk değerlendirmesi,\n3) Yetkili merci tarafından kredi tahsis/onay kararı verilmesi,\n4) Sözleşme imzalanması ve teminatların alınması,\n5) Kredinin kullandırılması (ödeme),\n6) Geri ödemelerin takibi, izleme ve kredinin kapatılması."
+      "answer": "Son işlem, talep veya yazılı talimat tarihinden itibaren 10 yıldır. Zaman aşımına uğrayan tutarlar duyuru sonrası Tasarruf Mevduatı Sigorta Fonuna (TMSF) devredilir."
     },
     {
       "id": "bnk-u2-07",
       "unit": "Banka İşlemleri",
       "outcome": "Banka işlemleri ile ilgili temel kavramları açıklar.",
       "type": "openEnded",
-      "difficulty": "easy",
-      "points": 5,
-      "stem": "Findeks kredi notu hangi sayı aralığındadır ve Türkiye Bankalar Birliği (TBB) Risk Merkezi ne amaçla kullanılır?",
+      "difficulty": "medium",
+      "points": 10,
+      "stem": "Taksitli kredi, spot kredi, rotatif kredi ve kredili mevduat hesabı (KMH) türlerini birer cümleyle açıklayınız.",
       "options": [],
-      "answer": "Findeks kredi notu 1 ile 1900 arasında değer alır; not yükseldikçe kredi geri ödeme güvenilirliği artar. TBB Risk Merkezi ise gerçek ve tüzel kişilerin tüm bankalardaki kredi limit, borç, ödeme performansı ve çek/senet bilgilerini toplayıp paylaşarak kredi risk değerlendirmesine veri sağlar."
+      "answer": "• Taksitli kredi: Anapara ve faizin belirli aralıklarla taksit hâlinde ödendiği kredidir.\n• Spot kredi: Faizi ve vadesi sabit olan, vade sonunda tek seferde ödenen kredidir.\n• Rotatif kredi: Tanımlı limit içinde istenildiği zaman kullanılıp ödenebilen değişken faizli esnek ticari kredidir.\n• KMH (ek hesap): Vadesiz hesap bakiyesi yetersiz olduğunda limit dâhilinde eksi bakiyeden kullanım sağlayan kısa vadeli kredidir."
     },
     {
       "id": "bnk-u2-08",
       "unit": "Banka İşlemleri",
       "outcome": "Banka işlemleri ile ilgili temel kavramları açıklar.",
       "type": "openEnded",
-      "difficulty": "medium",
-      "points": 10,
-      "stem": "Kredi teminat türlerini 'şahsi teminat' ve 'maddi teminat' olarak sınıflandırıp her birine ikişer örnek veriniz.",
+      "difficulty": "easy",
+      "points": 5,
+      "stem": "Nakdi kredi ile gayrinakdi kredi arasındaki farkı ikişer örnekle yazınız.",
       "options": [],
-      "answer": "Şahsi teminatta borçlunun yanı sıra bir üçüncü kişi malvarlığı ile borcu garanti eder (ör. kefalet, aval/garanti sözleşmesi). Maddi teminatta ise doğrudan taşınır, taşınmaz veya finansal bir varlık güvence olarak gösterilir (ör. gayrimenkul ipoteği, taşıt/mevduat/menkul kıymet rehni, ticari işletme rehni)."
+      "answer": "• Nakdi kredi: Doğrudan para olarak kullandırılan kredidir (ör. ihtiyaç kredisi, konut kredisi).\n• Gayrinakdi kredi: Nakit ödemeksizin bankanın müşterinin taahhüdünü garanti ettiği kredidir (ör. teminat mektubu, akreditif)."
     },
     {
       "id": "bnk-u2-09",
@@ -505,9 +417,9 @@
       "type": "openEnded",
       "difficulty": "medium",
       "points": 10,
-      "stem": "Yatırım fonu ve TEFAS kavramlarını açıklayarak A tipi ve B tipi yatırım fonları arasındaki tarihsel/içerik farkını belirtiniz.",
+      "stem": "Kredilendirmede uyulan dört temel ilkeyi yazıp kısaca açıklayınız.",
       "options": [],
-      "answer": "Yatırım fonu, tasarruf sahiplerinden toplanan paralarla profesyonel portföy yöneticilerince oluşturulan ortak yatırım havuzudur. TEFAS (Türkiye Elektronik Fon Alım Satım Platformu), farklı portföy yönetim şirketlerinin fonlarına tek bir platform üzerinden alım-satım imkânı tanır. A tipi fonlar portföyünde ağırlıklı olarak hisse senedi gibi yüksek riskli/getirili araçlar barındırırken, B tipi fonlar tahvil, bono ve repo gibi daha düşük riskli sabit getirili araçlara yatırım yapar."
+      "answer": "1) Güven (emniyet): Kredinin zamanında geri ödenebilir olması.\n2) Akışkanlık (likidite): Kredinin bankanın nakit dengesini bozmayacak vade ve dönüş hızında verilmesi.\n3) Verimlilik (kârlılık): Bankaya gelir, ekonomiye katma değer sağlaması.\n4) Uygunluk: Müşterinin ihtiyacına, mevzuata ve banka politikasına uygun olması."
     },
     {
       "id": "bnk-u2-10",
@@ -516,9 +428,9 @@
       "type": "openEnded",
       "difficulty": "medium",
       "points": 10,
-      "stem": "Döviz, kambiyo, konvertibilite ve çapraz kur kavramlarını birer cümleyle açıklayınız.",
+      "stem": "Bankada kredi kullandırım aşamalarını sırasıyla yazınız.",
       "options": [],
-      "answer": "• Döviz: Yabancı ülke paralarına ve bunlarla ödeme yapmayı sağlayan araçlara (çek, havale, kaydi para) verilen genel addır.\n• Kambiyo: Döviz ve yabancı paraya dayalı ödeme araçlarının alım-satımı ile dış ödeme işlemlerinin bütünüdür.\n• Konvertibilite: Bir ülke parasının serbestçe diğer yabancı paralara çevrilebilme özelliğidir.\n• Çapraz kur: İki farklı yabancı para biriminin üçüncü bir para birimi (genellikle TL veya ABD doları) üzerinden hesaplanan birbirine oranıdır."
+      "answer": "1) Başvuru ve belgelerin alınması\n2) İstihbarat, mali analiz ve kredi risk değerlendirmesi\n3) Kredi tahsis/onay kararı\n4) Sözleşme imzalanması ve teminatların alınması\n5) Kredinin kullandırılması\n6) Geri ödeme takibi ve kredinin kapatılması"
     },
     {
       "id": "bnk-u2-11",
@@ -527,9 +439,9 @@
       "type": "openEnded",
       "difficulty": "easy",
       "points": 5,
-      "stem": "Repo ile ters repo kavramları arasındaki farkı kısaca açıklayınız.",
+      "stem": "Findeks kredi notu hangi aralıkta değer alır? TBB Risk Merkezinin görevi nedir?",
       "options": [],
-      "answer": "Repo, bir menkul kıymetin belirli bir vade sonunda önceden belirlenen fiyattan geri alınmak üzere satılmasıdır (banka açısından fon sağlama işlemidir). Ters repo ise aynı işlemin alıcı tarafıdır; yani menkul kıymetin vade sonunda geri satılmak üzere satın alınmasıdır (fon kullandırma/yatırım işlemidir)."
+      "answer": "Findeks kredi notu 1 ile 1900 arasındadır; not arttıkça kredi riski azalır. TBB Risk Merkezi, kişi ve kurumların tüm bankalardaki kredi, limit, ödeme performansı ve çek/senet bilgilerini toplayıp paylaşır."
     },
     {
       "id": "bnk-u2-12",
@@ -538,53 +450,53 @@
       "type": "openEnded",
       "difficulty": "easy",
       "points": 5,
-      "stem": "Türkiye'de kullanılan IBAN numarası kaç haneden oluşur ve ilk 4 hanesi neyi temsil eder?",
+      "stem": "Kredilerde şahsi teminat ve maddi teminat türlerine ikişer örnek veriniz.",
       "options": [],
-      "answer": "Türkiye'de kullanılan IBAN toplam 26 haneden oluşur. İlk 2 hane ülke kodunu ('TR'), sonraki 2 hane ise hata denetimi için kullanılan kontrol basamaklarını temsil eder."
+      "answer": "• Şahsi teminat: Kefalet, aval (garanti sözleşmesi).\n• Maddi teminat: Gayrimenkul ipoteği, taşıt/mevduat/menkul kıymet rehni."
     },
     {
       "id": "bnk-u2-13",
       "unit": "Banka İşlemleri",
-      "outcome": "Bankacılık İşlemlerini açıklar.",
+      "outcome": "Banka işlemleri ile ilgili temel kavramları açıklar.",
       "type": "openEnded",
       "difficulty": "easy",
       "points": 5,
-      "stem": "Bireysel bankacılık hizmetlerinin temel işlem gruplarından beşini yazınız.",
+      "stem": "Yatırım fonu ve TEFAS kavramlarını kısaca tanımlayınız.",
       "options": [],
-      "answer": "1) Mevduat ve hesap işlemleri (vadesiz/vadeli, KMH), 2) Para transferleri (havale, EFT, FAST, SWIFT), 3) Kart işlemleri (banka, kredi, sanal kart), 4) Fatura ve otomatik ödeme işlemleri, 5) Bireysel krediler, 6) Yatırım ve BES işlemleri, 7) Dijital/QR/NFC bankacılık işlemleri."
+      "answer": "Yatırım fonu, tasarruf sahiplerinden toplanan paraların profesyonel portföy yöneticilerince sermaye piyasası araçlarında değerlendirildiği ortak havuzdur. TEFAS ise farklı kurumların yatırım fonlarının tek platformdan alınıp satılmasını sağlayan sistemdir."
     },
     {
       "id": "bnk-u2-14",
       "unit": "Banka İşlemleri",
-      "outcome": "Bankacılık İşlemlerini açıklar.",
+      "outcome": "Banka işlemleri ile ilgili temel kavramları açıklar.",
       "type": "openEnded",
       "difficulty": "medium",
       "points": 10,
-      "stem": "Ticari bankacılık kapsamında sunulan faktoring, finansal kiralama (leasing) ve nakit yönetimi hizmetlerini kısaca açıklayınız.",
+      "stem": "Döviz, kambiyo, konvertibilite ve çapraz kur terimlerini tanımlayınız.",
       "options": [],
-      "answer": "• Faktoring: İşletmelerin vadeli alacaklarını (faturalarını) faktoring kuruluşuna devrederek vadeden önce nakde çevirmesi ve tahsilat/garanti hizmeti almasıdır.\n• Finansal kiralama (leasing): Yatırım mallarının (makine, araç, ekipman) kiralama şirketi tarafından alınıp belirli kira bedeli karşılığında işletmeye kullandırılmasıdır.\n• Nakit yönetimi: Şirketlerin tahsilat, toplu ödeme, çek/senet yönetimi ve hesap bakiyelerinin tek merkezden planlanıp optimize edilmesidir."
+      "answer": "• Döviz: Yabancı ülke paraları ve bunlarla ödeme sağlayan araçlardır.\n• Kambiyo: Döviz ve yabancı paraya dayalı ödeme araçlarının alım-satım işlemlerinin bütünüdür.\n• Konvertibilite: Bir ülke parasının serbestçe diğer yabancı paralara çevrilebilme özelliğidir.\n• Çapraz kur: İki yabancı paranın üçüncü bir para birimi üzerinden birbirine oranlanmasıdır."
     },
     {
       "id": "bnk-u2-15",
       "unit": "Banka İşlemleri",
-      "outcome": "Bankacılık İşlemlerini açıklar.",
+      "outcome": "Banka işlemleri ile ilgili temel kavramları açıklar.",
       "type": "openEnded",
       "difficulty": "easy",
       "points": 5,
-      "stem": "Ödeme aracı ile ödeme sistemi arasındaki farkı birer örnekle açıklayınız.",
+      "stem": "Kaydi döviz ile efektif arasındaki farkı yazınız.",
       "options": [],
-      "answer": "Ödeme aracı, ödemeyi gerçekleştirmek için kullanılan fiziksel veya dijital araçtır (ör. kredi kartı, çek, nakit, QR kod). Ödeme sistemi ise bu araçların kullanıldığı transferlerin takasını ve mutabakatını sağlayan kurumsal ve teknik altyapıdır (ör. EFT, FAST, kartlı takas sistemi)."
+      "answer": "Kaydi döviz banka hesaplarında elektronik ortamda tutulan yabancı paradır. Efektif ise fiziki kâğıt para (banknot) şeklindeki yabancı paradır."
     },
     {
       "id": "bnk-u2-16",
       "unit": "Banka İşlemleri",
-      "outcome": "Bankacılık İşlemlerini açıklar.",
+      "outcome": "Banka işlemleri ile ilgili temel kavramları açıklar.",
       "type": "openEnded",
       "difficulty": "easy",
       "points": 5,
-      "stem": "Havale işleminde yer alan üç tarafı (amir, lehtar, banka) kısaca tanımlayınız.",
+      "stem": "Repo ile ters repo arasındaki farkı ve Türkiye'de IBAN'ın kaç haneden oluştuğunu yazınız.",
       "options": [],
-      "answer": "Amir, havale talimatını vererek parayı gönderen kişidir. Lehtar, gönderilen parayı teslim alacak olan alıcıdır. Banka ise amirin talimatını yerine getirip aynı banka bünyesinde fon aktarımını gerçekleştiren aracı kurumdur."
+      "answer": "• Repo: Menkul kıymetin belirli bir vade sonunda geri alınmak üzere satılmasıdır (fon sağlama).\n• Ters repo: Menkul kıymetin belirli bir vade sonunda geri satılmak üzere alınmasıdır (fon kullandırma).\n• IBAN: Türkiye'de 26 haneden oluşur (ilk 2 hane 'TR', sonraki 2 hane kontrol basamağıdır)."
     },
     {
       "id": "bnk-u2-17",
@@ -593,75 +505,75 @@
       "type": "openEnded",
       "difficulty": "easy",
       "points": 5,
-      "stem": "Bankalardaki mevduat, emanet ve alacaklarda zaman aşımı süresi ne kadardır ve süresi dolan tutarlar hangi kuruma devredilir?",
+      "stem": "Bireysel bankacılık işlemlerine altı örnek veriniz.",
       "options": [],
-      "answer": "Son işlem, talep veya yazılı talimat tarihinden itibaren 10 yıl boyunca aranmayan mevduat, emanet ve alacaklar zaman aşımına uğrar ve yasal duyuru sürecinin ardından Tasarruf Mevduatı Sigorta Fonuna (TMSF) devredilir."
+      "answer": "Vadesiz/vadeli mevduat ve KMH, havale/EFT/FAST/SWIFT, banka/kredi/sanal kart işlemleri, fatura ve otomatik ödeme talimatları, bireysel krediler, yatırım fonu/BES işlemleri (ve dijital/QR/NFC işlemleri)."
     },
     {
       "id": "bnk-u2-18",
       "unit": "Banka İşlemleri",
       "outcome": "Bankacılık İşlemlerini açıklar.",
       "type": "openEnded",
-      "difficulty": "medium",
-      "points": 10,
-      "stem": "Virman, havale, EFT ve FAST işlemlerini banka kapsamı, işlem saati ve hesaba geçiş hızı bakımından karşılaştırınız.",
+      "difficulty": "easy",
+      "points": 5,
+      "stem": "Ticari bankacılık işlemlerine beş örnek veriniz.",
       "options": [],
-      "answer": "• Virman: Aynı kişinin aynı bankadaki kendi hesapları arasındaki 7/24 anlık aktarımdır.\n• Havale: Aynı bankadaki farklı kişilerin hesapları arasındaki 7/24 anlık transferdir.\n• EFT: Farklı bankalar arasında yalnızca iş günleri ve mesai saatlerinde (genelde 08.30–17.15) yapılan, aynı gün veya sonraki iş gününde hesaba geçen TL transferidir.\n• FAST: Farklı bankalar arasında 7/24 kesintisiz çalışan ve saniyeler içinde tamamlanan anlık TL transfer sistemidir."
+      "answer": "Ticari mevduat hesabı, ticari krediler, nakit yönetimi, faktoring, finansal kiralama (leasing), toplu maaş/tedarikçi ödemeleri ve POS/sanal POS hizmetleri."
     },
     {
       "id": "bnk-u2-19",
       "unit": "Banka İşlemleri",
       "outcome": "Bankacılık İşlemlerini açıklar.",
       "type": "openEnded",
-      "difficulty": "easy",
-      "points": 5,
-      "stem": "FAST ile kullanılan Kolay Adres Sistemi (KOLAS) nedir? Ne tür bilgiler IBAN yerine eşleştirilebilir?",
+      "difficulty": "medium",
+      "points": 10,
+      "stem": "Ticari bankacılıkta faktoring ve finansal kiralama (leasing) hizmetlerini tanımlayınız.",
       "options": [],
-      "answer": "KOLAS, para transferlerinde uzun IBAN numarası yerine akılda kalıcı kişisel bilgilerin alıcı hesaba tanımlanmasını sağlayan sistemdir. Cep telefonu numarası, T.C. kimlik numarası, vergi kimlik numarası, e-posta adresi veya pasaport numarası eşleştirilebilir."
+      "answer": "• Faktoring: İşletmelerin vadeli alacaklarını (faturalarını) faktoring şirketine devrederek vadesinden önce nakde çevirmesidir.\n• Finansal kiralama (leasing): Yatırım malının kiralama şirketi tarafından satın alınıp kira bedeli karşılığında işletmeye kullandırılmasıdır."
     },
     {
       "id": "bnk-u2-20",
       "unit": "Banka İşlemleri",
       "outcome": "Bankacılık İşlemlerini açıklar.",
       "type": "openEnded",
-      "difficulty": "medium",
-      "points": 10,
-      "stem": "SWIFT (BIC) kodu kaç haneden oluşur? Kodun bölümlerini sırasıyla yazınız ve IBAN ile farkını belirtiniz.",
+      "difficulty": "easy",
+      "points": 5,
+      "stem": "İş yerlerinde kullanılan fiziki POS ile sanal POS arasındaki fark nedir?",
       "options": [],
-      "answer": "SWIFT/BIC kodu 8 veya 11 büyük harf/rakamdan oluşur:\n• İlk 4 karakter: Banka kodu,\n• Sonraki 2 karakter: Ülke kodu (Türkiye için TR),\n• Sonraki 2 karakter: Yerel kod (genel merkez/şehir),\n• Son 3 karakter (varsa): Şube kodu (yoksa XXX merkez şubedir).\nFarkı: SWIFT kodu bankayı ve şubeyi tanımlarken, IBAN doğrudan alıcının belirli hesabını tanımlar; uluslararası döviz transferlerinde (genelde 1–3 iş günü) ikisi birlikte kullanılır."
+      "answer": "Fiziki POS iş yerinde kartla yüz yüze ödeme almayı sağlayan cihazdır. Sanal POS ise e-ticaret siteleri üzerinden internetten çevrim içi kartlı ödeme almayı sağlayan yazılımdır."
     },
     {
       "id": "bnk-u2-21",
       "unit": "Banka İşlemleri",
       "outcome": "Bankacılık İşlemlerini açıklar.",
       "type": "openEnded",
-      "difficulty": "easy",
-      "points": 5,
-      "stem": "Banka dışı para transfer sistemlerinin temel özelliğini yazarak ne zaman tercih edildiğini kısaca belirtiniz.",
+      "difficulty": "medium",
+      "points": 10,
+      "stem": "Banka kartı, kredi kartı ve sanal kart arasındaki farkları yazınız.",
       "options": [],
-      "answer": "Banka dışı para transfer sistemleri, gönderici veya alıcının banka hesabı olması zorunlu olmaksızın yurt içi ve yurt dışına hızlı para gönderip almayı sağlar. Banka hesabı olmayan kişiler, acil nakit gönderimleri veya uluslararası bireysel transferlerde tercih edilir."
+      "answer": "• Banka kartı: Doğrudan vadesiz mevduat hesabındaki bakiye kadar harcama ve nakit çekim sağlar.\n• Kredi kartı: Bankanın tanıdığı kredi limiti dâhilinde harcama yapıp son ödeme tarihinde veya taksitli geri ödeme imkânı verir.\n• Sanal kart: İnternet alışverişlerinde güvenlik için asıl karta bağlı oluşturulan, istenen limit tanımlanabilen fiziki olmayan karttır."
     },
     {
       "id": "bnk-u2-22",
       "unit": "Banka İşlemleri",
       "outcome": "Bankacılık İşlemlerini açıklar.",
       "type": "openEnded",
-      "difficulty": "medium",
-      "points": 10,
-      "stem": "Farklı bir bankaya ait çekin tahsilatında Takas Odasının işlevini açıklayınız.",
+      "difficulty": "easy",
+      "points": 5,
+      "stem": "Bankaların kamu veya özel kurumlar adına yaptığı tahsilat hizmetlerine beş örnek veriniz.",
       "options": [],
-      "answer": "Bir müşteri başka bir bankanın çekini kendi bankasına ibraz ettiğinde bankalar her çek için tek tek nakit taşımak yerine Takas Odası aracılığıyla mahsuplaşma yapar. Takas Odası, gün sonunda bankaların birbirinden alacak ve verecek çek tutarlarını netleştirerek ödemelerin güvenli ve hızlı tamamlanmasını sağlar."
+      "answer": "Elektrik/su/doğalgaz/internet fatura ödemeleri, vergi ve harç tahsilatları, SGK primleri, HGS geçiş ücretleri, trafik cezaları ve üniversite/okul harçları."
     },
     {
       "id": "bnk-u2-23",
       "unit": "Banka İşlemleri",
       "outcome": "Bankacılık İşlemlerini açıklar.",
       "type": "openEnded",
-      "difficulty": "medium",
-      "points": 10,
-      "stem": "Bankalarda kaydi döviz ile fiziki efektif arasındaki farkı ve alış-satış kur farkının (marjın) nedenini açıklayınız.",
+      "difficulty": "easy",
+      "points": 5,
+      "stem": "Ödeme aracı ile ödeme sistemi arasındaki farkı birer örnekle yazınız.",
       "options": [],
-      "answer": "Kaydi döviz, banka hesaplarında elektronik ortamda tutulan ve transfer edilen yabancı paradır. Efektif ise fiziki kâğıt para (banknot) hâlindeki yabancı paradır. Efektif işlemlerinde nakit taşıma, saklama, sayım, sigorta ve sahtecilik kontrol maliyetleri bulunduğundan efektif alış-satış kurları ile kaydi döviz kurları arasında fark oluşur."
+      "answer": "Ödeme aracı, ödemeyi yapmakta kullanılan araçtır (ör. kredi kartı, çek, QR kod). Ödeme sistemi ise bu ödemelerin transfer ve mutabakatını sağlayan altyapıdır (ör. EFT, FAST)."
     },
     {
       "id": "bnk-u2-24",
@@ -670,9 +582,97 @@
       "type": "openEnded",
       "difficulty": "easy",
       "points": 5,
-      "stem": "Dijital bankacılıkta müşteri güvenliğini sağlamak için uyulması gereken temel güvenlik kurallarından dördünü yazınız.",
+      "stem": "Bankacılıkta virman işlemi nedir?",
       "options": [],
-      "answer": "Güçlü ve benzersiz parola kullanmak, iki aşamalı/çok faktörlü doğrulama (SMS/mobil onay) etkinleştirmek, ortak veya güvensiz Wi-Fi ağlarından işlem yapmamak, oltalama (phishing) bağlantı ve sahte aramalara karşı şifre paylaşmamak ve resmi uygulama mağazalarını kullanmak."
+      "answer": "Aynı kişinin aynı bankada bulunan kendi hesapları arasında (ör. vadesiz hesaptan vadeli hesaba veya TL'den döviz hesabına) yapılan para aktarımıdır."
+    },
+    {
+      "id": "bnk-u2-25",
+      "unit": "Banka İşlemleri",
+      "outcome": "Bankacılık İşlemlerini açıklar.",
+      "type": "openEnded",
+      "difficulty": "easy",
+      "points": 5,
+      "stem": "Havale işlemi nedir? Havalenin üç tarafını yazınız.",
+      "options": [],
+      "answer": "Havale, aynı banka bünyesindeki farklı kişilerin hesapları arasında yapılan para transferidir. Tarafları: Amir (gönderen), lehtar (alıcı) ve banka (aracı kurum)."
+    },
+    {
+      "id": "bnk-u2-26",
+      "unit": "Banka İşlemleri",
+      "outcome": "Bankacılık İşlemlerini açıklar.",
+      "type": "openEnded",
+      "difficulty": "easy",
+      "points": 5,
+      "stem": "EFT nedir? Türkiye'de genel EFT saatleri ve geç EFT uygulaması nedir?",
+      "options": [],
+      "answer": "EFT, farklı bankalar arasında Türk lirası ile TCMB sistemi üzerinden yapılan elektronik para transferidir. Genel çalışma saatleri iş günlerinde 08.30–17.15 arasındadır. Geç EFT, normal saatlere yakın/sonrası (genelde 16.00–17.30) farklı ücret ve limitlerle yapılan EFT işlemidir."
+    },
+    {
+      "id": "bnk-u2-27",
+      "unit": "Banka İşlemleri",
+      "outcome": "Bankacılık İşlemlerini açıklar.",
+      "type": "openEnded",
+      "difficulty": "medium",
+      "points": 10,
+      "stem": "FAST (Fonların Anlık ve Sürekli Transferi) sistemi ile EFT arasındaki üç temel farkı yazınız.",
+      "options": [],
+      "answer": "1) Zaman: EFT yalnızca iş günleri mesai saatlerinde yapılırken FAST 7/24 kesintisiz çalışır.\n2) Hız: EFT'nin hesaba geçmesi süre alabilirken FAST saniyeler içinde tamamlanır.\n3) Kolay Adres: FAST'ta IBAN yerine telefon, T.C. kimlik no, VKN veya e-posta gibi kolay adresler kullanılabilir."
+    },
+    {
+      "id": "bnk-u2-28",
+      "unit": "Banka İşlemleri",
+      "outcome": "Bankacılık İşlemlerini açıklar.",
+      "type": "openEnded",
+      "difficulty": "easy",
+      "points": 5,
+      "stem": "Kolay Adres Sistemi (KOLAS) kapsamında IBAN ile eşleştirilebilecek beş bilgiyi yazınız.",
+      "options": [],
+      "answer": "Cep telefonu numarası, T.C. kimlik numarası, vergi kimlik numarası (VKN), e-posta adresi ve pasaport numarası."
+    },
+    {
+      "id": "bnk-u2-29",
+      "unit": "Banka İşlemleri",
+      "outcome": "Bankacılık İşlemlerini açıklar.",
+      "type": "openEnded",
+      "difficulty": "medium",
+      "points": 10,
+      "stem": "SWIFT (BIC) kodu kaç haneden oluşur? Kodun bölümlerini, IBAN ile farkını ve ortalama işlem süresini yazınız.",
+      "options": [],
+      "answer": "8 veya 11 karakterden oluşur: İlk 4 karakter banka kodu, sonraki 2 karakter ülke kodu (Türkiye için 'TR'), sonraki 2 karakter yerel kod, son 3 karakter (varsa) şube kodu ('XXX' merkez şube).\nFarkı: SWIFT bankayı tanımlar, IBAN ise hesabı tanımlar. SWIFT transferleri genellikle 1–3 iş günü içinde tamamlanır."
+    },
+    {
+      "id": "bnk-u2-30",
+      "unit": "Banka İşlemleri",
+      "outcome": "Bankacılık İşlemlerini açıklar.",
+      "type": "openEnded",
+      "difficulty": "easy",
+      "points": 5,
+      "stem": "Banka dışı para transfer sistemlerinin temel özelliği nedir?",
+      "options": [],
+      "answer": "Gönderici veya alıcının banka hesabı bulunma zorunluluğu olmadan yurt içi ve yurt dışına para gönderilip alınabilmesini sağlayan sistemlerdir."
+    },
+    {
+      "id": "bnk-u2-31",
+      "unit": "Banka İşlemleri",
+      "outcome": "Bankacılık İşlemlerini açıklar.",
+      "type": "openEnded",
+      "difficulty": "easy",
+      "points": 5,
+      "stem": "Farklı bir bankaya ait çekin tahsilinde Takas Odasının görevi nedir?",
+      "options": [],
+      "answer": "Bankaların birbirlerine ait çekleri tek tek nakit taşımadan mahsuplaştırmasını ve gün sonunda net alacak-borç tutarlarını güvenli şekilde sonuçlandırmasını sağlamaktır."
+    },
+    {
+      "id": "bnk-u2-32",
+      "unit": "Banka İşlemleri",
+      "outcome": "Bankacılık İşlemlerini açıklar.",
+      "type": "openEnded",
+      "difficulty": "easy",
+      "points": 5,
+      "stem": "Kiralık kasa hizmeti nedir ve dijital bankacılıkta uyulması gereken dört temel güvenlik kuralını yazınız.",
+      "options": [],
+      "answer": "Kiralık kasa, bankanın güvenlikli bölümünde müşteriye kıymetli eşya ve belgelerini saklamak üzere tahsis ettiği özel kasadır.\nGüvenlik kuralları: Güçlü parola kullanmak, iki aşamalı doğrulama (2FA) açmak, ortak Wi-Fi ağlarından işlem yapmamak, oltalama (phishing) bağlantı ve sahte aramalara şifre vermemek."
     },
     {
       "id": "bnk-u3-01",
@@ -681,9 +681,9 @@
       "type": "openEnded",
       "difficulty": "easy",
       "points": 5,
-      "stem": "Türkiye'de bankaların uyguladığı Tek Düzen Hesap Planı (TDHP) ve TMS/TFRS uygulamaya geçiş tarihlerini yazınız.",
+      "stem": "Türkiye'de bankalarda Tek Düzen Hesap Planı (TDHP) ve TMS/TFRS hangi tarihlerde yürürlüğe girmiştir?",
       "options": [],
-      "answer": "Bankalar için Tek Düzen Hesap Planı (TDHP) 01.10.2002 tarihinde, Türkiye Muhasebe Standartları / Türkiye Finansal Raporlama Standartları (TMS/TFRS) ise 01.11.2006 tarihinde yürürlüğe girmiştir."
+      "answer": "Bankalar için TDHP 01.10.2002 tarihinde, TMS/TFRS ise 01.11.2006 tarihinde yürürlüğe girmiştir."
     },
     {
       "id": "bnk-u3-02",
@@ -692,9 +692,9 @@
       "type": "openEnded",
       "difficulty": "easy",
       "points": 5,
-      "stem": "Bankaların 'Kamu Yararını İlgilendiren Kuruluş (KAYİK)' sayılmasının muhasebe ve denetim açısından anlamını kısaca açıklayınız.",
+      "stem": "Bankaların KAYİK (Kamu Yararını İlgilendiren Kuruluş) statüsünde olmasının muhasebe açısından sonucu nedir?",
       "options": [],
-      "answer": "Bankalar çok sayıda tasarruf sahibinin fonlarını yönettikleri ve finansal istikrarı doğrudan etkiledikleri için KAYİK statüsündedir; bu nedenle finansal tablolarını TMS/TFRS'ye uygun hazırlamak ve bağımsız denetimden geçirmek zorundadırlar."
+      "answer": "Finansal tablolarını TMS/TFRS'ye uygun olarak hazırlamak ve bağımsız denetimden geçirmek zorundadırlar."
     },
     {
       "id": "bnk-u3-03",
@@ -703,20 +703,20 @@
       "type": "openEnded",
       "difficulty": "medium",
       "points": 10,
-      "stem": "Banka muhasebesini ticari işletme muhasebesinden ayıran beş temel özelliği yazınız.",
+      "stem": "Banka muhasebesinin beş temel özelliğini yazınız.",
       "options": [],
-      "answer": "1) Yaygın şube ağı nedeniyle işlemlerin merkez ve şubeler arasında yoğun mutabakat gerektirmesi,\n2) Şubeler arası işlemlerin '290 Şubeler Cari Hesabı' ile izlenmesi,\n3) Çok yoğun yabancı para (YP) ve kambiyo işlemlerinin bulunması,\n4) Bilanço dışı risk ve taahhütlerin nazım hesaplarda ayrıntılı takip edilmesi,\n5) Günlük yüksek işlem hacminin çekirdek bankacılık (core banking) yazılımlarıyla anlık muhasebeleştirilmesi."
+      "answer": "1) Yaygın şube ağı nedeniyle merkez-şube mutabakatı gerektirmesi\n2) Şubeler arası işlemlerin 290 Şubeler Cari Hesabı ile izlenmesi\n3) Yoğun yabancı para (YP) ve kambiyo işlemlerinin bulunması\n4) Taahhüt, teminat ve emanetlerin nazım hesaplarda izlenmesi\n5) İşlemlerin çekirdek bankacılık (core banking) yazılımlarıyla anlık kaydedilmesi"
     },
     {
       "id": "bnk-u3-04",
       "unit": "Banka Muhasebesi",
       "outcome": "Banka muhasebesi ile ilgili genel bilgileri açıklar.",
       "type": "openEnded",
-      "difficulty": "medium",
-      "points": 10,
-      "stem": "Banka muhasebesinde '290 Şubeler Cari Hesabı'nın işlevini bir örnek işlemle açıklayınız.",
+      "difficulty": "easy",
+      "points": 5,
+      "stem": "Banka muhasebesinde '290 Şubeler Cari Hesabı' ne amaçla kullanılır?",
       "options": [],
-      "answer": "290 Şubeler Cari Hesabı, aynı bankaya bağlı farklı şubelerin birbirleriyle gerçekleştirdiği para ve belge hareketlerini izlemek için kullanılan ara/karşılıklı hesaptır. Örneğin Ankara şubesinde hesabı olan bir müşteriye İstanbul şubesinden nakit ödeme yapıldığında, şubeler bu işlemi 290 Şubeler Cari Hesabı aracılığıyla kaydeder ve gün sonu/dönem sonu genel müdürlük mutabakatında bu hesaplar karşılıklı kapatılır."
+      "answer": "Aynı bankanın farklı şubeleri arasındaki para ve belge hareketlerini izlemek ve genel müdürlük mutabakatını sağlamak amacıyla kullanılan karşılıklı ara hesaptır."
     },
     {
       "id": "bnk-u3-05",
@@ -725,9 +725,9 @@
       "type": "openEnded",
       "difficulty": "easy",
       "points": 5,
-      "stem": "Bankalarda nazım (bilanço dışı) hesapların kullanılma amacını belirterek üç örnek veriniz.",
+      "stem": "Nazım (bilanço dışı) hesaplar ne amaçla kullanılır? Üç örnek veriniz.",
       "options": [],
-      "answer": "Nazım hesaplar, bankanın doğrudan aktif veya pasif toplamını etkilemeyen ancak gelecekte hak veya yükümlülük doğurabilecek taahhüt, teminat ve emanetleri izlemek için kullanılır. Örnekler: Teminat mektupları, akreditifler, alınan ipotek/kefaletler ve repo menkul kıymet emanetleri."
+      "answer": "Bankanın aktif veya pasifini doğrudan değiştirmeyen ancak gelecekte hak veya yükümlülük doğurabilecek taahhüt, teminat ve emanetleri izlemek için kullanılır. Örnek: Teminat mektupları, alınan ipotek/kefaletler, repo menkul kıymet emanetleri (996/998)."
     },
     {
       "id": "bnk-u3-06",
@@ -736,9 +736,9 @@
       "type": "openEnded",
       "difficulty": "easy",
       "points": 5,
-      "stem": "Çekirdek bankacılık (core banking) kavramını kısaca tanımlayınız.",
+      "stem": "Çekirdek bankacılık (core banking) nedir?",
       "options": [],
-      "answer": "Çekirdek bankacılık, bankanın tüm şube ve dijital kanallarından yapılan mevduat, kredi, transfer ve muhasebe işlemlerini tek bir merkezi veri tabanı üzerinde anlık ve bütünleşik olarak yürüten ana yazılım altyapısıdır."
+      "answer": "Bankanın tüm şube ve dijital kanallarından yapılan mevduat, kredi, transfer ve muhasebe işlemlerini tek merkezi veri tabanında anlık olarak yürüten yazılım altyapısıdır."
     },
     {
       "id": "bnk-u3-07",
@@ -747,9 +747,9 @@
       "type": "openEnded",
       "difficulty": "easy",
       "points": 5,
-      "stem": "Bankaların mevzuat gereği tutmak zorunda olduğu yasal defterlerden dördünü yazınız.",
+      "stem": "Bankaların tutmak zorunda olduğu yasal defterlerden dördünü yazınız.",
       "options": [],
-      "answer": "Yevmiye defteri, defter-i kebir (büyük defter), envanter defteri ve Banka ve Sigorta Muameleleri Vergisi (BSMV) defteri (ayrıca damga vergisi defteri ve karar/ortaklar pay defterleri; yevmiye ve kebir e-Defter olarak tutulur)."
+      "answer": "Yevmiye defteri, defter-i kebir (büyük defter), envanter defteri ve Banka ve Sigorta Muameleleri Vergisi (BSMV) defteri (ayrıca damga vergisi defteri; yevmiye ve kebir e-Defter olarak tutulur)."
     },
     {
       "id": "bnk-u3-08",
@@ -758,9 +758,9 @@
       "type": "openEnded",
       "difficulty": "easy",
       "points": 5,
-      "stem": "Bankalarda düzenlenen 'dekont' belgesinin vergi hukuku açısından önemini ve banka muhasebe fişi türlerini yazınız.",
+      "stem": "Bankalarda fatura yerine hangi belge düzenlenir? Bankada kullanılan üç muhasebe fişi türünü yazınız.",
       "options": [],
-      "answer": "Bankalar fatura yerine dekont düzenler; dekont yapılan işlemin resmi kanıtı ve muhasebe kaydının dayanağıdır. Bankalarda kullanılan temel fiş türleri: kasa tahsil fişi, kasa tediye fişi ve mahsup fişidir."
+      "answer": "Fatura yerine dekont düzenlenir. Üç fiş türü: Kasa tahsil fişi, kasa tediye fişi ve mahsup fişi."
     },
     {
       "id": "bnk-u3-09",
@@ -769,31 +769,31 @@
       "type": "openEnded",
       "difficulty": "medium",
       "points": 10,
-      "stem": "Şube muhasebesi ile merkez (genel müdürlük) muhasebesi arasındaki görev farkını ve mutabakatın önemini açıklayınız.",
+      "stem": "Bankalar Tek Düzen Hesap Planındaki (TDHP) 0'dan 9'a kadar 10 ana hesap grubunu yazınız.",
       "options": [],
-      "answer": "Şube muhasebesi günlük müşteri işlemlerini (mevduat, kredi, havale, kasa, efektif) kaydedip şube mizanını oluşturur. Merkez muhasebesi ise tüm şube verilerini konsolide eder, TCMB/EFT takas ilişkilerini, sermaye, vergi ve finansal raporlama süreçlerini yönetir. Şube ve merkez kayıtlarının günlük mutabakatı hataları, askıda kalan bakiyeleri ve suistimal risklerini önler."
+      "answer": "0: Dönen Değerler (010–099)\n1: Krediler (100–199)\n2: Yatırım Amaçlı Değerler ve Diğer Aktifler (200–299)\n3: Mevduat ve Diğer Yabancı Kaynaklar (300–399)\n4: Özkaynaklar (400–499)\n5: Faiz Gelirleri (500–599)\n6: Faiz Giderleri (600–699)\n7: Faiz Dışı Gelirler (700–799)\n8: Faiz Dışı Giderler (800–899)\n9: Nazım Hesaplar (900–999)"
     },
     {
       "id": "bnk-u3-10",
       "unit": "Banka Muhasebesi",
       "outcome": "Banka muhasebesi ile ilgili genel bilgileri açıklar.",
       "type": "openEnded",
-      "difficulty": "medium",
-      "points": 10,
-      "stem": "Bankalar Tek Düzen Hesap Planındaki (TDHP) yüzlük kodlama sistemine göre 0'dan 9'a kadar ana hesap gruplarından en az yedisini sırasıyla yazınız.",
+      "difficulty": "easy",
+      "points": 5,
+      "stem": "Banka TDHP'de üç haneli büyük defter hesaplarının son rakamının çift veya tek olması neyi gösterir? 300 ve 301 kodlarıyla örneklendiriniz.",
       "options": [],
-      "answer": "0: Dönen Değerler (010–099),\n1: Krediler (100–199),\n2: Yatırım Amaçlı Değerler ve Diğer Aktifler (200–299),\n3: Mevduat ve Diğer Yabancı Kaynaklar (300–399),\n4: Özkaynaklar (400–499),\n5: Faiz Gelirleri (500–599),\n6: Faiz Giderleri (600–699),\n7: Faiz Dışı Gelirler (700–799),\n8: Faiz Dışı Giderler (800–899),\n9: Nazım Hesaplar (900–999)."
+      "answer": "Son rakam çift ise Türk Parası (TP), tek ise Yabancı Para (YP) hesabıdır.\n• 300: Tasarruf Mevduatı - Vadesiz (TP)\n• 301: Döviz Tevdiat Hesabı - Vadesiz (YP)"
     },
     {
       "id": "bnk-u3-11",
       "unit": "Banka Muhasebesi",
       "outcome": "Banka muhasebesi ile ilgili genel bilgileri açıklar.",
       "type": "openEnded",
-      "difficulty": "medium",
-      "points": 10,
-      "stem": "Bankalar TDHP'de 6 haneli hesap kodu yapısını (A-BC-ÇD-E) açıklayınız ve son (üçüncü/altıncı) hanenin çift veya tek olması neyi gösterir?",
+      "difficulty": "easy",
+      "points": 5,
+      "stem": "Banka muhasebesinde valör ve adat kavramlarını tanımlayınız.",
       "options": [],
-      "answer": "• 1. hane (A): Ana hesap grubunu,\n• İlk 3 hane (A-BC): Büyük defter (ana) hesabını,\n• 4–5. haneler (ÇD): Yardımcı hesabı,\n• Son hane (E): Para birimi veya detay kırılımını gösterir.\nBanka TDHP kuralına göre üç haneli büyük defter hesaplarında son rakamın ÇİFT olması Türk parası (TP) hesaplarını, TEK olması ise yabancı para (YP) hesaplarını ifade eder (ör. 300 TP vadesiz tasarruf mevduatı, 301 YP döviz tevdiat hesabı)."
+      "answer": "• Valör: Paranın faiz işlemeye başladığı tarihtir (mevduatta genellikle yatırıldığı günü izleyen ilk iş günü).\n• Adat: Bir hesaptaki bakiyenin o bakiyeyle kaldığı gün sayısıyla çarpımıdır (Bakiye × Gün)."
     },
     {
       "id": "bnk-u3-12",
@@ -802,31 +802,31 @@
       "type": "openEnded",
       "difficulty": "easy",
       "points": 5,
-      "stem": "TDHP'de 300 ile 301 hesap kodlarının son rakamlarına bakarak hangi para cinsinden olduklarını yazınız.",
+      "stem": "EFT muhasebesinde kullanılan TIC hesabı nedir? 18 Temmuz 2025 tarihli düzenlemeye göre KKDF oranı döviz/altın kredileri ile diğer kredilerde yüzde kaçtır?",
       "options": [],
-      "answer": "300 hesabının son rakamı çift olduğu için Türk Parası (TP) hesabıdır (Tasarruf Mevduatı - Vadesiz). 301 hesabının son rakamı tek olduğu için Yabancı Para (YP) hesabıdır (Döviz Tevdiat Hesabı - Vadesiz)."
+      "answer": "• TIC hesabı: Bankaların TCMB nezdinde tuttukları nakit ve mutabakat hesabıdır.\n• KKDF oranı: Döviz ve altın kredilerinde %1, diğer kredilerde %0 (faktoring ve finansal kiralamaya yurt içi döviz kredilerinde %0)."
     },
     {
       "id": "bnk-u3-13",
       "unit": "Banka Muhasebesi",
-      "outcome": "Banka muhasebesi ile ilgili genel bilgileri açıklar.",
+      "outcome": "Banka muhasebesi uygulamaları yapar.",
       "type": "openEnded",
       "difficulty": "medium",
       "points": 10,
-      "stem": "Genel muhasebe, maliyet muhasebesi ve yönetim muhasebesi arasındaki temel farkı bankacılık açısından açıklayınız.",
+      "stem": "08.04.2025 tarihinde Emre K., R*** Bankası Kızılay Şubesine 25.000,00 TL yatırarak vadesiz tasarruf mevduatı hesabı açtırmıştır. Yevmiye kaydını yapınız.",
       "options": [],
-      "answer": "Genel (finansal) muhasebe tüm mali işlemleri yasalara uygun kaydederek dış kullanıcılara yönelik bilanço ve gelir tablosu üretir. Maliyet muhasebesi şube, ürün veya hizmet bazında (ör. havale maliyeti, kredi fonlama maliyeti) giderleri ölçer. Yönetim muhasebesi ise bu verileri analiz ederek banka yöneticilerinin kârlılık, bütçeleme ve stratejik karar almasına destek olur."
+      "answer": "[YEVMIYE madde=\"1\" tarih=\"08.04.2025\" birim=\"TL\" aciklama=\"Emre K. adına vadesiz tasarruf mevduatı hesabı açılması\"]\nB | 010 KASA | 25.000,00\nA | 300 TASARRUF MEVDUATI (Y.İ.Y.-G.K.)-VADESİZ | 25.000,00\nAS | 300.00 Emre K.\n[/YEVMIYE]"
     },
     {
       "id": "bnk-u3-14",
       "unit": "Banka Muhasebesi",
-      "outcome": "Banka muhasebesi ile ilgili genel bilgileri açıklar.",
+      "outcome": "Banka muhasebesi uygulamaları yapar.",
       "type": "openEnded",
-      "difficulty": "easy",
-      "points": 5,
-      "stem": "Banka muhasebesinde bilanço içi hesaplar ile bilanço dışı hesaplar arasındaki farkı birer örnekle belirtiniz.",
+      "difficulty": "medium",
+      "points": 10,
+      "stem": "16.04.2025 tarihinde Eren K., K*** Bankası Kızılay Şubesindeki vadesiz tasarruf mevduatı hesabından 8.000,00 TL nakit çekmiştir. Yevmiye kaydını yapınız.",
       "options": [],
-      "answer": "Bilanço içi hesaplar bankanın varlık, kaynak, gelir ve giderlerini doğrudan etkileyip mali tablolarda yer alan hesaplardır (ör. 010 Kasa, 300 Tasarruf Mevduatı). Bilanço dışı (nazım) hesaplar ise henüz kesinleşmiş bilanço etkisi doğurmayan teminat, taahhüt ve emanetleri izler (ör. 996/998 repo nazım hesapları, teminat mektupları)."
+      "answer": "[YEVMIYE madde=\"2\" tarih=\"16.04.2025\" birim=\"TL\" aciklama=\"Eren K. tarafından vadesiz hesaptan nakit çekilmesi\"]\nB | 300 TASARRUF MEVDUATI (Y.İ.Y.-G.K.)-VADESİZ | 8.000,00\nBS | 300.00 Eren K.\nA | 010 KASA | 8.000,00\n[/YEVMIYE]"
     },
     {
       "id": "bnk-u3-15",
@@ -835,9 +835,9 @@
       "type": "openEnded",
       "difficulty": "hard",
       "points": 15,
-      "stem": "Müşteri Ali Y., P*** Bankası Şubesine gelerek 25.000,00 TL nakit yatırıp vadesiz tasarruf mevduatı hesabı açtırmıştır. Ertesi gün hesabından 7.000,00 TL nakit çekmiştir. Her iki işlemin yevmiye kaydını yapınız.",
+      "stem": "24.04.2025 tarihinde Sinan Ç., Y*** Bankası Ulus Şubesine giderek aynı bankanın Kızılay Şubesindeki vadesiz tasarruf hesabına 40.000,00 TL yatırmıştır. Ulus Şubesi ayrıca 100,00 TL masraf ve %5 BSMV'yi nakit tahsil etmiştir. Ulus Şubesi ve Kızılay Şubesinin yevmiye kayıtlarını yapınız.",
       "options": [],
-      "answer": "1) Hesap açma ve para yatırma:\n• Borç: 010 Kasa (TP) ................................ 25.000,00 TL\n• Alacak: 300 Tasarruf Mevduatı (Vadesiz) ............. 25.000,00 TL\n2) Para çekme:\n• Borç: 300 Tasarruf Mevduatı (Vadesiz) ............... 7.000,00 TL\n• Alacak: 010 Kasa (TP) ............................... 7.000,00 TL"
+      "answer": "BSMV = 100,00 × 0,05 = 5,00 TL\nToplam nakit tahsilat = 40.000,00 + 100,00 + 5,00 = 40.105,00 TL\n[YEVMIYE madde=\"3a\" tarih=\"24.04.2025\" birim=\"TL\" aciklama=\"Ulus Şubesi – Kızılay Şubesindeki hesaba yatırma ve masraf tahsili\"]\nB | 010 KASA | 40.105,00\nA | 290 ŞUBELER CARİ HESABI | 40.000,00\nAS | 290.01 Kızılay Şubesi\nA | 760 BANKACILIK HİZMET GELİRLERİ | 100,00\nA | 380 ÖDENECEK VERGİ, RESİM, HARÇ VE PRİMLER | 5,00\nAS | 380.00 BSMV\n[/YEVMIYE]\n[YEVMIYE madde=\"3b\" tarih=\"24.04.2025\" birim=\"TL\" aciklama=\"Kızılay Şubesi – Müşteri hesabına alacak kaydı\"]\nB | 290 ŞUBELER CARİ HESABI | 40.000,00\nBS | 290.02 Ulus Şubesi\nA | 300 TASARRUF MEVDUATI (Y.İ.Y.-G.K.)-VADESİZ | 40.000,00\n[/YEVMIYE]"
     },
     {
       "id": "bnk-u3-16",
@@ -846,9 +846,9 @@
       "type": "openEnded",
       "difficulty": "medium",
       "points": 10,
-      "stem": "U** Ltd. Şti., L*** Bankası Şubesine 150.000,00 TL nakit yatırarak vadesiz ticari mevduat hesabı açtırmıştır. Kullanılacak hesap kodlarını belirterek yevmiye kaydını yapınız.",
+      "stem": "05.06.2025 tarihinde Ahmet T., P*** Bankası Mamak Şubesine 30.000,00 TL yatırarak 90 gün vadeli, %20 faizli vadeli tasarruf mevduatı hesabı açtırmıştır. Hesap açılış yevmiye kaydını yapınız.",
       "options": [],
-      "answer": "Ticari işletmelerin vadesiz mevduatları 304 Resmi, Ticari ve Diğer Kuruluşlar Mevduatı (Vadesiz) hesabında (alt hesap 30420/30421) izlenir.\n• Borç: 010 Kasa (TP) ................................ 150.000,00 TL\n• Alacak: 304 Ticari Mevduat (Vadesiz) ................ 150.000,00 TL"
+      "answer": "[YEVMIYE madde=\"4\" tarih=\"05.06.2025\" birim=\"TL\" aciklama=\"0880 no.lu dekont ile üç ay vadeli hesap açılması\"]\nB | 010 KASA | 30.000,00\nA | 310 TAS. MEVDUATI (Y.İ.Y.-G.K.)-VADELİ | 30.000,00\nAS | 310.00 SABİT FAİZLİ\nAS | 310.001 ÜÇ AY VADELİ\n[/YEVMIYE]"
     },
     {
       "id": "bnk-u3-17",
@@ -857,64 +857,64 @@
       "type": "openEnded",
       "difficulty": "hard",
       "points": 15,
-      "stem": "A şubesindeki müşterinin vadesiz tasarruf hesabına B şubesinden 40.000,00 TL nakit yatırılmış; B şubesi ayrıca 100,00 TL masraf ve bu masraf üzerinden %5 BSMV'yi nakit tahsil etmiştir. B şubesinin ve A şubesinin yevmiye kayıtlarını yapınız.",
+      "stem": "50.000,00 TL tutarındaki 90 gün vadeli, yıllık %20 faizli vadeli tasarruf mevduatının brüt faizini (36.500 gün esası), %15 gelir vergisi stopajını ve net faizini hesaplayıp faiz tahakkuk yevmiye kaydını yapınız.",
       "options": [],
-      "answer": "BSMV = 100,00 × 0,05 = 5,00 TL; Toplam nakit girişi = 40.000 + 100 + 5 = 40.105,00 TL.\nB Şubesi kaydı:\n• Borç: 010 Kasa (TP) ................................ 40.105,00 TL\n• Alacak: 290 Şubeler Cari Hesabı (A Şubesi) .......... 40.000,00 TL\n• Alacak: 760 Bankacılık Hizm. Gel. / Komisyonlar ..... 100,00 TL\n• Alacak: 380 Ödenecek Vergi (BSMV) ................... 5,00 TL\nA Şubesi kaydı:\n• Borç: 290 Şubeler Cari Hesabı (B Şubesi) ............ 40.000,00 TL\n• Alacak: 300 Tasarruf Mevduatı (Vadesiz) ............. 40.000,00 TL"
+      "answer": "Brüt Faiz = (50.000,00 × 90 × 20) / 36.500 = 2.465,75 TL\nStopaj (%15) = 2.465,75 × 0,15 = 369,86 TL\nNet Faiz = 2.465,75 − 369,86 = 2.095,89 TL\n[YEVMIYE madde=\"5\" tarih=\"..../..../2025\" birim=\"TL\" aciklama=\"Faiz tahakkuku ve %15 gelir vergisi kesintisi\"]\nB | 610 TÜRK PARASI MEVDUATA VERİLEN FAİZLER | 2.465,75\nBS | 610.001 ÜÇ AY VADELİ\nA | 310 TAS. MEVDUATI (Y.İ.Y.-G.K.)-VADELİ | 2.095,89\nAS | 310.001 Üç Ay Vadeli\nA | 380 ÖDENECEK VERGİ, RESİM, HARÇ VE PRİMLER | 369,86\nAS | 380.011 Ödenecek G.V.\n[/YEVMIYE]"
     },
     {
       "id": "bnk-u3-18",
       "unit": "Banka Muhasebesi",
       "outcome": "Banka muhasebesi uygulamaları yapar.",
       "type": "openEnded",
-      "difficulty": "hard",
-      "points": 15,
-      "stem": "Bir müşteri bankaya 50.000,00 TL yatırarak 90 gün vadeli, yıllık %20 faiz oranlı tasarruf mevduatı hesabı açtırmıştır. Valör kavramını kısaca tanımlayıp brüt faizi, %15 stopajı ve net faizi hesaplayınız; faiz tahakkuk kaydını yazınız.",
+      "difficulty": "medium",
+      "points": 10,
+      "stem": "Demir Y., 90 gün önce vadeli mevduata yatırdığı 60.000,00 TL anaparasını, vade sonunda stopaj kesildikten sonra kalan net 4.500,00 TL faiziyle birlikte 16.07.2025 tarihinde nakit çekerek hesabını kapatmıştır. Yevmiye kaydını yapınız.",
       "options": [],
-      "answer": "Valör: Mevduat veya işlemin faiz hesaplamasına başlandığı tarih (genellikle nakit yatırmada aynı gün veya ertesi iş günü) demektir.\nBrüt Faiz = (Anapara × Gün × Faiz Oranı) / 36.500\nBrüt Faiz = (50.000 × 90 × 20) / 36.500 = 2.465,75 TL\nStopaj (%15) = 2.465,75 × 0,15 = 369,86 TL\nNet Faiz = 2.465,75 − 369,86 = 2.095,89 TL\nTahakkuk/Ödeme Yevmiye Kaydı:\n• Borç: 610 TP Mevduata Verilen Faizler ............... 2.465,75 TL\n• Alacak: 310 Tasarruf Mevduatı (Vadeli) .............. 2.095,89 TL\n• Alacak: 380 Ödenecek Vergi (Gelir Vergisi Stopajı) .. 369,86 TL"
+      "answer": "Ödenecek toplam = 60.000,00 + 4.500,00 = 64.500,00 TL\n[YEVMIYE madde=\"6\" tarih=\"16.07.2025\" birim=\"TL\" aciklama=\"0435 no.lu dekont ile vadeli mevduat hesabının kapatılması\"]\nB | 310 TAS. MEVDUATI (Y.İ.Y.-G.K.)-VADELİ | 64.500,00\nBS | 310.001 ÜÇ AY VADELİ\nA | 010 KASA | 64.500,00\n[/YEVMIYE]"
     },
     {
       "id": "bnk-u3-19",
       "unit": "Banka Muhasebesi",
       "outcome": "Banka muhasebesi uygulamaları yapar.",
       "type": "openEnded",
-      "difficulty": "hard",
-      "points": 15,
-      "stem": "400.000,00 TL anapara ile 15 gün vadeli ve yıllık %40 faiz oranlı repo işlemi yapılmıştır. Geri alış fiyatını, brüt faizi, %15 stopajı ve müşteriye ödenecek net toplam tutarı hesaplayınız. Repo işleminde kullanılan temel bilanço ve nazım hesap kodlarını yazınız.",
+      "difficulty": "medium",
+      "points": 10,
+      "stem": "22.07.2025 tarihinde U** Ltd. Şti., L*** Bankası Etimesgut Şubesine 150.000,00 TL yatırarak vadesiz ticari mevduat hesabı açtırmıştır. Yevmiye kaydını yapınız.",
       "options": [],
-      "answer": "Geri Alış Fiyatı = A × [1 + (f × g / 365)] = 400.000 × [1 + (0,40 × 15 / 365)] = 400.000 × 1,01643836 = 406.575,34 TL\nBrüt Faiz = 406.575,34 − 400.000,00 = 6.575,34 TL\nStopaj (%15) = 6.575,34 × 0,15 = 986,30 TL\nNet Faiz = 6.575,34 − 986,30 = 5.589,04 TL\nMüşteriye Ödenecek Net Toplam = 400.000,00 + 5.589,04 = 405.589,04 TL\nTemel hesaplar: 332 Repo İşlemlerinden Sağlanan Fonlar, 628 Repo İşlemlerine Verilen Faizler, 030 Alım Satım Amaçlı Menkul Değerler, 380 Ödenecek Vergi ve bilanço dışında 998 / 996 nazım hesapları."
+      "answer": "[YEVMIYE madde=\"7\" tarih=\"22.07.2025\" birim=\"TL\" aciklama=\"U** Ltd. Şti. adına 0095 no.lu dekont ile ticari hesap açılması\"]\nB | 010 KASA | 150.000,00\nA | 304 RESMİ, TİC. VE DİĞ. KUR. MEVD. (Y.İ.Y.)-VADESİZ | 150.000,00\nAS | 304.21 Her Çeşit Ortaklıklar\nAS | 304.211 U** Ltd. Şti.\n[/YEVMIYE]"
     },
     {
       "id": "bnk-u3-20",
       "unit": "Banka Muhasebesi",
       "outcome": "Banka muhasebesi uygulamaları yapar.",
       "type": "openEnded",
-      "difficulty": "hard",
-      "points": 15,
-      "stem": "Banka, ticari bir müşterisine 300.000,00 TL değerinde ipotek teminatı karşılığında 200.000,00 TL kısa vadeli teminatlı kredi kullandırmış ve tutarı müşterinin vadesiz ticari hesabına aktarmıştır. Kredi kullandırım ve teminat nazım kaydını yapınız.",
+      "difficulty": "medium",
+      "points": 10,
+      "stem": "23.07.2025 tarihinde Alper E., vadesiz tasarruf mevduatı hesabındaki 300.000,00 TL ile 7 gün vadeli repo işlemi yaptırmıştır. Reponun bağlanmasıyla ilgili yevmiye kaydını yapınız.",
       "options": [],
-      "answer": "1) Kredi kullandırım kaydı:\n• Borç: 118 Kısa Vadeli Teminatlı Diğer Krediler ...... 200.000,00 TL\n• Alacak: 304 Ticari Mevduat (Vadesiz) ................ 200.000,00 TL\n2) Teminatın bilanço dışında (nazım) izlenmesi:\n• Borç: 9xx Alınan Teminatlar (Borçlu Nazım) .......... 300.000,00 TL\n• Alacak: 9xx Alınan Teminatlar (Alacaklı Nazım) ...... 300.000,00 TL"
+      "answer": "[YEVMIYE madde=\"8\" tarih=\"23.07.2025\" birim=\"TL\" aciklama=\"Vadesiz mevduat hesabından yapılan repo tutarı\"]\nB | 300 TASARRUF MEVDUATI (Y.İ.Y.-G.K.)-VADESİZ | 300.000,00\nA | 332 REPO İŞLEMLERİNDEN SAĞLANAN FONLAR | 300.000,00\n[/YEVMIYE]"
     },
     {
       "id": "bnk-u3-21",
       "unit": "Banka Muhasebesi",
       "outcome": "Banka muhasebesi uygulamaları yapar.",
       "type": "openEnded",
-      "difficulty": "medium",
-      "points": 10,
-      "stem": "Kredi muhasebesinde 'adat' kavramını tanımlayınız ve ay sonlarında tahakkuk eden kredi faizinin hangi hesaplara kaydedildiğini yazınız.",
+      "difficulty": "hard",
+      "points": 15,
+      "stem": "400.000,00 TL anapara ile 15 gün vadeli, yıllık %40 faiz oranlı repo işlemi yapılmıştır (stopaj %15). Geri alış fiyatını, brüt faizi, stopajı ve müşterinin vadesiz hesabına aktarılacak net tutarı hesaplayıp vade sonu yevmiye kaydını yapınız.",
       "options": [],
-      "answer": "Adat, bir kredi veya mevduat hesabındaki bakiyenin o bakiyeyle kaldığı gün sayısı ile çarpılması (Bakiye × Gün) suretiyle faiz hesabında kullanılan sayıdır. Ay sonlarında tahakkuk eden kredi faizi 220 Kredi Faiz ve Gelir Tahakkuk ve Reeskontları hesabına borç, 514 Kısa Vadeli Diğer Kredilerden Alınan Faizler hesabına alacak kaydedilir."
+      "answer": "Geri Alış Fiyatı = 400.000 × [1 + (0,40 × 15 / 365)] = 406.575,34 TL\nBrüt Faiz = 6.575,34 TL\nStopaj (%15) = 6.575,34 × 0,15 = 986,30 TL\nNet Faiz = 6.575,34 − 986,30 = 5.589,04 TL\nMüşteri hesabına aktarılacak net toplam = 405.589,04 TL\n[YEVMIYE madde=\"9\" tarih=\"..../..../2025\" birim=\"TL\" aciklama=\"Repo vade sonu tutarının müşteri hesabına aktarılması\"]\nB | 332 REPO İŞLEMLERİNDEN SAĞLANAN FONLAR | 400.000,00\nB | 628 REPO İŞLEMLERİNE VERİLEN FAİZLER | 6.575,34\nA | 300 TASARRUF MEVDUATI (Y.İ.Y.-G.K.)-VADESİZ | 405.589,04\nA | 380 ÖDENECEK VERGİ, RESİM, HARÇ VE PRİMLER | 986,30\nAS | 380.011 Ödenecek Gelir Vergisi\n[/YEVMIYE]"
     },
     {
       "id": "bnk-u3-22",
       "unit": "Banka Muhasebesi",
       "outcome": "Banka muhasebesi uygulamaları yapar.",
       "type": "openEnded",
-      "difficulty": "medium",
-      "points": 10,
-      "stem": "Dönem sonu kredi faiz tahakkuk kayıtlarında kullanılan 'iptal yöntemi' ile 'birikimli yöntem' arasındaki farkı kısaca açıklayınız.",
+      "difficulty": "hard",
+      "points": 15,
+      "stem": "28.07.2025 tarihinde N*** Ltd. Şti.ye 300.000,00 TL tutarında ipotek teminatı alınarak 200.000,00 TL kısa vadeli teminatlı nakdi kredi kullandırılmış ve tutar firmanın vadesiz ticari hesabına aktarılmıştır. Kredi kullandırım ve teminat nazım yevmiye kayıtlarını yapınız.",
       "options": [],
-      "answer": "İptal yönteminde bir önceki dönemde tahakkuk ettirilen faiz kaydı yeni dönemin başında ters kayıtla kapatılır ve dönem sonunda toplam tutar yeniden tahakkuk ettirilir. Birikimli yöntemde ise önceki tahakkuk kaydı iptal edilmez; yalnızca ilgili yeni döneme ait faiz farkı ek olarak 220/514 hesaplarına kaydedilir."
+      "answer": "[YEVMIYE madde=\"10a\" tarih=\"28.07.2025\" birim=\"TL\" aciklama=\"Kısa vadeli teminatlı nakdi kredi kullandırılması\"]\nB | 118 KISA VADELİ TEMİNATLI DİĞER KREDİLER | 200.000,00\nBS | 118.11 Diğer Müşteriler (Özel)\nA | 304 RESMİ, TİC. VE DİĞ. KUR. MEVD. (Y.İ.Y.)-VADESİZ | 200.000,00\n[/YEVMIYE]\n[YEVMIYE madde=\"10b\" tarih=\"28.07.2025\" birim=\"TL\" aciklama=\"Alınan ipotek teminatının nazım hesaplarda izlenmesi\"]\nB | 998 DİĞER BİLANÇO DIŞI HESAPLARDAN BORÇLAR | 300.000,00\nBS | Alınan Teminatlar (İpotek)\nA | 996 DİĞER BİLANÇO DIŞI HESAPLARDAN ALACAKLAR | 300.000,00\nAS | Alınan Teminatlar (İpotek)\n[/YEVMIYE]"
     },
     {
       "id": "bnk-u3-23",
@@ -923,20 +923,20 @@
       "type": "openEnded",
       "difficulty": "hard",
       "points": 15,
-      "stem": "Bir ticari kredinin vade sonunda 100.000,00 TL anapara ve 20.000,00 TL faiz ile birlikte kapatıldığı varsayılırsa, %5 BSMV tutarını ve müşterinin vadesiz ticari hesabından çekilecek toplam tutarı hesaplayıp kapatma kaydını yapınız (KKDF %0).",
+      "stem": "01.09.2025 tarihinde Mehmet K.ye %18 faiz oranlı, 150.000,00 TL kredi kullandırılmıştır. 30 Eylül 2025 (30 gün) ay sonu faiz tahakkukunu (36.000 gün esası) hesaplayıp yevmiye kaydını ve iptal yöntemine göre 01.10.2025 ters kaydını yapınız.",
       "options": [],
-      "answer": "BSMV = 20.000,00 × 0,05 = 1.000,00 TL\nToplam tahsilat = 100.000,00 + 20.000,00 + 1.000,00 = 121.000,00 TL\nYevmiye Kaydı:\n• Borç: 304 Ticari Mevduat (Vadesiz) .................. 121.000,00 TL\n• Alacak: 118/116 Kısa Vadeli Krediler ................ 100.000,00 TL\n• Alacak: 514 / 220 Kredi Faiz Geliri / Tahakkuku ..... 20.000,00 TL\n• Alacak: 380 Ödenecek Vergi (BSMV) ................... 1.000,00 TL"
+      "answer": "Faiz = (150.000,00 × 30 × 18) / 36.000 = 2.250,00 TL\n[YEVMIYE madde=\"11a\" tarih=\"30.09.2025\" birim=\"TL\" aciklama=\"Eylül ayı kredi faiz tahakkuku\"]\nB | 220 KREDİ FAİZ VE GELİR TAHAKKUK VE REESKONTLARI | 2.250,00\nBS | 220.00 Faiz Tahakkukları\nA | 514 KISA VAD. DİĞ. KREDİLERDEN ALINAN FAİZLER | 2.250,00\n[/YEVMIYE]\n[YEVMIYE madde=\"11b\" tarih=\"01.10.2025\" birim=\"TL\" aciklama=\"İptal yöntemi gereği dönem başı ters kayıt\"]\nB | 514 KISA VAD. DİĞ. KREDİLERDEN ALINAN FAİZLER | 2.250,00\nA | 220 KREDİ FAİZ VE GELİR TAHAKKUK VE REESKONTLARI | 2.250,00\n[/YEVMIYE]"
     },
     {
       "id": "bnk-u3-24",
       "unit": "Banka Muhasebesi",
       "outcome": "Banka muhasebesi uygulamaları yapar.",
       "type": "openEnded",
-      "difficulty": "easy",
-      "points": 5,
-      "stem": "Ders kitabında yer alan 18 Temmuz 2025 tarihli düzenlemeye göre bankalarca kullandırılan diğer kredilerde KKDF oranı döviz ve altın kredileri ile diğer kredilerde yüzde kaçtır?",
+      "difficulty": "hard",
+      "points": 15,
+      "stem": "Bir ticari kredi vade sonunda 100.000,00 TL anapara, 20.000,00 TL faiz (tamamı daha önce 220'ye tahakkuk ettirilmiş) ve faiz üzerinden %5 BSMV ile müşterinin vadesiz ticari hesabından tahsil edilerek kapatılmıştır. Kapatma yevmiye kaydını yapınız (KKDF %0).",
       "options": [],
-      "answer": "Döviz ve altın kredilerinde KKDF oranı %1, diğer kredilerde %0 olarak belirlenmiştir (faktoring ve finansal kiralama şirketlerine yurt içinden kullandırılan döviz kredilerinde de %0'dır)."
+      "answer": "BSMV = 20.000,00 × 0,05 = 1.000,00 TL\nToplam tahsilat = 100.000,00 + 20.000,00 + 1.000,00 = 121.000,00 TL\n[YEVMIYE madde=\"12\" tarih=\"..../..../2025\" birim=\"TL\" aciklama=\"Kredinin anapara, tahakkuk faizi ve BSMV ile kapatılması\"]\nB | 304 RESMİ, TİC. VE DİĞ. KUR. MEVD. (Y.İ.Y.)-VADESİZ | 121.000,00\nA | 118 KISA VADELİ TEMİNATLI DİĞER KREDİLER | 100.000,00\nA | 220 KREDİ FAİZ VE GELİR TAHAKKUK VE REESKONTLARI | 20.000,00\nA | 380 ÖDENECEK VERGİ, RESİM, HARÇ VE PRİMLER | 1.000,00\nAS | 380.00 BSMV\n[/YEVMIYE]"
     },
     {
       "id": "bnk-u3-25",
@@ -945,31 +945,31 @@
       "type": "openEnded",
       "difficulty": "hard",
       "points": 15,
-      "stem": "Müşteri Yılmaz C., internet bankacılığıyla C*** Bankasındaki vadesiz tasarruf hesabından başka bir bankaya (K*** Bankası) 1.200,00 TL EFT göndermiştir. Banka 100,00 TL EFT ücreti, 10,00 TL mesaj ücreti ve toplam ücret üzerinden %5 BSMV almıştır. Gönderici şube ve Genel Müdürlük mutabakat mantığını açıklayarak gönderici şube kaydını yapınız.",
+      "stem": "07.07.2025 tarihinde B*** Bilişim, R*** Bankası Çorum Şubesindeki vadesiz ticari hesabından Z** Teknoloji'nin aynı bankanın Kırıkkale Şubesindeki hesabına 75.000,00 TL havale göndermiştir (masraf 100,00 TL + %5 BSMV). Çorum ve Kırıkkale şubelerinin yevmiye kayıtlarını yapınız.",
       "options": [],
-      "answer": "Toplam masraf = 100 + 10 = 110,00 TL; BSMV (%5) = 110 × 0,05 = 5,50 TL.\nMüşteri hesabından düşülecek toplam = 1.200 + 110 + 5,50 = 1.315,50 TL.\nGönderici Şube Kaydı:\n• Borç: 300 Tasarruf Mevduatı (Vadesiz) ............... 1.315,50 TL\n• Alacak: 290 Şubeler Cari Hesabı (Genel Müdürlük) .... 1.200,00 TL\n• Alacak: 760 EFT Ücret ve Mesaj Geliri ............... 110,00 TL\n• Alacak: 380 Ödenecek Vergi (BSMV) ................... 5,50 TL\nGenel Müdürlük aşamasında transfer tutarı bankanın TCMB nezdindeki mutabakat hesabı (TIC hesabı) üzerinden karşı bankaya aktarılır."
+      "answer": "BSMV = 100,00 × 0,05 = 5,00 TL\nHesaptan düşülecek toplam = 75.000,00 + 100,00 + 5,00 = 75.105,00 TL\n[YEVMIYE madde=\"13a\" tarih=\"07.07.2025\" birim=\"TL\" aciklama=\"Çorum Şubesi – 2175 no.lu dekont ile havale gönderimi\"]\nB | 304 RESMİ, TİC. VE DİĞ. KUR. MEVD. (Y.İ.Y.)-VADESİZ | 75.105,00\nA | 290 ŞUBELER CARİ HESABI | 75.000,00\nAS | 290.02 Kırıkkale Şubesi\nA | 760 BANKACILIK HİZMET GELİRLERİ | 100,00\nA | 380 ÖDENECEK VERGİ, RESİM, HARÇ VE PRİMLER | 5,00\nAS | 380.00 BSMV\n[/YEVMIYE]\n[YEVMIYE madde=\"13b\" tarih=\"07.07.2025\" birim=\"TL\" aciklama=\"Kırıkkale Şubesi – 2786 no.lu dekont ile havalenin alınması\"]\nB | 290 ŞUBELER CARİ HESABI | 75.000,00\nBS | 290.01 Çorum Şubesi\nA | 304 RESMİ, TİC. VE DİĞ. KUR. MEVD. (Y.İ.Y.)-VADESİZ | 75.000,00\n[/YEVMIYE]"
     },
     {
       "id": "bnk-u3-26",
       "unit": "Banka Muhasebesi",
       "outcome": "Banka muhasebesi uygulamaları yapar.",
       "type": "openEnded",
-      "difficulty": "medium",
-      "points": 10,
-      "stem": "Banka muhasebesinde EFT işlemlerinde kullanılan 'TIC hesabı' neyi ifade eder? Havale muhasebesinden temel farkını yazınız.",
+      "difficulty": "hard",
+      "points": 15,
+      "stem": "07.09.2025 tarihinde Yılmaz C., C*** Bankasındaki vadesiz tasarruf hesabından K*** Bankasına 1.200,00 TL EFT göndermiştir (EFT ücreti 100,00 TL, mesaj ücreti 10,00 TL, BSMV %5). Gönderici Şube ve Genel Müdürlük yevmiye kayıtlarını yapınız.",
       "options": [],
-      "answer": "TIC hesabı, bankaların Türkiye Cumhuriyet Merkez Bankası (TCMB) nezdinde tuttukları nakit ve mutabakat hesaplarını ifade eder. Havale aynı banka içinde gerçekleştiğinden yalnızca 290 Şubeler Cari Hesabı ile sonuçlanırken, EFT farklı bankalar arası transfer olduğundan TCMB'deki TIC hesabı üzerinden muhasebeleştirilir."
+      "answer": "Toplam ücret = 100,00 + 10,00 = 110,00 TL\nBSMV (%5) = 110,00 × 0,05 = 5,50 TL\nToplam kesinti = 1.200,00 + 110,00 + 5,50 = 1.315,50 TL\n[YEVMIYE madde=\"14a\" tarih=\"07.09.2025\" birim=\"TL\" aciklama=\"Gönderici Şube – 0025 no.lu dekont ile EFT gönderimi\"]\nB | 300 TASARRUF MEVDUATI (Y.İ.Y.-G.K.)-VADESİZ | 1.315,50\nA | 290 ŞUBELER CARİ HESABI | 1.200,00\nAS | 290.00 Genel Müdürlük\nA | 760 BANKACILIK HİZMET GELİRLERİ | 110,00\nA | 380 ÖDENECEK VERGİ, RESİM, HARÇ VE PRİMLER | 5,50\nAS | 380.00 BSMV\n[/YEVMIYE]\n[YEVMIYE madde=\"14b\" tarih=\"07.09.2025\" birim=\"TL\" aciklama=\"Genel Müdürlük – 0342 no.lu dekont (TCMB / TIC çıkışı)\"]\nB | 290 ŞUBELER CARİ HESABI | 1.200,00\nA | 020 TÜRKİYE CUMHURİYET MERKEZ BANKASI | 1.200,00\n[/YEVMIYE]"
     },
     {
       "id": "bnk-u3-27",
       "unit": "Banka Muhasebesi",
       "outcome": "Banka muhasebesi uygulamaları yapar.",
       "type": "openEnded",
-      "difficulty": "hard",
-      "points": 15,
-      "stem": "Şube, birim maliyeti 50,00 TL olan ve 27002 Çek Karneleri hesabında izlenen bir çek defterini ticari müşterisine 800,00 TL ücret ve 20,00 TL BSMV karşılığında nakit satmıştır. Çek karnesi teslim ve gelir kaydını yapınız.",
+      "difficulty": "medium",
+      "points": 10,
+      "stem": "20.06.2025 tarihinde Fikret A., E*** Bankası Gölbaşı Şubesindeki vadesiz Euro hesabından (DTH) Avusturya'daki Ayşen A.ya 2.000,00 Euro SWIFT transferi yaptırmıştır. Yevmiye kaydını yapınız (birim EUR).",
       "options": [],
-      "answer": "Çek karnesi bedelinin maliyetini aşan kısım (800 − 50 = 750,00 TL) bankanın geliridir.\n• Borç: 010 Kasa (TP) ................................ 820,00 TL\n• Alacak: 27002 Çek Karneleri ......................... 50,00 TL\n• Alacak: 760 Bankacılık Hizm. Gel. (Çek Defteri) ..... 750,00 TL\n• Alacak: 380 Ödenecek Vergi (BSMV) ................... 20,00 TL\n(Ücretsiz verilseydi 8xx gider/masraf hesabı borç, 27002 Çek Karneleri alacak kaydedilirdi.)"
+      "answer": "[YEVMIYE madde=\"15\" tarih=\"20.06.2025\" birim=\"EUR\" aciklama=\"0125 no.lu dekont ile yurt dışına SWIFT transferi\"]\nB | 301 DÖVİZ TEVDİAT HESABI - VADESİZ | 2.000,00\nBS | 301.00 Yurt İçi Yerleşik Gerçek Kişiler (EUR)\nA | 025 YURT DIŞI BANKALAR - Y.P. | 2.000,00\n[/YEVMIYE]"
     },
     {
       "id": "bnk-u3-28",
@@ -978,9 +978,9 @@
       "type": "openEnded",
       "difficulty": "hard",
       "points": 15,
-      "stem": "Bir müşteri 22.000,00 TL tutarındaki senedini tahsil için bankaya vermiş ve banka 120,00 TL komisyon ile %5 BSMV'yi nakit tahsil etmiştir. Komisyon tahsil kaydını yapıp kullanılan komisyon hesap kodunu belirtiniz.",
+      "stem": "Birim maliyeti 50,00 TL olan ve 27002 Çek Karneleri hesabında izlenen bir çek defteri, 03.10.2025 tarihinde ticari müşteriye 800,00 TL ücret ve 20,00 TL BSMV karşılığında nakit verilmiştir. Ayrıca 12.09.2025'te aynı şubeye ibraz edilen 25.000,00 TL'lik çek ödenmiştir. İki yevmiye kaydını yapınız.",
       "options": [],
-      "answer": "BSMV = 120,00 × 0,05 = 6,00 TL; Toplam tahsilat = 126,00 TL.\nKullanılan komisyon hesabı: 76003 Tahsil Senedi Komisyonları.\nYevmiye Kaydı:\n• Borç: 010 Kasa (TP) ................................ 126,00 TL\n• Alacak: 76003 Tahsil Senedi Komisyonları ............ 120,00 TL\n• Alacak: 380 Ödenecek Vergi (BSMV) ................... 6,00 TL\n(Senet ayrıca tahsil edilene kadar bilanço dışında nazım hesaplarda izlenir ve tahsilat sonrası kapatılır.)"
+      "answer": "Maliyet üstü gelir = 800,00 − 50,00 = 750,00 TL\n[YEVMIYE madde=\"16a\" tarih=\"03.10.2025\" birim=\"TL\" aciklama=\"2444 no.lu dekont ile çek karnesi teslimi ve tahsilatı\"]\nB | 010 KASA | 820,00\nA | 27002 ÇEK KARNELERİ | 50,00\nA | 790 DİĞER FAİZ DIŞI GELİRLER | 750,00\nA | 380 ÖDENECEK VERGİ, RESİM, HARÇ VE PRİMLER | 20,00\nAS | 380.00 BSMV\n[/YEVMIYE]\n[YEVMIYE madde=\"16b\" tarih=\"12.09.2025\" birim=\"TL\" aciklama=\"0989 no.lu dekont ile şubeye ibraz edilen çekin ödenmesi\"]\nB | 304 RESMİ, TİC. VE DİĞ. KUR. MEVD. (Y.İ.Y.)-VADESİZ | 25.000,00\nA | 010 KASA | 25.000,00\n[/YEVMIYE]"
     },
     {
       "id": "bnk-u3-29",
@@ -989,20 +989,20 @@
       "type": "openEnded",
       "difficulty": "hard",
       "points": 15,
-      "stem": "Banka, müşteriden 41,15 TL kurdan 2.000,00 ABD doları efektif satın almış ve karşılığını TL olarak nakit ödemiştir. 011 Efektif Deposu, 293 Efektif Vaziyeti ve TL kasa hesaplarını kullanarak yevmiye kayıtlarını yapınız.",
+      "stem": "Erdem A., 22.000,00 TL'lik senedini tahsil için R*** Bankasına vermiştir. Banka 120,00 TL komisyon ve %5 BSMV'yi nakit tahsil etmiş; senet tahsil edildikten sonra tutar müşterinin vadesiz tasarruf hesabına aktarılmıştır. Komisyon tahsili ve hesap aktarım yevmiye kayıtlarını yapınız.",
       "options": [],
-      "answer": "TL karşılığı = 2.000,00 × 41,15 = 82.300,00 TL.\n1) Döviz girişi (YP kaydı):\n• Borç: 011 Efektif Deposu (USD) ...................... 2.000,00 USD (82.300,00 TL)\n• Alacak: 293 Efektif Vaziyeti (YP - USD) ............. 2.000,00 USD (82.300,00 TL)\n2) TL çıkışı (TP kaydı):\n• Borç: 292 Efektif Vaziyeti / TL Karşılığı ........... 82.300,00 TL\n• Alacak: 010 Kasa (TP) ............................... 82.300,00 TL"
+      "answer": "BSMV = 120,00 × 0,05 = 6,00 TL\nToplam komisyon tahsilatı = 126,00 TL\n[YEVMIYE madde=\"17a\" tarih=\"01.09.2025\" birim=\"TL\" aciklama=\"1191 no.lu dekont ile senet tahsil komisyonu alınması\"]\nB | 010 KASA | 126,00\nA | 76003 TAHSİL SENEDİ KOMİSYONLARI | 120,00\nA | 380 ÖDENECEK VERGİ, RESİM, HARÇ VE PRİMLER | 6,00\nAS | 380.00 BSMV\n[/YEVMIYE]\n[YEVMIYE madde=\"17b\" tarih=\"15.09.2025\" birim=\"TL\" aciklama=\"1754 no.lu dekont ile tahsil edilen senet bedelinin hesaba aktarılması\"]\nB | 010 KASA | 22.000,00\nA | 300 TASARRUF MEVDUATI (Y.İ.Y.-G.K.)-VADESİZ | 22.000,00\n[/YEVMIYE]"
     },
     {
       "id": "bnk-u3-30",
       "unit": "Banka Muhasebesi",
       "outcome": "Banka muhasebesi uygulamaları yapar.",
       "type": "openEnded",
-      "difficulty": "medium",
-      "points": 10,
-      "stem": "Döviz/efektif kur değerlemesinde (evalüasyon) olumlu ve olumsuz kur farkları hangi hesaplara kaydedilir? Ayrıca alım-satım amaçlı alınan devlet tahvilinin (030) alış bedelinin üstünde satılmasında oluşan fark nasıl muhasebeleştirilir?",
+      "difficulty": "hard",
+      "points": 15,
+      "stem": "Banka, müşteriden 41,15 TL kurdan 2.000,00 ABD doları efektif satın almış ve karşılığını TL nakit ödemiştir. 011 Efektif Deposu, 293 Efektif Vaziyeti (YP), 292 Efektif Alım Satım Hesabı (TP) ve 010 Kasa hesaplarını kullanarak YP ve TP yevmiye kayıtlarını yapınız; kur değerlemesi (evalüasyon) kâr/zarar hesaplarını belirtiniz.",
       "options": [],
-      "answer": "Kur değerlemesinde (evalüasyon) oluşan olumlu kur farkları 771 Kambiyo Kârları (YP) hesabına alacak, olumsuz kur farkları ise 861 Kambiyo Zararları (YP) hesabına borç kaydedilir. 030 Alım Satım Amaçlı Menkul Değerler hesabında izlenen bir devlet tahvili alış bedelinin üzerinde satıldığında 030 hesabı maliyet bedeliyle alacaklandırılarak kapatılır ve aradaki olumlu fark sermaye piyasası işlemleri kârı (7xx gelir) hesabına alacak kaydedilir."
+      "answer": "TL karşılığı = 2.000,00 × 41,15 = 82.300,00 TL\n[YEVMIYE madde=\"18a\" tarih=\"08.09.2025\" birim=\"TL\" aciklama=\"Efektif alış – Yabancı para (YP) kaydı\"]\nB | 011 EFEKTİF DEPOSU | 82.300,00\nBS | 011.20 ABD Doları (2.000,00 USD)\nA | 293 EFEKTİF VAZİYETİ - YP | 82.300,00\nAS | 293.20 ABD Doları (2.000,00 USD)\n[/YEVMIYE]\n[YEVMIYE madde=\"18b\" tarih=\"08.09.2025\" birim=\"TL\" aciklama=\"Efektif alış – Türk parası (TP) ödeme kaydı\"]\nB | 292 EFEKTİF ALIM SATIM HESABI | 82.300,00\nA | 010 KASA | 82.300,00\n[/YEVMIYE]\nKur değerlemesi (evalüasyon) farkları:\n• Olumlu kur farkı: 771 Kambiyo Kârları (alacak)\n• Olumsuz kur farkı: 861 Kambiyo Zararları (borç)"
     }
   ]
 }
